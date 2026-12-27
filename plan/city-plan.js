@@ -10,7 +10,7 @@
 (function () {
   "use strict";
   var P = function () { return window.CS_PLAN; };
-  var ID = /^[A-Za-z0-9_-]{1,80}$/, MAX = 3, SITE = "https://beattheheat.asia";
+  var ID = /^[A-Za-z0-9_-]{1,80}$/, MAX = 3, SITE = "https://commonshade.asia";
   var esc = function (t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var has = function (o, k) { return !!o && Object.prototype.hasOwnProperty.call(o, k); };
   var M = null, mWait = null;

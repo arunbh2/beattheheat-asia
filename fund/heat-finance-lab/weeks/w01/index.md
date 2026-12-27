@@ -1,5 +1,5 @@
 Title: W01 What decision needs money? · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w01/
+Address: https://commonshade.asia/fund/heat-finance-lab/weeks/w01/
 Updated: 2026-12-16
 Licence: CC BY 4.0
 
@@ -13,7 +13,7 @@ Separate a hazard from the decision that needs money, and state who can change w
 
 Educational pilot. No independent professional review has taken place yet. Educational material, not financial, tax or legal advice. Illustrative figures are not prices, benchmarks or lender terms. Real decisions need local review.
 
-Online · 90 minutes of instruction and 210 of application · Practice case: [Heat-resilient municipal markets](https://beattheheat.asia/fund/heat-finance-lab/cases/market/)
+Online · 90 minutes of instruction and 210 of application · Practice case: [Heat-resilient municipal markets](https://commonshade.asia/fund/heat-finance-lab/cases/market/)
 
 ## Understand it
 
@@ -41,13 +41,13 @@ That is an objective. Nobody can fund an objective. Name the owner, the alternat
 
 **Predict first:** Before you look: is improving current operations a real alternative, or a distraction?
 
-**Then run it:** Choose who pays in the first decision on the start page, then read the consequence. [Open the market case](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=market)
+**Then run it:** Choose who pays in the first decision on the start page, then read the consequence. [Open the market case](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=market)
 
 **Reverse one assumption:** Reverse one assumption: suppose the water room already opens at seven. Does the decision change?
 
 ## Apply it elsewhere
 
-Open a clean project and write your own decision statement. [Open a clean project](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
+Open a clean project and write your own decision statement. [Open a clean project](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
 
 What changes:
 
@@ -92,4 +92,4 @@ Independent work: Boundaries, assumptions and unknowns | application | 90 | Tabl
 Peer critique: Swap mandates and mark objectives | application | 60 | Marked mandate | L, R |
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/weeks/w01/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/weeks/w01/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

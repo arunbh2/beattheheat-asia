@@ -1,5 +1,5 @@
 Title: Cite and reuse
-Address: https://beattheheat.asia/cite/
+Address: https://commonshade.asia/cite/
 Updated: 2026-12-06
 Licence: CC BY 4.0
 
@@ -15,28 +15,28 @@ Everything on Common Shade is free to use, share and adapt under CC BY 4.0, with
 
 Every page carries a ready citation at its foot. For the site as a whole:
 
-Common Shade. *Extreme heat in South and Southeast Asia: a shared map of consequences, cycles and protection.* beattheheat.asia. Updated December 2026. CC BY 4.0.
+Common Shade. *Extreme heat in South and Southeast Asia: a shared map of consequences, cycles and protection.* commonshade.asia. Updated December 2026. CC BY 4.0.
 
-When you cite a figure, please cite its original source too: each one is linked where it appears, and listed in [Sources and references](https://beattheheat.asia/sources/).
+When you cite a figure, please cite its original source too: each one is linked where it appears, and listed in [Sources and references](https://commonshade.asia/sources/).
 
 ## The data
 
 The content behind the map is open, as plain JSON files, one for each part. They are updated as the knowledge base grows.
 
-- [The 22 vicious cyclesdata/core/LOOPS.json](https://beattheheat.asia/data/core/LOOPS.json)
-- [The 92 consequences of heatdata/core/CONSEQUENCES.json](https://beattheheat.asia/data/core/CONSEQUENCES.json)
-- [Every link between themdata/core/LINKS.json](https://beattheheat.asia/data/core/LINKS.json)
-- [The 37 actions that break cyclesdata/core/LEVERS.json](https://beattheheat.asia/data/core/LEVERS.json)
-- [The 25 city profilesdata/core/CITY_PROFILES.json](https://beattheheat.asia/data/core/CITY_PROFILES.json)
-- [The 10 heatwaves, 1998 to 2026data/core/HEATWAVES.json](https://beattheheat.asia/data/core/HEATWAVES.json)
-- [The heat network’s organisationsdata/core/ORGANISATIONS.json](https://beattheheat.asia/data/core/ORGANISATIONS.json)
-- [The glossarydata/core/GLOSSARY.json](https://beattheheat.asia/data/core/GLOSSARY.json)
+- [The 22 vicious cyclesdata/core/LOOPS.json](https://commonshade.asia/data/core/LOOPS.json)
+- [The 92 consequences of heatdata/core/CONSEQUENCES.json](https://commonshade.asia/data/core/CONSEQUENCES.json)
+- [Every link between themdata/core/LINKS.json](https://commonshade.asia/data/core/LINKS.json)
+- [The 37 actions that break cyclesdata/core/LEVERS.json](https://commonshade.asia/data/core/LEVERS.json)
+- [The 25 city profilesdata/core/CITY_PROFILES.json](https://commonshade.asia/data/core/CITY_PROFILES.json)
+- [The 10 heatwaves, 1998 to 2026data/core/HEATWAVES.json](https://commonshade.asia/data/core/HEATWAVES.json)
+- [The heat network’s organisationsdata/core/ORGANISATIONS.json](https://commonshade.asia/data/core/ORGANISATIONS.json)
+- [The glossarydata/core/GLOSSARY.json](https://commonshade.asia/data/core/GLOSSARY.json)
 
-The rules every record follows are in [data/schema/records.json](https://beattheheat.asia/data/schema/records.json), and the full text of the site is in [one plain-text file](https://beattheheat.asia/llms-full.txt).
+The rules every record follows are in [data/schema/records.json](https://commonshade.asia/data/schema/records.json), and the full text of the site is in [one plain-text file](https://commonshade.asia/llms-full.txt).
 
 ## Films and images
 
 The films and drawings may be shared and shown with credit to Common Shade. The narration voice is LibriTTS (CC BY 4.0), via Piper.
 
 ---
-Human edition: https://beattheheat.asia/cite/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cite/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

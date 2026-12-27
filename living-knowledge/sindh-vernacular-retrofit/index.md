@@ -1,11 +1,11 @@
 Title: Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/
+Address: https://commonshade.asia/living-knowledge/sindh-vernacular-retrofit/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A trial protocol from rural Sindh describes how rural communities historically used mud, brick and stone, wind catchers, thermal mass, orientation, courtyards and shade to keep homes cool. The planned trial in Matiari district retrofits roofs and walls, adds shade and ventilation
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari
 
@@ -25,7 +25,7 @@ The protocol plans structural retrofits (roof and wall treatments, shading, vent
 
 **Heat type**: Dry heat, Humid heat
 
-**Family**: [Catching the cooling breeze](https://beattheheat.asia/living-knowledge/family/catching-breeze/)
+**Family**: [Catching the cooling breeze](https://commonshade.asia/living-knowledge/family/catching-breeze/)
 
 **Knowledge category**: Vernacular design. The trial authors describe these as passive strategies historically embedded in rural vernacular architecture; the trial itself plans modern retrofits.
 
@@ -71,7 +71,7 @@ Where: Methods, community sessions. Source: [BMJ Open: Structural heat adaptatio
 
 ## Who can use it, as the sources show
 
-- Women and girls The source names what lets this group use it [Named in one place so far: separate spaces where women can take part](https://beattheheat.asia/living-knowledge/coverage/#emerging)The trial plans separate sessions for women and men, a condition for women to take part in this setting.
+- Women and girls The source names what lets this group use it [Named in one place so far: separate spaces where women can take part](https://commonshade.asia/living-knowledge/coverage/#emerging)The trial plans separate sessions for women and men, a condition for women to take part in this setting.
 
 From claim: Sessions are planned to be conducted separately for men and women.
 
@@ -102,23 +102,23 @@ Each line comes from one of this record's checked claims. A group not listed her
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Ask in procurement for measured indoor temperatures and maintenance plans; involve residents in design.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Ask in procurement for measured indoor temperatures and maintenance plans; involve residents in design.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Keep and pass on local skills; get qualified structural, fire and moisture checks before retrofits.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Keep and pass on local skills; get qualified structural, fire and moisture checks before retrofits.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Not usually the decision-maker.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Not usually the decision-maker.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Ask about home heat at visits, especially for older and ill people.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Ask about home heat at visits, especially for older and ill people.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Questions an evaluation could answer
 
@@ -134,17 +134,17 @@ Protocol for a cluster randomised controlled trial of structural retrofits with 
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- How do passive cooling and air conditioning compare?[Read the cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- How do passive cooling and air conditioning compare?[Read the cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes); [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes); [Dry heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/sindh-vernacular-retrofit/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

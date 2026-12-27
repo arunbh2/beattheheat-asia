@@ -1,5 +1,5 @@
 Title: Uttar Pradesh: the hot season on two pages | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/atlas-india-uttar-pradesh/
+Address: https://commonshade.asia/print/atlas-india-uttar-pradesh/
 Updated: 2026-12-12
 Licence: CC BY 4.0
 
@@ -175,7 +175,7 @@ Varanasi | Not shown: did not pass the check | | +52 nights (+25 nights to +66 n
 
 Two lines, fixed before any figure was seen: the yearly count of days over 40 °C from March to May rose by at least 5 days across the observed record, and fewer than 50% of households had drinking water within the premises in 2011. A district meets both or it does not. Districts are listed in alphabetical order. Meets both lines: Allahabad, Banda, Chitrakoot, Fatehpur, Jaunpur, Kaushambi, Lalitpur, Mahoba, Mathura, Mirzapur, Pratapgarh, Sant Ravidas Nagar (Bhadohi), Sonbhadra. Meeting both lines is not a measure of risk, need or any government's work, and the two records come from different years. It points to where heat that has grown meets a water source outside the home, a question for people who know the district.
 
-Observed: NOAA CPC Global Unified Temperature, 1981-2025, checked against India Meteorological Department's gridded record. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average. Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Each line is a counting line with its source, not a medical limit or a safety threshold. Not a forecast, a warning or advice. Every measure, district and source: beattheheat.asia/atlas/india/uttar-pradesh/
+Observed: NOAA CPC Global Unified Temperature, 1981-2025, checked against India Meteorological Department's gridded record. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average. Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Each line is a counting line with its source, not a medical limit or a safety threshold. Not a forecast, a warning or advice. Every measure, district and source: commonshade.asia/atlas/india/uttar-pradesh/
 
 ## Sources
 
@@ -184,13 +184,13 @@ Observed: NOAA CPC Global Unified Temperature, 1981-2025, checked against India 
 - Registry of Open Data on AWS, 2022. [registry.opendata.aws/nex-gddp-cmip6](https://registry.opendata.aws/nex-gddp-cmip6/)
 - geoBoundaries, William & Mary geoLab, 2023. [geoboundaries.org/api/current/gbOpen/IND/ADM2](https://www.geoboundaries.org/api/current/gbOpen/IND/ADM2/)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/atlas/india/uttar-pradesh
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/atlas/india/uttar-pradesh
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/atlas/india/uttar-pradesh
+commonshade.asia/atlas/india/uttar-pradesh
 
 ---
-Human edition: https://beattheheat.asia/print/atlas-india-uttar-pradesh/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/atlas-india-uttar-pradesh/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

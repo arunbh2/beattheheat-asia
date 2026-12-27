@@ -1,11 +1,11 @@
 Title: Brick-and-wet-sand zero-energy produce chamber
-Address: https://beattheheat.asia/solutions/passive_brick_evaporative_chamber/
+Address: https://commonshade.asia/solutions/passive_brick_evaporative_chamber/
 Updated: 2026-12-15
 Licence: CC BY 4.0
 
 > Evaporation from wetted porous brick walls and sand removes heat from a shaded storage enclosure.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Passive cooling
+[Solutions library](https://commonshade.asia/solutions/) · Passive cooling
 
 # Brick-and-wet-sand zero-energy produce chamber
 
@@ -98,15 +98,15 @@ Use storage-demand and local climate assessment before replicating the Gujarat c
 
 **Uncertain:** Published thermal-effect size, full lifecycle cost and sustained adoption at these individual sites were not verified.
 
-On the map, it can help break: [The storage gap](https://beattheheat.asia/story/#loop-coldgap)
+On the map, it can help break: [The storage gap](https://commonshade.asia/story/#loop-coldgap)
 
-Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work)
+Related practical actions: [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods) · [Outdoor and hot workplaces](https://commonshade.asia/practical/#practical-work)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_brick_evaporative_chamber)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=passive_brick_evaporative_chamber)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ---
-Human edition: https://beattheheat.asia/solutions/passive_brick_evaporative_chamber/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/passive_brick_evaporative_chamber/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,5 +1,5 @@
 Title: The wet-bulb wall
-Address: https://beattheheat.asia/wet-bulb-wall/
+Address: https://commonshade.asia/wet-bulb-wall/
 Updated: 2026-12-26
 Licence: CC BY 4.0
 
@@ -66,7 +66,7 @@ Illustrative situations, not real people. Temperature and humidity describe the 
 
 **Who can change it**: Municipal markets and street-vending rules, social protection and heat-linked income support, local heat plans.
 
-[Live through a heatwave](https://beattheheat.asia/live-through-a-heatwave/)
+[Live through a heatwave](https://commonshade.asia/live-through-a-heatwave/)
 
 ### A garment worker facing indoor heat and production targets
 
@@ -78,7 +78,7 @@ Illustrative situations, not real people. Temperature and humidity describe the 
 
 **Who can change it**: Employers and buyers, labour inspectors, worker organisations, building standards.
 
-[Heat inside factories](https://beattheheat.asia/factory-heat/)
+[Heat inside factories](https://commonshade.asia/factory-heat/)
 
 ### An older person in a home that stays hot overnight
 
@@ -90,7 +90,7 @@ Illustrative situations, not real people. Temperature and humidity describe the 
 
 **Who can change it**: Housing and building rules, electricity providers, health and social services, neighbourhood check-in schemes.
 
-[Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/)
+[Who heat hits hardest](https://commonshade.asia/who-is-at-risk/)
 
 ### A caregiver balancing paid work, care and travel
 
@@ -102,15 +102,15 @@ Illustrative situations, not real people. Temperature and humidity describe the 
 
 **Who can change it**: Employers, care and health services, transport agencies, social protection.
 
-[Who could help a household through a hot season](https://beattheheat.asia/social-protection/)
+[Who could help a household through a hot season](https://commonshade.asia/social-protection/)
 
 ### Explanatory pathways from the systems map
 
 How heat can carry into income and recovery. These come from the map’s cycles and their evidence, not from this simulator.
 
-- [The poverty–heat trap](https://beattheheat.asia/loops/#poverty) established evidencePeople who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable.
-- [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep) established evidenceHot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still.
-- [The protection-gap loop](https://beattheheat.asia/loops/#protection) emerging evidenceAs insurers retreat, public budgets absorb the losses, protection is cut, and the risk drives insurers further away.
+- [The poverty–heat trap](https://commonshade.asia/loops/#poverty) established evidencePeople who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable.
+- [The sleepless-nights loop](https://commonshade.asia/loops/#sleep) established evidenceHot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still.
+- [The protection-gap loop](https://commonshade.asia/loops/#protection) emerging evidenceAs insurers retreat, public budgets absorb the losses, protection is cut, and the risk drives insurers further away.
 
 ## What changes exposure and protection?
 
@@ -120,31 +120,31 @@ Some changes alter the conditions; others decide whether people can use them. No
 
 Shade, less radiant heat and cooler indoor space change the conditions themselves.
 
-- [Cool by design](https://beattheheat.asia/actions/#coolbydesign)Shading, ventilation, reflective roofs and efficient cooling cut the need for air conditioning, and the waste heat it dumps outside.**Watch for:** What works depends on the roof it goes on: in Ahmedabad's informal settlements, a translucent ventilation roof made homes hotter than plain tin and asbestos roofs, while an insulated modular roof kept them cooler.
-- [Green, cool cities](https://beattheheat.asia/actions/#greencity)Trees, water, cool roofs and cool pavements lower city temperatures and flatten peak demand.
-- [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing)Upgrading informal settlements with ventilation, shade and cool roofs, and planning homes for people who arrive.**Watch for:** In 16 Ahmedabad homes compared over one week, most roof treatments lowered daytime indoor heat, but one coating left rooms hotter than untreated roofs. Designs differ, and night-time effects were not measured.
+- [Cool by design](https://commonshade.asia/actions/#coolbydesign)Shading, ventilation, reflective roofs and efficient cooling cut the need for air conditioning, and the waste heat it dumps outside.**Watch for:** What works depends on the roof it goes on: in Ahmedabad's informal settlements, a translucent ventilation roof made homes hotter than plain tin and asbestos roofs, while an insulated modular roof kept them cooler.
+- [Green, cool cities](https://commonshade.asia/actions/#greencity)Trees, water, cool roofs and cool pavements lower city temperatures and flatten peak demand.
+- [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing)Upgrading informal settlements with ventilation, shade and cool roofs, and planning homes for people who arrive.**Watch for:** In 16 Ahmedabad homes compared over one week, most roof treatments lowered daytime indoor heat, but one coating left rooms hotter than untreated roofs. Designs differ, and night-time effects were not measured.
 
 ### Work arrangements
 
 Paid rest, changed hours and lighter loads change how much heat the body makes and for how long.
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules)Rest, shade and water during dangerous heat, with paid breaks so that stopping work doesn’t mean losing pay.**Watch for:** Protections work only when workers can use them. In Hong Kong, some outdoor cleaners given cooling vests were stopped from wearing them because the vests covered a company logo; in Cambodia, researchers found workers whose unions had bargained over heat exposure better protected, as Oxfam America reports.
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules)Rest, shade and water during dangerous heat, with paid breaks so that stopping work doesn’t mean losing pay.**Watch for:** Protections work only when workers can use them. In Hong Kong, some outdoor cleaners given cooling vests were stopped from wearing them because the vests covered a company logo; in Cambodia, researchers found workers whose unions had bargained over heat exposure better protected, as Oxfam America reports.
 
 ### Services
 
 Cooling spaces, water and reliable power only help when people can reach and use them.
 
-- [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres)Public cooling spaces, water points and check-ins on older people living alone can offer relief in a heatwave. How much they protect health depends on who can reach them, how long people stay, and how hot it is once they leave.**Watch for:** A 2025 review found no study that measured health outcomes for people using cooling centres; in simulated heatwaves, the benefits were short-lived. That is not evidence of no benefit.
-- [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool)Lifeline electricity tariffs, cool roofs and cooling suited to the local heat bring safer cooling within reach of households that cannot afford it. Which kind helps depends on the climate and the person: a fan that helps in humid heat may not help in very hot, dry air.**Watch for:** In laboratory trials with older adults, fans slightly cooled the body in hot, humid air but raised body temperature in very hot, dry air. These were short trials, not homes.
-- [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)Cooling, backup power, surge plans and trained frontline workers keep clinics working through heatwaves.
+- [Cooling centres and check-ins](https://commonshade.asia/actions/#coolingcentres)Public cooling spaces, water points and check-ins on older people living alone can offer relief in a heatwave. How much they protect health depends on who can reach them, how long people stay, and how hot it is once they leave.**Watch for:** A 2025 review found no study that measured health outcomes for people using cooling centres; in simulated heatwaves, the benefits were short-lived. That is not evidence of no benefit.
+- [Affordable cooling for the poorest](https://commonshade.asia/actions/#affordablecool)Lifeline electricity tariffs, cool roofs and cooling suited to the local heat bring safer cooling within reach of households that cannot afford it. Which kind helps depends on the climate and the person: a fan that helps in humid heat may not help in very hot, dry air.**Watch for:** In laboratory trials with older adults, fans slightly cooled the body in hot, humid air but raised body temperature in very hot, dry air. These were short trials, not homes.
+- [Heat-ready health services](https://commonshade.asia/actions/#readyclinics)Cooling, backup power, surge plans and trained frontline workers keep clinics working through heatwaves.
 
 ### Institutions
 
 Income protection, employer duties and local heat plans decide whether stopping is possible.
 
-- [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)Cash paid when a measured temperature index crosses a threshold set in the contract (a contract term, not a medical danger line), which can help people afford to stop. Triggers need careful design to limit basis risk: heat that hurts people without triggering a payout.**Watch for:** A payout trigger set too high can pay nothing: the first year of a heat insurance scheme for informal women workers in India paid nothing for that reason, until the threshold was redesigned.
-- [Social protection floors](https://beattheheat.asia/actions/#socialprotection)Basic income security that keeps households above the line between one hot season and the next.
-- [Heat action plans](https://beattheheat.asia/actions/#hap)Early warnings, public cooling spaces and outreach to the people most at risk prevent illness before it reaches hospital.**Watch for:** Plans are often sized to the worst heatwave in memory. A 2026 modelling study found that even with low emissions, 6 to 11% of future heatwaves in India and Pakistan, Europe and North Africa could outlast each region’s recent record heatwave; with high emissions, close to 1 in 5 in India and Pakistan.
+- [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash)Cash paid when a measured temperature index crosses a threshold set in the contract (a contract term, not a medical danger line), which can help people afford to stop. Triggers need careful design to limit basis risk: heat that hurts people without triggering a payout.**Watch for:** A payout trigger set too high can pay nothing: the first year of a heat insurance scheme for informal women workers in India paid nothing for that reason, until the threshold was redesigned.
+- [Social protection floors](https://commonshade.asia/actions/#socialprotection)Basic income security that keeps households above the line between one hot season and the next.
+- [Heat action plans](https://commonshade.asia/actions/#hap)Early warnings, public cooling spaces and outreach to the people most at risk prevent illness before it reaches hospital.**Watch for:** Plans are often sized to the worst heatwave in memory. A 2026 modelling study found that even with low emissions, 6 to 11% of future heatwaves in India and Pakistan, Europe and North Africa could outlast each region’s recent record heatwave; with high emissions, close to 1 in 5 in India and Pakistan.
 
 ## Same afternoon, different work
 
@@ -161,7 +161,7 @@ UTCI | Air temperature, humidity, wind and radiation, with a model of a person |
 EHI-N* | Temperature and humidity, with work rate and sun | Research on heat stress in heavy and outdoor work in India | Not yet validated against laboratory or field measurements | India Energy and Climate Center, UC Berkeley, EHI-N*: A Modified Extended Heat Index for Laboring Populations (2026), p. 2 |
 Land surface temperature | Satellite thermal readings of surfaces | Finding hot surfaces in a city | Surface, not air; mostly daytime; can mislead about where people feel heat | Salata Institute for Climate and Sustainability, Harvard University, Critical Perspectives on Extreme Heat in India (2026), p. 21 |
 
-Warnings For a heat warning where you are, follow your national weather service. Common Shade shows official warnings it can read from the WMO register on its open data page; no warning shown is never an all-clear. [Open data](https://beattheheat.asia/sources/open-data/)
+Warnings For a heat warning where you are, follow your national weather service. Common Shade shows official warnings it can read from the WMO register on its open data page; no warning shown is never an all-clear. [Open data](https://commonshade.asia/sources/open-data/)
 
 ## Evidence and method
 
@@ -173,7 +173,7 @@ Words that are not interchangeable
 
 **Wet-bulb temperature**: The temperature air would cool to by evaporating water into it. It combines temperature and humidity, and equals air temperature when the air is saturated. This page calculates it; it leaves out sun and wind.
 
-**Wet-bulb globe temperature (WBGT)**: A workplace heat index that adds sun (radiant heat) and wind. It cannot be calculated from temperature and humidity alone, so this page does not show it. [Glossary: WBGT](https://beattheheat.asia/glossary/#wbgt).
+**Wet-bulb globe temperature (WBGT)**: A workplace heat index that adds sun (radiant heat) and wind. It cannot be calculated from temperature and humidity alone, so this page does not show it. [Glossary: WBGT](https://commonshade.asia/glossary/#wbgt).
 
 **Heat index**: An estimate of how hot it feels from temperature and humidity, used by some weather services; a different scale again.
 
@@ -253,7 +253,7 @@ Older adults (71 ± 6 years), seated rest | 34 °C | 66.5% | 28.5 °C |
 
 How the wet-bulb temperature is calculated
 
-Psychrometric (thermodynamic) wet-bulb temperature, from the equations in the ASHRAE Handbook, Fundamentals, chapter 1, the same equations PsychroLib implements: saturation vapour pressure over water from Hyland and Wexler, then the wet-bulb temperature that balances the psychrometric equation, solved to a thousandth of a degree. The code is [wetbulb-core.js](https://beattheheat.asia/wet-bulb-wall/wetbulb-core.js).
+Psychrometric (thermodynamic) wet-bulb temperature, from the equations in the ASHRAE Handbook, Fundamentals, chapter 1, the same equations PsychroLib implements: saturation vapour pressure over water from Hyland and Wexler, then the wet-bulb temperature that balances the psychrometric equation, solved to a thousandth of a degree. The code is [wetbulb-core.js](https://commonshade.asia/wet-bulb-wall/wetbulb-core.js).
 
 **Inputs:** air temperature (°C), relative humidity (%), pressure. **Pressure:** one value, the standard sea-level 1013.25 hPa, for the chart, the contours, your scenario and the cities alike, so every point is on the same chart. At Delhi’s height (about 200 m) the real surface pressure is about 2% lower, which lowers the calculated wet-bulb temperature by less than a tenth of a degree. **Range:** 10 to 50 °C and 1 to 100% on the chart; the method holds well beyond it. **Accuracy:** within 0.03 °C of an independent reference (CoolProp’s humid-air model) at 264 test points from 20 to 50 °C and 5 to 100%. Shown to one decimal place, which is more than any weather input supports.
 
@@ -277,7 +277,7 @@ City weather: source, timing and limits
 
 **When:** one request for all the cities when you open the page, kept in your browser for 15 minutes; nothing is sent when you move the controls. **Fresh** means the model time is within the last hour. If a request fails, the last good values stay with their original time and a “stale” label; a city with no values stays in the list without a marker. Nothing missing becomes a zero.
 
-**Privacy:** your browser asks Open-Meteo directly, as the city pages do; see [Privacy and terms](https://beattheheat.asia/privacy/).
+**Privacy:** your browser asks Open-Meteo directly, as the city pages do; see [Privacy and terms](https://commonshade.asia/privacy/).
 
 Limits of this page
 
@@ -289,9 +289,9 @@ Limits of this page
 
 - This page gives no survival times, risk percentages or personal predictions.
 
-- The studies behind the overlays tested healthy younger and older volunteers. People whose bodies shed heat differently, for example after a high spinal cord injury that stops sweating, were not tested, so no line here applies to them. [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/#body)
+- The studies behind the overlays tested healthy younger and older volunteers. People whose bodies shed heat differently, for example after a high spinal cord injury that stops sweating, were not tested, so no line here applies to them. [Disability and extreme heat](https://commonshade.asia/heat-and-disability/#body)
 
-Sources checked 2026-12-21 with the site’s source checker. More on heat stress measures: [Glossary: wet-bulb temperature](https://beattheheat.asia/glossary/#wetbulb) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/) · [Heat futures: 2035–2050](https://beattheheat.asia/heat-futures/).
+Sources checked 2026-12-21 with the site’s source checker. More on heat stress measures: [Glossary: wet-bulb temperature](https://commonshade.asia/glossary/#wetbulb) · [Heat Tool Finder](https://commonshade.asia/heat-tools/) · [Heat futures: 2035–2050](https://commonshade.asia/heat-futures/).
 
 ---
-Human edition: https://beattheheat.asia/wet-bulb-wall/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/wet-bulb-wall/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

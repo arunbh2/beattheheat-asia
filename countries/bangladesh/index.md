@@ -1,5 +1,5 @@
 Title: Bangladesh: heat country snapshot
-Address: https://beattheheat.asia/countries/bangladesh/
+Address: https://commonshade.asia/countries/bangladesh/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -21,7 +21,7 @@ Explainer
 
 What the current outlook says, why this guide gives no typical El Niño pattern for Bangladesh yet, what the outlook cannot tell any district, and where the Bangladesh Meteorological Department's own outlooks come in.
 
-[Open the guide](https://beattheheat.asia/el-nino/#region-bdnp)
+[Open the guide](https://commonshade.asia/el-nino/#region-bdnp)
 
 ## Heat context
 
@@ -75,7 +75,7 @@ What the current outlook says, why this guide gives no typical El Niño pattern 
 
 The layers of money we found for heat in Bangladesh, from the systems that reach people to risk shared with insurers: Budgets and reserves, Anticipatory action, Social protection. Each is shown with how it is released, how it reaches people, and what we could not find.
 
-[See Bangladesh, layer by layer](https://beattheheat.asia/paying-when-heat-strikes/#country-bangladesh)
+[See Bangladesh, layer by layer](https://commonshade.asia/paying-when-heat-strikes/#country-bangladesh)
 
 ## Cities
 
@@ -426,7 +426,7 @@ Listing does not imply partnership, endorsement or ranking.
 
 **Uncertain:** Current city spending, legal details after amendments, service reach, unit lifecycle costs and causal protection outcomes.
 
-Other snapshots: [India](https://beattheheat.asia/countries/india/) · [Indonesia](https://beattheheat.asia/countries/indonesia/) · [Nepal](https://beattheheat.asia/countries/nepal/) · [Philippines](https://beattheheat.asia/countries/philippines/) · [Sri Lanka](https://beattheheat.asia/countries/sri-lanka/) · [Thailand](https://beattheheat.asia/countries/thailand/) · [Solutions library](https://beattheheat.asia/solutions/)
+Other snapshots: [India](https://commonshade.asia/countries/india/) · [Indonesia](https://commonshade.asia/countries/indonesia/) · [Nepal](https://commonshade.asia/countries/nepal/) · [Philippines](https://commonshade.asia/countries/philippines/) · [Sri Lanka](https://commonshade.asia/countries/sri-lanka/) · [Thailand](https://commonshade.asia/countries/thailand/) · [Solutions library](https://commonshade.asia/solutions/)
 
 ## Heat resilience, stage by stage
 
@@ -440,20 +440,20 @@ Days above 35 °C a year | 17 (11.7 to 21.4) | 29.4 (14.8 to 48.9) |
 Nights above 26 °C a year | 76 (59.6 to 92) | 133.1 (99.3 to 161.7) |
 Hottest day of the year | 38.8 °C (37.6 °C to 40 °C) | 39.8 °C (38.3 °C to 41.2 °C) |
 
-Averaged by the World Bank's Climate Change Knowledge Portal over the whole country, from the CMIP6 model ensemble: the median, with the 10th to 90th percentile across models in brackets. A national picture, not the figure for any city or district. Where the national met service publishes its own projections and thresholds, those come first; these figures are context. Source: [World Bank Climate Change Knowledge Portal](https://climateknowledgeportal.worldbank.org/) (CC BY 4.0). City grid cells: [Heat futures](https://beattheheat.asia/heat-futures/). El Niño is context for months-ahead preparation, never the trigger for local action. [El Niño and heat in Asia](https://beattheheat.asia/el-nino/).
+Averaged by the World Bank's Climate Change Knowledge Portal over the whole country, from the CMIP6 model ensemble: the median, with the 10th to 90th percentile across models in brackets. A national picture, not the figure for any city or district. Where the national met service publishes its own projections and thresholds, those come first; these figures are context. Source: [World Bank Climate Change Knowledge Portal](https://climateknowledgeportal.worldbank.org/) (CC BY 4.0). City grid cells: [Heat futures](https://commonshade.asia/heat-futures/). El Niño is context for months-ahead preparation, never the trigger for local action. [El Niño and heat in Asia](https://commonshade.asia/el-nino/).
 
 ### 2. See: Where, and who, does heat reach?
 
 Afternoon heat for people in the covered cities, in the hottest month of 2025: estimated wet-bulb globe temperature (WBGT) and the Universal Thermal Climate Index (UTCI), the median and the highest afternoon hour (12:00 to 16:00).
 
-- [Chattogram](https://beattheheat.asia/cities/chattogram/), hottest month April: WBGT median 30 °C, highest 32.9 °C; UTCI median 40.4 °C, highest 46.3 °C.
-- [Dhaka](https://beattheheat.asia/cities/dhaka/), hottest month March: WBGT median 27.9 °C, highest 32 °C; UTCI median 41.9 °C, highest 48 °C.
+- [Chattogram](https://commonshade.asia/cities/chattogram/), hottest month April: WBGT median 30 °C, highest 32.9 °C; UTCI median 40.4 °C, highest 46.3 °C.
+- [Dhaka](https://commonshade.asia/cities/dhaka/), hottest month March: WBGT median 27.9 °C, highest 32 °C; UTCI median 41.9 °C, highest 48 °C.
 
 What these figures are
 
 Estimates for a place from modelled weather (ERA5 reanalysis, through Open-Meteo) at each city's centre, in full sun: not a measurement and not any person's exposure. WBGT by the Liljegren method; UTCI from its published polynomial, with radiant temperature approximated. No heat-stress category is attached, and PET is not computed. Shade, indoor air and the work being done change what a person carries. [Weather data by Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0).
 
-Background figures on people (health, informal work, electricity, older people, urban share): [Open data feeds](https://beattheheat.asia/sources/open-data/).
+Background figures on people (health, informal work, electricity, older people, urban share): [Open data feeds](https://commonshade.asia/sources/open-data/).
 
 ### 3. Protect: Who is warned, cared for and kept in income?
 
@@ -463,32 +463,32 @@ Who is warned, cared for and kept in income, as the checked sources describe it.
 
 - The Bangladesh Meteorological Department publishes heat wave warnings. Held by: Bangladesh Meteorological Department. [Bangladesh Meteorological Department, 2026](https://server6.bmd.gov.bd/p/Heat-Wave-Warning/)
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [El Niño and the season ahead](https://beattheheat.asia/el-nino/) · [Official heat warnings (open data)](https://beattheheat.asia/sources/open-data/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [El Niño and the season ahead](https://commonshade.asia/el-nino/) · [Official heat warnings (open data)](https://commonshade.asia/sources/open-data/)
 
 - **Health system preparedness** Found
 
 - National guidelines (5 May 2024) protect children and pregnant women from heat stress. Held by: Directorate General of Health Services (DGHS). [UNICEF, 2024](https://www.unicef.org/press-releases/new-guidelines-launched-protect-children-and-pregnant-women-heat-stress-bangladesh)
 - The Health National Adaptation Plan 2026 includes heat, with a costing and financing strategies. Held by: Government of Bangladesh (health ministry, with IEDCR). [Government of Bangladesh (IEDCR), 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-iedcr/2026/2/9ef9325c-4d07-45ce-9159-94a51b2fce43.pdf) · [Government of Bangladesh (IEDCR), 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-iedcr/2026/2/9ef9325c-4d07-45ce-9159-94a51b2fce43.pdf)
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection; Regulatory or institutional. Go further: [Heat, health and equity](https://beattheheat.asia/heat-health-and-equity/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection; Regulatory or institutional. Go further: [Heat, health and equity](https://commonshade.asia/heat-health-and-equity/)
 
 - **Cooling centres and spaces** Found
 
 - In Dhaka, the city's heat work includes cooling zones and 100 water booths. Held by: Dhaka North City Corporation. [Eco-Business (from Thomson Reuters Foundation), 2023](https://www.eco-business.com/ms/news/can-new-bangladesh-chief-heat-officer-bring-relief-to-dhaka/)
 - When the Red Crescent's heatwave early action protocol was activated (21 April 2024), it set up cooling stations in three locations in Dhaka. Held by: Bangladesh Red Crescent Society. [Anticipation Hub, 2024](https://anticipation-hub.org/news/the-bangladesh-red-crescent-society-activates-its-early-action-protocol-for-heatwaves-in-dhaka)
 
-Intervention type, as SEforALL's guide groups them: Public infrastructure; Public good or social protection. Go further: [Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)
+Intervention type, as SEforALL's guide groups them: Public infrastructure; Public good or social protection. Go further: [Community cooling spaces](https://commonshade.asia/community-cooling-spaces/)
 
 - **Cash and social protection in heat** Found
 
 - The Red Crescent's heatwave early action protocol, activated on 21 April 2024, included multipurpose cash grants. Held by: Bangladesh Red Crescent Society. [Anticipation Hub, 2024](https://anticipation-hub.org/news/the-bangladesh-red-crescent-society-activates-its-early-action-protocol-for-heatwaves-in-dhaka)
 - The 2024 nationwide heatwave early actions reached 4,000 households with BDT 5000 each, as the operations update reports. Held by: Bangladesh Red Crescent Society. [Bangladesh Red Crescent Society, 2024](https://bdrcs.org/wp-content/uploads/2024/04/Heatwave-Early-Actions-2024-_27.4.24-_Operation-Update-01.pdf)
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Who could help a household through a hot season](https://beattheheat.asia/social-protection/) · [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Who could help a household through a hot season](https://commonshade.asia/social-protection/) · [Rest without losing income](https://commonshade.asia/rest-without-losing-income/)
 
 - **Heat insurance and risk finance** Not found in the sources read
 
-Intervention type, as SEforALL's guide groups them: Commercial, revenue-generating or cost-saving; Public good or social protection. Go further: [Heat insurance](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
+Intervention type, as SEforALL's guide groups them: Commercial, revenue-generating or cost-saving; Public good or social protection. Go further: [Heat insurance](https://commonshade.asia/paying-when-heat-strikes/insurance/)
 
 ### 4. Act and fund: Which levers exist, who holds them, and how does money reach them?
 
@@ -496,51 +496,51 @@ The levers a national plan can pull, who holds each one, and how money reaches t
 
 - **National heat plan or guideline** Not found in the sources read
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Plan a response](https://beattheheat.asia/plan/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Plan a response](https://commonshade.asia/plan/)
 
 - **City and district heat action plans** Found
 
 - Dhaka North appointed a Chief Heat Officer on 3 May 2023. Held by: Dhaka North City Corporation. [Arsht-Rock, 2023](https://onebillionresilient.org/2023/05/03/bushra-afreen-dhaka-chief-heat-officer/)
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public good or social protection. Go further: [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) · [Plan a response](https://beattheheat.asia/plan/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public good or social protection. Go further: [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/) · [Plan a response](https://commonshade.asia/plan/)
 
 - **Workplace heat rules** Found
 
 - The Bangladesh Labour Act, 2006 has a section on ventilation and temperature at work. It sets no numeric heat limit in the terms checked. Held by: Government of Bangladesh (labour law). [Government of Bangladesh (MCCI copy), 2006](https://mccibd.org/wp-content/uploads/2021/09/Bangladesh-Labour-Act-2006_English-Upto-2018.pdf)
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/)
 
 - **National cooling plan** Found
 
 - The Bangladesh National Cooling Plan (2021) aims at sustainable cooling and thermal comfort for all, and includes passive cooling interventions for buildings. Held by: Department of Environment (Ozone Cell). [Department of Environment (Ozone Cell), Government of Bangladesh, 2021](https://ozonecellbd.org/uploads/publications/b1232-national-cooling-plan_final.pdf)
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [The cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
 - **Appliance efficiency standards** Not found in the sources read
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Commercial, revenue-generating or cost-saving. Go further: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Commercial, revenue-generating or cost-saving. Go further: [The cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
 - **Building codes** Found
 
 - The national building code (2020) has a chapter on energy efficiency and sustainability; naturally ventilated buildings provide for half their window area to be openable. Held by: Government of Bangladesh (national building code). [Government of Bangladesh (copy published by RMG Sustainability Council), 2020](https://rmgcode.com/files/safety/bnbc2020/part-3-chapter-4.pdf)
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Solutions library](https://beattheheat.asia/solutions/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Solutions library](https://commonshade.asia/solutions/)
 
 - **Cool-surface, shade and greening standards** Found
 
 - In Dhaka, the city's heat work includes plans to plant trees and create parks, and a tax incentive for rooftop gardens. Held by: Dhaka North City Corporation. [Eco-Business (from Thomson Reuters Foundation), 2023](https://www.eco-business.com/ms/news/can-new-bangladesh-chief-heat-officer-bring-relief-to-dhaka/)
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public infrastructure. Go further: [Solutions library](https://beattheheat.asia/solutions/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public infrastructure. Go further: [Solutions library](https://commonshade.asia/solutions/)
 
 - **Heat in public budgets and disaster funds** Found
 
 - The climate budget report for 2025-26 names extreme heat and cold-related diseases. Held by: Finance Division, Ministry of Finance. [Finance Division, Ministry of Finance, Bangladesh, 2025](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf)
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Public finance and heat](https://beattheheat.asia/fund/public-finance/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Public finance and heat](https://commonshade.asia/fund/public-finance/)
 
 - **Research funding on heat** Not found in the sources read
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Heat Opportunities](https://beattheheat.asia/opportunities/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Heat Opportunities](https://commonshade.asia/opportunities/)
 
 #### How money reaches a heat action here
 
@@ -576,84 +576,84 @@ A plan moves at the speed of the handoffs between these holders. An empty role m
 - **Government of Bangladesh (labour law)**: Workplace heat rules
 - **Government of Bangladesh (national building code)**: Building codes
 
-How public money can reach a heat action in Bangladesh: [3 checked lines](https://beattheheat.asia/plan/national/?country=bangladesh#nhs-money-h) · [Print two pages](https://beattheheat.asia/print/heat-money-bangladesh/)
+How public money can reach a heat action in Bangladesh: [3 checked lines](https://commonshade.asia/plan/national/?country=bangladesh#nhs-money-h) · [Print two pages](https://commonshade.asia/print/heat-money-bangladesh/)
 
 ### 5. Learn: What is expected to change, and what was found?
 
 What each lever is expected to change comes from its own source; an evaluation, where one is found, is not proof of cause.
 
 - What is moving here: [the records Signals follows for Bangladesh](#sg-ctx-h).
-- An open question: Where a national heat plan names who holds each lever, do warnings turn into action faster than where holders are not named? [On the learning agenda](https://beattheheat.asia/evidence-map/#q-national-handoffs).
+- An open question: Where a national heat plan names who holds each lever, do warnings turn into action faster than where holders are not named? [On the learning agenda](https://commonshade.asia/evidence-map/#q-national-handoffs).
 
 **What was read** (2026-12-09): Sources Common Shade had already checked that name Bangladesh (health, labour, anticipatory action, city records and public finance), the Bangladesh Meteorological Department's heat wave warnings page, the National Cooling Plan and the national building code's energy chapter. Not a full review of laws, rules or budgets.
 
-[Turn this into budget lines: the national workbook](https://beattheheat.asia/plan/national/?country=bangladesh) [Print two pages for Bangladesh](https://beattheheat.asia/print/stage-by-stage-bangladesh/)
+[Turn this into budget lines: the national workbook](https://commonshade.asia/plan/national/?country=bangladesh) [Print two pages for Bangladesh](https://commonshade.asia/print/stage-by-stage-bangladesh/)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
 Records by part of the economy: Work and earnings (3), Household budgets (1), Food, farming and livestock (1), Firms and value chains (3), Public budgets (2)
 
-- [In a qualitative study at two garment factories in Dhaka in 2022, workers and health professionals attributed headaches, dizziness, fatigue and nausea to heat, and quota pressures restricted workers' use of drinking water.](https://beattheheat.asia/heat-economy/where-costs-land/#f-dhaka-quota-water)
-- [Narayanganj's 2025 heat action plan gives each short-term action a tentative cost in taka and names potential funding sources, often development partners and NGOs.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bd-narayanganj)
-- [Bangladesh's Health National Adaptation Plan 2026 estimates about US$1.4 billion is needed over five years, and plans to draw on public budgets through a climate fiscal framework and on international climate funds such as the Adaptation Fund and the GCF.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bd-health-adaptation)
-- [In a study of garment workers in Bangladesh, more than three-quarters of the respondents (78%) became sick because of increased heat while working, and none of these factories offered any risk allowance for sickness due to increased heat.](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-bd-rmg-no-allowance)
-- [In the same study, a male garment worker said: "But if we take leave they cut down our salary."](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-bd-rmg-leave-pay)
-- [More than half (about 59%) of the garment workers surveyed said there was no extra fan/ air conditioning facility in their workplaces to address the increased heat.](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-bd-rmg-no-fans)
-- [In Bangladesh, Better Work advisers reported workers turning off production floor lights to reduce the heat, creating a low-light problem.](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-bd-lights-off)
-- [In an IFC case study at an apparel factory in Bangladesh, an uninsulated exhaust-gas boiler and pipes producing steam for the pressing section had surface temperatures above 100 °C; after insulation, the factory reported lower heat loss and energy use and improved indoor air temperature.](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-bd-boiler-insulation)
-- [Young adults in Bangladesh described high summer temperatures and humidity in conjunction with electricity interruptions, especially in the absence of fans or other cooling methods during outages. Financial insecurity, excessive heat and humidity, electricity interruptions and crowded living were identified as important barriers to restful sleep.](https://beattheheat.asia/heat-economy/where-costs-land/#f-b-bd-outages-sleep)
-- [In northeast Bangladesh, postharvest fish losses incurred about 10% and 12% at the farmer and trader levels, with causes including high temperatures and a lack of storage facilities, alongside handling and market problems.](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-bd-fish-losses)
+- [In a qualitative study at two garment factories in Dhaka in 2022, workers and health professionals attributed headaches, dizziness, fatigue and nausea to heat, and quota pressures restricted workers' use of drinking water.](https://commonshade.asia/heat-economy/where-costs-land/#f-dhaka-quota-water)
+- [Narayanganj's 2025 heat action plan gives each short-term action a tentative cost in taka and names potential funding sources, often development partners and NGOs.](https://commonshade.asia/heat-economy/where-costs-land/#f-bd-narayanganj)
+- [Bangladesh's Health National Adaptation Plan 2026 estimates about US$1.4 billion is needed over five years, and plans to draw on public budgets through a climate fiscal framework and on international climate funds such as the Adaptation Fund and the GCF.](https://commonshade.asia/heat-economy/where-costs-land/#f-bd-health-adaptation)
+- [In a study of garment workers in Bangladesh, more than three-quarters of the respondents (78%) became sick because of increased heat while working, and none of these factories offered any risk allowance for sickness due to increased heat.](https://commonshade.asia/heat-economy/where-costs-land/#f-a-bd-rmg-no-allowance)
+- [In the same study, a male garment worker said: "But if we take leave they cut down our salary."](https://commonshade.asia/heat-economy/where-costs-land/#f-a-bd-rmg-leave-pay)
+- [More than half (about 59%) of the garment workers surveyed said there was no extra fan/ air conditioning facility in their workplaces to address the increased heat.](https://commonshade.asia/heat-economy/where-costs-land/#f-a-bd-rmg-no-fans)
+- [In Bangladesh, Better Work advisers reported workers turning off production floor lights to reduce the heat, creating a low-light problem.](https://commonshade.asia/heat-economy/where-costs-land/#f-a-bd-lights-off)
+- [In an IFC case study at an apparel factory in Bangladesh, an uninsulated exhaust-gas boiler and pipes producing steam for the pressing section had surface temperatures above 100 °C; after insulation, the factory reported lower heat loss and energy use and improved indoor air temperature.](https://commonshade.asia/heat-economy/where-costs-land/#f-a-bd-boiler-insulation)
+- [Young adults in Bangladesh described high summer temperatures and humidity in conjunction with electricity interruptions, especially in the absence of fans or other cooling methods during outages. Financial insecurity, excessive heat and humidity, electricity interruptions and crowded living were identified as important barriers to restful sleep.](https://commonshade.asia/heat-economy/where-costs-land/#f-b-bd-outages-sleep)
+- [In northeast Bangladesh, postharvest fish losses incurred about 10% and 12% at the farmer and trader levels, with causes including high temperatures and a lack of storage facilities, alongside handling and market problems.](https://commonshade.asia/heat-economy/where-costs-land/#f-c-bd-fish-losses)
 
-Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://commonshade.asia/heat-economy/work-it-through/)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
 6 businesses work in Bangladesh
 
-- [Marcel - air coolers and air conditioning](https://beattheheat.asia/heat-economy/businesses/marcel-bd/) Established company
-- [Minister Hi-Tech Park - fans and air conditioning](https://beattheheat.asia/heat-economy/businesses/minister-bd/) Established company
-- [Promethean Power Systems](https://beattheheat.asia/heat-economy/businesses/promethean/) Small or medium business
-- [Transcom Digital - air conditioners](https://beattheheat.asia/heat-economy/businesses/transcom-digital/) Established company
-- [Vision Electronics (RFL) - cooling appliances](https://beattheheat.asia/heat-economy/businesses/vision-rfl/) Established company
-- [Walton - Bangladesh air conditioning](https://beattheheat.asia/heat-economy/businesses/walton/) Established company
+- [Marcel - air coolers and air conditioning](https://commonshade.asia/heat-economy/businesses/marcel-bd/) Established company
+- [Minister Hi-Tech Park - fans and air conditioning](https://commonshade.asia/heat-economy/businesses/minister-bd/) Established company
+- [Promethean Power Systems](https://commonshade.asia/heat-economy/businesses/promethean/) Small or medium business
+- [Transcom Digital - air conditioners](https://commonshade.asia/heat-economy/businesses/transcom-digital/) Established company
+- [Vision Electronics (RFL) - cooling appliances](https://commonshade.asia/heat-economy/businesses/vision-rfl/) Established company
+- [Walton - Bangladesh air conditioning](https://commonshade.asia/heat-economy/businesses/walton/) Established company
 
-Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=bd) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://commonshade.asia/heat-economy/businesses/?country=bd) · [What the market has not built yet](https://commonshade.asia/heat-economy/businesses/#not-built)
 
 ## Read on the newest pages
 
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 8 of the 14 newest pages name Bangladesh.
 
-- [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- [The cooling trap](https://commonshade.asia/understand/cooling-trap/)
 - In a survey of 435 households in Bangladesh, IEEFA found fewer than 2% using efficient brushless (BLDC) fans; an efficient fan cost BDT 5,000 to 6,300 against about BDT 2,000 for an ordinary one, and the report suggests the energy authority finalise standards and labels for fans. Its savings figures are estimates. Source: [Institute for Energy Economics and Financial Analysis (IEEFA), 2026](https://ieefa.org/sites/default/files/2026-11/Household%20space%20cooling%20energy%20demand%20in%20Bangladesh.pdf)
 
-- [From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
+- [From seed to plate](https://commonshade.asia/understand/food-and-agriculture/)
 - Poultry, Roof coatings: An experiment in Bangladesh found that coating the corrugated-iron roof sheets of poultry sheds with red rust-proofing significantly reduced heat accumulation, and proposes the paint as a mitigation measure for poultry farms; it measured the sheets' surface temperatures, not the birds or the air inside a working shed. Source: [Journal of Development and Social Engineering, via Crossref, 2023](https://api.crossref.org/works/10.3126/jdse.v9i01.70609)
 - Aquaculture, Warm water, low oxygen: Advisories for fish farmers in Bangladesh include using aerators and adding groundwater to balance pH, dissolved oxygen and water temperature, a study of climate forecasts finds. Source: [Frontiers in Climate, 2024](https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1440671/full)
 
-On the page: [1 more line](https://beattheheat.asia/understand/food-and-agriculture/)
+On the page: [1 more line](https://commonshade.asia/understand/food-and-agriculture/)
 
-- [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
+- [Corporate ESG and supply chains](https://commonshade.asia/understand/corporate-esg/)
 - The International Accord, a health and safety agreement between garment brands and trade unions, ran a pilot assessing heat stress risks at garment factories in Bangladesh and Pakistan. Source: [International Accord for Health and Safety in the Textile and Garment Industry, 2026](https://internationalaccord.org/accord-pilot-heat-stress-risks-garment-factories-bangladesh-pakistan/)
 
-- [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+- [Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/)
 - Bangladesh's Labour Act, 2006 also has a section on ventilation and temperature. Source: [Government of Bangladesh (MCCI copy), 2006](https://mccibd.org/wp-content/uploads/2021/09/Bangladesh-Labour-Act-2006_English-Upto-2018.pdf)
 
-- [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
+- [Public finance and procurement](https://commonshade.asia/fund/public-finance/)
 - Bangladesh, Climate budget report, Finance Division, 2025-26: Of the money allocated to the ministries and divisions it counts as climate-relevant, BDT 41,208.97 crore is designated specifically for climate-related initiatives. Heat appears among the health impacts the report describes, not as a budget line. Source: [Finance Division, Ministry of Finance, Bangladesh, 2025](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf)
 - Transparency International Bangladesh's 2025 study of climate finance found that 21 of 51 internationally funded projects it examined were extended, with their average duration rising from 1,958 to 2,978 days. Source: [Transparency International Bangladesh (TIB), 2025](https://www.ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf)
 
-On the page: [1 more line](https://beattheheat.asia/fund/public-finance/)
+On the page: [1 more line](https://commonshade.asia/fund/public-finance/)
 
-- [Private capital and markets](https://beattheheat.asia/fund/private-capital/)
+- [Private capital and markets](https://commonshade.asia/fund/private-capital/)
 - Cornell's Global Labor Institute found heat stress associated with an average 4.1% loss in working-time productivity in the Bangladeshi garment factories it studied, and estimated USD 239 million in capital expenditure to remediate high heat stress across the export industry, with an average payback of 4.4 years in its worst-case scenario. Source: [Cornell Global Labor Institute (GLI) & Schroders, 2026](https://www.ilr.cornell.edu/sites/default/files-d8/2026-09/gli-six-seasons-four-summers-executive-summary-sep-2026.pdf)
 
-- [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
+- [A Livable Future, read for action](https://commonshade.asia/a-livable-future/)
 - Bangladesh's producers sold some 550,000 air conditioners in 2025, three times the figure of five years earlier. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
 - Public employment and public works, such as Nepal's National Employment Promotion Program and the rural employment guarantees in India and Bangladesh: during heat alerts, working hours could move away from the hottest part of the day, with shade, water and rest at worksites. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
 
-On the page: [3 more lines](https://beattheheat.asia/a-livable-future/)
+On the page: [3 more lines](https://commonshade.asia/a-livable-future/)
 
-- [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
+- [Rising heat across Asia and the Pacific, read for action](https://commonshade.asia/rising-heat-rising-risk/)
 - Counting disasters in 2024 from the EM-DAT database, the event that affected the most people in the region was the April-May heatwave in Bangladesh, with around 33 million people affected and many schools closed; heatwaves in India and Pakistan followed among the deadliest events, with around 700 and roughly 550 deaths. Source: [United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download)
 
 ## Company giving rules in Bangladesh
@@ -667,7 +667,7 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** Bangladesh's CSR rule is written for banks and financial institutions. For other companies, the rules read here ask for reporting rather than spending.
 
-[Prepare a CSR proposal for heat in Bangladesh](https://beattheheat.asia/understand/csr/?c=bd#prepare) · [Read Bangladesh's rules](https://beattheheat.asia/understand/csr/#c-bd) (3 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Bangladesh](https://commonshade.asia/understand/csr/?c=bd#prepare) · [Read Bangladesh's rules](https://commonshade.asia/understand/csr/#c-bd) (3 more lines on the page). Not legal, tax or financial advice.
 
 **Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
 
@@ -680,20 +680,20 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 - Urban population: 33.2% (2025) World Bank
 - Informal employment as a share of all employment: 84%; women 96%, men 78.1% (2024) ILOSTAT
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/)
 
-**Who is already working here.** Organisations whose listed heat work is in Bangladesh, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=BD)
+**Who is already working here.** Organisations whose listed heat work is in Bangladesh, by the part each plays. [The heat network](https://commonshade.asia/heat-network/?country=BD)
 
 ## What is moving here
 
 Developments in Bangladesh tracked on Signals, newest first, with the furthest step each has evidence for.
 
-- [Dhaka South starts work on a heat action plan](https://beattheheat.asia/signals/#sig-dhaka-south-heat-plan-2026) Announced, reported · latest development 2 December 2026
-- [Garment workers in Bangladesh describe heat at work, on the way and at home](https://beattheheat.asia/signals/#sig-eti-bangladesh-garment-heat-2026) Finding · latest development 2 December 2026
-- [The International Accord pilots heat stress assessments at garment factories](https://beattheheat.asia/signals/#sig-accord-heat-stress-pilot-2026) Delivered, original checked · latest development 18 November 2026
-- [Bangladesh adopts its Health National Adaptation Plan](https://beattheheat.asia/signals/#sig-bangladesh-hnap-2026) Adopted, original checked · latest development 31 March 2026
+- [Dhaka South starts work on a heat action plan](https://commonshade.asia/signals/#sig-dhaka-south-heat-plan-2026) Announced, reported · latest development 2 December 2026
+- [Garment workers in Bangladesh describe heat at work, on the way and at home](https://commonshade.asia/signals/#sig-eti-bangladesh-garment-heat-2026) Finding · latest development 2 December 2026
+- [The International Accord pilots heat stress assessments at garment factories](https://commonshade.asia/signals/#sig-accord-heat-stress-pilot-2026) Delivered, original checked · latest development 18 November 2026
+- [Bangladesh adopts its Health National Adaptation Plan](https://commonshade.asia/signals/#sig-bangladesh-hnap-2026) Adopted, original checked · latest development 31 March 2026
 
-[All 8 for Bangladesh on Signals](https://beattheheat.asia/signals/?place=bangladesh) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 8 for Bangladesh on Signals](https://commonshade.asia/signals/?place=bangladesh) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## What the evidence connects
 
@@ -701,15 +701,15 @@ Developments in Bangladesh tracked on Signals, newest first, with the furthest s
 
 **What it does not show.** A record of one activation of a pre-established protocol. It does not establish what was delivered, that people received it, any protective action taken, a measured outcome, the original financing institution, or that the Society runs a standing heat forecasting or warning service.
 
-21 April 2024 (the trigger date in the activation notice). Source: [Bangladesh: Heatwave Early Action Protocol activation (EAP2023BD05, MDRBD032), 21 April 2024](https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa), IFRC and Bangladesh Red Crescent Society, 2024; activation notice: header table (EAP №, Operation №, Trigger date) and the activation overview. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-b02/).
+21 April 2024 (the trigger date in the activation notice). Source: [Bangladesh: Heatwave Early Action Protocol activation (EAP2023BD05, MDRBD032), 21 April 2024](https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa), IFRC and Bangladesh Red Crescent Society, 2024; activation notice: header table (EAP №, Operation №, Trigger date) and the activation overview. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/ev4a-b02/).
 
-After a warning, who does what, and by when? [Follow a warning from alert to action](https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when)
+After a warning, who does what, and by when? [Follow a warning from alert to action](https://commonshade.asia/plan/investment/warnings/#who-does-what-by-when)
 
 ## Where to go next
 
-- Can people act on a heat warning?[Follow a warning through to action](https://beattheheat.asia/plan/investment/warnings/)
+- Can people act on a heat warning?[Follow a warning through to action](https://commonshade.asia/plan/investment/warnings/)
 
 A trigger, an activation, the people reached, what they did and any losses avoided are different records; one does not show the next. Counts of households and of persons are kept apart.
 
 ---
-Human edition: https://beattheheat.asia/countries/bangladesh/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/countries/bangladesh/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

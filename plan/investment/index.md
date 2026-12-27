@@ -1,5 +1,5 @@
 Title: Assess a heat investment
-Address: https://beattheheat.asia/plan/investment/
+Address: https://commonshade.asia/plan/investment/
 Updated: 2026-12-20
 Licence: CC BY 4.0
 
@@ -62,26 +62,26 @@ We do not know
 
 Each task stands on its own. Doing them in order lets each one use what the one before found.
 
-- [Check who can use it](https://beattheheat.asia/plan/investment/gender/): Who would struggle to use this investment? You get: Design changes to consider, each with who it affects, its evidence and who decides.
-- [Open a sector workbook](https://beattheheat.asia/plan/investment/sectors/): What needs to keep working in my sector? You get: A climate, sector and gender assessment for one service or livelihood.
-- [Compare options](https://beattheheat.asia/plan/investment/compare/): Which option holds up when priorities change? You get: A comparison across eleven criteria, with conditions checked first and the tests that could change the order.
-- [Review the warning chain](https://beattheheat.asia/plan/investment/warnings/): Can people act on a warning? You get: The earliest open step from warning to protection, with roles, fallbacks and a draft action protocol.
-- [Choose what to measure](https://beattheheat.asia/plan/investment/indicators/): How will we know whether it helped? You get: A small measurement plan with a baseline, owner, review date and what would change the design.
-- [Review the investment note](https://beattheheat.asia/plan/investment/note/): What is decided, what is open, and what evidence comes next? You get: a draft for local review, printable and downloadable, built only from what you entered.
+- [Check who can use it](https://commonshade.asia/plan/investment/gender/): Who would struggle to use this investment? You get: Design changes to consider, each with who it affects, its evidence and who decides.
+- [Open a sector workbook](https://commonshade.asia/plan/investment/sectors/): What needs to keep working in my sector? You get: A climate, sector and gender assessment for one service or livelihood.
+- [Compare options](https://commonshade.asia/plan/investment/compare/): Which option holds up when priorities change? You get: A comparison across eleven criteria, with conditions checked first and the tests that could change the order.
+- [Review the warning chain](https://commonshade.asia/plan/investment/warnings/): Can people act on a warning? You get: The earliest open step from warning to protection, with roles, fallbacks and a draft action protocol.
+- [Choose what to measure](https://commonshade.asia/plan/investment/indicators/): How will we know whether it helped? You get: A small measurement plan with a baseline, owner, review date and what would change the design.
+- [Review the investment note](https://commonshade.asia/plan/investment/note/): What is decided, what is open, and what evidence comes next? You get: a draft for local review, printable and downloadable, built only from what you entered.
 
 ## What this is, and is not
 
 A structured aid for a team preparing or reviewing a heat investment. No worked examples, no thresholds, no scores for people or groups, no ranking of solutions, no benefit-cost claim, no bankability rating. A filled worksheet is not a validated one.
 
-[How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
+[How this assessment works](https://commonshade.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
 
 **What to check here** Prepare a field visit before money is committed: three answers, a first check, a printable sheet and a record of what changed.
 
-[What to check on the ground](https://beattheheat.asia/plan/field-check/)
+[What to check on the ground](https://commonshade.asia/plan/field-check/)
 
 Heat Taxonomy
 
-[Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/): Write one evidence question for this investment: population, setting, measure and outcome, with the evidence it needs and the next measurement.
+[Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/): Write one evidence question for this investment: population, setting, measure and outcome, with the evidence it needs and the next measurement.
 
 ---
-Human edition: https://beattheheat.asia/plan/investment/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/plan/investment/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

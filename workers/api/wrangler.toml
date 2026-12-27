@@ -12,5 +12,5 @@ enabled = false
 # api.commonshade.asia is attached by a maintainer in Cloudflare (this Worker > Settings > Domains & Routes > Add > Custom Domain),
 # not here: a routes line would need a token that can also change the domain's own settings. Deploying leaves it in place.
 
-# After the site has moved and beattheheat.asia is on Cloudflare, add this so /saved-work/ keeps answering there (see docs/site-origin.md):
-# { pattern = "beattheheat.asia/saved-work*", zone_name = "beattheheat.asia" }
+# After the site has moved and commonshade.asia is on Cloudflare, add this so /saved-work/ keeps answering there (see docs/site-origin.md):
+# { pattern = "commonshade.asia/saved-work*", zone_name = "commonshade.asia" }

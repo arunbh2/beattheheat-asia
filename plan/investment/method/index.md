@@ -1,5 +1,5 @@
 Title: How the assessment works
-Address: https://beattheheat.asia/plan/investment/method/
+Address: https://commonshade.asia/plan/investment/method/
 Updated: 2026-12-14
 Licence: CC BY 4.0
 
@@ -131,11 +131,11 @@ The documented share is withheld, with every reason, when an amount is missing o
 
 ## Privacy
 
-Answers stay in this browser (the key cs-heat-assessment-v1), and only when the visitor chooses to save. Nothing is sent, synced or counted. No answer, text or place a visitor enters is written into a web address. A file downloaded is the visitor's own. See [Privacy](https://beattheheat.asia/privacy/).
+Answers stay in this browser (the key cs-heat-assessment-v1), and only when the visitor chooses to save. Nothing is sent, synced or counted. No answer, text or place a visitor enters is written into a web address. A file downloaded is the visitor's own. See [Privacy](https://commonshade.asia/privacy/).
 
 ## Testing with practitioners
 
 Usability testing with practitioners is planned and pending: no participant has yet taken part, and no field validation has been done.
 
 ---
-Human edition: https://beattheheat.asia/plan/investment/method/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/plan/investment/method/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

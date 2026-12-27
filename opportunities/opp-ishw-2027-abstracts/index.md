@@ -1,11 +1,11 @@
 Title: ISHW 2027: International Symposium on Heat Waves, call for abstracts (Istanbul Technical University)
-Address: https://beattheheat.asia/opportunities/opp-ishw-2027-abstracts/
+Address: https://commonshade.asia/opportunities/opp-ishw-2027-abstracts/
 Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Partnership or support call at Istanbul Technical University. Hybrid: in person at Istanbul Technical University, and online.. Deadline: 15 January 2027 (cut-off time not published). Heat waves are the subject of the symposium.
 
-[Heat Opportunities](https://beattheheat.asia/opportunities/) · Unpaid contributions
+[Heat Opportunities](https://commonshade.asia/opportunities/) · Unpaid contributions
 
 # ISHW 2027: International Symposium on Heat Waves, call for abstracts
 
@@ -40,9 +40,9 @@ Unpaid contributions Open Verified Verified open
 [Contribute through the official form](https://heatwave.itu.edu.tr/openconf/author/submit.php)
 
 [View official listing](https://heatwave.itu.edu.tr/)
-[Add to funding review](https://beattheheat.asia/plan/#review-funding?ids=opp-ishw-2027-abstracts)
+[Add to funding review](https://commonshade.asia/plan/#review-funding?ids=opp-ishw-2027-abstracts)
 
-[Share on WhatsApp](https://wa.me/?text=ISHW%202027%3A%20International%20Symposium%20on%20Heat%20Waves%2C%20call%20for%20abstracts%2C%20Istanbul%20Technical%20University%0ALocation%3A%20Hybrid%3A%20in%20person%20at%20Istanbul%20Technical%20University%2C%20and%20online.%0ADeadline%3A%2015%20January%202027%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-ishw-2027-abstracts%2F)
+[Share on WhatsApp](https://wa.me/?text=ISHW%202027%3A%20International%20Symposium%20on%20Heat%20Waves%2C%20call%20for%20abstracts%2C%20Istanbul%20Technical%20University%0ALocation%3A%20Hybrid%3A%20in%20person%20at%20Istanbul%20Technical%20University%2C%20and%20online.%0ADeadline%3A%2015%20January%202027%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fopp-ishw-2027-abstracts%2F)
 
 Adds this listing to the funding questions in your plan, as something to review. It does not apply, contact the provider or claim any money. Nothing changes until you confirm on the plan page. Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
@@ -52,7 +52,7 @@ What kind of organisation would lead?
 
 Choose an answer above to see what the published terms say about it.
 
-[All listings for organisations](https://beattheheat.asia/opportunities/?view=funding) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/)
+[All listings for organisations](https://commonshade.asia/opportunities/?view=funding) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://commonshade.asia/corrections/)
 
 ---
-Human edition: https://beattheheat.asia/opportunities/opp-ishw-2027-abstracts/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/opportunities/opp-ishw-2027-abstracts/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

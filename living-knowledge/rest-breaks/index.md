@@ -1,11 +1,11 @@
 Title: Regular breaks during work: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/rest-breaks/
+Address: https://commonshade.asia/living-knowledge/rest-breaks/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Taking regular breaks was the adaptive behaviour construction workers in Bangladesh were most likely to have increased. A pilot study of informal workers in Dhaka calls for rest breaks and hydration access.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Regular breaks during work
 
@@ -25,7 +25,7 @@ Construction workers were far more likely than welders to report increasing regu
 
 **Heat type**: Humid heat
 
-**Family**: [Rest during work](https://beattheheat.asia/living-knowledge/family/rest-breaks/)
+**Family**: [Rest during work](https://commonshade.asia/living-knowledge/family/rest-breaks/)
 
 **Knowledge category**: Local adaptation. Reported adaptive behaviour among workers.
 
@@ -77,7 +77,7 @@ Where: Introduction. Source: [Scientific Reports: Occupational heat risk percept
 
 From claim: Construction workers in Bangladesh were more likely to report increasing regular breaks (OR 9.49).
 
-- Informal and outdoor workers The source shows limits for this group [Condition: time and a place to rest at work](https://beattheheat.asia/living-knowledge/conditions/#rest)Welding work tied to fixed stations, equipment and safety gear leaves fewer chances to rest than building-site work, as the authors describe.
+- Informal and outdoor workers The source shows limits for this group [Condition: time and a place to rest at work](https://commonshade.asia/living-knowledge/conditions/#rest)Welding work tied to fixed stations, equipment and safety gear leaves fewer chances to rest than building-site work, as the authors describe.
 
 From claim: The authors describe welding tasks as often tied to fixed locations, equipment and safety requirements that may limit movement and adaptive options.
 
@@ -103,29 +103,29 @@ Each line comes from one of this record's checked claims. A group not listed her
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Back changed hours with rules that protect earnings and paid rest.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Back changed hours with rules that protect earnings and paid rest.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Shift public works hours on heat alerts, as some villages already do; keep transport running early and late.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Shift public works hours on heat alerts, as some villages already do; keep transport running early and late.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Plan sites with shaded rest areas.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Plan sites with shaded rest areas.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Change hours only with pay protected; give paid breaks, shade and water; let workers report heat safely.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Change hours only with pay protected; give paid breaks, shade and water; let workers report heat safely.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Use alerts to reach outdoor workers.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Use alerts to reach outdoor workers.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Move outdoor activities out of the hottest hours.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Move outdoor activities out of the hottest hours.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Contrast [Water parades and work-rest cycles in Singapore's military training](https://beattheheat.asia/living-knowledge/sg-work-rest-cycles/)
+- Contrast [Water parades and work-rest cycles in Singapore's military training](https://commonshade.asia/living-knowledge/sg-work-rest-cycles/)
 **What matches:** Both concern regular rest during hard physical work in humid heat.
 
 **What differs:** Singapore's military sets rest by rule and enforces drinking; in the earlier record, Bangladeshi construction workers reported taking more breaks themselves, with pay during breaks not reported. The Singapore source is a history of policy with reported falls in heat injury; the Bangladesh source is a survey of workers.
@@ -140,7 +140,7 @@ Common Shade's comparison of the two records' own fields and sources.
 
 ## Related on Common Shade
 
-- [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+- [Rest without losing income](https://commonshade.asia/rest-without-losing-income/)
 
 ## Sources
 
@@ -155,18 +155,18 @@ Cross-sectional pilot study with structured interviews. Dhaka, Bangladesh. 416 i
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- What applies to a workplace in heat?[Read the workplace heat law guide](https://beattheheat.asia/act/workplace-heat-law/)
-- What else is documented for heat in Bangladesh?[Read the Bangladesh heat snapshot](https://beattheheat.asia/countries/bangladesh/)
+- What applies to a workplace in heat?[Read the workplace heat law guide](https://commonshade.asia/act/workplace-heat-law/)
+- What else is documented for heat in Bangladesh?[Read the Bangladesh heat snapshot](https://commonshade.asia/countries/bangladesh/)
 
-Terms used for this record in the Heat Taxonomy: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/rest-breaks/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/rest-breaks/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

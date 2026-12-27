@@ -1,11 +1,11 @@
 Title: Seasonal food and drink: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/family/seasonal-food/
+Address: https://commonshade.asia/living-knowledge/family/seasonal-food/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Hot-season diets with their cultural explanations. Fluids help hydration; claims that foods cool the body are documented as beliefs unless measured.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/) · Family
+[Living Knowledge](https://commonshade.asia/living-knowledge/) · Family
 
 # Seasonal food and drink
 
@@ -15,7 +15,7 @@ One idea, many placesA family groups local versions of one idea so places can le
 
 ## Compared across places
 
-- Analogue [Lemonade and lassi in a Karachi squatter settlement](https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/) and [Homemade drinks named in state heat advice: lassi, torani, lemon water and buttermilk](https://beattheheat.asia/living-knowledge/plan-homemade-drinks/)**What matches:** Both name lassi and lemon drinks for hot weather.
+- Analogue [Lemonade and lassi in a Karachi squatter settlement](https://commonshade.asia/living-knowledge/karachi-lemonade-lassi/) and [Homemade drinks named in state heat advice: lassi, torani, lemon water and buttermilk](https://commonshade.asia/living-knowledge/plan-homemade-drinks/)**What matches:** Both name lassi and lemon drinks for hot weather.
 
 **What differs:** In Karachi, residents of a squatter settlement describe the drinks themselves; in India, state and city plans recommend them. Karachi's residents also said plain water is enough when it is available, and water came only with electricity.
 
@@ -23,7 +23,7 @@ One idea, many placesA family groups local versions of one idea so places can le
 
 Common Shade's comparison of the two records' own fields and sources.
 
-- Analogue [Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana](https://beattheheat.asia/living-knowledge/bawku-food-cloth/) and [Summer foods and drinks: buttermilk, curd, millet and desert beans](https://beattheheat.asia/living-knowledge/summer-foods/)**What matches:** Both record foods people associate with hot weather, reported as part of how they cope.
+- Analogue [Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana](https://commonshade.asia/living-knowledge/bawku-food-cloth/) and [Summer foods and drinks: buttermilk, curd, millet and desert beans](https://commonshade.asia/living-knowledge/summer-foods/)**What matches:** Both record foods people associate with hot weather, reported as part of how they cope.
 
 **What differs:** Bawku's survey does not name the foods, only that they lead people to drink water; the Asian record names its own foods. Neither is dietary advice, and neither measures an effect on the body.
 
@@ -33,9 +33,9 @@ Common Shade's comparison of the two records' own fields and sources.
 
 ## Where to go next
 
-- Where does heat enter food and farming?[Follow food from seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
+- Where does heat enter food and farming?[Follow food from seed to plate](https://commonshade.asia/understand/food-and-agriculture/)
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/family/seasonal-food/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/family/seasonal-food/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

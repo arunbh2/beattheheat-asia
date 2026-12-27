@@ -1,11 +1,11 @@
 Title: Heatwave grid-readiness planning and emergency resource coordination
-Address: https://beattheheat.asia/solutions/system_heatwave_grid_readiness/
+Address: https://commonshade.asia/solutions/system_heatwave_grid_readiness/
 Updated: 2026-12-15
 Licence: CC BY 4.0
 
 > Utilities and public agencies coordinate forecasts, maintenance, regional transfers, reserves and demand measures to meet heat-period electricity needs.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Active cooling
+[Solutions library](https://commonshade.asia/solutions/) · Active cooling
 
 # Heatwave grid-readiness planning and emergency resource coordination
 
@@ -122,15 +122,15 @@ Transfer mechanisms rather than copying equipment sizes, tariffs or reported out
 
 **Uncertain:** Causal effects on outages, distributional service quality, costs and emissions compared with alternative portfolios are not established here.
 
-On the map, it can help break: [The energy–water loop](https://beattheheat.asia/story/#loop-energywater)
+On the map, it can help break: [The energy–water loop](https://commonshade.asia/story/#loop-energywater)
 
-Related practical actions: [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+Related practical actions: [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=system_heatwave_grid_readiness)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=system_heatwave_grid_readiness)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ---
-Human edition: https://beattheheat.asia/solutions/system_heatwave_grid_readiness/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/system_heatwave_grid_readiness/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

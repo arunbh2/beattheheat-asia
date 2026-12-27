@@ -1,11 +1,11 @@
 Title: How a household makes a living
-Address: https://beattheheat.asia/when-the-rains-fail/making-a-living/
+Address: https://commonshade.asia/when-the-rains-fail/making-a-living/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A seasonal calendar of cash, food, feed, credit, work and care for three made-up families, and what happens when two sources of income lean on the same thing.
 
-[When the rains fail](https://beattheheat.asia/when-the-rains-fail/)
+[When the rains fail](https://commonshade.asia/when-the-rains-fail/)
 
 # How a household makes a living
 
@@ -156,7 +156,7 @@ Money sent home | His account | The household | Two accounts: he says she decide
 
 **Whose account is missing?** Women who wanted to join the group and couldn’t.
 
-[Print a blank calendar](https://beattheheat.asia/print/livelihood-calendar/) or [see one filled in](https://beattheheat.asia/print/livelihood-calendar-example/).
+[Print a blank calendar](https://commonshade.asia/print/livelihood-calendar/) or [see one filled in](https://commonshade.asia/print/livelihood-calendar-example/).
 
 ## Talk it through together, in 20 minutes
 
@@ -193,7 +193,7 @@ Write the question, who could answer, and when you’ll look again.
 - Keep an interpreter or a carer’s words apart from the person’s own.
 - If two people disagree, write both down. Don’t pick a winner.
 
-[Print the discussion guide](https://beattheheat.asia/print/livelihood-discussion/)
+[Print the discussion guide](https://commonshade.asia/print/livelihood-discussion/)
 
 ## Shared land, forest and water
 
@@ -213,25 +213,25 @@ Don’t map or publish where a small community lives, gathers or keeps things. A
 
 ## Where to go from here
 
-- [When the rains fail](https://beattheheat.asia/when-the-rains-fail/)
+- [When the rains fail](https://commonshade.asia/when-the-rains-fail/)
 Follow one season, link by link.
-- [Maharashtra: what can we establish about a place?](https://beattheheat.asia/when-the-rains-fail/maharashtra/)
+- [Maharashtra: what can we establish about a place?](https://commonshade.asia/when-the-rains-fail/maharashtra/)
 Drought orders and local rule across eleven districts, with what each record leaves out.
-- [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/)
+- [Will it work here?](https://commonshade.asia/plan/will-it-work-here/)
 A tank, a fodder bank, a women’s food business or a solar pump: what has to be true first?
-- [Can the money reach the right people in time?](https://beattheheat.asia/when-the-rains-fail/money-in-time/)
+- [Can the money reach the right people in time?](https://commonshade.asia/when-the-rains-fail/money-in-time/)
 Follow a made-up family through two dry seasons, and see what one late payment does.
-- [Who can act?](https://beattheheat.asia/when-the-rains-fail/who-can-act/)
+- [Who can act?](https://commonshade.asia/when-the-rains-fail/who-can-act/)
 Which part is missing, which office to ask, and what paper shows that help arrived.
-- [What can we agree today?](https://beattheheat.asia/when-the-rains-fail/cluster-plan/)
+- [What can we agree today?](https://commonshade.asia/when-the-rains-fail/cluster-plan/)
 One village problem, one next step, and what to leave out of the plan for now.
-- [Who is still going without?](https://beattheheat.asia/when-the-rains-fail/recovery/)
+- [Who is still going without?](https://commonshade.asia/when-the-rains-fail/recovery/)
 The bill is paid and the work is done. Count again, hamlet by hamlet.
-- [A farm between two rains](https://beattheheat.asia/cities/land-water-and-heat/#farm-dry-spell)
+- [A farm between two rains](https://commonshade.asia/cities/land-water-and-heat/#farm-dry-spell)
 Prepare a visit about one farm or a shared pond.
-- [Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/)
+- [Food, seeds and cold chains](https://commonshade.asia/understand/food-and-agriculture/)
 How heat moves from the field to the plate.
-- [What is changing for you?](https://beattheheat.asia/what-is-changing/)
+- [What is changing for you?](https://commonshade.asia/what-is-changing/)
 For one person, about their own home. Nothing from this page goes with you.
 
 ## What studies add
@@ -261,7 +261,7 @@ For one person, about their own home. Nothing from this page goes with you.
 
 ## Where to go next
 
-- What would let someone rest in the heat without losing a day’s pay?[Read about rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+- What would let someone rest in the heat without losing a day’s pay?[Read about rest without losing income](https://commonshade.asia/rest-without-losing-income/)
 
 ---
-Human edition: https://beattheheat.asia/when-the-rains-fail/making-a-living/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/when-the-rains-fail/making-a-living/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

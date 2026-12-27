@@ -1,5 +1,5 @@
 Title: Bureau of Meteorology climate driver update: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/bom_enso/
+Address: https://commonshade.asia/heat-tools/bom_enso/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ Australian Bureau of Meteorology. ENSO and Indian Ocean Dipole monitoring with r
 **Important limit:** Weekly values move from week to week; they are not the three-month index used to declare an event.
 
 [View source / access information](https://www.bom.gov.au/climate/enso/)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=bom_enso#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=bom_enso#compare)
 
 ## What decision it helps with
 
@@ -90,11 +90,11 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## Illustrative workflows it appears in
 
-- [I need to prepare for El Niño-related seasonal risk](https://beattheheat.asia/heat-tools/#path-enso-season)
+- [I need to prepare for El Niño-related seasonal risk](https://commonshade.asia/heat-tools/#path-enso-season)
 
 ## What to do next
 
-Carry what you learn into [El Niño and heat in Asia](https://beattheheat.asia/el-nino/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [El Niño and heat in Asia](https://commonshade.asia/el-nino/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/bom_enso/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/bom_enso/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

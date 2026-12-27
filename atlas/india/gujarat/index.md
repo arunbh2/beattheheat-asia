@@ -1,11 +1,11 @@
 Title: Gujarat: how the hot season has changed
-Address: https://beattheheat.asia/atlas/india/gujarat/
+Address: https://commonshade.asia/atlas/india/gujarat/
 Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Gujarat, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 
-Understand · [India, district by district](https://beattheheat.asia/atlas/india/)
+Understand · [India, district by district](https://commonshade.asia/atlas/india/)
 
 # Gujarat: how the hot season has changed
 
@@ -29,7 +29,7 @@ Held back here
 
 Days over 40 °C, March to May; Nights above 26 °C; Nights above 30 °C; Longest run of days over 40 °C, March to May. Not shown here: the record and the observations disagree by more than the test allows.
 
-[Download the districts as CSV](https://beattheheat.asia/atlas/india/gujarat/districts.csv) · [Print this state on two pages](https://beattheheat.asia/print/atlas-india-gujarat/)
+[Download the districts as CSV](https://commonshade.asia/atlas/india/gujarat/districts.csv) · [Print this state on two pages](https://commonshade.asia/print/atlas-india-gujarat/)
 
 ## District by district
 
@@ -579,16 +579,16 @@ Meeting both lines is not a measure of risk, need or any government's work, and 
 
 ## Heat action plans in the archive
 
-- [Gujarat: State Action Plan on Climate Change and Human Health](https://beattheheat.asia/resources/heat-action-plans/india/#IN-GJ-STATE-GJ-HEALTH-2022-27) State-wide · state · 2022-27
-- [Gujarat State Action Plan: Prevention and Mitigation of Impacts of Heat Wave](https://beattheheat.asia/resources/heat-action-plans/india/#IN-GJ-STATE-GJ-2020) State-wide · state · 2020
-- [Ahmedabad Heat Action Plan: Easy Read Version](https://beattheheat.asia/resources/heat-action-plans/india/#IN-GJ-CITY-AHMEDABAD-2019) Ahmedabad · city · 2019 · [documented health and equity provisions](https://beattheheat.asia/resources/heat-action-plans/india/#review-IN-GJ-CITY-AHMEDABAD-2019)
-- [Ahmedabad Heat Action Plan: Easy Read Version](https://beattheheat.asia/resources/heat-action-plans/india/#IN-GJ-CITY-AHMEDABAD-2017) Ahmedabad · city · 2017
-- [Ahmedabad Heat Action Plan: Easy Read Version](https://beattheheat.asia/resources/heat-action-plans/india/#IN-GJ-CITY-AHMEDABAD-2016) Ahmedabad · city · 2016
-- [Heat Wave Action Plan: Rajkot City](https://beattheheat.asia/resources/heat-action-plans/india/#IN-GJ-CITY-RAJKOT-2020) Rajkot · city · 2020
-- [Climate Adaptive and Gender Integrated Heat Wave Action Plan of Surat City](https://beattheheat.asia/resources/heat-action-plans/india/#IN-GJ-CITY-SURAT-2023) Surat · city · 2023
-- [Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-GJ-CITY-VADODARA-2024) Vadodara · city · 2024
+- [Gujarat: State Action Plan on Climate Change and Human Health](https://commonshade.asia/resources/heat-action-plans/india/#IN-GJ-STATE-GJ-HEALTH-2022-27) State-wide · state · 2022-27
+- [Gujarat State Action Plan: Prevention and Mitigation of Impacts of Heat Wave](https://commonshade.asia/resources/heat-action-plans/india/#IN-GJ-STATE-GJ-2020) State-wide · state · 2020
+- [Ahmedabad Heat Action Plan: Easy Read Version](https://commonshade.asia/resources/heat-action-plans/india/#IN-GJ-CITY-AHMEDABAD-2019) Ahmedabad · city · 2019 · [documented health and equity provisions](https://commonshade.asia/resources/heat-action-plans/india/#review-IN-GJ-CITY-AHMEDABAD-2019)
+- [Ahmedabad Heat Action Plan: Easy Read Version](https://commonshade.asia/resources/heat-action-plans/india/#IN-GJ-CITY-AHMEDABAD-2017) Ahmedabad · city · 2017
+- [Ahmedabad Heat Action Plan: Easy Read Version](https://commonshade.asia/resources/heat-action-plans/india/#IN-GJ-CITY-AHMEDABAD-2016) Ahmedabad · city · 2016
+- [Heat Wave Action Plan: Rajkot City](https://commonshade.asia/resources/heat-action-plans/india/#IN-GJ-CITY-RAJKOT-2020) Rajkot · city · 2020
+- [Climate Adaptive and Gender Integrated Heat Wave Action Plan of Surat City](https://commonshade.asia/resources/heat-action-plans/india/#IN-GJ-CITY-SURAT-2023) Surat · city · 2023
+- [Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-GJ-CITY-VADODARA-2024) Vadodara · city · 2024
 
-From the [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
+From the [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
 
 ## What to check locally
 
@@ -606,7 +606,7 @@ From the [India heat action plan archive](https://beattheheat.asia/resources/hea
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=state-gujarat)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=state-gujarat)
 
 ## How the figures were made
 
@@ -652,4 +652,4 @@ Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ
 Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Each line is a counting line with its source, not a medical limit or a safety threshold.
 
 ---
-Human edition: https://beattheheat.asia/atlas/india/gujarat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/atlas/india/gujarat/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,5 +1,5 @@
 Title: India: company giving (CSR) and heat | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/csr-in/
+Address: https://commonshade.asia/print/csr-in/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -64,7 +64,7 @@ In 2020, asked whether salaries and wages paid during the lockdown could count a
 - Attach the implementer's registration and the approvals the place requires.
 - Name the Schedule VII item, and confirm the implementer's CSR-1 registration number.
 
-This page explains how corporate social responsibility rules are written and where heat protection could sit among them. It is not legal, tax, accounting or financial advice, it does not say whether any spending qualifies under any rule, and it rates no company. Rules change; check the current text, and ask a qualified adviser and the company's own CSR team before acting. No company is named and nothing is scored. Prepare a concept note for India: beattheheat.asia/understand/csr/?c=in#prepare
+This page explains how corporate social responsibility rules are written and where heat protection could sit among them. It is not legal, tax, accounting or financial advice, it does not say whether any spending qualifies under any rule, and it rates no company. Rules change; check the current text, and ask a qualified adviser and the company's own CSR team before acting. No company is named and nothing is scored. Prepare a concept note for India: commonshade.asia/understand/csr/?c=in#prepare
 
 ## Sources
 
@@ -76,13 +76,13 @@ This page explains how corporate social responsibility rules are written and whe
 - TaxGuru, 2021. [taxguru.in/company-law/mca-issues-updated-faqs-corporate-social-responsibility-csr.html](https://taxguru.in/company-law/mca-issues-updated-faqs-corporate-social-responsibility-csr.html)
 - JICA India office, 2021. [jica.go.jp/india/office/others/ku57pq00003tsps1-att/20210922_03.pdf](https://www.jica.go.jp/india/office/others/ku57pq00003tsps1-att/20210922_03.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/understand/csr/#c-in
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/understand/csr/#c-in
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/understand/csr/#c-in
+commonshade.asia/understand/csr/#c-in
 
 ---
-Human edition: https://beattheheat.asia/print/csr-in/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/csr-in/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

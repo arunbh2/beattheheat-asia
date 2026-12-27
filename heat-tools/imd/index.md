@@ -1,5 +1,5 @@
 Title: IMD Heat Wave Guidance: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/imd/
+Address: https://commonshade.asia/heat-tools/imd/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ India Meteorological Department. Find India's official heat bulletins and outloo
 **Important limit:** Check issue and validity times at source. Experimental heat index is not a WBGT measurement or workplace safety clearance.
 
 [View source / access information](https://mausam.imd.gov.in/responsive/heatwave_guidance.php)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=imd#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=imd#compare)
 
 ## What decision it helps with
 
@@ -89,16 +89,16 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## Illustrative workflows it appears in
 
-- [An Indian city preparing its heat plan](https://beattheheat.asia/heat-tools/#path-india-city)
-- [I need to prepare for El Niño-related seasonal risk](https://beattheheat.asia/heat-tools/#path-enso-season)
+- [An Indian city preparing its heat plan](https://commonshade.asia/heat-tools/#path-india-city)
+- [I need to prepare for El Niño-related seasonal risk](https://commonshade.asia/heat-tools/#path-enso-season)
 
 ## What to do next
 
-Carry what you learn into [Plan a response](https://beattheheat.asia/plan/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Plan a response](https://commonshade.asia/plan/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Heat early warning service](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Heat early warning service](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000122/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/imd/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/imd/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

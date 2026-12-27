@@ -1,5 +1,5 @@
 Title: Extreme heat in Manila: plans, cycles and who is at work | Common Shade
-Address: https://beattheheat.asia/cities/manila/
+Address: https://commonshade.asia/cities/manila/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -13,9 +13,9 @@ City dossier · Philippines
 
 A dense, humid metropolis where heat closes schools and pushes the heat index into danger. The evidence read here ties 3 vicious cycles to Manila: the lost-schooling loop, the cooling trap, the farm-debt loop.
 
-[Explore options for Manila](https://beattheheat.asia/solutions/?city=manila)[Open on interactive map](https://beattheheat.asia/story/#city-manila)[Atlas view](https://beattheheat.asia/atlas/#city-manila)
+[Explore options for Manila](https://commonshade.asia/solutions/?city=manila)[Open on interactive map](https://commonshade.asia/story/#city-manila)[Atlas view](https://commonshade.asia/atlas/#city-manila)
 
-**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://commonshade.asia/glossary/#dryhumid).
 
 **Watch: Heat in Manila, in 25 seconds** · 0:22 · narrated, with captions
 
@@ -35,7 +35,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-manila). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://commonshade.asia/story/#city-manila). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 On this page
 
@@ -120,13 +120,13 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ### Broad actions that could help
 
-Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://commonshade.asia/cooling-options/#measured).
 
-**This hot season:** [Keep children in school](https://beattheheat.asia/actions/#keepinschool)
+**This hot season:** [Keep children in school](https://commonshade.asia/actions/#keepinschool)
 
-**Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit) · [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac) (watch for side effects) · [Heat-tolerant seed that farmers can get and want](https://beattheheat.asia/actions/#heatseed) (watch for side effects)
+**Over the next few years:** [Green, cool cities](https://commonshade.asia/actions/#greencity) · [Crop insurance and fair credit](https://commonshade.asia/actions/#farmcredit) · [Efficient air conditioners within reach](https://commonshade.asia/actions/#efficientac) (watch for side effects) · [Heat-tolerant seed that farmers can get and want](https://commonshade.asia/actions/#heatseed) (watch for side effects)
 
-**Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (watch for side effects)
+**Over a decade:** [Cool by design](https://commonshade.asia/actions/#coolbydesign) (watch for side effects)
 
 ## Options linked to the evidence for Manila
 
@@ -134,37 +134,37 @@ Broad planning actions that break the vicious cycles tied to this city, grouped 
 
 What needs checking here These options relate to the issue described here. Local suitability still needs checking.
 
-### [The lost-schooling loop](https://beattheheat.asia/loops/#school)
+### [The lost-schooling loop](https://commonshade.asia/loops/#school)
 
 In April 2024, 5,288 schools in the Philippines moved to remote learning, affecting more than 3.6 million students. Source: [malaymail.com](https://www.malaymail.com/news/world/2024/04/05/thousands-of-philippine-schools-suspend-in-person-classes-due-to-heat-says-education-dept/127511)
 
-- [School heat operating plans, water access and escalation](https://beattheheat.asia/solutions/#nonphysical_school_heat_operations)
-- [Closure decisions with offline learning continuity](https://beattheheat.asia/solutions/#nonphysical_learning_continuity)
-- [Schoolyard greening, depaving and shade as a coordinated retrofit](https://beattheheat.asia/solutions/#passive_schoolyard_greening)
+- [School heat operating plans, water access and escalation](https://commonshade.asia/solutions/#nonphysical_school_heat_operations)
+- [Closure decisions with offline learning continuity](https://commonshade.asia/solutions/#nonphysical_learning_continuity)
+- [Schoolyard greening, depaving and shade as a coordinated retrofit](https://commonshade.asia/solutions/#passive_schoolyard_greening)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=manila&loop=school)
+[Explore 4 options](https://commonshade.asia/solutions/?city=manila&loop=school)
 
-### [The cooling trap](https://beattheheat.asia/loops/#cooling)
+### [The cooling trap](https://commonshade.asia/loops/#cooling)
 
 One of the dense, high-rise city cores where air-conditioner waste heat adds to the night. Source: [news.asu.edu](https://news.asu.edu/content/excess-heat-air-conditioners-causes-higher-nighttime-temperatures)
 
-- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
-- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees)
-- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+- [Solar-reflective roof coatings](https://commonshade.asia/solutions/#passive_cool_roof_coating)
+- [Street trees and retained mature canopy](https://commonshade.asia/solutions/#passive_street_trees)
+- [Efficient BLDC ceiling fans](https://commonshade.asia/solutions/#active_bldc_ceiling_fan)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=manila&loop=cooling)
+[Explore 4 options](https://commonshade.asia/solutions/?city=manila&loop=cooling)
 
-### [The farm-debt loop](https://beattheheat.asia/loops/#farmdebt)
+### [The farm-debt loop](https://commonshade.asia/loops/#farmdebt)
 
 Rice yields in the Philippines fell about 10% for each 1 °C rise in growing-season night temperature. Source: [doi.org](https://doi.org/10.1073/pnas.0403720101)
 
-- [Shade-net structures for crop microclimate protection](https://beattheheat.asia/solutions/#passive_crop_shade_nets)
-- [Organic residue mulch for cooler crop root zones](https://beattheheat.asia/solutions/#passive_organic_soil_mulch)
-- [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
+- [Shade-net structures for crop microclimate protection](https://commonshade.asia/solutions/#passive_crop_shade_nets)
+- [Organic residue mulch for cooler crop root zones](https://commonshade.asia/solutions/#passive_organic_soil_mulch)
+- [Parametric heat insurance for income shocks](https://commonshade.asia/solutions/#nonphysical_parametric_heat_insurance)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=manila&loop=farmdebt)
+[Explore 4 options](https://commonshade.asia/solutions/?city=manila&loop=farmdebt)
 
-[See all 12 options linked to Manila](https://beattheheat.asia/solutions/?city=manila) · [Start a plan for Manila](https://beattheheat.asia/plan/#review-solutions?city=manila) · [Browse all solutions](https://beattheheat.asia/solutions/)
+[See all 12 options linked to Manila](https://commonshade.asia/solutions/?city=manila) · [Start a plan for Manila](https://commonshade.asia/plan/#review-solutions?city=manila) · [Browse all solutions](https://commonshade.asia/solutions/)
 
 ## Heat and El Niño in the news: Manila
 
@@ -172,7 +172,7 @@ Headlines that name Manila and speak of heat or El Niño, in English or the city
 
 Not found yet: no headline in the last two weeks names Manila and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
-List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+List last changed 2026-12-06. Checked every six hours. [All heat news](https://commonshade.asia/news/).
 
 How headlines are found
 
@@ -202,9 +202,9 @@ Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river b
 
 ### Local reports
 
-No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://beattheheat.asia/join/).
+No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://commonshade.asia/join/).
 
-Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://beattheheat.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/).
+Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://commonshade.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/).
 
 ## What open maps show, and miss, in Manila
 
@@ -240,38 +240,38 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/)
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
-[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/#osm-places).
 
 ## Vicious cycles the evidence ties to Manila
 
-### [The lost-schooling loop](https://beattheheat.asia/loops/#school)
+### [The lost-schooling loop](https://commonshade.asia/loops/#school)
 
-- Children pulled out of school [Keep children in school](https://beattheheat.asia/actions/#keepinschool) (between Deepening inequality and Children pulled out of school)
+- Children pulled out of school [Keep children in school](https://commonshade.asia/actions/#keepinschool) (between Deepening inequality and Children pulled out of school)
 
 In April 2024, 5,288 schools in the Philippines moved to remote learning, affecting more than 3.6 million students. Source: [malaymail.com](https://www.malaymail.com/news/world/2024/04/05/thousands-of-philippine-schools-suspend-in-person-classes-due-to-heat-says-education-dept/127511)
 
-Children pulled out of school earn less as adults, and poorer families pull more children out of school. [Follow it on the map](https://beattheheat.asia/story/#loop-school).
+Children pulled out of school earn less as adults, and poorer families pull more children out of school. [Follow it on the map](https://commonshade.asia/story/#loop-school).
 
-### [The cooling trap](https://beattheheat.asia/loops/#cooling)
+### [The cooling trap](https://commonshade.asia/loops/#cooling)
 
-- Cooling demand peaks [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (between Cheap, inefficient air conditioners and Urban heat islands)
+- Cooling demand peaks [Cool by design](https://commonshade.asia/actions/#coolbydesign) (between Cheap, inefficient air conditioners and Urban heat islands)
 
 One of the dense, high-rise city cores where air-conditioner waste heat adds to the night. Source: [news.asu.edu](https://news.asu.edu/content/excess-heat-air-conditioners-causes-higher-nighttime-temperatures)
 
-Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://beattheheat.asia/story/#loop-cooling).
+Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://commonshade.asia/story/#loop-cooling).
 
-### [The farm-debt loop](https://beattheheat.asia/loops/#farmdebt)
+### [The farm-debt loop](https://commonshade.asia/loops/#farmdebt)
 
-- Failing harvests [Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit) (between Failing harvests and Farmers fall into debt)
+- Failing harvests [Crop insurance and fair credit](https://commonshade.asia/actions/#farmcredit) (between Failing harvests and Farmers fall into debt)
 
 Rice yields in the Philippines fell about 10% for each 1 °C rise in growing-season night temperature. Source: [doi.org](https://doi.org/10.1073/pnas.0403720101)
 
-A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily. [Follow it on the map](https://beattheheat.asia/story/#loop-farmdebt).
+A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily. [Follow it on the map](https://commonshade.asia/story/#loop-farmdebt).
 
 ## Who heat hits hardest here
 
-- [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
-- [People in informal settlements](https://beattheheat.asia/who-is-at-risk/#settlements)
+- [Workers in heat-exposed jobs](https://commonshade.asia/who-is-at-risk/#workers)
+- [People in informal settlements](https://commonshade.asia/who-is-at-risk/#settlements)
 
 ## Already at work here
 
@@ -282,7 +282,7 @@ Listing does not imply partnership, affiliation or endorsement.
 
 ## The national picture
 
-Plans and law, warnings, rules for heat at work, cooling, money and other cities in Philippines: [the Philippines country snapshot](https://beattheheat.asia/countries/philippines/).
+Plans and law, warnings, rules for heat at work, cooling, money and other cities in Philippines: [the Philippines country snapshot](https://commonshade.asia/countries/philippines/).
 
 ## What to check locally
 
@@ -302,22 +302,22 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=manila)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=manila)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
-No checked record for this place yet; the records describe what has been found, not the place.Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+No checked record for this place yet; the records describe what has been found, not the place.Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://commonshade.asia/heat-economy/work-it-through/)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
 4 businesses work in Philippines
 
-- [Carrier Philippines - air conditioning](https://beattheheat.asia/heat-economy/businesses/carrier-ph/) Established company
-- [Igloo - weather index insurance](https://beattheheat.asia/heat-economy/businesses/igloo/) Start-up
-- [Koppel - air conditioning](https://beattheheat.asia/heat-economy/businesses/koppel/) Established company
-- [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/) Established company
+- [Carrier Philippines - air conditioning](https://commonshade.asia/heat-economy/businesses/carrier-ph/) Established company
+- [Igloo - weather index insurance](https://commonshade.asia/heat-economy/businesses/igloo/) Start-up
+- [Koppel - air conditioning](https://commonshade.asia/heat-economy/businesses/koppel/) Established company
+- [V-KOOL window films](https://commonshade.asia/heat-economy/businesses/v-kool/) Established company
 
-No record names this city; these are listed for Philippines as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=ph) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+No record names this city; these are listed for Philippines as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://commonshade.asia/heat-economy/businesses/?country=ph) · [What the market has not built yet](https://commonshade.asia/heat-economy/businesses/#not-built)
 
 ## Read on the newest pages
 
@@ -334,26 +334,26 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** In the Philippines, most companies are asked to report rather than to spend; the mining rule is the clearest spending duty read here.
 
-[Prepare a CSR proposal for heat in Philippines](https://beattheheat.asia/understand/csr/?c=ph#prepare) · [Read Philippines's rules](https://beattheheat.asia/understand/csr/#c-ph) (3 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Philippines](https://commonshade.asia/understand/csr/?c=ph#prepare) · [Read Philippines's rules](https://commonshade.asia/understand/csr/#c-ph) (3 more lines on the page). Not legal, tax or financial advice.
 
-**Find tools for this decision.** Official warnings, heat risk and cooler places in Philippines: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=PH)
+**Find tools for this decision.** Official warnings, heat risk and cooler places in Philippines: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://commonshade.asia/heat-tools/?country=PH)
 
-**Who is already working here.** Organisations whose listed heat work is in Philippines, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=PH)
+**Who is already working here.** Organisations whose listed heat work is in Philippines, by the part each plays. [The heat network](https://commonshade.asia/heat-network/?country=PH)
 
 ## What is moving here
 
 Developments in the Philippines tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
-- [The Philippines sets a heat index of 42 °C for suspending in-person classes](https://beattheheat.asia/signals/#sig-philippines-class-suspension-heat-2026) Adopted, reported · latest development 4 December 2026
-- [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
-- [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 12 November 2026
-- [The Philippines' SEC adopts sustainability disclosure standards](https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025) Adopted, original checked · latest development December 2025
+- [The Philippines sets a heat index of 42 °C for suspending in-person classes](https://commonshade.asia/signals/#sig-philippines-class-suspension-heat-2026) Adopted, reported · latest development 4 December 2026
+- [A heat-tolerant hybrid rice line in IRRI's trials](https://commonshade.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
+- [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://commonshade.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 12 November 2026
+- [The Philippines' SEC adopts sustainability disclosure standards](https://commonshade.asia/signals/#sig-ph-sec-sustainability-2025) Adopted, original checked · latest development December 2025
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=philippines) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[On Signals, with the evidence](https://commonshade.asia/signals/?place=philippines) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -361,13 +361,13 @@ Gaps in the sources read so far for Manila. Each describes the record, not the c
 
 - **What a checked study says heat costs here.** No checked estimate found yet for this city.
 
-Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+Who is at risk across the region: [who is at risk](https://commonshade.asia/who-is-at-risk/) · the [heat network](https://commonshade.asia/heat-network/).
 
-[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+[Know a verified local study, plan, or dataset? Share it](https://commonshade.asia/join/)
 
 Does this page feel right for Manila?
 
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+If something is missing or not quite right, [please tell us](https://commonshade.asia/corrections/). People who know a place help keep it accurate.
 
 ## Sources & data credits
 
@@ -395,7 +395,7 @@ Show every source and credit
 - [Philippine Daily Inquirer, 2025](https://newsinfo.inquirer.net/2035538/denr-to-miners-include-un-sustainability-goals-in-devt-plans) newsinfo.inquirer.net
 - [Securities and Exchange Commission, Philippines (Grant Thornton copy), 2025](https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf) grantthornton.com.ph
 
-Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://commonshade.asia/sources/) · [How to cite this page](https://commonshade.asia/cite/)
 
 ---
-Human edition: https://beattheheat.asia/cities/manila/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/manila/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,11 +1,11 @@
 Title: Feeding infants in hot weather: water supplements and exclusive breastfeeding: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/infant-feeding-heat/
+Address: https://commonshade.asia/living-knowledge/infant-feeding-heat/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > In some places relatives and health workers advise giving water to young infants in hot weather. A systematic review found no evidence that infants under six months need extra fluids in hot weather, and UNICEF advises exclusive breastfeeding for infants under six months.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Feeding infants in hot weather: water supplements and exclusive breastfeeding
 
@@ -25,7 +25,7 @@ The review of 18 studies found that cultural practices and advice continue to en
 
 **Heat type**: Dry heat, Humid heat
 
-**Family**: [Feeding infants in hot weather](https://beattheheat.asia/living-knowledge/family/infant-feeding/)
+**Family**: [Feeding infants in hot weather](https://commonshade.asia/living-knowledge/family/infant-feeding/)
 
 **Knowledge category**: Local adaptation. Giving water to young infants in hot weather is a widespread practice and advice in some settings; this record follows the evidence on it.
 
@@ -94,23 +94,23 @@ The sources for this practice do not describe who can or cannot use it, such as 
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Make sure heat plans name pregnant women, infants and carers, with services, not only advice.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Make sure heat plans name pregnant women, infants and carers, with services, not only advice.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Keep clinics and Anganwadi centres cool and staffed in heat.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Keep clinics and Anganwadi centres cool and staffed in heat.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Design kitchens and care spaces that stay cooler.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Design kitchens and care spaces that stay cooler.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Give carers flexibility in heat.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Give carers flexibility in heat.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Follow official guidance (for example exclusive breastfeeding for infants under six months); take reported remedies seriously as a reason to talk, not as treatment.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Follow official guidance (for example exclusive breastfeeding for infants under six months); take reported remedies seriously as a reason to talk, not as treatment.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Teach families heat warning signs with health services.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Teach families heat warning signs with health services.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Questions an evaluation could answer
 
@@ -118,7 +118,7 @@ Common Shade's suggestion, not a source's recommendation.
 
 ## Related on Common Shade
 
-- [Care through heat](https://beattheheat.asia/care-through-heat/)
+- [Care through heat](https://commonshade.asia/care-through-heat/)
 
 ## Sources
 
@@ -133,13 +133,13 @@ Official guidance for families. Asia-Pacific. Access: Web page. Licence: UNICEF 
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes); [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes); [Dry heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/infant-feeding-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/infant-feeding-heat/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

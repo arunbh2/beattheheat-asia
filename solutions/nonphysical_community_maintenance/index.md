@@ -1,11 +1,11 @@
 Title: Community maintenance arrangements backed by public/service support
-Address: https://beattheheat.asia/solutions/nonphysical_community_maintenance/
+Address: https://commonshade.asia/solutions/nonphysical_community_maintenance/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Assign daily operation, fees where appropriate, fault escalation and repair responsibility so protective services continue.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Plans, work and money
+[Solutions library](https://commonshade.asia/solutions/) · Plans, work and money
 
 # Community maintenance arrangements backed by public/service support
 
@@ -129,11 +129,11 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The dying-green loop](https://beattheheat.asia/story/#loop-deadgreen) · [The green-displacement loop](https://beattheheat.asia/story/#loop-greendisplace)
+On the map, it can help break: [The dying-green loop](https://commonshade.asia/story/#loop-deadgreen) · [The green-displacement loop](https://commonshade.asia/story/#loop-greendisplace)
 
-Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+Related practical actions: [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=nonphysical_community_maintenance)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=nonphysical_community_maintenance)
 
 ## What happened elsewhere
 
@@ -143,11 +143,11 @@ Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia
 - The same audit found no village collecting the planned fee for repairs. Silt and overgrowth stood in 208 of the 440 small dams looked at. About: Maharashtra, 120 villages. It records what was seen on inspection. It doesn’t say why the fee was not collected. [Comptroller and Auditor General of India, 2020](https://cag.gov.in/uploads/download_audit_report/2020/Chapter_2_Audit_of_Transactions_of_Report_No_3_of_2020_General_and_Social_Sector_and_PSUs_Government_of_Maharashtra-05f91810d31c7b8.67756093.pdf)
 - A few years after a well-known project in which farmers measured and shared groundwater, many of its groups were found in disarray. Those with continuing support did better. About: Andhra Pradesh. A short field note, not peer reviewed. [IWMI-Tata Water Policy Program, Highlight 37, 2012](https://cgspace.cgiar.org/server/api/core/bitstreams/03e61765-2cdd-4157-b5f6-687cea600308/content)
 
-These studies didn’t look at heat. They show what kept this kind of help going, or stopped it. [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/)
+These studies didn’t look at heat. They show what kept this kind of help going, or stopped it. [Will it work here?](https://commonshade.asia/plan/will-it-work-here/)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ---
-Human edition: https://beattheheat.asia/solutions/nonphysical_community_maintenance/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/nonphysical_community_maintenance/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

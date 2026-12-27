@@ -1,5 +1,5 @@
 Title: Extreme heat in Kolkata | Common Shade one-pager
-Address: https://beattheheat.asia/print/city-kolkata/
+Address: https://commonshade.asia/print/city-kolkata/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -45,7 +45,7 @@ Listing does not imply partnership, affiliation or endorsement.
 - Does it have legal backing, so departments are required to act?
 - Does it count indoor and night-time heat, not only daytime highs?
 
-**Official warnings:** India Meteorological Department · **Today’s heat and the week ahead:** beattheheat.asia/#city-kolkata
+**Official warnings:** India Meteorological Department · **Today’s heat and the week ahead:** commonshade.asia/#city-kolkata
 
 ## Sources
 
@@ -55,13 +55,13 @@ Listing does not imply partnership, affiliation or endorsement.
 - World Bank, 2025. [worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank](https://www.worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank)
 - Centre for Policy Research, 2023. [cprindia.org/briefsreports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action](https://cprindia.org/briefsreports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action/)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/story/#city-kolkata
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/story/#city-kolkata
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-27; check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-27; check the live page for updates.
 
-beattheheat.asia/story/#city-kolkata
+commonshade.asia/story/#city-kolkata
 
 ---
-Human edition: https://beattheheat.asia/print/city-kolkata/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/city-kolkata/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

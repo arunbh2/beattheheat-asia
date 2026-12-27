@@ -1,5 +1,5 @@
 Title: Common Shade: Intersections: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/cs_intersections/
+Address: https://commonshade.asia/heat-tools/cs_intersections/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -17,8 +17,8 @@ This is one of Common Shade's own pages, listed as a next step. It is not an ind
 
 **Important limit:** Not a validated vulnerability score or a prediction of outcomes in a real street.
 
-[Open Intersections](https://beattheheat.asia/intersections/)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=cs_intersections#compare)
+[Open Intersections](https://commonshade.asia/intersections/)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=cs_intersections#compare)
 
 ## What decision it helps with
 
@@ -82,7 +82,7 @@ Air temperature, surface temperature, heat index, WBGT and UTCI measure differen
 
 ## Sources, and what was actually reviewed
 
-- [Intersections](https://beattheheat.asia/intersections/) Common Shade · Public description reviewed · accessed 2026-11-10
+- [Intersections](https://commonshade.asia/intersections/) Common Shade · Public description reviewed · accessed 2026-11-10
 Public description or selected documentation only; no complete scientific validation or live tool execution.
 
 Provider description plus editorial categorisation; not independent certification. Reviewed on 2026-11-10; next review due 2026-12-10.
@@ -91,12 +91,12 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## Illustrative workflows it appears in
 
-- [An Indian city preparing its heat plan](https://beattheheat.asia/heat-tools/#path-india-city)
-- [A team considering shade for a market](https://beattheheat.asia/heat-tools/#path-cooler-market)
+- [An Indian city preparing its heat plan](https://commonshade.asia/heat-tools/#path-india-city)
+- [A team considering shade for a market](https://commonshade.asia/heat-tools/#path-cooler-market)
 
 ## What to do next
 
-Carry what you learn into [Intersections](https://beattheheat.asia/intersections/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Intersections](https://commonshade.asia/intersections/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/cs_intersections/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/cs_intersections/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

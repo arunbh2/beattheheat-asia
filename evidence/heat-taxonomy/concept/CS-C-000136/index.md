@@ -1,11 +1,11 @@
 Title: Anticipatory action · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000136/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000136/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Anticipatory action: Action taken after a forecast and before the heat arrives or harm peaks.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 When action happens
 
@@ -25,9 +25,9 @@ Records classified with this term by a recorded decision: 2 in all. A classifica
 
 ### Other records (2)
 
-- [Anticipatory action](https://beattheheat.asia/glossary/#anticipatory)
+- [Anticipatory action](https://commonshade.asia/glossary/#anticipatory)
 The record's own id field reads "anticipatory" and "anticipatory action", which the lookup maps to Anticipatory action. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
+- [Anticipatory action](https://commonshade.asia/actions/#anticipatory)
 The record's own id field reads "anticipatory" and "anticipatory action", which the lookup maps to Anticipatory action. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
@@ -38,16 +38,16 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Timing relative to heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000132/)
+- [Timing relative to heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000132/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Enable early action](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000104/)
-- [Forecast readiness](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000135/)
-- [Forecast trigger](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000172/)
-- [Pre-arranged anticipatory finance](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000162/)
+- [Enable early action](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000104/)
+- [Forecast readiness](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000135/)
+- [Forecast trigger](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000172/)
+- [Pre-arranged anticipatory finance](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000162/)
 
 Narrower
 
@@ -65,7 +65,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/#anticipatory)
+- [The glossary entry](https://commonshade.asia/glossary/#anticipatory)
 
 ## What this edition does not answer yet
 
@@ -84,7 +84,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -94,7 +94,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000136/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000136/), identifier CS-C-000136
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000136&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000136 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000136&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000136 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000136/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000136/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

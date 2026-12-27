@@ -1,11 +1,11 @@
 Title: Heat index · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000025/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000025/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Heat index: A measure of how hot it feels in the shade, calculated from air temperature and relative humidity.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 How heat is measured
 
@@ -25,11 +25,11 @@ Records classified with this term by a recorded decision: 3 in all. A classifica
 
 ### Other records (3)
 
-- [Heat index](https://beattheheat.asia/glossary/#heatindex)
+- [Heat index](https://commonshade.asia/glossary/#heatindex)
 The record's own id field reads "heat index" and "heatindex", which the lookup maps to Heat index. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [CHIRTS-ERA5 daily temperature and heat data](https://beattheheat.asia/heat-tools/chirts_era5/)
+- [CHIRTS-ERA5 daily temperature and heat data](https://commonshade.asia/heat-tools/chirts_era5/)
 The record's own heat_metrics field reads "heat_index", which the lookup maps to Heat index. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [OSHA–NIOSH Heat Safety Tool](https://beattheheat.asia/heat-tools/niosh/)
+- [OSHA–NIOSH Heat Safety Tool](https://commonshade.asia/heat-tools/niosh/)
 The record's own heat_metrics field reads "heat_index", which the lookup maps to Heat index. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
@@ -40,13 +40,13 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Heat stress index](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000021/)
+- [Heat stress index](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000021/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Relative humidity](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000020/)
+- [Relative humidity](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000020/)
 
 Narrower
 
@@ -63,7 +63,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/#heatindex)
+- [The glossary entry](https://commonshade.asia/glossary/#heatindex)
 
 ## What this edition does not answer yet
 
@@ -82,7 +82,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -92,7 +92,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000025/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000025/), identifier CS-C-000025
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000025&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000025 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000025&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000025 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000025/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000025/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

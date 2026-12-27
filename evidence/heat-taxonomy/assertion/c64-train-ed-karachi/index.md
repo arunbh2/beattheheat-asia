@@ -1,17 +1,17 @@
 Title: Training for emergency staff in four hospitals in Karachi was studied… · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-train-ed-karachi/
+Address: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-train-ed-karachi/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Training for emergency staff in four hospitals in Karachi was studied by comparing how heat patients were diagnosed and managed before and after it.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Evidence statement
 
 # Training for emergency staff in four hospitals in Karachi was studied by comparing how heat patients were diagnosed and managed before and after it.
 
-[Heat awareness and training](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000123/) was studied in [Improvement in the diagnosis and practices of emergency healthcare providers for heat emergencies after HEAT (heat emergency awareness & treatment) an educational intervention: a multicenter quasi-experimental study](https://europepmc.org/article/PMC/PMC9890699) (BMC Emergency Medicine, 2023).
+[Heat awareness and training](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000123/) was studied in [Improvement in the diagnosis and practices of emergency healthcare providers for heat emergencies after HEAT (heat emergency awareness & treatment) an educational intervention: a multicenter quasi-experimental study](https://europepmc.org/article/PMC/PMC9890699) (BMC Emergency Medicine, 2023).
 
 **Subject**: CS-C-000123
 
@@ -43,15 +43,15 @@ The ID and URI stay the same in every edition. A change to the statement's words
 
 **URI**: https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-train-ed-karachi
 
-**This page**: [https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-train-ed-karachi/](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-train-ed-karachi/)
+**This page**: [https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-train-ed-karachi/](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-train-ed-karachi/)
 
 ## How to cite this statement
 
-Common Shade (2026). Evidence statement c64-train-ed-karachi. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-train-ed-karachi/
+Common Shade (2026). Evidence statement c64-train-ed-karachi. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-train-ed-karachi/
 
 ## If something here is wrong
 
-Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://beattheheat.asia/corrections/).
+Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://commonshade.asia/corrections/).
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-train-ed-karachi/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-train-ed-karachi/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

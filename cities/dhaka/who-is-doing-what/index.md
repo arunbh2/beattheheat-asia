@@ -1,5 +1,5 @@
 Title: Dhaka: who is doing what about heat?
-Address: https://beattheheat.asia/cities/dhaka/who-is-doing-what/
+Address: https://commonshade.asia/cities/dhaka/who-is-doing-what/
 Updated: 2026-12-26
 Licence: CC BY 4.0
 
@@ -21,7 +21,7 @@ Organisations and activities identified in public sources, read on 28 November 2
 
 A humanitarian or city teamThe early action protocol is a tested way to release cash and cooling before the worst day. [Red Crescent early action for heatwaves](#dha-eap)
 
-Also on Common Shade: [Dhaka: heat today, heat over time and plans](https://beattheheat.asia/cities/dhaka/) · [Organisations working on extreme heat](https://beattheheat.asia/heat-network/) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/) · [Signals](https://beattheheat.asia/signals/)
+Also on Common Shade: [Dhaka: heat today, heat over time and plans](https://commonshade.asia/cities/dhaka/) · [Organisations working on extreme heat](https://commonshade.asia/heat-network/) · [Heat Tool Finder](https://commonshade.asia/heat-tools/) · [Signals](https://commonshade.asia/signals/)
 
 ## Who is doing what
 
@@ -292,7 +292,7 @@ Not known
 
 - How many people received each kind of support in 2024 (a post-activation report exists but was not read).
 
-[Website](https://bdrcs.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Bangladesh%20Red%20Crescent%20Society)
+[Website](https://bdrcs.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=Bangladesh%20Red%20Crescent%20Society)
 
 Sources: [Anticipation Hub: The Bangladesh Red Crescent Society activates its Early Action Protocol for Heatwaves in Dhaka, 2024](https://anticipation-hub.org/news/the-bangladesh-red-crescent-society-activates-its-early-action-protocol-for-heatwaves-in-dhaka) · [Red Cross Red Crescent Climate Centre: First-ever Bangladesh Red Crescent activation of early action protocol for heatwave, 2024](https://www.climatecentre.org/13733/red-crescent-activates-early-action-protocol-for-heatwaves-in-dhaka/)
 
@@ -306,7 +306,7 @@ Its Disaster Response Emergency Fund paid for the April 2024 early actions.
 
 Activities: [Red Crescent early action for heatwaves](#dha-eap)
 
-[Website](https://www.ifrc.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=International%20Federation%20of%20Red%20Cross%20and%20Red%20Crescent%20Societies%20(IFRC))
+[Website](https://www.ifrc.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=International%20Federation%20of%20Red%20Cross%20and%20Red%20Crescent%20Societies%20(IFRC))
 
 Sources: [Anticipation Hub: The Bangladesh Red Crescent Society activates its Early Action Protocol for Heatwaves in Dhaka, 2024](https://anticipation-hub.org/news/the-bangladesh-red-crescent-society-activates-its-early-action-protocol-for-heatwaves-in-dhaka) · [Red Cross Red Crescent Climate Centre: First-ever Bangladesh Red Crescent activation of early action protocol for heatwave, 2024](https://www.climatecentre.org/13733/red-crescent-activates-early-action-protocol-for-heatwaves-in-dhaka/)
 
@@ -324,7 +324,7 @@ Not known
 
 - The terms of its support.
 
-[Website](https://onebillionresilient.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Atlantic%20Council%20Climate%20Resilience%20Center%20(formerly%20Arsht-Rock))
+[Website](https://onebillionresilient.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=Atlantic%20Council%20Climate%20Resilience%20Center%20(formerly%20Arsht-Rock))
 
 Sources: [Atlantic Council Climate Resilience Center (then Arsht-Rock): Dhaka North becomes the first city in Asia to appoint a Chief Heat Officer, 2023](https://onebillionresilient.org/2023/05/03/bushra-afreen-dhaka-chief-heat-officer/)
 
@@ -340,7 +340,7 @@ Not known
 
 - Its heat activities in the city.
 
-[Website](https://www.shakti.org.bd/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Shakti%20Foundation)
+[Website](https://www.shakti.org.bd/) · [In the heat network](https://commonshade.asia/heat-network/?q=Shakti%20Foundation)
 
 Sources: [Atlantic Council Climate Resilience Center (then Arsht-Rock): Dhaka North becomes the first city in Asia to appoint a Chief Heat Officer, 2023](https://onebillionresilient.org/2023/05/03/bushra-afreen-dhaka-chief-heat-officer/)
 
@@ -358,7 +358,7 @@ Not known
 
 - Whether the plans were completed and how they treat heat.
 
-[Website](https://southasia.iclei.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=ICLEI%20South%20Asia)
+[Website](https://southasia.iclei.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=ICLEI%20South%20Asia)
 
 Sources: [Eco-Business (from Thomson Reuters Foundation): Can new Bangladesh chief heat officer bring relief to Dhaka?, 2023](https://www.eco-business.com/ms/news/can-new-bangladesh-chief-heat-officer-bring-relief-to-dhaka/)
 
@@ -376,7 +376,7 @@ Not known
 
 - Whether the study has been published.
 
-[Website](https://www.iwmbd.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Institute%20of%20Water%20Modelling)
+[Website](https://www.iwmbd.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=Institute%20of%20Water%20Modelling)
 
 Sources: [The Financial Express: A data-driven push to beat urban boil, 2025](https://today.thefinancialexpress.com.bd/print/a-data-driven-push-to-beat-urban-boil-1753202222)
 
@@ -384,7 +384,7 @@ Sources: [The Financial Express: A data-driven push to beat urban boil, 2025](ht
 
 Public bodies with responsibilities that touch heat in the city, under their current names. Older names are kept for older records.
 
-- **Dhaka North City Corporation** (DNCC): Appointed a Chief Heat Officer in 2023; runs water booths and greening plans. [In the heat network](https://beattheheat.asia/heat-network/?q=Dhaka%20North%20City%20Corporation)
+- **Dhaka North City Corporation** (DNCC): Appointed a Chief Heat Officer in 2023; runs water booths and greening plans. [In the heat network](https://commonshade.asia/heat-network/?q=Dhaka%20North%20City%20Corporation)
 - **Department of Environment, Bangladesh** (DoE): Oversees the city heat mapping study that is to inform a proposed Heat Action Plan.
 
 Sources: [Atlantic Council Climate Resilience Center (then Arsht-Rock): Dhaka North becomes the first city in Asia to appoint a Chief Heat Officer, 2023](https://onebillionresilient.org/2023/05/03/bushra-afreen-dhaka-chief-heat-officer/) · [Eco-Business (from Thomson Reuters Foundation): Can new Bangladesh chief heat officer bring relief to Dhaka?, 2023](https://www.eco-business.com/ms/news/can-new-bangladesh-chief-heat-officer-bring-relief-to-dhaka/) · [The Financial Express: A data-driven push to beat urban boil, 2025](https://today.thefinancialexpress.com.bd/print/a-data-driven-push-to-beat-urban-boil-1753202222)
@@ -410,11 +410,11 @@ Organisations and activities identified in public sources, read on 28 November 2
 
 Sources were found by web search in English; local-language sources were not searched systematically. Where a source could not be read, nothing rests on it.
 
-The research matrix and the claims are published as files: [research matrix](https://beattheheat.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://beattheheat.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://beattheheat.asia/research/2026-11/city-ecosystems/confirmed.json).
+The research matrix and the claims are published as files: [research matrix](https://commonshade.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://commonshade.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://commonshade.asia/research/2026-11/city-ecosystems/confirmed.json).
 
 ### Correct or add to this profile
 
-Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://beattheheat.asia/corrections/) · [Join Common Shade](https://beattheheat.asia/join/)
+Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://commonshade.asia/corrections/) · [Join Common Shade](https://commonshade.asia/join/)
 
 ---
-Human edition: https://beattheheat.asia/cities/dhaka/who-is-doing-what/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/dhaka/who-is-doing-what/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

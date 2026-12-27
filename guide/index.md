@@ -1,5 +1,5 @@
 Title: How to use this site | Common Shade
-Address: https://beattheheat.asia/guide/
+Address: https://commonshade.asia/guide/
 Updated: 2026-12-13
 Licence: CC BY 4.0
 
@@ -28,9 +28,9 @@ Common Shade maps how extreme heat harms health, income and homes across Asia, a
 
 For a room of officials, funders or NGO staff. One screen, small groups, and decisions recorded at the end.
 
-[Print the workshop guide ↗](https://beattheheat.asia/print/workshop-guide/)
+[Print the workshop guide ↗](https://commonshade.asia/print/workshop-guide/)
 
-**Leading a community group or workers’ organisation?** The same 90 minutes in plain language: start from what people know, find what you can do yourselves, and agree what to ask of partners. [Print the community version ↗](https://beattheheat.asia/print/community-workshop-guide/)
+**Leading a community group or workers’ organisation?** The same 90 minutes in plain language: start from what people know, find what you can do yourselves, and agree what to ask of partners. [Print the community version ↗](https://commonshade.asia/print/community-workshop-guide/)
 
 ## Good to know
 
@@ -45,4 +45,4 @@ For a room of officials, funders or NGO staff. One screen, small groups, and dec
 - Every section also has a plain-text page, and many have a printable one-pager.
 
 ---
-Human edition: https://beattheheat.asia/guide/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/guide/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

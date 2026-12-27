@@ -1,5 +1,5 @@
 Title: State of the field
-Address: https://beattheheat.asia/whats-new/
+Address: https://commonshade.asia/whats-new/
 Updated: 2026-12-11
 Licence: CC BY 4.0
 
@@ -11,7 +11,7 @@ News and evidence
 
 A monthly briefing on heat resilience in South and Southeast Asia: one argument about what changed, what the evidence establishes, what it could mean for decisions, and what to watch next.
 
-Next edition planned for December 2026, covering 1 to 31 December 2026. It plans to set what was promised beside how the heat season went, place by place, where checked sources allow it. It appears only once reviewed and published. Follow without an account[Editions feed (Atom)](https://beattheheat.asia/whats-new/feed.xml)[Calendar of scheduled dates](https://beattheheat.asia/signals/calendar.ics)[Signals feed](https://beattheheat.asia/signals/feed.xml)
+Next edition planned for December 2026, covering 1 to 31 December 2026. It plans to set what was promised beside how the heat season went, place by place, where checked sources allow it. It appears only once reviewed and published. Follow without an account[Editions feed (Atom)](https://commonshade.asia/whats-new/feed.xml)[Calendar of scheduled dates](https://commonshade.asia/signals/calendar.ics)[Signals feed](https://commonshade.asia/signals/feed.xml)
 
 Latest published editionNovember 2026
 
@@ -25,7 +25,7 @@ Latest published editionNovember 2026
 
 Updated on Signals since this editionSteps that the Signals records cited here date after this edition's evidence cut-off, as Signals reads them today. The edition's own text stays as published.
 
-- **1 December 2026** · Takes effect: Mandatory heat stress measures for outdoor work, including drinking water [See the current record](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026--d-rule)
+- **1 December 2026** · Takes effect: Mandatory heat stress measures for outdoor work, including drinking water [See the current record](https://commonshade.asia/signals/#sig-singapore-mandatory-heat-measures-2026--d-rule)
 
 ### The argument
 
@@ -43,7 +43,7 @@ This month's most consequential date falls just after the cut-off: on 1 December
 - [Opportunity](#opportunity): Making a workplace heat rule checkable.
 - [Open question](#question): When a heat rule for outdoor work takes effect, what public record would show whether it reaches subcontracted and migrant workers?
 
-[Download the briefing (.md)](https://beattheheat.asia/whats-new/2026-11/briefing.md)[Open in WhatsApp](https://wa.me/?text=*State%20of%20the%20field%3A%20November%202026*%0A_A%20heat%20rule%20for%20outdoor%20work%20is%20scheduled%20to%20take%20effect%3B%20whether%20rules%20reach%20workers%20is%20not%20yet%20visible_%0A%0ASingapore's%20heat%20stress%20measures%20for%20outdoor%20work%2C%20announced%20on%2028%20August%202026%2C%20are%20scheduled%20to%20become%20mandatory%20on%201%20December%202026.%20Two%20further%20developments%20on%20heat%20at%20work%20were%20reviewed%20this%20month%2C%20but%20rest%20on%20secondary%20reports.%20None%20of%20this%20yet%20shows%20whether%20rules%20are%20applied%20on%20worksites%2C%20or%20whom%20they%20reach.%0A%0A%E2%80%A2%20Singapore's%20heat%20stress%20measures%20for%20outdoor%20work%20become%20mandatory%20on%201%20December%0A%E2%80%A2%20The%20Philippines%20issues%20heat%20stress%20guidelines%20and%20compensation%20rules%2C%20as%20reported%0A%E2%80%A2%20A%20survey%20of%20outdoor%20workers%20in%20Viet%20Nam%20shows%20why%20the%20question%20matters%0A%E2%80%A2%20Open%20question%3A%20When%20a%20heat%20rule%20for%20outdoor%20work%20takes%20effect%2C%20what%20public%20record%20would%20show%20whether%20it%20reaches%20subcontracted%20and%20migrant%20workers%3F%0A%0ARead%20it%20with%20its%20sources%3A%20https%3A%2F%2Fbeattheheat.asia%2Fwhats-new%2F2026-11%2F)
+[Download the briefing (.md)](https://commonshade.asia/whats-new/2026-11/briefing.md)[Open in WhatsApp](https://wa.me/?text=*State%20of%20the%20field%3A%20November%202026*%0A_A%20heat%20rule%20for%20outdoor%20work%20is%20scheduled%20to%20take%20effect%3B%20whether%20rules%20reach%20workers%20is%20not%20yet%20visible_%0A%0ASingapore's%20heat%20stress%20measures%20for%20outdoor%20work%2C%20announced%20on%2028%20August%202026%2C%20are%20scheduled%20to%20become%20mandatory%20on%201%20December%202026.%20Two%20further%20developments%20on%20heat%20at%20work%20were%20reviewed%20this%20month%2C%20but%20rest%20on%20secondary%20reports.%20None%20of%20this%20yet%20shows%20whether%20rules%20are%20applied%20on%20worksites%2C%20or%20whom%20they%20reach.%0A%0A%E2%80%A2%20Singapore's%20heat%20stress%20measures%20for%20outdoor%20work%20become%20mandatory%20on%201%20December%0A%E2%80%A2%20The%20Philippines%20issues%20heat%20stress%20guidelines%20and%20compensation%20rules%2C%20as%20reported%0A%E2%80%A2%20A%20survey%20of%20outdoor%20workers%20in%20Viet%20Nam%20shows%20why%20the%20question%20matters%0A%E2%80%A2%20Open%20question%3A%20When%20a%20heat%20rule%20for%20outdoor%20work%20takes%20effect%2C%20what%20public%20record%20would%20show%20whether%20it%20reaches%20subcontracted%20and%20migrant%20workers%3F%0A%0ARead%20it%20with%20its%20sources%3A%20https%3A%2F%2Fcommonshade.asia%2Fwhats-new%2F2026-11%2F)
 
 Choose a role to see its question from this edition and where to start. The choice stays in this browser and the address.
 
@@ -80,7 +80,7 @@ What would strengthen or change this reading
 
 Inspection or enforcement reports after 1 December 2026, and the legal text that sets the duties.
 
-[The Signals record](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)
+[The Signals record](https://commonshade.asia/signals/#sig-singapore-mandatory-heat-measures-2026)[Heat-safe work](https://commonshade.asia/actions/#heatrules)
 
 #### The Philippines issues heat stress guidelines and compensation rules, as reported
 
@@ -113,7 +113,7 @@ What would strengthen or change this reading
 
 The advisory texts, and compensation claims for heat illness being filed and paid.
 
-[The Signals record](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026)[Heat-ready social security](https://beattheheat.asia/briefs/heat-ready-social-security/)
+[The Signals record](https://commonshade.asia/signals/#sig-philippines-heat-stress-advisories-2026)[Heat-ready social security](https://commonshade.asia/briefs/heat-ready-social-security/)
 
 #### A survey of outdoor workers in Viet Nam shows why the question matters
 
@@ -140,7 +140,7 @@ What would strengthen or change this reading
 
 The original study, with its sampling and questions, and whether Viet Nam's labour or social protection rules add heat.
 
-[The Signals record](https://beattheheat.asia/signals/#sig-viet-nam-outdoor-workers-2026)[Ho Chi Minh City](https://beattheheat.asia/cities/hochiminh/)
+[The Signals record](https://commonshade.asia/signals/#sig-viet-nam-outdoor-workers-2026)[Ho Chi Minh City](https://commonshade.asia/cities/hochiminh/)
 
 ### An opportunity the evidence supports [#](#opportunity)
 
@@ -187,7 +187,7 @@ A possible arrangement, for discussion. No organisation has agreed to it.
 
 **A next question to check locally**: Ask the labour inspectorate where you work whether heat measures are part of its inspections, and whether its findings are published.
 
-[Heat-safe work](https://beattheheat.asia/actions/#heatrules)[Heat-ready social security](https://beattheheat.asia/briefs/heat-ready-social-security/)[Heat Tool Finder](https://beattheheat.asia/heat-tools/)
+[Heat-safe work](https://commonshade.asia/actions/#heatrules)[Heat-ready social security](https://commonshade.asia/briefs/heat-ready-social-security/)[Heat Tool Finder](https://commonshade.asia/heat-tools/)
 
 ### A question that matters for action [#](#question)
 
@@ -213,7 +213,7 @@ The source behind what is known
 
 Original source, 28 August 2026 · Content checked 15 November 2026
 
-Revisiting the October 2026 question[How do heat-health pilots in Southeast Asia keep their institutional footing once their first funding ends?](https://beattheheat.asia/whats-new/2026-10/#question)
+Revisiting the October 2026 question[How do heat-health pilots in Southeast Asia keep their institutional footing once their first funding ends?](https://commonshade.asia/whats-new/2026-10/#question)
 
 **New evidence**: None was added to the knowledge base by the cut-off.
 
@@ -221,13 +221,13 @@ Revisiting the October 2026 question[How do heat-health pilots in Southeast Asia
 
 **Still unresolved**: Which parts of a pilot continue after the first grant, and who pays for them.
 
-[The Singapore record](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026)
+[The Singapore record](https://commonshade.asia/signals/#sig-singapore-mandatory-heat-measures-2026)
 
 ### What to watch [#](#watch)
 
-- **Singapore's measures after 1 December 2026**Evidence that would matter: Inspection or enforcement reports, and the legal text. [Signals](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026)
-- **The Philippines advisories**Evidence that would matter: The advisory texts, with coverage and effective dates. [Signals](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026)
-- **COP31's outcome on health and heat**Evidence that would matter: The closing synthesis on Signals, written only after review. [The COP31 watch](https://beattheheat.asia/signals/#cop31)
+- **Singapore's measures after 1 December 2026**Evidence that would matter: Inspection or enforcement reports, and the legal text. [Signals](https://commonshade.asia/signals/#sig-singapore-mandatory-heat-measures-2026)
+- **The Philippines advisories**Evidence that would matter: The advisory texts, with coverage and effective dates. [Signals](https://commonshade.asia/signals/#sig-philippines-heat-stress-advisories-2026)
+- **COP31's outcome on health and heat**Evidence that would matter: The closing synthesis on Signals, written only after review. [The COP31 watch](https://commonshade.asia/signals/#cop31)
 
 ### For your work [#](#readers)
 
@@ -245,7 +245,7 @@ One question each, drawn from this edition's evidence.
 
 Signals now tracks each commitment deliverable by deliverable, with what the evidence confirms. Every city page has heat today and heat over time, with a check that withdrew Bangkok's daytime trends after a change at the station. A policy brief sets out how social security could cushion lost work in the heat.
 
-[Signals](https://beattheheat.asia/signals/)[Heat-ready social security](https://beattheheat.asia/briefs/heat-ready-social-security/)[Corrections](https://beattheheat.asia/corrections/)[The full record of changes, on Growing](https://beattheheat.asia/growing/)
+[Signals](https://commonshade.asia/signals/)[Heat-ready social security](https://commonshade.asia/briefs/heat-ready-social-security/)[Corrections](https://commonshade.asia/corrections/)[The full record of changes, on Growing](https://commonshade.asia/growing/)
 
 ### Sources [#](#sources)
 
@@ -253,25 +253,25 @@ Signals now tracks each commitment deliverable by deliverable, with what the evi
 
 28 August 2026 · Original source · At this edition: Content checked 15 November 2026 · Checked again 7 December 2026
 
-The record this came from has changed since this edition: [see the current record](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026).
+The record this came from has changed since this edition: [see the current record](https://commonshade.asia/signals/#sig-singapore-mandatory-heat-measures-2026).
 
 - [Rajah & Tann Asia, 2026: Heat stress management framework to be enhanced from 1 December 2026](https://www.rajahtannasia.com/viewpoints/heat-stress-management-framework-to-be-enhanced-from-1-december-2026/)
 
 2026 · Secondary report · At this edition: Content checked 15 November 2026
 
-The record this came from has changed since this edition: [see the current record](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026).
+The record this came from has changed since this edition: [see the current record](https://commonshade.asia/signals/#sig-singapore-mandatory-heat-measures-2026).
 
 - [Daily Tribune, 2026: DOLE issues workplace heat stress guidelines](https://tribune.net.ph/2026/10/27/dole-issues-workplace-heat-stress-guidelines)
 
 27 October 2026 · Secondary report · At this edition: Content checked 15 November 2026
 
-The record this came from has changed since this edition: [see the current record](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026).
+The record this came from has changed since this edition: [see the current record](https://commonshade.asia/signals/#sig-philippines-heat-stress-advisories-2026).
 
 - [Daily Tribune, 2026: DOLE sets compensation rules for heat-related illnesses](https://tribune.net.ph/2026/10/24/dole-sets-compensation-rules-for-heat-related-illnesses)
 
 24 October 2026 · Secondary report · At this edition: Content checked 15 November 2026
 
-The record this came from has changed since this edition: [see the current record](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026).
+The record this came from has changed since this edition: [see the current record](https://commonshade.asia/signals/#sig-philippines-heat-stress-advisories-2026).
 
 - [Ministry of Agriculture and Environment, Viet Nam, 2026: 94% of outdoor workers report heat-related health problems: UNDP report](https://en.mae.gov.vn/94-of-outdoor-workers-report-heatrelated-health-problems-undp-report-9432.htm)
 
@@ -285,9 +285,9 @@ First published.
 
 ## All editions
 
-- [November 2026A heat rule for outdoor work is scheduled to take effect; whether rules reach workers is not yet visible](https://beattheheat.asia/whats-new/2026-11/)Reporting period 1 to 15 November 2026 · Evidence cut-off 15 November 2026 · Published 16 November 2026
+- [November 2026A heat rule for outdoor work is scheduled to take effect; whether rules reach workers is not yet visible](https://commonshade.asia/whats-new/2026-11/)Reporting period 1 to 15 November 2026 · Evidence cut-off 15 November 2026 · Published 16 November 2026
 
-- [October 2026Support announced for the work between institutions, with amounts and delivery still to show](https://beattheheat.asia/whats-new/2026-10/)Reporting period 1 to 31 October 2026 · Evidence cut-off 31 October 2026 · Published 31 October 2026 · Revised 16 November 2026 · Corrected
+- [October 2026Support announced for the work between institutions, with amounts and delivery still to show](https://commonshade.asia/whats-new/2026-10/)Reporting period 1 to 31 October 2026 · Evidence cut-off 31 October 2026 · Published 31 October 2026 · Revised 16 November 2026 · Corrected
 
 Editions appear here only once reviewed and published; a month passing does not create one.
 
@@ -297,17 +297,17 @@ Every open question the briefing has asked, oldest first, with what later editio
 
 - Asked in October 2026
 
-[How do heat-health pilots in Southeast Asia keep their institutional footing once their first funding ends?](https://beattheheat.asia/whats-new/2026-10/#question)
+[How do heat-health pilots in Southeast Asia keep their institutional footing once their first funding ends?](https://commonshade.asia/whats-new/2026-10/#question)
 
 Revisited in November 2026. New evidence: None was added to the knowledge base by the cut-off. Did the reading change? No: the reading in October stands. Still unresolved: Which parts of a pilot continue after the first grant, and who pays for them.
 
 - Asked in November 2026
 
-[When a heat rule for outdoor work takes effect, what public record would show whether it reaches subcontracted and migrant workers?](https://beattheheat.asia/whats-new/2026-11/#question)
+[When a heat rule for outdoor work takes effect, what public record would show whether it reaches subcontracted and migrant workers?](https://commonshade.asia/whats-new/2026-11/#question)
 
 Asked in the latest edition; the next edition can revisit it.
 
-State of the field brings a few selected developments together into one argument, with its limits stated. [Signals](https://beattheheat.asia/signals/) follows each outside development on its own, with what the evidence confirms. [Watch Common Shade grow](https://beattheheat.asia/growing/) records every change to Common Shade. [The evidence map](https://beattheheat.asia/evidence-map/) examines the knowledge base: what is studied and what is not.
+State of the field brings a few selected developments together into one argument, with its limits stated. [Signals](https://commonshade.asia/signals/) follows each outside development on its own, with what the evidence confirms. [Watch Common Shade grow](https://commonshade.asia/growing/) records every change to Common Shade. [The evidence map](https://commonshade.asia/evidence-map/) examines the knowledge base: what is studied and what is not.
 
 How an edition is made
 
@@ -325,4 +325,4 @@ Monthly updates to the records behind the site, newest first. The latest covers 
 - **October 2026**: 9 new or updated records, 2 held back for checking. Bangladesh’s first urban heatwave action plan, for Narayanganj; The first Global Heat Forum, in Bangkok; Support for the Southeast Asia Heat Health Hub’s next stage; A South Asia climate–health desk and a heat research consortium; How do heat-health pilots keep their footing once funding ends?; Bangladesh, 3 other South Asian countries launch new initiative to tackle extreme heat…
 
 ---
-Human edition: https://beattheheat.asia/whats-new/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/whats-new/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

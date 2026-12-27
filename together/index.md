@@ -1,5 +1,5 @@
 Title: Make it work together: protection in a place | Common Shade
-Address: https://beattheheat.asia/together/
+Address: https://commonshade.asia/together/
 Updated: 2026-12-13
 Licence: CC BY 4.0
 
@@ -9,9 +9,9 @@ How do we make it work together?
 
 A rest point needs a site, water, someone to open it and money: four owners.
 
-**Then:** [Find who is already at work](https://beattheheat.asia/heat-network/)
+**Then:** [Find who is already at work](https://commonshade.asia/heat-network/)
 
-[Next stop: Who could we work with?](https://beattheheat.asia/heat-network/)
+[Next stop: Who could we work with?](https://commonshade.asia/heat-network/)
 
 Make it work together
 
@@ -34,4 +34,4 @@ The simulation needs JavaScript.
 What this is built on
 
 ---
-Human edition: https://beattheheat.asia/together/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/together/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

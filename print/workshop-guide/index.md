@@ -1,5 +1,5 @@
 Title: Using Common Shade in a 90-minute workshop | Common Shade one-pager
-Address: https://beattheheat.asia/print/workshop-guide/
+Address: https://commonshade.asia/print/workshop-guide/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -52,19 +52,19 @@ How five cities organise for heat | Mechanisms to adapt, and what to check befor
 - Check the projector shows small text clearly.
 - Decide who records what is agreed.
 
-**Start here:** beattheheat.asia/guide/ · **The tools:** beattheheat.asia/a-week-in-the-heat/ · /plan/ · /together/
+**Start here:** commonshade.asia/guide/ · **The tools:** commonshade.asia/a-week-in-the-heat/ · /plan/ · /together/
 
 ## Sources
 
-- Common Shade: how to use this site. [beattheheat.asia/guide](https://beattheheat.asia/guide/)
+- Common Shade: how to use this site. [commonshade.asia/guide](https://commonshade.asia/guide/)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/guide
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/guide
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-27; check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-27; check the live page for updates.
 
-beattheheat.asia/guide
+commonshade.asia/guide
 
 ---
-Human edition: https://beattheheat.asia/print/workshop-guide/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/workshop-guide/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

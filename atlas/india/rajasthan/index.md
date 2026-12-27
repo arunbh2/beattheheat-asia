@@ -1,11 +1,11 @@
 Title: Rajasthan: how the hot season has changed
-Address: https://beattheheat.asia/atlas/india/rajasthan/
+Address: https://commonshade.asia/atlas/india/rajasthan/
 Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Rajasthan, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 
-Understand · [India, district by district](https://beattheheat.asia/atlas/india/)
+Understand · [India, district by district](https://commonshade.asia/atlas/india/)
 
 # Rajasthan: how the hot season has changed
 
@@ -29,7 +29,7 @@ Held back here
 
 Nights above 26 °C; Nights above 30 °C. Not shown here: the record and the observations disagree by more than the test allows.
 
-[Download the districts as CSV](https://beattheheat.asia/atlas/india/rajasthan/districts.csv) · [Print this state on two pages](https://beattheheat.asia/print/atlas-india-rajasthan/)
+[Download the districts as CSV](https://commonshade.asia/atlas/india/rajasthan/districts.csv) · [Print this state on two pages](https://commonshade.asia/print/atlas-india-rajasthan/)
 
 ## District by district
 
@@ -583,19 +583,19 @@ Meeting both lines is not a measure of risk, need or any government's work, and 
 
 ## Heat action plans in the archive
 
-- [Rajasthan: State Action Plan on Climate Change and Human Health](https://beattheheat.asia/resources/heat-action-plans/india/#IN-RJ-STATE-RJ-HEALTH-2022-27) State-wide · state · 2022-27
-- [Draft Heat Action Plan: India's First Climate Resilience Heat Action Plan for Rural Settings](https://beattheheat.asia/resources/heat-action-plans/india/#IN-RJ-STATE-RJ-2017) State-wide · state · 2017
-- [Heat Wave Action Plan: Alwar](https://beattheheat.asia/resources/heat-action-plans/india/#IN-RJ-DISTRICT-ALWAR-UNDATED) Alwar · district · undated
-- [Heat Wave Action Plan: Banswara](https://beattheheat.asia/resources/heat-action-plans/india/#IN-RJ-DISTRICT-BANSWARA-UNDATED) Banswara · district · undated
-- [Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-RJ-DISTRICT-BARMER-2025) Barmer · district · 2025
-- [Churu Heat Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-RJ-CITY-CHURU-UNDATED) Churu · city · undated
-- [Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-RJ-DISTRICT-DEEG-2025) Deeg · district · 2025
-- [Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-RJ-DISTRICT-DHAULPUR-2025-26) Dhaulpur · district · 2025-26
-- [Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-RJ-DISTRICT-DUNGARPUR-2025) Dungarpur · district · 2025
-- [Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-RJ-DISTRICT-HANUMANGARH-2025) Hanumangarh · district · 2025
-- [Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-RJ-DISTRICT-PALI-2025) Pali · district · 2025
+- [Rajasthan: State Action Plan on Climate Change and Human Health](https://commonshade.asia/resources/heat-action-plans/india/#IN-RJ-STATE-RJ-HEALTH-2022-27) State-wide · state · 2022-27
+- [Draft Heat Action Plan: India's First Climate Resilience Heat Action Plan for Rural Settings](https://commonshade.asia/resources/heat-action-plans/india/#IN-RJ-STATE-RJ-2017) State-wide · state · 2017
+- [Heat Wave Action Plan: Alwar](https://commonshade.asia/resources/heat-action-plans/india/#IN-RJ-DISTRICT-ALWAR-UNDATED) Alwar · district · undated
+- [Heat Wave Action Plan: Banswara](https://commonshade.asia/resources/heat-action-plans/india/#IN-RJ-DISTRICT-BANSWARA-UNDATED) Banswara · district · undated
+- [Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-RJ-DISTRICT-BARMER-2025) Barmer · district · 2025
+- [Churu Heat Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-RJ-CITY-CHURU-UNDATED) Churu · city · undated
+- [Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-RJ-DISTRICT-DEEG-2025) Deeg · district · 2025
+- [Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-RJ-DISTRICT-DHAULPUR-2025-26) Dhaulpur · district · 2025-26
+- [Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-RJ-DISTRICT-DUNGARPUR-2025) Dungarpur · district · 2025
+- [Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-RJ-DISTRICT-HANUMANGARH-2025) Hanumangarh · district · 2025
+- [Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-RJ-DISTRICT-PALI-2025) Pali · district · 2025
 
-From the [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
+From the [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
 
 ## What to check locally
 
@@ -613,7 +613,7 @@ From the [India heat action plan archive](https://beattheheat.asia/resources/hea
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=state-rajasthan)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=state-rajasthan)
 
 ## How the figures were made
 
@@ -659,4 +659,4 @@ Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ
 Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Each line is a counting line with its source, not a medical limit or a safety threshold.
 
 ---
-Human edition: https://beattheheat.asia/atlas/india/rajasthan/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/atlas/india/rajasthan/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

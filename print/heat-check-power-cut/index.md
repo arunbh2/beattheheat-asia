@@ -1,5 +1,5 @@
 Title: What still protects people when the electricity fails? | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/heat-check-power-cut/
+Address: https://commonshade.asia/print/heat-check-power-cut/
 Updated: 2026-12-22
 Licence: CC BY 4.0
 
@@ -68,13 +68,13 @@ An efficient air conditioner can be a good purchase and still leave a room hot a
 - German Red Cross and Viet Nam Red Cross, Installation and management of community cooling centres (2021). [drk.de/fileadmin/user_upload/02_Hilfe_weltweit/023_Was_wir_tun/Gesundheit/Community_Cooling_Centre_Manual.pdf](https://www.drk.de/fileadmin/user_upload/02_Hilfe_weltweit/023_Was_wir_tun/Gesundheit/Community_Cooling_Centre_Manual.pdf)
 - WRI India, From heat stress to health security: prioritising solar-powered health facilities in Jharkhand (2026). [wri-india.org/perspectives/heat-stress-health-security-prioritising-solar-powered-health-facilities-jharkhand](https://wri-india.org/perspectives/heat-stress-health-security-prioritising-solar-powered-health-facilities-jharkhand)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/plan/investment/compare/#when-power-fails
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/plan/investment/compare/#when-power-fails
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/plan/investment/compare/#when-power-fails
+commonshade.asia/plan/investment/compare/#when-power-fails
 
 ---
-Human edition: https://beattheheat.asia/print/heat-check-power-cut/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/heat-check-power-cut/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

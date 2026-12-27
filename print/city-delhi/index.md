@@ -1,5 +1,5 @@
 Title: Extreme heat in Delhi | Common Shade one-pager
-Address: https://beattheheat.asia/print/city-delhi/
+Address: https://commonshade.asia/print/city-delhi/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -60,7 +60,7 @@ Listing does not imply partnership, affiliation or endorsement.
 - Does it have legal backing, so departments are required to act?
 - Does it count indoor and night-time heat, not only daytime highs?
 
-**Official warnings:** India Meteorological Department · **Today’s heat and the week ahead:** beattheheat.asia/#city-delhi
+**Official warnings:** India Meteorological Department · **Today’s heat and the week ahead:** commonshade.asia/#city-delhi
 
 ## Sources
 
@@ -72,13 +72,13 @@ Listing does not imply partnership, affiliation or endorsement.
 - Ministry of Health and Family Welfare, reply in India’s Rajya Sabha, 2024. [rsdebate.nic.in/bitstream/123456789/750681/1/PQ_265_06082024_U1693_p358_p362.pdf](https://rsdebate.nic.in/bitstream/123456789/750681/1/PQ_265_06082024_U1693_p358_p362.pdf)
 - Centre for Policy Research, 2023. [cprindia.org/briefsreports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action](https://cprindia.org/briefsreports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action/)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/story/#city-delhi
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/story/#city-delhi
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-27; check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-27; check the live page for updates.
 
-beattheheat.asia/story/#city-delhi
+commonshade.asia/story/#city-delhi
 
 ---
-Human edition: https://beattheheat.asia/print/city-delhi/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/city-delhi/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

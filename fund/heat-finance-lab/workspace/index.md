@@ -1,5 +1,5 @@
 Title: Build your financing proposition · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/workspace/
+Address: https://commonshade.asia/fund/heat-finance-lab/workspace/
 Updated: 2026-12-16
 Licence: CC BY 4.0
 
@@ -16,4 +16,4 @@ Educational pilot. No independent professional review has taken place yet. Educa
 Loading the workspace…
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/workspace/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/workspace/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

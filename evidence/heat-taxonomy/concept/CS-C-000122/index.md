@@ -1,11 +1,11 @@
 Title: Heat early warning service · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000122/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Heat early warning service: A standing service that forecasts heat and issues warnings with advice. A single warning issued is an event, recorded separately.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -25,19 +25,19 @@ Records classified with this term by a recorded decision: 7 in all. A classifica
 
 ### Other records (7)
 
-- [BMD Heat Wave Warnings](https://beattheheat.asia/heat-tools/bmd/)
+- [BMD Heat Wave Warnings](https://commonshade.asia/heat-tools/bmd/)
 The record's own resource_type field reads "warning_service", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Nepal DHM Weather and Heat-Wave Bulletins](https://beattheheat.asia/heat-tools/dhm/)
+- [Nepal DHM Weather and Heat-Wave Bulletins](https://commonshade.asia/heat-tools/dhm/)
 The record's own resource_type field reads "warning_service", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [IMD Heat Wave Guidance](https://beattheheat.asia/heat-tools/imd/)
+- [IMD Heat Wave Guidance](https://commonshade.asia/heat-tools/imd/)
 The record's own resource_type field reads "warning_service", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [IMD ENSO and IOD update bulletin](https://beattheheat.asia/heat-tools/imd_enso/)
+- [IMD ENSO and IOD update bulletin](https://commonshade.asia/heat-tools/imd_enso/)
 The record's own resource_type field reads "warning_service", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [IMD extended range forecast](https://beattheheat.asia/heat-tools/imd_erf/)
+- [IMD extended range forecast](https://commonshade.asia/heat-tools/imd_erf/)
 The record's own resource_type field reads "warning_service", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [NOAA ENSO Diagnostic Discussion and probabilities](https://beattheheat.asia/heat-tools/noaa_enso/)
+- [NOAA ENSO Diagnostic Discussion and probabilities](https://commonshade.asia/heat-tools/noaa_enso/)
 The record's own resource_type field reads "warning_service", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Singapore Heat Stress Advisory](https://beattheheat.asia/heat-tools/sg/)
+- [Singapore Heat Stress Advisory](https://commonshade.asia/heat-tools/sg/)
 The record's own resource_type field reads "warning_service", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
@@ -48,14 +48,14 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Information and warning](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000121/)
+- [Information and warning](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000121/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Enable early action](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000104/)
-- [Heat-health warning threshold](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000240/)
+- [Enable early action](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000104/)
+- [Heat-health warning threshold](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000240/)
 
 Narrower
 
@@ -73,9 +73,9 @@ None recorded.
 
 This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/)
-- [The action and its break points](https://beattheheat.asia/actions/)
-- [The solutions library](https://beattheheat.asia/solutions/)
+- [The glossary entry](https://commonshade.asia/glossary/)
+- [The action and its break points](https://commonshade.asia/actions/)
+- [The solutions library](https://commonshade.asia/solutions/)
 
 ## What this edition does not answer yet
 
@@ -94,7 +94,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -104,7 +104,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/), identifier CS-C-000122
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000122&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000122 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000122&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000122 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000122/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

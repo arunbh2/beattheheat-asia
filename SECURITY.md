@@ -5,7 +5,7 @@ Common Shade is a static website with no accounts, no database and no visitor da
 ## Reporting a problem
 
 1. Preferred: if this repository's **Security** tab shows **Report a vulnerability**, use it. The report is private.
-2. Otherwise, use the [corrections page](https://beattheheat.asia/corrections/) to say that you have a security report and how to reach you. Please leave the details out of that first message, and out of public issues.
+2. Otherwise, use the [corrections page](https://commonshade.asia/corrections/) to say that you have a security report and how to reach you. Please leave the details out of that first message, and out of public issues.
 
 Helpful to include once a private channel is open: the address or file, what happens, and the steps to repeat it. Please do not include anyone's personal information, and do not test in ways that slow the site for others.
 

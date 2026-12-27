@@ -1,11 +1,11 @@
 Title: Cool roof · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000113/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Cool roof: A roof that reflects sunlight and releases heat, often by a light coating.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -25,39 +25,39 @@ Records classified with this term by a recorded decision: 14 in all. A classific
 
 ### Businesses (13)
 
-- [AkzoNobel / Dulux - Singapore roof line](https://beattheheat.asia/heat-economy/businesses/akzonobel/)
+- [AkzoNobel / Dulux - Singapore roof line](https://commonshade.asia/heat-economy/businesses/akzonobel/)
 The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Asian Paints - SmartCare roof line](https://beattheheat.asia/heat-economy/businesses/asianpaints/)
+- [Asian Paints - SmartCare roof line](https://commonshade.asia/heat-economy/businesses/asianpaints/)
 The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Berger Paints India - Roof Kool & Seal](https://beattheheat.asia/heat-economy/businesses/berger/)
+- [Berger Paints India - Roof Kool & Seal](https://commonshade.asia/heat-economy/businesses/berger/)
 The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Everest Industries - cool roofing](https://beattheheat.asia/heat-economy/businesses/everest-roofing/)
+- [Everest Industries - cool roofing](https://commonshade.asia/heat-economy/businesses/everest-roofing/)
 The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [i2Cool](https://beattheheat.asia/heat-economy/businesses/i2cool/)
+- [i2Cool](https://commonshade.asia/heat-economy/businesses/i2cool/)
 The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Indigo Paints - Leakproof Emulsion](https://beattheheat.asia/heat-economy/businesses/indigo-paints/)
+- [Indigo Paints - Leakproof Emulsion](https://commonshade.asia/heat-economy/businesses/indigo-paints/)
 The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Kansai Nerolac - Perma No Heat](https://beattheheat.asia/heat-economy/businesses/kansai-nerolac/)
+- [Kansai Nerolac - Perma No Heat](https://commonshade.asia/heat-economy/businesses/kansai-nerolac/)
 The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Mahila Housing Trust - cool roofs](https://beattheheat.asia/heat-economy/businesses/mahila-housing-trust/)
+- [Mahila Housing Trust - cool roofs](https://commonshade.asia/heat-economy/businesses/mahila-housing-trust/)
 The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Nippon Paint - India cool-roof line](https://beattheheat.asia/heat-economy/businesses/nippon/)
+- [Nippon Paint - India cool-roof line](https://commonshade.asia/heat-economy/businesses/nippon/)
 The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Pidilite Industries - Dr. Fixit Roofseal](https://beattheheat.asia/heat-economy/businesses/pidilite/)
+- [Pidilite Industries - Dr. Fixit Roofseal](https://commonshade.asia/heat-economy/businesses/pidilite/)
 The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Radi-Cool](https://beattheheat.asia/heat-economy/businesses/radi-cool/)
+- [Radi-Cool](https://commonshade.asia/heat-economy/businesses/radi-cool/)
 The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [SPACECOOL](https://beattheheat.asia/heat-economy/businesses/spacecool/)
+- [SPACECOOL](https://commonshade.asia/heat-economy/businesses/spacecool/)
 The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 1 more in this group.
 
 ### Other records (1)
 
-- [Cool roof](https://beattheheat.asia/glossary/#coolroof)
+- [Cool roof](https://commonshade.asia/glossary/#coolroof)
 The record's own id field reads "cool roof" and "coolroof", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
-Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
+Every record is listed in the [record index](https://commonshade.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -67,13 +67,13 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Built-environment measure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/)
+- [Built-environment measure](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000111/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Reduce solar exposure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000097/)
+- [Reduce solar exposure](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000097/)
 
 Narrower
 
@@ -89,7 +89,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/#coolroof)
+- [The glossary entry](https://commonshade.asia/glossary/#coolroof)
 
 ## What this edition does not answer yet
 
@@ -108,7 +108,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -118,7 +118,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/), identifier CS-C-000113
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000113&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000113 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000113&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000113 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000113/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

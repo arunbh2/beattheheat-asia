@@ -1,11 +1,11 @@
 Title: When the rains fail
-Address: https://beattheheat.asia/when-the-rains-fail/
+Address: https://commonshade.asia/when-the-rains-fail/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > What changed first: the rain, the water, the crops, or what a family could afford? A guide to following a dry season without assuming that drought explains it all.
 
-[Understand](https://beattheheat.asia/understand/) · Land, water and livelihoods
+[Understand](https://commonshade.asia/understand/) · Land, water and livelihoods
 
 # When the rains fail
 
@@ -13,9 +13,9 @@ The rain has returned. Why is the family still selling animals?
 
 Rain can come back in a week. A crop takes a season, a herd takes years, and a loan has its own dates. So it helps to keep three questions apart, and to leave room for the answer to be something other than drought.
 
-[Understand what changed](#what-changed)[Ask a better question](https://beattheheat.asia/what-is-changing/)[Plan a visit](https://beattheheat.asia/plan/field-check/)
+[Understand what changed](#what-changed)[Ask a better question](https://commonshade.asia/what-is-changing/)[Plan a visit](https://commonshade.asia/plan/field-check/)
 
-Already know the problem? [Plan a village meeting](https://beattheheat.asia/when-the-rains-fail/cluster-plan/) · [Money or feed is late](https://beattheheat.asia/when-the-rains-fail/who-can-act/) · [Test a tank, store or pump](https://beattheheat.asia/plan/will-it-work-here/) · [Check who still goes without](https://beattheheat.asia/when-the-rains-fail/recovery/)
+Already know the problem? [Plan a village meeting](https://commonshade.asia/when-the-rains-fail/cluster-plan/) · [Money or feed is late](https://commonshade.asia/when-the-rains-fail/who-can-act/) · [Test a tank, store or pump](https://commonshade.asia/plan/will-it-work-here/) · [Check who still goes without](https://commonshade.asia/when-the-rains-fail/recovery/)
 
 ## Three things that can change at different times
 
@@ -145,7 +145,7 @@ What is owed at the next sowing
 
 These numbers are here to teach. They don’t predict a harvest, and a real field depends on its soil, seed and water.
 
-[Print the season sheet](https://beattheheat.asia/print/season-sheet/)
+[Print the season sheet](https://commonshade.asia/print/season-sheet/)
 
 ## From dry weather to next season, one link at a time
 
@@ -370,27 +370,27 @@ Heat belongs in this picture. Hot, dry air takes more water from soil, ponds, pl
 - **What has come back since the rain, and what hasn’t?** It keeps the weather and the family’s position apart.
 - **Who would tell this differently?** The person who fetches the water may not be the person who answers the door.
 
-Talking with one person about their own home? [Use the short conversation guide](https://beattheheat.asia/what-is-changing/). Nothing from this page goes with you. Or [read the dry-season questions aloud](https://beattheheat.asia/what-is-changing/#season), with nothing to fill in.
+Talking with one person about their own home? [Use the short conversation guide](https://commonshade.asia/what-is-changing/). Nothing from this page goes with you. Or [read the dry-season questions aloud](https://commonshade.asia/what-is-changing/#season), with nothing to fill in.
 
 ## Where to go from here
 
-- [How a household makes a living](https://beattheheat.asia/when-the-rains-fail/making-a-living/)
+- [How a household makes a living](https://commonshade.asia/when-the-rains-fail/making-a-living/)
 When one source of income goes, what else can the family rely on?
-- [Maharashtra: what can we establish about a place?](https://beattheheat.asia/when-the-rains-fail/maharashtra/)
+- [Maharashtra: what can we establish about a place?](https://commonshade.asia/when-the-rains-fail/maharashtra/)
 Drought orders and local rule across eleven districts, with what each record leaves out.
-- [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/)
+- [Will it work here?](https://commonshade.asia/plan/will-it-work-here/)
 A tank, a fodder bank, a women’s food business or a solar pump: what has to be true first?
-- [Can the money reach the right people in time?](https://beattheheat.asia/when-the-rains-fail/money-in-time/)
+- [Can the money reach the right people in time?](https://commonshade.asia/when-the-rains-fail/money-in-time/)
 Follow a made-up family through two dry seasons, and see what one late payment does.
-- [Who can act?](https://beattheheat.asia/when-the-rains-fail/who-can-act/)
+- [Who can act?](https://commonshade.asia/when-the-rains-fail/who-can-act/)
 Which part is missing, which office to ask, and what paper shows that help arrived.
-- [What can we agree today?](https://beattheheat.asia/when-the-rains-fail/cluster-plan/)
+- [What can we agree today?](https://commonshade.asia/when-the-rains-fail/cluster-plan/)
 One village problem, one next step, and what to leave out of the plan for now.
-- [Who is still going without?](https://beattheheat.asia/when-the-rains-fail/recovery/)
+- [Who is still going without?](https://commonshade.asia/when-the-rains-fail/recovery/)
 The bill is paid and the work is done. Count again, hamlet by hamlet.
-- [A farm between two rains](https://beattheheat.asia/cities/land-water-and-heat/#farm-dry-spell)
+- [A farm between two rains](https://commonshade.asia/cities/land-water-and-heat/#farm-dry-spell)
 Prepare a visit about one farm or a shared pond.
-- [Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/)
+- [Food, seeds and cold chains](https://commonshade.asia/understand/food-and-agriculture/)
 How heat moves from the field to the plate.
 
 ## What this rests on
@@ -423,7 +423,7 @@ Each line gives where it was studied and what it can’t show. The seasons, vill
 
 ## Where to go next
 
-- Who is paid when a season goes wrong, and who isn’t?[Read how heat insurance and financial protection work](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
+- Who is paid when a season goes wrong, and who isn’t?[Read how heat insurance and financial protection work](https://commonshade.asia/paying-when-heat-strikes/insurance/)
 
 ---
-Human edition: https://beattheheat.asia/when-the-rains-fail/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/when-the-rains-fail/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,11 +1,11 @@
 Title: Haryana: how the hot season has changed
-Address: https://beattheheat.asia/atlas/india/haryana/
+Address: https://commonshade.asia/atlas/india/haryana/
 Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Haryana, as a whole: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 
-Understand · [India, district by district](https://beattheheat.asia/atlas/india/)
+Understand · [India, district by district](https://commonshade.asia/atlas/india/)
 
 # Haryana: how the hot season has changed
 
@@ -33,7 +33,7 @@ Held back here
 
 Nights above 26 °C; Nights above 30 °C. Not shown here: the record and the observations disagree by more than the test allows.
 
-[Download the districts as CSV](https://beattheheat.asia/atlas/india/haryana/districts.csv) · [Print this state on two pages](https://beattheheat.asia/print/atlas-india-haryana/)
+[Download the districts as CSV](https://commonshade.asia/atlas/india/haryana/districts.csv) · [Print this state on two pages](https://commonshade.asia/print/atlas-india-haryana/)
 
 ## District by district
 
@@ -427,11 +427,11 @@ Meeting both lines is not a measure of risk, need or any government's work, and 
 
 ## Heat action plans in the archive
 
-- [Haryana: State Action Plan on Climate Change and Human Health](https://beattheheat.asia/resources/heat-action-plans/india/#IN-HR-STATE-HR-HEALTH-2022-27) State-wide · state · 2022-27
-- [Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-HR-STATE-HR-2019) State-wide · state · 2019
-- [Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-HR-STATE-HR-2017) State-wide · state · 2017
+- [Haryana: State Action Plan on Climate Change and Human Health](https://commonshade.asia/resources/heat-action-plans/india/#IN-HR-STATE-HR-HEALTH-2022-27) State-wide · state · 2022-27
+- [Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-HR-STATE-HR-2019) State-wide · state · 2019
+- [Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-HR-STATE-HR-2017) State-wide · state · 2017
 
-From the [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
+From the [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
 
 ## What to check locally
 
@@ -449,7 +449,7 @@ From the [India heat action plan archive](https://beattheheat.asia/resources/hea
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=state-haryana)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=state-haryana)
 
 ## How the figures were made
 
@@ -495,4 +495,4 @@ Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ
 Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Each line is a counting line with its source, not a medical limit or a safety threshold.
 
 ---
-Human edition: https://beattheheat.asia/atlas/india/haryana/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/atlas/india/haryana/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

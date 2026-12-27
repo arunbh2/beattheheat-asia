@@ -1,11 +1,11 @@
 Title: Evidence method · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000185/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000185/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Evidence method: How a finding was produced. The method shapes what a finding can show.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 How we know
 
@@ -43,18 +43,18 @@ Narrower
 
 A more specific idea inside this term. Use it to move down.
 
-- [Administrative record](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/)
-- [Community and local knowledge](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000190/)
-- [Controlled experiment](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000193/)
-- [Economic modelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000196/)
-- [Evidence synthesis](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000195/)
-- [Excess death estimate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000241/)
-- [Field measurement and observation](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000187/)
-- [Qualitative study](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000191/)
-- [Quasi-experimental evaluation](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000194/)
-- [Remote sensing](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000186/)
-- [Simulation modelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000188/)
-- [Survey](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000192/)
+- [Administrative record](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000189/)
+- [Community and local knowledge](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000190/)
+- [Controlled experiment](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000193/)
+- [Economic modelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000196/)
+- [Evidence synthesis](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000195/)
+- [Excess death estimate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000241/)
+- [Field measurement and observation](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000187/)
+- [Qualitative study](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000191/)
+- [Quasi-experimental evaluation](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000194/)
+- [Remote sensing](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000186/)
+- [Simulation modelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000188/)
+- [Survey](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000192/)
 
 ## Where the term comes from
 
@@ -64,7 +64,7 @@ A more specific idea inside this term. Use it to move down.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/)
+- [Where heat's costs land](https://commonshade.asia/heat-economy/where-costs-land/)
 
 ## What this edition does not answer yet
 
@@ -83,7 +83,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -93,7 +93,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000185/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000185/), identifier CS-C-000185
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000185&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000185 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000185&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000185 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000185/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000185/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

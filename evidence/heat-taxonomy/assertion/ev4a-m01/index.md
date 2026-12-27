@@ -1,17 +1,17 @@
 Title: The record's evidence rests on one field trial in Pathum Thani… · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-m01/
+Address: https://commonshade.asia/evidence/heat-taxonomy/assertion/ev4a-m01/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > The record's evidence rests on one field trial in Pathum Thani, Thailand, comparing trial shade structures built to imitate street market shelters with tree canopies.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Evidence statement
 
 # The record's evidence rests on one field trial in Pathum Thani, Thailand, comparing trial shade structures built to imitate street market shelters with tree canopies.
 
-[Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/) was studied in [A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate](https://www.mdpi.com/2071-1050/14/8/4653) (Sustainability (MDPI), 2022).
+[Public shade structures, sails and market/queue canopies](https://commonshade.asia/solutions/passive_public_shade_structures/) was studied in [A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate](https://www.mdpi.com/2071-1050/14/8/4653) (Sustainability (MDPI), 2022).
 
 **Subject**: solutions:passive_public_shade_structures
 
@@ -34,8 +34,8 @@ Evidence statement
 Each source with the place in it the statement rests on and its kind. A statement shows only while every source has passed the source check.
 
 - [A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate](https://www.mdpi.com/2071-1050/14/8/4653), Sustainability (MDPI) (2022). field trial; where: abstract.
-- [Common Shade record: Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/), Common Shade. Common Shade's own record; where: id=passive_public_shade_structures; field=effect[0].place.
-- [Common Shade record: Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/), Common Shade. Common Shade's own record; where: id=passive_public_shade_structures; field=effect[0].limitations.
+- [Common Shade record: Public shade structures, sails and market/queue canopies](https://commonshade.asia/solutions/passive_public_shade_structures/), Common Shade. Common Shade's own record; where: id=passive_public_shade_structures; field=effect[0].place.
+- [Common Shade record: Public shade structures, sails and market/queue canopies](https://commonshade.asia/solutions/passive_public_shade_structures/), Common Shade. Common Shade's own record; where: id=passive_public_shade_structures; field=effect[0].limitations.
 
 ## Notes on what was measured
 
@@ -64,8 +64,8 @@ Permanent ID: qualifier:d61-m04-outcome
 
 The terms this edition classifies the record with. A classification says what the record describes; it is not evidence that anything was delivered or worked.
 
-- [Shade structure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/)
-- [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/)
+- [Shade structure](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000112/)
+- [School and childcare](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000040/)
 
 ## Permanent ID
 
@@ -75,15 +75,15 @@ The ID and URI stay the same in every edition. A change to the statement's words
 
 **URI**: https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-m01
 
-**This page**: [https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-m01/](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-m01/)
+**This page**: [https://commonshade.asia/evidence/heat-taxonomy/assertion/ev4a-m01/](https://commonshade.asia/evidence/heat-taxonomy/assertion/ev4a-m01/)
 
 ## How to cite this statement
 
-Common Shade (2026). Evidence statement ev4a-m01. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-m01/
+Common Shade (2026). Evidence statement ev4a-m01. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://commonshade.asia/evidence/heat-taxonomy/assertion/ev4a-m01/
 
 ## If something here is wrong
 
-Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://beattheheat.asia/corrections/).
+Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://commonshade.asia/corrections/).
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-m01/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/assertion/ev4a-m01/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

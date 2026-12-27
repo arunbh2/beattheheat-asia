@@ -1,5 +1,5 @@
 Title: Heat, health and the ability to act
-Address: https://beattheheat.asia/heat-health-and-equity/
+Address: https://commonshade.asia/heat-health-and-equity/
 Updated: 2026-11-30
 Licence: CC BY 4.0
 
@@ -13,15 +13,15 @@ Not only what reduces heat exposure, but who can use that protection, what makes
 
 ## Start with a question
 
-- [Can I rest without losing income?Pay, permission, targets and who decides](https://beattheheat.asia/rest-without-losing-income/)
+- [Can I rest without losing income?Pay, permission, targets and who decides](https://commonshade.asia/rest-without-losing-income/)
 
-- [Can my home support work and recovery?Heat indoors, tenure, electricity and night-time recovery](https://beattheheat.asia/home-is-also-the-workplace/)
+- [Can my home support work and recovery?Heat indoors, tenure, electricity and night-time recovery](https://commonshade.asia/home-is-also-the-workplace/)
 
-- [Who provides care when services are disrupted?Childcare, eldercare, disability support, clinics](https://beattheheat.asia/care-through-heat/)
+- [Who provides care when services are disrupted?Childcare, eldercare, disability support, clinics](https://commonshade.asia/care-through-heat/)
 
-- [What has to be true for a person with a disability to get through a heat wave?Warnings, cool places, power, devices, care and who can change each](https://beattheheat.asia/heat-and-disability/)
+- [What has to be true for a person with a disability to get through a heat wave?Warnings, cool places, power, devices, care and who can change each](https://commonshade.asia/heat-and-disability/)
 
-- [Can I reach and use water, cooling or healthcare?Water, toilets, journeys and access](https://beattheheat.asia/rest-without-losing-income/#water-toilets)
+- [Can I reach and use water, cooling or healthcare?Water, toilets, journeys and access](https://commonshade.asia/rest-without-losing-income/#water-toilets)
 
 - [Who gets to decide what protection looks like?Participation, reporting and accountability](#taxonomy)
 
@@ -47,33 +47,33 @@ Explanatory pathways, each with how well it is established. They point to the ma
 
 - Heat reduced work capacity income pressure less ability to rest
 
-Established relationship On the map as a vicious cycle with its own evidence; strength varies by setting. [The poverty–heat trap](https://beattheheat.asia/loops/#poverty).
+Established relationship On the map as a vicious cycle with its own evidence; strength varies by setting. [The poverty–heat trap](https://commonshade.asia/loops/#poverty).
 
-Where it can be changed: [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) · [Heat-safe work](https://beattheheat.asia/actions/#heatrules)
+Where it can be changed: [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash) · [Heat-safe work](https://commonshade.asia/actions/#heatrules)
 
 - Hot housing limited recovery at night greater strain the next day
 
-Context-dependent finding On the map as the sleepless-nights loop; how far it carries into next-day strain depends on the work and the person. [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep).
+Context-dependent finding On the map as the sleepless-nights loop; how far it carries into next-day strain depends on the work and the person. [The sleepless-nights loop](https://commonshade.asia/loops/#sleep).
 
-Where it can be changed: [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing) · [Cool nights and support](https://beattheheat.asia/actions/#coolnights)
+Where it can be changed: [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing) · [Cool nights and support](https://commonshade.asia/actions/#coolnights)
 
 - Service disruption additional care work fewer paid-work opportunities
 
 Plausible, not yet well studied WHO guidance describes service disruption in heat; the step to lost paid work is plausible but not measured in the sources checked here.
 
-Where it can be changed: [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics) · [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres)
+Where it can be changed: [Heat-ready health services](https://commonshade.asia/actions/#readyclinics) · [Cooling centres and check-ins](https://commonshade.asia/actions/#coolingcentres)
 
 - Toilets that are hard to reach drinking less water hydration advice that cannot be followed
 
 Context-dependent finding Described in workplace guidance and industry reporting; not measured on this site.
 
-Where it can be changed: [Heat-safe work](https://beattheheat.asia/actions/#heatrules)
+Where it can be changed: [Heat-safe work](https://commonshade.asia/actions/#heatrules)
 
 - Protection without operating funds unpaid community labour unreliable upkeep
 
-Plausible, not yet well studied Plausible and seen in the map's protection-gap loop, but not yet studied in the sources checked here. [The protection-gap loop](https://beattheheat.asia/loops/#protection).
+Plausible, not yet well studied Plausible and seen in the map's protection-gap loop, but not yet studied in the sources checked here. [The protection-gap loop](https://commonshade.asia/loops/#protection).
 
-Where it can be changed: [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget)
+Where it can be changed: [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget)
 
 ## The shared provisions
 
@@ -143,19 +143,19 @@ How far it is shown (7)
 
 ### Community and worker organisations
 
-Use the “Can this worker use the protection?” comparison and the water and toilet check to ask employers and authorities for specific changes. [Start here](https://beattheheat.asia/rest-without-losing-income/#can-they-use-it) · [Share what works](https://beattheheat.asia/join/)
+Use the “Can this worker use the protection?” comparison and the water and toilet check to ask employers and authorities for specific changes. [Start here](https://commonshade.asia/rest-without-losing-income/#can-they-use-it) · [Share what works](https://commonshade.asia/join/)
 
 ### Local authorities and service providers
 
-Add the equity and accommodation check to your heat plan, and plan for service continuity. [Plan a response, step 6](https://beattheheat.asia/plan/#plan-step-6) · [When a service closes](https://beattheheat.asia/care-through-heat/#when-a-service-closes)
+Add the equity and accommodation check to your heat plan, and plan for service continuity. [Plan a response, step 6](https://commonshade.asia/plan/#plan-step-6) · [When a service closes](https://commonshade.asia/care-through-heat/#when-a-service-closes)
 
 ### Researchers
 
-Each flagship page ends with what is known, tested and uncertain, and the next useful question. [Documented provisions in heat plans](https://beattheheat.asia/resources/heat-action-plans/india/#provisions) · [Evidence map](https://beattheheat.asia/evidence-map/)
+Each flagship page ends with what is known, tested and uncertain, and the next useful question. [Documented provisions in heat plans](https://commonshade.asia/resources/heat-action-plans/india/#provisions) · [Evidence map](https://commonshade.asia/evidence-map/)
 
 ### Funders
 
-Ask of any proposal: what practical change it supports, which institution delivers it, what recurring spending it needs, what evidence it will generate, and who among the intended users shapes the decision. [Health and equity reach in tracked funding](https://beattheheat.asia/heat-economy/money/#equity-reach)
+Ask of any proposal: what practical change it supports, which institution delivers it, what recurring spending it needs, what evidence it will generate, and who among the intended users shapes the decision. [Health and equity reach in tracked funding](https://commonshade.asia/heat-economy/money/#equity-reach)
 
 ## Questions worth studying
 
@@ -166,4 +166,4 @@ Ask of any proposal: what practical change it supports, which institution delive
 - Which groups remain excluded after nominal coverage expands?
 
 ---
-Human edition: https://beattheheat.asia/heat-health-and-equity/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-health-and-equity/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

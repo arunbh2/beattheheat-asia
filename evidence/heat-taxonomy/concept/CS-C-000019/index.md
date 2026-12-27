@@ -1,11 +1,11 @@
 Title: Mean radiant temperature · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000019/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000019/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Mean radiant temperature: A single temperature summarising the heat a person receives from the sun and surrounding surfaces.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 How heat is measured
 
@@ -25,9 +25,9 @@ Records classified with this term by a recorded decision: 2 in all. A classifica
 
 ### Other records (2)
 
-- [Mean radiant temperature](https://beattheheat.asia/glossary/#mrt)
+- [Mean radiant temperature](https://commonshade.asia/glossary/#mrt)
 The record's own id field reads "mean radiant temperature" and "mrt", which the lookup maps to Mean radiant temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [UMEP / SOLWEIG](https://beattheheat.asia/heat-tools/solweig/)
+- [UMEP / SOLWEIG](https://commonshade.asia/heat-tools/solweig/)
 The record's own heat_metrics field reads "mean_radiant_temperature", which the lookup maps to Mean radiant temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
@@ -38,13 +38,13 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Heat measure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000013/)
+- [Heat measure](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000013/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Radiant heat load](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000010/)
+- [Radiant heat load](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000010/)
 
 Narrower
 
@@ -61,7 +61,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/#mrt)
+- [The glossary entry](https://commonshade.asia/glossary/#mrt)
 
 ## What this edition does not answer yet
 
@@ -80,7 +80,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -90,7 +90,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000019/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000019/), identifier CS-C-000019
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000019&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000019 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000019&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000019 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000019/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000019/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

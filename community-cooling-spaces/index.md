@@ -1,5 +1,5 @@
 Title: Community cooling spaces: a masterclass in cool hours
-Address: https://beattheheat.asia/community-cooling-spaces/
+Address: https://commonshade.asia/community-cooling-spaces/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -20,8 +20,8 @@ Lesson 1
 The obvious question is where to put cool rooms. The more useful one: how does a person with no cooling at home get enough cool hours for their body during a heatwave, especially at night, without losing income, care duties or safety?
 
 - In a laboratory heatwave, older adults who took a two-hour cool break ended it with a core temperature 0.8 °C lower than those who did not. Within two hours of going back into 40 °C, their core temperature had climbed to the same level again: powerful but short-lived relief. [Environmental Health Perspectives, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/)
-- A cooling centre is more than the room. The Solutions library describes it as an intervention that "includes access, operating hours, outreach and onward support, not just an air conditioner." [Public cooling centre, in the Solutions library](https://beattheheat.asia/solutions/#active_public_cooling_centre)
-- Using a cool place depends on other things: water, toilets and privacy, income that does not stop, time to rest at work, secure tenure, who does the care work, hearing about heat in time and the clothing people are expected to wear. [What lets people use a practice](https://beattheheat.asia/living-knowledge/conditions/)
+- A cooling centre is more than the room. The Solutions library describes it as an intervention that "includes access, operating hours, outreach and onward support, not just an air conditioner." [Public cooling centre, in the Solutions library](https://commonshade.asia/solutions/#active_public_cooling_centre)
+- Using a cool place depends on other things: water, toilets and privacy, income that does not stop, time to rest at work, secure tenure, who does the care work, hearing about heat in time and the clothing people are expected to wear. [What lets people use a practice](https://commonshade.asia/living-knowledge/conditions/)
 
 The design target
 
@@ -114,7 +114,7 @@ The walk to a refuge is itself a heat exposure. Cool places do more where people
 
 **Ask:** How far, in the midday sun, is the nearest cool place from the people you have in mind?
 
-Go further: [Heat in markets and street vending](https://beattheheat.asia/market-heat/)
+Go further: [Heat in markets and street vending](https://commonshade.asia/market-heat/)
 
 - Nights count as much as days
 
@@ -122,7 +122,7 @@ The body recovers at night, and a hot room at night undoes the day's relief. A n
 
 **Ask:** Where can someone sleep cooler on the hottest night, and who decides they may?
 
-Go further: [A night in the heat](https://beattheheat.asia/a-night-in-the-heat/)
+Go further: [A night in the heat](https://commonshade.asia/a-night-in-the-heat/)
 
 - Keep livelihoods and care whole
 
@@ -130,7 +130,7 @@ A vendor will not leave goods unattended, and a mother will not leave an infant.
 
 **Ask:** What would someone have to leave behind to use this space, and can it come with them?
 
-Go further: [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/) · [Care that continues through heat](https://beattheheat.asia/care-through-heat/)
+Go further: [Rest without losing income](https://commonshade.asia/rest-without-losing-income/) · [Care that continues through heat](https://commonshade.asia/care-through-heat/)
 
 - Design for humidity
 
@@ -138,7 +138,7 @@ Mist and evaporation can raise wet-bulb temperature in humid cities, where sweat
 
 **Ask:** Is this place hot and dry, or hot and humid, at the hours people will use it?
 
-Go further: [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/)
+Go further: [The wet-bulb wall](https://commonshade.asia/wet-bulb-wall/)
 
 - Plan for the power cut
 
@@ -146,7 +146,7 @@ Peak heat brings peak electricity demand, and the grid can fail just when a refu
 
 **Ask:** What happens inside this space during a four-hour power cut at 3 pm?
 
-Go further: [A city under strain](https://beattheheat.asia/a-city-under-strain/)
+Go further: [A city under strain](https://commonshade.asia/a-city-under-strain/)
 
 - Name who keeps it running
 
@@ -154,7 +154,7 @@ Opening is the easy part. Staff, power, water, cleaning and repairs over the yea
 
 **Ask:** Who pays for the second summer, and who holds the keys at night?
 
-Go further: [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
+Go further: [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/)
 
 - Avoid displacement and stigma
 
@@ -162,7 +162,7 @@ New parks and greening can push poorer residents out, and a "shelter for the poo
 
 **Ask:** Who might this space make unwelcome, or priced out?
 
-Go further: [Greening that displaces](https://beattheheat.asia/loops/#greendisplace)
+Go further: [Greening that displaces](https://commonshade.asia/loops/#greendisplace)
 
 Lesson 6
 
@@ -190,7 +190,7 @@ Libraries, metro concourses, bank lobbies, post offices, gurdwaras, temples, mos
 
 **Measure**: How many listed places were actually open at the hours listed, checked on a hot weekend day.
 
-Go further: [City pages, with the open-map panel](https://beattheheat.asia/cities/)
+Go further: [City pages, with the open-map panel](https://commonshade.asia/cities/)
 
 - 2 Schools as summer refuges
 
@@ -206,7 +206,7 @@ In much of South Asia, school holidays fall in the hottest weeks, so classrooms,
 
 **Measure**: Visits by hour, and indoor temperature at 3 pm against the street outside.
 
-Go further: [Schoolyard greening and shade, in the Solutions library](https://beattheheat.asia/solutions/)
+Go further: [Schoolyard greening and shade, in the Solutions library](https://commonshade.asia/solutions/)
 
 - 3 Night parks
 
@@ -222,7 +222,7 @@ Selected parks stay open overnight in heat-alert weeks, with lighting, women-led
 
 **Measure**: Who came, who stayed home and why, and air temperature at 2 am in the park and in nearby homes.
 
-Go further: [Rooftop nights in Faisalabad](https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/)
+Go further: [Rooftop nights in Faisalabad](https://commonshade.asia/living-knowledge/faisalabad-rooftop-nights/)
 
 - 4 Treat traditions as infrastructure
 
@@ -238,7 +238,7 @@ Chalivendram water booths, langar halls and piyau are existing networks of trust
 
 **Measure**: Water served on alert days, and whether the people running the booth want the added shade and alerts.
 
-Go further: [Chalivendram, in Living Knowledge](https://beattheheat.asia/living-knowledge/chalivendram/)
+Go further: [Chalivendram, in Living Knowledge](https://commonshade.asia/living-knowledge/chalivendram/)
 
 ### Bring cooling to people
 
@@ -256,7 +256,7 @@ Retired air-conditioned buses parked at markets, construction sites, labour chow
 
 **Measure**: Rest taken per worker per shift, and fuel or power used per hour of cooling.
 
-Go further: [Heat on construction sites](https://beattheheat.asia/construction-heat/)
+Go further: [Heat on construction sites](https://commonshade.asia/construction-heat/)
 
 - 6 Shade-to-shade corridors
 
@@ -272,7 +272,7 @@ Shaded walking routes that link homes to water, clinics and cool places, so the 
 
 **Measure**: Share of the route in shade at noon, and surface temperature of the path in sun and in shade.
 
-Go further: [Shadow to shadow, in Living Knowledge](https://beattheheat.asia/living-knowledge/delga-shadow-to-shadow/)
+Go further: [Shadow to shadow, in Living Knowledge](https://commonshade.asia/living-knowledge/delga-shadow-to-shadow/)
 
 - 7 Bus shelters as micro-refuges
 
@@ -288,7 +288,7 @@ Deep shade, water and a heat-alert panel at the places where older persons and w
 
 **Measure**: Waiting-time temperature under the shelter and in the open, at the hottest hour.
 
-Go further: [Public shade structures, in the Solutions library](https://beattheheat.asia/solutions/#passive_public_shade_structures)
+Go further: [Public shade structures, in the Solutions library](https://commonshade.asia/solutions/#passive_public_shade_structures)
 
 - 8 Bring the cool home
 
@@ -304,7 +304,7 @@ For bedridden people, door-to-door kits (wet-towel routines, ice, a fan where it
 
 **Measure**: Homes reached on alert days, indoor temperature at night, and what households say they used.
 
-Go further: [Care that continues through heat](https://beattheheat.asia/care-through-heat/)
+Go further: [Care that continues through heat](https://commonshade.asia/care-through-heat/)
 
 ### Design the space for the body
 
@@ -322,7 +322,7 @@ Thick-walled, lime-washed, cross-ventilated shelters with no air conditioning to
 
 **Measure**: Indoor and outdoor temperature by hour, through day and night, on the hottest week.
 
-Go further: [Lime coatings](https://beattheheat.asia/living-knowledge/lime-coating/) · [The malqaf](https://beattheheat.asia/living-knowledge/egypt-malqaf/)
+Go further: [Lime coatings](https://commonshade.asia/living-knowledge/lime-coating/) · [The malqaf](https://commonshade.asia/living-knowledge/egypt-malqaf/)
 
 - 10 Climate-aware water
 
@@ -340,7 +340,7 @@ Foot and forearm soaking basins and shaded drinking water, with no mist in humid
 
 **Measure**: Water used per day, and whether basins stay clean and filled through the season.
 
-Go further: [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/)
+Go further: [The wet-bulb wall](https://commonshade.asia/wet-bulb-wall/)
 
 - 11 Cool ground
 
@@ -356,7 +356,7 @@ Planted, permeable ground in place of paving. In a modelled Singapore park, adde
 
 **Measure**: Surface temperature of planted and paved ground at 3 pm, and how much water the planting needs.
 
-Go further: [Public parks with shade, in the Solutions library](https://beattheheat.asia/solutions/#passive_urban_parks)
+Go further: [Public parks with shade, in the Solutions library](https://commonshade.asia/solutions/#passive_urban_parks)
 
 ### Make it usable by those who need it most
 
@@ -374,7 +374,7 @@ A paid heat pause for vendors and gig workers at a shaded hub next to their stal
 
 **Measure**: Rest actually taken on alert days, income those days, and goods lost to spoilage.
 
-Go further: [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+Go further: [Rest without losing income](https://commonshade.asia/rest-without-losing-income/)
 
 - 13 Spaces for care
 
@@ -390,7 +390,7 @@ A feeding corner, space for older persons, private toilets, room for a wheelchai
 
 **Measure**: Answers to the accessibility check before and after changes, and who used the care corner.
 
-Go further: [Accessibility check for cooling places and warnings](https://beattheheat.asia/heat-and-disability/check/)
+Go further: [Accessibility check for cooling places and warnings](https://commonshade.asia/heat-and-disability/check/)
 
 - 14 Run by trusted community actors
 
@@ -406,7 +406,7 @@ Self-help groups, unions, residents' associations and health workers run the spa
 
 **Measure**: Check-ins made on alert days, and how many people on the list were reached within a day.
 
-Go further: [Make it work together](https://beattheheat.asia/together/)
+Go further: [Make it work together](https://commonshade.asia/together/)
 
 ### Make it a system
 
@@ -424,7 +424,7 @@ Hours extend automatically when an alert is issued. Before the season, El Niño 
 
 **Measure**: Minutes between an alert and the extended hours starting, checked during the drill.
 
-Go further: [El Niño and smaller cities](https://beattheheat.asia/el-nino-and-cities/)
+Go further: [El Niño and smaller cities](https://commonshade.asia/el-nino-and-cities/)
 
 - 16 Keep the power on
 
@@ -440,7 +440,7 @@ Rooftop solar and batteries on refuges, so they keep working through the blackou
 
 **Measure**: Hours the space stayed cool during power cuts, logged through the season.
 
-Go further: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+Go further: [The cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
 - 17 A running budget, not a ribbon-cutting
 
@@ -456,7 +456,7 @@ Each heat action plan names an operator and a yearly running cost. Where a param
 
 **Measure**: Whether the space opens in its second and third summer, with the same hours.
 
-Go further: [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Heat insurance](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
+Go further: [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) · [Heat insurance](https://commonshade.asia/paying-when-heat-strikes/insurance/)
 
 - 18 Counts that protect privacy
 
@@ -486,7 +486,7 @@ In peak weeks, markets, offices and schools shift to early mornings and evenings
 
 **Measure**: Customers and income in the shifted hours, compared with the usual midday trade.
 
-Go further: [Heat in markets and street vending](https://beattheheat.asia/market-heat/)
+Go further: [Heat in markets and street vending](https://commonshade.asia/market-heat/)
 
 - 20 Cool-lending libraries
 
@@ -530,13 +530,13 @@ This designer needs JavaScript. Every idea below lists the principles it serves,
 
 It pushes heat outdoors and adds to power demand, the cooling trap.
 
-Go further: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+Go further: [The cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
 - The grid fails at the peak
 
 A space that relies on air conditioning alone can turn into a hot box in a power cut.
 
-Go further: [A city under strain](https://beattheheat.asia/a-city-under-strain/)
+Go further: [A city under strain](https://commonshade.asia/a-city-under-strain/)
 
 - Night spaces need safety from the start
 
@@ -550,19 +550,19 @@ Especially for women, girls and anyone sleeping alone: lighting, staff people tr
 
 New parks can raise rents and push out the people they were meant to cool.
 
-Go further: [Greening that displaces](https://beattheheat.asia/loops/#greendisplace)
+Go further: [Greening that displaces](https://commonshade.asia/loops/#greendisplace)
 
 - Opened once, never run again
 
 Without a named operator and a running budget, spaces close after the first season.
 
-Go further: [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
+Go further: [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/)
 
 - Mist in humid heat
 
 Adding moisture to humid air can make heat harder for the body to shed.
 
-Go further: [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/)
+Go further: [The wet-bulb wall](https://commonshade.asia/wet-bulb-wall/)
 
 - Fans have limits
 
@@ -572,13 +572,13 @@ In very hot air, a fan can add heat rather than remove it, and older bodies gain
 
 Planting and basins need water in the very weeks it is scarce.
 
-Go further: [Greening where water is short](https://beattheheat.asia/print/cooling-dry/)
+Go further: [Greening where water is short](https://commonshade.asia/print/cooling-dry/)
 
 - A cool space is not the whole answer
 
 It supports other protection rather than replacing it. Housing retrofits, labour protection and income support still matter.
 
-Go further: [Who could help a household](https://beattheheat.asia/social-protection/)
+Go further: [Who could help a household](https://commonshade.asia/social-protection/)
 
 ## Public space as a network
 
@@ -614,7 +614,7 @@ A city with hot nights and existing shelters, such as Ahmedabad or Delhi.
 
 Ideas it draws on: [3. Night parks](#idea-3) · [8. Bring the cool home](#idea-8) · [14. Run by trusted community actors](#idea-14) · [15. Opening tied to heat alerts](#idea-15)
 
-[Open it in the experiment designer](https://beattheheat.asia/community-cooling-spaces/?ideas=3,8,14,15&when=night#experiment)
+[Open it in the experiment designer](https://commonshade.asia/community-cooling-spaces/?ideas=3,8,14,15&when=night#experiment)
 
 ### Shade where the work is
 
@@ -628,7 +628,7 @@ One vending zone or labour hub, such as a Delhi market or a Bengaluru hiring poi
 
 Ideas it draws on: [12. Rest without losing income](#idea-12) · [5. Cool buses](#idea-5) · [10. Climate-aware water](#idea-10) · [17. A running budget, not a ribbon-cutting](#idea-17)
 
-[Open it in the experiment designer](https://beattheheat.asia/community-cooling-spaces/?ideas=12,5,10,17&when=day#experiment)
+[Open it in the experiment designer](https://commonshade.asia/community-cooling-spaces/?ideas=12,5,10,17&when=day#experiment)
 
 ## What is not known yet
 
@@ -645,7 +645,7 @@ Ideas it draws on: [12. Rest without losing income](#idea-12) · [5. Cool buses]
 - The principles, ideas, risks and pilots are Common Shade's own reading and proposals. They are not tested measures, and nothing here is medical advice.
 - Cities and programmes are examples, not a ranking.
 
-Read beside this: [Cooling options by place](https://beattheheat.asia/cooling-options/) · [Solutions library](https://beattheheat.asia/solutions/) · [Living Knowledge](https://beattheheat.asia/living-knowledge/) · [Plan a response](https://beattheheat.asia/plan/) · [Heat in markets and street vending](https://beattheheat.asia/market-heat/) · [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/)
+Read beside this: [Cooling options by place](https://commonshade.asia/cooling-options/) · [Solutions library](https://commonshade.asia/solutions/) · [Living Knowledge](https://commonshade.asia/living-knowledge/) · [Plan a response](https://commonshade.asia/plan/) · [Heat in markets and street vending](https://commonshade.asia/market-heat/) · [Disability and extreme heat](https://commonshade.asia/heat-and-disability/)
 
 ## Sources, checked one by one
 
@@ -702,33 +702,33 @@ A source is linked once it opened and the words its lines rest on were found the
 
 ## What the evidence connects
 
-About [Cooling place](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/)
+About [Cooling place](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000124/)
 
 ### Two hours in a cooled room were studied in a laboratory with forty older adults during a simulated nine-hour heat exposure.
 
 **What it does not show.** A laboratory room, not a working cooling centre; the difference narrowed after people returned to the heat. It did not measure illness or whether people can reach a centre. This says where the measure was studied; it is not a statement that the measure works.
 
-One 9-h session each. Source: [Efficacy of Cooling Centers for Mitigating Physiological Strain in Older Adults during Daylong Heat Exposure: A Laboratory-Based Heat Wave Simulation](https://europepmc.org/article/PMC/PMC10234508), Environmental Health Perspectives, 2023; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-cool-lab/).
+One 9-h session each. Source: [Efficacy of Cooling Centers for Mitigating Physiological Strain in Older Adults during Daylong Heat Exposure: A Laboratory-Based Heat Wave Simulation](https://europepmc.org/article/PMC/PMC10234508), Environmental Health Perspectives, 2023; abstract. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-cool-lab/).
 
-What would a public cooling centre need? [Public cooling centres in the solutions library](https://beattheheat.asia/solutions/active_public_cooling_centre/)
+What would a public cooling centre need? [Public cooling centres in the solutions library](https://commonshade.asia/solutions/active_public_cooling_centre/)
 
-About [Cooling place](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/)
+About [Cooling place](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000124/)
 
 ### Access to 377 cooling centers in New York State was studied by measuring how far people live from them. A third of the population was within walking distance.
 
 **What it does not show.** Distance is not use: the study did not count visits or measure health. This says where the measure was studied; it is not a statement that the measure works.
 
-As mapped by the 2019 study. Source: [Accessibility of cooling centers to heat-vulnerable populations in New York State](https://europepmc.org/article/PMC/PMC11157955), Journal of Transport & Health, 2019; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-cool-reach/).
+As mapped by the 2019 study. Source: [Accessibility of cooling centers to heat-vulnerable populations in New York State](https://europepmc.org/article/PMC/PMC11157955), Journal of Transport & Health, 2019; abstract. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-cool-reach/).
 
-Who lives close enough, and can still not go? [Heat and disability: the barriers on the way](https://beattheheat.asia/heat-and-disability/)
+Who lives close enough, and can still not go? [Heat and disability: the barriers on the way](https://commonshade.asia/heat-and-disability/)
 
 ### Jan Sahas, through the Migrants Resilience Collaborative, operated three cooling centres for outdoor workers in Bengaluru from April to July 2026.
 
 **What it does not show.** A news report. The centres closed in July, so this is not a standing service; the report gives no count of people cooled or of illness.
 
-10 April to the first week of July 2026. Source: [Air coolers, ORS and medical aid: Outdoor workers in India find rare relief from heat](https://themigrationstory.com/?p=19496), The Migration Story, 2026; paragraphs on Bengaluru. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-blr-centres/).
+10 April to the first week of July 2026. Source: [Air coolers, ORS and medical aid: Outdoor workers in India find rare relief from heat](https://themigrationstory.com/?p=19496), The Migration Story, 2026; paragraphs on Bengaluru. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-impl-blr-centres/).
 
-Who else is working on heat in Bengaluru? [Bengaluru: who is doing what about heat](https://beattheheat.asia/cities/bengaluru/who-is-doing-what/)
+Who else is working on heat in Bengaluru? [Bengaluru: who is doing what about heat](https://commonshade.asia/cities/bengaluru/who-is-doing-what/)
 
 ---
-Human edition: https://beattheheat.asia/community-cooling-spaces/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/community-cooling-spaces/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

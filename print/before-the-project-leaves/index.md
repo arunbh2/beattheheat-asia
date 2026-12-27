@@ -1,5 +1,5 @@
 Title: Before the project leaves, and the year after | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/before-the-project-leaves/
+Address: https://commonshade.asia/print/before-the-project-leaves/
 Updated: 2026-10-01
 Licence: CC BY 4.0
 
@@ -46,13 +46,13 @@ Who has stopped using it, and why | | | |
 - Both versions stay in the record. People who disagree can add their own line.
 - Complaints about abuse, threats or pressure don’t go through this. Help the person reach someone they trust, in private.
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/when-the-rains-fail/recovery/#leaving
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/when-the-rains-fail/recovery/#leaving
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/when-the-rains-fail/recovery/#leaving
+commonshade.asia/when-the-rains-fail/recovery/#leaving
 
 ---
-Human edition: https://beattheheat.asia/print/before-the-project-leaves/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/before-the-project-leaves/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

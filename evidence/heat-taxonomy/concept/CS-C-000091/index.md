@@ -1,11 +1,11 @@
 Title: Governance and public finance · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000091/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000091/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Governance and public finance: How public bodies plan, budget, coordinate and account for heat action.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Systems heat runs through
 
@@ -31,7 +31,7 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [System affected by heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000084/)
+- [System affected by heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000084/)
 
 Related
 
@@ -54,8 +54,8 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The system in the web of consequences](https://beattheheat.asia/the-web/#gov)
-- [The vicious cycle on the map](https://beattheheat.asia/loops/#reactive)
+- [The system in the web of consequences](https://commonshade.asia/the-web/#gov)
+- [The vicious cycle on the map](https://commonshade.asia/loops/#reactive)
 
 ## What this edition does not answer yet
 
@@ -74,7 +74,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -84,7 +84,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000091/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000091/), identifier CS-C-000091
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000091&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000091 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000091&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000091 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000091/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000091/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -217,11 +217,11 @@
   // ---- the week ----
   function weekModel(m) {
     var items = [];
-    m.followups.forEach(function (f) { if (f.group) items.push({ group: f.group, date: f.date, private: true, plain: "A funding follow-up from your plan", text: "Funding follow-up: " + (f.decision || "no decision written yet"), href: "https://beattheheat.asia/plan/#plan-fin" }); });
+    m.followups.forEach(function (f) { if (f.group) items.push({ group: f.group, date: f.date, private: true, plain: "A funding follow-up from your plan", text: "Funding follow-up: " + (f.decision || "no decision written yet"), href: "https://commonshade.asia/plan/#plan-fin" }); });
     m.items.forEach(function (i) {
       if (i.state !== "ok") return;
-      if (i.type === "opportunity" && i.rec.deadline && M.civil(i.rec.deadline.date)) { var g = M.group(i.rec.deadline.date, TODAY); if (g && g !== "overdue") items.push({ group: g, date: i.rec.deadline.date, text: "Deadline: " + i.title, plain: "Deadline: " + i.title, href: "https://beattheheat.asia" + i.href }); }
-      if (i.type === "signal" && M.civil(i.rec.review_due)) { var g2 = M.group(i.rec.review_due, TODAY); if (g2 && g2 !== "overdue") items.push({ group: g2, date: i.rec.review_due, text: "Common Shade's next check: " + i.title, plain: "Common Shade's next check: " + i.title, href: "https://beattheheat.asia" + i.href }); }
+      if (i.type === "opportunity" && i.rec.deadline && M.civil(i.rec.deadline.date)) { var g = M.group(i.rec.deadline.date, TODAY); if (g && g !== "overdue") items.push({ group: g, date: i.rec.deadline.date, text: "Deadline: " + i.title, plain: "Deadline: " + i.title, href: "https://commonshade.asia" + i.href }); }
+      if (i.type === "signal" && M.civil(i.rec.review_due)) { var g2 = M.group(i.rec.review_due, TODAY); if (g2 && g2 !== "overdue") items.push({ group: g2, date: i.rec.review_due, text: "Common Shade's next check: " + i.title, plain: "Common Shade's next check: " + i.title, href: "https://commonshade.asia" + i.href }); }
     });
     items.sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
     return { from: TODAY, to: M.plus(TODAY, 6), items: items, changes: m.changes.length, unchecked: m.unchecked };

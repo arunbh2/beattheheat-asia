@@ -1,5 +1,5 @@
 Title: Hyderabad: who is doing what about heat?
-Address: https://beattheheat.asia/cities/hyderabad/who-is-doing-what/
+Address: https://commonshade.asia/cities/hyderabad/who-is-doing-what/
 Updated: 2026-12-26
 Licence: CC BY 4.0
 
@@ -21,7 +21,7 @@ Organisations and activities identified in public sources, read on 28 November 2
 
 A state or city teamThe cool roof policy shows how a pilot became a target and a permit rule. [Cool roof pilot on 25 homes (2017)](#hyd-pilot) · [Telangana Cool Roofs Policy 2023-2028](#hyd-policy)
 
-Also on Common Shade: [Hyderabad: heat today, heat over time and plans](https://beattheheat.asia/cities/hyderabad/) · [Organisations working on extreme heat](https://beattheheat.asia/heat-network/) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/) · [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/?q=Hyderabad) · [Signals](https://beattheheat.asia/signals/)
+Also on Common Shade: [Hyderabad: heat today, heat over time and plans](https://commonshade.asia/cities/hyderabad/) · [Organisations working on extreme heat](https://commonshade.asia/heat-network/) · [Heat Tool Finder](https://commonshade.asia/heat-tools/) · [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/?q=Hyderabad) · [Signals](https://commonshade.asia/signals/)
 
 ## Who is doing what
 
@@ -286,7 +286,7 @@ A partner on the 2017 cool roof pilot and on the state cool roof policy.
 
 Activities: [Cool roof pilot on 25 homes (2017)](#hyd-pilot); [Telangana Cool Roofs Policy 2023-2028](#hyd-policy)
 
-[Website](https://www.asci.org.in/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Administrative%20Staff%20College%20of%20India%20(ASCI))
+[Website](https://www.asci.org.in/) · [In the heat network](https://commonshade.asia/heat-network/?q=Administrative%20Staff%20College%20of%20India%20(ASCI))
 
 Sources: [NRDC: Keeping It Cool: Models for City Cool Roof Programs, 2018](https://www.nrdc.org/bio/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs) · [NRDC: Telangana Announces a Groundbreaking Cool Roof Policy, 2023](https://www.nrdc.org/bio/prima-madan/telangana-announces-groundbreaking-cool-roof-policy)
 
@@ -304,7 +304,7 @@ Not known
 
 - Results of the five-year material tests.
 
-[Website](https://www.iiit.ac.in/) · [In the heat network](https://beattheheat.asia/heat-network/?q=IIIT%20Hyderabad)
+[Website](https://www.iiit.ac.in/) · [In the heat network](https://commonshade.asia/heat-network/?q=IIIT%20Hyderabad)
 
 Sources: [NRDC: Keeping It Cool: Models for City Cool Roof Programs, 2018](https://www.nrdc.org/bio/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs) · [IIIT Hyderabad: A for AC, B for Building, C for Cool Roof, 2019](https://blogs.iiit.ac.in/?p=9890)
 
@@ -320,7 +320,7 @@ Activities: [Cool roof pilot on 25 homes (2017)](#hyd-pilot); [Telangana Cool Ro
 
 **Outside Hyderabad:** Its Ahmedabad work is counted on Ahmedabad's profile.
 
-[Website](https://www.nrdc.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Natural%20Resources%20Defense%20Council%20(NRDC)%2C%20India%20programme)
+[Website](https://www.nrdc.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=Natural%20Resources%20Defense%20Council%20(NRDC)%2C%20India%20programme)
 
 Sources: [NRDC: Keeping It Cool: Models for City Cool Roof Programs, 2018](https://www.nrdc.org/bio/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs) · [NRDC: Telangana Announces a Groundbreaking Cool Roof Policy, 2023](https://www.nrdc.org/bio/prima-madan/telangana-announces-groundbreaking-cool-roof-policy)
 
@@ -332,7 +332,7 @@ Its Hyderabad field office gave inputs to Telangana's Heatwave Action Plan 2025.
 
 Activities: [Telangana Heatwave Action Plan 2025](#hyd-state-hap)
 
-[Website](https://www.unicef.org/india/) · [In the heat network](https://beattheheat.asia/heat-network/?q=UNICEF)
+[Website](https://www.unicef.org/india/) · [In the heat network](https://commonshade.asia/heat-network/?q=UNICEF)
 
 Sources: [The News Minute: Telangana has a Heatwave Action Plan, but does it meet people's needs?, 2025](https://www.thenewsminute.com/telangana/telangana-has-a-heatwave-action-plan-but-does-it-meet-peoples-needs)
 
@@ -340,10 +340,10 @@ Sources: [The News Minute: Telangana has a Heatwave Action Plan, but does it mee
 
 Public bodies with responsibilities that touch heat in the city, under their current names. Older names are kept for older records.
 
-- **Greater Hyderabad Municipal Corporation** (GHMC): Ran the 2017 cool roof pilot and acts under the state heatwave plan each summer. [In the heat network](https://beattheheat.asia/heat-network/?q=Greater%20Hyderabad%20Municipal%20Corporation)
-- **Municipal Administration and Urban Development Department, Telangana** (MAUD): Leads the Telangana Cool Roofs Policy. [In the heat network](https://beattheheat.asia/heat-network/?q=Municipal%20Administration%20and%20Urban%20Development%20Department%2C%20Telangana)
+- **Greater Hyderabad Municipal Corporation** (GHMC): Ran the 2017 cool roof pilot and acts under the state heatwave plan each summer. [In the heat network](https://commonshade.asia/heat-network/?q=Greater%20Hyderabad%20Municipal%20Corporation)
+- **Municipal Administration and Urban Development Department, Telangana** (MAUD): Leads the Telangana Cool Roofs Policy. [In the heat network](https://commonshade.asia/heat-network/?q=Municipal%20Administration%20and%20Urban%20Development%20Department%2C%20Telangana)
 - **Revenue (Disaster Management) Department, Telangana**: Prepared the Heatwave Action Plan 2025.
-- **India Meteorological Department** (IMD): Gave inputs to the state plan; its warnings are shown on city junction boards. [In the heat network](https://beattheheat.asia/heat-network/?q=India%20Meteorological%20Department)
+- **India Meteorological Department** (IMD): Gave inputs to the state plan; its warnings are shown on city junction boards. [In the heat network](https://commonshade.asia/heat-network/?q=India%20Meteorological%20Department)
 
 Sources: [NRDC: Keeping It Cool: Models for City Cool Roof Programs, 2018](https://www.nrdc.org/bio/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs) · [Deccan Chronicle: GHMC Rolls Out Summer Heatwave Plan, 2026](https://www.deccanchronicle.com/southern-states/telangana/ghmc-rolls-out-summer-heatwave-plan-1952197) · [NRDC: Telangana Announces a Groundbreaking Cool Roof Policy, 2023](https://www.nrdc.org/bio/prima-madan/telangana-announces-groundbreaking-cool-roof-policy) · [The News Minute: Telangana has a Heatwave Action Plan, but does it meet people's needs?, 2025](https://www.thenewsminute.com/telangana/telangana-has-a-heatwave-action-plan-but-does-it-meet-peoples-needs)
 
@@ -368,11 +368,11 @@ Organisations and activities identified in public sources, read on 28 November 2
 
 Sources were found by web search in English; local-language sources were not searched systematically. Where a source could not be read, nothing rests on it.
 
-The research matrix and the claims are published as files: [research matrix](https://beattheheat.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://beattheheat.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://beattheheat.asia/research/2026-11/city-ecosystems/confirmed.json).
+The research matrix and the claims are published as files: [research matrix](https://commonshade.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://commonshade.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://commonshade.asia/research/2026-11/city-ecosystems/confirmed.json).
 
 ### Correct or add to this profile
 
-Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://beattheheat.asia/corrections/) · [Join Common Shade](https://beattheheat.asia/join/)
+Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://commonshade.asia/corrections/) · [Join Common Shade](https://commonshade.asia/join/)
 
 ---
-Human edition: https://beattheheat.asia/cities/hyderabad/who-is-doing-what/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/hyderabad/who-is-doing-what/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

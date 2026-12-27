@@ -1,5 +1,5 @@
 Title: Extreme heat in Colombo: plans, cycles and who is at work | Common Shade
-Address: https://beattheheat.asia/cities/colombo/
+Address: https://commonshade.asia/cities/colombo/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -13,9 +13,9 @@ City dossier · Sri Lanka
 
 A coastal capital where humid heat meets crowded markets, harbours and fish landing sites. The evidence read here ties 2 vicious cycles to Colombo: the cooling trap, the poverty–heat trap.
 
-[Explore options for Colombo](https://beattheheat.asia/solutions/?city=colombo)[Open on interactive map](https://beattheheat.asia/story/#city-colombo)[Atlas view](https://beattheheat.asia/atlas/#city-colombo)
+[Explore options for Colombo](https://commonshade.asia/solutions/?city=colombo)[Open on interactive map](https://commonshade.asia/story/#city-colombo)[Atlas view](https://commonshade.asia/atlas/#city-colombo)
 
-**Heat type:** Humid heat, all year round. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+**Heat type:** Humid heat, all year round. [Dry heat and humid heat, explained](https://commonshade.asia/glossary/#dryhumid).
 
 **Watch: Heat in Colombo, in 25 seconds** · 0:21 · narrated, with captions
 
@@ -35,7 +35,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-colombo). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://commonshade.asia/story/#city-colombo). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 On this page
 
@@ -49,13 +49,13 @@ Sources: [APN and SLYCAN Trust, 2022](https://www.apn-gcr.org/publication/colomb
 
 ### Broad actions that could help
 
-Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://commonshade.asia/cooling-options/#measured).
 
-**This hot season:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects)
+**This hot season:** [Heat-safe work](https://commonshade.asia/actions/#heatrules) (watch for side effects)
 
-**Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection) · [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac) (watch for side effects)
+**Over the next few years:** [Green, cool cities](https://commonshade.asia/actions/#greencity) · [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://commonshade.asia/actions/#socialprotection) · [Efficient air conditioners within reach](https://commonshade.asia/actions/#efficientac) (watch for side effects)
 
-**Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (watch for side effects)
+**Over a decade:** [Cool by design](https://commonshade.asia/actions/#coolbydesign) (watch for side effects)
 
 ## Options linked to the evidence for Colombo
 
@@ -63,27 +63,27 @@ Broad planning actions that break the vicious cycles tied to this city, grouped 
 
 What needs checking here These options relate to the issue described here. Local suitability still needs checking.
 
-### [The cooling trap](https://beattheheat.asia/loops/#cooling)
+### [The cooling trap](https://commonshade.asia/loops/#cooling)
 
 A University of Colombo study found a pronounced urban heat island, as green space gives way to concrete and asphalt. Source: [University of Colombo](https://archive.cmb.ac.lk/handle/70130/8937)
 
-- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
-- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees)
-- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+- [Solar-reflective roof coatings](https://commonshade.asia/solutions/#passive_cool_roof_coating)
+- [Street trees and retained mature canopy](https://commonshade.asia/solutions/#passive_street_trees)
+- [Efficient BLDC ceiling fans](https://commonshade.asia/solutions/#active_bldc_ceiling_fan)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=colombo&loop=cooling)
+[Explore 4 options](https://commonshade.asia/solutions/?city=colombo&loop=cooling)
 
-### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+### [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 
 Heat advisories ask people to work in the shade; market and fish workers who sell in the open often cannot. Source: [english.newsfirst.lk](https://english.newsfirst.lk/2024/03/04/heat-advisory-issued-by-sri-lanka-s-met-dept)
 
-- [Paid rest, shade and drinking-water protocols](https://beattheheat.asia/solutions/#nonphysical_paid_recovery)
-- [Reschedule work and reduce peak-heat task exposure](https://beattheheat.asia/solutions/#nonphysical_workhour_changes)
-- [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
+- [Paid rest, shade and drinking-water protocols](https://commonshade.asia/solutions/#nonphysical_paid_recovery)
+- [Reschedule work and reduce peak-heat task exposure](https://commonshade.asia/solutions/#nonphysical_workhour_changes)
+- [Parametric heat insurance for income shocks](https://commonshade.asia/solutions/#nonphysical_parametric_heat_insurance)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=colombo&loop=poverty)
+[Explore 4 options](https://commonshade.asia/solutions/?city=colombo&loop=poverty)
 
-[See all 8 options linked to Colombo](https://beattheheat.asia/solutions/?city=colombo) · [Start a plan for Colombo](https://beattheheat.asia/plan/#review-solutions?city=colombo) · [Browse all solutions](https://beattheheat.asia/solutions/)
+[See all 8 options linked to Colombo](https://commonshade.asia/solutions/?city=colombo) · [Start a plan for Colombo](https://commonshade.asia/plan/#review-solutions?city=colombo) · [Browse all solutions](https://commonshade.asia/solutions/)
 
 ## Heat and El Niño in the news: Colombo
 
@@ -91,7 +91,7 @@ Headlines that name Colombo and speak of heat or El Niño, in English or the cit
 
 Not found yet: no headline in the last two weeks names Colombo and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
-List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+List last changed 2026-12-06. Checked every six hours. [All heat news](https://commonshade.asia/news/).
 
 How headlines are found
 
@@ -121,9 +121,9 @@ Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river b
 
 ### Local reports
 
-No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://beattheheat.asia/join/).
+No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://commonshade.asia/join/).
 
-Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://beattheheat.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/).
+Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://commonshade.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/).
 
 ## What open maps show, and miss, in Colombo
 
@@ -159,30 +159,30 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/)
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
-[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/#osm-places).
 
 ## Vicious cycles the evidence ties to Colombo
 
-### [The cooling trap](https://beattheheat.asia/loops/#cooling)
+### [The cooling trap](https://commonshade.asia/loops/#cooling)
 
-- Cooling demand peaks [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (between Cheap, inefficient air conditioners and Urban heat islands)
+- Cooling demand peaks [Cool by design](https://commonshade.asia/actions/#coolbydesign) (between Cheap, inefficient air conditioners and Urban heat islands)
 
 A University of Colombo study found a pronounced urban heat island, as green space gives way to concrete and asphalt. Source: [University of Colombo](https://archive.cmb.ac.lk/handle/70130/8937)
 
-Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://beattheheat.asia/story/#loop-cooling).
+Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://commonshade.asia/story/#loop-cooling).
 
-### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+### [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 
-- Informal workers can’t stop work [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
+- Informal workers can’t stop work [Heat-safe work](https://commonshade.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
 
 Heat advisories ask people to work in the shade; market and fish workers who sell in the open often cannot. Source: [english.newsfirst.lk](https://english.newsfirst.lk/2024/03/04/heat-advisory-issued-by-sri-lanka-s-met-dept)
 
-People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable. [Follow it on the map](https://beattheheat.asia/story/#loop-poverty).
+People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable. [Follow it on the map](https://commonshade.asia/story/#loop-poverty).
 
 ## Who heat hits hardest here
 
-- [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
-- [Coastal and riverine communities](https://beattheheat.asia/who-is-at-risk/#coastal)
+- [Workers in heat-exposed jobs](https://commonshade.asia/who-is-at-risk/#workers)
+- [Coastal and riverine communities](https://commonshade.asia/who-is-at-risk/#coastal)
 
 ## Already at work here
 
@@ -194,7 +194,7 @@ Listing does not imply partnership, affiliation or endorsement.
 
 ## The national picture
 
-Plans and law, warnings, rules for heat at work, cooling, money and other cities in Sri Lanka: [the Sri Lanka country snapshot](https://beattheheat.asia/countries/sri-lanka/).
+Plans and law, warnings, rules for heat at work, cooling, money and other cities in Sri Lanka: [the Sri Lanka country snapshot](https://commonshade.asia/countries/sri-lanka/).
 
 ## What to check locally
 
@@ -213,28 +213,28 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=colombo)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=colombo)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
-No checked record for this place yet; the records describe what has been found, not the place.Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+No checked record for this place yet; the records describe what has been found, not the place.Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://commonshade.asia/heat-economy/work-it-through/)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
 4 businesses work in Sri Lanka
 
-- [Abans - fans, air coolers and air conditioning](https://beattheheat.asia/heat-economy/businesses/abans/) Established company
-- [DIMO - refrigeration solutions](https://beattheheat.asia/heat-economy/businesses/dimo/) Established company
-- [Hayleys Fentons - air conditioning and ventilation](https://beattheheat.asia/heat-economy/businesses/hayleys-fentons/) Established company
-- [Promethean Power Systems](https://beattheheat.asia/heat-economy/businesses/promethean/) Small or medium business
+- [Abans - fans, air coolers and air conditioning](https://commonshade.asia/heat-economy/businesses/abans/) Established company
+- [DIMO - refrigeration solutions](https://commonshade.asia/heat-economy/businesses/dimo/) Established company
+- [Hayleys Fentons - air conditioning and ventilation](https://commonshade.asia/heat-economy/businesses/hayleys-fentons/) Established company
+- [Promethean Power Systems](https://commonshade.asia/heat-economy/businesses/promethean/) Small or medium business
 
-No record names this city; these are listed for Sri Lanka as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=lk) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+No record names this city; these are listed for Sri Lanka as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://commonshade.asia/heat-economy/businesses/?country=lk) · [What the market has not built yet](https://commonshade.asia/heat-economy/businesses/#not-built)
 
 ## Read on the newest pages
 
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 1 of the 14 newest pages name Colombo.
 
-- [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
+- [A Livable Future, read for action](https://commonshade.asia/a-livable-future/)
 - Colombo: in one assessment, the city's restored wetlands measured some 10°C cooler than nearby built-up areas at the hottest time of day. Source: [documents.worldbank.org](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
 
 ## Company giving rules in Sri Lanka
@@ -248,24 +248,24 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** Sri Lanka's rules read here ask for reporting and reward giving through tax; they do not set how much a company gives.
 
-[Prepare a CSR proposal for heat in Sri Lanka](https://beattheheat.asia/understand/csr/?c=lk#prepare) · [Read Sri Lanka's rules](https://beattheheat.asia/understand/csr/#c-lk) (3 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Sri Lanka](https://commonshade.asia/understand/csr/?c=lk#prepare) · [Read Sri Lanka's rules](https://commonshade.asia/understand/csr/#c-lk) (3 more lines on the page). Not legal, tax or financial advice.
 
-**Find tools for this decision.** Official warnings, heat risk and cooler places in Sri Lanka: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=LK)
+**Find tools for this decision.** Official warnings, heat risk and cooler places in Sri Lanka: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://commonshade.asia/heat-tools/?country=LK)
 
-**Who is already working here.** Organisations whose listed heat work is in Sri Lanka, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=LK)
+**Who is already working here.** Organisations whose listed heat work is in Sri Lanka, by the part each plays. [The heat network](https://commonshade.asia/heat-network/?country=LK)
 
 ## What is moving here
 
 Developments in Sri Lanka tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
-- [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://beattheheat.asia/signals/#sig-colombo-outdoor-workers-heat-2026) Finding · latest development 15 December 2026
-- [Sri Lanka opens a test laboratory for air conditioner efficiency](https://beattheheat.asia/signals/#sig-sri-lanka-ac-test-lab-2024) Delivered, original checked · latest development November 2024
+- [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://commonshade.asia/signals/#sig-colombo-outdoor-workers-heat-2026) Finding · latest development 15 December 2026
+- [Sri Lanka opens a test laboratory for air conditioner efficiency](https://commonshade.asia/signals/#sig-sri-lanka-ac-test-lab-2024) Delivered, original checked · latest development November 2024
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=sri-lanka) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[On Signals, with the evidence](https://commonshade.asia/signals/?place=sri-lanka) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -274,13 +274,13 @@ Gaps in the sources read so far for Colombo. Each describes the record, not the 
 - **What a checked study says heat costs here.** No checked estimate found yet for this city.
 - **Heat over time.** No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
 
-Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+Who is at risk across the region: [who is at risk](https://commonshade.asia/who-is-at-risk/) · the [heat network](https://commonshade.asia/heat-network/).
 
-[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+[Know a verified local study, plan, or dataset? Share it](https://commonshade.asia/join/)
 
 Does this page feel right for Colombo?
 
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+If something is missing or not quite right, [please tell us](https://commonshade.asia/corrections/). People who know a place help keep it accurate.
 
 ## Sources & data credits
 
@@ -307,7 +307,7 @@ Show every source and credit
 - [IFRS Foundation, 2025](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/sri-lanka-ifrs-profile.pdf) ifrs.org
 - [Colombo Stock Exchange, 2015](https://umbraco-prod.globalreporting.org/media/ulhp2n2y/cse-sustainability-reporting-guidance.pdf) umbraco-prod.globalreporting.org
 
-Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://commonshade.asia/sources/) · [How to cite this page](https://commonshade.asia/cite/)
 
 ---
-Human edition: https://beattheheat.asia/cities/colombo/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/colombo/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

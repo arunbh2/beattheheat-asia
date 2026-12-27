@@ -1,5 +1,5 @@
 Title: Cool Cities Lab: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/wri_cool_cities_lab/
+Address: https://commonshade.asia/heat-tools/wri_cool_cities_lab/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ World Resources Institute (WRI). A free, open-source platform that maps urban he
 **Important limit:** Covers a set of cities that WRI is extending; at launch its Asian cities were Bhopal, Gwalior, Indore and Jabalpur in India, and Jakarta.
 
 [View source / access information](https://www.wri.org/data/cool-cities-lab)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=wri_cool_cities_lab#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=wri_cool_cities_lab#compare)
 
 ## What decision it helps with
 
@@ -93,7 +93,7 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Assessing a city's heat risk](https://commonshade.asia/heat-risk-assessment/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/wri_cool_cities_lab/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/wri_cool_cities_lab/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

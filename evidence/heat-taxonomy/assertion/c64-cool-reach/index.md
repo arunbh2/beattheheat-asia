@@ -1,17 +1,17 @@
 Title: Access to 377 cooling centers in New York State was studied by… · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-cool-reach/
+Address: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-cool-reach/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Access to 377 cooling centers in New York State was studied by measuring how far people live from them. A third of the population was within walking distance.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Evidence statement
 
 # Access to 377 cooling centers in New York State was studied by measuring how far people live from them. A third of the population was within walking distance.
 
-[Cooling place](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/) was studied in [Accessibility of cooling centers to heat-vulnerable populations in New York State](https://europepmc.org/article/PMC/PMC11157955) (Journal of Transport & Health, 2019).
+[Cooling place](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000124/) was studied in [Accessibility of cooling centers to heat-vulnerable populations in New York State](https://europepmc.org/article/PMC/PMC11157955) (Journal of Transport & Health, 2019).
 
 **Subject**: CS-C-000124
 
@@ -43,15 +43,15 @@ The ID and URI stay the same in every edition. A change to the statement's words
 
 **URI**: https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-cool-reach
 
-**This page**: [https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-cool-reach/](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-cool-reach/)
+**This page**: [https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-cool-reach/](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-cool-reach/)
 
 ## How to cite this statement
 
-Common Shade (2026). Evidence statement c64-cool-reach. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-cool-reach/
+Common Shade (2026). Evidence statement c64-cool-reach. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-cool-reach/
 
 ## If something here is wrong
 
-Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://beattheheat.asia/corrections/).
+Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://commonshade.asia/corrections/).
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-cool-reach/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-cool-reach/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

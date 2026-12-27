@@ -1,11 +1,11 @@
 Title: Water, tree shade and changed class times on a campus in Isabela: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/isabela-campus/
+Address: https://commonshade.asia/living-knowledge/isabela-campus/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Students at a university campus in Isabela coped with heat mainly by drinking cold water and carrying their own tumblers, and rested under trees and in parks. The campus provided free water dispensers, adjusted class schedules and kept up green and blue spaces.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Water, tree shade and changed class times on a campus in Isabela
 
@@ -25,7 +25,7 @@ Care and recoveryLocal adaptationCommunity-reported practice
 
 **Heat type**: Humid heat
 
-**Family**: [Shared drinking water](https://beattheheat.asia/living-knowledge/family/shared-water/)
+**Family**: [Shared drinking water](https://commonshade.asia/living-knowledge/family/shared-water/)
 
 **Knowledge category**: Local adaptation. Students' own coping and a campus's measures, reported in a survey; no claim of tradition.
 
@@ -93,29 +93,29 @@ The sources for this practice do not describe who can or cannot use it, such as 
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Make sure heat plans name pregnant women, infants and carers, with services, not only advice.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Make sure heat plans name pregnant women, infants and carers, with services, not only advice.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Keep clinics and Anganwadi centres cool and staffed in heat.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Keep clinics and Anganwadi centres cool and staffed in heat.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Design kitchens and care spaces that stay cooler.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Design kitchens and care spaces that stay cooler.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Give carers flexibility in heat.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Give carers flexibility in heat.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Follow official guidance (for example exclusive breastfeeding for infants under six months); take reported remedies seriously as a reason to talk, not as treatment.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Follow official guidance (for example exclusive breastfeeding for infants under six months); take reported remedies seriously as a reason to talk, not as treatment.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Teach families heat warning signs with health services.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Teach families heat warning signs with health services.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Chalivendrams: summer drinking-water booths kept by social organisations](https://beattheheat.asia/living-knowledge/chalivendram/)
+- Analogue [Chalivendrams: summer drinking-water booths kept by social organisations](https://commonshade.asia/living-knowledge/chalivendram/)
 **What matches:** Both put free drinking water where people gather in hot weather.
 
 **What differs:** The Isabela campus provides water dispensers for students alongside shade and moved classes; Telangana's chalivendrams are summer water booths named in a state plan. Neither source measured who uses the water or the effect on heat illness.
@@ -138,18 +138,18 @@ Cross-sectional survey of students, with school managers as key informants. Isab
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- How does care continue through a heatwave?[Read care through heat](https://beattheheat.asia/care-through-heat/)
-- What else is documented for heat in the Philippines?[Read the Philippines heat snapshot](https://beattheheat.asia/countries/philippines/)
+- How does care continue through a heatwave?[Read care through heat](https://commonshade.asia/care-through-heat/)
+- What else is documented for heat in the Philippines?[Read the Philippines heat snapshot](https://commonshade.asia/countries/philippines/)
 
-Terms used for this record in the Heat Taxonomy: [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/isabela-campus/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/isabela-campus/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt
