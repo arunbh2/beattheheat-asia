@@ -131,11 +131,14 @@ function api() {
     mcp: a.mcp, rest: a.rest, openapi: a.openapi,
     setup: {
       claude_code: `claude mcp add --transport http common-shade ${a.mcp}`,
-      claude_app: `In Claude's settings, open Connectors, choose to add a custom connector, name it Common Shade and paste ${a.mcp}. It asks for no sign-in.`,
+      claude_app: `In Claude on the web or desktop: open Connectors, choose Add, then Add custom connector, paste ${a.mcp}, name it Common Shade and choose No sign-in. On a Team or Enterprise plan, an owner adds it first.`,
+      chatgpt: `In ChatGPT on the web: open chatgpt.com/plugins, choose the plus button, then Add custom MCP server, name it Common Shade, paste ${a.mcp} as the Server URL and choose No authentication. OpenAI describes this for Business, Enterprise and Edu plans, where an administrator may have to allow it.`,
+      vs_code: `In VS Code: open the Command Palette, run MCP: Add Server, choose HTTP and paste ${a.mcp}.`,
       another_app: `Any app that accepts a remote MCP server: paste ${a.mcp}, choose Streamable HTTP if it asks for a transport, and no authentication.`,
       curl: `curl -s "${a.rest}solutions?setting=work&evidence=measured&limit=5"`,
-      python: `import json, urllib.request\nrows = json.load(urllib.request.urlopen("${a.rest}signals?place=India&limit=5"))\nfor s in rows["results"]: print(s["title"], s["url"])`
-    }
+      python: `import json, urllib.request\nrows = json.load(urllib.request.urlopen(urllib.request.Request("${a.rest}signals?place=India&limit=5", headers={"User-Agent": "my-heat-tool/1.0"})))\nfor s in rows["results"]: print(s["title"], s["url"])`
+    },
+    setup_tested: `Tested on ${a.confirmed}: Claude Code, the official MCP client library, curl and Python. The steps for the other apps follow each maker's own guide and have not been tested here; menus change.`
   });
   return out;
 }
