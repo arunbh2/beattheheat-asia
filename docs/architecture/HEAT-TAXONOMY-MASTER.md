@@ -14,7 +14,6 @@ Common Shade's heat vocabulary is a controlled set of concepts in sixteen facets
 | Rules for absence | `EMPTY-STATES.md` |
 | Evaluation | `EVALUATION.md` |
 | Decisions | `decision-log.csv`; summary in `TAXONOMY-DECISION-LOG.md` |
-| Status | `TAXONOMY-IMPLEMENTATION-STATUS.md` |
 
 The implementation kit is kept outside the checkout (beside it) and is read by path; `build.js --kit <path>` names another location.
 

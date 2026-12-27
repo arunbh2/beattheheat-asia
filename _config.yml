@@ -10,7 +10,7 @@ exclude:
   - research/2026-12/csr-100x/translations
 # The partner API Worker's source (deployed to Cloudflare, not served by GitHub Pages).
   - workers
-# The study importer behind /ingest-study and its working notes (its private ledger lives outside the repository).
+# The study importer behind /ingest-study and its working notes.
   - tools/ingest-study
   - tools/reconcile
   - data/reconcile
@@ -21,30 +21,25 @@ exclude:
   - research/2026-12/what-is-changing
   - research/2026-12/cluster-recovery
 # The heat taxonomy's working registries (drafts, candidates, framework readings, fixtures): never served until a reviewed
-# public view is built under /evidence/heat-taxonomy/ (Phase 6.0, Prompt 03).
+# public view is built under /evidence/heat-taxonomy/.
   - data/taxonomy
   - data/schema/taxonomy
 # The taxonomy's working research, tools and architecture notes hold draft ids and held links: never served. The public
-# edition is /evidence/heat-taxonomy/, built from one release snapshot (tools/build-heat-taxonomy.js, D-0054).
+# edition is /evidence/heat-taxonomy/, built from one release snapshot (tools/build-heat-taxonomy.js).
   - research/2026-12/heat-taxonomy
   - research/2026-12/india-cft
   - tools/taxonomy
   - docs/architecture
-# Phase 6.0 handover reports for the owner: working documents, not site pages.
-  - PHASE-6-PROMPT-04-COMPLETION-REPORT.md
-  - PHASE-6-PROMPT-04A-COMPLETION-REPORT.md
-  - PHASE-6-PROMPT-05-COMPLETION-REPORT.md
-  - PHASE-6-PROMPT-05B-COMPLETION-REPORT.md
-# Files for people who maintain the site, never used by a page: build scripts and film sources, test screenshots, the
-# written instructions for past work and the repository's own notes. They stay public on GitHub (docs/platform-capacity.md).
+# Files for people who maintain the site, never used by a page: build scripts, film sources and the repository's own notes.
+# They stay public on GitHub (docs/platform-capacity.md); leaving a file out of the site does not make it private.
 # docs/ stays: a page names docs/mcp/heat-insurance-tools.md. tools/check-capacity.js fails when a page links to one of these.
   - tools
   - scripts
   - kg
-  - shots-ct
-  - shots-fh
-  - briefs/*-prompt.md
-  - briefs/heat-insurance-brief.md
+  - docs/maintaining
+  - docs/README.md
   - CLAUDE.md
   - AGENTS.md
   - README.md
+  - CONTRIBUTING.md
+  - SECURITY.md

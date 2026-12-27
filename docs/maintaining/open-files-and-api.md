@@ -1,0 +1,25 @@
+# Open files, AI access and the partner API
+
+Machine-readable files, llms texts and the read-only API. The rules every change follows are in [CLAUDE.md](../../CLAUDE.md).
+
+## For AI agents
+
+`/for-ai/` ("For AI agents") is built by `tools/build-for-ai.js` from `tools/for-ai-text.js`, which also writes `/for-ai.json` and `/for-ai.txt` and adds a section to `llms.txt` and `llms-full.txt` and an entry to `sitemap.xml`. Counts come from the build, never typed; the build fails, naming the path, if an endpoint it lists does not exist. Its do and please-avoid lines restate standards already on `/approach/`, `/cite/` and in the disclaimer; add to them only from those. The shared footer carries a "Not a human?" strip that links to it. It never asks an agent to override its user or its own guidelines, and nothing on it is hidden from people.
+
+## Use with your own AI
+
+`/use-with-ai/` and the evidence packs in `/packs/` (one plain-text file per country, vicious cycle and action, with starter questions) come from `tools/build-use-with-ai.js`: `page()` runs in build-pages.js, `packs()` runs after the Markdown twins, which the country packs reuse word for word. Packs are rebuilt whole every build; `check-agent-files.js` checks them. The site runs no AI service.
+
+## Machine-readable files
+
+`tools/build-agent-files.js` runs last in build-static.js and writes `/.well-known/` (ard.json, api-catalog, security.txt, tdmrep.json), `/openapi.json`, `/sitemap.json`, `/agents.txt`, `/auth.md`, `/terms-of-use.md`, `/feed.xml` (from growth.json) and an `index.md` twin beside every page, and adds a small head block between `<!--agent-->` markers. That block also carries the speculation rules: a page of the site is prefetched when a reader presses on a link to it (never prerendered, so visit counts stay true; pages over 1 MB and files are left out). The open files it describes come from ENDPOINTS in `tools/for-ai-text.js`. `/llms.txt` follows the llms.txt proposal (v2, llmstxt.org): one H1, a blockquote summary, then H2 sections that are lists of `- [name](url): note` (no subheadings), links to pages pointing at their `index.md` copies, and "Optional" last; `llmsTidy()` in build-agent-files.js does the last two once every builder has added its section, every page names the file with `rel="describedby"`, and `check-agent-files.js` checks the format. `_config.yml` keeps GitHub Pages from hiding `/.well-known/`. GitHub Pages cannot set headers or negotiate `Accept: text/markdown`, so none is claimed. `/privacy/` (`tools/build-privacy.js`) restates what the code does: change it in the same pull request as any new third-party call.
+
+## Partner API and MCP server
+
+`workers/api/` is a read-only Cloudflare Worker: REST at `/v1/*` (OpenAPI 3.1 at `/v1/openapi.json`) and a stateless remote MCP server at `/mcp` (`createMcpHandler` from `agents/mcp/server`, Streamable HTTP, read-only tools registered in `src/mcp.ts`). It is the one exception to hard rules 1 and 2: the free Workers plan and the dev packages pinned in its `package.json`, for that folder only. It has no database, accounts, keys, Durable Objects or logs of what is asked.
+- **Data:** `tools/build-api-bundle.js` writes `workers/api/src/data/bundle.json` (git-ignored, rebuilt before dev, test and deploy) from the site's own files, each record with its canonical page URL. Queries shared by REST and MCP live in `src/core.ts`.
+- **Answers:** every answer carries `_meta` (source, CC BY 4.0, `updated_at`, URL, caveats). REST adds CORS `*` and `Cache-Control: public, max-age=3600`. Errors are JSON with a hint. Gaps (live WBGT, PM2.5, three-day streaks) are said, never filled.
+- **Status:** `data/site/api.json` holds the status. /for-ai/ (`API_TOOLS`, `API_ROUTES` and `api()` in `tools/for-ai-text.js`) and /privacy/ say "prepared, not yet live" and list no address until `live` is true with a `confirmed` date, set only after a deploy answers.
+- **Deploy:** `.github/workflows/deploy-api.yml` ("Deploy partner API"), run by hand from the Actions tab with the repository secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`: it tests, deploys with `npm run deploy` (never `npx wrangler deploy`, which skips the bundle), checks `/v1/meta` and the MCP tool list, and writes the address in the run summary; it commits nothing. Answers name the address they were reached at, so a workers.dev deploy is right without a second one.
+- **Never less than the page:** solution records carry `page_fields`, the card's own words for every field the structured fields do not already hold in full (`tools/api-page-fields.js`, shared with the check), break points carry the no-side-effect note and practical guides as /actions/ shows them, and `get_solution` (MCP) and `/v1/solutions/{id}` return one solution in full. `tools/check-api-fields.js` fails, naming the record and the words, when an API record holds fewer words than its card or action.
+- **Checks:** `tools/check-api.js` (in check-all) and the Worker's own tests (`cd workers/api && npm test`, vitest with `@cloudflare/vitest-plugin`). `_config.yml` keeps `workers/` off GitHub Pages. See `workers/api/README.md`.
