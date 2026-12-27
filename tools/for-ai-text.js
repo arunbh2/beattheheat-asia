@@ -102,7 +102,11 @@ const API_TOOLS = [
   ["get_country_scaffold", "heat resilience stage by stage for one covered country (projections, city heat stress, levers with their checked lines and who holds the next decision), or the list of countries; never a score"],
   ["get_district_heat", "one Indian district's heat: hot days and nights observed since 1979 (only where the record passed a check), projected change to 2041-2060 and at 2 °C of warming with the spread across models, Census 2011 conditions, and whether it meets two fixed lines; a null is not shown or not read, never zero; never a ranking"],
   ["list_atlas_districts", "the states in the India heat atlas, or one state's districts, alphabetical, with ids for get_district_heat"],
-  ["get_csr_rules", "company giving (CSR) rules for one covered country, as checked lines with sources, filtered by heat protection, with four common questions answered only from checked lines ('not found in the sources read' is not a no), or the list of countries; no company named, no score, not legal advice"]
+  ["get_csr_rules", "company giving (CSR) rules for one covered country, as checked lines with sources, filtered by heat protection, with four common questions answered only from checked lines ('not found in the sources read' is not a no), or the list of countries; no company named, no score, not legal advice"],
+  ["search_common_shade", "any page of the site, by words in its title, description and keywords"],
+  ["read_page", "the text of one page, with its sources and limits, 40,000 characters at a time"],
+  ["search_opportunities", "heat calls, tenders, fellowships and jobs, with the deadline and eligibility as published and the official listing; past ones only when asked"],
+  ["get_heat_terms", "heat terms with their definitions, and approved evidence statements with their source and limitation (a working edition)"]
 ];
 const API_ROUTES = [
   ["/v1/meta", "counts, licence, endpoints and caveats"], ["/v1/cities", "covered cities; /v1/cities/{id} for one profile"],
@@ -113,6 +117,7 @@ const API_ROUTES = [
 function api() {
   const a = API_STATUS, live = a.live === true && /^\d{4}-\d{2}-\d{2}$/.test(a.confirmed || "");
   const out = {
+    data_built: "Each answer's _meta.updated_at is the date its data was built. Page text and opportunity listings are read from the site when asked.",
     status: live ? `live (confirmed ${a.confirmed})` : "prepared, not yet live",
     what: "A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked.",
     mcp_tools: API_TOOLS.map(([name, what]) => ({ name, what })),
@@ -125,7 +130,8 @@ function api() {
     mcp: a.mcp, rest: a.rest, openapi: a.openapi,
     setup: {
       claude_code: `claude mcp add --transport http common-shade ${a.mcp}`,
-      claude_desktop: `Settings, Connectors, Add custom connector, then the address ${a.mcp}. Or in claude_desktop_config.json: {"mcpServers": {"common-shade": {"command": "npx", "args": ["mcp-remote", "${a.mcp}"]}}}`,
+      claude_app: `In Claude's settings, open Connectors, choose to add a custom connector, name it Common Shade and paste ${a.mcp}. It asks for no sign-in.`,
+      another_app: `Any app that accepts a remote MCP server: paste ${a.mcp}, choose Streamable HTTP if it asks for a transport, and no authentication.`,
       curl: `curl -s "${a.rest}solutions?setting=work&evidence=measured&limit=5"`,
       python: `import json, urllib.request\nrows = json.load(urllib.request.urlopen("${a.rest}signals?place=India&limit=5"))\nfor s in rows["results"]: print(s["title"], s["url"])`
     }

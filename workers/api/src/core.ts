@@ -12,6 +12,8 @@ export const LICENSE = "CC BY 4.0";
 export const data: any = B;
 
 export const CAVEATS = {
+  opportunities: "Read the official listing before applying. A deadline still ahead does not prove that a call is open, no deadline does not mean rolling, and eligibility is only what the listing states.",
+  taxonomy: "A working edition: definitions are Common Shade's words, not a standard. A statement says what one checked source shows, within its limitation; none says that a measure works, and a missing statement does not mean nothing was studied.",
   general: "Evidence summaries for awareness and planning. Not financial, insurance, legal or medical advice.",
   signals: "A step shows only what its sources show. A step without checked evidence reads 'not verified', never 'failed' or 'delivered'; a scheduled date passing is not proof of delivery or compliance.",
   basis: "Exploratory open-data figures only: not actuarial pricing, not insurance or financial advice, and not an offer or a quote.",
@@ -74,6 +76,7 @@ export function cityProfile(id: string) {
 }
 
 // ---- solutions ----
+// Records added since December 2026 carry claims instead of the earlier fields, and are not mapped to cycles or places.
 export const EVIDENCE = ["evaluated", "measured", "guidance", "reported", "test", "concept"] as const;
 export const SETTINGS: string[] = [...new Set<string>(data.solutions.flatMap((s: any) => s.settings))].sort();
 export function searchSolutions(f: { q?: string; setting?: string; evidence?: string; cost?: string; cycle?: string }) {
@@ -87,11 +90,11 @@ export function searchSolutions(f: { q?: string; setting?: string; evidence?: st
   if (f.setting && !SETTINGS.includes(f.setting)) throw new ApiError(400, `setting must be one of ${SETTINGS.join(", ")}`);
   if (f.cycle && !data.cycles.some((l: any) => l.id === f.cycle)) throw new ApiError(400, `cycle must be a cycle id: ${data.cycles.map((l: any) => l.id).join(", ")}`);
   return data.solutions.filter((s: any) =>
-    (!f.setting || s.settings.includes(f.setting) || s.places.includes(f.setting)) &&
+    (!f.setting || s.settings.includes(f.setting) || (s.places || []).includes(f.setting)) &&
     (min < 0 || (s.strongest_evidence && EVIDENCE.indexOf(s.strongest_evidence) <= min)) &&
-    (!f.cycle || s.loops.includes(f.cycle)) &&
+    (!f.cycle || (s.loops || []).includes(f.cycle)) &&
     (!f.cost || (f.cost === "known" ? !!s.cost : f.cost === "unknown" ? !s.cost : (s.cost?.usd?.value != null && s.cost.usd.value <= (maxUsd as number)))) &&
-    matches(f.q, s.name, s.family, s.how_it_works, s.systems, s.levers));
+    matches(f.q, s.name, s.family, s.how_it_works, s.systems, s.levers, s.action, s.protects_against, s.people));
 }
 export function solutionById(id: string) {
   const s = data.solutions.find((x: any) => x.id === String(id || "").trim());
@@ -116,7 +119,7 @@ export function cycleById(id: string) {
     consequences: data.consequences.filter((c: any) => nodes.has(c.id)),
     links: data.links.filter((k: any) => nodes.has(k.from) && nodes.has(k.to)),
     break_points: data.levers.filter((v: any) => l.levers.includes(v.id)),
-    solutions: data.solutions.filter((s: any) => s.loops.includes(l.id)).map((s: any) => ({ id: s.id, name: s.name, strongest_evidence: s.strongest_evidence, url: s.url }))
+    solutions: data.solutions.filter((s: any) => (s.loops || []).includes(l.id)).map((s: any) => ({ id: s.id, name: s.name, strongest_evidence: s.strongest_evidence, url: s.url }))
   };
 }
 export function searchCycles(q?: string) {
@@ -369,4 +372,69 @@ export async function districtHeat(district: string, state?: string) {
   if (!d) throw new ApiError(503, `${rec.name}'s file does not hold '${district}' yet`, `See ${rec.url}`);
   const S = rec;
   return { state: S.state, state_name: S.name, ...d, url: `${S.url}?district=${d.id}#map`, columns: S.columns, observed_source: S.observed, projected_source: S.projected, conditions_source: S.conditions, overlap_lines: S.overlap_lines, state_figures: S.state_figures, indicators: R._meta.indicators };
+}
+
+// ---- the site's own files, read when asked and kept an hour in memory (never bundled, so an answer is never older than the site) ----
+const FILES = new Map<string, { at: number; body: any }>();
+async function siteFile(path: string, kind: "json" | "text", ms = 3600e3): Promise<any> {
+  const hit = FILES.get(path);
+  if (hit && Date.now() - hit.at < ms) return hit.body;
+  try {
+    const r = await fetch(SITE + path, { signal: AbortSignal.timeout(6000), cf: { cacheTtl: 3600 } } as RequestInit);
+    if (r.status === 404) throw new ApiError(404, `No page at ${path}`, "Find pages with search_common_shade.");
+    if (r.ok) { const body = kind === "json" ? await r.json() : await r.text(); if (FILES.size > 40) FILES.clear(); FILES.set(path, { at: Date.now(), body }); return body; }
+  } catch (e) { if (e instanceof ApiError) throw e; /* otherwise the answer below */ }
+  if (hit) return hit.body;
+  throw new ApiError(503, "The site could not be read just now", `Try again shortly, or open ${SITE}${path}`);
+}
+
+// every page, by title, description and keywords: the same index the site's own search reads
+export async function searchSite(q: string) {
+  const w = words(q); if (!w.length) throw new ApiError(400, "Give at least one word to look for");
+  const idx: any[] = await siteFile("/search-index.json", "json");
+  return idx.map(r => { const t = hay(r.t), h = hay(r.t, r.d, r.k, r.g); return { r, n: w.every(x => h.includes(x)) ? w.filter(x => t.includes(x)).length : -1 }; })
+    .filter(x => x.n >= 0).sort((a, b) => b.n - a.n).map(({ r }) => ({ title: r.t, description: r.d || null, section: r.g || null, path: r.u, url: SITE + r.u }));
+}
+// one page as text: the Markdown copy the site publishes beside every page. Only this site's own paths, never another address
+export async function readPage(path: string, from = 0) {
+  let p = String(path || "").trim();
+  if (p.startsWith(SITE + "/")) p = p.slice(SITE.length);
+  p = p.replace(/[?#].*$/, "").replace(/index\.(html|md)$/, "");
+  if (!/^\/([a-z0-9][A-Za-z0-9_-]*\/)*$/.test(p)) throw new ApiError(400, "path must be a page of this site, for example /cities/delhi/", "Find pages with search_common_shade.");
+  const t: string = await siteFile(p + "index.md", "text"), MAX = 40000;
+  if (/^\s*<(!doctype|html)/i.test(t)) throw new ApiError(404, `No text copy of ${p}`, "Find pages with search_common_shade.");
+  if (from >= t.length && from > 0) throw new ApiError(400, `This page has ${t.length} characters`, "Start from a smaller number.");
+  const end = Math.min(t.length, from + MAX);
+  return { path: p, characters: t.length, from, to: end, next_from: end < t.length ? end : null, text: t.slice(from, end), url: SITE + p };
+}
+
+// calls, tenders and jobs: the hub's own file. Withdrawn listings and passed deadlines are left out unless asked for
+export const OPP_KINDS = ["employment", "consultancy", "fellowship", "studentship", "research-post", "grant", "challenge", "rfp", "partnership"] as const;
+export const pick = (i: any, today: string) => ({
+  id: i.id, title: i.title, organisation: i.org_name, kind: i.cat, for: i.who, summary: i.summary, heat_relevance: i.rel, why_relevant: i.rel_why,
+  places: i.countries, location: i.location || null, eligibility_as_stated: i.elig_text || i.eligibility_geo || null, amount_or_pay_as_published: i.comp_text || (i.amount && (i.amount.text || i.amount)) || null,
+  deadline: i.deadline ? { date: i.deadline.date, wording: i.deadline.wording } : null, deadline_passed: i.deadline?.date ? i.deadline.date < today : null,
+  status_stated_by_the_listing: i.stated_status || "not stated", withdrawn: !!i.withdrawn, source_checked: i.check?.checked || null, official_listing: i.official_url, url: `${SITE}/opportunities/${i.id}/`
+});
+export async function searchOpportunities(f: { q?: string; kind?: string; for?: string; place?: string; include_past?: boolean }, today = new Date().toISOString().slice(0, 10)) {
+  const file: any = await siteFile("/opportunities/opportunities.json", "json");
+  return file.items.filter((i: any) => (!f.kind || i.cat === f.kind) && (!f.for || i.who === f.for) &&
+    (f.include_past || (!i.withdrawn && i.stated_status !== "closed" && !(i.deadline?.date && i.deadline.date < today))) &&
+    (!f.place || hay(i.countries, i.cities, i.location, i.geo_text).includes(norm(f.place))) && matches(f.q, i.title, i.org_name, i.summary, i.themes, i.cat))
+    .sort((a: any, b: any) => (a.deadline?.date || "9999").localeCompare(b.deadline?.date || "9999")).map((i: any) => pick(i, today));
+}
+
+// the heat taxonomy: approved terms and evidence statements of the published edition
+export const TAXONOMY_URL = `${SITE}/evidence/heat-taxonomy/`;
+export function heatTerms(q?: string) {
+  const T = data.taxonomy;
+  if (!T) throw new ApiError(503, "The heat taxonomy is not published just now", TAXONOMY_URL);
+  const id = norm(q).toUpperCase(), about = (t: any) => T.statements.filter((s: any) => s.subject === t.id || s.object === t.id);
+  const name = (x: string) => { const t = T.terms.find((y: any) => y.id === x); return t ? { id: x, label: t.label } : { id: x }; };
+  const full = (t: any) => ({ ...t, broader: t.broader.map(name), related: t.related.map(name), statements: about(t) });
+  if (!words(q).length) return { edition: T.edition, status: T.status, facets: T.facets, terms: T.terms.length, statements: T.statements.length, url: TAXONOMY_URL };
+  const one = T.terms.find((t: any) => t.id === id || norm(t.label) === norm(q) || t.also.some((a: string) => norm(a) === norm(q)));
+  if (one) return { edition: T.edition, term: full(one), url: one.url };
+  const terms = T.terms.filter((t: any) => matches(q, t.label, t.also, t.definition)), statements = T.statements.filter((s: any) => matches(q, s.id, s.claim, s.scope));
+  return { edition: T.edition, terms: terms.slice(0, 15).map((t: any) => ({ id: t.id, label: t.label, facet: t.facet, definition: t.definition, uri: t.uri, url: t.url })), terms_found: terms.length, statements: statements.slice(0, 10), statements_found: statements.length, url: TAXONOMY_URL };
 }

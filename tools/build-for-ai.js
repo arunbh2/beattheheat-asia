@@ -64,8 +64,11 @@ module.exports = function forAi({ page, write, esc, hero, V, D, ROOT }) {
 
     <section class="fa-sec fa-dark" aria-labelledby="fa-api-h"><h2 class="fa-h2" id="fa-api-h">Partner API and MCP server</h2>
       <p class="fa-lede"><b>Status: ${esc(R.api.status)}.</b> ${esc(R.api.what)}${R.api.mcp ? "" : " Its address and setup lines will be listed here once it answers."}</p>
-      ${R.api.mcp ? `<dl class="fa-dl">${kv("mcp", `<code>${esc(R.api.mcp)}</code>`)}${kv("rest", `<code>${esc(R.api.rest)}</code>`)}${kv("openapi", link(R.api.openapi, R.api.openapi))}</dl>
-      <h3>Connect</h3><dl class="fa-dl">${Object.entries(R.api.setup).map(([k, v]) => kv(k.replace(/_/g, " "), `<pre><code>${esc(v)}</code></pre>`)).join("")}</dl>` : ""}
+      ${R.api.mcp ? `<h3 id="connect">Connect your AI</h3>
+      <p class="fa-lede">Give an AI app this address and it can look things up on Common Shade while it answers you, with a link to every page it used. It can read, and nothing else.</p>
+      <p class="fa-mcp"><code id="fa-mcp-url">${esc(R.api.mcp)}</code> <button type="button" class="fa-copy" data-fa-copy="fa-mcp-url" hidden>Copy the address</button> <span role="status" aria-live="polite" data-fa-out="fa-mcp-url"></span></p>
+      <dl class="fa-dl">${Object.entries(R.api.setup).map(([k, v]) => kv(k.replace(/_/g, " "), /^(In |Any )/.test(v) ? esc(v) : `<pre><code>${esc(v)}</code></pre>`)).join("")}${kv("rest", `<code>${esc(R.api.rest)}</code>`)}${kv("openapi", link(R.api.openapi, R.api.openapi))}</dl>
+      <p class="fa-lede">Try asking: "Using Common Shade, what does the evidence say about shade for market vendors, and what are its limits?" An app decides when to use a connection, and its answer can still be wrong: open the pages it links. Your questions go to the app you use; this server sees only the lookups it makes. ${esc(R.api.data_built)}</p>` : ""}
       <h3>MCP tools (read-only)</h3><ul class="fa-ep">${R.api.mcp_tools.map(t => `<li><span class="fa-path">${esc(t.name)}</span><span class="fa-what">${esc(t.what)}</span></li>`).join("")}</ul>
       <h3>REST routes</h3><ul class="fa-ep">${R.api.rest_routes.map(t => `<li><span class="fa-path">${esc(t.route)}</span><span class="fa-what">${esc(t.what)}</span></li>`).join("")}</ul>
       <p class="fa-lede"><b>Every answer carries</b> ${esc(R.api.every_answer_carries)}</p>

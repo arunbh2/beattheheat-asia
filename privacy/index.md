@@ -1,6 +1,6 @@
 Title: Privacy and terms
 Address: https://beattheheat.asia/privacy/
-Updated: 2026-12-26
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > What Common Shade keeps, what it asks other services for, and the terms for reusing its text, data and films.
@@ -31,7 +31,7 @@ Can the money reach the right people in time? ([/when-the-rains-fail/money-in-ti
 
 What can we agree today? ([/when-the-rains-fail/cluster-plan/](https://beattheheat.asia/when-the-rains-fail/cluster-plan/)) shows made-up examples and asks for nothing. Who is still going without? ([/when-the-rains-fail/recovery/](https://beattheheat.asia/when-the-rains-fail/recovery/)) lets you type two counts. They stay in the open page and go when you leave. They aren't stored, put in an address or sent.
 
-My Common Shade ([/my/](https://beattheheat.asia/my/)) shows what you saved in this browser: the places, solutions, organisations, evidence, funding programmes, listings, Signals records and searches you pressed Save on, and your plan. It keeps them, with the date you last marked each one reviewed, in this browser's local storage. To see what changed, it reads the site's own public files, the same ones the pages use, and compares them in your browser; it never sends what you saved anywhere. The weekly note is prepared only when you ask for it, and leaves your plan's words out unless you tick the option for that visit. "Download saved references" gives you a file of references only, with no plan, notes or change history. Anyone using the same browser profile may be able to see what is saved; Manage what is saved removes each kind separately.
+My Common Shade ([/my/](https://beattheheat.asia/my/)) shows what you saved in this browser: the places, solutions, organisations, evidence, funding programmes, listings, Signals records and searches you pressed Save on, and your plan. It keeps them, with the date you last marked each one reviewed, in this browser's local storage. To see what changed, it reads the site's own public files, the same ones the pages use, and compares them in your browser; it never sends what you saved anywhere. The weekly note is prepared only when you ask for it, and leaves your plan's words out unless you tick the option for that visit. "Download saved references" gives you a file of references only, with no plan, notes or change history. Anyone using the same browser profile may be able to see what is saved; Manage what is saved removes each kind separately. The backup file you can download there is made and read in your browser. It holds what you wrote, so treat it as private.
 
 ## What the site asks other services for
 

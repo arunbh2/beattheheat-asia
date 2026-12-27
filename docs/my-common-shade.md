@@ -41,6 +41,10 @@ The clock is injectable (`window.CS_MY_NOW`, a civil date `YYYY-MM-DD`), else th
 3. Place its button in `my/save-ui.js` and add its page to the header's `/save.js` pattern in `tools/site-nav.js`.
 4. Add a case to `tools/check-my.js` and a save to journey B of `tools/check-my-ui.js`.
 
+## The backup
+
+`#backup` makes one file of every Common Shade store in the browser, and restores it in another browser or at another address. `my/backup-core.js` (shared with the check and the page at the earlier address) names each store and how two versions of it join: lists merge, a single record (a plan, a workbook) is kept unless the reader ticks "Use the one in the file instead". A file is refused when it is not a Common Shade backup, is over 4 MB, comes from a newer version or holds a store the list does not name. If a write fails, everything goes back as it was, and a finished restore can be undone. It is separate from the saves file in `#transfer`, which carries references only. Adding a store to a page means adding it to `KEYS`, or to the list of stores left out with a reason; `tools/check-backup.js` fails otherwise.
+
 ## Turning it off
 
 Remove `/my/` from `footer_extra` in `data/site/nav.json`, the `my` row from the drawer and Start here (`myLink()` in `tools/site-nav.js`), `DO.my` from `tools/home-text.js`, and the `/save.js` loader in `tools/site-nav.js`, then rebuild. Readers' stores stay as they are.

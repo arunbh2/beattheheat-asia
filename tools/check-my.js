@@ -117,7 +117,7 @@ ok(page.includes("Keep the places, evidence and decisions you want to come back 
 ok(["Find a city", "Open the Solutions Library", "Find a call or tender", "Open or start a plan"].every(t => page.includes(t)), "/my/: the three routes and the plan link");
 ok(/data-cs-template="tool" data-cs-variant="workspace"/.test(page) && /class="skip-link"/.test(page) && /<noscript>/.test(page), "/my/: tool template, skip link, a no-script line");
 ok(!/class="cs-sh\b|class="cs-sh /.test(page), "/my/: no share panel on a reader's own workspace");
-["#work", "#changes", "#saved", "#week", "#manage", "#transfer"].forEach(a => ok(page.includes(`id="${a.slice(1)}"`), `/my/ has ${a}`));
+["#work", "#changes", "#saved", "#week", "#manage", "#backup", "#transfer"].forEach(a => ok(page.includes(`id="${a.slice(1)}"`), `/my/ has ${a}`));
 const NAVJS = require("./site-nav.js").JS;
 ok(/csn-d__my/.test(NAVJS) && /Return to saved work/.test(NAVJS) && (NAVJS.match(/myLink\(\)/g) || []).length >= 3, "Start here: My Common Shade in the chooser and the path view");
 ok(/csn__dend[\s\S]{0,400}href="\/my\/"\$\{here\("\/my\/"\)\}/.test(R("tools/site-nav.js")), "drawer: My Common Shade in the utility area");

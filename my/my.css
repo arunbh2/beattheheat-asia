@@ -6,6 +6,9 @@
 .my-h3 { font-size: var(--fs-18); line-height: 1.15; font-weight: 700; margin: var(--s-4, 16px) 0 8px; }
 .my-muted { color: var(--grey-700); font-size: var(--fs-14); line-height: 1.5; }
 .my-note { color: var(--grey-700); }
+.my-note + [data-backup] { margin-top: 20px; }
+.my-backup-head { margin-top: 20px; }
+.my-backup-head:focus { outline: none; }
 .my-next { margin-block: 0 var(--s-5, 24px); padding: var(--pad-std); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--sand-50); }
 .my-next p { margin: 0 0 8px; }
 .my-next p:last-child { margin: 0; }

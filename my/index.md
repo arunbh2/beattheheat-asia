@@ -1,6 +1,6 @@
 Title: My Common Shade
 Address: https://beattheheat.asia/my/
-Updated: 2026-10-01
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Come back to the places, evidence and decisions you kept on Common Shade. Saved in this browser on this device; nothing is sent anywhere.
@@ -26,6 +26,12 @@ Press **Save** on a city, a solution, an organisation, the evidence on a vicious
 [Open or start a plan](https://beattheheat.asia/plan/)
 
 [Return to my work](#work)
+
+**Common Shade is moving to commonshade.asia.** A browser keeps what you saved at each address apart, so what is here will not follow by itself. Download a backup before the move, then restore it on this page at the new address.
+
+Restore from a backup
+
+Choices kept for one tab only, such as the solutions you are comparing, are not in the file.
 
 Open saved references
 
