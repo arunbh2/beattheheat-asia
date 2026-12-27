@@ -17,10 +17,10 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "1.8.5",
+    "@cloudflare/vitest-plugin": "1.13.2",
     "@cloudflare/workers-types": "4.20251231.0",
     "typescript": "5.9.3",
     "vitest": "4.1.12",
-    "wrangler": "4.171.0"
+    "wrangler": "4.177.0"
   }
 }
