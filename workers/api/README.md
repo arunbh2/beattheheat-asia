@@ -50,11 +50,13 @@ From the repository root, `node tools/check-api.js` (part of `check-all`) checks
 
 ## Deploying
 
-The **Deploy partner API** workflow (`.github/workflows/deploy-api.yml`) runs only when a maintainer starts it. It rebuilds the bundle, runs the tests, deploys, checks `/v1/meta` and the MCP tool list, and writes the address in the run summary. It reads two repository secrets, `CLOUDFLARE_API_TOKEN` (limited to editing Workers) and `CLOUDFLARE_ACCOUNT_ID`; their values are never written in this repository.
+The **Deploy partner API** workflow (`.github/workflows/deploy-api.yml`) runs only when a maintainer starts it. It rebuilds the bundle, runs the tests, deploys, runs `tools/check-api-live.js` at the public address, and writes the result in the run summary. It reads two repository secrets, `CLOUDFLARE_API_TOKEN` (Workers Scripts: edit, and Account Settings: read, on one account) and `CLOUDFLARE_ACCOUNT_ID`; their values are never written in this repository.
 
 From a computer signed in to the hosting account, `npm run deploy` does the same. Please do not use `npx wrangler deploy`: it skips building the data bundle.
 
-After a deployment, check the whole protocol at the public address. Then set `"live": true` and `"confirmed": "YYYY-MM-DD"` in `data/site/api.json` and rebuild: /for-ai/ and /privacy/ show the address and the setup lines only then. The custom address is the `routes` line in `wrangler.toml`.
+`node tools/check-api-live.js <address>` tests any running copy from the outside: the MCP protocol, one question to every tool, cited pages, taxonomy ids, the published connections, and what is refused. With `npm run dev` the address is `http://127.0.0.1:8787`.
+
+Once it passes at the custom address, set `"live": true` and `"confirmed": "YYYY-MM-DD"` in `data/site/api.json` and rebuild: /for-ai/ and /privacy/ show the address and the setup lines only then. The custom address is attached in Cloudflare (this Worker, Settings, Domains & Routes), so the deploy token needs no access to the domain.
 
 ## Connecting, once live
 

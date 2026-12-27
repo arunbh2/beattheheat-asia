@@ -151,6 +151,7 @@ const CHECKS = [
 ];
 // check scripts that are deliberately not in the list, with the reason
 const EXCLUDED = {
+  "check-api-live.js": "needs the address of a running API; the deploy workflow runs it after each deployment (.github/workflows/deploy-api.yml)",
   "check-links.js": "needs the open internet; runs on GitHub (.github/workflows/check-links.yml)",
   "check-heat-finance-lab-pages.js": "a module, not a script: check-heat-finance-lab.js requires it after the engine fixtures",
 };

@@ -14,6 +14,7 @@ export const data: any = B;
 export const CAVEATS = {
   opportunities: "Read the official listing before applying. A deadline still ahead does not prove that a call is open, no deadline does not mean rolling, and eligibility is only what the listing states.",
   taxonomy: "A working edition: definitions are Common Shade's words, not a standard. A statement says what one checked source shows, within its limitation; none says that a measure works, and a missing statement does not mean nothing was studied.",
+  links: "A classification says what a record describes, in the record's own words; it is not evidence that anything was delivered or worked. A collection not yet classified has not been reviewed, which is not the same as no match.",
   general: "Evidence summaries for awareness and planning. Not financial, insurance, legal or medical advice.",
   signals: "A step shows only what its sources show. A step without checked evidence reads 'not verified', never 'failed' or 'delivered'; a scheduled date passing is not proof of delivery or compliance.",
   basis: "Exploratory open-data figures only: not actuarial pricing, not insurance or financial advice, and not an offer or a quote.",
@@ -437,4 +438,25 @@ export function heatTerms(q?: string) {
   if (one) return { edition: T.edition, term: full(one), url: one.url };
   const terms = T.terms.filter((t: any) => matches(q, t.label, t.also, t.definition)), statements = T.statements.filter((s: any) => matches(q, s.id, s.claim, s.scope));
   return { edition: T.edition, terms: terms.slice(0, 15).map((t: any) => ({ id: t.id, label: t.label, facet: t.facet, definition: t.definition, uri: t.uri, url: t.url })), terms_found: terms.length, statements: statements.slice(0, 10), statements_found: statements.length, url: TAXONOMY_URL };
+}
+
+// the knowledge graph as published: which records carry which terms, and back. Read from the taxonomy's own open file.
+export const LINKS_URL = `${SITE}/evidence/heat-taxonomy/connections/`;
+export async function heatConnections(q?: string, collection?: string) {
+  const R: any = await siteFile("/evidence/heat-taxonomy/connections/record-index.json", "json");
+  if (collection && !R.collections.some((c: any) => c.collection === collection)) throw new ApiError(400, `Unknown collection '${collection}'`, `Collections: ${R.collections.map((c: any) => c.collection).join(", ")}`);
+  const head = { edition: R.edition, release_date: R.releaseDate, meaning: R.meaning };
+  if (!words(q).length && !collection) return { ...head, counts: R.counts, collections: R.collections, open_files: ["snapshot.json", "scheme.jsonld", "scheme.ttl"].map(f => `${TAXONOMY_URL}downloads/${f}`), total: 0, results: [] as any[] };
+  const pick = (r: any) => ({ record: r.record, collection: r.collection, label: r.label, url: r.page ? SITE + r.page : null,
+    terms: r.concepts.map((c: any) => ({ id: c.id, label: c.label, uri: c.uri, from_field: c.field, records_own_words: c.quote })) });
+  const rows = R.records.filter((r: any) => !collection || r.collection === collection), T = data.taxonomy, id = String(q ?? "").trim().toUpperCase();
+  const term = T && words(q).length ? T.terms.find((t: any) => t.id === id || norm(t.label) === norm(q) || t.also.some((a: string) => norm(a) === norm(q))) : null;
+  if (term) {
+    const name = (x: string) => { const t = T.terms.find((y: any) => y.id === x); return { id: x, label: t ? t.label : null, url: t ? t.url : null }; };
+    const results = rows.filter((r: any) => r.concepts.some((c: any) => c.id === term.id)).map(pick);
+    return { ...head, term: { id: term.id, label: term.label, uri: term.uri, url: term.url, broader: term.broader.map(name), narrower: T.terms.filter((t: any) => t.broader.includes(term.id)).map((t: any) => name(t.id)), related: term.related.map(name) },
+      statements: T.statements.filter((x: any) => x.subject === term.id || x.object === term.id).map((x: any) => ({ id: x.id, relation: x.relation, subject: x.subject, object: x.object, claim: x.claim, limitation: x.limitation, sources: x.sources, uri: x.uri, url: x.url })), total: results.length, results };
+  }
+  const one = rows.find((r: any) => norm(r.record) === norm(q)), results = (one ? [one] : rows.filter((r: any) => matches(q, r.record, r.label, r.concepts.map((c: any) => c.label)))).map(pick);
+  return { ...head, total: results.length, results };
 }

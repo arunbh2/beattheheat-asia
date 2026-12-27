@@ -189,6 +189,7 @@ Plain files and pages, open to read. Nothing needs a key.
 - read_pagethe text of one page, with its sources and limits, 40,000 characters at a time
 - search_opportunitiesheat calls, tenders, fellowships and jobs, with the deadline and eligibility as published and the official listing; past ones only when asked
 - get_heat_termsheat terms with their definitions, and approved evidence statements with their source and limitation (a working edition)
+- get_heat_connectionshow records, terms and evidence statements connect: records by term, terms by record; a classification is not evidence that something worked
 
 ### REST routes
 
@@ -200,6 +201,8 @@ Plain files and pages, open to read. Nothing needs a key.
 - /v1/signalsSignals, by place, kind, status and since
 - /v1/basis-risktrigger levels by country or city
 - /v1/actionspractical actions for a setting
+- /v1/heat-termsheat taxonomy terms and approved evidence statements, by q
+- /v1/heat-connectionshow records and heat terms connect, by q and collection
 - /v1/aidmi-corpusAIDMI's heat issues, by q, theme, intervention and group
 - /v1/finance-sourcesdocuments on public finance, banks and private capital for heat, by q, page, kind and check
 - /v1/system-lens-sourcesdocuments on cooling markets and the food system under heat, by q, page, kind, check and place

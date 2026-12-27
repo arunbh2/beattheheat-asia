@@ -273,7 +273,7 @@ describe("MCP /mcp", () => {
   it("tools/list: the read-only tools with strict schemas", async () => {
     const m = await rpc("tools/list");
     const names = m.result.tools.map((t: any) => t.name).sort();
-    expect(names).toEqual(["search_common_shade", "read_page", "search_opportunities", "get_heat_terms", "get_city_heat_profile", "get_city_water_pulse", "get_country_scaffold", "get_csr_rules", "get_district_heat", "list_atlas_districts", "get_unit_costs", "get_practical_actions", "get_signals", "get_solution", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "list_city_water_pulse", "search_solutions", "search_system_lens_sources"].sort());
+    expect(names).toEqual(["search_common_shade", "read_page", "search_opportunities", "get_heat_terms", "get_heat_connections", "get_city_heat_profile", "get_city_water_pulse", "get_country_scaffold", "get_csr_rules", "get_district_heat", "list_atlas_districts", "get_unit_costs", "get_practical_actions", "get_signals", "get_solution", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "list_city_water_pulse", "search_solutions", "search_system_lens_sources"].sort());
     for (const t of m.result.tools) { expect(t.annotations.readOnlyHint).toBe(true); expect(t.inputSchema.additionalProperties).toBe(false); }
   });
   it("get_unit_costs: list and one country", async () => {
@@ -353,6 +353,24 @@ describe("MCP /mcp", () => {
     for (const s of t.term.statements) { expect(s.limitation).toBeTruthy(); expect(s.sources.length).toBeGreaterThan(0); }
     expect(t.term.uri).toBe(`${ORIGIN.identifiers}/evidence/heat-taxonomy/concept/CS-C-000114/`); expect(t.term.url.startsWith(ORIGIN.canonical + "/")).toBe(true);
     const w = parsed(await call("get_heat_terms", { query: "roof" })); expect(w.terms.length).toBeGreaterThan(0); expect(w._meta.caveats.join(" ")).toMatch(/working edition/);
+  });
+  it("heat connections: overview, term to records and back, unknown collection, and the same over REST", async () => {
+    const real = globalThis.fetch, seen: string[] = [];
+    globalThis.fetch = (async (u: any) => { seen.push(String(u)); return Response.json({ edition: "x", releaseDate: "2026-01-01", meaning: "m", counts: { records: 2 }, collections: [{ collection: "solutions", state: "classified" }],
+      records: [{ record: "solutions:a", collection: "solutions", label: "A roof", page: "/solutions/a/", concepts: [{ id: "CS-C-000114", label: "Roof insulation", uri: "u", field: "f", quote: "q" }] }, { record: "solutions:b", collection: "solutions", label: "B", page: null, concepts: [] }] }); }) as any;
+    try {
+      const o = parsed(await call("get_heat_connections", {})); expect(o.counts.records).toBe(2); expect(o.open_files.length).toBe(3);
+      const t = parsed(await call("get_heat_connections", { query: "CS-C-000114" })); expect(t.term.label).toBe("Roof insulation"); expect(t.results.map((r: any) => r.record)).toEqual(["solutions:a"]); expect(t.results[0].url).toBe(SITE + "/solutions/a/"); expect(t.statements.length).toBeGreaterThan(0); expect(t._meta.caveats.join(" ")).toMatch(/not evidence that anything was delivered/);
+      const r = parsed(await call("get_heat_connections", { query: "solutions:b" })); expect(r.total).toBe(1); expect(r.results[0].terms).toEqual([]); expect(r.results[0].url).toBe(null);
+      expect((await call("get_heat_connections", { collection: "nope" })).isError).toBe(true);
+      const j = (await body("/v1/heat-connections?q=CS-C-000114&limit=1")).j; expect(j.total).toBe(1); expect(j.limit).toBe(1);
+      expect((await get("/v1/heat-connections?collection=nope")).status).toBe(400); expect((await body("/v1/heat-terms?q=CS-C-000114")).j.term.id).toBe("CS-C-000114");
+      expect(new Set(seen)).toEqual(new Set([`${SITE}/evidence/heat-taxonomy/connections/record-index.json`]));
+    } finally { globalThis.fetch = real; }
+  });
+  it("a broken address and an oversized question are refused plainly", async () => {
+    expect((await get("/v1/cities/%E0%A4")).status).toBe(400);
+    expect((await get("/mcp", { method: "POST", headers: { "content-type": "application/json", "content-length": "70000" }, body: "x".repeat(70000) })).status).toBe(413);
   });
   it("read_page and search: only this site's own pages, and an outage is said plainly", async () => {
     for (const path of ["https://example.org/", "//example.org/", "/../secret/", "/data.js", "/a b/", "http://127.0.0.1/"]) { const r = await call("read_page", { path }); expect(r.isError, path).toBe(true); expect(r.content[0].text).toMatch(/page of this site/); }
