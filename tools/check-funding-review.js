@@ -15,6 +15,7 @@
 //   6. negative controls: a deliberately wrong projection is caught by the same comparisons
 // Fails, naming the listing, programme or file, when any of this drifts.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, ".."), rd = f => fs.readFileSync(path.join(ROOT, f), "utf8"), J = f => JSON.parse(rd(f));
 const fails = [], ok = (c, m) => { if (!c) fails.push(m); };
@@ -144,7 +145,7 @@ ok(/Start with the cost you have to cover\./.test(fund), "/fund/: the opening li
 // the plan page carries the sections and loads nothing from elsewhere
 const planHtml = rd("plan/index.html"), fr = rd("plan/funding-review.js");
 ok(/id="review-funding"/.test(planHtml) && /id="funding-note"/.test(planHtml) && /\/plan\/funding-review\.js\?v=\d+/.test(planHtml), "plan/index.html: the funding review sections or script are missing");
-ok(!/fetch\(\s*["'`]https?:/.test(fr) && !/https?:\/\/(?!beattheheat\.asia)[a-z]/.test(fr.replace(/\/\*[\s\S]*?\*\//g, "")), "plan/funding-review.js: reaches a third-party address");
+ok(!/fetch\(\s*["'`]https?:/.test(fr) && !new RegExp(String.raw`https?:\/\/(?!${ORIGIN.OWN_RE})[a-z]`).test(fr.replace(/\/\*[\s\S]*?\*\//g, "")), "plan/funding-review.js: reaches a third-party address");
 ok(!/localStorage\.setItem/.test(fr), "plan/funding-review.js: writes storage itself instead of through the plan");
 
 /* ---------------- 5. the plan side on hostile input ---------------- */

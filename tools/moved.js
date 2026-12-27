@@ -6,7 +6,7 @@
 // run no script. The page walkers (menu, search index, sitemap and so Markdown twins, share, weight, site check) skip
 // these, since a hand-over is not a page of its own.
 const fs = require("fs"), path = require("path");
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 
 // rel folder (no leading slash, trailing slash) -> [where it goes, what the old page was called, what replaced it]
 const MOVED = {

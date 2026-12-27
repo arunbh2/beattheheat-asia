@@ -1,111 +1,7 @@
 {
  "about": "Heat Opportunities (Common Shade): every published listing, with its status as of the build. Statuses change with the clock; recompute from deadlines with opportunities/hub-core.js. Read the official listing before applying.",
- "built": "2026-12-26",
+ "built": "2026-12-27",
  "items": [
-  {
-   "id": "car-nrdcin-admin-assistant-2026",
-   "kind": "career",
-   "cat": "employment",
-   "cat_label": "Job",
-   "who": "individual",
-   "title": "Administrative Assistant",
-   "aliases": [],
-   "org": null,
-   "org_name": "NRDC India",
-   "network_id": "nrdc-india",
-   "rel": "network",
-   "rel_why": "NRDC India works on extreme heat and cooling, but this administrative post lists no heat-specific duties; the listing says interest in climate, energy or the environment is a plus, not required.",
-   "rel_evidence": null,
-   "summary": "A full-time administrative post supporting NRDC India's New Delhi team: scheduling, events, document preparation, budget tracking support and travel logistics.",
-   "themes": [],
-   "countries": [
-    "IN"
-   ],
-   "cities": [
-    "delhi"
-   ],
-   "location": "New Delhi, India (hybrid; about 10% travel).",
-   "mode": "hybrid",
-   "remote_text": "Hybrid, as the listing states",
-   "eligibility_geo": "Not stated",
-   "experience": "The header says 0 - 3 years of relevant experience; the requirements say 2-3 years, with more experience preferred.",
-   "level": "early",
-   "qualifications": "A bachelor's degree or higher.",
-   "contract": "Full-time; the contract length is not stated.",
-   "comp_disclosed": false,
-   "comp_text": "Not disclosed.",
-   "comp_kind": "pay",
-   "deadline": {
-    "date": "2026-12-26",
-    "time": null,
-    "tz": null,
-    "wording": "Kindly send your application by December 26, 2026.",
-    "confirmed": true
-   },
-   "deadlines": [
-    {
-     "stage": "Application",
-     "date": "2026-12-26",
-     "time": null,
-     "tz": null,
-     "wording": "Kindly send your application by December 26, 2026."
-    }
-   ],
-   "deadline_history": [],
-   "stated_status": "open",
-   "rolling": false,
-   "until_filled": false,
-   "withdrawn": false,
-   "opens": null,
-   "published": null,
-   "first_seen": "2026-11-28",
-   "requisition": "",
-   "official_url": "https://www.nrdcindia.org/jobdetail/Administrative-assistant",
-   "application_url": "",
-   "apply_text": "By email, with a CV and a cover letter and the subject line the listing gives; the addresses are on the official listing.",
-   "repost_of": null,
-   "duplicates": [],
-   "conflict": "",
-   "check": {
-    "checked": "2026-12-26",
-    "ok": true,
-    "confirmed": true,
-    "by_owner": false
-   },
-   "sources": [
-    {
-     "url": "https://www.nrdcindia.org/jobdetail/Administrative-assistant",
-     "label": "NRDC India: Administrative Assistant"
-    },
-    {
-     "url": "https://www.nrdcindia.org/careers",
-     "label": "NRDC India: Careers"
-    }
-   ],
-   "jobposting": null,
-   "type": null,
-   "instrument": null,
-   "programme": null,
-   "round": "",
-   "access": [],
-   "applicants": [],
-   "lead_countries": [],
-   "requires": [],
-   "lead_text": "",
-   "elig_text": "",
-   "geo_codes": [
-    "IN"
-   ],
-   "geo_text": "",
-   "partnership_text": "",
-   "amount": null,
-   "network_name": "Natural Resources Defense Council (NRDC), India programme",
-   "programme_name": "",
-   "lifecycle": "closing",
-   "verification": "verified",
-   "verified_open": true,
-   "url": "https://beattheheat.asia/opportunities/car-nrdcin-admin-assistant-2026/"
-  },
   {
    "id": "car-unoov-urban-heat-course-290680",
    "kind": "career",
@@ -3080,6 +2976,110 @@
    "verification": "verified",
    "verified_open": true,
    "url": "https://beattheheat.asia/opportunities/car-nus-microclimate-rf/"
+  },
+  {
+   "id": "car-nrdcin-admin-assistant-2026",
+   "kind": "career",
+   "cat": "employment",
+   "cat_label": "Job",
+   "who": "individual",
+   "title": "Administrative Assistant",
+   "aliases": [],
+   "org": null,
+   "org_name": "NRDC India",
+   "network_id": "nrdc-india",
+   "rel": "network",
+   "rel_why": "NRDC India works on extreme heat and cooling, but this administrative post lists no heat-specific duties; the listing says interest in climate, energy or the environment is a plus, not required.",
+   "rel_evidence": null,
+   "summary": "A full-time administrative post supporting NRDC India's New Delhi team: scheduling, events, document preparation, budget tracking support and travel logistics.",
+   "themes": [],
+   "countries": [
+    "IN"
+   ],
+   "cities": [
+    "delhi"
+   ],
+   "location": "New Delhi, India (hybrid; about 10% travel).",
+   "mode": "hybrid",
+   "remote_text": "Hybrid, as the listing states",
+   "eligibility_geo": "Not stated",
+   "experience": "The header says 0 - 3 years of relevant experience; the requirements say 2-3 years, with more experience preferred.",
+   "level": "early",
+   "qualifications": "A bachelor's degree or higher.",
+   "contract": "Full-time; the contract length is not stated.",
+   "comp_disclosed": false,
+   "comp_text": "Not disclosed.",
+   "comp_kind": "pay",
+   "deadline": {
+    "date": "2026-12-26",
+    "time": null,
+    "tz": null,
+    "wording": "Kindly send your application by December 26, 2026.",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2026-12-26",
+     "time": null,
+     "tz": null,
+     "wording": "Kindly send your application by December 26, 2026."
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": null,
+   "first_seen": "2026-11-28",
+   "requisition": "",
+   "official_url": "https://www.nrdcindia.org/jobdetail/Administrative-assistant",
+   "application_url": "",
+   "apply_text": "By email, with a CV and a cover letter and the subject line the listing gives; the addresses are on the official listing.",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-26",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": false
+   },
+   "sources": [
+    {
+     "url": "https://www.nrdcindia.org/jobdetail/Administrative-assistant",
+     "label": "NRDC India: Administrative Assistant"
+    },
+    {
+     "url": "https://www.nrdcindia.org/careers",
+     "label": "NRDC India: Careers"
+    }
+   ],
+   "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "IN"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
+   "network_name": "Natural Resources Defense Council (NRDC), India programme",
+   "programme_name": "",
+   "lifecycle": "closed",
+   "verification": "verified",
+   "verified_open": false,
+   "url": "https://beattheheat.asia/opportunities/car-nrdcin-admin-assistant-2026/"
   },
   {
    "id": "opp-ghhinsea-heritage-practices-2026",

@@ -6,4 +6,4 @@ compatibility_flags = ["nodejs_compat"]
 workers_dev = true
 
 # Once beattheheat.asia's DNS is on Cloudflare, uncomment to serve the API at its own address:
-# routes = [{ pattern = "api.beattheheat.asia", custom_domain = true }]
+# routes = [{ pattern = "api.commonshade.asia", custom_domain = true }]

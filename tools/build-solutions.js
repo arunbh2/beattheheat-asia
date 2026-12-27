@@ -4,13 +4,14 @@
    Every outside link is checked first on GitHub (tools/check-links.js); research/2026-10/link-status.json records the
    result, and anything whose only source failed is left out. Evidence keeps the site's six labels.
    Run by tools/build-static.js, or alone: node tools/build-solutions.js */
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), vm = require("vm");
-const ROOT = path.join(__dirname, ".."), R = path.join(ROOT, "research", "2026-10"), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), R = path.join(ROOT, "research", "2026-10"), SITE = require("./site-origin.js").SITE;
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") + ";Object.assign(this,{EVIDENCE_STATUS,INSTITUTIONS,LEVERS,ACTION_SETTINGS,LOOPS,LOOP_SOLUTIONS})", ctx);
 const D = ctx, J = f => JSON.parse(fs.readFileSync(path.join(R, f), "utf8"));
 const STATUS = fs.existsSync(path.join(R, "link-status.json")) ? J("link-status.json") : {};
-const live = u => !!u && STATUS[u] !== "FAIL" && !/^https?:\/\/(www\.)?beattheheat\.asia/.test(u); // never cite the site to itself
+const live = u => !!u && STATUS[u] !== "FAIL" && !new RegExp(String.raw`^https?:\/\/(www\.)?${ORIGIN.OWN_RE}`).test(u); // never cite the site to itself
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const T = x => x == null ? "" : typeof x === "string" ? x : x.text || x.result || x.risk || x.logic || x.specific || x.proposed || "";
 const ext = (u, l) => live(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l || u)}<span class="visually-hidden"> (opens in a new tab)</span>&nbsp;<span aria-hidden="true">↗</span></a>` : "";

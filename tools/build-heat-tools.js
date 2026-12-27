@@ -9,7 +9,7 @@
 // site's build scripts. Called by build-pages.js; checked by tools/check-heat-tools.js.
 "use strict";
 const fs = require("fs"), path = require("path");
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia", SLUG = "heat-tools";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE, SLUG = "heat-tools";
 const H = require("../heat-tools/finder-core.js");
 module.exports = function heatTools({ page, write, esc, hero, V, D }) {
   const CAT = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "heat-tools", "catalogue.json"), "utf8"));

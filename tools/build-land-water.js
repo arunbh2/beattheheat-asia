@@ -6,6 +6,7 @@
 //   sheets()   the blank and the filled-in brief to print (read by build-print.js)
 //   md()       the guide in llms-full.txt
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), M = require("./land-water.js"), T = require("./land-water-text.js"), CORE = M.CORE;
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -104,7 +105,7 @@ function inviteOf(c) {
   return { h: I.h, text: live ? I.landscape(c.name) : I.field(c.name), go: I.go, href: `${T.URL}?city=${c.id}#${j}` };
 }
 const invite = c => { const i = inviteOf(c); return i ? `<section class="cs-card" id="land-water" aria-labelledby="land-water-h"><h2 id="land-water-h">${esc(i.h)}</h2><p>${esc(i.text)}</p><p><a href="${esc(i.href)}">${esc(i.go)} <span aria-hidden="true">→</span></a></p></section>` : ""; };
-const cityMd = c => { const i = inviteOf(c); return i ? [`#### ${i.h}`, `${i.text} ${i.go}: https://beattheheat.asia${i.href}`] : []; };
+const cityMd = c => { const i = inviteOf(c); return i ? [`#### ${i.h}`, `${i.text} ${i.go}: ${ORIGIN.SITE}${i.href}`] : []; };
 
 // ---- the printed briefs ----
 const row = (q, inner) => `<div style="break-inside:avoid;border-top:1px solid #C9CDD2;padding:3px 0"><b>${q}</b>${inner}</div>`;

@@ -1,6 +1,6 @@
 Title: Funding and support for protection from heat
 Address: https://beattheheat.asia/heat-economy/money/
-Updated: 2026-12-26
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > The funding landscape and access routes, open calls and careers, plus 78 funders and investors, 52 pieces of funding traced and 24 accelerators, prizes and challenges in protection from extreme heat.
@@ -1855,7 +1855,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 Each programme shows its access route, who can receive money, what kind of money it is, and how its remit connects to heat. The connection is labelled by how direct it is.
 
 [Open calls and tenders9 verified open now, with the archive of earlier rounds](https://beattheheat.asia/opportunities/?view=funding)
-[Careers29 listings, 18 verified open](https://beattheheat.asia/opportunities/?view=jobs)
+[Careers29 listings, 17 verified open](https://beattheheat.asia/opportunities/?view=jobs)
 [What needs funding?Where this dataset has verified support, and where it has little](#needs)
 
 **Watch: Money for heat protection** · 0:31 · narrated, captions in the picture

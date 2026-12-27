@@ -12,8 +12,9 @@
 //   - md() for llms-full.txt, and context() for city, country, topic and heat network pages (between <!--op-ctx--> markers)
 // Shared rules: opportunities/hub-core.js (on top of heat-economy/funding-core.js). Words: tools/opportunities-text.js.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 const M = require("./funding-model.js"), H = require("../opportunities/hub-core.js"), T = require("./opportunities-text.js");
 const FT = require("./funding-text.js");   // the reading notes the older open calls and careers pages carried
 const C = require("../heat-economy/funding-core.js");
@@ -289,7 +290,7 @@ module.exports = function buildOpportunities({ page, write, V }) {
   const xml = s => escH(s).replace(/'/g, "&apos;");
   const feedItems = open.slice().sort((a, b) => String(b.first_seen || b.check.checked).localeCompare(String(a.first_seen || a.check.checked)));
   const upd = (feedItems[0] && (feedItems[0].first_seen || feedItems[0].check.checked)) || now;
-  fs.writeFileSync(path.join(dir, "feed.xml"), `<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><title>Heat Opportunities: Common Shade</title><subtitle>${xml(T.lede)}</subtitle><id>${SITE}/opportunities/</id><link rel="alternate" href="${SITE}/opportunities/"/><link rel="self" href="${SITE}/opportunities/feed.xml"/><updated>${upd}T00:00:00Z</updated>\n${feedItems.map(it => `<entry><title>${xml(it.title)} (${xml(it.org_name)})</title><id>${SITE}/opportunities/${it.id}/</id><link href="${SITE}/opportunities/${it.id}/"/><updated>${(it.first_seen || it.check.checked || now)}T00:00:00Z</updated><summary>${xml(`${it.cat_label}. ${H.REL[it.rel]}. ${it.location}. Deadline: ${H.deadlineLabel(it, null)}. ${it.rel_why}`)}</summary></entry>`).join("\n")}\n</feed>\n`);
+  fs.writeFileSync(path.join(dir, "feed.xml"), `<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><title>Heat Opportunities: Common Shade</title><subtitle>${xml(T.lede)}</subtitle><id>${ORIGIN.ID}/opportunities/</id><link rel="alternate" href="${SITE}/opportunities/"/><link rel="self" href="${SITE}/opportunities/feed.xml"/><updated>${upd}T00:00:00Z</updated>\n${feedItems.map(it => `<entry><title>${xml(it.title)} (${xml(it.org_name)})</title><id>${ORIGIN.ID}/opportunities/${it.id}/</id><link href="${SITE}/opportunities/${it.id}/"/><updated>${(it.first_seen || it.check.checked || now)}T00:00:00Z</updated><summary>${xml(`${it.cat_label}. ${H.REL[it.rel]}. ${it.location}. Deadline: ${H.deadlineLabel(it, null)}. ${it.rel_why}`)}</summary></entry>`).join("\n")}\n</feed>\n`);
   fs.writeFileSync(path.join(dir, "opportunities.json"), JSON.stringify({ about: "Heat Opportunities (Common Shade): every published listing, with its status as of the build. Statuses change with the clock; recompute from deadlines with opportunities/hub-core.js. Read the official listing before applying.", built: now,
     items: all.map(it => Object.assign({}, it, { lifecycle: H.lifecycle(it, now).status, verification: H.verification(it, now).status, verified_open: H.verifiedOpen(it, now), terms: it.who === "organisation" ? H.terms(it) : undefined, url: `${SITE}/opportunities/${it.id}/` })) }, null, 1) + "\n");
   // the plan page's lookup (/plan/#review-funding): the same published organisational rounds and programmes, fetched only

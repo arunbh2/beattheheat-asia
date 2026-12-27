@@ -21,6 +21,7 @@
 // and empties the marker blocks, so a rebuild is the rollback. The private audit of what was held goes outside the
 // checkout (PHASE6_STATE, default ../beattheheat-asia.phase6-state/06/audit.json), never into a served file.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), crypto = require("crypto");
 const ROOT = path.join(__dirname, "..");
 const R = require("./taxonomy/release-06.js"), L = require("./taxonomy/lib.js"), X = require("./taxonomy/explore.js");
@@ -245,7 +246,7 @@ function recordIndex(snap, rel) {
   const byCol = {}; for (const r of records) byCol[norm(r.collection)] = (byCol[norm(r.collection)] || 0) + 1;
   const collections = cols.map(c => ({ collection: c.collection, name: K.NAMED[c.collection] || c.collection, recordsRead: c.eligible, classified: byCol[c.collection] || 0,
     state: byCol[c.collection] ? "classified" : "not yet classified" })).sort((a, b) => a.name < b.name ? -1 : 1);
-  return { "@context": { cs: "https://beattheheat.asia/evidence/heat-taxonomy/schema/#" }, title: "Heat Taxonomy: record index",
+  return { "@context": { cs: ORIGIN.ID + "/evidence/heat-taxonomy/schema/#" }, title: "Heat Taxonomy: record index",
     edition: rel.version, releaseDate: rel.releaseDate, contentVersion: rel.contentVersion, schema: "application-schema.json",
     meaning: "Which records the public edition classifies with which terms, and the way back from a term to its records. A classification says what a record describes; it is not evidence that anything was delivered or worked. A collection marked not yet classified has not been reviewed; that is not the same as no match.",
     counts: { records: records.length, classifications: records.reduce((n, r) => n + r.concepts.length, 0), assertions: snap.assertions.length, mappings: snap.mappings.length },
@@ -326,7 +327,7 @@ function actHtml(s) {
 <dl class="tx-dl"><dt>${esc(L_.instrument)}</dt><dd>${esc(s.objectLabel || v.instrument)} (<code>${esc(v.instrument)}</code>)</dd>${v.operation ? `<dt>${esc(L_.operation)}</dt><dd><code>${esc(v.operation)}</code></dd>` : ""}<dt>${esc(L_.activatedOn)}</dt><dd><time datetime="${esc(v.activatedOn)}">${esc(v.activatedOn)}</time></dd><dt>${esc(L_.geography)}</dt><dd>${esc(v.geography)}</dd>${t ? `<dt>${esc(L_.timing)}</dt><dd>${t}</dd>` : ""}</dl>
 <h3>${esc(A.chainH)}</h3><ol class="tx-chain">${A.chain.map(k => `<li><strong>${esc(k)}</strong>: ${esc(A.chainHere[k] || A.chainNone)}</li>`).join("")}</ol><p class="tx-sec">${esc(A.chainSay)}</p></section>`;
 }
-const SITE_URL = "https://beattheheat.asia";
+const SITE_URL = ORIGIN.SITE;
 // the four questions a reader brings to a statement, answered only from its own fields and its published notes
 function four(s) {
   const Q = H.CONNECT.ask, note = s.qualifiers.find(q => q.kind === "finding"), pick = r => note && (note.items.find(i => i.role === r) || {}).text;

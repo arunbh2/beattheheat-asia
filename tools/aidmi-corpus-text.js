@@ -7,7 +7,7 @@
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const FILE = "data/static/aidmi_heat_corpus_kg.json";
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 
 const load = () => JSON.parse(fs.readFileSync(path.join(ROOT, FILE), "utf8"));
 

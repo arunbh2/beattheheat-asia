@@ -3,7 +3,7 @@
 // dates ahead and llms-full.txt. Rows come from the edition's snapshot, never from the live records.
 "use strict";
 const ED = require("./signals-edition.js"), SM = require("./signals-model.js"), NAME = require("./signals-context.js").NAME;
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 const PLACES = Object.assign({ global: "Global", region: "Asia and the Pacific" }, NAME);
 const place = r => (r.places || []).map(p => (PLACES[p] || p).replace(/^the /, "")).join(", ") || r.where;
 const CUE = { confirmed: ["✓", "Original source"], reported: ["◐", "News reports"], unverified: ["○", "Not verified"] };

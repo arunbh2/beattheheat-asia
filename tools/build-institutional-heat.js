@@ -16,7 +16,7 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), G = require("./source-gate.js"), T = require("./institutional-heat-text.js");
 const BATCH = "2026-12-institutional-heat";
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 
 function extraLines() {
   const out = [];

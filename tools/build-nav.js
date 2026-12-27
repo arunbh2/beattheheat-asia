@@ -2,6 +2,7 @@
 // paths by role, the path card on pages that are a stop on a path, and the footer with its citation.
 // Safe to run again: everything it adds sits between <!--csn--> markers and is replaced, not duplicated.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs");
 const path = require("path");
 const NAV = require("./site-nav.js");
@@ -197,7 +198,7 @@ module.exports = function buildNav() {
   // pages first published after the latest State of the field edition's cut-off, listed for machines (the menu no longer marks them) (first published after the latest State of the field edition's cut-off), also for machines
   const F = require("./page-firsts.js"), names = {}; NAV.GROUPS.forEach(g => g.items.forEach(([u, t, d]) => { names[u] = [t, d]; }));
   console.log(`Menu marks ${F.fresh.size} page(s) new since ${F.editionName || "no edition"}`);
-  if (F.fresh.size && fs.existsSync(path.join(ROOT, "llms.txt"))) fs.appendFileSync(path.join(ROOT, "llms.txt"), `\n## New since ${F.editionName} of State of the field\n\n${[...F.fresh].map(u => `- [${names[u][0]}](https://beattheheat.asia${u}): ${names[u][1].replace(/\{[a-z_]+\}/g, "").trim()}; first published ${F.firsts[u]}`).join("\n")}\n`);
+  if (F.fresh.size && fs.existsSync(path.join(ROOT, "llms.txt"))) fs.appendFileSync(path.join(ROOT, "llms.txt"), `\n## New since ${F.editionName} of State of the field\n\n${[...F.fresh].map(u => `- [${names[u][0]}](${ORIGIN.SITE}${u}): ${names[u][1].replace(/\{[a-z_]+\}/g, "").trim()}; first published ${F.firsts[u]}`).join("\n")}\n`);
   // share coverage: a page with no written message is shared with its description, and named here so the gap is seen
   const by = k => SHARED.filter(r => r.source === k);
   console.log(`Share this page on ${SHARED.length} pages: ${by("page").length} written messages, ${by("family").length} from their family's pattern, ${by("fallback").length} using the page description`);

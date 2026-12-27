@@ -12,7 +12,7 @@
 // search, a link-only source not marked unverified, a step further than the Signals record, a silent edit, and a side-by-side row that breaks its rules.
 "use strict";
 const fs = require("fs"), path = require("path"), M = require("./sof-model.js"), T = require("./sof-text.js");
-const ROOT = M.ROOT, SITE = "https://beattheheat.asia", fails = [], ok = (c, m) => { if (!c) fails.push(m); };
+const ROOT = M.ROOT, SITE = require("./site-origin.js").SITE, fails = [], ok = (c, m) => { if (!c) fails.push(m); };
 const read = f => fs.existsSync(path.join(ROOT, f)) ? fs.readFileSync(path.join(ROOT, f), "utf8") : "";
 const all = M.load({ drafts: true }), pub = all.filter(e => e.status === "published"), drafts = all.filter(e => e.status === "draft");
 ok(pub.length, "at least one published edition in data/site/briefs/");

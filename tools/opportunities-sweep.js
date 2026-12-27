@@ -17,10 +17,11 @@
 //   node tools/opportunities-sweep.js --cycle 2026-11-28  name the review cycle (default: the open cycle in coverage.json)
 //   node tools/opportunities-sweep.js --summary           print the ledger summary and write nothing
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), cp = require("child_process");
 const ROOT = path.join(__dirname, ".."), DIR = path.join(ROOT, "data", "funding");
 const REG_F = path.join(DIR, "network-sources.json"), LED_F = path.join(DIR, "coverage.json"), CAND_DIR = path.join(DIR, "candidates");
-const UA = "CommonShadeOpportunities/1.0 (+https://beattheheat.asia/for-ai/; non-commercial evidence site; reads public pages only)";
+const UA = "CommonShadeOpportunities/1.0 (+" + ORIGIN.SITE + "/for-ai/; non-commercial evidence site; reads public pages only)";
 const args = process.argv.slice(2), arg = k => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : null; }, flag = k => args.includes(k);
 const today = () => new Date().toISOString().slice(0, 10);
 const read = (f, d) => fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : d;

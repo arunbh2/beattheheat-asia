@@ -8,13 +8,14 @@
 // A link with nothing found is recorded as null, so a later run skips it. Resumes from the saved file; stops itself
 // before the job's time limit and saves what it has. Run by .github/workflows/date-sources.yml.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), OUT = path.join(ROOT, "research/growth/fetched-dates.json");
 const urls = fs.readFileSync(path.join(ROOT, "research/growth/undated.txt"), "utf8").split("\n").map(s => s.trim()).filter(Boolean);
 const done = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf8")) : {};
 // an entry saved without its date (an earlier bug) is looked up again
 for (const [u, v] of Object.entries(done)) if (v && !v.date) delete done[u];
-const START = Date.now(), LIMIT = 40 * 60 * 1000, UA = "CommonShadeDateCheck/1.0 (+https://beattheheat.asia/approach/)";
+const START = Date.now(), LIMIT = 40 * 60 * 1000, UA = "CommonShadeDateCheck/1.0 (+" + ORIGIN.SITE + "/approach/)";
 const NOW_Y = new Date().getUTCFullYear();
 const clean = d => { const m = String(d || "").match(/((?:19|20)\d{2})(?:-(\d{1,2}))?(?:-(\d{1,2}))?/); if (!m || +m[1] > NOW_Y) return null;
   return [m[1], m[2] && m[2].padStart(2, "0"), m[3] && m[3].padStart(2, "0")].filter(Boolean).join("-"); };

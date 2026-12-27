@@ -15,13 +15,14 @@
 //      appears in the route's files or pages, and no option carries a score
 // Fails, naming the city, cycle, option or file, when any of this drifts.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, ".."), rd = f => fs.readFileSync(path.join(ROOT, f), "utf8"), J = f => JSON.parse(rd(f));
 const fails = [], ok = (c, m) => { if (!c) fails.push(m); };
 
 /* ---------------- 1. the oracle, from raw files ---------------- */
 const status = fs.existsSync(path.join(ROOT, "research/2026-10/link-status.json")) ? J("research/2026-10/link-status.json") : {};
-const passes = u => typeof u === "string" && u !== "" && status[u] !== "FAIL" && !/beattheheat\.asia/.test(u);
+const passes = u => typeof u === "string" && u !== "" && status[u] !== "FAIL" && !new RegExp(String.raw`${ORIGIN.OWN_RE}`).test(u);
 const text = x => !x ? "" : typeof x === "string" ? x : (x.text || x.result || x.risk || x.logic || x.specific || x.proposed || "");
 // a record reaches the library when one of its lines still rests on a source that passed: an evidence line, an
 // example (its own source or one named by id), or an effect (with no source of its own, or one that passed)
@@ -134,7 +135,7 @@ ok(CSOL.build(neg3, pubF).report.errors.some(e => e.kind === "profile-without-ci
 ok(CSOL.build(base(), pubF).manifest.version === F.manifest.version, "fixture: the manifest is not deterministic");
 // the oracle itself must notice a broken publication rule: an option whose only source failed is not published
 ok(!reaches({ evidence: [{ source: { url: "https://example.org/x" } }] }) === (status["https://example.org/x"] === "FAIL"), "oracle: publication rule misread");
-ok(!reaches({ evidence: [{ source: { url: "https://beattheheat.asia/x" } }] }), "oracle: the site cited to itself was counted as a source");
+ok(!reaches({ evidence: [{ source: { url: ORIGIN.SITE + "/x" } }] }), "oracle: the site cited to itself was counted as a source");
 
 /* ---------------- 4. the cleaner and the route parser, on hostile input ---------------- */
 const S = rd("script.js"), a0 = S.indexOf("const PID ="), a1 = S.indexOf("return out; }", a0);

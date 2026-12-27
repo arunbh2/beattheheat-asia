@@ -10,6 +10,7 @@
 // Model: tools/signals-model.js. Words shared with llms-full.txt: tools/signals-text.js. Data: data/site/signals.json and
 // the derived data/site/signals-checks.json (node tools/signals-sync.js). Called by build-pages.js.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const SH = require("./shared-heat-text.js");
 const fs = require("fs"), path = require("path"), T = require("./signals-text.js"), SM = require("./signals-model.js");
 const ROOT = path.join(__dirname, "..");
@@ -162,7 +163,7 @@ module.exports = function signals({ page, write, esc, hero }) {
     const top = SM.RUNGS.filter(r => got.has(r)).pop(), nx = SM.upcoming(x, today).find(u => u.kind === "milestone");
     return { id: x.id, title: x.title, kind: T.kindOf(x).label, who: x.who, where: x.where, places: (x.places || []).join("; "), latest_development: SM.latest(x, today),
       furthest_step_with_evidence: top ? SM.RUNG_LABEL[top] : "", evidence_for_that_step: top ? SM.STATE[got.get(top)].label : "", next_scheduled_step: nx ? `${nx.what} (${nx.date})` : "",
-      review_due: (x.review || {}).due || "", url: `https://beattheheat.asia/signals/#${x.id}` }; };
+      review_due: (x.review || {}).due || "", url: `${ORIGIN.SITE}/signals/#${x.id}` }; };
   const ROWS = sorted.map(rowOf), COLS = Object.keys(ROWS[0] || {});
   const csvCell = v => /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v);
   fs.writeFileSync(path.join(ROOT, "signals", "records.csv"), [COLS.join(","), ...ROWS.map(r => COLS.map(k => csvCell(r[k])).join(","))].join("\n") + "\n");

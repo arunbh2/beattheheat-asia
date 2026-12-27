@@ -3,10 +3,11 @@
 // from the site's own files. Nothing here fetches, stores or logs anything.
 import B from "./data/bundle.json";
 
-export const SITE = "https://beattheheat.asia";
+// the site's address comes from data/site/origin.json through the bundle
+export const SITE: string = (B as any).site;
 // the planned custom address; answers use the address they were reached at (index.ts), so a workers.dev deploy is right too
-export const API = "https://api.beattheheat.asia";
-export const SOURCE = "Common Shade (beattheheat.asia)";
+export const API: string = (B as any).api;
+export const SOURCE = `Common Shade (${SITE.slice(8)})`;
 export const LICENSE = "CC BY 4.0";
 export const data: any = B;
 
@@ -218,7 +219,7 @@ export function searchAidmi(f: { q?: string; theme?: string; intervention?: stri
 // ---- the water pulse: /v1/water/pulse.json, written daily on GitHub by tools/water-pulse/run.js ----
 // Answers come from memory with no wait: the bundled copy, or a newer copy read from the site, refreshed at most hourly
 // in the background (refreshPulse, called with ctx.waitUntil in index.ts). Figures only, alphabetical, no tier or rank.
-export const CITATION = "Common Shade (beattheheat.asia), water pulse, CC BY 4.0";
+export const CITATION = `${SOURCE}, water pulse, CC BY 4.0`;
 export const PULSE_URL = `${SITE}/v1/water/pulse.json`;
 let LIVE: { at: number; data: any } | null = null;
 export const pulse = (): any => (LIVE ? LIVE.data : data.water_pulse);

@@ -9,12 +9,14 @@
    carry the same content as plain HTML, so it can be found, read
    and cited. They are generated: edit data/core, not the pages or data.js.
    ========================================================== */
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const COUNTS = () => fs.readFileSync(path.join(__dirname, "../data/site/counts.json"), "utf8"), countsWere = COUNTS();
+require("./site-address.js").run();   // page shells and scripts kept by hand name the address in data/site/origin.json
 require("./nav-data.js").sweep();   // a page that is switched off goes first, so no total or list below still counts it
 // data.js is generated from the knowledge base in data/ (tools/build-data.js); rebuild it first
 require("child_process").execFileSync(process.execPath, [path.join(__dirname, "build-data.js")], { stdio: "inherit" });
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") + `
 ;Object.assign(this, { SYSTEMS, CONSEQUENCES, LINKS, LOOP_GROUPS, LOOPS, INSTITUTIONS, LEVERS, LOOP_PLACES, EVIDENCE, ORG_ROLES,
@@ -95,8 +97,8 @@ const INTERACTIVE = { "the-web": "/story/#explore", loops: "/story/#loops", acti
 const INTERACTIVE_LABEL = { "the-web": "Open the interactive map", loops: "Open the cycles on the interactive map", actions: "See the actions on the interactive map", "who-is-at-risk": "Open the interactive version",
   "cooling-options": "Open the interactive cooling options", "worked-plans": "Open the interactive planner", glossary: "Open the glossary with its films", "heat-network": "Open the interactive network",
   cities: "Open the interactive city view", heatwaves: "Open the Atlas of Asia’s heat", "practical-actions": "Open the interactive practical actions", "paying-for-protection": "Open the interactive version" };
-const LICENCE = "Text, data, films and illustrations © Common Shade contributors, shared under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): you may copy, adapt and translate them, with credit and a link to beattheheat.asia. Code is under the MIT licence. Linked sources, quotations, and organisations’ names and logos remain their owners’ and are not covered.";
-const DISCLAIMER = "Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement. Every claim links to its source; where the evidence is still emerging, the map says so.";
+const LICENCE = "Text, data, films and illustrations © Common Shade contributors, shared under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): you may copy, adapt and translate them, with credit and a link to " + ORIGIN.HOST + ". Code is under the MIT licence. Linked sources, quotations, and organisations’ names and logos remain their owners’ and are not covered.";
+const DISCLAIMER = "Common Shade is " + ORIGIN.BETA + ". A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement. Every claim links to its source; where the evidence is still emerging, the map says so.";
 
 function page(p, intro, body, extraLd) {
   const url = `${SITE}/${p.slug}/`;
@@ -161,7 +163,7 @@ ${p.hero ? p.hero : `    <h1>${esc(p.title)}</h1>
     <a class="cta" href="${INTERACTIVE[p.slug] || "/story/#explore"}">${esc(INTERACTIVE_LABEL[p.slug] || "Open the interactive map")}</a>`}
 ${body}
   </main>
-  <footer><p>${esc(DISCLAIMER)}</p><p>Text, data, films and illustrations © Common Shade contributors, shared under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: copy, adapt and translate them, with credit and a link to beattheheat.asia. Code is under the MIT licence. Linked sources, quotations, and organisations’ names and logos remain their owners’.</p><p>Generated from the map’s data on ${TODAY}. The whole map as plain text: <a href="/llms-full.txt">llms-full.txt</a>.</p></footer>
+  <footer><p>${esc(DISCLAIMER)}</p><p>Text, data, films and illustrations © Common Shade contributors, shared under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: copy, adapt and translate them, with credit and a link to ${ORIGIN.HOST}. Code is under the MIT licence. Linked sources, quotations, and organisations’ names and logos remain their owners’.</p><p>Generated from the map’s data on ${TODAY}. The whole map as plain text: <a href="/llms-full.txt">llms-full.txt</a>.</p></footer>
 </body>
 </html>
 `;
@@ -224,7 +226,7 @@ const checkFor = (key, label) => `<aside class="cs-check" data-check="${key}" da
       m.push(`#### ${l.name}`, l.summary, `The cycle: ${l.path.map(name).join(" → ")} → back to the start.`,
         D.LOOP_STAKES[l.id] ? `${D.STAKES_LABEL[D.LOOP_STAKES[l.id].kind]} (${D.LOOP_STAKES[l.id].where}): ${D.LOOP_STAKES[l.id].n}. ${D.LOOP_STAKES[l.id].text} (${D.LOOP_STAKES[l.id].by}, ${D.LOOP_STAKES[l.id].url})` : `${D.STAKES_LABEL.none}.`,
         D.LOOP_STAKES[l.id] && D.LOOP_STAKES[l.id].sea ? `In Southeast Asia (${D.LOOP_STAKES[l.id].sea.where}): ${D.LOOP_STAKES[l.id].sea.n}. ${D.LOOP_STAKES[l.id].sea.text} (${D.LOOP_STAKES[l.id].sea.by}, ${D.LOOP_STAKES[l.id].sea.url})` : "", D.LOOP_PLACES[l.id] ? `Where it plays out: ${D.LOOP_PLACES[l.id]}` : "",
-        lv.length ? `Where it breaks: ${lv.map(v => v.title).join(", ")}` : "", SH.LOOPS.items[l.id] ? `${SH.LOOPS.label} (${SH.LOOPS.note}) ${Object.keys(SH.LOOPS.heads).map(k => `${SH.LOOPS.heads[k]}: ${SH.LOOPS.items[l.id][k]}`).join(" ")}` : "", (r => r ? `Read the lens: ${r.map(([u, t]) => `${t} (${SITE}${u})`).join("; ")}` : "")(require("./system-lenses-text.js").LOOP_READ[l.id]), D.LOOP_SOLUTIONS[l.id] ? `Solutions to try (a suggested match, not a measured effect): ${D.LOOP_SOLUTIONS[l.id].items.map(i => `${i.name} (https://beattheheat.asia/solutions/#${i.id})`).join("; ")}` : "", ...ev.map(e => `- ${e.finding} (${e.by}, ${e.url})${e.type ? ` Type: ${e.type}. Where: ${e.where}. Scale: ${e.scale}. Limit: ${e.limit}${e.reading ? ` Our reading: ${e.reading}` : ""}` : ""}`));
+        lv.length ? `Where it breaks: ${lv.map(v => v.title).join(", ")}` : "", SH.LOOPS.items[l.id] ? `${SH.LOOPS.label} (${SH.LOOPS.note}) ${Object.keys(SH.LOOPS.heads).map(k => `${SH.LOOPS.heads[k]}: ${SH.LOOPS.items[l.id][k]}`).join(" ")}` : "", (r => r ? `Read the lens: ${r.map(([u, t]) => `${t} (${SITE}${u})`).join("; ")}` : "")(require("./system-lenses-text.js").LOOP_READ[l.id]), D.LOOP_SOLUTIONS[l.id] ? `Solutions to try (a suggested match, not a measured effect): ${D.LOOP_SOLUTIONS[l.id].items.map(i => `${i.name} (${ORIGIN.SITE}/solutions/#${i.id})`).join("; ")}` : "", ...ev.map(e => `- ${e.finding} (${e.by}, ${e.url})${e.type ? ` Type: ${e.type}. Where: ${e.where}. Scale: ${e.scale}. Limit: ${e.limit}${e.reading ? ` Our reading: ${e.reading}` : ""}` : ""}`));
     });
   });
   // routes: chains of consequences that do not return to their start (STORIES in data/core), told on the map beside the cycles
@@ -376,7 +378,7 @@ const hapState = c => {
   const p = PAGES[5], intro = "How places in Asia have turned heat risk into a plan: what happened, what they decided, what changed, and who leads each action.";
   let h = "", m = [`## ${p.title}`, intro];
   h += `<p>Looking for the documents themselves? The <a href="/resources/heat-action-plans/india/">India heat action plan archive</a> lists ${HAPA.docs.length} verified plans and guidance documents from across India, with a link to each PDF.</p>`;
-  m.push(`The India heat action plan archive lists ${HAPA.docs.length} verified plans and guidance documents from across India, with a link to each PDF: ${"https://beattheheat.asia"}/resources/heat-action-plans/india/`);
+  m.push(`The India heat action plan archive lists ${HAPA.docs.length} verified plans and guidance documents from across India, with a link to each PDF: ${ORIGIN.SITE}/resources/heat-action-plans/india/`);
   D.WORKED_EXAMPLES.forEach(x => {
     h += `<h2 id="${x.id}">${esc(x.title)}</h2><p class="meta">${esc(x.place)} · ${esc(x.year)}</p>
       <p><strong>What happened:</strong> ${esc(x.trigger)}</p><p><strong>What they decided:</strong> ${esc(x.decision)}</p><p><strong>What changed:</strong> ${esc(x.result)}</p>
@@ -778,7 +780,7 @@ fs.writeFileSync(path.join(ROOT, "llms.txt"), `# Common Shade
 
 ${about}
 
-It is moving from beattheheat.asia to commonshade.asia, and was first published as BeatTheHeat.Asia. It is independent of the Beat the Heat initiative that UNEP's Cool Coalition runs with the COP30 Presidency.
+${ORIGIN.HISTORY} It is independent of the Beat the Heat initiative that UNEP's Cool Coalition runs with the COP30 Presidency.
 
 ${DISCLAIMER}
 

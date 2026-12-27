@@ -5,6 +5,7 @@
 // built; a scheduled date counts only once it is reached; a later record or correction never rewrites a kept month; an empty
 // month says so. Then the real editions, their permanent pages, text and calendar files, and the opening of /signals/.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), E = require("./signals-edition.js"), V = require("./signals-edition-view.js"), F = require("./signals-feeds.js"), SM = require("./signals-model.js");
 const ROOT = E.ROOT, fails = [], ok = (c, m) => { if (!c) fails.push(m); }, read = f => fs.readFileSync(path.join(ROOT, f), "utf8");
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -70,7 +71,7 @@ for (const x of all) {
   E.validate(x, L, CHECKS).forEach(p => ok(false, p));
   const base = `signals/${x.id}`, h = read(`${base}/index.html`), main = h.slice(h.indexOf("<main"), h.indexOf("</main>")), md = read(`${base}/briefing.md`), ics = read(`${base}/ahead.ics`), s = E.status(x, today);
   ok((main.match(/<h1/g) || []).length === 1 && main.includes(esc(x.title)), `${x.id}: one title`);
-  ok(h.includes(`<link rel="canonical" href="https://beattheheat.asia/${base}/"`), `${x.id}: its own canonical address`);
+  ok(h.includes(`<link rel="canonical" href="${ORIGIN.SITE}/${base}/"`), `${x.id}: its own canonical address`);
   ok(main.includes(esc(s.label)) && main.includes(SM.date(x.checked)), `${x.id}: the page says how much of the month is covered and when it was checked`);
   x.snapshot.rows.forEach(r => { ok(main.includes(`href="/signals/#${r.anchor}"`), `${x.id}: links ${r.anchor}`); ok(new RegExp(`id=\\\\?"${r.anchor}`).test(everything), `${x.id}: the anchor ${r.anchor} exists on Signals`); ok(md.includes(r.title), `${x.id}: the text names ${r.record}`); });
   x.items.forEach(i => ok(main.includes(`id="${i.id}"`) && md.includes(i.h), `${x.id}: item ${i.id} on the page and in the text`));

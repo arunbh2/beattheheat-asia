@@ -1,6 +1,6 @@
 Title: Extreme heat in Jalgaon: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/jalgaon/
-Updated: 2026-12-26
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A Khandesh city whose new climate action plan proposes passing a heat action plan. Heat plan: parts in place, no full plan found.
@@ -169,12 +169,12 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 ### Modelled figures
 
 - Rain in the last 30 days0 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days28.3 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Reference evapotranspiration, last 7 days26.8 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - Highest vapour pressure deficit, last 7 days3.34 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.414 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- Soil moisture in the top metre0.412 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
 - River flow at the nearest model river cell0.07 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 25 December 2026; soil moisture for 25 December 2026 (it is published a few days behind); river flow for 26 December 2026.
+Weather to 26 December 2026; soil moisture for 26 December 2026 (it is published a few days behind); river flow for 27 December 2026.
 
 What these figures are not
 
@@ -210,7 +210,7 @@ Data source & OpenStreetMap tags
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses
 

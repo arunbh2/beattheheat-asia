@@ -7,12 +7,13 @@
 //   node tools/check-targets.js [--base http://localhost:8765] [--page /] [--list]
 // Fails, naming page, element, size and a fix, on any target that is too small and too close to its neighbours.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const { chromium } = require("playwright");
 const ROOT = path.join(__dirname, ".."), a = process.argv.slice(2);
 const BASE = a.includes("--base") ? a[a.indexOf("--base") + 1] : "http://localhost:8765";
 const only = a.includes("--page") ? a[a.indexOf("--page") + 1] : null;
-const urls = only ? [only] : [...fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8").matchAll(/<loc>https:\/\/beattheheat\.asia([^<]*)<\/loc>/g)].map(m => m[1]).filter(u => u.endsWith("/") && !u.startsWith("/print/"));
+const urls = only ? [only] : [...fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8").matchAll(new RegExp(String.raw`<loc>https:\/\/${ORIGIN.HOST_RE}([^<]*)<\/loc>`, "g"))].map(m => m[1]).filter(u => u.endsWith("/") && !u.startsWith("/print/"));
 const unopened = [];   // pages that did not load: a stopped server must fail the check, never pass it with nothing measured
 (async () => {
   const b = await chromium.launch(), c = await b.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, reducedMotion: "reduce" });

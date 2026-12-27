@@ -8,8 +8,9 @@
 // Model: tools/sof-model.js. Words shared with the briefing and llms-full.txt: tools/sof-text.js. Called by build-pages.js.
 // whats-new/sof.js adds the copy, print and share buttons; without it, the download link and the browser's print work.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), M = require("./sof-model.js"), T = require("./sof-text.js");
-const ROOT = M.ROOT, SITE = "https://beattheheat.asia";
+const ROOT = M.ROOT, SITE = require("./site-origin.js").SITE;
 
 function render(esc, ctx) {
   const d8 = M.date, links = ls => (ls || []).length ? `<p class="sof-links">${ls.map(([u, t]) => `<a href="${esc(u)}">${esc(t)}</a>`).join("")}</p>` : "";
@@ -120,14 +121,14 @@ function feed(P) {
   <subtitle>${x(T.LEDE)}</subtitle>
   <link rel="alternate" type="text/html" href="${SITE}/whats-new/"/>
   <link rel="self" type="application/atom+xml" href="${SITE}/whats-new/feed.xml"/>
-  <id>${SITE}/whats-new/</id>
+  <id>${ORIGIN.ID}/whats-new/</id>
   <updated>${P.length ? P.map(up).sort().pop() : "2026-10-31"}T00:00:00Z</updated>
   <author><name>Common Shade</name><uri>${SITE}/</uri></author>
   <rights>CC BY 4.0</rights>
 ${P.map(e => `  <entry>
     <title>${x(`${T.TITLE}, ${M.label(e)}: ${e.argument.headline}`)}</title>
     <link rel="alternate" type="text/html" href="${SITE}${M.url(e)}"/>
-    <id>${SITE}${M.url(e)}</id>
+    <id>${ORIGIN.ID}${M.url(e)}</id>
     <published>${e.published}T00:00:00Z</published>
     <updated>${up(e)}T00:00:00Z</updated>
     <summary>${x(e.argument.claim)} Reporting period ${x(M.range(e.period))}; evidence cut-off ${x(M.date(e.cutoff))}.${M.corrections(e).length ? " This edition has been corrected; see its revisions." : ""}</summary>

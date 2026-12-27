@@ -4,8 +4,9 @@
 // Worker imports. Every record carries its canonical page URL on beattheheat.asia, so an answer can always be cited.
 // Run by `npm run bundle` in workers/api (and before dev, test and deploy). Fails if the bundle passes 2 MB.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 const read = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8"));
 const list = x => Array.isArray(x) ? x : (x && typeof x === "object" ? Object.values(x).find(Array.isArray) || [] : []);
 const urlOf = (s) => (s && typeof s === "object" ? s.url : s) || null;
@@ -163,13 +164,14 @@ const AID = path.join(ROOT, "data/static/atlas-india");
 // The index (states and their districts by name) is bundled; of the state files only Maharashtra, the pilot, is, so the
 // bundle stays under the Worker's limit as the atlas grows. The Worker reads any other state from the site when asked.
 const ATLAS_HELD = ["maharashtra"];
-const atlas_india = fs.existsSync(path.join(AID, "index.json")) ? (I => ({ _meta: I._meta, base: "https://beattheheat.asia/data/static/atlas-india/", states: I.states,
+const atlas_india = fs.existsSync(path.join(AID, "index.json")) ? (I => ({ _meta: I._meta, base: ORIGIN.SITE + "/data/static/atlas-india/", states: I.states,
   full: Object.fromEntries(I.states.filter(s => ATLAS_HELD.includes(s.id)).map(s => [s.id, read(`data/static/atlas-india/${s.file}`)])) }))(read("data/static/atlas-india/index.json")) : null;
 
 const counts = read("data/site/counts.json");
 const git = (() => { try { return require("child_process").execSync("git log -1 --format=%cI", { cwd: ROOT }).toString().trim(); } catch { return new Date().toISOString(); } })();
 const bundle = {
   updated_at: git.slice(0, 10),
+  site: ORIGIN.SITE, api: ORIGIN.API,   // the addresses in data/site/origin.json, so the Worker never types one
   counts: {
     cities: cities.length, solutions: solutions.length, cycles: cycles.length, consequences: consequences.length,
     break_points: levers.length, institutional_levers: institutions.length, haps: haps.length, signals: signals.length,

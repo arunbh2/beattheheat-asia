@@ -6,15 +6,16 @@
    Every outside link is checked first on GitHub (tools/check-links.js); research/2026-10/link-status.json records the
    result, and links that failed are left out. Amounts of different kinds are never added together.
    Run by tools/build-static.js, or alone: node tools/build-economy.js */
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), vm = require("vm");
-const ROOT = path.join(__dirname, ".."), R = path.join(ROOT, "research", "2026-10"), E = path.join(R, "economy"), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), R = path.join(ROOT, "research", "2026-10"), E = path.join(R, "economy"), SITE = require("./site-origin.js").SITE;
 const INC = require("./economy-inclusion-text.js");   // who carries the cost: gender, disability and inclusion
 const PL = require("./economy-plain.js");
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") + ";Object.assign(this,{EVIDENCE_STATUS,INSTITUTIONS,LEVERS,LOOPS,LOOP_GROUPS,ACTION_SETTINGS})", ctx);
 const D = ctx, J = f => JSON.parse(fs.readFileSync(path.join(E, f), "utf8"));
 const STATUS = fs.existsSync(path.join(R, "link-status.json")) ? JSON.parse(fs.readFileSync(path.join(R, "link-status.json"), "utf8")) : {};
-const live = u => !!u && /^https?:/.test(u) && STATUS[u] !== "FAIL" && !/^https?:\/\/(www\.)?beattheheat\.asia/.test(u);
+const live = u => !!u && /^https?:/.test(u) && STATUS[u] !== "FAIL" && !new RegExp(String.raw`^https?:\/\/(www\.)?${ORIGIN.OWN_RE}`).test(u);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const ext = (u, l) => live(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l || u)}<span class="visually-hidden"> (opens in a new tab)</span>&nbsp;<span aria-hidden="true">↗</span></a>` : "";
 const loopById = Object.fromEntries(D.LOOPS.map(l => [l.id, l]));

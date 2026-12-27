@@ -5,6 +5,7 @@
 // llms-full.txt, and adds the page to sitemap.xml. The words come from tools/for-ai-text.js, so every version agrees.
 // Fails the build, naming the path, if an endpoint it lists does not exist. Called by build-pages.js.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const T = require("./for-ai-text.js");
 module.exports = function forAi({ page, write, esc, hero, V, D, ROOT }) {
@@ -79,8 +80,8 @@ module.exports = function forAi({ page, write, esc, hero, V, D, ROOT }) {
 </div>`;
 
   const ld = [
-    { "@context": "https://schema.org", "@type": "WebPage", name: "For AI agents: a free evidence base on extreme heat", url: R.page, inLanguage: "en", isPartOf: { "@type": "WebSite", name: "Common Shade", url: R.url }, dateModified: TODAY, license: "https://creativecommons.org/licenses/by/4.0/", about: { "@id": R.url + "#dataset" } },
-    { "@context": "https://schema.org", "@type": "Dataset", "@id": R.url + "#dataset", name: "Common Shade: extreme heat in South and Southeast Asia", description: R.summary, url: R.url, license: "https://creativecommons.org/licenses/by/4.0/", isAccessibleForFree: true, inLanguage: "en", dateModified: TODAY,
+    { "@context": "https://schema.org", "@type": "WebPage", name: "For AI agents: a free evidence base on extreme heat", url: R.page, inLanguage: "en", isPartOf: { "@type": "WebSite", name: "Common Shade", url: R.url }, dateModified: TODAY, license: "https://creativecommons.org/licenses/by/4.0/", about: { "@id": ORIGIN.ID + "/#dataset" } },
+    { "@context": "https://schema.org", "@type": "Dataset", "@id": ORIGIN.ID + "/#dataset", name: "Common Shade: extreme heat in South and Southeast Asia", description: R.summary, url: R.url, license: "https://creativecommons.org/licenses/by/4.0/", isAccessibleForFree: true, inLanguage: "en", dateModified: TODAY,
       creator: { "@type": "Organization", name: "Common Shade contributors" }, spatialCoverage: "South Asia and Southeast Asia", keywords: ["extreme heat", "heatwave", "heat action plan", "climate adaptation", "South Asia", "Southeast Asia"],
       distribution: R.endpoints.filter(e => e.format === "JSON" && e.path.startsWith("/data/")).map(e => ({ "@type": "DataDownload", encodingFormat: "application/json", contentUrl: T.SITE + e.path, description: e.what })) }
   ];

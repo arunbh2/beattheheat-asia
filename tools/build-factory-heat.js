@@ -5,6 +5,7 @@
 // upstream cotton link, measurement and the law, and its zone worksheet. Called by tools/build-pages.js; md() by
 // tools/build-static.js.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const path = require("path");
 const PB = require("./setting-playbook.js");
 const T = require("./factory-heat-text.js");
@@ -108,7 +109,7 @@ module.exports = function factoryHeat(ctx) {
       ${p.cols && !p.zone ? `<table class="fhw-t fhw-grid"><thead><tr>${p.cols.map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${"<tr>" + "<td></td>".repeat(p.cols.length) + "</tr>"}${("<tr>" + "<td></td>".repeat(p.cols.length) + "</tr>").repeat(3)}</tbody></table>` : ""}
       ${p.next ? `<p class="fhw-line">Next check on (date): ____________ · Agreed by (worker side): ____________ · (management): ____________</p>` : ""}
     </section>`).join("")}
-    <p class="fhw-note">${esc(WS.note)} Source: beattheheat.asia/${T.SLUG}/</p>
+    <p class="fhw-note">${esc(WS.note)} Source: ${ORIGIN.HOST}/${T.SLUG}/</p>
   </section>` };
     },
   });

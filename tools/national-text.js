@@ -5,7 +5,7 @@
 const fs = require("fs"), path = require("path");
 const M = require("./national-model.js"), G = require("./source-gate.js");
 const ROOT = path.join(__dirname, "..");
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 const REGIONS = require(path.join(ROOT, "tools", "open-data", "regions.json")).countries;
 
 const SECTION = {

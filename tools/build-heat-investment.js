@@ -14,7 +14,7 @@ const ROOT = path.join(__dirname, "..");
 const T = require("./heat-investment-text.js"), H = require("../plan/investment/review-core.js"), G = require("./source-gate.js");
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const V = () => (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 
 // ---------- method gate ----------
 function trace(list) {

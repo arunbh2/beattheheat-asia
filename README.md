@@ -27,14 +27,7 @@ It is a plain website. There is nothing to install and nothing to "build". GitHu
 
 The site was renamed Common Shade in October 2026, so it cannot be mistaken for the Beat the Heat initiative that UNEP's Cool Coalition runs with the COP30 Presidency. Common Shade is both the platform and the emerging collaborative behind it; buttons invite people to "Help build Common Shade". The last version under the old name is kept as the GitHub release `beattheheat-asia-final`.
 
-For now the site is served at **beattheheat.asia** (canonical links, the sitemap, social previews and printed addresses all use it). It is moving to **commonshade.asia**; commonshade.org will forward there.
-
-On the day commonshade.asia goes live:
-1. Replace every `beattheheat.asia` in the site's files with `commonshade.asia` (the build scripts in `tools/` included), rebuild with `node tools/build-static.js` and `node tools/build-print.js`, re-render the reel (`node tools/reel/render.js`), and change `CNAME` to `commonshade.asia`. Keep the line in `tools/build-static.js` that says the site was first published as BeatTheHeat.Asia.
-2. At the registrar for commonshade.asia, add four A records for the bare domain (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) and a CNAME record for `www` pointing to the GitHub Pages address of the account that hosts the site (`<account>.github.io`).
-3. In GitHub, Settings → Pages: the custom domain then reads commonshade.asia; tick **Enforce HTTPS** once offered. Add the domain under your account's Settings → Pages → **Verified domains**.
-4. At the registrars for beattheheat.asia and commonshade.org, set a permanent (301) forward to https://commonshade.asia, keeping the path if the registrar allows. Keep beattheheat.asia registered for at least a year.
-5. In Google Search Console, add commonshade.asia and use **Change of address** on the beattheheat.asia property.
+The site's own address is one setting, `canonical` in `data/site/origin.json`. Canonical links, the sitemap, social previews, share links, printed addresses and `CNAME` are all written from it by the build, so nobody replaces addresses by hand. It is moving from **beattheheat.asia** to **commonshade.asia**; the other domains (www.commonshade.asia, commonshade.org, beattheheat.in and, after the move, beattheheat.asia) redirect to the same page there. How the setting works, what never changes with it, and the steps of the move are in `docs/site-origin.md`.
 
 The analytics code (`SITE_ANALYTICS` in `data.js`) keeps its old account name on purpose, so visitor numbers stay continuous; the repository keeps its name too.
 
@@ -56,7 +49,7 @@ The analytics code (`SITE_ANALYTICS` in `data.js`) keeps its old account name on
 | `media/stalls/` | One short film per card in “Why action stalls”, named after the stall’s `id` (e.g. `owner.mp4`), each with a `.jpg` cover. Add `video` and `length` to that stall in part 18 of `data.js` |
 | `market.js`, `media/market/market.svg` | “Explore a market” on the practical page: the behaviour, and the drawing (built by `tools/build-market-scene.py`) | Only to change the drawing or behaviour; its words are in `data.js` |
 | `images/social-share-cs.jpg` | The preview picture shown when the link is shared (1200 × 630). It quotes the counts of systems, vicious cycles and levers | When those counts change. Give the new file a new name and update the two image lines in `index.html`, so LinkedIn and WhatsApp fetch it again |
-| `CNAME` | Connects the site to the address commonshade.org | **No. Never delete this file.** |
+| `CNAME` | Tells GitHub Pages the site's address. The build writes it from `data/site/origin.json` | **No. Never edit or delete this file.** |
 
 The numbers at the top of the page (systems, consequences, cycles and so on) are counted automatically from `data.js`, so they stay correct when you add things.
 
@@ -286,12 +279,12 @@ Evidence links: a consequence (part 2) can carry `sources: [{ label, url }]`, sh
 
 ## How to upload files to GitHub
 
-1. Go to github.com, sign in, and open the repository for commonshade.org.
+1. Go to github.com, sign in, and open the repository for Common Shade (`beattheheat-asia`).
 2. Click **Add file → Upload files**, then drag in the files you changed. For the preview image, open the `images` folder first.
 3. Files with the same name are replaced, which is what you want.
 4. Click the green **Commit changes** button.
 5. Wait 1–3 minutes. The **Actions** tab shows a green tick when the site has updated.
-6. Open https://commonshade.org in a **private or incognito window** so you don't see an old saved copy.
+6. Open the site in a **private or incognito window** so you don't see an old saved copy.
 
 **Do not delete the `CNAME` file.**
 

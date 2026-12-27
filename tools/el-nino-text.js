@@ -6,6 +6,7 @@
 // Labels in words (Forecast, Observed, Scenario, Illustrative) carry the meaning; colour only repeats it.
 // The guide is national: readers adapt it through the conditions their city recognises (ADAPT), not through a list of states.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const SLUG = "el-nino-and-cities";
 const TITLE = "El Niño and India's smaller cities: preparing for summer 2027";
 const SHORT = "El Niño and India's smaller cities";
@@ -345,7 +346,7 @@ const WORKSHEET = {
       { l: "Agreed by", sign: 2, also: "Next check, on (date)" }] }
   ],
   note: "Hints and the example are illustrative; write your own answers. Bring this sheet to the next check.",
-  invite: "Used this sheet? Tell us what you changed, and what you would add, through the form at beattheheat.asia/join. No names needed."
+  invite: "Used this sheet? Tell us what you changed, and what you would add, through the form at " + ORIGIN.HOST + "/join. No names needed."
 };
 // the worksheet as plain lines, for the page's summary, its Markdown and llms-full.txt
 const worksheetLines = () => WORKSHEET.parts.map((p, i) => `${i + 1}. ${p.h}: ${p.sum}`);

@@ -9,7 +9,7 @@
 //   node tools/doorway-audit.js [--out file.json] [--csv file.csv]   (writes nothing by default; prints a summary)
 const fs = require("fs"), path = require("path");
 const ROOT = process.env.DOORWAY_ROOT || path.join(__dirname, "..");   // DOORWAY_ROOT: audit another checkout (the base commit, for a before figure)
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 const UTILITY = new Set(["/", "/corrections/", "/privacy/", "/cite/", "/approach/", "/brand/", "/for-ai/", "/my/", "/join/", "/disclaimer/", "/terms/", "/sources/", "/search/", "/use-with-ai/"]);
 const EXCLUDE = [
   [/^\/print\//, "printable duplicate of a page"],

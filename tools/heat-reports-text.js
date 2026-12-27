@@ -11,7 +11,7 @@
 "use strict";
 const fs = require("fs"), path = require("path");
 const G = require("./source-gate.js");
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 const DIR = path.join(__dirname, "..", "research", "2026-12", "heat-reports");
 
 const LAN = { slug: "heat-health-risks", title: "How heat harms health, read for action",

@@ -7,7 +7,8 @@ import bundle from "../src/data/bundle.json";
 const B = bundle as any;
 const N = { cycles: B.cycles.length, consequences: B.consequences.length, break_points: B.levers.length, institutional_levers: B.institutions.length };
 
-const BASE = "https://api.beattheheat.asia";
+import ORIGIN from "../../../data/site/origin.json";
+const BASE = ORIGIN.api, SITE = ORIGIN.canonical;
 const get = (p: string, init?: RequestInit) => (exports as any).default.fetch(new Request(BASE + p, init)) as Promise<Response>;
 const body = async (p: string) => { const r = await get(p); return { r, j: await r.json() as any }; };
 
@@ -15,10 +16,10 @@ function envelope(r: Response, j: any, status = 200) {
   expect(r.status).toBe(status);
   expect(r.headers.get("access-control-allow-origin")).toBe("*");
   expect(r.headers.get("cache-control")).toBe("public, max-age=3600");
-  expect(j._meta.source).toBe("Common Shade (beattheheat.asia)");
+  expect(j._meta.source).toBe(`Common Shade (${SITE.slice(8)})`);
   expect(j._meta.license).toBe("CC BY 4.0");
   expect(j._meta.updated_at).toMatch(/^\d{4}-\d{2}-\d{2}$/);
-  expect(j._meta.url).toMatch(/^https:\/\/beattheheat\.asia\//);
+  expect(j._meta.url.startsWith(SITE + "/")).toBe(true);
 }
 
 describe("REST /v1", () => {
@@ -33,7 +34,7 @@ describe("REST /v1", () => {
     const { r, j } = await body("/v1/cities?limit=5&offset=1"); envelope(r, j);
     expect(j.limit).toBe(5); expect(j.offset).toBe(1); expect(j.results).toHaveLength(5); expect(j.total).toBeGreaterThan(5);
     const one = await body("/v1/cities/Dhaka"); envelope(one.r, one.j);
-    expect(one.j.id).toBe("dhaka"); expect(one.j.url).toBe("https://beattheheat.asia/cities/dhaka/");
+    expect(one.j.id).toBe("dhaka"); expect(one.j.url).toBe(SITE + "/cities/dhaka/");
     expect(one.j.not_available.pm25).toBeTruthy(); expect(one.j._meta.caveats.join(" ")).toMatch(/not stored/);
     const miss = await body("/v1/cities/atlantis"); envelope(miss.r, miss.j, 404);
     expect(miss.j.error.hint).toMatch(/singapore/);
@@ -60,7 +61,7 @@ describe("REST /v1", () => {
     const { r, j } = await body("/v1/cycles"); envelope(r, j);
     expect(j.counts).toEqual(N);
     const one = await body("/v1/cycles/sleep"); envelope(one.r, one.j);
-    expect(one.j.url).toBe("https://beattheheat.asia/loops/#sleep"); expect(Array.isArray(one.j.break_points)).toBe(true);
+    expect(one.j.url).toBe(SITE + "/loops/#sleep"); expect(Array.isArray(one.j.break_points)).toBe(true);
     const k = await body("/v1/cycles?q=water"); expect(k.j.cycles.length + k.j.consequences.length).toBeGreaterThan(0);
     expect((await get("/v1/cycles/nope")).status).toBe(404);
   });
@@ -230,8 +231,8 @@ describe("REST /v1/unit-costs", () => {
 describe("REST /v1/finance-sources", () => {
   it("lists the Fund lens documents, filters by page, kind and check, and refuses unknown values", async () => {
     const { r, j } = await body("/v1/finance-sources?limit=100"); envelope(r, j);
-    expect(j.total).toBeGreaterThan(50); expect(j._meta.url).toBe("https://beattheheat.asia/sources/#fund-lenses");
-    for (const s of j.results) { expect(s.url).toMatch(/^https?:\/\//); expect(["checked", "not confirmed"]).toContain(s.check); expect(s.page).toMatch(/^https:\/\/beattheheat\.asia\/fund\//); expect(s.takeaway).toBeUndefined(); }
+    expect(j.total).toBeGreaterThan(50); expect(j._meta.url).toBe(SITE + "/sources/#fund-lenses");
+    for (const s of j.results) { expect(s.url).toMatch(/^https?:\/\//); expect(["checked", "not confirmed"]).toContain(s.check); expect(s.page.slice(SITE.length)).toMatch(/^\/fund\//); expect(s.takeaway).toBeUndefined(); }
     const pf = await body("/v1/finance-sources?page=public-finance&limit=100"); for (const s of pf.j.results) expect(s.page).toMatch(/\/fund\/public-finance\/$/);
     const off = await body("/v1/finance-sources?kind=official&limit=100"); for (const s of off.j.results) expect(s.tier).toBe(1);
     const q = await body("/v1/finance-sources?q=Finance%20Commission"); expect(q.j.total).toBeGreaterThan(0);
@@ -242,7 +243,7 @@ describe("REST /v1/finance-sources", () => {
 describe("REST /v1/aidmi-corpus", () => {
   it("searches, filters, credits AIDMI and links aidmi.org", async () => {
     const { r, j } = await body("/v1/aidmi-corpus?q=parametric%20insurance"); envelope(r, j);
-    expect(j.results[0].issue_number).toBe(218); expect(j.credit).toMatch(/AIDMI/); expect(j._meta.url).toBe("https://beattheheat.asia/sources/#aidmi");
+    expect(j.results[0].issue_number).toBe(218); expect(j.credit).toMatch(/AIDMI/); expect(j._meta.url).toBe(SITE + "/sources/#aidmi");
     const sb = await body("/v1/aidmi-corpus?q=small%20businesses"); expect(sb.j.results[0].issue_number).toBe(228);
     const all = await body("/v1/aidmi-corpus?limit=100"); expect(all.j.total).toBeGreaterThan(20);
     for (const i of all.j.results) { expect(i.url).toMatch(/^https:\/\/aidmi\.org\//); expect(i.credit).toMatch(/AIDMI/); }

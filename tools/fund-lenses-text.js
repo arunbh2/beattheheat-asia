@@ -10,7 +10,7 @@
 // ranked, no person is named, and nothing here is financial, legal, regulatory or investment advice.
 "use strict";
 const G = require("./source-gate.js");
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 
 // a document on the owner's lists already checked in an earlier batch keeps that id
 const ALIAS = { "fin-2024-swissre-sewa-payout": "hi-a-sr-women-workers" };

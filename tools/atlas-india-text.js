@@ -4,6 +4,7 @@
 // atlas/india/atlas-core.js. Every figure on the pages is computed by the pipeline in research/2026-12/india-heat-atlas/;
 // every sentence about a source shows only when tools/source-gate.js found() confirms the terms it rests on.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const G = require("./source-gate.js"), fs = require("fs"), path = require("path");
 // projections appear in the words only once the ensemble has written them (data/atlas-india/projections/)
 const PD = path.join(__dirname, "..", "data", "atlas-india", "projections");
@@ -210,7 +211,7 @@ function fig(v, ind, opts) {
 
 // llms-full.txt: what the atlas is, its method and limits, and every state's checked figures in words
 function llms(data) {
-  const out = [`## ${TITLE}`, "", `${DESC} ${INDICATIVE}`, "", `Page: https://beattheheat.asia/${SLUG}/`, ""];
+  const out = [`## ${TITLE}`, "", `${DESC} ${INDICATIVE}`, "", `Page: ${ORIGIN.SITE}/${SLUG}/`, ""];
   out.push("### What is counted", ...Object.values(IND).map(i => `- ${i.label} (${i.unit})${i.observedOnly ? ", observed only" : ""}.`), `- ${LINE_NOTE}`, "");
   out.push("### Method", ...METHOD.map(([h, t]) => `- ${h}: ${t}`), "", "### Limits", ...LIMITS.map(t => `- ${t}`), "");
   const ck = Object.keys(COND).filter(k => G.passed(COND[k].src));
@@ -218,7 +219,7 @@ function llms(data) {
   const cr = gate([CREDIT]).shown; if (cr.length) out.push(`### Inspiration and benchmark`, cr[0].text, "");
   if (data && data.states) {
     out.push("### State by state (alphabetical)");
-    data.states.forEach(s => out.push(`- ${s.name} (https://beattheheat.asia/${SLUG}/${s.id}/): ${s.summary}`));
+    data.states.forEach(s => out.push(`- ${s.name} (${ORIGIN.SITE}/${SLUG}/${s.id}/): ${s.summary}`));
     out.push("");
   }
   return out.join("\n") + "\n";

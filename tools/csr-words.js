@@ -4,6 +4,7 @@
 // tools/csr-text.js, which loads this file; both feed the page (tools/build-csr.js) and llms-full.txt.
 "use strict";
 
+const ORIGIN = require("./site-origin.js");
 const NOT_ADVICE = "This page explains how corporate social responsibility rules are written and where heat protection could sit among them. It is not legal, tax, accounting or financial advice, it does not say whether any spending qualifies under any rule, and it rates no company. Rules change; check the current text, and ask a qualified adviser and the company's own CSR team before acting.";
 
 const PRIMER = [
@@ -87,7 +88,7 @@ const NOTE = {
   who_lines: ["[Name and registration of the implementer.]", "[Who owns and maintains what is built or bought.]"],
   cost_lines: ["Capital cost: [amount and currency].", "Running cost each year: [amount], paid by [whom] from [year].", "What the CSR money covers and what it does not."],
   measure_lines: ["[What will be counted, and how often.]", "[What would show the protection was used in the hottest weeks.]", "[Who reviews the results.]"],
-  end: "Prepared with Common Shade's CSR and heat page (beattheheat.asia/understand/csr/). Fill in the bracketed parts; check every rule against its current text.",
+  end: "Prepared with Common Shade's CSR and heat page (" + ORIGIN.HOST + "/understand/csr/). Fill in the bracketed parts; check every rule against its current text.",
 };
 
 const TOOL = {

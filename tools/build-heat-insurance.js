@@ -6,7 +6,7 @@
 // plus md(SITE) for llms-full.txt. Records: tools/heat-insurance.js. Words: tools/heat-insurance-text.js.
 "use strict";
 const fs = require("fs"), path = require("path");
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 const H = require("./heat-insurance.js"), T = require("./heat-insurance-text.js");
 const BASE = "paying-when-heat-strikes/insurance";
 const DATA_VERSION = "1.0.0";
