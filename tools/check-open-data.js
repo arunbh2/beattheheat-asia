@@ -26,6 +26,7 @@ ok(!/require\("(?!fs|path|\.)[^"]+"\)/.test(src), "the collector needs no packag
 // ---- keep-last-good, on fixtures in a temporary copy ----
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "od-")), tdir = path.join(tmp, "tools", "open-data"), live = path.join(tmp, "data", "live");
 fs.mkdirSync(tdir, { recursive: true }); fs.mkdirSync(live, { recursive: true }); fs.mkdirSync(path.join(tmp, "data", "core"), { recursive: true });
+fs.mkdirSync(path.join(tmp, "data/site"), { recursive: true }); for (const f of ["tools/site-origin.js", "data/site/origin.json"]) fs.copyFileSync(path.join(ROOT, f), path.join(tmp, f));   // the address setting it reads
 fs.copyFileSync(path.join(ROOT, "tools/open-data/run.js"), path.join(tdir, "run.js")); fs.copyFileSync(path.join(ROOT, "tools/open-data/regions.json"), path.join(tdir, "regions.json"));
 fs.writeFileSync(path.join(tdir, "feeds.js"), `module.exports = { FEEDS: {
   down: { title: "t", source: "s", url: "u", licence: "l", cadence: "c", coverage: "m", async fetch() { throw new Error("HTTP 503 from example.org"); } },

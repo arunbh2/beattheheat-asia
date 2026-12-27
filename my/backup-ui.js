@@ -43,10 +43,11 @@
     if (!r.ok) return say("This browser could not store the file, so everything was put back as it was. Its storage may be full or switched off.");
     if (!r.done.length) return say("Nothing was changed."); told(); say("Restored: " + r.done.map(function (x) { return x.name.charAt(0).toLowerCase() + x.name.slice(1); }).join(", ") + ".", r.undo);
   });
-  box.addEventListener("change", function (e) {
-    if (!e.target.matches("[data-backup-open]")) return; var f = e.target.files && e.target.files[0]; if (!f) return; e.target.value = "";
+  function chosen(input) {
+    var f = input && input.files && input.files[0]; if (!f) return; input.value = "";
     if (f.size > 4e6) return say("This file is too large to be a Common Shade backup, so nothing was changed.");
     var r = new FileReader(); r.onerror = function () { say("The file could not be read, so nothing was changed."); }; r.onload = function () { preview(String(r.result)); }; r.readAsText(f);
-  });
-  listing();
+  }
+  box.addEventListener("change", function (e) { if (e.target.matches("[data-backup-open]")) chosen(e.target); });
+  listing(); chosen($("[data-backup-open]"));   // a file picked before this script arrived is read now
 }());

@@ -341,6 +341,15 @@
     render().then(function () { $("[data-my-transfer-status]").textContent = "Added " + (n === 1 ? "one reference." : n + " references.") + (full ? " " + (full === 1 ? "One search was" : full + " searches were") + " not added: the opportunities page keeps ten saved searches at most." : ""); });
   }
 
+  // the backup's two scripts load only as a reader nears that part, so the page stays light for everyone else
+  (function () {
+    var box = document.querySelector("[data-backup]"), begun = false; if (!box) return;
+    function add(src, then) { var s = document.createElement("script"); s.src = src; if (then) s.onload = then; s.onerror = function () { begun = false; var t = box.querySelector("[data-backup-status]"); if (t) t.textContent = "The backup did not load. Check the connection, then reload this page."; }; document.head.appendChild(s); }
+    function load() { if (begun) return; begun = true; add(box.getAttribute("data-core"), function () { add(box.getAttribute("data-ui")); }); }
+    if (location.hash === "#backup" || !("IntersectionObserver" in window)) return load();
+    var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); load(); } }, { rootMargin: "800px 0px" });
+    io.observe(box.parentNode);
+  })();
   window.addEventListener("cs-restored", function () { render(); });   // a backup was put back (my/backup-ui.js)
   window.addEventListener("storage", function (e) { if (!e.key || /^(cs-my-v1|bth-plan-v1|cs-opp-saved|cs-opp-searches|cs-signals-saved|cs-path|cs-national-workbook|cs-heat-assessment-v1)$/.test(e.key)) render(); });
   // the week is read afresh each time it is asked for, so it never shows what was saved before another change in this tab

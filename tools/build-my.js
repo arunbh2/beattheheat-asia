@@ -94,8 +94,8 @@ module.exports = function buildMy({ page, write, V }) {
       </div>`, " hidden data-js")}
     ${sec("manage", "Manage what is saved", `<div data-my-manage></div>`, " hidden data-js")}
     ${sec("backup", "Back up everything saved here", `<p class="my-muted">One file with all of it: your plan, workbooks, shortlists and saved items. Use it to move to another browser or device, or to keep a copy. It holds what you wrote, so treat it as private. It is made and opened in this browser and sent nowhere.</p>
-      ${MOVE}<div data-backup><div data-backup-found></div>
-      <p class="my-acts"><button type="button" class="my-btn my-btn--go" data-backup-make>Download a backup</button><label class="my-btn my-file">Restore from a backup<input type="file" accept="application/json,.json" data-backup-open></label></p>
+      ${MOVE}<div data-backup data-core="/my/backup-core.js?v=${V}" data-ui="/my/backup-ui.js?v=${V}"><div data-backup-found></div>
+      <p class="my-acts"><button type="button" class="my-btn my-btn--go" data-backup-make disabled>Download a backup</button><label class="my-btn my-file">Restore from a backup<input type="file" accept="application/json,.json" data-backup-open></label></p>
       <div data-backup-preview hidden></div><p class="my-status" role="status" data-backup-status></p></div>
       <p class="my-quiet">Choices kept for one tab only, such as the solutions you are comparing, are not in the file.</p>`, " hidden data-js")}
     ${sec("transfer", "Move saved references", `<p class="my-muted">A file of references only: the kind and the name of each saved item and search. It holds no plan, no notes and nothing you typed.</p>
@@ -103,7 +103,7 @@ module.exports = function buildMy({ page, write, V }) {
       <div data-my-preview hidden></div><p class="my-status" role="status" data-my-transfer-status></p>`, " hidden data-js")}
   </div>
 </div>
-<script src="/plan-state.js?v=${V}" defer></script><script src="/my/core.js?v=${V}" defer></script><script src="/plan/investment/core.js?v=${V}" defer></script><script src="/my/my.js?v=${V}" defer></script><script src="/my/backup-core.js?v=${V}" defer></script><script src="/my/backup-ui.js?v=${V}" defer></script>`;
+<script src="/plan-state.js?v=${V}" defer></script><script src="/my/core.js?v=${V}" defer></script><script src="/plan/investment/core.js?v=${V}" defer></script><script src="/my/my.js?v=${V}" defer></script>`;
   write("my", page("my", "My Common Shade", "Come back to the places, evidence and decisions you kept on Common Shade. Saved in this browser on this device; nothing is sent anywhere.", body, `\n  <link rel="stylesheet" href="/my/my.css?v=${V}">\n  <meta name="robots" content="noindex">`));
   console.log("My Common Shade: page and projection (" + Object.keys(p.cities).length + " cities, " + Object.keys(p.solutions).length + " solutions, " + Object.keys(p.orgs).length + " organisations, " + Object.keys(p.cycles).length + " cycles, " + Object.keys(p.programmes).length + " programmes, " + p.entries.length + " matched entries)");
 };
