@@ -21,8 +21,11 @@ const unopened = [];   // pages that did not load: a stopped server must fail th
   const b = await chromium.launch(), c = await b.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: "reduce" });
   // rest the pop-ups under the keys join.js ("bth-invite-v1") and everything.js ("cs-exit-rest") read
   await c.addInitScript(() => { try { sessionStorage.setItem("bth-invite-v1", "1"); sessionStorage.setItem("cs-exit-rest", "1"); } catch (e) {} });
-  const p = await c.newPage(), fails = []; let measured = 0, sampled = 0;
-  for (const u of urls) {
+  // several tabs share one list, each taking the next page, so every page is still opened and measured once
+  const TABS = Math.max(1, Math.min(4, require("os").cpus().length)), queue = urls.slice(), fails = []; let measured = 0, sampled = 0, seen = 0;
+  const tab = async () => { const p = await c.newPage();
+  for (let u; (u = queue.shift()) !== undefined;) {
+    seen++;
     try { await p.goto(BASE + u, { waitUntil: "load", timeout: 30000 }); await p.waitForTimeout(150); } catch (e) { unopened.push(u); continue; }
     const r = await p.evaluate(() => {
       const parse = s => { const m = s.match(/rgba?\(([\d.]+),\s*([\d.]+),\s*([\d.]+)(?:,\s*([\d.]+))?\)/); if (m) return [+m[1], +m[2], +m[3], m[4] === undefined ? 1 : +m[4]];
@@ -66,6 +69,9 @@ const unopened = [];   // pages that did not load: a stopped server must fail th
       if (cr < e.need - 0.005) fails.push(`${u}  .${e.cls}  "${e.text}"  ${cr.toFixed(2)}:1 (needs ${e.need}:1)${e.bg ? "" : " [on gradient or image]"}`);
     }
   }
+  };
+  await Promise.all(Array.from({ length: TABS }, tab)); fails.sort();
+  if (seen !== urls.length) { console.log(`contrast check: only ${seen} of ${urls.length} pages were taken from the list`); process.exit(1); }
   await b.close();
   if (a.includes("--list") || fails.length) console.log(fails.map(x => "  FAIL " + x).join("\n"));
   if (unopened.length) { await b.close().catch(() => {}); console.log(`${unopened.length === urls.length ? "No page could be opened" : unopened.length + " of " + urls.length + " pages could not be opened"} at ${BASE}${unopened.length < urls.length ? " (" + unopened.slice(0, 5).join(", ") + (unopened.length > 5 ? ", ..." : "") + ")" : ""}. Start the local server from the repository root with python3 -m http.server 8765, or run node tools/check-all.js, which starts it.`); process.exit(1); }
