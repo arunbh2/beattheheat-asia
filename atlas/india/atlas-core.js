@@ -1,5 +1,5 @@
 // Common Shade: India, district by district. The rules the atlas keeps, written down before any result was computed
-// (briefs/india-heat-atlas-prompt.md, Phase 0, 12 December 2026) and shared by the pipeline's checks, the builder, the
+// and shared by the pipeline's checks, the builder, the
 // page script and tools/check-atlas-india.js, so a threshold cannot be tuned after the figures are seen.
 //   unitFor(...)        the unit an indicator is published at in a state: sub-district, district or state
 //   validate(...)       an observed indicator against India's own gridded record and the stations that pass

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Common Shade: the national workbook's unit-cost library (briefs/national-workbook-100x-prompt.md, Phase 2).
+// Common Shade: the national workbook's unit-cost library.
 // Reads awarded contracts published as open contracting data (OCDS) through the Open Contracting Partnership's data
 // registry, keyless, and keeps only awards whose tender title names one item and states how many were bought, so a
 // unit price can be read as the award value divided by that count. Nothing is converted between currencies or

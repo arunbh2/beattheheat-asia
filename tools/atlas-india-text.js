@@ -1,6 +1,6 @@
 // Common Shade: the words of "India, district by district" (/atlas/india/ and /atlas/india/<state>/), shared by the
 // builder (tools/build-atlas-india.js), the page script (through window.IHA), the print sheets and llms-full.txt, so the
-// page and the text an AI agent reads never differ. The brief is briefs/india-heat-atlas-prompt.md; the rules are in
+// page and the text an AI agent reads never differ. The rules are in
 // atlas/india/atlas-core.js. Every figure on the pages is computed by the pipeline in research/2026-12/india-heat-atlas/;
 // every sentence about a source shows only when tools/source-gate.js found() confirms the terms it rests on.
 "use strict";

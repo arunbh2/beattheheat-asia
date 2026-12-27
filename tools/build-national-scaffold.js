@@ -1,4 +1,4 @@
-// Builds the national heat resilience scaffold (the brief: briefs/national-heat-scaffold-prompt.md):
+// Builds the national heat resilience scaffold:
 //   page()     /plan/national/ ("National heat plan workbook", Act, tier 2): the workbook for city and county teams,
 //              run by plan/national/national.js on plan/national/national-core.js, with the countries' checked records
 //              as window.NHS; without JavaScript the same worksheet prints blank

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Common Shade: checks India, district by district (briefs/india-heat-atlas-prompt.md). First the rules in
+// Common Shade: checks India, district by district. First the rules in
 // atlas/india/atlas-core.js on fixtures (the brief's section 7 list), so a rule cannot drift once figures exist; then,
 // for whatever the pipeline has written (data/atlas-india/), the conservation tests, the validation records, the
 // projections' agreement figures, the geometry budgets and, once pages exist, the pages themselves. Each failure says

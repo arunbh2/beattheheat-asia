@@ -1,6 +1,6 @@
 # "In short" in other languages: drafts for review
 
-Phase 5 of `briefs/new-pages-100x-prompt.md`. Each of the fourteen newest pages opens with a fifty-word reading, "In short" (`SHORT` in `tools/page-follow-text.js`). This folder holds working drafts of those readings in seven languages: Hindi, Marathi, Bengali, Indonesian, Thai, Vietnamese and Filipino.
+Phase 5. Each of the fourteen newest pages opens with a fifty-word reading, "In short" (`SHORT` in `tools/page-follow-text.js`). This folder holds working drafts of those readings in seven languages: Hindi, Marathi, Bengali, Indonesian, Thai, Vietnamese and Filipino.
 
 **Nothing here is published.** The drafts were prepared with AI assistance and have not been reviewed by a speaker of any of the languages. `_config.yml` keeps this folder off the served site, and `tools/check-page-follow.js` fails if a page links to it or carries a draft's text.
 

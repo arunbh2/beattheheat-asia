@@ -1,4 +1,4 @@
-// Common Shade: "Where heat's costs land" (/heat-economy/where-costs-land/), Phase 1 of briefs/heat-economy-1000x-prompt.md.
+// Common Shade: "Where heat's costs land" (/heat-economy/where-costs-land/), Phase 1.
 // body(esc) returns the page body, written by tools/build-economy.js inside the heat economy hub; md(SITE) returns the
 // llms-full.txt section. Public records only (tools/heat-economy.js gates every flow); words in tools/heat-economy-text.js.
 // The diagram is plain SVG built here, with no library; the list below it says the same in text.

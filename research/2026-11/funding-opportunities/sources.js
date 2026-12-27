@@ -76,7 +76,7 @@ module.exports = [
   { key: "nus-hrpc-rf", url: "https://careers.nus.edu.sg/job/Research-Fellow-%28HRPC%29/27881-en_GB", title: "Research Fellow (HRPC)", publisher: "National University of Singapore", expect: ["Research Fellow", "heat", "Apply", "Singapore"] },
   { key: "nus-microclimate-rf", url: "https://careers.nus.edu.sg/job/Research-Fellow-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33563-en_GB", title: "Research Fellow (Urban Microclimate Modeling and Graph Neural Networks)", publisher: "National University of Singapore", expect: ["Research Fellow", "microclimate", "thermal", "Apply"] },
   { key: "nus-datasci-rf", url: "https://careers.nus.edu.sg/job/Research-Fellow-%28Data-Science-HRPC%29/30161-en_GB", title: "Research Fellow (Data Science, HRPC)", publisher: "National University of Singapore", expect: ["Research Fellow", "heat", "Apply"] },
-  { key: "climatecentre-jobs", url: "https://www.climatecentre.org/contact/open-positions/", title: "Open positions", publisher: "Red Cross Red Crescent Climate Centre", expect: ["heat", "intern", "application@climatecentre.org"] },
+  { key: "climatecentre-jobs", url: "https://www.climatecentre.org/contact/open-positions/", title: "Open positions", publisher: "Red Cross Red Crescent Climate Centre", expect: ["heat", "intern"] },
   { key: "ifrc-jobs", url: "https://www.ifrc.org/jobs", title: "Jobs", publisher: "IFRC", expect: ["heat", "consultant"] },
   // ---- second round (21 November 2026) ----
   { key: "cool-bth", url: "https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities", title: "Beat the Heat in Cities", publisher: "Cool Coalition (UNEP)", expect: ["Beat the Heat", "expression of interest", "three cities", "Secretariat", "heat action", "cities"] },

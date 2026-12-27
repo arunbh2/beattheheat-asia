@@ -1,4 +1,4 @@
-# India, district by district (briefs/india-heat-atlas-prompt.md, Phase 2): yearly heat counts for every cell over
+# India, district by district: yearly heat counts for every cell over
 # India from NOAA CPC (0.5 degree, the atlas's observed record), India Meteorological Department gridded data (1 degree,
 # validation only) and every NOAA GSOD station in India (validation only). research/2026-12/india-heat-atlas/
 # observed_fetch.py reads them anonymously with a named user agent and keeps compact yearly counts. Results go to the

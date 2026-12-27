@@ -1,5 +1,5 @@
 {
- "about": "Open data candidates for the newest pages (briefs/new-pages-open-data-prompt.md). Each is a candidate, not a fact: probe.js asks it one small question from GitHub's runners and records what came back in probes.json. Nothing here reaches a page.",
+ "about": "Open data candidates for the newest pages. Each is a candidate, not a fact: probe.js asks it one small question from GitHub's runners and records what came back in probes.json. Nothing here reaches a page.",
  "candidates": [
   { "id": "ilo-normlex-c155", "page": "/act/workplace-heat-law/", "what": "ILO NORMLEX ratifications of C155 (occupational safety and health)", "kind": "page", "url": "https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB:11300:0::NO::P11300_INSTRUMENT_ID:312300", "expect": "Ratification" },
   { "id": "gleif-lei", "page": "/understand/corporate-esg/", "what": "GLEIF legal entity records (one Indian record)", "kind": "json", "url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalAddress.country%5D=IN&page%5Bsize%5D=1", "expect": "\"lei\"" },

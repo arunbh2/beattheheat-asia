@@ -36,7 +36,6 @@ function target(to, V) {
 }
 
 // ---- what it took to add this: counted from each change's check files ----
-const flat = x => Array.isArray(x) ? x.flatMap(flat) : x && typeof x === "object" ? Object.values(x).flatMap(flat) : [x];
 function effort(e) {
   const f = e.effort; if (!f) return null;
   const out = { asked: f.asked, open: f.open, files: [], search: null, check: null, aside: null };
@@ -76,11 +75,15 @@ function effort(e) {
     out.check = `${n(x.verified)} plans and guidance documents were verified one by one, each typed and dated as printed; ${n(leads)} leads are kept apart and never counted as verified.`;
     out.files.push(["/research/india-hap-archive/README.md", "how the archive was verified"]);
   }
+  // counted by entry: a list's length, or the lists inside an object, never the words an entry holds
   if (f.dropped && has(f.dropped)) {
-    const k = f.dropped.endsWith(".md") ? fs.readFileSync(path.join(ROOT, f.dropped), "utf8").split("\n").filter(l => /^- /.test(l)).length : flat(J(f.dropped)).filter(Boolean).length;
-    out.aside = `${n(k)} items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.`;
-    out.files.push([`/${f.dropped}`, "what was set aside, and why"]);
+    const len = d => Array.isArray(d) ? d.length : Object.values(d).filter(Array.isArray).reduce((a, l) => a + l.length, 0);
+    const k = f.dropped.endsWith(".md") ? fs.readFileSync(path.join(ROOT, f.dropped), "utf8").split("\n").filter(l => /^- /.test(l)).length : len(J(f.dropped));
+    if (k) out.aside = `${n(k)} ${k === 1 ? "item that rested on what could not be confirmed was" : "items that rested on what could not be confirmed were"} set aside, regraded or reworded, each with its reason.`;
+    out.files.push([`/${f.dropped}`, k ? "what was set aside, and why" : "the list of what was set aside (empty)"]);
   }
+  // a build record says how a part was made; it is linked, and nothing in it is counted
+  if (f.record && has(f.record)) out.files.push([`/${f.record}`, "how it was built"]);
   if (f.held && has(f.held)) {
     const k = J(f.held).length;
     out.aside = `${out.aside ? out.aside + " " : ""}${n(k)} ${k === 1 ? "record was" : "records were"} held back because no first-hand source confirmed ${k === 1 ? "it" : "them"}.`;

@@ -1,6 +1,6 @@
 # Heat economy, Phase 2, wave B: household budgets, energy, water and the market for protection
 
-Part of `briefs/heat-economy-1000x-prompt.md` (section 6, waves 2 and 8). Records are in `data/heat-economy/flows-wave-b.json`; sources are staged by `stage.js` into `data/inbox/2026-12-heat-economy-wave-b/` (check with `verify-sources.yml`, month `2026-12-heat-economy-wave-b`).
+Records are in `data/heat-economy/flows-wave-b.json`; sources are staged by `stage.js` into `data/inbox/2026-12-heat-economy-wave-b/` (check with `verify-sources.yml`, month `2026-12-heat-economy-wave-b`).
 
 ## How it was done
 - `search.js`: eight logged Europe PMC searches (open access, 2014 to 2026, covered places), saved in `search-log.json`. Leads only.

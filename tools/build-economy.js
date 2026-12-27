@@ -422,7 +422,7 @@ write("heat-economy", "The heat economy", "Businesses, funding and ideas that pr
 write("heat-economy/flows", "Follow the money", `Where funding for heat protection comes from and where it reaches: ${FDATA.length} pieces of traced funding, followed from who gave them to the cycles they could help break.`, flows, FLOW_JS);
 write("heat-economy/money", "Funding and support for protection from heat", `The funding landscape and access routes, open calls and careers, plus ${N.inv} funders and investors, ${N.traced} pieces of funding traced and ${N.prog} accelerators, prizes and challenges in protection from extreme heat.`, money, FILTER("he-count", "funders and programmes") + FUND.LAND_JS);
 write("heat-economy/opportunities", "Ideas for businesses and services that protect people from heat", `${N.opp} ideas for businesses and services, one or more for each vicious cycle of extreme heat: who could pay, who it helps, what needs to be in place.`, opportunities, FILTER("he-count", "ideas"));
-// "Where heat's costs land": the heat economy model (tools/heat-economy.js), Phase 1 of briefs/heat-economy-1000x-prompt.md
+// "Where heat's costs land": the heat economy model (tools/heat-economy.js), Phase 1
 const HXT = require("./heat-economy-text.js"), HXN = require("./heat-economy.js").load().public.length;
 const costsLand = shell("where-costs-land", "The heat economy · " + HXT.short, "Where heat's costs <br>land.", HXT.lede, require("./build-heat-economy.js").body(esc), "");
 write("heat-economy/where-costs-land", HXT.title, `${HXT.lede.split(". ")[0]}. ${HXN} checked records, each read for where a cost first falls, where it ends up and whether anyone counts it.`, costsLand);

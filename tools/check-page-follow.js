@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Common Shade: checks Phase 4 of briefs/new-pages-100x-prompt.md (tools/build-page-follow.js, words in
+// Common Shade: checks Phase 4 (tools/build-page-follow.js, words in
 // tools/page-follow-text.js): on each of the fourteen newest pages, "In numbers, for your country" lists every covered
 // country alphabetically with each figure's year, source and what it is not (or "Not reported in this source"), with
 // the selector script; "Moving now" and the open question where the page has none of its own, the question on the

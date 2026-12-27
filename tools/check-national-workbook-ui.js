@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Common Shade: checks the national heat plan workbook (/plan/national/) in a browser, for Phase 3 of
-// briefs/national-workbook-100x-prompt.md. Keyboard: a country chosen and an action and a budget line added with the
+// Common Shade: checks the national heat plan workbook (/plan/national/) in a browser.
+// Keyboard: a country chosen and an action and a budget line added with the
 // keyboard alone, focus landing on the new field. Costs: a budget line gives its total, a unit-cost reference shows
 // beside it with nothing filled in, a figure far outside the range is noted and kept, the range and the money out by
 // budget year follow the team's own figures. The country stays in the address and the entries in this browser only.

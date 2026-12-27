@@ -1,6 +1,6 @@
 Title: Singapore: who is doing what about heat?
 Address: https://beattheheat.asia/cities/singapore/who-is-doing-what/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Who is working on heat in Singapore, what they are doing, what can be used and what is still only planned: 7 activities, tools and open questions, each checked against its source.
@@ -487,7 +487,7 @@ Organisations and activities identified in public sources, read on 9 December 20
 
 16 of 17 claims passed the source check, last run 21 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
 
-Sources were found by web search in English, following the research playbook in plan-2026-12.md; local-language sources were searched only in part. Where a source could not be read, nothing rests on it.
+Sources were found by web search in English; local-language sources were searched only in part. Where a source could not be read, nothing rests on it.
 
 The research matrix and the claims are published as files: [research matrix](https://beattheheat.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://beattheheat.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://beattheheat.asia/research/2026-11/city-ecosystems/confirmed.json).
 

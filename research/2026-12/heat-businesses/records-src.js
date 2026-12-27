@@ -1,4 +1,4 @@
-// Hand-written records for the heat businesses waves (briefs/heat-businesses-100x-prompt.md). assemble.js expands
+// Hand-written records for the heat businesses waves. assemble.js expands
 // each row into the full business record shape (research/2026-10/economy/businesses.json) in wave-<a|b|c>/records.json,
 // and stages its source in data/inbox/2026-12-heat-businesses/sources.json with the exact terms the record rests on.
 // Every product line is what the business's own page states; nothing here is tested by Common Shade.

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Common Shade: checks the city additions of December 2026 (briefs/three-cities-el-nino-news-prompt.md).
+// Common Shade: checks the city additions of December 2026.
 //   1. "Heat and El Niño in the news" (tools/fetch-city-news.js, tools/city-news-text.js, cities/city-news.js): the
 //      matcher on fixtures (city by name, older name or own script; heat or El Niño; politics left out), two weeks kept,
 //      one per address, a quiet run writes nothing, a GDELT failure keeps the last headlines; every city page carries the

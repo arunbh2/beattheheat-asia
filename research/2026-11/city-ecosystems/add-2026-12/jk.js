@@ -1,4 +1,4 @@
-// Jakarta: sources and claims researched 9 December 2026 (plan-2026-12.md). Terms are the pages' own words.
+// Jakarta: sources and claims researched 9 December 2026. Terms are the pages' own words.
 // A thinner record: no city heat action plan, coalition, tool or heat budget was found in the sources read.
 module.exports = {
  where: "Jakarta",

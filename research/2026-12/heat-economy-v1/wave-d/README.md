@@ -1,6 +1,6 @@
 # The heat economy, Phase 2 wave D: public budgets, finance and insurance, the wider economy, infrastructure
 
-Part of `briefs/heat-economy-1000x-prompt.md` (section 6, waves 5 to 7 and infrastructure). Records: `data/heat-economy/flows-wave-d.json` (16). Sources: `stage.js` → `data/inbox/2026-12-heat-economy-wave-d/sources.json` (8 sources, 27 terms). Run `verify-sources.yml` with `2026-12-heat-economy-wave-d`; nothing shows until every term a record rests on is found.
+Records: `data/heat-economy/flows-wave-d.json` (16). Sources: `stage.js` → `data/inbox/2026-12-heat-economy-wave-d/sources.json` (8 sources, 27 terms). Run `verify-sources.yml` with `2026-12-heat-economy-wave-d`; nothing shows until every term a record rests on is found.
 
 ## How it was done
 - `search.js`: eight logged Europe PMC searches, open access (`search-log.json`), plus OpenAlex searches for policy briefs and studies outside the biomedical indexes (LSE parametric insurance brief, PLOS Climate study of ten Indian cities).

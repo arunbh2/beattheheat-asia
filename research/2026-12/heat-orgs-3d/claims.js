@@ -1,4 +1,4 @@
-// Common Shade: wave D of the organisation waves (briefs/heat-organisations-wave-3-prompt.md), the heat work of IBM, PATH,
+// Common Shade: wave D of the organisation waves, the heat work of IBM, PATH,
 // Upaya, Social Alpha and India Water Portal, read on the owner's request of 10 December 2026 and the wave decisions of
 // the same day: no page for any organisation, a heat network record only where checked heat work is in a covered
 // country, heat-specific work only, work from December 2020 on, nothing left out but campaigning organisations.

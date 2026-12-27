@@ -1,8 +1,7 @@
 #!/usr/bin/env node
 // Stages the documents behind /heat-and-security/ ("Heat and security: how defence and intelligence agencies read extreme
-// heat"), from the source list and page draft the owner shared on 6 December 2026 (sources-as-shared.json and
-// page-draft-as-shared.md here). Each record's expected terms are runs of words the document itself holds: for the
-// documents that opened from a Claude Code session they were copied from its text; for the rest (403 or 404 there) they
+// heat"), from the source list compiled on 6 December 2026 (sources-as-shared.json here). Each record's expected terms are runs of words the document itself holds: for the
+// documents that opened they were copied from its text; for the rest (403 or 404 there) they
 // are words from the document's title, so a pass says only that the document exists as cited, and no line rests on them.
 // tools/heat-security-text.js names, for every line, the source and the terms it rests on; verify-sources.yml with
 // month 2026-12-heat-security checks them, and a line shows only when every term was found.

@@ -1,4 +1,4 @@
-// Common Shade: the heat insurance hub (briefs/heat-insurance-brief.md), inside Paying when heat strikes:
+// Common Shade: the heat insurance hub, inside Paying when heat strikes:
 //   /paying-when-heat-strikes/insurance/            start here: what it is, reader paths, lifecycle, cautions
 //   /paying-when-heat-strikes/insurance/products/   one record per product version, and a comparison of designs
 //   /paying-when-heat-strikes/insurance/method/     scope, evidence levels, research log and gaps

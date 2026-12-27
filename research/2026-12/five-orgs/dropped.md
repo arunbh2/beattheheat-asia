@@ -1,6 +1,6 @@
 # Five organisations' heat work: what was read and left out
 
-The brief is `briefs/five-organisations-heat-prompt.md`; the owner's decisions of 10 December 2026 are in its section 8. Lines that did not pass the source check are listed, with their missing terms, in `dropped-after-check.json` beside this file once `gate.js` has run.
+The decisions of 10 December 2026 are applied here. Lines that did not pass the source check are listed, with their missing terms, in `dropped-after-check.json` beside this file once `gate.js` has run.
 
 ## Outside the window (D6: December 2020 to December 2026)
 

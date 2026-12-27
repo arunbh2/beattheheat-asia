@@ -1,6 +1,6 @@
 {
  "wave": "b",
- "about": "Heat insurance research wave B (briefs/heat-insurance-brief.md sections 4, 5, 7, 10, 13, 14, 19): Asian adjacent products, evaluations of index insurance, regulatory references and data fitness for contracts. Every value rests on a claim whose terms are staged in data/inbox/2026-12-heat-insurance-wave-b/; otherwise it reads exactly \"not disclosed\", \"not found\" or \"not applicable\". Does not repeat schemes already in research/2026-10/riskfin/R1-R7.json.",
+ "about": "Heat insurance research wave B: Asian adjacent products, evaluations of index insurance, regulatory references and data fitness for contracts. Every value rests on a claim whose terms are staged in data/inbox/2026-12-heat-insurance-wave-b/; otherwise it reads exactly \"not disclosed\", \"not found\" or \"not applicable\". Does not repeat schemes already in research/2026-10/riskfin/R1-R7.json.",
  "organisations": [
   { "id": "org-aic", "name": "Agriculture Insurance Company of India", "kind": "insurer", "countries": ["India"], "url": "https://www.aicofindia.com/",
     "claims": [{ "text": "Agriculture Insurance Company of India filed the Laghu Fasal Kawach micro-insurance product, whose wording is published on the IRDAI website.", "source": "hi-b-aic-lfk", "terms": ["Agriculture Insurance Company of India", "LAGHU FASAL KAWACH Micro-Insurance Product"] }] },

@@ -1,5 +1,5 @@
-// Common Shade: the filtering behind "Questions to ask about heat" (/understand/corporate-esg/#questions), Phase 3 of
-// briefs/new-pages-100x-prompt.md. Pure functions shared by the page script (questions.js), the builder and
+// Common Shade: the filtering behind "Questions to ask about heat" (/understand/corporate-esg/#questions).
+// Pure functions shared by the page script (questions.js), the builder and
 // tools/check-esg-workplace.js. It reads only the questions the build passes in, each already joined to a checked line;
 // it names no company, gives no score and makes no recommendation.
 (function (root) {

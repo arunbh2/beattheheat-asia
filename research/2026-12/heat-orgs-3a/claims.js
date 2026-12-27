@@ -1,4 +1,4 @@
-// Common Shade: wave A of briefs/heat-organisations-wave-3-prompt.md, heat work in the places the site covers thinly
+// Common Shade: wave A, heat work in the places the site covers thinly
 // (Bangladesh, Indonesia, Nepal, the Philippines, Sri Lanka and Thailand), read on the owner's decisions of
 // 10 December 2026: the agent builds the list, nothing is left out but campaigning organisations, and a wave may
 // propose Signals records. No page for any organisation: each line joins a list an existing page already has, by

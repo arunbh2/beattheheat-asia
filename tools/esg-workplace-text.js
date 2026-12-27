@@ -223,7 +223,7 @@ const KINDS = [
 ];
 const HEAT_INDEX = "The heat index and WBGT are different numbers. The heat index combines air temperature and humidity in the shade. WBGT also counts sun, radiant heat and wind, which is why workplace standards use it. A rule tied to the heat index can read lower than the heat a worker in the sun is under.";
 
-// ---------- "Questions to ask about heat" (Phase 3 of briefs/new-pages-100x-prompt.md): the tool on the ESG page ----------
+// ---------- "Questions to ask about heat": the tool on the ESG page ----------
 // Common Shade's suggested questions, by role (buyers and investors first, the owner's choice, 7 December 2026). Each rests
 // on one checked line on the page (by its key; a line read from a primary text stands in for the line it replaced), shown
 // under the question as "Why ask this", and a question shows only while that line passes the gate. rule: the question
@@ -273,7 +273,7 @@ const ASK = {
 };
 const ASK_MD = `${ASK.h} (a tool on the page): choose who you are (buyers and investors first, then unions and journalists) and, if known, the reporting rule a company works under (India's BRSR Core, IFRS S2, the EU due diligence directive). It gives Common Shade's suggested questions to put to a supplier or a company, each shown with the checked line it rests on. No company is named or rated, and nothing is investment advice.`;
 
-// ---------- "What applies to my workplace" (Phase 3 of briefs/new-pages-100x-prompt.md): the decision tool on the law page ----------
+// ---------- "What applies to my workplace": the decision tool on the law page ----------
 // Words only; the matching is act/workplace-heat-law/applies-core.js, shared by the page script and the checks. The tool
 // draws only on the checked lines above (gate().shown) through each line's fit, gives no score and stores nothing beyond
 // the address. "Not found" describes the lines on this page, never a country's law.

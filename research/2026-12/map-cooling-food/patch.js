@@ -1,6 +1,5 @@
 #!/usr/bin/env node
-// Common Shade: lets the systems map tell the cooling and food stories (briefs/map-cooling-food-prompt.md, approved by
-// the owner on 6 December 2026). One patch, written into data/core through ser() from tools/build-data.js so each file
+// Common Shade: lets the systems map tell the cooling and food stories. One patch, written into data/core through ser() from tools/build-data.js so each file
 // keeps its format. Every link, lever, example, watch-out and source below names the staged source and the terms it
 // rests on; nothing is written unless tools/source-gate.js finds those terms (batches 2026-12-system-lenses,
 // 2026-12-map-cooling-food and earlier). If the top-up batch has not passed, the parts resting on it are held back and

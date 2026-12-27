@@ -1,4 +1,4 @@
-// Bangkok: sources and claims researched 9 December 2026 (plan-2026-12.md). Terms are the pages' own words.
+// Bangkok: sources and claims researched 9 December 2026. Terms are the pages' own words.
 module.exports = {
  where: "Bangkok",
  sources: [

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// The newest pages, 100x (briefs/new-pages-100x-prompt.md), Phase 2a: the primary texts behind the three Fund lenses
+// The newest pages, 100x, Phase 2a: the primary texts behind the three Fund lenses
 // (/fund/public-finance/, /fund/banks-regulators/, /fund/private-capital/). Where a line rested on a publication page or
 // someone else's summary, the document itself is staged here with terms chosen from its own wording, read on 6 December
 // 2026. (Bangladesh Bank's two circulars, held because its site shows GitHub's runners a robot check, were tried
@@ -49,5 +49,5 @@ const out = Object.entries(SRC).map(([id, [title, publisher, year, kind, url, do
 });
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(prevF, JSON.stringify(out, null, 1) + "\n");
-fs.writeFileSync(path.join(OUT, "README.md"), `# ${BATCH}\n\nPrimary texts behind the three Fund lenses (Phase 2 of briefs/new-pages-100x-prompt.md), and leads probed for heat, staged by research/2026-12/new-pages-100x/stage-fund.js. Run verify-sources.yml with month ${BATCH}. A primary-text line replaces the earlier line only once its own terms are found. Not published from the inbox.\n`);
+fs.writeFileSync(path.join(OUT, "README.md"), `# ${BATCH}\n\nPrimary texts behind the three Fund lenses, and leads probed for heat, staged by research/2026-12/new-pages-100x/stage-fund.js. Run verify-sources.yml with month ${BATCH}. A primary-text line replaces the earlier line only once its own terms are found. Not published from the inbox.\n`);
 console.log(`staged ${out.length} sources in data/inbox/${BATCH}/ (${out.reduce((n, r) => n + r.expect.length, 0)} terms)`);

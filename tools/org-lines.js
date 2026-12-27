@@ -1,5 +1,5 @@
 // Common Shade: the lines every organisation wave reads into existing pages, in wave order, so each page module asks
-// one place for them (briefs/heat-organisations-wave-3-prompt.md, section 2). Each wave's claims.js exports `on(page)`;
+// one place for them. Each wave's claims.js exports `on(page)`;
 // a line joins a list a page already has, by `page` and `at`, and shows only when found() in tools/source-gate.js
 // confirms every term it names. A new wave adds its claims file to WAVES and touches no page module.
 //   wave 1: research/2026-12/five-orgs (batch 2026-12-five-orgs-heat)

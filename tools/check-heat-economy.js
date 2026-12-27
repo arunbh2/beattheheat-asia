@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Common Shade: checks the heat economy model and "Where heat's costs land" (briefs/heat-economy-1000x-prompt.md,
-// Phase 1): the gate (only confirmed evidence), the numbers discipline (every figure in its frame and word for word in
+// Common Shade: checks the heat economy model and "Where heat's costs land":
+// the gate (only confirmed evidence), the numbers discipline (every figure in its frame and word for word in
 // its checked text; no totals), the editorial labels, the page without JavaScript, the diagram and its text twin, and
 // the same words in llms-full.txt. Fixtures test the rules on broken records without touching published data.
 "use strict";

@@ -1,6 +1,6 @@
 # Heat businesses: search protocol and log
 
-A targeted search for businesses that sell or deliver protection from heat, run for `briefs/heat-businesses-100x-prompt.md`. It is not a census of the market; a thin list describes the records gathered, not the market.
+A targeted search for businesses that sell or deliver protection from heat. It is not a census of the market; a thin list describes the records gathered, not the market.
 
 ## Discovery
 

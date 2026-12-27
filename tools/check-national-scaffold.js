@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Common Shade: the national heat resilience scaffold (tools/build-national-scaffold.js; the brief:
-// briefs/national-heat-scaffold-prompt.md). Checks the country records (tools/national-model.js: known levers, entries
+// Common Shade: the national heat resilience scaffold (tools/build-national-scaffold.js).
+//. Checks the country records (tools/national-model.js: known levers, entries
 // that cite staged sources with terms, a line shown only when every term was found), the heat-stress port
 // (city-heat/heat-indices-core.js) against thermofeel's reference values, the projections and city figures files,
 // "Heat resilience, stage by stage" on every covered country page, the workbook (/plan/national/ and
@@ -73,7 +73,7 @@ ok(!/\b(score|rank|ranked|ranking|best|worst|leader|laggard)\b/i.test(md), "the 
 const J = JSON.parse(read("plan/national/scaffold.json"));
 ok(J.countries.length === recs.length && J.stages.length === 5, "plan/national/scaffold.json lists every country and five stages", BUILD);
 
-// 7. the money map, unit costs and workbook v2 (briefs/national-workbook-100x-prompt.md, Phases 1 to 4)
+// 7. the money map, unit costs and workbook v2
 const MO = require("./national-money.js"), MD = MO.load();
 for (const c of REGIONS) {
   const m = MO.country(c.slug), raw = MD.countries[c.slug] || [];

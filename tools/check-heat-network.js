@@ -35,7 +35,7 @@ const FIX = "Run node research/2026-11/heat-network/apply.js (reviewed correctio
   badLever.length ? no(`levers that are not in data/core/LEVERS.json: ${badLever.join("; ")}`) : ok("every lever an organisation works on exists");
   const badUrl = ORGS.filter(o => { try { return new URL(o.url).protocol !== "https:"; } catch (e) { return true; } }).map(o => o.id);
   badUrl.length ? no(`links that are not https addresses: ${badUrl.join(", ")}`) : ok("every link is an https address");
-  // known pairs are listed for the site owner's decision (research/2026-11/heat-network/BUILD_BRIEF.md, section 7); a new one fails
+  // known pairs are listed for a maintainer's decision; a new one fails
   const KNOWN = new Set(["ahmedabad|ahmedabadmunicipalcorpor", "htparekh|htparekhfoundation", "icicilombard|icicilombardgeneralinsur", "imd|indiameteorologicaldepar", "komida|komida2", "pagasa|pagasa2", "cept|ceptuniversity", "smu|singaporemanagementunive", "brac|bracuniversityjamespgran", "iclei|icleilocalgovernmentsfor", "ghhin|ghhinsea", "heatwatch|heatwatchfoundation", "helpage|helpageindia", "homenet|homenetsouthasia", "coolcoalition|unenvironmentprogramme",
     "iitdelhi|iitkharagpur" /* two different institutes */, "atecf|ateenterprises" /* two different bodies with a shared name */].map(p => p.split("|").sort().join("|")));
   const key = n => N.norm(n).replace(/\b(the|of|and|for|with|india|philippines|indonesia|limited|ltd)\b/g, " ").replace(/\s+/g, " ").trim().split(" ").slice(0, 3).join(" "), seen = {}, twins = [];

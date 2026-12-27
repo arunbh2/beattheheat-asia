@@ -134,7 +134,7 @@ const PLACE = {
   note: "Not legal, tax or financial advice.",
 };
 
-// Phase 2 of briefs/csr-100x-prompt.md: the workbook beside the concept note. All of it is Common Shade's, labelled.
+// Phase 2: the workbook beside the concept note. All of it is Common Shade's, labelled.
 // "Year two, written down": the reader's own figures for capital and running costs and who pays in each of the first
 // three years; no default figures, no conversion, no payback (understand/csr/csr-core.js plan()).
 const PLAN = {
@@ -192,7 +192,7 @@ const COMMITTEE = {
   md: "Reading a heat proposal: questions for a CSR committee",
   btn: { print: "Print the questions", copy: "Copy the questions", save: "Download the questions" },
 };
-// Four questions that recur in every country (Lever 1 of briefs/csr-100x-prompt.md). Each country answers each only
+// Four questions that recur in every country. Each country answers each only
 // from a checked line; otherwise "Not found in the sources read" (the owner's wording, 10 December 2026), which
 // describes the lines read here, never the country's rules.
 const COMMON = [

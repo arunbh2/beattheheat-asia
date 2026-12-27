@@ -1182,7 +1182,7 @@ What it took to add this
 - **The search.** 100 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 89 confirmed, and 11 could not be (9 blocked automated reading, 2 did not respond).
-- **What we set aside.** 28 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **What we set aside.** 6 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Independent evaluations of any measure in the five cities; Thai, Hindi and Marathi sources read more fully; what the Jakarta measures of October 2025 and March 2026 delivered; spending records behind the Mumbai climate budget.
 
@@ -2910,7 +2910,7 @@ What it took to add this
 - **The search.** 100 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 89 confirmed, and 11 could not be (9 blocked automated reading, 2 did not respond).
-- **What we set aside.** 28 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **What we set aside.** 6 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Delivery of Delhi's promised water coolers and cool roofs; progress against Telangana's cool roof targets; a city heat plan for Kolkata, Mumbai or Kathmandu; what Dhaka North's heat office has delivered since 2023; local-language sources.
 
@@ -2948,11 +2948,10 @@ What it took to add this
 - **The search.** 131 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 116 confirmed, and 16 could not be (6 blocked automated reading, 5 did not respond, 5 did not show the expected text).
-- **What we set aside.** 66 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Organisations whose opportunity pages need a login, JavaScript or a person to read; national-language listings; government procurement portals; an approved app name for ReliefWeb jobs.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-funding-opps/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/opportunities/review-2026-11-28.json)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-funding-opps/link-check.json) · [how it was built](https://beattheheat.asia/research/2026-11/opportunities/review-2026-11-28.json)
 
 How it connects
 
@@ -2987,11 +2986,10 @@ What it took to add this
 - **The search.** 28 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 30 confirmed, and 3 could not be (1 blocked automated reading, 1 did not respond, 1 did not show the expected text).
-- **What we set aside.** 55 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Local-language searches; traditional houses in Malaysia, Indonesia and the Philippines in journals not read in full; measured effects of any local practice on people's heat strain; findings on women's adaptation in pregnancy; community and expert review.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-living-knowledge/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/living-knowledge/screening.json)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-living-knowledge/link-check.json) · [how it was built](https://beattheheat.asia/research/2026-11/living-knowledge/screening.json)
 
 How it connects
 
@@ -3025,7 +3023,7 @@ What it took to add this
 - **The search.** 32 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 30 confirmed, and 2 could not be (1 blocked automated reading, 1 did not respond).
-- **What we set aside.** 10 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **What we set aside.** 2 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Sanction and spending records for the announced ₹5 crore and ₹2 crore; the Collective's charter and strategy note; Bengaluru user numbers for the cooling centres; any evaluation of a heat measure in the city; Kannada-language sources.
 
@@ -3063,11 +3061,10 @@ What it took to add this
 - **The search.** 10 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 11 confirmed.
-- **What we set aside.** 0 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** The full Greenpeace India and National Hawkers Federation report with its exact Delhi figures; the WIEGO Bangkok brief in readable text; any evaluation of market shade, toilets or stall-minding on vendors' health or earnings.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-market-heat/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/market-heat/dropped-after-check.json)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-market-heat/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/market-heat/dropped-after-check.json)
 
 How it connects
 
@@ -3222,7 +3219,7 @@ What it took to add this
 - **The search.** 8 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 7 confirmed, and 1 could not be (1 blocked automated reading).
-- **What we set aside.** 4 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **What we set aside.** 1 item that rested on what could not be confirmed was set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** The decision texts themselves, the task force's guidance date, and any proceeds the Adaptation Fund receives.
 
@@ -3287,7 +3284,7 @@ What it took to add this
 - **The search.** 33 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 29 confirmed, and 4 could not be (4 did not respond).
-- **What we set aside.** 36 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **What we set aside.** 6 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** NOAA's next discussion (due 10 December 2026), IMD's November bulletin, WMO's December to February update, and the national guidance documents the checker could not open.
 
@@ -3404,7 +3401,7 @@ What it took to add this
 - **The search.** 131 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 116 confirmed, and 16 could not be (6 blocked automated reading, 5 did not respond, 5 did not show the expected text).
-- **What we set aside.** 145 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **What we set aside.** 36 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** More verified current calls and jobs, especially in national languages and from national schemes; funding for recurring delivery, worker organisations and locally led work; ReliefWeb jobs once its app name is approved.
 
@@ -3449,11 +3446,10 @@ What it took to add this
 - **The search.** 18 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 18 confirmed.
-- **What we set aside.** 0 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Measured field studies from Pakistan and Bangladesh; any field trial of shade, water or rest in Asian agriculture; heat and pesticides measured together in cotton.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-agri-heat/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/agri-heat/dropped-after-check.json)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-agri-heat/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/agri-heat/dropped-after-check.json)
 
 How it connects
 
@@ -3493,7 +3489,7 @@ What it took to add this
 - **The search.** 12 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 11 confirmed, and 1 could not be (1 blocked automated reading).
-- **What we set aside.** 6 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **What we set aside.** 1 item that rested on what could not be confirmed was set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Any measured study of heat strain among cotton pickers, yard or gin workers in Asia; evaluations of shade, water or paid breaks in cotton; checked picking calendars by region.
 
@@ -3529,7 +3525,7 @@ What it took to add this
 - **The search.** 6 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 6 confirmed.
-- **What we set aside.** 15 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **What we set aside.** 3 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** A formally passed Jalgaon heat action plan, and its alert thresholds, if and when published.
 
@@ -3570,7 +3566,7 @@ What it took to add this
 - **The search.** 31 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 29 confirmed, and 2 could not be (2 did not respond).
-- **What we set aside.** 98 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **What we set aside.** 14 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Independent before-and-after evaluations in operating garment factories; women's experiences of menstruation, menopause and protective-equipment fit in heat; EU-OSHA's guidance once the checker can reach it.
 
@@ -3636,11 +3632,10 @@ What it took to add this
 - **The search.** 3 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 3 confirmed.
-- **What we set aside.** 0 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Wellcome's own India breakdown, and a UNFCCC document for the share of climate finance that goes to health.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-signals-cop31-6/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/signals-cop31-6/dropped-after-check.json)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-signals-cop31-6/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/signals-cop31-6/dropped-after-check.json)
 
 How it connects
 
@@ -3672,11 +3667,10 @@ What it took to add this
 - **The search.** 7 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 4 confirmed, and 3 could not be (2 did not respond, 1 did not show the expected text).
-- **What we set aside.** 0 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** What each centre delivers, whether Tamil Nadu's continues after September 2026, and Maharashtra's move into the State Institute of Disaster Management.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-signals-india-heat-centres/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/signals-india-heat-centres/dropped-after-check.json)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-signals-india-heat-centres/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/signals-india-heat-centres/dropped-after-check.json)
 
 How it connects
 
@@ -3710,7 +3704,7 @@ What it took to add this
 - **The search.** 9 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 8 confirmed, and 1 could not be (1 did not respond).
-- **What we set aside.** 4 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **What we set aside.** 1 item that rested on what could not be confirmed was set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** The national figures the review cites, checked at their originals, and the state heat institutions it describes once they operate.
 
@@ -3747,11 +3741,10 @@ What it took to add this
 - **The search.** 5 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 5 confirmed.
-- **What we set aside.** 0 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** The World Bank originals behind the primer's heat figures, and the two notes on finance and institutions.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-niua-cities-climate/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/niua-cities-climate/dropped-after-check.json)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-niua-cities-climate/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/niua-cities-climate/dropped-after-check.json)
 
 How it connects
 
@@ -3783,7 +3776,7 @@ What it took to add this
 - **The search.** 7 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 5 confirmed, and 2 could not be (2 blocked automated reading).
-- **What we set aside.** 12 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **What we set aside.** 1 item that rested on what could not be confirmed was set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Whether the closing decisions name heat, and when the cooling roadmap is launched.
 
@@ -4015,7 +4008,7 @@ What it took to add this
 - **The search.** 10 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 5 confirmed, and 5 could not be (1 blocked automated reading, 4 did not respond).
-- **What we set aside.** 5 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **What we set aside.** 1 item that rested on what could not be confirmed was set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** The original texts behind records that rest on secondary reports, and content checks for sources that have only been opened.
 
@@ -4051,11 +4044,10 @@ What it took to add this
 - **The search.** 5 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 5 confirmed.
-- **What we set aside.** 13 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** The Philippines advisory texts behind the November edition have not been located; the edition says so.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-10/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/sof-rebuild/README.md)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-10/link-check.json) · [how it was built](https://beattheheat.asia/research/2026-11/sof-rebuild/README.md)
 
 How it connects
 
@@ -4086,11 +4078,9 @@ What it took to add this
 
 - **The question.** Does reporting on heat follow protection from a named responsibility, through money and delivery, to results?
 
-- **What we set aside.** 26 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
-
 - **What is still open.** A speaker's review of each translated headline (the review sheet is published), a human second coder (a protocol is proposed, not scheduled), and the pilot's original codebook (working definitions as applied are published instead).
 
-See for yourself: [what was set aside, and why](https://beattheheat.asia/research/2026-11/media-rebuild/README.md)
+See for yourself: [how it was built](https://beattheheat.asia/research/2026-11/media-rebuild/README.md)
 
 How it connects
 
@@ -4122,11 +4112,10 @@ What it took to add this
 - **The search.** 5 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 4 confirmed, and 1 could not be (1 did not show the expected text).
-- **What we set aside.** 0 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Humid heat, nights and Southeast Asia, which the study does not cover.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-future-heatwaves/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/future-heatwaves/dropped-after-check.json)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-future-heatwaves/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/future-heatwaves/dropped-after-check.json)
 
 How it connects
 
@@ -4158,11 +4147,10 @@ What it took to add this
 - **The search.** 2 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 2 confirmed, and 1 could not be (1 did not show the expected text).
-- **What we set aside.** 0 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Whether heat plans in Southeast Asia trigger on humid heat measures, and how long the longest humid heatwaves could last.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-sea-humid-heat/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/sea-humid-heat/dropped-after-check.json)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-sea-humid-heat/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/sea-humid-heat/dropped-after-check.json)
 
 How it connects
 
@@ -4322,7 +4310,7 @@ What it took to add this
 - **The search.** 5 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 3 confirmed, and 2 could not be (2 blocked automated reading).
-- **What we set aside.** 10 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **What we set aside.** 2 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Which countries endorse the Compact, and what the Cooling Ministerial on 16 November agrees.
 
@@ -4359,11 +4347,10 @@ What it took to add this
 - **The search.** 86 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text).
-- **What we set aside.** 34 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Whether a fuller method that also uses sun and wind can be added without a new service.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/city-heat/BUILD_BRIEF.md)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat/link-check.json) · [how it was built](https://beattheheat.asia/research/2026-11/city-heat/README.md)
 
 How it connects
 
@@ -4395,11 +4382,10 @@ What it took to add this
 - **The search.** 86 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text).
-- **What we set aside.** 15 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Whether Kolkata, Chennai and Hyderabad publish city heat action plans of their own.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/city-heat/batches.json)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat/link-check.json) · [how it was built](https://beattheheat.asia/research/2026-11/city-heat/README.md)
 
 How it connects
 
@@ -4431,11 +4417,10 @@ What it took to add this
 - **The search.** 86 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text).
-- **What we set aside.** 15 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Whether Quezon City's heat action team publishes a city heat action plan, and whether Chiang Mai's haze plans come to cover heat.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/city-heat/batches.json)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat/link-check.json) · [how it was built](https://beattheheat.asia/research/2026-11/city-heat/README.md)
 
 How it connects
 
@@ -4469,11 +4454,10 @@ What it took to add this
 - **The search.** 86 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text).
-- **What we set aside.** 34 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Hanoi is held back until its city and district outlines line up; which other cities have open outlines good enough to repeat this.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/city-heat/BUILD_BRIEF.md)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat/link-check.json) · [how it was built](https://beattheheat.asia/research/2026-11/city-heat/README.md)
 
 How it connects
 
@@ -4548,11 +4532,10 @@ What it took to add this
 - **The search.** 86 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text).
-- **What we set aside.** 34 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Which other cities have a station record complete enough to repeat this.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/city-heat/BUILD_BRIEF.md)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat/link-check.json) · [how it was built](https://beattheheat.asia/research/2026-11/city-heat/README.md)
 
 How it connects
 
@@ -4591,11 +4574,10 @@ What it took to add this
 - **The search.** 86 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 81 confirmed, and 5 could not be (3 did not respond, 2 did not show the expected text).
-- **What we set aside.** 34 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Records for Ahmedabad, Chattogram, Colombo, Dhaka, Kathmandu, Phnom Penh, Quezon City and Surabaya; whether national weather services publish longer series than NOAA holds.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/city-heat/BUILD_BRIEF.md)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat/link-check.json) · [how it was built](https://beattheheat.asia/research/2026-11/city-heat/README.md)
 
 How it connects
 
@@ -4673,11 +4655,10 @@ What it took to add this
 - **The search.** 10 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 8 confirmed, and 2 could not be (2 blocked automated reading).
-- **What we set aside.** 0 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Whether any South or Southeast Asian government makes a heat commitment at COP31.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-signals-cop31-3/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/signals-cop31-3/dropped-after-check.json)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-signals-cop31-3/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/signals-cop31-3/dropped-after-check.json)
 
 How it connects
 
@@ -4839,11 +4820,10 @@ What it took to add this
 - **The search.** 6 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 6 confirmed.
-- **What we set aside.** 0 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Whether any city in the region budgets the running costs of its heat plan every season.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-heat-plan-running-costs/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/heat-plan-running-costs/dropped-after-check.json)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-heat-plan-running-costs/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/heat-plan-running-costs/dropped-after-check.json)
 
 How it connects
 
@@ -4934,11 +4914,10 @@ What it took to add this
 - **The search.** 7 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 5 confirmed, and 2 could not be (1 blocked automated reading, 1 did not respond).
-- **What we set aside.** 0 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** How heat appears in COP31's final decisions.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-signals-cop31-2/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/signals-cop31-2/dropped-after-check.json)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-signals-cop31-2/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/signals-cop31-2/dropped-after-check.json)
 
 How it connects
 
@@ -4976,11 +4955,10 @@ What it took to add this
 - **The search.** 3 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 2 confirmed, and 1 could not be (1 blocked automated reading).
-- **What we set aside.** 0 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Whether spending tagged as climate spending will show what a city spends before heatwaves.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-bangkok-heat-finance/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/bangkok-heat-finance/dropped-after-check.json)
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-bangkok-heat-finance/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/bangkok-heat-finance/dropped-after-check.json)
 
 How it connects
 
@@ -5292,7 +5270,7 @@ What it took to add this
 - **The search.** 20 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 17 confirmed, and 3 could not be (2 blocked automated reading, 1 did not show the expected text).
-- **What we set aside.** 17 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **What we set aside.** 4 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** How many heat illnesses Singapore's clinics see is still being studied.
 

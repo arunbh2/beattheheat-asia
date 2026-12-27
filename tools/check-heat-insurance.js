@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Common Shade: checks the heat insurance model and hub (briefs/heat-insurance-brief.md): one canonical record per
+// Common Shade: checks the heat insurance model and hub: one canonical record per
 // product version, no zero for a missing value, no blanket promises, aliases merged, the pages and their anchors, the
 // versioned JSON, the corrected glossary wording and the llms-full.txt twin. Fixtures test the rules.
 "use strict";

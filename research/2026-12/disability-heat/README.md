@@ -1,6 +1,6 @@
 # Disability and extreme heat: targeted evidence scan
 
-First pass, 30 November 2026, for `briefs/disability-and-heat-prompt.md`. This is a targeted evidence scan, not a systematic review.
+First pass, 30 November 2026. This is a targeted evidence scan, not a systematic review.
 
 | File | What it holds |
 |---|---|
@@ -12,8 +12,6 @@ First pass, 30 November 2026, for `briefs/disability-and-heat-prompt.md`. This i
 | `apply.js` | Writes the Evidence map batch and learning agenda steps, for passed sources only |
 | `audit.json` | Every section the brief names, with its status and reason. `tools/check-disability.js` reads it |
 | `gaps.md` | The gap backlog |
-| `review-route.md` | The review route, prepared and not sent |
-| `PROGRESS.md` | What is done and what is next |
 
 ## On the site
 

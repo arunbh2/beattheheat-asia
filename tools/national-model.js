@@ -1,5 +1,5 @@
 // Common Shade: the national heat resilience scaffold, one model for every view (country pages, /plan/national/,
-// llms-full.txt, the partner API and the check). The brief is briefs/national-heat-scaffold-prompt.md.
+// llms-full.txt, the partner API and the check). 
 //   STAGES     the five stages (know, see, protect, act, learn), fixed so the section reads the same over time
 //   TYPES      SEforALL's four intervention types, as the guide groups them
 //   LEVERS     the fixed lever checklist; each lever has a stage, its types and where Common Shade covers it

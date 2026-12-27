@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Stages wave E's documents: the heat work of IBM
-// (briefs/heat-organisations-wave-3-prompt.md), read in December 2026 to strengthen existing pages (no page of their own).
+// Stages wave E's documents: the heat work of IBM,
+// read in December 2026 to strengthen existing pages (no page of their own).
 // Each record's expected terms are the runs of words the lines in claims.js rest on, plus a few that say what the document is (ABOUT), copied from its own text;
 // verify-sources.yml with month 2026-12-heat-orgs-3e checks them, and a line shows only when every term it rests on
 // was found. A PDF with a publication page keeps it as `read`, the address readers are given.

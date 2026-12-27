@@ -1,5 +1,5 @@
 {
- "about": "Searches for wave A of briefs/heat-organisations-wave-3-prompt.md (10 December 2026): a web search engine, then each lead read with read.js (named user agent). Leads only; nothing here is evidence until the source check passes it.",
+ "about": "Searches for wave A (10 December 2026): a web search engine, then each lead read with read.js (named user agent). Leads only; nothing here is evidence until the source check passes it.",
  "searches": [
   { "date": "2026-12-10", "where": "web search", "query": "Manila Observatory urban heat Metro Manila study 2024", "kept": [], "note": "Peer-reviewed modelling papers behind publisher paywalls; one already staged (re-manilaobservatory)." },
   { "date": "2026-12-10", "where": "web search", "query": "IWMI extreme heat Sri Lanka farmers heat stress report", "kept": ["w3a-ilo-lk", "w3a-slycan"], "note": "No IWMI heat document found." },

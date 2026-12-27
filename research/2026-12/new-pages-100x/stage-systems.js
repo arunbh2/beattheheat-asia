@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// The newest pages, 100x (briefs/new-pages-100x-prompt.md), Phase 2b: the primary texts behind the system lenses
+// The newest pages, 100x, Phase 2b: the primary texts behind the system lenses
 // (/understand/cooling-trap/, /understand/food-and-agriculture/) and a lead on /heat-and-security/. Where a line rested on
 // a publication page, a news post or someone else's summary, the document itself is staged here with terms chosen from
 // its own wording, read on 6 December 2026. verify-sources.yml with month 2026-12-100x-systems checks them. In
@@ -44,5 +44,5 @@ const out = Object.entries(SRC).map(([id, [title, publisher, year, kind, url, do
 });
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(prevF, JSON.stringify(out, null, 1) + "\n");
-fs.writeFileSync(path.join(OUT, "README.md"), `# ${BATCH}\n\nPrimary texts behind the system lenses and /heat-and-security/ (Phase 2 of briefs/new-pages-100x-prompt.md), and a lead probed for heat, staged by research/2026-12/new-pages-100x/stage-systems.js. Run verify-sources.yml with month ${BATCH}. A primary-text line replaces the earlier line only once its own terms are found. Not published from the inbox.\n`);
+fs.writeFileSync(path.join(OUT, "README.md"), `# ${BATCH}\n\nPrimary texts behind the system lenses and /heat-and-security/, and a lead probed for heat, staged by research/2026-12/new-pages-100x/stage-systems.js. Run verify-sources.yml with month ${BATCH}. A primary-text line replaces the earlier line only once its own terms are found. Not published from the inbox.\n`);
 console.log(`staged ${out.length} sources in data/inbox/${BATCH}/ (${out.reduce((n, r) => n + r.expect.length, 0)} terms)`);

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Common Shade: the Signals records proposed by wave C (the institutions that set cooling standards,
-// briefs/heat-organisations-wave-3-prompt.md, the owner's decision D2 of 10 December 2026: the wave may propose new
+// the decisions of 10 December 2026: the wave may propose new
 // records), one per standard, followed step by step (announced, adopted, effective, delivered). Every record names a
 // source staged in data/inbox/2026-12-heat-orgs-3c/ and terms verify-sources.yml found
 // there; a record whose terms were not all found is refused, and nothing is written. Run node tools/signals-sync.js after.

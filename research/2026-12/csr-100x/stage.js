@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Phase 1 of briefs/csr-100x-prompt.md: stages the primary texts (and readable copies of them) behind /understand/csr/,
+// Phase 1: stages the primary texts (and readable copies of them) behind /understand/csr/,
 // country by country, so each of the seven covered countries is read from its own rules at the same depth, and so the
 // four common questions (can CSR money pay running costs, work with a government body, pay staff, and run for several
 // years?) can be answered only from checked lines. Probe first: each source carries many wordings (PROBE); a run of
@@ -120,6 +120,6 @@ const out = Object.entries(SRC).map(([id, [title, publisher, year, kind, url]]) 
 });
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(prevF, JSON.stringify(out, null, 1) + "\n");
-fs.writeFileSync(path.join(OUT, "README.md"), `# ${BATCH}\n\nPrimary texts behind /understand/csr/, staged by research/2026-12/csr-100x/stage.js (Phase 1 of briefs/csr-100x-prompt.md). Run verify-sources.yml with month ${BATCH}. Each line on the page names the terms it rests on (tools/csr-text.js) and shows only when they were found.\n`);
+fs.writeFileSync(path.join(OUT, "README.md"), `# ${BATCH}\n\nPrimary texts behind /understand/csr/, staged by research/2026-12/csr-100x/stage.js. Run verify-sources.yml with month ${BATCH}. Each line on the page names the terms it rests on (tools/csr-text.js) and shows only when they were found.\n`);
 console.log(`staged ${out.length} sources in data/inbox/${BATCH}/ (${out.reduce((n, r) => n + r.expect.length, 0)} terms)`);
 module.exports = { SRC };

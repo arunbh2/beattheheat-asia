@@ -16,7 +16,7 @@ const SITE = require("./site-origin.js").SITE;
 const ALIAS = { "fin-2024-swissre-sewa-payout": "hi-a-sr-women-workers" };
 const id = s => ALIAS[s] || s;
 // o.key names a line; o.over names the line a primary-text line replaces, once its own terms are found (the pattern of
-// tools/esg-workplace-text.js, Phase 2 of briefs/new-pages-100x-prompt.md); until then the earlier line stays
+// tools/esg-workplace-text.js, Phase 2); until then the earlier line stays
 const C = (text, terms, src, o = {}) => ({ text, terms, src: [].concat(src).map(id), key: o.key || null, over: o.over || null });
 // a table row: cells the site writes, then the line (the last cell) with its gate
 const R = (cells, text, terms, src, o) => Object.assign(C(text, terms, src, o), { cells });

@@ -1,6 +1,6 @@
 {
  "wave": "c",
- "about": "Heat economy Phase 2, wave C: health and care, and food, farming and livestock (briefs/heat-economy-1000x-prompt.md, section 6). Sources staged in data/inbox/2026-12-heat-economy-wave-c/ by research/2026-12/heat-economy-v1/wave-c/stage.js; three flows cite claims already confirmed in research/2026-11/agri-heat/confirmed.json. Each text is written only from the terms the check finds; 'first', 'lands', 'visibility' and 'reading' are Common Shade's editorial reading.",
+ "about": "Heat economy Phase 2, wave C: health and care, and food, farming and livestock. Sources staged in data/inbox/2026-12-heat-economy-wave-c/ by research/2026-12/heat-economy-v1/wave-c/stage.js; three flows cite claims already confirmed in research/2026-11/agri-heat/confirmed.json. Each text is written only from the terms the check finds; 'first', 'lands', 'visibility' and 'reading' are Common Shade's editorial reading.",
  "flows": [
   {
    "id": "f-c-th-hospital-admissions",

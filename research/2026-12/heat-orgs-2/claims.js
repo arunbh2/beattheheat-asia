@@ -1,5 +1,4 @@
-// Common Shade: what a second set of organisations' own work on extreme heat adds to existing pages (the brief is
-// briefs/heat-organisations-wave-2-prompt.md, the owner's decisions of 10 December 2026 in its section 8). Group A:
+// Common Shade: what a second set of organisations' own work on extreme heat adds to existing pages. Group A:
 // Palladium, Climate Group, Jan Sahas, People's Courage International, the ILO, Cornell ILR's Global Labor Institute,
 // CDRI, CLASP and Tufts; group B: Climate Impact Lab and its GDPCIR dataset (the El Niño tracker is on hold, D3).
 // No page for any organisation: each line joins a list an existing page already has, by `page` and `at`, and shows

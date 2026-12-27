@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Common Shade: adds Akola, Nanded and Jalgaon (Maharashtra's dry interior: Vidarbha, Marathwada, Khandesh) as covered
-// cities (briefs/three-cities-el-nino-news-prompt.md, approved by the owner on 6 December 2026). Writes their rows in
+// cities. Writes their rows in
 // data/core/LIVE_CITIES.json and data/core/CITY_PROFILES.json through ser() from tools/build-data.js, so each file keeps
 // its format. Every sentence names the staged source (batch 2026-11-city-heat, research/2026-11/city-heat/stage.js) and
 // the terms it rests on; a sentence is written only when tools/source-gate.js found every term. A thin record is

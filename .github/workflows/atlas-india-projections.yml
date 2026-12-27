@@ -1,4 +1,4 @@
-# India, district by district (briefs/india-heat-atlas-prompt.md, Phase 3): yearly heat counts for every 0.25-degree
+# India, district by district: yearly heat counts for every 0.25-degree
 # cell over India from each NEX-GDDP-CMIP6 model, read anonymously from the AWS Open Data bucket (CC0, no account or
 # key). One job per model, because each model's daily files come to about 90 GB; research/2026-12/india-heat-atlas/
 # project.py keeps only India's cells and writes one compressed file of yearly counts per model. Results go to the

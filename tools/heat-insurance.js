@@ -1,4 +1,4 @@
-// Common Shade: the heat insurance model (briefs/heat-insurance-brief.md). One canonical record per product version,
+// Common Shade: the heat insurance model. One canonical record per product version,
 // derived at build time from the risk-finance research already published on /paying-when-heat-strikes/
 // (research/2026-10/riskfin, read through tools/riskfin-data.js) plus later research waves
 // (research/2026-12/heat-insurance/wave-*/records.json, content-checked through data/inbox/2026-12-heat-insurance-wave-*).

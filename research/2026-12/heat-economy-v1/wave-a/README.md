@@ -1,6 +1,6 @@
 # Heat economy, Phase 2, wave A: work and earnings; firms and value chains
 
-Wave A of `briefs/heat-economy-1000x-prompt.md` (section 6). Records: `data/heat-economy/flows-wave-a.json` (21). New sources: `stage.js` writes `data/inbox/2026-12-heat-economy-wave-a/sources.json` (6 sources); run `verify-sources.yml` with month `2026-12-heat-economy-wave-a`. Until then the 15 records that cite them are held back; the 6 that cite claims already confirmed by earlier batches (factory heat, India heat policy) show at once.
+Wave A. Records: `data/heat-economy/flows-wave-a.json` (21). New sources: `stage.js` writes `data/inbox/2026-12-heat-economy-wave-a/sources.json` (6 sources); run `verify-sources.yml` with month `2026-12-heat-economy-wave-a`. Until then the 15 records that cite them are held back; the 6 that cite claims already confirmed by earlier batches (factory heat, India heat policy) show at once.
 
 ## Files
 - `search.js` and `search-log.json`: logged Europe PMC searches (open access), 15 queries in three runs.
