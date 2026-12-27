@@ -163,7 +163,37 @@ Plain files and pages, open to read. Nothing needs a key.
 
 ## Partner API and MCP server
 
-**Status: prepared, not yet live.** A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked. Its address and setup lines will be listed here once it answers.
+**Status: live (confirmed 2026-12-27).** A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked.
+
+### Connect your AI
+
+Give an AI app this address and it can look things up on Common Shade while it answers you, with a link to every page it used. It can read, and nothing else.
+
+https://api.commonshade.asia/mcp
+
+**claude code**: claude mcp add --transport http common-shade https://api.commonshade.asia/mcp
+
+**claude app**: In Claude on the web or desktop: open Connectors, choose Add, then Add custom connector, paste https://api.commonshade.asia/mcp, name it Common Shade and choose No sign-in. On a Team or Enterprise plan, an owner adds it first.
+
+**chatgpt**: In ChatGPT on the web: open chatgpt.com/plugins, choose the plus button, then Add custom MCP server, name it Common Shade, paste https://api.commonshade.asia/mcp as the Server URL and choose No authentication. OpenAI describes this for Business, Enterprise and Edu plans, where an administrator may have to allow it.
+
+**vs code**: In VS Code: open the Command Palette, run MCP: Add Server, choose HTTP and paste https://api.commonshade.asia/mcp.
+
+**another app**: Any app that accepts a remote MCP server: paste https://api.commonshade.asia/mcp, choose Streamable HTTP if it asks for a transport, and no authentication.
+
+**curl**: curl -s "https://api.commonshade.asia/v1/solutions?setting=work&evidence=measured&limit=5"
+
+**python**: import json, urllib.request
+rows = json.load(urllib.request.urlopen(urllib.request.Request("https://api.commonshade.asia/v1/signals?place=India&limit=5", headers={"User-Agent": "my-heat-tool/1.0"})))
+for s in rows["results"]: print(s["title"], s["url"])
+
+**rest**: https://api.commonshade.asia/v1/
+
+**openapi**: [https://api.commonshade.asia/v1/openapi.json](https://api.commonshade.asia/v1/openapi.json)
+
+Tested on 2026-12-27: Claude Code, the official MCP client library, curl and Python. The steps for the other apps follow each maker's own guide and have not been tested here; menus change.
+
+Try asking: "Using Common Shade, what does the evidence say about shade for market vendors, and what are its limits?" An app decides when to use a connection, and its answer can still be wrong: open the pages it links. Your questions go to the app you use; this server sees only the lookups it makes. Each answer's _meta.updated_at is the date its data was built. Page text and opportunity listings are read from the site when asked.
 
 ### MCP tools (read-only)
 

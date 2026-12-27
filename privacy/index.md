@@ -65,7 +65,7 @@ Common Shade offers evidence to help people think and plan. It is not medical, l
 
 Everything on the site may be read, quoted and used for search, answers and training. No key or login is needed, and none is asked for. Please keep to a gentle pace of requests so the site stays quick for the people who rely on it. The files made for machines are listed on [For AI agents](https://beattheheat.asia/for-ai/).
 
-A read-only partner API and MCP server are prepared, not yet live, to answer questions from software over the same data. Once live, they run on Cloudflare Workers, which sees each request as any web host does. They need no key or account, store nothing about what is asked and set no cookies; what a person visits on this site is never passed to them.
+A read-only partner API and MCP server answer questions from software over the same data. They run on Cloudflare Workers, which sees each request as any web host does. They need no key or account, store nothing about what is asked and set no cookies; what a person visits on this site is never passed to them.
 
 ## Questions, corrections and security
 
