@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// India, district by district (briefs/india-heat-atlas-prompt.md): stages every source the atlas rests on in one batch,
+// India, district by district: stages every source the atlas rests on in one batch,
 // data/inbox/2026-12-india-heat-atlas/, with the exact words each use rests on (its licence, its grid, its period, the
 // benchmark figures). verify-sources.yml with month 2026-12-india-heat-atlas checks them; tools/source-gate.js found()
 // then lets a line or a credit through only when every term was found. Data files themselves are read by the pipeline
@@ -47,6 +47,6 @@ const S = [
 const ids = new Set(); S.forEach((s) => { if (ids.has(s.id)) throw new Error("duplicate id " + s.id); ids.add(s.id); if (!s.expect.length) throw new Error(s.id + ": no terms"); });
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, "sources.json"), JSON.stringify(S.map((s) => ({ type: "source", ...s, note: NOTE })), null, 1) + "\n");
-fs.writeFileSync(path.join(OUT, "README.md"), `# ${BATCH}\n\nSources for India, district by district (briefs/india-heat-atlas-prompt.md), staged by \`research/2026-12/india-heat-atlas/stage.js\` and checked by \`verify-sources.yml\` (\`month: ${BATCH}\`). Not published from here; a line or a credit reaches a page only when every term it rests on was found.\n`);
+fs.writeFileSync(path.join(OUT, "README.md"), `# ${BATCH}\n\nSources for India, district by district, staged by \`research/2026-12/india-heat-atlas/stage.js\` and checked by \`verify-sources.yml\` (\`month: ${BATCH}\`). Not published from here; a line or a credit reaches a page only when every term it rests on was found.\n`);
 module.exports = S;
 if (require.main === module) console.log(`staged ${S.length} sources in data/inbox/${BATCH}/ (${S.reduce((a, s) => a + s.expect.length, 0)} terms)`);

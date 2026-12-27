@@ -38,7 +38,7 @@
 .nhs .sol-note a { position: relative; }
 .nhs .sol-note a::after { content: ""; position: absolute; inset: -4px -2px; }
 .nhs .he-list .sol-note a { display: inline-block; min-height: 24px; line-height: 24px; }
-/* workbook v2: money map, budget lines, ranges, cash flow (briefs/national-workbook-100x-prompt.md) */
+/* workbook v2: money map, budget lines, ranges, cash flow */
 .nhs-state--none { color: var(--grey-700); background: white; }
 .nhs-page .nhs-money { margin: 0 0 var(--s-3); }
 .nhs-page .nhs-money > summary { cursor: pointer; list-style: none; min-height: 44px; display: flex; align-items: center; }

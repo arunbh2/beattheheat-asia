@@ -1,4 +1,4 @@
-// Common Shade: the words for Phase 4 of briefs/new-pages-100x-prompt.md ("For your place" and "Following, not only
+// Common Shade: the words for Phase 4 ("For your place" and "Following, not only
 // reading") on the fourteen pages first published on 5 and 6 December 2026, shared by tools/build-page-follow.js and
 // llms-full.txt, so they never differ:
 //   "Read on the newest pages" on city and country pages: the checked lines of those pages that name the place
@@ -26,7 +26,7 @@ const PAGES = [
   { slug: "cooling-investment-india", short: "Cooling India, read for action", topics: ["cooling"] },
   { slug: "heat-economic-risk", short: "Heat as an economic risk, read for action", topics: ["esg", "labour"] },
   { slug: "rising-heat-rising-risk", short: "Rising heat across Asia and the Pacific, read for action", topics: ["labour", "cooling"] },
-  // added by Phase 4 of briefs/csr-100x-prompt.md; place: false keeps it out of "Read on the newest pages", since
+  // added by Phase 4; place: false keeps it out of "Read on the newest pages", since
   // country and city pages carry its own block, "Company giving rules here" (tools/build-csr.js context())
   { slug: "understand/csr", short: "Company giving and heat", topics: ["csr", "esg"], place: false },
 ];
@@ -42,7 +42,7 @@ const READ = {
   region: "Each new page is shown, with what it says, or does not yet say, about this city, its region and its state.",
   regionNote: "A line that names the state or the country is about a wider area, not this city.",
 };
-// the three Maharashtra cities are the first test (briefs/three-cities-el-nino-news-prompt.md): their region and state
+// the three Maharashtra cities are the first test: their region and state
 const REGIONS = { akola: ["Vidarbha", "Maharashtra"], nanded: ["Marathwada", "Maharashtra"], jalgaon: ["Khandesh", "Maharashtra"] };
 // the words a country's lines use for it
 const DEMONYM = { India: ["Indian"], Bangladesh: ["Bangladeshi"], Indonesia: ["Indonesian"], Nepal: ["Nepali", "Nepalese"], Philippines: ["Philippine", "Filipino"], "Sri Lanka": ["Sri Lankan"], Thailand: ["Thai"] };

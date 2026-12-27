@@ -328,8 +328,7 @@
   },
   "https://www.climatecentre.org/contact/open-positions/": {
    "heat": false,
-   "intern": true,
-   "application@climatecentre.org": false
+   "intern": true
   },
   "https://www.ifrc.org/jobs": {
    "heat": false,

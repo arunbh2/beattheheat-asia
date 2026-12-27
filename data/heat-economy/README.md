@@ -1,6 +1,6 @@
 # data/heat-economy: where heat's costs land
 
-The heat economy model (Phase 1 of `briefs/heat-economy-1000x-prompt.md`). Build-only: read by `tools/heat-economy.js`, shown at `/heat-economy/where-costs-land/` (built inside the heat economy hub by `tools/build-economy.js` through `tools/build-heat-economy.js`) and in llms-full.txt. Words: `tools/heat-economy-text.js`. Check: `tools/check-heat-economy.js`.
+The heat economy model. Build-only: read by `tools/heat-economy.js`, shown at `/heat-economy/where-costs-land/` (built inside the heat economy hub by `tools/build-economy.js` through `tools/build-heat-economy.js`) and in llms-full.txt. Words: `tools/heat-economy-text.js`. Check: `tools/check-heat-economy.js`.
 
 ## flows.json
 

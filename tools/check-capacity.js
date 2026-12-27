@@ -25,7 +25,7 @@ const REPEATS = [
   [/^(research\/india-hap-archive|resources\/heat-action-plans\/india)\/India_HAP_Combined_Verified\./, "both addresses are cited"]
 ];
 // files for maintainers: none of these belongs on the site
-const MAINTAINER = /^(tools|scripts|kg|workers|shots-[^/]+)\/|^briefs\/[^/]+-(prompt|brief)\.md$|^(CLAUDE|AGENTS|README)\.md$/;
+const MAINTAINER = /^(tools|scripts|kg|workers|docs\/maintaining)\/|^docs\/README\.md$|^(CLAUDE|AGENTS|README|CONTRIBUTING|SECURITY)\.md$/;
 
 // ---- the rules, on made-up files first, so a broken rule cannot pass quietly
 {

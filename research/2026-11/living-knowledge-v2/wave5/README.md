@@ -1,6 +1,6 @@
 # Living Knowledge Wave 5: domains the first edition could not fill (November 2026)
 
-Wave 5 of `briefs/living-knowledge-100x-prompt.md` runs its own searches by domain (clothing, food, care, work and rest, schools, shared spaces, warning knowledge, agriculture), so architecture papers do not crowd them out. Scope here: South and Southeast Asia only. Southeast Asian practices found in these searches were left to Wave 3, which covers that region in depth; Africa is Wave 4.
+Wave 5 runs its own searches by domain (clothing, food, care, work and rest, schools, shared spaces, warning knowledge, agriculture), so architecture papers do not crowd them out. Scope here: South and Southeast Asia only. Southeast Asian practices found in these searches were left to Wave 3, which covers that region in depth; Africa is Wave 4.
 
 Batch: `2026-11-lk-wave5-domains`. Records: `../../living-knowledge/records-wave5.js`, `sources-wave5.js`, `links-wave5.js`. Nothing is public until `verify-sources.yml` finds every term.
 

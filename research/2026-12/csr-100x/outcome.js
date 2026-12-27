@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Phase 1 of briefs/csr-100x-prompt.md: writes outcome.json, what became of every primary text staged in batch
+// Phase 1: writes outcome.json, what became of every primary text staged in batch
 // 2026-12-csr-100x: whether it opened, how many of its terms were found, which lines on /understand/csr/ rest on it,
 // and what the heat probes found. Counted from the source check and tools/csr-text.js, never typed; the notes on heat
 // hits (NOTES) were written after reading each hit's excerpt. Rerun after each check.
@@ -28,5 +28,5 @@ const out = S.map(s => {
     outcome: !g.opened ? "Did not open for the automated check; no line rests on it." : !found.length ? "Opened, but none of its terms were found (a scanned or image-only text, or a page that refuses automated readers); no line rests on it." : used.length ? "Read; its lines are on the page." : "Read; no line was written from it, because its excerpts held nothing the page did not already say, or only page furniture.",
     heat: heat.length ? (NOTES[s.id] || `found: ${heat.join(", ")}`) : "Not found in the text read (describes the document, never the country)." };
 });
-fs.writeFileSync(path.join(__dirname, "outcome.json"), JSON.stringify({ about: "What became of each primary text staged for /understand/csr/ in batch 2026-12-csr-100x (Phase 1 of briefs/csr-100x-prompt.md). Written by outcome.js from the source check; heat notes were read from each hit's excerpt. No excerpt read here names heat as a hazard to people.", written: new Date().toISOString().slice(0, 10), sources: out }, null, 1) + "\n");
+fs.writeFileSync(path.join(__dirname, "outcome.json"), JSON.stringify({ about: "What became of each primary text staged for /understand/csr/ in batch 2026-12-csr-100x. Written by outcome.js from the source check; heat notes were read from each hit's excerpt. No excerpt read here names heat as a hazard to people.", written: new Date().toISOString().slice(0, 10), sources: out }, null, 1) + "\n");
 console.log(`outcome: ${out.length} sources, ${out.filter(o => o.opened).length} opened, ${out.filter(o => o.lines.some(l => l.shown)).length} carry a shown line`);

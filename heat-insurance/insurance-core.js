@@ -1,4 +1,4 @@
-// Common Shade: the heat insurance domain functions (briefs/heat-insurance-brief.md, sections 15 to 18). Pure, typed by
+// Common Shade: the heat insurance domain functions. Pure, typed by
 // JSDoc and validated, shared by the tools page (heat-insurance/tools.js), tools/check-heat-insurance.js and a future
 // MCP adapter (docs/mcp/heat-insurance-tools.md), so every surface uses the same logic and evidence.
 // What these functions never do: bind cover, quote a premium, approve a product, give a "safe product" score, accept

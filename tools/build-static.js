@@ -437,7 +437,7 @@ function cityHeat(c) {
       <script>window.CITY_HEAT=${JSON.stringify(data).replace(/</g, "\\u003c")};</script><script src="/city-heat/heat-core.js?v=${CHV}" defer></script><script src="/city-heat/city-heat.js?v=${CHV}" defer></script>`;
 }
 
-// the city heat briefing (step 3 of research/2026-11/city-heat/BUILD_BRIEF.md): what a checked study says heat costs the
+// the city heat briefing (research/2026-11/city-heat/README.md): what a checked study says heat costs the
 // city (only where the profile names a loop whose reason carries a checked figure, "cost"), and the actions that break the
 // city's vicious cycles, grouped by how soon they could act. Words in tools/city-districts/words.js.
 const CD = require("./city-districts/words.js");

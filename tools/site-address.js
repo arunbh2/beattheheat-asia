@@ -7,7 +7,7 @@ const fs = require("fs"), path = require("path"), O = require("./site-origin.js"
 const PAGES = ["a-week-in-the-heat", "finance", "glossary", "guide", "join", "news", "plan", "practical", "story", "together"].map(p => p + "/index.html");
 const SCRIPTS = ["cities/land-water-and-heat/core.js", "heat-futures/hf.js", "my/my.js", "plan/city-plan.js", "plan/funding-review.js", "script.js", "share.js", "signals/signals.js"];
 const DATA = ["data/core/GLOSSARY.json", "data/site/brand.json", "data/site/api.json", "data/heat-tools/catalogue.json", "data/live/heat-pulse.json", "v1/water/pulse.json", "robots.txt", "LICENSE",
-  "workers/api/wrangler.toml", "workers/api/README.md"];
+  "workers/api/wrangler.toml", "workers/api/README.md", "README.md", "CONTRIBUTING.md", "SECURITY.md"];
 const FILES = [...PAGES, ...SCRIPTS, ...DATA];
 // only addresses the site has been served at: an id namespace, a sentence naming the other domain or an e-mail address is not one
 const WAS = ["beattheheat.asia", "commonshade.asia"].filter(h => h !== O.HOST), WAS_RE = new RegExp(`(?<![@\\w-])((?:https:\\/\\/|%2F%2F)?(?:api\\.)?)(?:${WAS.map(h => h.replace(/\./g, "\\.")).join("|")})(?![\\w-]|\\.\\w)`, "g");

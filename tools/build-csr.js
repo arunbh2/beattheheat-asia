@@ -119,7 +119,7 @@ module.exports = function build({ page, write, esc, ROOT }) {
 };
 module.exports.data = data;
 
-// open data (Phase 4 of briefs/csr-100x-prompt.md): data/static/csr-rules.json, one row per checked line, with its
+// open data: data/static/csr-rules.json, one row per checked line, with its
 // country, source and check, the a and i tags (Common Shade's reading, labelled) and the four common answers. Feeds the
 // partner API (/v1/csr-rules, MCP get_csr_rules). No company, no spending figure, no score; under 100 KB.
 function openData(D, ROOT) {
@@ -142,7 +142,7 @@ function openData(D, ROOT) {
 }
 module.exports.openData = openData;
 
-// "Company giving rules here" (Phase 3 of briefs/csr-100x-prompt.md): on each covered country's page and on the pages of
+// "Company giving rules here": on each covered country's page and on the pages of
 // the cities in it, between <!--csr-ctx--> markers before </main>: the country's kind of rule, its first two checked
 // lines with their sources, Common Shade's reading (labelled) and links to the rules and to the tool with the country
 // chosen. A city's block says the rules are national. Called at the end of tools/build-static.js; safe to rerun.

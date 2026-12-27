@@ -30,3 +30,22 @@ research/2026-12/solutions-500/.cache/
 .claude/skills/motionsites-web-builder/media/
 tools/taxonomy/rdf/.venv/
 data/reconcile/.lock
+
+# Never in this public repository (tools/check-repo-hygiene.js fails when one is tracked). Being ignored is not being
+# private: keep these outside the checkout
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+*.key
+*.p12
+*.pfx
+*.zone
+.claude/settings.local.json
+.wrangler/
+shots-*/
+*-COMPLETION-REPORT.md
+HANDOVER.md
+PROGRESS.md
+RUNBOOK.md

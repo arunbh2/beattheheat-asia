@@ -2907,7 +2907,7 @@
    "effort": {
     "asked": "How hot will it feel to work outdoors in this city today and over the next three days, and what is that based on?",
     "inbox": "data/inbox/2026-11-city-heat",
-    "dropped": "research/2026-11/city-heat/BUILD_BRIEF.md",
+    "record": "research/2026-11/city-heat/README.md",
     "open": "Whether a fuller method that also uses sun and wind can be added without a new service."
    },
    "pages": [
@@ -2953,7 +2953,7 @@
    "effort": {
     "asked": "What is heat doing in India's big cities beyond Delhi, Mumbai and Ahmedabad, and what plans are in place?",
     "inbox": "data/inbox/2026-11-city-heat",
-    "dropped": "research/2026-11/city-heat/batches.json",
+    "record": "research/2026-11/city-heat/README.md",
     "open": "Whether Kolkata, Chennai and Hyderabad publish city heat action plans of their own."
    },
    "pages": [
@@ -2999,7 +2999,7 @@
    "effort": {
     "asked": "What is heat doing in big cities beyond the capitals, and what plans are in place?",
     "inbox": "data/inbox/2026-11-city-heat",
-    "dropped": "research/2026-11/city-heat/batches.json",
+    "record": "research/2026-11/city-heat/README.md",
     "open": "Whether Quezon City's heat action team publishes a city heat action plan, and whether Chiang Mai's haze plans come to cover heat."
    },
    "pages": [
@@ -3047,7 +3047,7 @@
    "effort": {
     "asked": "Inside a city, where do many people, and many older people, live with little park space, much built-up ground and few hospitals nearby?",
     "inbox": "data/inbox/2026-11-city-heat",
-    "dropped": "research/2026-11/city-heat/BUILD_BRIEF.md",
+    "record": "research/2026-11/city-heat/README.md",
     "open": "Hanoi is held back until its city and district outlines line up; which other cities have open outlines good enough to repeat this."
    },
    "pages": [
@@ -3153,7 +3153,7 @@
    "effort": {
     "asked": "Has this city's own heat changed over the past thirty years, by a measure a reader can check?",
     "inbox": "data/inbox/2026-11-city-heat",
-    "dropped": "research/2026-11/city-heat/BUILD_BRIEF.md",
+    "record": "research/2026-11/city-heat/README.md",
     "open": "Which other cities have a station record complete enough to repeat this."
    },
    "pages": [
@@ -3210,7 +3210,7 @@
    "effort": {
     "asked": "Which cities have a station record long and steady enough to show how their heat has changed?",
     "inbox": "data/inbox/2026-11-city-heat",
-    "dropped": "research/2026-11/city-heat/BUILD_BRIEF.md",
+    "record": "research/2026-11/city-heat/README.md",
     "open": "Records for Ahmedabad, Chattogram, Colombo, Dhaka, Kathmandu, Phnom Penh, Quezon City and Surabaya; whether national weather services publish longer series than NOAA holds."
    },
    "pages": [
@@ -3308,7 +3308,7 @@
    "effort": {
     "asked": "What does a monthly briefing on heat need, so a reader can trust it, trace it and act on it?",
     "inbox": "data/inbox/2026-10",
-    "dropped": "research/2026-11/sof-rebuild/README.md",
+    "record": "research/2026-11/sof-rebuild/README.md",
     "open": "The Philippines advisory texts behind the November edition have not been located; the edition says so."
    },
    "pages": [
@@ -3363,7 +3363,7 @@
    "effort": {
     "asked": "Does reporting on heat follow protection from a named responsibility, through money and delivery, to results?",
     "inbox": "research/2026-10/media/pilot",
-    "dropped": "research/2026-11/media-rebuild/README.md",
+    "record": "research/2026-11/media-rebuild/README.md",
     "open": "A speaker's review of each translated headline (the review sheet is published), a human second coder (a protocol is proposed, not scheduled), and the pilot's original codebook (working definitions as applied are published instead)."
    },
    "pages": [
@@ -4308,7 +4308,7 @@
    "effort": {
     "asked": "Where can someone contribute to heat resilience, and what is genuinely open to them now?",
     "inbox": "data/inbox/2026-11-funding-opps",
-    "dropped": "research/2026-11/opportunities/review-2026-11-28.json",
+    "record": "research/2026-11/opportunities/review-2026-11-28.json",
     "open": "Organisations whose opportunity pages need a login, JavaScript or a person to read; national-language listings; government procurement portals; an approved app name for ReliefWeb jobs."
    },
    "pages": [
@@ -4358,7 +4358,7 @@
    "effort": {
     "asked": "What would allow a valuable local practice to remain usable as heat intensifies, and who needs to support that?",
     "inbox": "data/inbox/2026-11-living-knowledge",
-    "dropped": "research/2026-11/living-knowledge/screening.json",
+    "record": "research/2026-11/living-knowledge/screening.json",
     "open": "Local-language searches; traditional houses in Malaysia, Indonesia and the Philippines in journals not read in full; measured effects of any local practice on people's heat strain; findings on women's adaptation in pregnancy; community and expert review."
    },
    "pages": [

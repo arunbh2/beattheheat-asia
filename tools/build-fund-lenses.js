@@ -26,7 +26,7 @@ function base(ROOT) {
       return { id: s.id, sid, title: s.title, institution: s.institution, place: s.country_or_bloc, year: s.year, date: s.date, tier: s.tier, page, list: s.list, url: (g && g.url) || s.url, status }; })
     .sort((a, b) => a.year - b.year || a.institution.localeCompare(b.institution));
 }
-// the primary texts staged in Phase 2 of briefs/new-pages-100x-prompt.md (ids starting nx-) that a line cites: the
+// the primary texts staged in Phase 2 (ids starting nx-) that a line cites: the
 // document itself, read where a line rested on a summary or publication page, listed with its kind and its own check
 // (a probe no line rests on is not listed). Shared with the system lenses; listOf names the open data list each joins.
 function primaries(Tm, listOf) {

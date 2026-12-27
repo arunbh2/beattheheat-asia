@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Stages the sources for the city heat briefing (research/2026-11/city-heat/BUILD_BRIEF.md) for checking.
+// Stages the sources for the city heat briefing for checking.
 // Each record carries the terms its page has to hold; .github/workflows/verify-sources.yml with month
 // 2026-11-city-heat opens every link on GitHub and fills link-check.json and _excerpts.json. Only sources that pass
 // with every term found are cited on the site.

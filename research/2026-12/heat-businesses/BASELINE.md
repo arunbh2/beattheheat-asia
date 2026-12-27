@@ -1,6 +1,6 @@
 # Heat businesses: baseline (30 November 2026)
 
-Phase 0 of `briefs/heat-businesses-100x-prompt.md`, read from the code and data before any change.
+Phase 0, read from the code and data before any change.
 
 ## What the section was
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Common Shade: heat network records for wave E (IBM) whose checked heat work is in a covered country
-// (briefs/heat-organisations-wave-3-prompt.md). A record is written only when its source passed the check in
+// Common Shade: heat network records for wave E (IBM) whose checked heat work is in a covered country.
+// A record is written only when its source passed the check in
 // data/inbox/2026-12-heat-orgs-3e/ with the terms its description rests on; its side and reviewed facets are written
 // with it. Then run research/2026-11/heat-network/apply.js.
 //   node research/2026-12/heat-orgs-3e/network.js

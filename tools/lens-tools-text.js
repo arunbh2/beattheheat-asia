@@ -1,4 +1,4 @@
-// Common Shade: the words for the remaining Phase 3 tools of briefs/new-pages-100x-prompt.md, one module shared by the
+// Common Shade: the words for the remaining Phase 3 tools, one module shared by the
 // pages (tools/build-lens-tools.js), the page script (lens-tool/lens-tool.js, through the data the build passes in) and
 // llms-full.txt (md() below), so they never differ:
 //   "Find heat in a budget" (/fund/public-finance/)

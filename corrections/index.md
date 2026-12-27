@@ -1,6 +1,6 @@
 Title: Corrections
 Address: https://beattheheat.asia/corrections/
-Updated: 2026-12-26
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Common Shade is built together. When something here is wrong, unfair or unclear, we say sorry, correct it in the open and record what changed.
@@ -34,6 +34,14 @@ The page changes, the change is listed below, and older figures are kept as supe
 If you hold the rights to something shown on the site and have a concern about how it is used, the same form reaches us: name the page and the material. We will look at it promptly and, where the concern holds, remove the material or correct its credit.
 
 ## What we have corrected
+
+- 27 December 2026 · Watch Common Shade grow: what we set aside
+
+**What was wrong.** Under "What it took to add this", some entries gave a number of items set aside that was too high. The page counted every value in a list where it was meant to count each entry once, and in a few places it counted lines in notes about how a page was built, where nothing had been set aside.
+
+**What changed.** Each entry in a list is now counted once. Where the file is a build record, the page links to it and gives no number. The lists themselves have not changed.
+
+We are sorry. The number was there to show our care with evidence, and it was not careful enough.
 
 - 26 December 2026 · Signals: the first Global Heat Forum, in Bangkok
 

@@ -70,8 +70,7 @@ shows only when `country` is India. `claim_scope` names the `where` value of the
 
 ## Singapore, Bangkok and Jakarta, and deeper Delhi and Mumbai (December 2026)
 Singapore, Bangkok and Jakarta joined the same batch, and Delhi and Mumbai were deepened, with claims written in
-`research/2026-11/city-ecosystems/add-2026-12/` (one module per city) and merged into `claims.json`; the plan, the
-research-playbook steps and the second-model critique are in `plan-2026-12.md`. A source's `where` is its country;
+`research/2026-11/city-ecosystems/add-2026-12/` (one module per city) and merged into `claims.json`. A source's `where` is its country;
 a claim's `where` is still the profile's `claim_scope`. Pages that refuse GitHub's runners were read from their
 Internet Archive copies where `verify-sources.yml` saved one; claims whose source still failed are held back and
 listed on the page.

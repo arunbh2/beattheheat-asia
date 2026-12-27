@@ -1,6 +1,6 @@
 // Common Shade: what five organisations' own work on extreme heat adds to existing pages (SEEDS, CEEW, WRI with WRI
-// India, C40 Cities and Socratus; the brief is briefs/five-organisations-heat-prompt.md, the owner's decisions of
-// 10 December 2026 in its section 8). No page for any organisation: each line joins a list an existing page already
+// India, C40 Cities and Socratus).
+// No page for any organisation: each line joins a list an existing page already
 // has, by `page` and `at`, and shows only when found() in tools/source-gate.js confirms every term it names in batch
 // 2026-12-five-orgs-heat (stage.js stages every document below; verify-sources.yml checks them).
 // Rules kept here (D3, D4, D6): an organisation's own figures are reported as its own, with the kind of document; they

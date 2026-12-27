@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Common Shade: reads candidate pages for briefs/heat-organisations-wave-3-prompt.md into plain text (named user agent),
+// Common Shade: reads candidate pages into plain text (named user agent),
 // for choosing terms. Writes to the directory given as the first argument (outside the repository); PDFs are saved as
 // files for pdftotext. Leads only.
 //   NODE_USE_ENV_PROXY=1 node research/2026-12/heat-orgs-2/read.js <outdir> <url> [<url> ...]

@@ -1,4 +1,4 @@
-// Common Shade: wave C of briefs/heat-organisations-wave-3-prompt.md, the institutions that set cooling standards
+// Common Shade: wave C, the institutions that set cooling standards
 // (labels and minimum efficiency for air conditioners and fans) in the places the site covers, read on the owner's
 // decisions of 10 December 2026. No page for any institution: each line joins the standards list on the cooling trap
 // (`page` and `at`; tools/org-lines.js gathers every wave) and shows only when found() in tools/source-gate.js confirms

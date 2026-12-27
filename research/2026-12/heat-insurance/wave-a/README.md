@@ -1,6 +1,6 @@
 # Heat insurance research, wave A: insurers, reinsurers, insurtech, brokers and evaluators
 
-Searched 29 November 2026 for `briefs/heat-insurance-brief.md` (sections 4 to 8 and 19). Draft records only: nothing
+Searched 29 November 2026. Draft records only: nothing
 here is published until `verify-sources.yml` finds every term and a person approves.
 
 ## Files

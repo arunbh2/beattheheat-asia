@@ -1,6 +1,6 @@
 # Living Knowledge, Wave 3: Southeast Asia in depth (November 2026)
 
-The third wave of `briefs/living-knowledge-100x-prompt.md` (section 4, Wave 3). 17 practices from 18 sources across Indonesia, the Philippines, Thailand, Viet Nam, Malaysia, Singapore, Cambodia and Lao PDR. Batch `2026-11-lk-wave3-southeast-asia`; nothing is public until `verify-sources.yml` finds every term.
+The third wave. 17 practices from 18 sources across Indonesia, the Philippines, Thailand, Viet Nam, Malaysia, Singapore, Cambodia and Lao PDR. Batch `2026-11-lk-wave3-southeast-asia`; nothing is public until `verify-sources.yml` finds every term.
 
 ## How it was searched
 - `search.js` (Europe PMC, open access, full-text queries by country): too broad to screen; kept as a log.

@@ -146,7 +146,7 @@ module.exports = [
     { t: "point", k: "Same heat", h: "Different systems", p: "Warnings, plans and protection differ from country to country.", say: "Warnings, plans and protection differ from country to country.", art: "bell" },
     { t: "point", k: "The seven", h: "Where to start", p: "Bangladesh, India, Indonesia, Nepal, the Philippines, Sri Lanka and Thailand.", say: "Bangladesh, India, Indonesia, Nepal, the Philippines, Sri Lanka and Thailand.", art: "map" },
     { t: "close", k: "Snapshots", line: "Who warns, who plans, who protects.", say: "Who warns, who plans, and who protects." } ] },
-  // ---- The newest pages, one film per section (Phase 5 of briefs/new-pages-100x-prompt.md, December 2026): about a minute
+  // ---- The newest pages, one film per section: about a minute
   // each, no figures; each fact is a checked line or a Signals step already on the page (sources in research/2026-12/new-pages-100x/films.md)
   { id: "heat-at-work", page: "act/workplace-heat-law/index.html", title: "Heat at work: what the rules say", sources: "Ministry of Manpower, Singapore, 2026; laws, guidance and reporting rules read on Common Shade's workplace heat law and corporate ESG pages", scenes: [
     { t: "title", k: "Heat at work", h: "What the rules say", sub: "Laws, guidance and reporting, read in their own words.", say: "When work gets hot, what do the rules actually say? And who answers for it?", art: "factory" },

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// The newest pages, 100x (briefs/new-pages-100x-prompt.md), Phase 1: the primary texts behind /understand/corporate-esg/
+// The newest pages, 100x, Phase 1: the primary texts behind /understand/corporate-esg/
 // and /act/workplace-heat-law/. Where a line rested on a summary (a law firm, a consultancy, a news report or a
 // publication page), the document itself is staged here with terms chosen from its own wording, read on 6 December 2026;
 // new country rows (Cambodia, Myanmar, Nepal, Sri Lanka) are staged the same way. verify-sources.yml with month
@@ -60,5 +60,5 @@ const out = Object.entries(SRC).map(([id, [title, publisher, year, kind, url, do
 });
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(prevF, JSON.stringify(out, null, 1) + "\n");
-fs.writeFileSync(path.join(OUT, "README.md"), `# ${BATCH}\n\nPrimary texts behind /understand/corporate-esg/ and /act/workplace-heat-law/ (Phase 1 of briefs/new-pages-100x-prompt.md), staged by research/2026-12/new-pages-100x/stage-esg-workplace.js. Run verify-sources.yml with month ${BATCH}. A primary-text line replaces the summary's line only once its own terms are found. Not published from the inbox.\n`);
+fs.writeFileSync(path.join(OUT, "README.md"), `# ${BATCH}\n\nPrimary texts behind /understand/corporate-esg/ and /act/workplace-heat-law/, staged by research/2026-12/new-pages-100x/stage-esg-workplace.js. Run verify-sources.yml with month ${BATCH}. A primary-text line replaces the summary's line only once its own terms are found. Not published from the inbox.\n`);
 console.log(`staged ${out.length} sources in data/inbox/${BATCH}/ (${out.reduce((n, r) => n + r.expect.length, 0)} terms)`);

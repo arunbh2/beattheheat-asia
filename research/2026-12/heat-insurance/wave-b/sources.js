@@ -1,4 +1,4 @@
-// Heat insurance research wave B (briefs/heat-insurance-brief.md): the sources read for this wave, each with the exact
+// Heat insurance research wave B: the sources read for this wave, each with the exact
 // terms its claims rest on (stage.js adds every term a claim in records.json cites). Authors are not named on the site.
 "use strict";
 const EPMC = id => `https://www.ebi.ac.uk/europepmc/webservices/rest/${id}/fullTextXML`;

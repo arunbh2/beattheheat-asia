@@ -1,6 +1,6 @@
 # The heat economy, 1000x: Phase 0 baseline
 
-29 November 2026. Phase 0 of `briefs/heat-economy-1000x-prompt.md`: an inventory of the economic content Common Shade already holds, read from the built Markdown twins and the data blocks by `audit.js` (results in `audit.json`). No new claims. Figures below are counts of what the site holds, from the audit run, not evidence about heat.
+29 November 2026. Phase 0: an inventory of the economic content Common Shade already holds, read from the built Markdown twins and the data blocks by `audit.js` (results in `audit.json`). No new claims. Figures below are counts of what the site holds, from the audit run, not evidence about heat.
 
 ## 1. Where economic content lives
 

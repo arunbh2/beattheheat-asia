@@ -1,6 +1,6 @@
 # Heat economy, Phase 2 wave C: health and care, food and farming, markets
 
-Part of `briefs/heat-economy-1000x-prompt.md` (section 6). Flows: `data/heat-economy/flows-wave-c.json`. Batch: `data/inbox/2026-12-heat-economy-wave-c/` (run `verify-sources.yml` with `2026-12-heat-economy-wave-c`). Until the check runs, the 12 flows that cite staged sources are held back by `tools/heat-economy.js`; the 3 that cite claims already confirmed in `research/2026-11/agri-heat/confirmed.json` are public.
+Flows: `data/heat-economy/flows-wave-c.json`. Batch: `data/inbox/2026-12-heat-economy-wave-c/` (run `verify-sources.yml` with `2026-12-heat-economy-wave-c`). Until the check runs, the 12 flows that cite staged sources are held back by `tools/heat-economy.js`; the 3 that cite claims already confirmed in `research/2026-11/agri-heat/confirmed.json` are public.
 
 ## Files
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Phase 4 of briefs/csr-100x-prompt.md: Signals records for changes to the company giving (CSR) rules read on
+// Phase 4: Signals records for changes to the company giving (CSR) rules read on
 // /understand/csr/, under the topic "csr". Every record names a staged source and terms verify-sources.yml found
 // there (batch 2026-12-csr-heat); a record whose terms were not all found is refused, and nothing is written.
 // CSR rules do not name heat, so each record's heat relevance is "interpreted", with a note. Run

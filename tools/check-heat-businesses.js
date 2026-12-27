@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Common Shade: checks /heat-economy/businesses/ (briefs/heat-businesses-100x-prompt.md): the model (unique ids, no
+// Common Shade: checks /heat-economy/businesses/: the model (unique ids, no
 // duplicate pages or names across waves, a segment, a country and a passed source for every wave record, no price
 // without currency and year, no reach without a source and date, equity fields only with a passage), the gate (a held
 // record never reaches a page or a download), the list page without JavaScript, every per-business page, the filters'

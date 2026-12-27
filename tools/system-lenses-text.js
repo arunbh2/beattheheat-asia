@@ -26,7 +26,7 @@ const ALIAS = {
 };
 const id = s => ALIAS[s] || s;
 // o.key names a line; a line read from the primary text carries o.over, the key of the line it replaces once its own terms
-// are found (Phase 2 of briefs/new-pages-100x-prompt.md); until then the earlier line stays
+// are found; until then the earlier line stays
 const C = (text, terms, src, o = {}) => ({ text, terms, src: [].concat(src).map(id), key: o.key || null, over: o.over || null });
 const R = (cells, text, terms, src, o) => Object.assign(C(text, terms, src, o), { cells });
 const via = c => c.src.find(s => G.found(s, c.terms)) || "";

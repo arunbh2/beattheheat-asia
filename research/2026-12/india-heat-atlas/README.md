@@ -1,6 +1,6 @@
 # India, district by district: the pipeline
 
-The brief is `briefs/india-heat-atlas-prompt.md`; the owner's decisions of 12 December 2026 are recorded in its section 8. The rules every step keeps are in `atlas/india/atlas-core.js` (fixed 12 December 2026, before any figure was computed) and are tested on fixtures by `tools/check-atlas-india.js`.
+The decisions of 12 December 2026 are applied here. The rules every step keeps are in `atlas/india/atlas-core.js` (fixed 12 December 2026, before any figure was computed) and are tested on fixtures by `tools/check-atlas-india.js`.
 
 | Step | Script | Runs | Writes |
 |---|---|---|---|
@@ -15,4 +15,3 @@ The brief is `briefs/india-heat-atlas-prompt.md`; the owner's decisions of 12 De
 
 Raw downloads are cached in a folder outside the repository (`IHA_RAW`, default the scratch directory); nothing raw is committed. Licences are in `feasibility.md` and travel with the open data.
 
-Prepared and not sent: `review-route.md` (reviewers) and `telangana-note.md` (a note to the Telangana atlas's publisher).

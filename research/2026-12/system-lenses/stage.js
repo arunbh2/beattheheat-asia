@@ -1,9 +1,8 @@
 #!/usr/bin/env node
 // Stages the documents behind the two system lenses in Understand (/understand/cooling-trap/ and
-// /understand/food-and-agriculture/), from the two source lists and page drafts the owner shared on 6 December 2026 (the
-// *-as-shared files here). Each record's expected terms are every term a line in tools/system-lenses-text.js (or a line
-// on a Fund lens that cites these documents) rests on, copied from the document's own text as read from a Claude Code
-// session; a document no line rests on carries a run of its title, so a pass says it exists as cited. Documents that
+// /understand/food-and-agriculture/), from the two source lists compiled on 6 December 2026 (the
+// *-as-shared.json files here). Each record's expected terms are every term a line in tools/system-lenses-text.js (or a line
+// on a Fund lens that cites these documents) rests on, copied from the document's own text; a document no line rests on carries a run of its title, so a pass says it exists as cited. Documents that
 // would not open there carry their title run, or the figure the draft cites, and a line resting on them shows only if
 // the check finds it. verify-sources.yml with month 2026-12-system-lenses checks them. A document already checked in an
 // earlier batch keeps its id (T.ALIAS) and is not staged again.

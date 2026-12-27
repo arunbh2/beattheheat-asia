@@ -1,4 +1,4 @@
-// Common Shade: the heat economy model (briefs/heat-economy-1000x-prompt.md, Phase 1). Loads data/heat-economy/flows.json,
+// Common Shade: the heat economy model. Loads data/heat-economy/flows.json,
 // gates every flow on evidence the site has already confirmed, and validates the numbers discipline:
 //   - a flow cites { claim: "<batch>/<id>" }, a claim in research/2026-11/<batch>/confirmed.json (written by that batch's
 //     gate), or { source, terms, text }, a staged source in data/inbox/<batch>/ whose every quoted term verify-sources.yml

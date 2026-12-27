@@ -6,7 +6,7 @@ and the spine's weights, and writes data/atlas-india/series/<state>.json. It doe
 applies the fixed rules in atlas/india/atlas-core.js (validation, the unit rule, trends) and writes the published
 records, so the rules live in one place.
 
-Weighting (briefs/india-heat-atlas-prompt.md, section 4):
+Weighting:
   - a district's value is the mean of its cells, each weighted by the share of the district's area inside it (area),
     and by the share of its 2011 population there (people, WorldPop 2011); both are kept and labelled
   - a state's value comes from the grid cells (each cell weighted by the state's area or people inside it), never from

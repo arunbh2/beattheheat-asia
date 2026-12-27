@@ -7,7 +7,7 @@
 // source only once found() confirms the terms; a row whose source did not pass shows as Common Shade's design choice.
 //   page({ page, write })   all routes, called by tools/build-pages.js
 //   md(SITE)                the llms-full.txt section
-//   capabilities()          the capability manifest (also written to docs/phase-5a-capabilities.md by this builder)
+//   capabilities()          the capability manifest
 "use strict";
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");

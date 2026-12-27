@@ -1,5 +1,5 @@
 {
- "about": "What the probe batch 2026-12-signals-regulators found in each financial regulator's document, and why no Signals record was written. The rule (the owner's choice, 6 December 2026): a record only where heat is in the document's own text. Read by tools/new-reads.js --leads, which shows each examined lead with its outcome. Updated in Phase 2 of briefs/new-pages-100x-prompt.md, when the documents themselves were read (batch 2026-12-100x-fund).",
+ "about": "What the probe batch 2026-12-signals-regulators found in each financial regulator's document, and why no Signals record was written. The rule (the owner's choice, 6 December 2026): a record only where heat is in the document's own text. Read by tools/new-reads.js --leads, which shows each examined lead with its outcome. Updated in Phase 2, when the documents themselves were read (batch 2026-12-100x-fund).",
  "checked": "2026-12-06",
  "leads": [
   {

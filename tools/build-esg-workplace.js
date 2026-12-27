@@ -4,7 +4,7 @@
 // Each opens with its note (not investment advice; not legal advice, consult qualified local counsel), then Common
 // Shade's plain-English explainer, the checked lines (a line shows only when verify-sources.yml found every term it
 // names), Common Shade's labelled reading, labelled proposals, limits and the sources, each linked once it passed.
-// The law page also carries "What applies to my workplace" (Phase 3 of briefs/new-pages-100x-prompt.md): the checked
+// The law page also carries "What applies to my workplace": the checked
 // lines with their fit, passed in as window.WLAW, matched in the browser by act/workplace-heat-law/applies-core.js, with
 // its own small stylesheet (applies.css, written here); the ESG page carries "Questions to ask about heat" the same way
 // (window.ASKDATA, understand/corporate-esg/questions-core.js and questions.js, questions.css). Also fills the pointer on Practical actions (<!--wl:practical--> markers in practical/index.html). Reuses the World

@@ -4,7 +4,7 @@ First published as Climate to Capital (Phase 5.5); renamed in Phase 5A.2. To ren
 
 `/fund/heat-finance-lab/` (Phase 5.5, December 2026; Fund, tier 2) is a learning course that takes a climate project
 from its first assumption to a funding decision. It is an **educational pilot**: no independent professional review
-has taken place, and every page says so. Progress and decisions: `research/2026-12/climate-to-capital/PROGRESS.md`.
+has taken place, and every page says so.
 
 ## Routes
 | Route | What it is |

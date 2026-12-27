@@ -1,5 +1,5 @@
 {
- "about": "Disability audit of every section the brief names (briefs/disability-and-heat-prompt.md, section 5), 30 November 2026. status: changed (disability content added; the page links to /heat-and-disability/), linked (a link to the dedicated page added), assessed (looked at; no change, with the reason). tools/check-disability.js checks that every changed or linked page links to /heat-and-disability/ and that every entry has a reason.",
+ "about": "Disability audit of every section the brief names, 30 November 2026. status: changed (disability content added; the page links to /heat-and-disability/), linked (a link to the dedicated page added), assessed (looked at; no change, with the reason). tools/check-disability.js checks that every changed or linked page links to /heat-and-disability/ and that every entry has a reason.",
  "sections": [
   { "section": "Disability and extreme heat (new)", "page": "heat-and-disability/index.html", "status": "changed", "reason": "The dedicated section: eight pathways, gated evidence with how far it travels, roles, accessibility check, questions before a hot season, easy read, gaps, review route." },
   { "section": "Who heat hits hardest", "page": "who-is-at-risk/index.html", "status": "linked", "reason": "The disability card keeps its checked facts and gains an In depth link." },

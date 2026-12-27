@@ -1,4 +1,4 @@
-// Common Shade: Phase 4 of briefs/new-pages-100x-prompt.md on the fourteen newest pages and on city and country pages,
+// Common Shade: Phase 4 on the fourteen newest pages and on city and country pages,
 // with the words in tools/page-follow-text.js.
 //   pages(): on each of the fourteen pages, before "Limits" and between <!--pf--> markers, "In numbers, for your country"
 //     (figures from data/live, one country at a time, kept in the address by lens-tool/numbers.js; without JavaScript

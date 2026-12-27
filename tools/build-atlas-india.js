@@ -1,4 +1,4 @@
-// Builds "India, district by district" (the brief: briefs/india-heat-atlas-prompt.md):
+// Builds "India, district by district":
 //   page()     /atlas/india/ (the national district map, the states, the check, method and limits) and one page per
 //              state at /atlas/india/<state>/ (its map, a panel per district, tables that work without JavaScript, the
 //              check against India Meteorological Department's record, its heat action plans, method and limits), with

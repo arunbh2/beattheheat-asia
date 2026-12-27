@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Common Shade: the Signals records proposed by wave A (Southeast Asia and the thinner South Asian countries,
-// briefs/heat-organisations-wave-3-prompt.md, the owner's decision D2 of 10 December 2026: the wave may propose new
+// the decisions of 10 December 2026: the wave may propose new
 // records). Every record names a source staged in data/inbox/2026-12-heat-orgs-3a/ and terms verify-sources.yml found
 // there; a record whose terms were not all found is refused, and nothing is written. Run node tools/signals-sync.js after.
 //   node research/2026-12/heat-orgs-3a/signals.js

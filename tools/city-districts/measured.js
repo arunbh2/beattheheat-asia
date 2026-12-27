@@ -1,4 +1,4 @@
-// Common Shade: "What has been measured, and where" (step 5 of research/2026-11/city-heat/BUILD_BRIEF.md). An evidence review
+// Common Shade: "What has been measured, and where" (research/2026-11/city-heat/README.md). An evidence review
 // found too few sound field estimates from tropical and subtropical Asian cities to show a what-if range for trees or
 // reflective roofs (an independent review agreed), so the site lists what has been measured, with its conditions, instead of
 // adding the figures up. Every record cites a source that passed verify-sources.yml in data/inbox/2026-11-city-heat/;

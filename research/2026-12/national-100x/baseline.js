@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Writes BASELINE.md beside it: what the national workbook (/plan/national/) rests on, counted from the code and
-// data, never typed (briefs/national-workbook-100x-prompt.md, Phase 0). Rerun after each source check.
+// data, never typed. Rerun after each source check.
 //   node research/2026-12/national-100x/baseline.js
 "use strict";
 const fs = require("fs"), path = require("path");

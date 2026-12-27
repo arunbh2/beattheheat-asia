@@ -1,5 +1,5 @@
-// Common Shade: the matching behind "What applies to my workplace" (/act/workplace-heat-law/#what-applies), Phase 3 of
-// briefs/new-pages-100x-prompt.md. Pure functions shared by the page script (applies.js), the builder and
+// Common Shade: the matching behind "What applies to my workplace" (/act/workplace-heat-law/#what-applies).
+// Pure functions shared by the page script (applies.js), the builder and
 // tools/check-esg-workplace.js, so what the page shows is what is tested. It reads only the checked lines the build
 // passes in (each with its fit: at, where, who, names), gives no score and no count of protection, and never compares
 // countries: one country at a time. "Not found" (gaps) describes the lines, never a country's law.

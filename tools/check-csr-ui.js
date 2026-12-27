@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Common Shade: checks "Prepare a CSR proposal for heat" (/understand/csr/#prepare) in a browser at 390px, with the
-// workbook of Phase 2 of briefs/csr-100x-prompt.md. Preparing a proposal: a choice shows the concept note under its
+// workbook of Phase 2. Preparing a proposal: a choice shows the concept note under its
 // not-advice note, "Year two, written down" with nothing filled in, "Which pot pays for what" labelled as Common Shade's
 // reading, the implementer's lines and the checklist; figures typed in give the three-year total and name the year
 // with no payer, a bad figure is refused, and the figures survive a reload (this browser only) while the choice is in the

@@ -20,6 +20,7 @@ const files = fs.existsSync(DIR) ? fs.readdirSync(DIR).filter(f => f.endsWith(".
 if (!files.length) { console.error(`no records in data/inbox/${month}`); process.exit(2); }
 
 const { get, rendered, rawArchive, text, norm, archiveOf, europePmc, around } = require("./source-read.js");   // shared with tools/reconcile/
+const contact = require("./contact-details.js");
 (async () => {
   const lf = path.join(DIR, "link-check.json"), links = fs.existsSync(lf) ? JSON.parse(fs.readFileSync(lf, "utf8")) : {};
   links._terms = links._terms || {};
@@ -54,9 +55,10 @@ const { get, rendered, rawArchive, text, norm, archiveOf, europePmc, around } = 
       links._terms[r.url] = found;
       const title = (page.body.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [, ""])[1].replace(/\s+/g, " ").trim();
       // checked: the day this page was actually read, so a record's "Source checked" date never moves because another source was read
+      // contact details in a page's margins are no evidence and are never saved (tools/contact-details.js)
       excerpts[r.id] = { url: r.url, status, http: page.status, checked: new Date().toISOString().slice(0, 10), archive: r.archive || "", title, found,
-        around: around(body, nb, (r.expect || []).filter(t => found[t])),
-        opening: body.slice(0, 1500) };
+        around: around(body, nb, (r.expect || []).filter(t => found[t])).map(contact.strip),
+        opening: contact.strip(body.slice(0, 1500)) };
       console.log(`${status.padEnd(8)} ${r.id}  archive: ${r.archive ? "yes" : "NO"}  terms: ${Object.entries(found).map(([t, v]) => (v ? "✓ " : "✗ ") + t).join(" · ")}`);
       if (changed) fs.writeFileSync(fp, JSON.stringify(Array.isArray(raw) ? list : list[0], null, 1) + "\n");
       save();
