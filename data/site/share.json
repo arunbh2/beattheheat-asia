@@ -1,7 +1,7 @@
 {
   "_about": "What each page suggests when a visitor shares it (the 'Share this page' panel), and the Open Graph and Twitter tags in its head. One entry per page path: text is the suggested message (about 25 to 45 words, checked against the page's own content; no counts that go stale); title and description are optional overrides of the page's own og:title and meta description. Families of generated pages (cities, countries, tool profiles, paths, printable sheets) get their words from tools/share-text.js. A page with neither is shared with its description and named in the build output. Read by tools/build-nav.js; checked by tools/check-share.js.",
   "image": {
-    "path": "/images/share-systems-map.jpg",
+    "path": "/images/share-systems-map-2.jpg",
     "width": 1200,
     "height": 630,
     "type": "image/jpeg",

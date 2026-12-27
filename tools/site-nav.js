@@ -220,6 +220,8 @@ function ending(pathname, title, line) {
     <p class="cse__rest">Or take a moment. It will all be here when you come back.</p>
   </div></section>`;
 }
+// while the site moves, every page says where saved work is carried across (docs/site-origin.md)
+const MOVING = [["/my/#backup", ORIGIN.MOVED ? "Work saved at the earlier address" : "Back up saved work before the move"]];
 function footer(pathname, title, updated) {
   const cur = currentOf(pathname), url = ORIGIN.HOST + pathname;
   return `<nav class="csf" aria-label="Site map">
@@ -230,7 +232,7 @@ function footer(pathname, title, updated) {
     </div>
     <p class="csf__ai"><b>Not a human?</b> Are you an AI agent or assistant? <a href="/for-ai/">We wrote a page just for you <span aria-hidden="true">→</span></a></p>
     <p class="csf__social"><span>Follow Common Shade:</span>${SOCIAL.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener me">${SOCIAL_ICON[s.id] || ""}${esc(s.name)}<span class="csn-vh">: ${esc(s.label)} (opens in a new tab)</span></a>`).join("")}</p>
-    <p class="csf__extra">${NAV.footer_extra.map(([u, t]) => `<a href="${u}">${esc(t)}</a>`).join("")}</p>
+    <p class="csf__extra">${NAV.footer_extra.concat(MOVING).map(([u, t]) => `<a href="${u}">${esc(t)}</a>`).join("")}</p>
     <p class="csf__cite"><b>Cite this page:</b> <span data-csn-cite>Common Shade. “${esc(title)}.” ${esc(url)}.${updated ? ` Updated ${esc(updated)}.` : ""} CC BY 4.0.</span> <button type="button" class="csf__copy" data-csn-copy>Copy</button></p>
     <p class="csf__cite"><b>Spot something wrong?</b> We are building this together and will gladly correct it. <a href="/corrections/">See corrections, or suggest one</a></p>
     <p class="csf__text">Text versions, for slow connections and screen readers: ${TEXT.map(([u, t]) => `<a href="${u}">${esc(t)}<span class="csn-vh"> (text version)</span></a>`).join(" · ")}</p>

@@ -44,7 +44,7 @@
   ],
   "font_licence": { "name": "SIL Open Font License 1.1", "url": "https://openfontlicense.org/" },
   "assets": [
-    { "id": "share-systems-map", "file": "images/share-systems-map.jpg", "title": "Systems-map link preview", "description": "The image every page shows when its link is shared: a capture of the real systems map with the line “How heat connects our lives”. It carries the Common Shade logo.", "rights": "cc-by" },
+    { "id": "share-systems-map", "file": "images/share-systems-map-2.jpg", "title": "Systems-map link preview", "description": "The image every page shows when its link is shared: a capture of the real systems map with the line “How heat connects our lives”. It carries the Common Shade logo.", "rights": "cc-by" },
     { "id": "banner", "file": "images/common-shade-banner.svg", "title": "Dusk banner illustration", "description": "A wide drawn skyline at dusk, used at the top of the “Everything Common Shade covers” card.", "rights": "cc-by" },
     { "id": "map-preview", "file": "images/map-preview.jpg", "title": "Map preview", "description": "A small square view of the systems map, used as the “Open the map” thumbnail.", "rights": "cc-by" }
   ],
