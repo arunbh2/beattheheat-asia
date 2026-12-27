@@ -1,7 +1,7 @@
 {
   "about": "Status of the partner API and MCP server (workers/api/). Set live to true, with the date it was confirmed answering, only after a deploy has been checked at the address; /for-ai/ shows the address and setup lines only then.",
-  "live": false,
-  "confirmed": null,
+  "live": true,
+  "confirmed": "2026-12-27",
   "rest": "https://api.commonshade.asia/v1/",
   "mcp": "https://api.commonshade.asia/mcp",
   "openapi": "https://api.commonshade.asia/v1/openapi.json"

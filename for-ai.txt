@@ -124,8 +124,11 @@ ENDPOINTS
 - https://beattheheat.asia/research/india-hap-archive/India_HAP_Combined_Verified.json (JSON): the catalogue of verified India heat action plans
 
 PARTNER API AND MCP SERVER
-status: prepared, not yet live
+status: live (confirmed 2026-12-27)
 A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked.
+mcp: https://api.commonshade.asia/mcp
+rest: https://api.commonshade.asia/v1/
+openapi: https://api.commonshade.asia/v1/openapi.json
 - tool get_city_heat_profile: a covered city's heat profile: kind of heat, heat action plan status, groups at risk, cycles, Signals and trigger levels
 - tool search_solutions: the solutions library, by words, setting and minimum evidence level
 - tool get_solution: one solution in full, as its card shows it, with the card's own words for every field (page_fields)

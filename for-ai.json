@@ -452,7 +452,7 @@
   ],
   "api": {
     "data_built": "Each answer's _meta.updated_at is the date its data was built. Page text and opportunity listings are read from the site when asked.",
-    "status": "prepared, not yet live",
+    "status": "live (confirmed 2026-12-27)",
     "what": "A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked.",
     "mcp_tools": [
       {
@@ -628,7 +628,20 @@
     ],
     "every_answer_carries": "_meta: source, licence (CC BY 4.0), the date the data was built, the canonical page url to cite, and its caveats (not financial, insurance or medical advice; a step without checked evidence reads not verified).",
     "attribution": "Credit Common Shade (beattheheat.asia), CC BY 4.0, and link the record's url. Cite a figure's original source too.",
-    "etiquette": "No key is needed. Please keep to a few requests a second and reuse answers for an hour: responses say they may be cached that long."
+    "etiquette": "No key is needed. Please keep to a few requests a second and reuse answers for an hour: responses say they may be cached that long.",
+    "mcp": "https://api.commonshade.asia/mcp",
+    "rest": "https://api.commonshade.asia/v1/",
+    "openapi": "https://api.commonshade.asia/v1/openapi.json",
+    "setup": {
+      "claude_code": "claude mcp add --transport http common-shade https://api.commonshade.asia/mcp",
+      "claude_app": "In Claude on the web or desktop: open Connectors, choose Add, then Add custom connector, paste https://api.commonshade.asia/mcp, name it Common Shade and choose No sign-in. On a Team or Enterprise plan, an owner adds it first.",
+      "chatgpt": "In ChatGPT on the web: open chatgpt.com/plugins, choose the plus button, then Add custom MCP server, name it Common Shade, paste https://api.commonshade.asia/mcp as the Server URL and choose No authentication. OpenAI describes this for Business, Enterprise and Edu plans, where an administrator may have to allow it.",
+      "vs_code": "In VS Code: open the Command Palette, run MCP: Add Server, choose HTTP and paste https://api.commonshade.asia/mcp.",
+      "another_app": "Any app that accepts a remote MCP server: paste https://api.commonshade.asia/mcp, choose Streamable HTTP if it asks for a transport, and no authentication.",
+      "curl": "curl -s \"https://api.commonshade.asia/v1/solutions?setting=work&evidence=measured&limit=5\"",
+      "python": "import json, urllib.request\nrows = json.load(urllib.request.urlopen(urllib.request.Request(\"https://api.commonshade.asia/v1/signals?place=India&limit=5\", headers={\"User-Agent\": \"my-heat-tool/1.0\"})))\nfor s in rows[\"results\"]: print(s[\"title\"], s[\"url\"])"
+    },
+    "setup_tested": "Tested on 2026-12-27: Claude Code, the official MCP client library, curl and Python. The steps for the other apps follow each maker's own guide and have not been tested here; menus change."
   },
   "citation": {
     "site": "Common Shade. Extreme heat in South and Southeast Asia: a shared map of consequences, cycles and protection. beattheheat.asia. Updated December 2026. CC BY 4.0.",
