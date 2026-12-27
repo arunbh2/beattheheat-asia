@@ -1,6 +1,6 @@
 Title: DIMO - refrigeration solutions: cold storage for food and medicine
 Address: https://beattheheat.asia/heat-economy/businesses/dimo/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Refrigeration solutions among its engineering businesses in Sri Lanka.

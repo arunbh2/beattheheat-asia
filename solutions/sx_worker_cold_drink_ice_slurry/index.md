@@ -1,6 +1,6 @@
 Title: Ice slurry or cold drinks for workers in the heat
 Address: https://beattheheat.asia/solutions/sx_worker_cold_drink_ice_slurry/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Provide ice slurry or cold drinks to workers before and between bouts of work in hot conditions.

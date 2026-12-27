@@ -1,6 +1,6 @@
 Title: Project Officer, Policy & ASEAN Engagement (1-year contract) (National University of Singapore)
 Address: https://beattheheat.asia/opportunities/car-nus-ghhinsea-po-35104/
-Updated: 2026-12-26
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Job at National University of Singapore. Singapore.. Deadline: No deadline published (not the same as rolling). Turns heat-health research into practical policy recommendations with ASEAN partners.

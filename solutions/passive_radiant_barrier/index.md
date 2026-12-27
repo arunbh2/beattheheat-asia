@@ -1,6 +1,6 @@
 Title: Low-emissivity radiant barrier beneath roof or ceiling
 Address: https://beattheheat.asia/solutions/passive_radiant_barrier/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A low-emissivity facing reduces radiant heat exchange across an adjacent air space.

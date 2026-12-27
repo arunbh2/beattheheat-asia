@@ -1,6 +1,6 @@
 Title: Who can act?
 Address: https://beattheheat.asia/when-the-rains-fail/who-can-act/
-Updated: 2026-10-01
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Four plans for a village after a dry season: which part is missing, which office to ask, what paper to ask for, and what shows that help arrived.

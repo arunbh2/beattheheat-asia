@@ -1,6 +1,6 @@
 Title: Heat-ready clinic protocols and staff capability
 Address: https://beattheheat.asia/solutions/nonphysical_clinic_readiness/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Prepare service workflows, supplies and staff skills before heat emergencies.

@@ -1,6 +1,6 @@
 Title: Heat action plans with a seasonal responsibility matrix
 Address: https://beattheheat.asia/solutions/nonphysical_heat_action_plan/
-Updated: 2026-12-15
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Connect forecasts, sector responsibilities and pre-agreed actions in a place-specific plan.

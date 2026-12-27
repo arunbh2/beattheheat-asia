@@ -1,6 +1,6 @@
 Title: Cooling by evaporation: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/family/evaporative-cooling/
-Updated: 2026-11-29
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Using water evaporating from a porous or wet surface to cool water, air or a body. Works best in dry, moving air; needs water and helps little in humid heat.

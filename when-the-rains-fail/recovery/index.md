@@ -1,6 +1,6 @@
 Title: Who is still going without?
 Address: https://beattheheat.asia/when-the-rains-fail/recovery/
-Updated: 2026-10-01
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > The repair is paid for and the tank is full. Count both hamlets apart, see what a paid bill can’t show, and plan the check for the next dry season.

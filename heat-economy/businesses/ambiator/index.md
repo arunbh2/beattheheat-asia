@@ -1,6 +1,6 @@
 Title: Ambiator: evaporative coolers
 Address: https://beattheheat.asia/heat-economy/businesses/ambiator/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Water-fed conditioned-air cooling equipment offered for larger commercial, industrial and institutional spaces.

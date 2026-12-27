@@ -1,6 +1,6 @@
 Title: Tamoor Fans: efficient fans
 Address: https://beattheheat.asia/heat-economy/businesses/tamoor-fans/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Ceiling fans, including an energy-saving series, rechargeable fans and hybrid AC/DC fans.

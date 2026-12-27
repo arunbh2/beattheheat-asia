@@ -1,6 +1,6 @@
 Title: Shaded thermal mass with a heat-rejection strategy
 Address: https://beattheheat.asia/solutions/passive_thermal_mass/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Dense materials absorb and release heat slowly, reducing or delaying temperature swings.

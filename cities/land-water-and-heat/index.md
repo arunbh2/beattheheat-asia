@@ -1,6 +1,6 @@
 Title: Where will the water and shade come from?
 Address: https://beattheheat.asia/cities/land-water-and-heat/
-Updated: 2026-12-23
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Plan a visit to a market, clinic, pond or farm before the hot season: what a map can show, whom to ask, what to look at and a one-page brief to take to a meeting.

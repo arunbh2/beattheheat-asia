@@ -1,6 +1,6 @@
 Title: Heat-focused inspections and compliance follow-up
 Address: https://beattheheat.asia/solutions/nonphysical_heat_inspections/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Verify that duties are implemented and provide a route for corrective enforcement.

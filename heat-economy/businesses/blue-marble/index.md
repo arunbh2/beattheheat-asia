@@ -1,6 +1,6 @@
 Title: Blue Marble: heat insurance
 Address: https://beattheheat.asia/heat-economy/businesses/blue-marble/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Climate risk insurance, including parametric cover triggered by data such as temperature thresholds; extreme heat is one of the risks it lists.

@@ -1,6 +1,6 @@
 Title: Reetech - Vietnam air conditioning: efficient air conditioning
 Address: https://beattheheat.asia/heat-economy/businesses/reetech/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Wall-mounted, multi-split, VRF, fan-coil and chiller cooling product families.

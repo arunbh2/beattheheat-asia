@@ -1,6 +1,6 @@
 Title: Enforceable occupational heat-protection duties
 Address: https://beattheheat.asia/solutions/nonphysical_occupational_standard/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Translate occupational heat assessment into employer obligations rather than advice alone.

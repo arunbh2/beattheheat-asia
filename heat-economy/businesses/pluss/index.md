@@ -1,6 +1,6 @@
 Title: Pluss Advanced Technologies: heat-ready health care
 Address: https://beattheheat.asia/heat-economy/businesses/pluss/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Phase change materials, including a neonate cooler for treating newborns and temperature-controlled packaging for pharmaceuticals and food.

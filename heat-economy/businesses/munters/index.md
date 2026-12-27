@@ -1,6 +1,6 @@
 Title: Munters: evaporative coolers
 Address: https://beattheheat.asia/heat-economy/businesses/munters/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Industrial evaporative cooling and climate-control products, alongside dehumidification equipment.

@@ -1,6 +1,6 @@
 Title: Heat surge staffing, triage and referral coordination
 Address: https://beattheheat.asia/solutions/nonphysical_surge_referral/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Plan additional service capacity and referral/ambulance coordination before demand exceeds routine capacity.

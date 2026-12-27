@@ -1,6 +1,6 @@
 Title: Kenstar - air coolers: evaporative coolers
 Address: https://beattheheat.asia/heat-economy/businesses/kenstar/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Personal, desert and energy-saving air coolers among its home appliances.

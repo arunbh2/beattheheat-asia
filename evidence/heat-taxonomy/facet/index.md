@@ -1,6 +1,6 @@
 Title: Sixteen ways of looking · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/
-Updated: 2026-12-23
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > The sixteen facets of the Heat Taxonomy.

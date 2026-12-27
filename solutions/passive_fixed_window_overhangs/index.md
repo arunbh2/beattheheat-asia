@@ -1,6 +1,6 @@
 Title: Fixed window overhangs/chajjas and side fins
 Address: https://beattheheat.asia/solutions/passive_fixed_window_overhangs/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A projecting shade intercepts sunlight before it reaches the glazing.

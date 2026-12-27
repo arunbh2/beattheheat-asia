@@ -1,6 +1,6 @@
 Title: Demand aggregation and bulk procurement of efficient cooling
 Address: https://beattheheat.asia/solutions/system_bulk_procurement/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Aggregate demand and procure to a common specification, potentially improving price discovery and organising supply, installation, warranty and service at…

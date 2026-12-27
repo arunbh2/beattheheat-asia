@@ -1,6 +1,6 @@
 Title: Can people act on a warning?
 Address: https://beattheheat.asia/plan/investment/warnings/
-Updated: 2026-12-23
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Follow one heat warning to one protective action in six steps, find the earliest step not yet arranged, and draft an action protocol for local approval.

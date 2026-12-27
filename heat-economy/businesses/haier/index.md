@@ -1,6 +1,6 @@
 Title: Haier - India cooling business: efficient air conditioning
 Address: https://beattheheat.asia/heat-economy/businesses/haier/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Room or commercial air-conditioning equipment from the named supplier’s published cooling catalogue.

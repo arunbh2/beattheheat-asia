@@ -1,6 +1,6 @@
 Title: When the rains fail
 Address: https://beattheheat.asia/when-the-rains-fail/
-Updated: 2026-12-26
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > What changed first: the rain, the water, the crops, or what a family could afford? A guide to following a dry season without assuming that drought explains it all.

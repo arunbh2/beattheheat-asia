@@ -1,6 +1,6 @@
 Title: The heat economy
 Address: https://beattheheat.asia/heat-economy/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Businesses, funding and ideas that protect people from heat in Asia, and what to ask before you buy, fund or start something.

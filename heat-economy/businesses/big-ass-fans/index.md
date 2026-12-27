@@ -1,6 +1,6 @@
 Title: Big Ass Fans: efficient fans
 Address: https://beattheheat.asia/heat-economy/businesses/big-ass-fans/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Large ceiling (HVLS), floor and wall fans and evaporative coolers for industrial, commercial and outdoor spaces.

@@ -1,6 +1,6 @@
 Title: Rest during work: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/family/rest-breaks/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Breaks, ideally paid and in shade with water, to let the body shed heat. Depends on employers and labour rules.

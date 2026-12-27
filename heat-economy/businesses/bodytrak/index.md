@@ -1,6 +1,6 @@
 Title: Bodytrak: heat sensors
 Address: https://beattheheat.asia/heat-economy/businesses/bodytrak/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Wearable physiological monitoring and alerts for heat-exposed work.
