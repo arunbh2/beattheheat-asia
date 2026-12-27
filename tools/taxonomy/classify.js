@@ -57,6 +57,9 @@ const anc = (cb, id) => lib.ancestors(cb.byId, id);
 
 // ---------- one record ----------
 const sha16 = v => lib.sha(JSON.stringify(lib.stable(v))).slice(0, 16);
+// a record's own hash is taken with the site's address written as the permanent one, so moving the site is not a change to
+// the record and an approved tag stays approved (docs/site-origin.md)
+const ORIGIN = require("../site-origin.js"), recordHash = v => lib.sha(JSON.stringify(lib.stable(v)).split(ORIGIN.HOST).join(ORIGIN.ID_HOST)).slice(0, 16);
 const NEGATIVE = /\b(no (significant|clear|measurable) (effect|difference|change|reduction)|did not (reduce|improve|change|lower)|not associated|inconclusive|mixed (results|evidence|findings)|no evidence)\b/i;
 
 function classifyRow(cb, col, row) {
@@ -126,7 +129,7 @@ function classifyRow(cb, col, row) {
       status: t.method === "direct" ? "draft" : "review", refs, version: VERSION, reviewRef: null, collection: col.name },
       t.also && t.also.length ? { alsoSuggested: t.also.map(([f, v]) => f + "=" + JSON.stringify(v)) } : {});
   };
-  return { key, id: row.id, file: row.file, locator: row.locator, sourceHash: sha16(rec), state, assignments: list.map(assign).sort((a, b) => a.id < b.id ? -1 : 1),
+  return { key, id: row.id, file: row.file, locator: row.locator, sourceHash: recordHash(rec), state, assignments: list.map(assign).sort((a, b) => a.id < b.id ? -1 : 1),
     open, flags, none, notes, links: [...new Set(links)].sort() };
 }
 
