@@ -14,9 +14,9 @@ const SCHEMA = path.join(ROOT, "data", "schema", "taxonomy");
 const readJSON = p => JSON.parse(fs.readFileSync(p, "utf8"));
 
 // ---------- identity ----------
-// The verified site origin is the CNAME; concept URIs are reserved under the proposed public root /evidence/heat-taxonomy/ with a trailing
+// Concept URIs sit under the published namespace (data/site/origin.json, "identifiers"), in the proposed public root /evidence/heat-taxonomy/ with a trailing
 // slash, matching the site's folder-and-index.html pages. Machine id, URI path segment and (future) page folder agree.
-const ORIGIN = "https://" + fs.readFileSync(path.join(ROOT, "CNAME"), "utf8").trim();
+const ORIGIN = require("../site-origin.js").ID;   // the namespace of published ids; it stays when the site moves (docs/site-origin.md)
 const ROOT_PATH = "/evidence/heat-taxonomy/";
 const conceptUri = id => `${ORIGIN}${ROOT_PATH}concept/${id}/`;
 const CONCEPT_ID = /^CS-C-[0-9]{6}$/;

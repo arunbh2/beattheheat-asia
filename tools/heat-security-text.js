@@ -9,7 +9,7 @@
 // nothing is ranked, and no person is named.
 "use strict";
 const G = require("./source-gate.js");
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 
 const PAGE = { slug: "heat-and-security", title: "Heat and security: what defence documents see, and what they miss",
   lede: "Defence and intelligence agencies now write about extreme heat. Read in their own words, their documents follow heat through troops, aircraft, power grids and the chains that link one failure to the next. Read beside the people who live with heat every day, they also show what these models do not yet see.",

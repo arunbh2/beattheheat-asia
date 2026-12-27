@@ -13,7 +13,7 @@
 // replaced it, and drops the item while the line is held. Items without suggestions (`q: null`) show the checked line
 // itself. Nothing here is a score, a rating or a recommendation; readings and suggestions are labelled as Common Shade's.
 "use strict";
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 
 // an item: its group, the choices it fits ({ dim: [values] }, absent = every choice), Common Shade's words (or null to
 // show the line itself), the words of the line it rests on, and where Common Shade covers it

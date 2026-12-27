@@ -5,7 +5,7 @@
   "also_known_as": "BeatTheHeat.Asia (the name it was first published under; the site is moving to commonshade.asia)",
   "summary": "A free, open, non-commercial evidence base on extreme heat in South and Southeast Asia: how heat harms health, income and homes, how one harm leads to the next, what helps, and who could act and who could pay. Every claim links to its source and says how sure the evidence is.",
   "status": "beta",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "cost": "free",
   "account_required": false,
   "visitor_data": "What a visitor chooses stays in their own browser.",
@@ -451,6 +451,7 @@
     }
   ],
   "api": {
+    "data_built": "Each answer's _meta.updated_at is the date its data was built. Page text and opportunity listings are read from the site when asked.",
     "status": "prepared, not yet live",
     "what": "A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked.",
     "mcp_tools": [
@@ -525,6 +526,22 @@
       {
         "name": "get_csr_rules",
         "what": "company giving (CSR) rules for one covered country, as checked lines with sources, filtered by heat protection, with four common questions answered only from checked lines ('not found in the sources read' is not a no), or the list of countries; no company named, no score, not legal advice"
+      },
+      {
+        "name": "search_common_shade",
+        "what": "any page of the site, by words in its title, description and keywords"
+      },
+      {
+        "name": "read_page",
+        "what": "the text of one page, with its sources and limits, 40,000 characters at a time"
+      },
+      {
+        "name": "search_opportunities",
+        "what": "heat calls, tenders, fellowships and jobs, with the deadline and eligibility as published and the official listing; past ones only when asked"
+      },
+      {
+        "name": "get_heat_terms",
+        "what": "heat terms with their definitions, and approved evidence statements with their source and limitation (a working edition)"
       }
     ],
     "rest_routes": [

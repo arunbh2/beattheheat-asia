@@ -5,6 +5,7 @@
 // dimension with alternative wordings, the cycles each measure touches, its own stylesheet and shortlist key, and its
 // one-page worksheet. Called by tools/build-pages.js; md() by tools/build-static.js.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const path = require("path");
 const PB = require("./setting-playbook.js");
 const T = require("./market-heat-text.js");
@@ -82,7 +83,7 @@ module.exports = function marketHeat(ctx) {
       <ul class="fhw-checks">${WS.protect.map(c => `<li><span class="fhw-box" aria-hidden="true"></span>${esc(c)}</li>`).join("")}</ul></section>
     <section class="fhw-part"><h2>3. Three practical steps for the next 30 days</h2>
       <table class="fhw-t fhw-grid"><thead><tr>${WS.steps.map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${[1, 2, 3].map(n => `<tr><td>${n}.</td>${"<td></td>".repeat(WS.steps.length - 1)}</tr>`).join("")}</tbody></table></section>
-    <p class="fhw-note">${esc(WS.note)} Source: beattheheat.asia/${T.SLUG}/</p>
+    <p class="fhw-note">${esc(WS.note)} Source: ${ORIGIN.HOST}/${T.SLUG}/</p>
   </section>` };
     },
     summary: ({ used, evRows }) => `Heat in markets and street vending: ${T.RECORDS.length} measures, ${T.ZONES.length} zones, ${used.size} checked statements from ${evRows.length} sources`,

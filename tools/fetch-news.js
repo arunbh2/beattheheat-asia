@@ -10,6 +10,7 @@
    Keeps only headlines about heat, leaves out ones framed around politics or conflict, and merges with the
    last run so the feed holds about two weeks. Each source's outcome is written into the file. If every
    source fails, the file is left as it was and a warning is raised in the Actions log. */
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const OUT = path.join(__dirname, "..", "feeds", "news.json");
 const SOUTH = ["India", "Bangladesh", "Nepal", "Sri Lanka", "Pakistan", "Bhutan", "Maldives"];
@@ -45,7 +46,7 @@ const FEEDS = [
   { name: "UN News, climate", url: "https://news.un.org/feed/subscribe/en/news/topic/climate-change/feed/rss.xml", country: null },
   { name: "ReliefWeb", url: "https://reliefweb.int/updates/rss.xml?search=heat%20wave", country: null },
 ];
-const KEEP_DAYS = 14, MAX = 60, UA = "Mozilla/5.0 (compatible; Common Shade news feed; +https://beattheheat.asia/)";
+const KEEP_DAYS = 14, MAX = 60, UA = "Mozilla/5.0 (compatible; Common Shade news feed; +" + ORIGIN.SITE + "/)";
 
 const key = t => t.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().slice(0, 70);
 const clean = t => String(t || "").replace(/\s+/g, " ").trim();

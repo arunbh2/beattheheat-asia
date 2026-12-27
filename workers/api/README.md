@@ -3,7 +3,7 @@
 One Cloudflare Worker that serves the site's own data, read-only:
 
 - REST at `/v1/*`, described by OpenAPI 3.1 at `/v1/openapi.json`
-- a stateless remote MCP server at `/mcp` (Streamable HTTP, `createMcpHandler` from `agents/mcp/server`), with fifteen read-only tools
+- a stateless remote MCP server at `/mcp` (Streamable HTTP, `createMcpHandler` from `agents/mcp/server`), with read-only tools (`src/mcp.ts` registers them, and /for-ai/ lists each one)
 
 The Worker has no database, accounts, keys, Durable Objects or logs of what is asked. The site owner approved this exception to the "GitHub Pages only" and "no new dependencies" rules in December 2026. The exception covers this folder only, the free Workers plan, and the packages pinned in `package.json`.
 
@@ -59,14 +59,14 @@ The simplest route needs nothing installed: the **Deploy partner API** workflow 
 
 From your own computer instead: `npm install --legacy-peer-deps`, `npx wrangler login`, `npm run deploy` (not `npx wrangler deploy`, which skips building the data bundle). The Worker answers at `common-shade-api.<subdomain>.workers.dev`, and every answer names the address it was reached at, so no second deploy is needed.
 
-Optional: to serve it at `api.beattheheat.asia`, the domain's DNS has to be on Cloudflare (it is with another registrar today). Then uncomment `routes` in `wrangler.toml` and deploy again. Until then, set the workers.dev address in `data/site/api.json`.
+Optional: to serve it at `api.commonshade.asia`, the domain's DNS has to be on Cloudflare (it is with another registrar today). Then uncomment `routes` in `wrangler.toml` and deploy again. Until then, set the workers.dev address in `data/site/api.json`.
 3. Check that `/v1/meta` and an MCP `tools/list` answer at the address.
 4. Set `"live": true` and `"confirmed": "YYYY-MM-DD"` in `data/site/api.json`, then rebuild. /for-ai/ and /privacy/ then show the address and the setup lines.
 
 ## Connecting, once live
 
-- Claude Code: `claude mcp add --transport http common-shade https://api.beattheheat.asia/mcp`
+- Claude Code: `claude mcp add --transport http common-shade https://api.commonshade.asia/mcp`
 - Claude Desktop: Settings, Connectors, Add custom connector, with the `/mcp` address.
-- Any HTTP client: `curl -s "https://api.beattheheat.asia/v1/solutions?setting=work&evidence=measured&limit=5"`
+- Any HTTP client: `curl -s "https://api.commonshade.asia/v1/solutions?setting=work&evidence=measured&limit=5"`
 
 Please keep to a few requests a second and reuse answers for an hour. Credit "Common Shade (beattheheat.asia)", CC BY 4.0, and link each record's `url`.

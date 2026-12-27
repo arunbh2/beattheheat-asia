@@ -168,7 +168,6 @@ Works on: [Heat-safe work](https://beattheheat.asia/actions/#heatrules)
 - [Natural Resources Defense Council (NRDC), India programme](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf) (Supply): Works with Indian cities and states on heat action plans. It developed Ahmedabad's 2013 heat action plan, the first in South Asia, with the Indian Institute of Public Health-Gandhinagar, and reviews heat policy in India.
 Non-profit organisationIndiaPublic healthPolicy and governance
 Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres)
-[Open opportunities listed on Common Shade (1)](https://beattheheat.asia/opportunities/?org=nrdc-india&rel=all)
 - [Concern Worldwide](https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf) (Supply): Commissioned a 2025 study of heat exposure, impacts and responses in Gaibandha and Lalmonirhat, Bangladesh, from a survey of 576 people, focus groups and interviews.
 Non-profit organisationBangladesh
 - [PATH](https://www.path.org/our-impact/media-center/join-the-climate-x-health-challenge/) (Supply): Runs the Climate x Health Challenge for climate solutions in public health settings in India; its winners include a low-power cooling system for health facilities and for emergency use during heat waves.

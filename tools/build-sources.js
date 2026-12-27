@@ -7,8 +7,9 @@
 
    Generated: add sources in data.js, not on the page.
    ========================================================== */
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), vm = require("vm");
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 const src = fs.readFileSync(path.join(ROOT, "data.js"), "utf8");
 const names = [...src.matchAll(/^const ([A-Z][A-Z0-9_]*)\s*=/gm)].map(m => m[1]);
 const ctx = {}; vm.createContext(ctx);
@@ -31,7 +32,7 @@ const KIND = k => /^ORG/.test(k) ? "org" : /^LIVE_/.test(k) ? "data" : "ref";
 const items = new Map();   // normalised url -> { url, label, kinds:Set, where:Set }
 const norm = u => u.replace(/^http:/, "https:").replace(/#.*$/, "").replace(/\/$/, "");
 const domainOf = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
-const SKIP = /creativecommons\.org|opensource\.org\/license|beattheheat\.asia(?!\/resources\/guidance\/)|commonshade\.|forms\.(office|cloud\.microsoft)|goatcounter|fonts\.(googleapis|gstatic)/;
+const SKIP = new RegExp(String.raw`creativecommons\.org|opensource\.org\/license|${ORIGIN.OWN_RE}(?!\/resources\/guidance\/)|commonshade\.|forms\.(office|cloud\.microsoft)|goatcounter|fonts\.(googleapis|gstatic)`);
 function add(url, label, kind, where, order, extra) {
   if (typeof url !== "string" || !/^https?:\/\//.test(url) || SKIP.test(url)) return;
   const k = norm(url); let it = items.get(k);

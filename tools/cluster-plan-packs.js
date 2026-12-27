@@ -2,6 +2,7 @@
 // made-up village, each on its own and together in a ZIP. Written at build time from the same words and rules as the pages, with
 // the Heat Finance Lab's writer (no library, no date or person in a file's details). Nothing here can mark a part as finished.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const T = require("./cluster-plan-text.js"), D = require("./recovery-text.js"), W = require("./who-can-act-text.js"), M = require("../when-the-rains-fail/money-in-time/core.js"), C = require("../when-the-rains-fail/cluster-plan/core.js"), VW = require("../when-the-rains-fail/cluster-plan/view.js"), E = require("../fund/heat-finance-lab/c2c-export.js");
 const BP = () => require("./build-cluster-plan.js");
 const BLANK = [["blank-pack.zip", "All the blank files in one ZIP"], ["concept-note-blank.docx", "Short concept note (Word)"], ["detailed-draft-blank.docx", "Detailed draft (Word)"], ["costs-and-roles-blank.xlsx", "Costs, money, roles and calendar (Excel)"], ["follow-up-blank.xlsx", "Counts, measures and repairs (Excel)"]];
@@ -64,7 +65,7 @@ function afterBook(worked) {
   const g = put(sheet("Complaints", "Complaints and what was put right. Never write a sensitive case here", ["Number", "Date received", "Subject only", "Role that answers", "Answer due", "Told the person on", "Does the person call it settled?", "What was put right, and who saw it"], [12, 16, 30, 22, 14, 18, 26, 40], worked), [], 15, 8);
   return E.workbook([c, say, log, me, t, y, g], worked ? "Made-up review" : "Counts, measures and repairs, blank", opt(worked));
 }
-const readme = worked => `Common Shade: ${worked ? "the made-up example" : "blank papers"}\r\n\r\n${worked ? MADE : DRAFT}\r\n\r\n${(worked ? WORKED : BLANK.concat(AFTER.slice(1))).filter(f => !/zip$/.test(f[0])).map(f => `${f[0]}: ${f[1]}`).join("\r\n")}\r\n\r\nPages: https://beattheheat.asia${T.URL} and https://beattheheat.asia${D.URL}\r\nShared under CC BY 4.0.\r\n`;
+const readme = worked => `Common Shade: ${worked ? "the made-up example" : "blank papers"}\r\n\r\n${worked ? MADE : DRAFT}\r\n\r\n${(worked ? WORKED : BLANK.concat(AFTER.slice(1))).filter(f => !/zip$/.test(f[0])).map(f => `${f[0]}: ${f[1]}`).join("\r\n")}\r\n\r\nPages: ${ORIGIN.SITE}${T.URL} and ${ORIGIN.SITE}${D.URL}\r\nShared under CC BY 4.0.\r\n`;
 function make({ worked }) {
   const out = { "concept-note-blank.docx": concept(false), "detailed-draft-blank.docx": detailed(false), "costs-and-roles-blank.xlsx": costBook(false), "follow-up-blank.xlsx": afterBook(false), "measures.csv": E.utf8(M.csv([D.FIELDS].concat(D.MEASURES.rows.map(r => r.slice(2))))) };
   if (worked) Object.assign(out, { "made-up-concept-note.docx": concept(true), "made-up-detailed-draft.docx": detailed(true), "made-up-costs-and-roles.xlsx": costBook(true), "made-up-follow-up.xlsx": afterBook(true) });

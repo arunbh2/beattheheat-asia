@@ -5,6 +5,7 @@
 // what broke. Needs the local server: node tools/check-all.js starts one, or python3 -m http.server 8765.
 //   node tools/check-share-ui.js [http://localhost:8765] [folder for screenshots]
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const { chromium } = require(process.env.PW || "playwright");
 const B = process.argv[2] || "http://localhost:8765", SHOTS = process.argv[3] || "";
 let bad = 0; const ok = (c, m) => { console.log(c ? "  ok  " : "  FAIL", m); if (!c) bad++; };
@@ -57,19 +58,19 @@ const shot = async (p, name) => { if (SHOTS) await p.waitForTimeout(400), await 
   const p2 = await open("/factory-heat/?utm_source=news&fbclid=abc#walk", () => { window.__opened = 0; window.open = () => { window.__opened++; }; navigator.share = () => { const e = new Error("cancel"); e.name = "AbortError"; return Promise.reject(e); }; });
   await p2.click(".cs-sh--top"); await p2.click("[data-sh-more]"); await p2.waitForTimeout(200);
   ok((await say(p2)).trim() === "" && await p2.evaluate(() => window.__opened) === 0, "cancelling the device's share sheet is quiet, and nothing else opens");
-  ok(await p2.inputValue("#cs-shd-url") === "https://beattheheat.asia/factory-heat/", "tracking parameters and an unrequested #fragment stay out of the link");
+  ok(await p2.inputValue("#cs-shd-url") === ORIGIN.SITE + "/factory-heat/", "tracking parameters and an unrequested #fragment stay out of the link");
   await p2.close();
 
   // ---- a section, and a deliberate view ----
   const p3 = await open("/el-nino-and-cities/#protections");
   await p3.click(".cs-sh--top");
-  ok(await p3.inputValue("#cs-shd-url") === "https://beattheheat.asia/el-nino-and-cities/", "a #section is off by default");
+  ok(await p3.inputValue("#cs-shd-url") === ORIGIN.SITE + "/el-nino-and-cities/", "a #section is off by default");
   await p3.check("[data-sh-sec]");
-  ok(await p3.inputValue("#cs-shd-url") === "https://beattheheat.asia/el-nino-and-cities/#protections", "the #section is added only when the visitor asks for it");
+  ok(await p3.inputValue("#cs-shd-url") === ORIGIN.SITE + "/el-nino-and-cities/#protections", "the #section is added only when the visitor asks for it");
   await p3.close();
   const p4 = await open("/whats-new/?role=funder&utm_medium=x");
   await p4.click(".cs-sh--top");
-  ok(await p4.inputValue("#cs-shd-url") === "https://beattheheat.asia/whats-new/?role=funder", "a deliberate view the page keeps (?role=) stays; tracking is dropped");
+  ok(await p4.inputValue("#cs-shd-url") === ORIGIN.SITE + "/whats-new/?role=funder", "a deliberate view the page keeps (?role=) stays; tracking is dropped");
   await p4.close();
 
   // ---- a printable sheet ----

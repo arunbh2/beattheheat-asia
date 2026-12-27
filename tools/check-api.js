@@ -6,6 +6,7 @@
 // once a deploy is confirmed live. The Worker's own tests (every route, OpenAPI, MCP over POST /mcp) run with
 // `cd workers/api && npm install && npm test`; they need the Worker's dev packages, so they are not part of check-all.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), cp = require("child_process");
 const ROOT = path.join(__dirname, ".."), read = p => fs.readFileSync(path.join(ROOT, p), "utf8");
 let fails = 0; const ok = (c, m) => { console.log(`  ${c ? "ok  " : "FAIL"} ${m}`); if (!c) fails++; };
@@ -19,7 +20,7 @@ for (const [k, c] of [["solutions", "solutions"], ["cycles", "loops"], ["break_p
 
 // every url points at a built page, and its anchor is on that page
 const pages = {}, has = (u) => {
-  const m = u.match(/^https:\/\/beattheheat\.asia(\/[^#]*)(?:#(.+))?$/); if (!m) return false;
+  const m = u.match(new RegExp(String.raw`^https:\/\/${ORIGIN.HOST_RE}(\/[^#]*)(?:#(.+))?$`)); if (!m) return false;
   const f = path.join(ROOT, m[1], "index.html"); if (!fs.existsSync(f)) return false;
   if (!m[2]) return true; const h = pages[f] || (pages[f] = fs.readFileSync(f, "utf8"));
   // /practical/ opens a setting from #practical-<id> in script.js (the links the solutions page already uses)
@@ -30,7 +31,7 @@ for (const key of ["cities", "solutions", "cycles", "levers", "haps", "basis_ris
   const bad = B[key].filter(r => !r.url || !has(r.url));
   ok(!bad.length, `${key}: every url and anchor exists (${B[key].length})${bad.length ? `; missing ${bad.slice(0, 3).map(r => r.url).join(", ")}` : ""}`);
 }
-const sigBad = B.signals.filter(s => !/^https:\/\/beattheheat\.asia\/signals\/#/.test(s.url || ""));
+const sigBad = B.signals.filter(s => !new RegExp(String.raw`^https:\/\/${ORIGIN.HOST_RE}\/signals\/#`).test(s.url || ""));
 ok(!sigBad.length, `signals: every url points at its Signals record (${B.signals.length})`);
 
 // the Worker's tools and routes are the ones /for-ai/ lists

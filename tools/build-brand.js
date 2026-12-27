@@ -8,8 +8,9 @@
 // Writes brand/index.html, brand/catalogue.json, brand/files/*.svg and brand/common-shade-logo-pack.zip.
 // Called by build-pages.js; tools/check-brand.js checks the result.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), vm = require("vm"), zlib = require("zlib");
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 const M = require("./media-meta.js");
 const B = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "brand.json"), "utf8"));
 const SLUG = "brand", PACK = "brand/common-shade-logo-pack.zip";
@@ -74,7 +75,7 @@ function films() {
       width: v.width || null, height: v.height || null, sound: !!v.audio, bytes: sizeOf(r.file), format: "MP4 (H.264)",
       language: narrated ? "English" : "",
       captions: vtt ? "Captions file (English, WebVTT)" : (r.captionsNote || "Not stated"), captionsUrl: vtt ? abs(vtt) : "",
-      transcript: "", hosting: "Self-hosted on beattheheat.asia", download: true,
+      transcript: "", hosting: "Self-hosted on " + ORIGIN.HOST, download: true,
       pages: r.pages.map(([u, t]) => ({ url: u, title: t || pageTitle(u) }))
     });
   }
@@ -126,7 +127,7 @@ module.exports = function brand({ page, write, esc, hero, V }) {
   const packFiles = C.logos.flatMap(l => l.files.map(f => f.path));
   const readme = [
     "Common Shade logo pack", "======================", "",
-    "The current Common Shade logo files, from https://beattheheat.asia/brand/", "",
+    "The current Common Shade logo files, from " + ORIGIN.SITE + "/brand/", "",
     ...C.logos.map(l => `${l.title}\n  ${l.use}\n  Files: ${l.files.map(f => `${path.basename(f.path)} (${f.format}${f.width ? `, ${f.width} x ${f.height}` : ""}${l.transparent ? ", transparent background" : ""})`).join("; ")}`), "",
     "Colours", ...B.colours.logo.map(c => `  ${c.name} ${token(c.token)}: ${c.role}`), "",
     "Using the logo", ...B.usage.map(u => "  - " + u), "",

@@ -8,6 +8,8 @@
 //   guards   what a failure means, in one line
 "use strict";
 const CHECKS = [
+  { name: "backup", cmd: "node tools/check-backup.js", guards: "the backup of saved work: every store the site writes is in it or left out with a reason, putting one back never overwrites unless chosen, unsafe files are refused, and nothing is sent" },
+  { name: "site-origin", cmd: "node tools/check-site-origin.js", guards: "one address for the whole site (data/site/origin.json): canonical links, sitemap, CNAME and files kept by hand agree, ids already published keep their namespace, and after a move every mention of the earlier address is explained" },
   { name: "voice", cmd: "node tools/check-voice.js", guards: "no instructing voice, no words that suggest wrongdoing, no em dashes, on every page" },
   { name: "card-fields", cmd: "node tools/check-card-fields.js", guards: "a card never hides what its record holds: every field a solution record or funding programme record has content for shows on its built card, not missing and not \"Not documented in the sources read.\"" },
   { name: "editorial", cmd: "node scripts/editorial-lint.mjs", guards: "editorial neutrality on the compiled output (pages, meta and JSON-LD, llms.txt, llms-full.txt, open JSON and the API bundle): no blame words, no advocacy or deontic modality in the site's voice, no loaded framing, no unattributed evaluative claims; verbatim titles and quotes only through scripts/editorial-allowlist.json with a reason" },

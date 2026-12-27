@@ -1,6 +1,6 @@
-# Heat insurance tools: MCP-ready contracts (not a live service)
+# Heat insurance tools: MCP-ready contracts (not served yet)
 
-No MCP server exists for Common Shade. This file specifies the tool contracts a future adapter can expose. Each contract uses the same functions as the website (`heat-insurance/insurance-core.js`, version `1.0.0`) and the same versioned data (`/paying-when-heat-strikes/insurance/products.json`, dataset version `1.0.0`), so an agent gets the same evidence and limitations as a reader.
+Common Shade has an MCP server (`workers/api/`, tools listed on /for-ai/), and it does not serve the tools below. This file specifies the tool contracts a future adapter can expose. Each contract uses the same functions as the website (`heat-insurance/insurance-core.js`, version `1.0.0`) and the same versioned data (`/paying-when-heat-strikes/insurance/products.json`, dataset version `1.0.0`), so an agent gets the same evidence and limitations as a reader.
 
 **Boundaries for any adapter:**
 - Read-only.

@@ -2,8 +2,9 @@
 // How Common Shade sees heat, Cite and reuse, the 404 page, and the search index. Words come from data/site and
 // data/kb; build-nav.js then adds the shared header and footer. Run by build-static.js before build-nav.js.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), vm = require("vm");
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 const NAV = require("./site-nav.js");
 const fillCounts = require("./nav-counts.js");   // {key} in nav.json becomes the count the page itself records
 const NAVJ = require("./nav-data.js")();
@@ -452,7 +453,7 @@ write("cite", page("cite", "Cite and reuse", "How to cite Common Shade and reuse
     <section class="container hub">
       <h2 class="hub-h">How to cite</h2>
       <p class="hub-p">Every page carries a ready citation at its foot. For the site as a whole:</p>
-      <blockquote class="cite-box">Common Shade. <i>Extreme heat in South and Southeast Asia: a shared map of consequences, cycles and protection.</i> beattheheat.asia. Updated ${esc(MONTH)}. CC BY 4.0.</blockquote>
+      <blockquote class="cite-box">Common Shade. <i>Extreme heat in South and Southeast Asia: a shared map of consequences, cycles and protection.</i> ${ORIGIN.HOST}. Updated ${esc(MONTH)}. CC BY 4.0.</blockquote>
       <p class="hub-p">When you cite a figure, please cite its original source too: each one is linked where it appears, and listed in <a href="/sources/">Sources and references</a>.</p>
       <h2 class="hub-h">The data</h2>
       <p class="hub-p">The content behind the map is open, as plain JSON files, one for each part. They are updated as the knowledge base grows.</p>
@@ -470,7 +471,7 @@ fs.writeFileSync(path.join(ROOT, "404.html"), page("", "Page not found", "This p
       <ul class="hub-paths">${NAVJ.groups.map(g => `<li><a href="${g.hub}"><b>${esc(g.h)}</b><span>${esc(g.intro)}</span></a></li>`).join("")}</ul>
       <p>Looking for an evidence statement of the heat taxonomy? <a href="/evidence/heat-taxonomy/assertion/">Every evidence statement</a> has its own page there.</p>
     </section>
-    <script>(function(){"use strict";var p;try{p=decodeURIComponent(location.pathname)}catch(e){return}var m=p.match(/^\\/evidence\\/heat-taxonomy\\/assertion\\/assertion:([a-z0-9-]+)\\/?$/);if(m)location.replace("/evidence/heat-taxonomy/assertion/"+m[1]+"/"+location.search+location.hash)})();</script>`).replace('<link rel="canonical" href="https://beattheheat.asia/">', ""));
+    <script>(function(){"use strict";var p;try{p=decodeURIComponent(location.pathname)}catch(e){return}var m=p.match(/^\\/evidence\\/heat-taxonomy\\/assertion\\/assertion:([a-z0-9-]+)\\/?$/);if(m)location.replace("/evidence/heat-taxonomy/assertion/"+m[1]+"/"+location.search+location.hash)})();</script>`).replace('<link rel="canonical" href="' + ORIGIN.SITE + '/">', ""));
 
 // ---- Paying when heat strikes: risk finance for heat (research/2026-10/riskfin, read by tools/riskfin-data.js) ----
 {
@@ -684,7 +685,7 @@ fs.writeFileSync(path.join(ROOT, "404.html"), page("", "Page not found", "This p
       <p class="hub-p">Everything on this page, free under CC BY 4.0. Money stays in its kind, the three triggers stay apart, and every source carries the result of our link check.</p>
       <ul class="rf-dl"><li><a href="/${SLUG}/data/heat-risk-finance.json" download><b>Everything, as one file</b><span>heat-risk-finance.json</span></a></li>${FILES.map(([f, , t]) => `<li><a href="/${SLUG}/data/${f}" download><b>${esc(t)}</b><span>${f}</span></a></li>`).join("")}</ul>
       <p class="hub-p">The documents read on the three lenses on money, each with its kind and check: <a href="/data/static/public-finance-sources.json" download>public finance</a> · <a href="/data/static/finance-and-banking-sources.json" download>banks, regulators and private capital</a>. Read them on <a href="/fund/public-finance/">Public finance and procurement</a>, <a href="/fund/banks-regulators/">Banks, microfinance and regulators</a> and <a href="/fund/private-capital/">Private capital and markets</a>.</p>
-      <blockquote class="cite-box">Common Shade. <i>Paying when heat strikes: heat risk finance in South and Southeast Asia.</i> beattheheat.asia/${SLUG}/. Checked ${esc(new Date(RF.checked + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }))}. CC BY 4.0.</blockquote>
+      <blockquote class="cite-box">Common Shade. <i>Paying when heat strikes: heat risk finance in South and Southeast Asia.</i> ${ORIGIN.HOST}/${SLUG}/. Checked ${esc(new Date(RF.checked + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }))}. CC BY 4.0.</blockquote>
       <p class="rf-disc">${esc(RF.disclaimer)} Figures are as reported by their sources on the date checked; amounts are in the currency reported, with a US dollar figure only where the source gave one.</p>
       <p class="hub-p">Something here wrong, out of date or unfair? We would be grateful to <a href="/corrections/">hear it</a>, and we will correct it in the open.</p>
       <p class="hub-p"><a href="/finance/">Paying for protection</a> · <a href="/heat-economy/flows/">Follow the money</a> · <a href="/loops/#protection">The protection-gap loop</a> · <a href="/loops/#reactive">The reactive-spending loop</a> · <a href="/countries/">Countries</a></p>

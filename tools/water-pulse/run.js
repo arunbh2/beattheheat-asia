@@ -13,9 +13,10 @@
 //   joined as they stand; a report older than its ttl_days reads as a historical reference.
 // - Writes only when the content changed (generated_at alone is not a change) and refuses to write over 100 KB.
 "use strict";
+const ORIGIN = require("../site-origin.js");
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..", ".."), OUT = path.join(ROOT, "v1", "water", "pulse.json");
-const UA = "CommonShade-water-pulse/1.0 (+https://beattheheat.asia/for-ai/)", SITE = "https://beattheheat.asia", MAX = 100 * 1024;
+const UA = "CommonShade-water-pulse/1.0 (+" + ORIGIN.SITE + "/for-ai/)", SITE = require("../site-origin.js").SITE, MAX = 100 * 1024;
 const T = require("../water-pulse-text.js");
 
 const day = (d, n = 0) => new Date(Date.parse(d) + n * 864e5).toISOString().slice(0, 10);

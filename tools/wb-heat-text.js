@@ -8,7 +8,7 @@
 // report's examples are examples, and its figures stay in the report's frame.
 "use strict";
 const G = require("./source-gate.js");
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 
 const LF = { slug: "a-livable-future", src: "wb-lf",
   title: "A Livable Future, read for action",

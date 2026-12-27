@@ -7,6 +7,7 @@
 //  - the page loads data.js or script.js (the homepage arrives light; the interactive map lives at /story/)
 //   node tools/check-home.js
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, ".."), bad = [];
 const html = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
@@ -70,7 +71,7 @@ ctx.HEATWAVE_DAY.forEach(h => { if (!main.includes(`/story/#watch-day-${h.time.r
 // 4. old addresses still arrive: the forwarder, and the story with its acts
 if (!/location\.replace\("\/story\/"\+location\.hash\)/.test(html)) bad.push("index.html no longer forwards old homepage addresses (/#…) to /story/");
 ["explore", "day", "map-stage"].forEach(id => { if (!story.includes(`id="${id}"`)) bad.push(`story/index.html has lost #${id}`); });
-if (!/rel="canonical" href="https:\/\/beattheheat\.asia\/story\/"/.test(story)) bad.push("story/index.html canonical is not /story/");
+if (!new RegExp(String.raw`rel="canonical" href="https:\/\/${ORIGIN.HOST_RE}\/story\/"`).test(story)) bad.push("story/index.html canonical is not /story/");
 
 // 5. light: no map scripts on the homepage, and the clicks counted are named
 if (/src="\/(data|script)\.js/.test(html)) bad.push("index.html loads data.js or script.js: the homepage is meant to arrive without them");

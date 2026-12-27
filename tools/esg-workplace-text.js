@@ -10,7 +10,7 @@
 // scored, and no person is named. The briefings' audit of named companies is not repeated.
 "use strict";
 const G = require("./source-gate.js");
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 
 // a source already checked in an earlier batch keeps that id
 const ALIAS = {

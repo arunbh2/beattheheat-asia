@@ -6,8 +6,9 @@
 //   require("./build-use-with-ai.js").page({ page, write, esc, hero, D })   from build-pages.js (the page, llms-full)
 //   require("./build-use-with-ai.js").packs()                               from build-static.js, after the twins
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), vm = require("vm");
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia", SLUG = "use-with-ai", DIR = "packs";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE, SLUG = "use-with-ai", DIR = "packs";
 const TITLE = "Use Common Shade with your own AI";
 const LEDE = "Bring the evidence into the assistant or notebook tool you already use. Each pack is one plain-text file of the site's own words and sources, for one country, one vicious cycle or one action, with questions to start from.";
 const WARN = "An assistant can be wrong, even with a good pack in front of it. The sources in each pack are the authority: check any answer you rely on against them.";
@@ -73,7 +74,7 @@ function packs() {
   const one = x => String(x || "").replace(/\s+/g, " ").trim();
   const C = Object.fromEntries(D.CONSEQUENCES.map(c => [c.id, { ...c, label: one(c.label), desc: one(c.desc) }])), INST = Object.fromEntries(D.INSTITUTIONS.map(i => [i.id, i.name]));
   const head = (kind, p, url) => [`Common Shade evidence pack: ${p.name}`, `${kind} · ${url} · built ${TODAY}`,
-    "Licence: CC BY 4.0. Credit Common Shade and link to beattheheat.asia; cite each figure's original source too.",
+    "Licence: CC BY 4.0. Credit Common Shade and link to " + ORIGIN.HOST + "; cite each figure's original source too.",
     "", "HOW TO USE THIS PACK", "Load it into a notebook tool, or give it to an assistant and ask it to answer only from this pack and to name the source behind each point. " + WARN,
     "Evidence labels used across Common Shade: known (measured in a study or set out in an official record), inferred (models and projections), uncertain (reports not yet confirmed).",
     "", "QUESTIONS TO START WITH", ...Q[kind === "Country" ? "country" : kind === "Vicious cycle" ? "cycle" : "action"](p.name).map(q => `- ${q}`), "", "CONTENT", ""];

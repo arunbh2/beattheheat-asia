@@ -7,7 +7,10 @@ import bundle from "../src/data/bundle.json";
 const B = bundle as any;
 const N = { cycles: B.cycles.length, consequences: B.consequences.length, break_points: B.levers.length, institutional_levers: B.institutions.length };
 
-const BASE = "https://api.beattheheat.asia";
+import * as core from "../src/core";
+import { earlier } from "../src/index";
+import ORIGIN from "../../../data/site/origin.json";
+const BASE = ORIGIN.api, SITE = ORIGIN.canonical;
 const get = (p: string, init?: RequestInit) => (exports as any).default.fetch(new Request(BASE + p, init)) as Promise<Response>;
 const body = async (p: string) => { const r = await get(p); return { r, j: await r.json() as any }; };
 
@@ -15,10 +18,10 @@ function envelope(r: Response, j: any, status = 200) {
   expect(r.status).toBe(status);
   expect(r.headers.get("access-control-allow-origin")).toBe("*");
   expect(r.headers.get("cache-control")).toBe("public, max-age=3600");
-  expect(j._meta.source).toBe("Common Shade (beattheheat.asia)");
+  expect(j._meta.source).toBe(`Common Shade (${SITE.slice(8)})`);
   expect(j._meta.license).toBe("CC BY 4.0");
   expect(j._meta.updated_at).toMatch(/^\d{4}-\d{2}-\d{2}$/);
-  expect(j._meta.url).toMatch(/^https:\/\/beattheheat\.asia\//);
+  expect(j._meta.url.startsWith(SITE + "/")).toBe(true);
 }
 
 describe("REST /v1", () => {
@@ -33,7 +36,7 @@ describe("REST /v1", () => {
     const { r, j } = await body("/v1/cities?limit=5&offset=1"); envelope(r, j);
     expect(j.limit).toBe(5); expect(j.offset).toBe(1); expect(j.results).toHaveLength(5); expect(j.total).toBeGreaterThan(5);
     const one = await body("/v1/cities/Dhaka"); envelope(one.r, one.j);
-    expect(one.j.id).toBe("dhaka"); expect(one.j.url).toBe("https://beattheheat.asia/cities/dhaka/");
+    expect(one.j.id).toBe("dhaka"); expect(one.j.url).toBe(SITE + "/cities/dhaka/");
     expect(one.j.not_available.pm25).toBeTruthy(); expect(one.j._meta.caveats.join(" ")).toMatch(/not stored/);
     const miss = await body("/v1/cities/atlantis"); envelope(miss.r, miss.j, 404);
     expect(miss.j.error.hint).toMatch(/singapore/);
@@ -50,7 +53,7 @@ describe("REST /v1", () => {
     const q = await body("/v1/solutions?q=fan"); expect(q.j.total).toBeGreaterThan(0);
     const pol = B.solutions.find((s: any) => s.type === "policy_and_finance") || B.solutions.find((s: any) => (s.page_fields || []).length);
     const one = await body(`/v1/solutions/${pol.id}`); envelope(one.r, one.j);
-    expect(one.j.id).toBe(pol.id); expect(one.j.url).toMatch(/\/solutions\/#/); expect(Array.isArray(one.j.page_fields)).toBe(true);
+    expect(one.j.id).toBe(pol.id); expect(one.j.url).toMatch(/\/solutions\/[a-z0-9_]+\/$/); expect(Array.isArray(one.j.page_fields)).toBe(true);
     const nope = await body("/v1/solutions/no-such-solution"); envelope(nope.r, nope.j, 404); expect(nope.j.error.hint).toMatch(/search_solutions/);
     expect(q.j._meta.caveats.join(" ")).toMatch(/not quotes/);
     const bad = await body("/v1/solutions?evidence=great"); envelope(bad.r, bad.j, 400);
@@ -60,7 +63,7 @@ describe("REST /v1", () => {
     const { r, j } = await body("/v1/cycles"); envelope(r, j);
     expect(j.counts).toEqual(N);
     const one = await body("/v1/cycles/sleep"); envelope(one.r, one.j);
-    expect(one.j.url).toBe("https://beattheheat.asia/loops/#sleep"); expect(Array.isArray(one.j.break_points)).toBe(true);
+    expect(one.j.url).toBe(SITE + "/loops/#sleep"); expect(Array.isArray(one.j.break_points)).toBe(true);
     const k = await body("/v1/cycles?q=water"); expect(k.j.cycles.length + k.j.consequences.length).toBeGreaterThan(0);
     expect((await get("/v1/cycles/nope")).status).toBe(404);
   });
@@ -230,8 +233,8 @@ describe("REST /v1/unit-costs", () => {
 describe("REST /v1/finance-sources", () => {
   it("lists the Fund lens documents, filters by page, kind and check, and refuses unknown values", async () => {
     const { r, j } = await body("/v1/finance-sources?limit=100"); envelope(r, j);
-    expect(j.total).toBeGreaterThan(50); expect(j._meta.url).toBe("https://beattheheat.asia/sources/#fund-lenses");
-    for (const s of j.results) { expect(s.url).toMatch(/^https?:\/\//); expect(["checked", "not confirmed"]).toContain(s.check); expect(s.page).toMatch(/^https:\/\/beattheheat\.asia\/fund\//); expect(s.takeaway).toBeUndefined(); }
+    expect(j.total).toBeGreaterThan(50); expect(j._meta.url).toBe(SITE + "/sources/#fund-lenses");
+    for (const s of j.results) { expect(s.url).toMatch(/^https?:\/\//); expect(["checked", "not confirmed"]).toContain(s.check); expect(s.page.slice(SITE.length)).toMatch(/^\/fund\//); expect(s.takeaway).toBeUndefined(); }
     const pf = await body("/v1/finance-sources?page=public-finance&limit=100"); for (const s of pf.j.results) expect(s.page).toMatch(/\/fund\/public-finance\/$/);
     const off = await body("/v1/finance-sources?kind=official&limit=100"); for (const s of off.j.results) expect(s.tier).toBe(1);
     const q = await body("/v1/finance-sources?q=Finance%20Commission"); expect(q.j.total).toBeGreaterThan(0);
@@ -242,7 +245,7 @@ describe("REST /v1/finance-sources", () => {
 describe("REST /v1/aidmi-corpus", () => {
   it("searches, filters, credits AIDMI and links aidmi.org", async () => {
     const { r, j } = await body("/v1/aidmi-corpus?q=parametric%20insurance"); envelope(r, j);
-    expect(j.results[0].issue_number).toBe(218); expect(j.credit).toMatch(/AIDMI/); expect(j._meta.url).toBe("https://beattheheat.asia/sources/#aidmi");
+    expect(j.results[0].issue_number).toBe(218); expect(j.credit).toMatch(/AIDMI/); expect(j._meta.url).toBe(SITE + "/sources/#aidmi");
     const sb = await body("/v1/aidmi-corpus?q=small%20businesses"); expect(sb.j.results[0].issue_number).toBe(228);
     const all = await body("/v1/aidmi-corpus?limit=100"); expect(all.j.total).toBeGreaterThan(20);
     for (const i of all.j.results) { expect(i.url).toMatch(/^https:\/\/aidmi\.org\//); expect(i.credit).toMatch(/AIDMI/); }
@@ -267,10 +270,10 @@ describe("MCP /mcp", () => {
     const m = await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "test", version: "1" } });
     expect(m.result.serverInfo.name).toBe("common-shade"); expect(m.result.capabilities.tools).toBeTruthy();
   });
-  it("tools/list: fifteen read-only tools with strict schemas", async () => {
+  it("tools/list: the read-only tools with strict schemas", async () => {
     const m = await rpc("tools/list");
     const names = m.result.tools.map((t: any) => t.name).sort();
-    expect(names).toEqual(["get_city_heat_profile", "get_city_water_pulse", "get_country_scaffold", "get_csr_rules", "get_district_heat", "list_atlas_districts", "get_unit_costs", "get_practical_actions", "get_signals", "get_solution", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "list_city_water_pulse", "search_solutions", "search_system_lens_sources"].sort());
+    expect(names).toEqual(["search_common_shade", "read_page", "search_opportunities", "get_heat_terms", "get_city_heat_profile", "get_city_water_pulse", "get_country_scaffold", "get_csr_rules", "get_district_heat", "list_atlas_districts", "get_unit_costs", "get_practical_actions", "get_signals", "get_solution", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "list_city_water_pulse", "search_solutions", "search_system_lens_sources"].sort());
     for (const t of m.result.tools) { expect(t.annotations.readOnlyHint).toBe(true); expect(t.inputSchema.additionalProperties).toBe(false); }
   });
   it("get_unit_costs: list and one country", async () => {
@@ -294,7 +297,7 @@ describe("MCP /mcp", () => {
     const city = parsed(await call("get_city_heat_profile", { city: "Bangkok" }));
     expect(city.id).toBe("bangkok"); expect(city._meta.license).toBe("CC BY 4.0");
     const sol = parsed(await call("search_solutions", { query: "roof", evidence_level: "measured", max_results: 3 }));
-    expect(sol.results.length).toBeLessThanOrEqual(3); for (const s of sol.results) expect(s.url).toMatch(/\/solutions\/#/);
+    expect(sol.results.length).toBeLessThanOrEqual(3); for (const s of sol.results) expect(s.url).toMatch(/\/solutions\/[a-z0-9_]+\/$/);
     const full = parsed(await call("get_solution", { id: sol.results[0].id })); expect(full.id).toBe(sol.results[0].id); expect(full.page_fields).toBeTruthy();
     const cyc = parsed(await call("get_vicious_cycles", { system_or_keyword: "sleep" })); expect(cyc.id).toBe("sleep");
     const all = parsed(await call("get_vicious_cycles", {})); expect(all.counts.cycles).toBe(N.cycles);
@@ -332,6 +335,54 @@ describe("MCP /mcp", () => {
     const g = parsed(await call("search_aidmi_corpus", { group: "small_businesses", max_results: 25 })); credited(g);
     expect(g.results.map((i: any) => i.issue_number)).toContain(228);
     const bad = await rpc("tools/call", { name: "search_aidmi_corpus", arguments: { intervention: "magic" } }); expect(bad.error || bad.result.isError).toBeTruthy();
+  });
+  it("every solution, cycle and setting answers, whatever shape its record has", async () => {
+    for (const x of B.solutions) expect((await get(`/v1/solutions/${x.id}`)).status, x.id).toBe(200);
+    for (const c of B.cycles) { expect((await get(`/v1/cycles/${c.id}`)).status, c.id).toBe(200); expect((await get(`/v1/solutions?cycle=${c.id}`)).status, c.id).toBe(200); }
+    const found = await body("/v1/solutions?q=dairy"); expect(found.j.total).toBeGreaterThan(0);
+  });
+  it("the session: initialize, initialized, then calls; unknown methods and tools are errors", async () => {
+    const i = await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "test", version: "1" } });
+    expect(i.result.serverInfo.name).toBe("common-shade"); expect(i.result.capabilities.tools).toBeTruthy(); expect(i.result.instructions).toContain(ORIGIN.canonical.slice(8));
+    const none = await rpc("no/such/method"); expect(none.error).toBeTruthy();
+    const t = await rpc("tools/call", { name: "delete_everything", arguments: {} }); expect(t.error || t.result.isError).toBeTruthy();
+  });
+  it("get_heat_terms: overview, a term with its limits, a statement, and nothing held back is named", async () => {
+    const o = parsed(await call("get_heat_terms", {})); expect(o.terms).toBe(B.taxonomy.terms.length); expect(o.statements).toBe(B.taxonomy.statements.length);
+    const t = parsed(await call("get_heat_terms", { query: "CS-C-000114" })); expect(t.term.label).toBe("Roof insulation"); expect(t.term.statements.length).toBeGreaterThan(0);
+    for (const s of t.term.statements) { expect(s.limitation).toBeTruthy(); expect(s.sources.length).toBeGreaterThan(0); }
+    expect(t.term.uri).toBe(`${ORIGIN.identifiers}/evidence/heat-taxonomy/concept/CS-C-000114/`); expect(t.term.url.startsWith(ORIGIN.canonical + "/")).toBe(true);
+    const w = parsed(await call("get_heat_terms", { query: "roof" })); expect(w.terms.length).toBeGreaterThan(0); expect(w._meta.caveats.join(" ")).toMatch(/working edition/);
+  });
+  it("read_page and search: only this site's own pages, and an outage is said plainly", async () => {
+    for (const path of ["https://example.org/", "//example.org/", "/../secret/", "/data.js", "/a b/", "http://127.0.0.1/"]) { const r = await call("read_page", { path }); expect(r.isError, path).toBe(true); expect(r.content[0].text).toMatch(/page of this site/); }
+    const real = globalThis.fetch, seen: string[] = [];
+    globalThis.fetch = (async (u: any) => { seen.push(String(u)); return new Response("off", { status: 502 }); }) as any;
+    try { const r = await core.readPage("/cities/delhi/").then(() => null, e => e); expect(r.status).toBe(503); expect(seen).toEqual([`${SITE}/cities/delhi/index.md`]); } finally { globalThis.fetch = real; }
+  });
+  it("search, read_page and opportunities over the site's files", async () => {
+    const real = globalThis.fetch;
+    const long = "word ".repeat(10000);
+    globalThis.fetch = (async (u: any) => { const p = String(u).slice(SITE.length);
+      if (p === "/search-index.json") return Response.json([{ u: "/plan/", t: "Plan a response", d: "Heat plan" }, { u: "/x/", t: "Other", d: "a plan" }]);
+      if (p === "/plan/index.md") return new Response(long);
+      if (p === "/opportunities/opportunities.json") return Response.json({ items: [
+        { id: "a", title: "Past", cat: "grant", who: "organisation", countries: ["IN"], deadline: { date: "2026-01-01" }, stated_status: "open" }, { id: "b", title: "Later", cat: "grant", who: "organisation", countries: ["IN"], deadline: { date: "2027-05-01" }, stated_status: "open" },
+        { id: "c", title: "No date", cat: "rfp", who: "organisation", countries: ["NP"], deadline: null, stated_status: "" }, { id: "d", title: "Withdrawn", cat: "grant", who: "organisation", countries: ["IN"], withdrawn: true }, { id: "e", title: "Soon", cat: "grant", who: "individual", countries: ["IN"], deadline: { date: "2027-01-02" } }] });
+      return new Response("", { status: 404 }); }) as any;
+    try {
+      const f = await core.searchSite("plan"); expect(f.map((x: any) => x.path)).toEqual(["/plan/", "/x/"]); expect(f[0].url).toBe(SITE + "/plan/");
+      const a = await core.readPage(SITE + "/plan/#top"); expect(a.text.length).toBe(40000); expect(a.next_from).toBe(40000); const b = await core.readPage("/plan/", 40000); expect(b.next_from).toBe(null); expect(a.text + b.text).toBe(long);
+      expect((await core.readPage("/nope/").then(() => null, (e: any) => e)).status).toBe(404);
+      const o = await core.searchOpportunities({}, "2026-12-27"); expect(o.map((x: any) => x.id)).toEqual(["e", "b", "c"]); expect(o[2].deadline_passed).toBe(null); expect(o[2].status_stated_by_the_listing).toBe("not stated");
+      expect((await core.searchOpportunities({ include_past: true }, "2026-12-27")).length).toBe(5); expect((await core.searchOpportunities({ kind: "grant", for: "organisation", place: "in" }, "2026-12-27")).map((x: any) => x.id)).toEqual(["b"]);
+    } finally { globalThis.fetch = real; }
+  });
+  it("the earlier address: one page for saved work, everything else to the same path, HTTP as well", async () => {
+    const page = "<!DOCTYPE html><title>x</title>", at = (u: string) => earlier(new URL(u), page);
+    for (const u of ["https://beattheheat.asia/saved-work/", "http://beattheheat.asia/saved-work", "https://beattheheat.asia/saved-work/?a=1"]) { const r = at(u); expect(r.status).toBe(200); expect(r.headers.get("content-security-policy")).toMatch(/default-src 'none'/); expect(await r.text()).toBe(page); }
+    const r = at("https://beattheheat.asia/fund/x/?case=market&b=%20"); expect(r.status).toBe(301); expect(r.headers.get("location")).toBe(`${SITE}/fund/x/?case=market&b=%20`);
+    expect(at("https://beattheheat.asia/saved-work/other/").status).toBe(301);
   });
   it("tools/call: bad input is a tool error, not a crash", async () => {
     const miss = await call("get_city_heat_profile", { city: "Atlantis" }); expect(miss.isError).toBe(true); expect(miss.content[0].text).toMatch(/Known cities/);

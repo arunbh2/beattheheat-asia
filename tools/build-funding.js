@@ -10,7 +10,7 @@
 const fs = require("fs"), path = require("path");
 const M = require("./funding-model.js"), T = require("./funding-text.js");
 const MOVED = require("./moved.js");
-const ROOT = M.ROOT, SITE = "https://beattheheat.asia";
+const ROOT = M.ROOT, SITE = require("./site-origin.js").SITE;
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const ext = (u, l) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l || u)}<span class="visually-hidden"> (opens in a new tab)</span></a>` : "";
 const today = () => new Date().toISOString().slice(0, 10);

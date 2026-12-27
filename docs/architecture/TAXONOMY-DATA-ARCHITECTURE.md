@@ -27,7 +27,7 @@ Built 18 December 2026. Nothing here is served: `_config.yml` keeps `data/taxono
 
 - Ids are `CS-C-` and six digits, opaque, allocated once from `next` and never reused (`allocate()` in `tools/taxonomy/lib.js`). Dimension is stored in the registry as well as on the concept, and the validator fails when they differ.
 - A label edit or a dimension move keeps the id and logs the change. A merge leaves a tombstone that redirects to one successor. A split leaves a tombstone that names its successors; `resolve()` returns a choice and `reconcileAssignments()` queues every tag for a person, never picking. See `TAXONOMY-ID-LIFECYCLE.md`.
-- Each id has a reserved URI, `https://<CNAME>/evidence/heat-taxonomy/concept/CS-C-nnnnnn/`. The origin is read from `CNAME`, so the move to commonshade.asia changes one file. Nothing is served there until Prompt 03.
+- Each id has a reserved URI, `https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-nnnnnn/`. The namespace is `identifiers` in `data/site/origin.json` and stays as it was published when the site moves to commonshade.asia: the earlier address redirects to the page, so each id keeps one name and still opens (`docs/site-origin.md`).
 - Records outside the vocabulary keep their own ids: an entity is `<collection>:<original id>` and `adapters.js` finds the original record again unchanged.
 
 ## Rules the validator enforces (`validateAll()`)

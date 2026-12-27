@@ -10,12 +10,13 @@
 // rerun, and lookups are cached by reference, so a rerun changes nothing. A metadata match is never evidence: a
 // reference counts as confirmed only through verify-sources.yml, as everywhere else on the site.
 "use strict";
+const ORIGIN = require("../site-origin.js");
 const fs = require("fs"), path = require("path"), crypto = require("crypto"), cp = require("child_process");
 const C = require("./core.js");
 const ROOT = path.join(__dirname, "..", "..");
 const args = process.argv.slice(2), flag = f => { const i = args.indexOf(f); return i < 0 ? null : args[i + 1]; };
 const BASE = process.env.INGEST_STATE || path.join(ROOT + ".phase61-62-state", "ingest");
-const UA = "CommonShadeStudyImport/1.0 (+https://beattheheat.asia/for-ai/)";   // a named client, no person's details
+const UA = "CommonShadeStudyImport/1.0 (+" + ORIGIN.SITE + "/for-ai/)";   // a named client, no person's details
 const STEPS = ["identify", "refs", "reconcile", "lookup", "forward"];
 const only = (flag("--only") || "").split(",").filter(Boolean), refresh = (flag("--refresh") || "").split(",").filter(Boolean);
 const maxForward = Number(flag("--max-forward") || 10000);

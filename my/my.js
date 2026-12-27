@@ -244,7 +244,7 @@
   // ---- run ----
   function render() {
     var saved = read();
-    ["#work", "#changes", "#saved", "#week", "#manage", "#transfer"].forEach(function (s) { show(s, true); });
+    ["#work", "#changes", "#saved", "#week", "#manage", "#backup", "#transfer"].forEach(function (s) { show(s, true); });
     if (!canStore) { $("[data-my-work]").innerHTML = '<p class="my-row my-row--warn">This browser is not letting the page read what was saved (storage is blocked, for example in some private windows). Nothing is lost on Common Shade\'s side, since nothing is kept there. ' + retry() + "</p>"; show("[data-my-first]", true); return Promise.resolve(); }
     src = {}; loads = { projection: null, opps: null, signals: null };
     renderWork({ followups: (ps.due || []).map(function (d) { return { date: d.reviewOn, group: M.group(d.reviewOn, TODAY), decision: d.decision }; }) });
@@ -341,6 +341,16 @@
     render().then(function () { $("[data-my-transfer-status]").textContent = "Added " + (n === 1 ? "one reference." : n + " references.") + (full ? " " + (full === 1 ? "One search was" : full + " searches were") + " not added: the opportunities page keeps ten saved searches at most." : ""); });
   }
 
+  // the backup's two scripts load only as a reader nears that part, so the page stays light for everyone else
+  (function () {
+    var box = document.querySelector("[data-backup]"), begun = false; if (!box) return;
+    function add(src, then) { var s = document.createElement("script"); s.src = src; if (then) s.onload = then; s.onerror = function () { begun = false; var t = box.querySelector("[data-backup-status]"); if (t) t.textContent = "The backup did not load. Check the connection, then reload this page."; }; document.head.appendChild(s); }
+    function load() { if (begun) return; begun = true; add(box.getAttribute("data-core"), function () { add(box.getAttribute("data-ui")); }); }
+    if (location.hash === "#backup" || !("IntersectionObserver" in window)) return load();
+    var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); load(); } }, { rootMargin: "800px 0px" });
+    io.observe(box.parentNode);
+  })();
+  window.addEventListener("cs-restored", function () { render(); });   // a backup was put back (my/backup-ui.js)
   window.addEventListener("storage", function (e) { if (!e.key || /^(cs-my-v1|bth-plan-v1|cs-opp-saved|cs-opp-searches|cs-signals-saved|cs-path|cs-national-workbook|cs-heat-assessment-v1)$/.test(e.key)) render(); });
   // the week is read afresh each time it is asked for, so it never shows what was saved before another change in this tab
   window.addEventListener("hashchange", function () { if (location.hash === "#week") render().then(function () { openWeek(true); }); });

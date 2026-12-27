@@ -79,9 +79,19 @@ function route(url: URL): Response | Promise<Response> {
   throw new C.ApiError(404, `No endpoint ${url.pathname}`, `Endpoints: ${ENDPOINTS.join(", ")}`);
 }
 
+// The earlier address: /saved-work/ is a page that reads only the reader's own browser; anything else goes to the same path at the
+// site's address (Cloudflare's redirect rule answers those first, so this is a second line, never the main one).
+export function earlier(url: URL, page: string): Response {
+  if (!/^\/saved-work\/?$/.test(url.pathname)) return Response.redirect(C.SITE + url.pathname + url.search, 301);
+  return new Response(page, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300", "x-robots-tag": "noindex", "referrer-policy": "no-referrer", "x-content-type-options": "nosniff", "x-frame-options": "DENY",
+    "content-security-policy": "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" } });
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
+    const was = C.data.earlier;   // after a move, the earlier address keeps one page: a reader's saved work can only be read there
+    if (was && (url.hostname === was.host || url.hostname === `www.${was.host}`)) return earlier(url, was.page);
     ctx.waitUntil(C.refreshPulse());
     if (url.pathname === "/mcp") return mcp(request, env, ctx);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: HEAD });

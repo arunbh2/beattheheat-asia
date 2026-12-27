@@ -5,8 +5,15 @@
   <link href="https://beattheheat.asia/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://beattheheat.asia/growing/" rel="alternate" type="text/html"/>
   <id>https://beattheheat.asia/</id>
-  <updated>2026-12-26T00:00:00Z</updated>
+  <updated>2026-12-27T00:00:00Z</updated>
   <rights>CC BY 4.0</rights>
+  <entry>
+    <title>Keep a copy of what you saved here</title>
+    <link href="https://beattheheat.asia/growing/#g-saved-work-backup" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-saved-work-backup</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Plans, saved cities, workbooks and notes live only in the reader's own browser. My Common Shade can now put them in one file, and bring them back in another browser or on another phone.</summary>
+  </entry>
   <entry>
     <title>From a village discussion to a plan, and back again</title>
     <link href="https://beattheheat.asia/growing/#g-cluster-plan" rel="alternate" type="text/html"/>
@@ -209,12 +216,5 @@
     <id>https://beattheheat.asia/growing/#g-heat-checks</id>
     <updated>2026-12-21T00:00:00Z</updated>
     <summary>Seven short checks sit where the question comes up: a power cut, a warning, a paid break, a queue in the sun, a season, an insurance payment and a budget line. Each keeps two answers apart that are easy to merge, such as a machine bought and a room that stays cool.</summary>
-  </entry>
-  <entry>
-    <title>What eight groups of institutions add on heat</title>
-    <link href="https://beattheheat.asia/growing/#g-institutions-read" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-institutions-read</id>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <summary>The heat work of C40 Cities, UNEP, the Red Cross and Red Crescent, the World Bank, ILO, WRI, CGIAR and insurance bodies was read for what it adds to pages already here. New lines cover roofs in Chandrapur, girls' schooling in rural Bangladesh, and a housing loan whose heat part has no price.</summary>
   </entry>
 </feed>

@@ -2,6 +2,7 @@
 // breadcrumb and footer. Its words live in data/site/nav.json and data/site/paths.json; this file only draws them.
 // Used by tools/build-nav.js. Self-contained styles, so it looks the same on the full pages and on the light text pages.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const SITE_DIR = path.join(__dirname, "..", "data", "site");
 const NAV = require("./nav-data.js")();
@@ -220,7 +221,7 @@ function ending(pathname, title, line) {
   </div></section>`;
 }
 function footer(pathname, title, updated) {
-  const cur = currentOf(pathname), url = "beattheheat.asia" + pathname;
+  const cur = currentOf(pathname), url = ORIGIN.HOST + pathname;
   return `<nav class="csf" aria-label="Site map">
   <div class="csf__in">
     <div class="csf__top"><a class="csf__home" href="/">COMMON SHADE</a><span>A shared map for everyone working to protect people from extreme heat in South and Southeast Asia. Plain language, every claim sourced.</span><a class="csf__up" href="#top">Back to top <span aria-hidden="true">↑</span></a></div>

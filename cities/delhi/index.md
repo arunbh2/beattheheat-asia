@@ -1,6 +1,6 @@
 Title: Extreme heat in Delhi: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/delhi/
-Updated: 2026-12-26
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A capital of extreme pre-monsoon heat, street trade and falling groundwater. Heat plan: heat plan in force.
@@ -189,12 +189,12 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 ### Modelled figures
 
 - Rain in the last 30 days4 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days13.8 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Reference evapotranspiration, last 7 days14 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - Highest vapour pressure deficit, last 7 days1.28 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.313 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- River flow at the nearest model river cell82.37 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
+- Soil moisture in the top metre0.311 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell76.98 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 25 December 2026; soil moisture for 25 December 2026 (it is published a few days behind); river flow for 26 December 2026.
+Weather to 26 December 2026; soil moisture for 26 December 2026 (it is published a few days behind); river flow for 27 December 2026.
 
 What these figures are not
 

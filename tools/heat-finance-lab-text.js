@@ -2,6 +2,7 @@
 // question come from one identity (LAB, defined in fund/heat-finance-lab/c2c-core.js, via tools/heat-finance-lab-identity.js).
 // Re-exports the cases, weeks and review modules so a builder or check reads one place.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const { CASES, ORDER } = require("./heat-finance-lab-cases-text.js");
 const { WEEKS, TRANSFER, GATES } = require("./heat-finance-lab-weeks-text.js");
 const R = require("./heat-finance-lab-review-text.js");
@@ -178,10 +179,10 @@ function forDocs(id) {
 
 // for llms-full.txt and the Markdown twin: a plain description that never repeats a fixture figure as a fact
 function llms() {
-  const lines = [`## ${PAGE.title}`, "", `${PAGE.question} ${PAGE.descriptor}`, "", PAGE.description, "", PAGE.transfer, "", `${PAGE.pilot} ${PAGE.notAdvice}`, "", `Start: https://beattheheat.asia${BASE}`, "", `### ${cap(NCASES)} financing challenges (illustrative)`];
-  ORDER.forEach(id => lines.push(`- [${CASES[id].title}](https://beattheheat.asia${BASE}cases/${id}/): ${CASES[id].teaches}`));
+  const lines = [`## ${PAGE.title}`, "", `${PAGE.question} ${PAGE.descriptor}`, "", PAGE.description, "", PAGE.transfer, "", `${PAGE.pilot} ${PAGE.notAdvice}`, "", `Start: ${ORIGIN.SITE}${BASE}`, "", `### ${cap(NCASES)} financing challenges (illustrative)`];
+  ORDER.forEach(id => lines.push(`- [${CASES[id].title}](${ORIGIN.SITE}${BASE}cases/${id}/): ${CASES[id].teaches}`));
   lines.push("", `### ${cap(NWEEKS)} weeks of applied learning (60 learning hours: 18 hours of instruction, 42 of application)`);
-  WEEKS.forEach(w => lines.push(`- [W${String(w.n).padStart(2, "0")} ${w.title}](https://beattheheat.asia${BASE}weeks/${w.id}/): ${w.capability}${w.gate ? ` Gate ${w.gate.slice(1)}.` : ""}`));
+  WEEKS.forEach(w => lines.push(`- [W${String(w.n).padStart(2, "0")} ${w.title}](${ORIGIN.SITE}${BASE}weeks/${w.id}/): ${w.capability}${w.gate ? ` Gate ${w.gate.slice(1)}.` : ""}`));
   lines.push("", "### Method", ...R.METHOD.conventions.map(x => `- ${x}`), "", R.METHOD.limits, "");
   return lines.join("\n");
 }

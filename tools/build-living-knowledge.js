@@ -14,7 +14,7 @@
 // plus md() for llms-full.txt and context() for linked pages. Rules: living-knowledge/lk-core.js. Words: tools/living-knowledge-text.js.
 "use strict";
 const fs = require("fs"), path = require("path");
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 const M = require("./living-knowledge.js"), C = require("../living-knowledge/lk-core.js"), T = require("./living-knowledge-text.js");
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const fmt = d => d ? new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }) : "Not yet";

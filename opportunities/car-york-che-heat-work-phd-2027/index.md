@@ -1,9 +1,9 @@
 Title: PhD studentship 2027/28: Heat, work and adaptation, the economics of a warming South Asia (University of York, Centre for Health Economics)
 Address: https://beattheheat.asia/opportunities/car-york-che-heat-work-phd-2027/
-Updated: 2026-10-01
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
-> Studentship or funded PhD at University of York, Centre for Health Economics. University of York, United Kingdom; the topic is South Asia. Part-time and distance study are not offered.. Deadline: 15 January 2027, 16:00 UTC · 20 days left. One of its six topics is heat, work and adaptation in South A
+> Studentship or funded PhD at University of York, Centre for Health Economics. University of York, United Kingdom; the topic is South Asia. Part-time and distance study are not offered.. Deadline: 15 January 2027, 16:00 UTC · 19 days left. One of its six topics is heat, work and adaptation in South A
 
 [Heat Opportunities](https://beattheheat.asia/opportunities/) · Studentship or funded PhD
 
@@ -15,7 +15,7 @@ Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
 One studentship is offered across six topic areas; the fifth is heat, work and adaptation in South Asia. Choosing the heat topic does not set the studentship aside for it.
 
-**Deadline**: 15 January 2027, 16:00 UTC · 20 days leftAs published: “No later than 15 January 2027 before 4pm (UTC)”
+**Deadline**: 15 January 2027, 16:00 UTC · 19 days leftAs published: “No later than 15 January 2027 before 4pm (UTC)”
 
 **Location**: University of York, United Kingdom; the topic is South Asia. Part-time and distance study are not offered. On site
 
@@ -34,7 +34,7 @@ One studentship is offered across six topic areas; the fifth is heat, work and a
 **How to apply**: Through the University of York, as the notice describes, quoting the topic.
 
 [View official listing](https://www.york.ac.uk/che/news/news-2026/phd-studentship-advert-2027/)
-[Share on WhatsApp](https://wa.me/?text=PhD%20studentship%202027%2F28%3A%20Heat%2C%20work%20and%20adaptation%2C%20the%20economics%20of%20a%20warming%20South%20Asia%2C%20University%20of%20York%2C%20Centre%20for%20Health%20Economics%0ALocation%3A%20University%20of%20York%2C%20United%20Kingdom%3B%20the%20topic%20is%20South%20Asia.%20Part-time%20and%20distance%20study%20are%20not%20offered.%0ADeadline%3A%2015%20January%202027%2C%2016%3A00%20UTC%20%C2%B7%2020%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-york-che-heat-work-phd-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=PhD%20studentship%202027%2F28%3A%20Heat%2C%20work%20and%20adaptation%2C%20the%20economics%20of%20a%20warming%20South%20Asia%2C%20University%20of%20York%2C%20Centre%20for%20Health%20Economics%0ALocation%3A%20University%20of%20York%2C%20United%20Kingdom%3B%20the%20topic%20is%20South%20Asia.%20Part-time%20and%20distance%20study%20are%20not%20offered.%0ADeadline%3A%2015%20January%202027%2C%2016%3A00%20UTC%20%C2%B7%2019%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-york-che-heat-work-phd-2027%2F)
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 

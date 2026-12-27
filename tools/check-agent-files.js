@@ -1,8 +1,9 @@
 // Common Shade: checks the machine-readable doors (tools/build-agent-files.js). Each failure says what to fix.
 //   node tools/check-agent-files.js
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 let bad = 0; const ok = m => console.log("  ok  ", m), no = m => { bad++; console.log("  FAIL", m); };
 const read = f => fs.readFileSync(path.join(ROOT, f), "utf8"), has = f => fs.existsSync(path.join(ROOT, f));
 const jsonOf = f => { try { return JSON.parse(read(f)); } catch (e) { no(`${f} is missing or not valid JSON. Run node tools/build-static.js.`); return null; } };
@@ -59,7 +60,7 @@ imgs.length ? no(`${imgs.length} home-page image(s) have no alt attribute`) : ok
     else if (sect && l.trim() && !/^- \[[^\]]+\]\([^)\s]+\)(: \S.*)?$/.test(l)) probs.push(`line ${i + 1} in "${sect}" is not "- [name](url): note" ("${l.slice(0, 60)}")`);
   });
   if (heads[heads.length - 1] !== "Optional") probs.push(`"Optional" is not the last section (last is "${heads[heads.length - 1]}")`);
-  const links = [...read("llms.txt").matchAll(/\]\((https:\/\/beattheheat\.asia[^)\s]*)\)/g)].map(m => m[1]);
+  const links = [...read("llms.txt").matchAll(new RegExp(String.raw`\]\((https:\/\/${ORIGIN.HOST_RE}[^)\s]*)\)`, "g"))].map(m => m[1]);
   const html = links.filter(u => /\/(#.*)?$/.test(u)), gone = links.filter(u => !has(u.slice(SITE.length).replace(/^\//, "").split("#")[0] || "index.md"));
   if (html.length) probs.push(`${html.length} link(s) to HTML pages rather than their Markdown copies, e.g. ${html[0]} (llmsTidy in build-agent-files.js rewrites them when the twin exists)`);
   if (gone.length) probs.push(`${gone.length} link(s) to files that do not exist, e.g. ${gone[0]}`);

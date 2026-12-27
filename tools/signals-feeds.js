@@ -5,8 +5,9 @@
 // - ics(): /signals/calendar.ics, scheduled steps (a rule taking effect, a plan's start) and the next El Niño bulletin.
 //   Reaching a date shows nothing about compliance; each event says so.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const SM = require("./signals-model.js");
-const SITE = "https://beattheheat.asia", WINDOW = 45, AHEAD = 120;
+const SITE = require("./site-origin.js").SITE, WINDOW = 45, AHEAD = 120;
 
 const addDays = (iso, n) => { const d = new Date(iso + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 const full = d => /^\d{4}-\d{2}-\d{2}$/.test(d);
@@ -41,14 +42,14 @@ function atom(D, today, lede) {
   <subtitle>${x(lede)}</subtitle>
   <link rel="alternate" type="text/html" href="${SITE}/signals/"/>
   <link rel="self" type="application/atom+xml" href="${SITE}/signals/feed.xml"/>
-  <id>${SITE}/signals/</id>
+  <id>${ORIGIN.ID}/signals/</id>
   <updated>${updated}T00:00:00Z</updated>
   <author><name>Common Shade</name><uri>${SITE}/</uri></author>
   <rights>CC BY 4.0</rights>
 ${rows.map(({ s, at }) => `  <entry>
     <title>${x(s.title)}</title>
     <link rel="alternate" type="text/html" href="${SITE}/signals/#${x(s.id)}"/>
-    <id>${SITE}/signals/#${x(s.id)}</id>
+    <id>${ORIGIN.ID}/signals/#${x(s.id)}</id>
     <updated>${at}T00:00:00Z</updated>
     <category term="${x(s.kind)}"/>
     <summary>${x(s.summary)} Who: ${x(s.who)}. Where: ${x(s.where)}. Latest development: ${x(SM.date(SM.latest(s, today) || s.date))}. Evidence states, sources and what is not known are on the record.</summary>
@@ -69,10 +70,10 @@ function ics(D, today, enso) {
   const stamp = today.replace(/-/g, "") + "T000000Z", ev = [];
   for (const s of D.signals) for (const d of s.deliverables || []) for (const m of d.milestones || []) {
     if (!(m.scheduled && full(m.date) && m.date > today)) continue;
-    ev.push({ uid: `${s.id}--${d.id}--${m.id}@beattheheat.asia`, date: m.date, title: `${SM.STEPS[m.step].label}: ${d.what}`,
+    ev.push({ uid: `${s.id}--${d.id}--${m.id}@${ORIGIN.ID_HOST}`, date: m.date, title: `${SM.STEPS[m.step].label}: ${d.what}`,
       desc: `${s.title}. ${m.note ? m.note.replace(/\.?\s*$/, ".") + " " : ""}${/complian|applied/i.test(m.note || "") ? "" : "Reaching this date does not by itself show the rule or plan is being applied. "}Record: ${SITE}/signals/#${s.id}--${d.id}--${m.id}`, url: `${SITE}/signals/#${s.id}--${d.id}--${m.id}` });
   }
-  if (enso && enso.status && full(enso.status.next || "") && enso.status.next > today) ev.push({ uid: `enso-next-${enso.status.next}@beattheheat.asia`, date: enso.status.next,
+  if (enso && enso.status && full(enso.status.next || "") && enso.status.next > today) ev.push({ uid: `enso-next-${enso.status.next}@${ORIGIN.ID_HOST}`, date: enso.status.next,
     title: `Next scheduled bulletin: ${enso.status.issuer}, ${enso.status.bulletin}`, desc: `The El Niño watch on Signals is reviewed against each new bulletin. ${SITE}/signals/#el-nino-watch`, url: `${SITE}/signals/#el-nino-watch` });
   ev.sort((a, b) => a.date.localeCompare(b.date) || a.uid.localeCompare(b.uid));
   return { text: calendar("Common Shade: Signals, scheduled dates", "Dates that commitments tracked on Common Shade's Signals are scheduled to reach, and the next El Niño bulletin. A date reached is not evidence of implementation.", ev, stamp), n: ev.length };
@@ -86,6 +87,6 @@ function calendar(name, desc, ev, stamp) {
 }
 // the dates a month's briefing looks ahead to: only those an issuer has announced (data/site/signals-editions)
 const aheadIcs = (E, url) => calendar(`Common Shade: ${E.ahead.month}, dates announced`, `Dates that issuers have announced for ${E.ahead.month}, from the ${E.title}. Open questions in the briefing carry no date.`,
-  E.ahead.dates.map(d => ({ uid: `edition-${E.id}-${d.id}@beattheheat.asia`, date: d.date, title: `${d.issuer}: ${d.what}`, desc: `${d.use} Briefing: ${SITE}${url}#ahead`, url: `${SITE}/signals/#${d.record}` })), E.checked.replace(/-/g, "") + "T000000Z");
+  E.ahead.dates.map(d => ({ uid: `edition-${E.id}-${d.id}@${ORIGIN.ID_HOST}`, date: d.date, title: `${d.issuer}: ${d.what}`, desc: `${d.use} Briefing: ${SITE}${url}#ahead`, url: `${SITE}/signals/#${d.record}` })), E.checked.replace(/-/g, "") + "T000000Z");
 
 module.exports = { moved, between, atom, ics, aheadIcs, WINDOW, AHEAD };

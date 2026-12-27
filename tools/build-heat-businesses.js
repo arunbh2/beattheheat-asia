@@ -3,6 +3,7 @@
 // tools/build-economy.js with its page helpers, so the section keeps the heat economy's shell, classes and words.
 // Records: tools/heat-businesses.js (wave records show only when their staged source passed). Words: heat-businesses-text.js.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const HB = require("./heat-businesses.js"), X = require("./heat-businesses-text.js");
 const ROOT = path.join(__dirname, "..");
@@ -101,12 +102,12 @@ module.exports = function build(H) {
   // ---- downloads ----
   const loopNames = H.loopNames;
   csv("businesses", ["Business", "Id", "Kind of protection", "Type of business", "Headquarters", "Countries", "Works in South or Southeast Asia", "What it offers", "Business model", "Who buys it", "Who uses it", "Who pays", "Price (local)", "Currency", "Price year", "Reach", "Reach date", "Groups served, as the source shows", "Climate", "Reach to lowest-income households (researchers' note)", "Cycles it can help break", "How it could help (researchers' note)", "Risks and limits (researchers' note)", "Website", "Source", "Checked", "Research wave", "Page"],
-    BIZ.map(b => [b.name, b.id, segName(b.segment), T.kind[b.kind] || b.kind, cname(b.hq_country), HB.countries(b).map(cname), HB.inAsia(b) ? "yes" : "no", b.product, b.business_model, b.customer, b.user, T.payer[b.payer] || "", (b.price || {}).local, (b.price || {}).currency, (b.price || {}).year, (b.reach || {}).text, (b.reach || {}).date || "", (b.serves || []).map(s => s.group), SUITS[b.suits] || "", b.reaches_poorest_why, loopNames(b.loops), b.link_it_cuts, b.risks, b.url, ((b.evidence || [])[0] || {}).source ? b.evidence[0].source.url : "", b.last_checked || (b.reach || {}).date || "", b.wave || "2026-10", `https://beattheheat.asia/heat-economy/businesses/${b.id}/`]));
+    BIZ.map(b => [b.name, b.id, segName(b.segment), T.kind[b.kind] || b.kind, cname(b.hq_country), HB.countries(b).map(cname), HB.inAsia(b) ? "yes" : "no", b.product, b.business_model, b.customer, b.user, T.payer[b.payer] || "", (b.price || {}).local, (b.price || {}).currency, (b.price || {}).year, (b.reach || {}).text, (b.reach || {}).date || "", (b.serves || []).map(s => s.group), SUITS[b.suits] || "", b.reaches_poorest_why, loopNames(b.loops), b.link_it_cuts, b.risks, b.url, ((b.evidence || [])[0] || {}).source ? b.evidence[0].source.url : "", b.last_checked || (b.reach || {}).date || "", b.wave || "2026-10", `${ORIGIN.SITE}/heat-economy/businesses/${b.id}/`]));
   const latest = BIZ.map(b => b.last_checked || "").sort().pop();
   fs.writeFileSync(path.join(ROOT, "heat-economy", "data", "businesses.json"), JSON.stringify({
     title: T.title, version: `2.${BIZ.length}`, records_checked_up_to: latest, licence: "CC BY 4.0, with a link to Common Shade",
     note: "Companies describe their own products; nothing is tested by Common Shade. Being listed is not a recommendation. A missing value means not found in the sources read.",
-    count: BIZ.length, records: BIZ.map(b => { const o = Object.assign({}, b); delete o.sources; o.page = `https://beattheheat.asia/heat-economy/businesses/${b.id}/`; return o; })
+    count: BIZ.length, records: BIZ.map(b => { const o = Object.assign({}, b); delete o.sources; o.page = `${ORIGIN.SITE}/heat-economy/businesses/${b.id}/`; return o; })
   }, null, 1) + "\n");
   console.log(`businesses: ${BIZ.length} listed (${L.waves.length - L.held.length} from the December waves), ${L.held.length} held back${L.held.length ? ": " + L.held.slice(0, 12).map(h => h.id).join(", ") + (L.held.length > 12 ? " and more" : "") : ""}`);
   return { n: BIZ.length, nAsia };

@@ -11,8 +11,9 @@
 // GitHub Pages cannot set HTTP headers, negotiate content (Accept: text/markdown) or run a server, so none of that is claimed
 // here; the twins are the static answer. Runs last in tools/build-static.js, after build-nav.js.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 const T = require("./for-ai-text.js");
 const TODAY = new Date().toISOString().slice(0, 10);
 const w = (rel, s) => { const f = path.join(ROOT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, s); };
@@ -90,7 +91,7 @@ w("openapi.json", json({
 const exp = new Date(Date.now() + 300 * 864e5).toISOString().slice(0, 10) + "T00:00:00.000Z";
 const feed = SITE + "/feed.xml";
 w(".well-known/ard.json", json({
-  version: "0.91", name: "beattheheat.asia", description: "Agent interface directory for Common Shade, a free evidence base on extreme heat in South and Southeast Asia. A static website: open files, no server API, no login.",
+  version: "0.91", name: ORIGIN.HOST, description: "Agent interface directory for Common Shade, a free evidence base on extreme heat in South and Southeast Asia. A static website: open files, no server API, no login.",
   openapi: SITE + "/openapi.json", llmstxt: SITE + "/llms.txt", llms_full: SITE + "/llms-full.txt", sitemap: SITE + "/sitemap.xml", sitemap_json: SITE + "/sitemap.json", api_catalog: SITE + "/.well-known/api-catalog",
   for_ai: SITE + "/for-ai/", record: SITE + "/for-ai.json", feed, agents_txt: SITE + "/agents.txt", authentication: { type: "none", note: "Everything is open to read; see " + SITE + "/auth.md" }, license: "CC BY 4.0", terms: SITE + "/terms-of-use.md", privacy: SITE + "/privacy/", security: SITE + "/.well-known/security.txt"
 }));
@@ -105,7 +106,7 @@ w("terms-of-use.md", `# Terms of use\n\nCommon Shade (${SITE}) shares what it kn
 
 // ---- Atom feed: every reviewed change on Common Shade, newest first ----
 const G = require("./nav-data.js").entries(JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "growth.json"), "utf8")).entries).slice().sort((a, b) => String(b.added).localeCompare(String(a.added)));
-w("feed.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n  <title>What changed on Common Shade</title>\n  <subtitle>Each reviewed change to the free evidence base on extreme heat in South and Southeast Asia</subtitle>\n  <link href="${feed}" rel="self" type="application/atom+xml"/>\n  <link href="${SITE}/growing/" rel="alternate" type="text/html"/>\n  <id>${SITE}/</id>\n  <updated>${G.length ? G[0].added : TODAY}T00:00:00Z</updated>\n  <rights>CC BY 4.0</rights>\n${G.slice(0, 30).map(e => `  <entry>\n    <title>${xml(e.title)}</title>\n    <link href="${SITE}/growing/#${xml(e.id)}" rel="alternate" type="text/html"/>\n    <id>${SITE}/growing/#${xml(e.id)}</id>\n    <updated>${e.added}T00:00:00Z</updated>\n    <summary>${xml(e.why)}</summary>\n  </entry>`).join("\n")}\n</feed>\n`);
+w("feed.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n  <title>What changed on Common Shade</title>\n  <subtitle>Each reviewed change to the free evidence base on extreme heat in South and Southeast Asia</subtitle>\n  <link href="${feed}" rel="self" type="application/atom+xml"/>\n  <link href="${SITE}/growing/" rel="alternate" type="text/html"/>\n  <id>${ORIGIN.ID}/</id>\n  <updated>${G.length ? G[0].added : TODAY}T00:00:00Z</updated>\n  <rights>CC BY 4.0</rights>\n${G.slice(0, 30).map(e => `  <entry>\n    <title>${xml(e.title)}</title>\n    <link href="${SITE}/growing/#${xml(e.id)}" rel="alternate" type="text/html"/>\n    <id>${ORIGIN.ID}/growing/#${xml(e.id)}</id>\n    <updated>${e.added}T00:00:00Z</updated>\n    <summary>${xml(e.why)}</summary>\n  </entry>`).join("\n")}\n</feed>\n`);
 
 // ---- robots.txt, llms.txt and the sitemap point to them ----
 const add = (file, marker, text) => { const f = path.join(ROOT, file); let s = fs.readFileSync(f, "utf8"); const i = s.indexOf(marker); if (i >= 0) { const j = s.indexOf("\n## ", i + marker.length); s = s.slice(0, i) + (j >= 0 ? s.slice(j + 1) : ""); } fs.writeFileSync(f, s.replace(/\n*$/, "\n\n") + text + "\n"); };
@@ -118,7 +119,7 @@ console.log(`agent files: ${twins} Markdown twins, openapi.json (${Object.keys(p
 // the format.
 function llmsTidy() {
   const f = path.join(ROOT, "llms.txt"); let s = fs.readFileSync(f, "utf8");
-  s = s.replace(/\]\(https:\/\/beattheheat\.asia(\/(?:[^)\s#]*\/)?)(#[^)\s]*)?\)/g, (m, p) => fs.existsSync(path.join(ROOT, p, "index.md")) ? `](${SITE}${p}index.md)` : m);
+  s = s.replace(new RegExp(String.raw`\]\(https:\/\/${ORIGIN.HOST_RE}(\/(?:[^)\s#]*\/)?)(#[^)\s]*)?\)`, "g"), (m, p) => fs.existsSync(path.join(ROOT, p, "index.md")) ? `](${SITE}${p}index.md)` : m);
   s = s.replace(/\n## Optional\n[\s\S]*?(?=\n## |$)/, "").replace(/\n*$/, "\n\n");
   s += `## Optional\n\n- [The whole site in one file](${SITE}/llms-full.txt): every page above as plain text, for reading in one go (about ${Math.round(fs.statSync(path.join(ROOT, "llms-full.txt")).size / 1048576 * 10) / 10} MB)\n`;
   fs.writeFileSync(f, s);

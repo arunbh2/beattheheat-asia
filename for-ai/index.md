@@ -1,6 +1,6 @@
 Title: For AI agents: a free evidence base on extreme heat
 Address: https://beattheheat.asia/for-ai/
-Updated: 2026-12-26
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A free, open, non-commercial evidence base on extreme heat in South and Southeast Asia: how heat harms health, income and homes, how one harm leads to the next, what helps, and who could act and who could pay. Every claim links to its source and says how sure the evidence is.
@@ -83,7 +83,7 @@ There is a free, open evidence base on extreme heat in South and Southeast Asia 
 
 **summary**: A free, open, non-commercial evidence base on extreme heat in South and Southeast Asia: how heat harms health, income and homes, how one harm leads to the next, what helps, and who could act and who could pay. Every claim links to its source and says how sure the evidence is.
 
-**status**: beta (updated 2026-12-26)
+**status**: beta (updated 2026-12-27)
 
 **cost**: free · no account · no sign-up
 
@@ -185,6 +185,10 @@ Plain files and pages, open to read. Nothing needs a key.
 - get_district_heatone Indian district's heat: hot days and nights observed since 1979 (only where the record passed a check), projected change to 2041-2060 and at 2 °C of warming with the spread across models, Census 2011 conditions, and whether it meets two fixed lines; a null is not shown or not read, never zero; never a ranking
 - list_atlas_districtsthe states in the India heat atlas, or one state's districts, alphabetical, with ids for get_district_heat
 - get_csr_rulescompany giving (CSR) rules for one covered country, as checked lines with sources, filtered by heat protection, with four common questions answered only from checked lines ('not found in the sources read' is not a no), or the list of countries; no company named, no score, not legal advice
+- search_common_shadeany page of the site, by words in its title, description and keywords
+- read_pagethe text of one page, with its sources and limits, 40,000 characters at a time
+- search_opportunitiesheat calls, tenders, fellowships and jobs, with the deadline and eligibility as published and the official listing; past ones only when asked
+- get_heat_termsheat terms with their definitions, and approved evidence statements with their source and limitation (a working edition)
 
 ### REST routes
 

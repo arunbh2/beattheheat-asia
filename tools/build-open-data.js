@@ -6,7 +6,7 @@
 // /data/live/wmo-warnings.json by sources/open-data/warnings.js; without JavaScript the copy from the build shows.
 "use strict";
 const fs = require("fs"), path = require("path");
-const ROOT = path.join(__dirname, ".."), LIVE = path.join(ROOT, "data", "live"), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), LIVE = path.join(ROOT, "data", "live"), SITE = require("./site-origin.js").SITE;
 const { FEEDS, REGIONS } = require("./open-data/feeds.js");
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const day = iso => { if (!iso) return "not yet fetched"; const d = new Date(iso); return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };

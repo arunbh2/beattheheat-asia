@@ -7,10 +7,11 @@
 // (fetched_at alone is not a change), so a scheduled run with nothing new commits nothing; fetched_at is therefore the
 // date the content last changed, and checked_at the last attempt that changed the file.
 "use strict";
+const ORIGIN = require("../site-origin.js");
 const fs = require("fs"), path = require("path");
 const { FEEDS } = require("./feeds.js");
 const OUT = path.join(__dirname, "..", "..", "data", "live");
-const UA = "CommonShade-open-data/1.0 (+https://beattheheat.asia/sources/open-data/)";
+const UA = "CommonShade-open-data/1.0 (+" + ORIGIN.SITE + "/sources/open-data/)";
 
 async function get(url, kind, tries = 3) {
   let last;

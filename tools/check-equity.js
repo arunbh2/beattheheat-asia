@@ -11,6 +11,7 @@
 //      words, no clinical calculator, routes and anchors kept (#rec-buddy, #plan-step-6, #taxonomy)
 //   node tools/check-equity.js
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const EQ = require("./equity-taxonomy.js"), G = require("./source-gate.js"), H = require("./health-equity-text.js");
@@ -71,7 +72,7 @@ ok(/a policy step is not funded action|No funding milestone recorded/.test(sigCa
 const pages = ["heat-health-and-equity", "home-is-also-the-workplace", "care-through-heat", "rest-without-losing-income"];
 for (const p of pages) {
   const h = read(p + "/index.html"), t = text(h).replace("none assigns anyone a risk score", "");
-  ok(new RegExp(`<link rel="canonical" href="https://beattheheat.asia/${p}/">`).test(h), `/${p}/ has its canonical URL`);
+  ok(new RegExp(`<link rel="canonical" href="${ORIGIN.SITE}/${p}/">`).test(h), `/${p}/ has its canonical URL`);
   ok(!/\b(pregnancy[- ]safe|newborn[- ]safe|tenant[- ]safe|gender[- ]equitable|clinically approved|risk score|vulnerability score)\b/i.test(t), `/${p}/ uses no certification labels or scores`);
   ok(!/\bshould\b|\bmust\b|—/i.test(t), `/${p}/ keeps the site's voice`);
 }
@@ -83,6 +84,6 @@ ok(/id="rec-buddy"/.test(fh) && !/None noted\./.test(fh) && /Recommended practic
 const plan = read("plan/index.html");
 ok(/id="plan-step-6"/.test(plan) && /id="plan-equity-check"/.test(plan) && /not part of WHO’s guidance/.test(plan), "the plan's step 6 keeps its anchor and labels the equity check as Common Shade's, not WHO's");
 ok(/id="taxonomy"/.test(read("heat-health-and-equity/index.html")), "the route page holds the shared provisions at #taxonomy");
-const sm = read("sitemap.xml"); ok(pages.every(p => sm.includes(`<loc>https://beattheheat.asia/${p}/</loc>`)), "the sitemap lists the four pages");
+const sm = read("sitemap.xml"); ok(pages.every(p => sm.includes(`<loc>${ORIGIN.SITE}/${p}/</loc>`)), "the sitemap lists the four pages");
 console.log(bad ? `equity check: ${bad} failing` : "equity check passed: taxonomy, solutions labels, plan review, reach panels, pages and anchors");
 process.exit(bad ? 1 : 0);

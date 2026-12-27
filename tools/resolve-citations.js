@@ -8,12 +8,13 @@
 // reference with no such match keeps no link, is not checked, and never counts as confirmed.
 // Usage: node tools/resolve-citations.js 2026-12-some-batch     (a no-op for a batch with nothing to resolve)
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const batch = process.argv[2];
 if (!/^\d{4}-\d{2}(-[a-z0-9-]+)?$/.test(batch || "")) { console.error("usage: node tools/resolve-citations.js YYYY-MM[-topic]"); process.exit(2); }
 const DIR = path.join(__dirname, "..", "data", "inbox", batch);
 const files = fs.existsSync(DIR) ? fs.readdirSync(DIR).filter(f => f.endsWith(".json") && !f.startsWith("_") && f !== "link-check.json") : [];
-const UA = "CommonShadeSourceCheck/1.0 (+https://beattheheat.asia/for-ai/)";   // a named client, with no person's details
+const UA = "CommonShadeSourceCheck/1.0 (+" + ORIGIN.SITE + "/for-ai/)";   // a named client, with no person's details
 
 async function getJson(u) {
   const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 30000);

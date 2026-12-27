@@ -10,6 +10,7 @@
 //   writes, /save.js is core.js plus save-ui.js, and the entry points (Start here, drawer, footer, homepage, search) exist.
 // The browser journeys, including "reading never writes the plan", are in tools/check-my-ui.js.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs");
 const path = require("path");
 const ROOT = path.join(__dirname, "..");
@@ -77,7 +78,7 @@ eq(M.primary(Object.assign({}, m0, { plan: { state: "work", kind: "actions" }, l
 eq(M.primary(Object.assign({}, m0, { followups: [{ group: "overdue" }], listings: [{ boundary: "x" }] })).kind, "followup", "primary: an overdue follow-up first");
 // the weekly note is private by default
 const SECRET = "Ask the finance secretary about the reserve line";
-const week = { from: "2026-12-14", to: "2026-12-20", items: [{ group: "today", date: "2026-12-14", private: true, plain: "A funding follow-up from your plan", text: "Funding follow-up: " + SECRET, href: "https://beattheheat.asia/plan/#plan-fin" }], changes: 1, unchecked: 0 };
+const week = { from: "2026-12-14", to: "2026-12-20", items: [{ group: "today", date: "2026-12-14", private: true, plain: "A funding follow-up from your plan", text: "Funding follow-up: " + SECRET, href: ORIGIN.SITE + "/plan/#plan-fin" }], changes: 1, unchecked: 0 };
 const weekRule = fn => !fn(week, false).includes(SECRET) && fn(week, true).includes(SECRET);
 ok(weekRule(M.weekText), "the weekly note leaves a follow-up's words out unless the reader ticks the option");
 ok(!weekRule((w, d) => w.items.map(i => i.text).join("\n")), "negative control: a note that always prints the follow-up's words is caught");
@@ -116,7 +117,7 @@ ok(page.includes("Keep the places, evidence and decisions you want to come back 
 ok(["Find a city", "Open the Solutions Library", "Find a call or tender", "Open or start a plan"].every(t => page.includes(t)), "/my/: the three routes and the plan link");
 ok(/data-cs-template="tool" data-cs-variant="workspace"/.test(page) && /class="skip-link"/.test(page) && /<noscript>/.test(page), "/my/: tool template, skip link, a no-script line");
 ok(!/class="cs-sh\b|class="cs-sh /.test(page), "/my/: no share panel on a reader's own workspace");
-["#work", "#changes", "#saved", "#week", "#manage", "#transfer"].forEach(a => ok(page.includes(`id="${a.slice(1)}"`), `/my/ has ${a}`));
+["#work", "#changes", "#saved", "#week", "#manage", "#backup", "#transfer"].forEach(a => ok(page.includes(`id="${a.slice(1)}"`), `/my/ has ${a}`));
 const NAVJS = require("./site-nav.js").JS;
 ok(/csn-d__my/.test(NAVJS) && /Return to saved work/.test(NAVJS) && (NAVJS.match(/myLink\(\)/g) || []).length >= 3, "Start here: My Common Shade in the chooser and the path view");
 ok(/csn__dend[\s\S]{0,400}href="\/my\/"\$\{here\("\/my\/"\)\}/.test(R("tools/site-nav.js")), "drawer: My Common Shade in the utility area");

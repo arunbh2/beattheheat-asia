@@ -11,11 +11,12 @@
 // Runs on GitHub (.github/workflows/funding-weekly.yml), where the sources can be reached. No paid keys. Respects each
 // source's limits: one request per source per run (two for paged APIs), a plain user agent, no logins.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), DIR = path.join(ROOT, "data", "funding"), OUT = path.join(DIR, "candidates");
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > -1 ? process.argv[i + 1] : d; };
 const DRY = process.argv.includes("--dry-run"), ONLY = (arg("--only", "") || "").split(",").filter(Boolean), DAYS = Math.min(90, Math.max(1, +arg("--days", 21) || 21));
-const UA = { "User-Agent": "Mozilla/5.0 (compatible; Common Shade funding; +https://beattheheat.asia/heat-economy/money/)", "Accept": "application/json, application/rss+xml, application/xml;q=0.9, */*;q=0.5" };
+const UA = { "User-Agent": "Mozilla/5.0 (compatible; Common Shade funding; +" + ORIGIN.SITE + "/heat-economy/money/)", "Accept": "application/json, application/rss+xml, application/xml;q=0.9, */*;q=0.5" };
 // heat relevance, a hint for the reviewer: direct words, or a related remit that may have a heat application
 const DIRECT = /\b(extreme heat|heat ?waves?|heat[- ]health|heat stress|heat illness|heatstroke|heat action plan|urban heat|heat resilien\w*|heat risk|(?:sustainable|passive|clean|space|urban|efficient|affordable) cooling|cooling (?:cent(?:re|er)s?|action plans?|shelters?|stations?)|cold[- ]chains?|thermal comfort|wet[- ]bulb|wbgt|passive cooling|cool roofs?)\b/i;
 const ADJ = /\b(climate (and|&) health|climate[- ]health|occupational (safety|health)|worker (health|safety)|early warning|anticipatory action|urban resilience|climate adaptation|adaptation|social protection|informal (workers?|sector|economy)|nature[- ]based solutions?|urban greening|disaster risk|resilien(ce|t) cities|public health)\b/i;

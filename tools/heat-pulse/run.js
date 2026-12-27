@@ -15,9 +15,10 @@
 //   node tools/heat-pulse/run.js            collect and write
 //   node tools/heat-pulse/run.js --dry-run  collect and print, write nothing
 "use strict";
+const ORIGIN = require("../site-origin.js");
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..", ".."), OUT = path.join(ROOT, "data", "live", "heat-pulse.json");
-const UA = "CommonShade-heat-pulse/1.0 (+https://beattheheat.asia/sources/open-data/)";
+const UA = "CommonShade-heat-pulse/1.0 (+" + ORIGIN.SITE + "/sources/open-data/)";
 
 const SEEDS = ["Heat_wave", "Heat_stroke", "Wet-bulb_temperature", "Oral_rehydration_therapy"];
 // language editions for the covered countries' main languages (Wikipedia codes); English is read too
@@ -144,7 +145,7 @@ async function collect() {
 const META = {
   feed: "heat-pulse", title: "Public attention to heat (news and Wikipedia)",
   source: "Common Shade's heat news feed (regional outlets' RSS feeds, /news/); Wikimedia Analytics pageviews API (Wikipedia)",
-  url: "https://beattheheat.asia/news/",
+  url: ORIGIN.SITE + "/news/",
   licence: "Counts from Common Shade's news feed, CC BY 4.0. Wikimedia pageview data: CC0. Compiled by Common Shade, CC BY 4.0.",
   cadence: "weekly",
   coverage_note: "Counts of news headlines and of Wikipedia reading, not of heat or of harm. News counts follow the outlets the site's feed reads, mostly English-language and national, which keeps two weeks and at most 60 headlines at a time (older ones are kept in its archive); a headline names a city only sometimes, and a name shared with another place is counted too. Wikipedia figures are per language edition, read worldwide, never a city's. Both lean towards connected, literate and urban readers; they miss private messaging, radio, television, most social media and the people most exposed to heat who are offline. A rise is a change in attention, not a measure of heat.",

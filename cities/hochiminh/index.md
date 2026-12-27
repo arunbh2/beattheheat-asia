@@ -1,6 +1,6 @@
 Title: Extreme heat in Ho Chi Minh City: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/hochiminh/
-Updated: 2026-12-26
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Viet Nam’s largest city, where heat radiates from crowded streets onto people who work outdoors. Heat plan: parts in place, no full plan found.
@@ -169,13 +169,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- Rain in the last 30 days47.6 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days31.8 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- Highest vapour pressure deficit, last 7 days3.2 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.366 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- River flow at the nearest model river cell0.05 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days47.4 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days33.2 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days3.21 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.365 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell0.02 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 25 December 2026; soil moisture for 25 December 2026 (it is published a few days behind); river flow for 26 December 2026.
+Weather to 26 December 2026; soil moisture for 26 December 2026 (it is published a few days behind); river flow for 27 December 2026.
 
 What these figures are not
 

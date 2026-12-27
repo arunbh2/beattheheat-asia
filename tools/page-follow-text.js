@@ -8,7 +8,7 @@
 //   open questions sent to the learning agenda (data/site/learning.json), and an Atom feed of each page's changes
 // Counts are read at build time, never typed. A place a page does not name is "Not found yet", describing the page.
 "use strict";
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 
 // the fourteen pages, in menu order, with their short names and the Signals topics their "Moving now" reads
 const PAGES = [

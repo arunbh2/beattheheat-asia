@@ -5,5 +5,8 @@ compatibility_date = "2025-12-01"
 compatibility_flags = ["nodejs_compat"]
 workers_dev = true
 
-# Once beattheheat.asia's DNS is on Cloudflare, uncomment to serve the API at its own address:
-# routes = [{ pattern = "api.beattheheat.asia", custom_domain = true }]
+# Uncomment once beattheheat.asia is Active on Cloudflare and the workers.dev address has been tested:
+# routes = [{ pattern = "api.commonshade.asia", custom_domain = true }]
+
+# After the site has moved and beattheheat.asia is on Cloudflare, add this so /saved-work/ keeps answering there (see docs/site-origin.md):
+# { pattern = "beattheheat.asia/saved-work*", zone_name = "beattheheat.asia" }

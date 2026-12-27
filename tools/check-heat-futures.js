@@ -11,6 +11,7 @@
 //      or costs, canonical without parameters, sources passed
 //   node tools/check-heat-futures.js
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const F = require("../heat-futures/futures-core.js"), HS = require("./heat-interactives-sources.js");
@@ -66,7 +67,7 @@ ok(F.toQuery(g1.sel, g1.prot, g1.later) === "city=dhaka&ind=tr26&sc=ssp370&per=2
 
 // ---- 5. the page ----
 const html = fs.readFileSync(path.join(ROOT, "heat-futures", "index.html"), "utf8"), text = html.replace(/<!--csn-->[\s\S]*?<!--\/csn-->/g, "").replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, "").replace(/<[^>]+>/g, " ");
-ok(/<link rel="canonical" href="https:\/\/beattheheat\.asia\/heat-futures\/">/.test(html), "canonical URL without parameters");
+ok(new RegExp(String.raw`<link rel="canonical" href="https:\/\/${ORIGIN.HOST_RE}\/heat-futures\/">`).test(html), "canonical URL without parameters");
 ok(/Projected/.test(text) && /Illustrative/.test(text) && /Observed/.test(text), "the three evidence labels are explained");
 ok(/Around 2050: average for 2040–2059/.test(text) && /no 2035 window/.test(text), "time windows are labelled as 20-year averages, and the missing 2035 window is said plainly");
 ok(!/business as usual|most likely scenario|current policies|uninhabitable|collapse score|countdown/i.test(text.replace("none is called “business as usual”", "")), "no “business as usual”, “most likely”, “uninhabitable” or collapse wording");
@@ -74,6 +75,6 @@ ok(!/\d+(\.\d+)?\s?% (chance|probability|likely)/i.test(text), "no probability a
 ok(!/\b(deaths? (avoided|prevented)|lives saved|lost work hours|income loss(es)? of|US\$|cost of \d)/i.test(text), "no deaths, work hours, income losses or costs estimated");
 ok(/not illness, deaths or costs/.test(text), "the coverage measure says what it is not");
 for (const k of ["cckp", "ipcc-spm"]) ok(HS.passed(k), `source ${k} passed the content check`);
-ok(fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8").includes("<loc>https://beattheheat.asia/heat-futures/</loc>"), "the sitemap lists the page");
+ok(fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8").includes("<loc>" + ORIGIN.SITE + "/heat-futures/</loc>"), "the sitemap lists the page");
 console.log(bad ? `heat futures check: ${bad} failing` : "heat futures check passed: data, protection model, separation, address, page wording and sources");
 process.exit(bad ? 1 : 0);
