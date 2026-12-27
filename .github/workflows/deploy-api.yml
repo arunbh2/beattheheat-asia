@@ -1,9 +1,11 @@
 # Deploys the partner API and MCP server (workers/api/) to Cloudflare's free Workers plan, only when someone presses
 # "Run workflow" in the Actions tab. It needs two repository secrets, set once by the site owner:
-#   CLOUDFLARE_API_TOKEN   a token made from Cloudflare's "Edit Cloudflare Workers" template
+#   CLOUDFLARE_API_TOKEN   a custom token with two permissions on this one account: Workers Scripts (edit) and Account
+#                          Settings (read). It needs no zone, DNS, storage or billing permission.
 #   CLOUDFLARE_ACCOUNT_ID  the Account ID shown in Cloudflare under Workers & Pages
-# It rebuilds the data bundle from the site's own files, runs the Worker's tests, deploys, then checks that /v1/meta and
-# the MCP tool list answer at the new address and writes that address in the run summary. It commits nothing back.
+# It rebuilds the data bundle from the site's own files, runs the Worker's tests, deploys, then runs
+# tools/check-api-live.js at the new address (the MCP protocol, every tool, citations, the taxonomy and its connections) and
+# writes the result in the run summary. Where api.commonshade.asia is attached, it is checked too. It commits nothing back.
 name: Deploy partner API
 on:
   workflow_dispatch:
@@ -50,7 +52,7 @@ jobs:
             if grep -qi "workers.dev subdomain\|register a workers.dev" deploy.log; then
               echo "::error::This Cloudflare account has no workers.dev subdomain yet. In Cloudflare, open Workers & Pages once and choose a subdomain when asked, then run this again."
             elif grep -qi "authentication\|10000\|not authorized\|Unauthorized" deploy.log; then
-              echo "::error::Cloudflare refused the token. Make a new one from the 'Edit Cloudflare Workers' template, replace the CLOUDFLARE_API_TOKEN secret, then run this again."
+              echo "::error::Cloudflare refused the token. Check that it has Workers Scripts (edit) and Account Settings (read) on this account and has not expired; make a new one if needed, replace the CLOUDFLARE_API_TOKEN secret, then run this again."
             else
               echo "::error::The deploy failed; the lines above say why."
             fi
@@ -59,23 +61,31 @@ jobs:
           url=$(grep -oE 'https://[a-zA-Z0-9.-]+\.workers\.dev' deploy.log | head -1)
           [ -n "$url" ] || { echo "::error::Deployed, but no workers.dev address was printed. Find it in Cloudflare under Workers & Pages > common-shade-api."; exit 1; }
           echo "API_URL=$url" >> "$GITHUB_ENV"
-      - name: Check it answers
+      - name: Check the protocol, every tool, citations and the taxonomy
+        working-directory: .
         run: |
-          sleep 10
-          meta=$(curl -fsS --retry 5 --retry-delay 5 --retry-all-errors "$API_URL/v1/meta")
-          echo "$meta" | node -e 'const j=JSON.parse(require("fs").readFileSync(0,"utf8")); if(!j.counts||!j._meta) process.exit(1); console.log("meta ok:", JSON.stringify(j.counts))'
-          tools=$(curl -fsS --retry 3 --retry-delay 5 -X POST "$API_URL/mcp" \
-            -H "content-type: application/json" -H "accept: application/json, text/event-stream" -H "mcp-protocol-version: 2025-06-18" \
-            -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}')
-          n=$(echo "$tools" | sed -n 's/^data: //p;/^{/p' | head -1 | node -e 'const j=JSON.parse(require("fs").readFileSync(0,"utf8")); console.log(j.result.tools.length)')
-          echo "MCP tools: $n"
-          [ "$n" -gt 0 ]
+          # a first deployment can take a few minutes to get its certificate
+          for i in $(seq 1 24); do curl -fsS -o /dev/null --max-time 10 "$API_URL/v1/meta" 2>/dev/null && break; sleep 10; done
+          set -o pipefail
+          node tools/check-api-live.js "$API_URL" | tee live.log
           {
             echo "## The partner API is answering"
             echo ""
             echo "- REST: $API_URL/v1/meta"
-            echo "- MCP: $API_URL/mcp ($n tools)"
+            echo "- MCP: $API_URL/mcp"
             echo "- OpenAPI: $API_URL/v1/openapi.json"
             echo ""
-            echo "Next: send this address to Claude, or set it in data/site/api.json with \"live\": true and today's date in \"confirmed\", then rebuild. /for-ai/ and /privacy/ show the address only then."
+            echo '```'
+            cat live.log
+            echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
+      - name: Check the custom address, where it is attached
+        working-directory: .
+        run: |
+          own=$(node -p 'require("./data/site/origin.json").api')
+          if curl -sS -o /dev/null --max-time 20 "$own/v1/meta"; then
+            node tools/check-api-live.js "$own"
+            echo "- $own passed the same checks" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "- $own is not attached yet" >> "$GITHUB_STEP_SUMMARY"
+          fi

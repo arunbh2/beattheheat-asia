@@ -236,5 +236,12 @@ export function createServer() {
     annotations: RO
   }, async ({ query }) => wrap(() => { const r: any = C.heatTerms(query); return reply(r, r.url, [C.CAVEATS.taxonomy]); }));
 
+  s.registerTool("get_heat_connections", {
+    title: "How records, terms and statements connect",
+    description: "The published knowledge graph, one step at a time: give a term (its id or label) for the records that carry it, its broader, narrower and related terms and the approved statements about it; give a record id (for example solutions:active_bldc_ceiling_fan) or words for the terms on matching records. Nothing given returns the counts, the collections and the open files. A classification is not evidence that something worked.",
+    inputSchema: z.object({ query: z.string().max(120).optional().describe("For example 'Workplace', 'CS-C-000032' or 'businesses:75f'"), collection: z.string().max(60).optional().describe("One collection, as named in the overview"), limit: z.number().int().min(1).max(25).optional() }).strict(),
+    annotations: RO
+  }, async ({ query, collection, limit }) => wrapAsync(async () => { const { results, total, ...r }: any = await C.heatConnections(query, collection); return reply({ ...r, ...take(results, limit) }, r.term?.url || C.LINKS_URL, [C.CAVEATS.taxonomy, C.CAVEATS.links]); }));
+
   return s;
 }

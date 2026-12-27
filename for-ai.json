@@ -542,6 +542,10 @@
       {
         "name": "get_heat_terms",
         "what": "heat terms with their definitions, and approved evidence statements with their source and limitation (a working edition)"
+      },
+      {
+        "name": "get_heat_connections",
+        "what": "how records, terms and evidence statements connect: records by term, terms by record; a classification is not evidence that something worked"
       }
     ],
     "rest_routes": [
@@ -576,6 +580,14 @@
       {
         "route": "/v1/actions",
         "what": "practical actions for a setting"
+      },
+      {
+        "route": "/v1/heat-terms",
+        "what": "heat taxonomy terms and approved evidence statements, by q"
+      },
+      {
+        "route": "/v1/heat-connections",
+        "what": "how records and heat terms connect, by q and collection"
       },
       {
         "route": "/v1/aidmi-corpus",
