@@ -365,7 +365,8 @@ describe("MCP /mcp", () => {
       expect((await call("get_heat_connections", { collection: "nope" })).isError).toBe(true);
       const j = (await body("/v1/heat-connections?q=CS-C-000114&limit=1")).j; expect(j.total).toBe(1); expect(j.limit).toBe(1);
       expect((await get("/v1/heat-connections?collection=nope")).status).toBe(400); expect((await body("/v1/heat-terms?q=CS-C-000114")).j.term.id).toBe("CS-C-000114");
-      expect(new Set(seen)).toEqual(new Set([`${SITE}/evidence/heat-taxonomy/connections/record-index.json`]));
+      // the hourly water pulse refresh runs in the background of any request, so it is set aside here
+      expect(new Set(seen.filter(u => u !== `${SITE}/v1/water/pulse.json`))).toEqual(new Set([`${SITE}/evidence/heat-taxonomy/connections/record-index.json`]));
     } finally { globalThis.fetch = real; }
   });
   it("a broken address and an oversized question are refused plainly", async () => {
