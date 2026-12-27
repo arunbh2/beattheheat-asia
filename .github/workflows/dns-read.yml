@@ -8,11 +8,12 @@ permissions: {}
 jobs:
   read:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 25
     steps:
       - run: |
           command -v dig >/dev/null || sudo apt-get install -y -q dnsutils >/dev/null
           Z=beattheheat.asia
+          for i in $(seq 40); do n=0; for S in $(dig +short NS asia.); do dig @$S $Z NS +norecurse +noall +authority +answer | grep -q ethan.ns.cloudflare.com && n=$((n+1)); done; echo "R|poll|$(date -u +%T) $n of 6"; [ $n -ge 6 ] && break; sleep 30; done
           for S in $(dig +short NS asia.); do
             dig @$S $Z NS +norecurse +tries=3 +time=4 +noall +authority +answer | awk -v s=$S '/NS/{print "R|"s"|"$1" "$2" "$4" "$5}'
             dig @$S asia. SOA +norecurse +short | awk -v s=$S '{print "R|"s"|serial "$3}'
