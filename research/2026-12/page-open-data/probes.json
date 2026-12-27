@@ -1,6 +1,6 @@
 {
  "about": "What each candidate answered from GitHub's runners. An answer is not a licence: read the source's terms before any use.",
- "probed_at": "2026-12-06",
+ "probed_at": "2026-12-27",
  "runner": "GitHub Actions",
  "results": [
   {
@@ -15,7 +15,7 @@
    "expect_found": false,
    "needs_key_hint": true,
    "sample": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[",
-   "ms": 115
+   "ms": 122
   },
   {
    "id": "gleif-lei",
@@ -28,8 +28,8 @@
    "content_type": "application/json",
    "expect_found": true,
    "needs_key_hint": false,
-   "sample": "{\"meta\":{\"goldenCopy\":{\"publishDate\":\"2026-12-06T00:00:00Z\"},\"pagination\":{\"currentPage\":1,\"perPage\":1,\"from\":1,\"to\":1,\"total\":416806,\"lastPage\":416806}},\"links\":{\"first\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/lei-records?filter%5Bentity.legalA",
-   "ms": 1120
+   "sample": "{\"meta\":{\"goldenCopy\":{\"publishDate\":\"2026-12-27T00:00:00Z\"},\"pagination\":{\"currentPage\":1,\"perPage\":1,\"from\":1,\"to\":1,\"total\":422736,\"lastPage\":422736}},\"links\":{\"first\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/lei-records?filter%5Bentity.legalA",
+   "ms": 951
   },
   {
    "id": "cdp-catalog",
@@ -42,8 +42,8 @@
    "content_type": "application/json;charset=utf-8",
    "expect_found": true,
    "needs_key_hint": false,
-   "sample": "{ \"results\" : [ { \"resource\" : { \"name\" : \"Open Data RDW: Geconstateerde Gebreken\", \"id\" : \"a34c-vvps\", \"resource_name\" : null, \"parent_fxf\" : [], \"description\" : \"In deze set zijn op kenteken niveau geconstateerde gebreken opgenomen.\", \"at",
-   "ms": 626
+   "sample": "{ \"results\" : [ { \"resource\" : { \"name\" : \"Open Data RDW: Gekentekende_voertuigen\", \"id\" : \"m9d7-ebf2\", \"resource_name\" : null, \"parent_fxf\" : [], \"description\" : \"\", \"attribution\" : \"Team Open Data RDW\", \"attribution_link\" : null, \"contact",
+   "ms": 492
   },
   {
    "id": "wb-esg-cdd",
@@ -57,7 +57,7 @@
    "expect_found": true,
    "needs_key_hint": false,
    "sample": "[{\"page\":1,\"pages\":14,\"per_page\":5,\"total\":66,\"sourceid\":\"75\",\"lastupdated\":\"2026-06-24\"},[{\"indicator\":{\"id\":\"EN.CLC.CDDY.XD\",\"value\":\"Cooling Degree Days\"},\"country\":{\"id\":\"IN\",\"value\":\"India\"},\"countryiso3code\":\"IND\",\"date\":\"2025\",\"value",
-   "ms": 3040
+   "ms": 357
   },
   {
    "id": "imf-climate",
@@ -71,7 +71,7 @@
    "expect_found": true,
    "needs_key_hint": false,
    "sample": "<!DOCTYPE html><html lang=\"en-us\"><head> <title>Macroeconomic Climate Indicators Dashboard</title><meta name=\"twitter:title\" content=\"Macroeconomic Climate Indicators Dashboard\"><meta property=\"og:title\" content=\"Macroeconomic Climate Indic",
-   "ms": 439
+   "ms": 239
   },
   {
    "id": "obi-ckan",
@@ -85,7 +85,7 @@
    "expect_found": false,
    "needs_key_hint": false,
    "sample": "<!DOCTYPE html> <html lang=\"en-US\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <meta name='robots' content='noindex, follow' /> <!-- This site is optimized with the Yoast SEO plugin v2",
-   "ms": 1414
+   "ms": 729
   },
   {
    "id": "bis-data",
@@ -99,7 +99,7 @@
    "expect_found": true,
    "needs_key_hint": false,
    "sample": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" data-next-head=\"\"/><meta name=\"theme-color\" content=\"#ffffff\" data-next-head=\"\"/><title data-n",
-   "ms": 666
+   "ms": 464
   },
   {
    "id": "ngfs-scenarios",
@@ -113,7 +113,7 @@
    "expect_found": true,
    "needs_key_hint": false,
    "sample": "<!doctype html> <html data-n-head-ssr lang=\"en\" data-n-head=\"%7B%22lang%22:%7B%22ssr%22:%22en%22%7D%7D\"> <head> <meta data-n-head=\"ssr\" charset=\"utf-8\"><meta data-n-head=\"ssr\" name=\"viewport\" content=\"width=device-width,initial-scale=1\"><me",
-   "ms": 132
+   "ms": 468
   },
   {
    "id": "unep-ozone",
@@ -127,7 +127,7 @@
    "expect_found": true,
    "needs_key_hint": false,
    "sample": "<!DOCTYPE html> <html lang=\"en\" dir=\"ltr\" prefix=\"content: http://purl.org/rss/1.0/modules/content/ dc: http://purl.org/dc/terms/ foaf: http://xmlns.com/foaf/0.1/ og: http://ogp.me/ns# rdfs: http://www.w3.org/2000/01/rdf-schema# schema: htt",
-   "ms": 1107
+   "ms": 725
   },
   {
    "id": "overpass-akola-water",
@@ -140,8 +140,8 @@
    "content_type": "application/json",
    "expect_found": true,
    "needs_key_hint": false,
-   "sample": "{ \"version\": 0.6, \"generator\": \"Overpass API 0.7.62.11 87bfad18\", \"osm3s\": { \"timestamp_osm_base\": \"2026-12-06T12:21:36Z\", \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL",
-   "ms": 39880
+   "sample": "{ \"version\": 0.6, \"generator\": \"Overpass API via overpass-rust v.0.3.7\", \"osm3s\": { \"timestamp_osm_base\": \"2026-12-27T08:08:04Z\", \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available und",
+   "ms": 554
   },
   {
    "id": "faostat",
@@ -155,7 +155,7 @@
    "expect_found": false,
    "needs_key_hint": false,
    "sample": "{\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-521/\",\"title\":\"Error 521: Web server is down\",\"status\":521,\"detail\":\"Cloudflare attempted to connect to the origin web server, ",
-   "ms": 28557
+   "ms": 28433
   },
   {
    "id": "wfp-hungermap",
@@ -169,7 +169,7 @@
    "expect_found": true,
    "needs_key_hint": false,
    "sample": "{\"statusCode\": \"200\", \"body\": {\"countries\": [{\"country\": {\"id\": 14, \"name\": \"Aruba\", \"iso3\": \"ABW\", \"iso2\": \"AW\"}, \"population\": {\"number\": 105845, \"year\": \"2018\", \"source\": \"World Bank\"}, \"chronic_hunger\": null, \"malnutrition\": null, \"inco",
-   "ms": 15263
+   "ms": 16492
   },
   {
    "id": "idmc-api",
@@ -183,7 +183,7 @@
    "expect_found": true,
    "needs_key_hint": true,
    "sample": "{\"detail\":\"Client is not registered.\"}",
-   "ms": 292
+   "ms": 130
   },
   {
    "id": "wri-gppd",
@@ -197,7 +197,7 @@
    "expect_found": true,
    "needs_key_hint": false,
    "sample": "country,country_long,name,gppd_idnr,capacity_mw,latitude,longitude,primary_fuel,other_fuel1,other_fuel2,other_fuel3,commissioning_year,owner,source,url,geolocation_source,wepp_id,year_of_capacity_data,generation_gwh_2013,generation_gwh_2014",
-   "ms": 201
+   "ms": 26
   },
   {
    "id": "lancet-countdown",
@@ -211,7 +211,7 @@
    "expect_found": true,
    "needs_key_hint": false,
    "sample": "<!DOCTYPE html><html lang=\"en-GB\" data-scroll-behavior=\"smooth\" class=\"krVDrW_variable bU1FPa_variable h-full antialiased\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\"",
-   "ms": 654
+   "ms": 1665
   },
   {
    "id": "ghsl",
@@ -220,12 +220,12 @@
    "url": "https://human-settlement.emergency.copernicus.eu/download.php",
    "status": 200,
    "ok": true,
-   "final_url": "https://human-settlement.emergency.copernicus.eu/download.php",
-   "content_type": "text/html; charset=UTF-8",
-   "expect_found": true,
+   "final_url": "https://joint-research-centre.ec.europa.eu/temporary-unavailability-services_en",
+   "content_type": "text/html; charset=utf-8",
+   "expect_found": false,
    "needs_key_hint": false,
-   "sample": "<!DOCTYPE HTML> <html lang=\"en\"> <head> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"> <title>Global Human Settlement - Direct download - European Commission</title> <meta content=\"en\" http-equiv=\"Content-Language\"> <me",
-   "ms": 531
+   "sample": "<!DOCTYPE html> <html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\"> <head> <meta charset=\"utf-8\" /> <meta name=\"description\" content=\"This service is temporarily unavailable until 4 January.\" /> <meta name=\"keywords\" content=\"applied",
+   "ms": 559
   },
   {
    "id": "desinventar",
@@ -239,7 +239,7 @@
    "expect_found": true,
    "needs_key_hint": false,
    "sample": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\"> <head> <!-- Google tag (gtag.js) --> <script async src=\"https://www.google",
-   "ms": 814
+   "ms": 607
   },
   {
    "id": "sendai-monitor",
@@ -253,7 +253,7 @@
    "expect_found": false,
    "needs_key_hint": true,
    "sample": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" /> <meta name=\"robots\" content=\"noindex, nofollow\" /> <meta name=\"vf:page-type\" content=\"category;managed-c",
-   "ms": 60
+   "ms": 142
   }
  ]
 }
