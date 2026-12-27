@@ -1,9 +1,9 @@
 Title: Watch Common Shade grow
 Address: https://beattheheat.asia/growing/
-Updated: 2026-12-26
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 212 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 213 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,11 +11,25 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-212 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+213 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Practical experience contributed · Practical measures
+
+### Keep a copy of what you saved here
+
+Added 27 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingPlans, saved cities, workbooks and notes live only in the reader's own browser. My Common Shade can now put them in one file, and bring them back in another browser or on another phone.
+
+ReviewThe file is made and read on the reader's own device, and nothing is sent anywhere. Restoring shows what would change first, and work already there stays unless the reader chooses to replace it..
+
+[Keep a copy](https://beattheheat.asia/my/#backup)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Keep%20a%20copy%20of%20what%20you%20saved%20here&ref=g-saved-work-backup#way-share)
 
 Tool improved · Practical measures
 
