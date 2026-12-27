@@ -29,7 +29,14 @@ const ASK = {
 
 (async () => {
   console.log(`partner API at ${BASE}`);
-  const meta = await (await get(BASE + "/v1/meta")).json();
+  const front = await get(BASE + "/v1/meta");
+  if (!/json/.test(front.headers.get("content-type") || "")) {
+    const shown = await front.text(), why = front.headers.get("cf-mitigated");
+    console.error(`FAIL ${BASE}/v1/meta answered ${front.status} ${front.headers.get("content-type")}, not data${why ? `; cf-mitigated: ${why}` : ""}; title: ${(shown.match(/<title>([^<]*)/) || [])[1] || shown.slice(0, 80)}`);
+    console.error("  A Cloudflare filter in front of the API stopped this client before the Worker saw it. AI apps connect from servers too, so they can be stopped the same way: look at the domain's bot and browser checks (Security > Settings).");
+    process.exit(1);
+  }
+  const meta = await front.json();
   ok(meta.counts && meta._meta?.license === "CC BY 4.0", `REST: /v1/meta answers, data built ${meta._meta?.updated_at}`);
 
   let x = await rpc("initialize", { protocolVersion: PROTOCOL, capabilities: {}, clientInfo: { name: UA, version: "1" } });
@@ -61,6 +68,13 @@ const ASK = {
   ok(back?.total === want && back.results[0].terms.some(c => c.id === t0), `connections: ${t0} leads to its ${want} records and back`);
   const files = await Promise.all((over?.open_files || []).map(async u => (await get(u, { method: "HEAD" })).status)); ok(files.length && files.every(s => s === 200), "connections: the open files are there");
 
+  // nothing unpublished: terms and statements are the published edition's, and repository or private paths are not pages
+  const pub = await (await get(`${ORIGIN.SITE}/evidence/heat-taxonomy/downloads/snapshot.json`)).json(), known = new Set(pub.assertions.map(a => a.id)), all = await (await get(BASE + "/v1/heat-terms?limit=50")).json();
+  ok(over?.edition && all.edition === over.edition, `published only: terms and connections come from one public edition (${over?.edition})`);
+  const said = new Set(); for (const a of known) for (const x of (await call("get_heat_terms", { query: a })).data?.statements || []) said.add(x.id);
+  ok(said.size === known.size && over.counts.assertions === known.size && [...said].every(x => known.has(x)), `published only: the API's ${said.size} evidence statements are the public edition's ${known.size}, no more and no fewer`);
+  const shut = await Promise.all(["/research/", "/data/inbox/", "/.git/", "/.claude/", "/docs/", "/tools/", "/../"].map(path => call("read_page", { path }))); ok(shut.every(x => x.error), "published only: repository and private paths are not readable");
+
   // refusals
   ok((await call("get_solution", { id: 42 })).error && (await call("read_page", { path: "/x/", extra: 1 })).error, "refused: wrong type, unknown field");
   ok((await call("read_page", { path: "https://example.org/" })).error, "refused: another site's address");
@@ -68,6 +82,8 @@ const ASK = {
   ok((await post("{not json")).r.status === 400 && !!(await rpc("no/such/method")).j?.error, "refused: broken JSON, unknown method");
   ok((await post("x".repeat(70000))).r.status === 413, "refused: a question over 64 KB");
   let r = await get(BASE + "/v1/cities", { method: "POST" }); ok(r.status === 405, "refused: writing"); r = await get(BASE + "/v1/nope"); ok(r.status === 404, "refused: an unknown address");
+  const py = await get(BASE + "/v1/meta", { headers: { "user-agent": "Python-urllib/3.13" } });
+  if (/\.workers\.dev$/.test(new URL(BASE).hostname)) console.log(`  note Python's default client: ${py.status} (Cloudflare always checks browsers on workers.dev)`); else ok(py.status === 200, `Python's default client is let in (${py.status})`);
   r = await get(BASE + "/v1/cities/%E0%A4"); ok(r.status === 400, "refused: a broken address");
 
   // browser clients and the REST side

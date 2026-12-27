@@ -1,0 +1,27 @@
+name: Check partner API
+# Tests the running partner API from GitHub's network, where a filter in front of it shows up that a home connection may not
+# meet: the MCP protocol, every tool, citations, published ids and refusals (tools/check-api-live.js). It deploys nothing,
+# reads no secret and commits nothing back. Runs only when pressed.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: check-api-live
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - name: Test the API at its own address
+        run: |
+          set -o pipefail
+          { echo '```'; node tools/check-api-live.js "$(node -p 'require("./data/site/origin.json").api')"; } 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Close the summary
+        if: always()
+        run: echo '```' >> "$GITHUB_STEP_SUMMARY"
