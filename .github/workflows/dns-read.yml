@@ -1,0 +1,27 @@
+# Temporary and read-only: asks named DNS servers what they answer. Removed after one run.
+name: DNS read
+on:
+  push:
+    branches: [claude/eloquent-keller-v7ba0s]
+    paths: [.github/workflows/dns-read.yml]
+permissions: {}
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          command -v dig >/dev/null || sudo apt-get install -y -q dnsutils >/dev/null
+          Z=beattheheat.asia
+          for S in $(dig +short NS asia.); do
+            dig @$S $Z NS +norecurse +tries=3 +time=4 +noall +authority +answer | awk -v s=$S '/NS/{print "R|"s"|"$1" "$2" "$4" "$5}'
+            dig @$S asia. SOA +norecurse +short | awk -v s=$S '{print "R|"s"|serial "$3}'
+            echo "R|$S|DS [$(dig @$S $Z DS +norecurse +short)]"
+          done
+          for S in ethan.ns.cloudflare.com melina.ns.cloudflare.com ns17.domaincontrol.com ns18.domaincontrol.com 8.8.8.8 1.1.1.1 9.9.9.9 208.67.222.222; do
+            echo "R|$S|NS $(dig @$S $Z NS +short +tries=2 +time=4 | sort | paste -sd' ')"
+            echo "R|$S|A $(dig @$S $Z A +short +tries=2 +time=4 | sort | paste -sd' ')"
+            echo "R|$S|www $(dig @$S www.$Z CNAME +short +tries=2 +time=4 | paste -sd' ')"
+          done
+          timeout 60 whois $Z 2>/dev/null | grep -iE '^(name server|updated date|domain status|dnssec)' | sed 's/^/R|whois|/' || true
+          echo | openssl s_client -connect $Z:443 -servername $Z 2>/dev/null | openssl x509 -noout -subject -issuer -dates -ext subjectAltName | sed 's/^/R|cert|/'
