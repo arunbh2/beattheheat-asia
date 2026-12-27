@@ -377,13 +377,22 @@ export async function districtHeat(district: string, state?: string) {
 
 // ---- the site's own files, read when asked and kept an hour in memory (never bundled, so an answer is never older than the site) ----
 const FILES = new Map<string, { at: number; body: any }>();
+// a read that stalls, before or during the body, is left after its time and asked once more: a caller never waits on it
+const STALLED = Symbol("stalled");
+async function within<T>(work: (signal: AbortSignal) => Promise<T>, ms: number): Promise<T | typeof STALLED> {
+  const stop = new AbortController(); let timer: any;
+  const late = new Promise<typeof STALLED>(done => { timer = setTimeout(() => { done(STALLED); stop.abort(); }, ms); });
+  const job = work(stop.signal); job.catch(() => { /* a stopped read is not an error of its own */ });
+  try { return await Promise.race([job, late]); } finally { clearTimeout(timer); }
+}
 async function siteFile(path: string, kind: "json" | "text", ms = 3600e3): Promise<any> {
   const hit = FILES.get(path);
   if (hit && Date.now() - hit.at < ms) return hit.body;
   try {
-    const r = await fetch(SITE + path, { signal: AbortSignal.timeout(6000), cf: { cacheTtl: 3600 } } as RequestInit);
-    if (r.status === 404) throw new ApiError(404, `No page at ${path}`, "Find pages with search_common_shade.");
-    if (r.ok) { const body = kind === "json" ? await r.json() : await r.text(); if (FILES.size > 40) FILES.clear(); FILES.set(path, { at: Date.now(), body }); return body; }
+    const read = async (signal: AbortSignal) => { const r = await fetch(SITE + path, { signal, cf: { cacheTtl: 3600 } } as RequestInit); return { status: r.status, ok: r.ok, body: r.ok ? (kind === "json" ? await r.json() : await r.text()) : null }; };
+    let r = await within(read, 2500); if (r === STALLED) r = await within(read, 4000);
+    if (r !== STALLED && r.status === 404) throw new ApiError(404, `No page at ${path}`, "Find pages with search_common_shade.");
+    if (r !== STALLED && r.ok) { const body = r.body; if (FILES.size > 40) FILES.clear(); FILES.set(path, { at: Date.now(), body }); return body; }
   } catch (e) { if (e instanceof ApiError) throw e; /* otherwise the answer below */ }
   if (hit) return hit.body;
   throw new ApiError(503, "The site could not be read just now", `Try again shortly, or open ${SITE}${path}`);

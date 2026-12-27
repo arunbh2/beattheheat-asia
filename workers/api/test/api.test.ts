@@ -378,6 +378,15 @@ describe("MCP /mcp", () => {
     globalThis.fetch = (async (u: any) => { seen.push(String(u)); return new Response("off", { status: 502 }); }) as any;
     try { const r = await core.readPage("/cities/delhi/").then(() => null, e => e); expect(r.status).toBe(503); expect(seen).toEqual([`${SITE}/cities/delhi/index.md`]); } finally { globalThis.fetch = real; }
   });
+  it("leaves a read that stalls, asks once more, and says so when both stall", async () => {
+    const real = globalThis.fetch; let n = 0;
+    try {
+      globalThis.fetch = (async () => ++n === 1 ? { status: 200, ok: true, text: () => new Promise(() => { /* never ends */ }) } : new Response("# Pune")) as any;
+      expect((await core.readPage("/cities/pune/")).text).toContain("# Pune"); expect(n).toBe(2);
+      n = 0; globalThis.fetch = (async () => { n++; return new Promise(() => { /* never answers */ }); }) as any;
+      const e = await core.readPage("/cities/surat/").then(() => null, x => x); expect(e.status).toBe(503); expect(n).toBe(2);
+    } finally { globalThis.fetch = real; }
+  }, 15000);
   it("search, read_page and opportunities over the site's files", async () => {
     const real = globalThis.fetch;
     const long = "word ".repeat(10000);
