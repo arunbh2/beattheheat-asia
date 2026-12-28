@@ -1,5 +1,5 @@
 Title: Who can use the investment?
-Address: https://beattheheat.asia/plan/investment/gender/
+Address: https://commonshade.asia/plan/investment/gender/
 Updated: 2026-12-21
 Licence: CC BY 4.0
 
@@ -263,7 +263,7 @@ Design changes (blank worksheet)Barrier | Who it affects | Proposed change | Who
 | | | | | |
 | | | | | |
 
-[How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
+[How this assessment works](https://commonshade.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
 
 ---
-Human edition: https://beattheheat.asia/plan/investment/gender/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/plan/investment/gender/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

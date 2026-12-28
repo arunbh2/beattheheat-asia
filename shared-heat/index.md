@@ -1,5 +1,5 @@
 Title: Who shares the heat: one market through one hot season
-Address: https://beattheheat.asia/shared-heat/
+Address: https://commonshade.asia/shared-heat/
 Updated: 2026-11-19
 Licence: CC BY 4.0
 
@@ -17,7 +17,7 @@ On a hot afternoon at a market, whether a porter can rest depends on whether lea
 
 Heat ties these lives together through the places, work, institutions and services they share. Common Shade calls such groups communities of fate: people whose wellbeing becomes connected through shared conditions, even when their exposure, money, rights and say in decisions are far from equal. The connection can run beyond one street, along a commuting route, a labour contract, a supply chain or a public service.
 
-Building resilience, in this sense, means giving people a greater say in those shared conditions and making protection dependable: something a household can count on, not a project that ends with its funding. [What resilience means here](https://beattheheat.asia/approach/#resilience).
+Building resilience, in this sense, means giving people a greater say in those shared conditions and making protection dependable: something a household can count on, not a project that ends with its funding. [What resilience means here](https://commonshade.asia/approach/#resilience).
 
 A lens, not a findingA way of looking, not a measured finding. Common Shade uses the phrase as a lens and does not trace it to a single thinker or theory.
 
@@ -103,19 +103,19 @@ A shade, a water point or a rest break protects people only while it keeps worki
 
 Each is an illustration. The pages linked hold the evidence and the actions.
 
-- **A school****Who shares it:** Pupils, teachers, support staff and families.Classroom heat affects all of them at once. If a school shortens its hours on hot days, care moves home and a parent can lose a shift. Opening a school to the neighbourhood in the holidays needs its own permission, staffing and safeguarding.**Who can shape it:** Children, meal staff and teachers know where the heat is worst; the School Management Committee can help choose what changes.[A school at lunchtime](https://beattheheat.asia/el-nino-and-cities/#school) · [School actions](https://beattheheat.asia/practical-actions/#schools)
-- **A rented neighbourhood****Who shares it:** Tenants, landlords, the power utility and the municipality.Whether a room cools at night depends on a roof the tenant does not own, power the utility supplies and trees the municipality plants. A landlord can pass the cost of a cooler roof into the rent.**Who can shape it:** Tenants' groups can say which rooms stay hottest and when the power goes; that knowledge can set priorities for repairs.[The sleepless-nights loop](https://beattheheat.asia/loops/#sleep) · [Home actions](https://beattheheat.asia/practical-actions/#homes)
-- **A workplace and its supply chain****Who shares it:** Workers, contractors, employers and the buyers they supply.A buyer's deadline sets the pace of work in the heat; a contractor decides whether a break costs pay. When protection is not paid for up the chain, the worker pays for it.**Who can shape it:** Workers' organisations can negotiate rest, shade and timing, and report what actually happens on site.[The poverty and heat trap](https://beattheheat.asia/loops/#poverty) · [Live through a worker's week](https://beattheheat.asia/a-week-in-the-heat/)
+- **A school****Who shares it:** Pupils, teachers, support staff and families.Classroom heat affects all of them at once. If a school shortens its hours on hot days, care moves home and a parent can lose a shift. Opening a school to the neighbourhood in the holidays needs its own permission, staffing and safeguarding.**Who can shape it:** Children, meal staff and teachers know where the heat is worst; the School Management Committee can help choose what changes.[A school at lunchtime](https://commonshade.asia/el-nino-and-cities/#school) · [School actions](https://commonshade.asia/practical-actions/#schools)
+- **A rented neighbourhood****Who shares it:** Tenants, landlords, the power utility and the municipality.Whether a room cools at night depends on a roof the tenant does not own, power the utility supplies and trees the municipality plants. A landlord can pass the cost of a cooler roof into the rent.**Who can shape it:** Tenants' groups can say which rooms stay hottest and when the power goes; that knowledge can set priorities for repairs.[The sleepless-nights loop](https://commonshade.asia/loops/#sleep) · [Home actions](https://commonshade.asia/practical-actions/#homes)
+- **A workplace and its supply chain****Who shares it:** Workers, contractors, employers and the buyers they supply.A buyer's deadline sets the pace of work in the heat; a contractor decides whether a break costs pay. When protection is not paid for up the chain, the worker pays for it.**Who can shape it:** Workers' organisations can negotiate rest, shade and timing, and report what actually happens on site.[The poverty and heat trap](https://commonshade.asia/loops/#poverty) · [Live through a worker's week](https://commonshade.asia/a-week-in-the-heat/)
 
 ## Go further
 
-- **[The Heat Assembly](https://beattheheat.asia/heat-assembly/)**play the first four rounds of this market town's hot week
-- **[Who holds it up](https://beattheheat.asia/who-holds-it/)**who could permit, pay for, deliver and check each action
-- **[Paying for protection](https://beattheheat.asia/paying-for-protection/)**who pays first, who keeps paying, and whether it lasts
-- **[Market actions](https://beattheheat.asia/practical-actions/#market)**shade, water and rest, with what keeps each working
-- **[Make it work together](https://beattheheat.asia/together/)**agree who does what in one place
+- **[The Heat Assembly](https://commonshade.asia/heat-assembly/)**play the first four rounds of this market town's hot week
+- **[Who holds it up](https://commonshade.asia/who-holds-it/)**who could permit, pay for, deliver and check each action
+- **[Paying for protection](https://commonshade.asia/paying-for-protection/)**who pays first, who keeps paying, and whether it lasts
+- **[Market actions](https://commonshade.asia/practical-actions/#market)**shade, water and rest, with what keeps each working
+- **[Make it work together](https://commonshade.asia/together/)**agree who does what in one place
 
-Questions to bring to a preparedness commitment are on [Signals](https://beattheheat.asia/signals/#commitment-questions); the planning workbook ends with [four questions about shared arrangements](https://beattheheat.asia/plan/#shared-plan).
+Questions to bring to a preparedness commitment are on [Signals](https://commonshade.asia/signals/#commitment-questions); the planning workbook ends with [four questions about shared arrangements](https://commonshade.asia/plan/#shared-plan).
 
 ---
-Human edition: https://beattheheat.asia/shared-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/shared-heat/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,5 +1,5 @@
 Title: Who extreme heat hits hardest | Common Shade
-Address: https://beattheheat.asia/who-is-at-risk/
+Address: https://commonshade.asia/who-is-at-risk/
 Updated: 2026-12-19
 Licence: CC BY 4.0
 
@@ -11,9 +11,9 @@ Who is most at risk?
 
 **Read first:** [Older people](#older) · [Pregnant women and mothers](#mothers)
 
-**Then:** [Check the heat-illness terms](https://beattheheat.asia/glossary/)
+**Then:** [Check the heat-illness terms](https://commonshade.asia/glossary/)
 
-[Next stop: What does a hot night do to the people we care for?](https://beattheheat.asia/a-night-in-the-heat/)
+[Next stop: What does a hot night do to the people we care for?](https://commonshade.asia/a-night-in-the-heat/)
 
 Who is exposed, and why?
 
@@ -21,19 +21,19 @@ Who is exposed, and why?
 
 **Read first:** [Outdoor workers](#workers) · [Informal settlements](#settlements)
 
-**Then:** [Follow a worker’s week](https://beattheheat.asia/a-week-in-the-heat/)
+**Then:** [Follow a worker’s week](https://commonshade.asia/a-week-in-the-heat/)
 
-[Next stop: What helps, close to home?](https://beattheheat.asia/practical/)
+[Next stop: What helps, close to home?](https://commonshade.asia/practical/)
 
 # Who extreme heat hits hardest
 
 The same heatwave lands differently. Who is harmed depends on how exposed people are and what stands between them and safety.
 
-[Open the interactive version](https://beattheheat.asia/story/#at-risk)
+[Open the interactive version](https://commonshade.asia/story/#at-risk)
 
 ## Shared heat, unequal ground
 
-People in the same street, market or workplace share the same hot afternoon, but not the same exposure, money, rights or say over what changes. Shared consequences do not make responsibility equal, and they do not create agreement on their own. Protection tends to hold better when the people most exposed take a real part in decisions: organising, negotiating, and bringing what they know about their own day. [Follow one market through a hot season](https://beattheheat.asia/shared-heat/).
+People in the same street, market or workplace share the same hot afternoon, but not the same exposure, money, rights or say over what changes. Shared consequences do not make responsibility equal, and they do not create agreement on their own. Protection tends to hold better when the people most exposed take a real part in decisions: organising, negotiating, and bringing what they know about their own day. [Follow one market through a hot season](https://commonshade.asia/shared-heat/).
 
 ## Five questions behind every barrier
 
@@ -43,13 +43,13 @@ People in the same street, market or workplace share the same hot afternoon, but
 - **Who has a say** Women, migrants and people from excluded communities are often missing from the rooms where heat plans are made.
 - **Who can reach care in time** A clinic that is far away, has no way to cool patients, or is open only while people are at work turns treatable heat illness into a death.
 
-These barriers rarely come alone. [Intersections](https://beattheheat.asia/intersections/) is a short note and a game about where they meet, and who protection reaches.
+These barriers rarely come alone. [Intersections](https://commonshade.asia/intersections/) is a short note and a game about where they meet, and who protection reaches.
 
-For farm and processing work, [Heat from field to factory](https://beattheheat.asia/cotton-and-heat/) follows cotton from field to gin, and asks who can actually stop work when it is too hot.
+For farm and processing work, [Heat from field to factory](https://commonshade.asia/cotton-and-heat/) follows cotton from field to gin, and asks who can actually stop work when it is too hot.
 
-For workers indoors, [Heat inside factories](https://beattheheat.asia/factory-heat/) follows heat by task, place and time through a garment factory, with a section on women's work, pregnancy and the arrangements around them.
+For workers indoors, [Heat inside factories](https://commonshade.asia/factory-heat/) follows heat by task, place and time through a garment factory, with a section on women's work, pregnancy and the arrangements around them.
 
-For open markets and street vending, [Heat in markets and street vending](https://beattheheat.asia/market-heat/) follows heat by zone and hour, with toilets, stall-minding, porter queues and protection from eviction.
+For open markets and street vending, [Heat in markets and street vending](https://commonshade.asia/market-heat/) follows heat by zone and hour, with toilets, stall-minding, porter queues and protection from eviction.
 
 ## Smallholder and rainfed farming households
 
@@ -63,9 +63,9 @@ In India, crop-damaging heat in the growing season is linked to more suicides; w
 
 On 25 April 2024, the UN reported drought in 41 Philippine provinces during a hot, dry spell, as FAO and partners activated anticipatory action in Isabela and Bangsamoro. [United Nations in the Philippines, 25 April 2024](https://philippines.un.org/en/267032-un-calls-increased-support-climate-resilience-philippines-drought-wreaks-havoc)
 
-**What helps:** [Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit), [Keep water in the soil](https://beattheheat.asia/actions/#soilwater), [Smart irrigation and groundwater rules](https://beattheheat.asia/actions/#irrigate), [Social protection floors](https://beattheheat.asia/actions/#socialprotection), [Mental health in heat plans](https://beattheheat.asia/actions/#mindheat)
+**What helps:** [Crop insurance and fair credit](https://commonshade.asia/actions/#farmcredit), [Keep water in the soil](https://commonshade.asia/actions/#soilwater), [Smart irrigation and groundwater rules](https://commonshade.asia/actions/#irrigate), [Social protection floors](https://commonshade.asia/actions/#socialprotection), [Mental health in heat plans](https://commonshade.asia/actions/#mindheat)
 
-**Watch:** [When dry soil heats the air (0:28)](https://beattheheat.asia/media/glossary/drysoilloop.mp4), [Hot nights and crops (0:33)](https://beattheheat.asia/media/glossary/nightcrops.mp4).
+**Watch:** [When dry soil heats the air (0:28)](https://commonshade.asia/media/glossary/drysoilloop.mp4), [Hot nights and crops (0:33)](https://commonshade.asia/media/glossary/nightcrops.mp4).
 
 ## Coastal and riverine communities
 
@@ -77,9 +77,9 @@ Humidity makes heat far more costly: across 2.7 million firms, ten extra days ab
 
 In Viet Nam’s Mekong Delta, a long heatwave in February 2024 lowered canals and let sea water push inland; farmers who pumped the salty water onto their rice lost up to half their crop. [Viet Nam News, 2024](https://vietnamnews.vn/environment/1656592/mekong-delta-faces-severe-drought-salinity-concerns.html)
 
-**What helps:** [Heat action plans](https://beattheheat.asia/actions/#hap), [Social protection floors](https://beattheheat.asia/actions/#socialprotection), [Anticipatory action](https://beattheheat.asia/actions/#anticipatory), [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
+**What helps:** [Heat action plans](https://commonshade.asia/actions/#hap), [Social protection floors](https://commonshade.asia/actions/#socialprotection), [Anticipatory action](https://commonshade.asia/actions/#anticipatory), [Heat-ready health services](https://commonshade.asia/actions/#readyclinics)
 
-**Watch:** [Heat, drought and salt water (0:31)](https://beattheheat.asia/media/glossary/saltwater.mp4).
+**Watch:** [Heat, drought and salt water (0:31)](https://commonshade.asia/media/glossary/saltwater.mp4).
 
 ## People in remote or poorly served settlements
 
@@ -87,9 +87,9 @@ In Viet Nam’s Mekong Delta, a long heatwave in February 2024 lowered canals an
 
 **Held back by:** Warnings, ambulances and relief arrive late or not at all, and deaths here are the least likely to be counted.
 
-**What helps:** [Anticipatory action](https://beattheheat.asia/actions/#anticipatory), [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics), [Count every heat death](https://beattheheat.asia/actions/#countdeaths), [Heat action plans](https://beattheheat.asia/actions/#hap)
+**What helps:** [Anticipatory action](https://commonshade.asia/actions/#anticipatory), [Heat-ready health services](https://commonshade.asia/actions/#readyclinics), [Count every heat death](https://commonshade.asia/actions/#countdeaths), [Heat action plans](https://commonshade.asia/actions/#hap)
 
-**Watch:** [Clinics in a heatwave (0:33)](https://beattheheat.asia/media/glossary/clinicheat.mp4), [When phones go quiet (0:34)](https://beattheheat.asia/media/glossary/telecomheat.mp4).
+**Watch:** [Clinics in a heatwave (0:33)](https://commonshade.asia/media/glossary/clinicheat.mp4), [When phones go quiet (0:34)](https://commonshade.asia/media/glossary/telecomheat.mp4).
 
 ## People in informal settlements
 
@@ -105,9 +105,9 @@ In a model of 16 buildings in Rajkot, air conditioner condensers on outside wall
 
 In consultations for Bangkok's financing strategy, participants said residents who use local services but are not registered in Bangkok mean some project budgets have to stretch to cover them. [UNDP and Bangkok Metropolitan Administration: Bangkok's financing strategy for tackling urban heat, 2026](https://www.undp.org/sites/g/files/zskgke326/files/2026-10/en-undp-bma_financial_strategy_on_urban_heat.pdf)
 
-**What helps:** [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing), [Cool nights and support](https://beattheheat.asia/actions/#coolnights), [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres), [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool)
+**What helps:** [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing), [Cool nights and support](https://commonshade.asia/actions/#coolnights), [Cooling centres and check-ins](https://commonshade.asia/actions/#coolingcentres), [Affordable cooling for the poorest](https://commonshade.asia/actions/#affordablecool)
 
-**Watch:** [When home is hotter than outside (0:38)](https://beattheheat.asia/media/glossary/homeheat.mp4), [Shade follows wealth (0:36)](https://beattheheat.asia/media/glossary/shadegap.mp4). Or [see a city under strain](https://beattheheat.asia/a-city-under-strain/).
+**Watch:** [When home is hotter than outside (0:38)](https://commonshade.asia/media/glossary/homeheat.mp4), [Shade follows wealth (0:36)](https://commonshade.asia/media/glossary/shadegap.mp4). Or [see a city under strain](https://commonshade.asia/a-city-under-strain/).
 
 ## Workers in heat-exposed jobs
 
@@ -129,9 +129,9 @@ In Tamil Nadu, 68% of people face 8–9 hours a day of strong heat stress from M
 
 In East Kalimantan, Indonesia, 361 workers doing 90-minute tasks on cleared land faced heat stress readings 2.84 °C higher than in forest. [Masuda et al., 2021 (PMC7952402)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7952402/)
 
-**What helps:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules), [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash), [Social protection floors](https://beattheheat.asia/actions/#socialprotection), [Free care for heat illness](https://beattheheat.asia/actions/#freecare)
+**What helps:** [Heat-safe work](https://commonshade.asia/actions/#heatrules), [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash), [Social protection floors](https://commonshade.asia/actions/#socialprotection), [Free care for heat illness](https://commonshade.asia/actions/#freecare)
 
-**Watch:** [Heat illness first aid (0:35)](https://beattheheat.asia/media/glossary/firstaid.mp4), [Work–rest cycle (0:35)](https://beattheheat.asia/media/glossary/workrest.mp4). Or [live through a worker’s week](https://beattheheat.asia/a-week-in-the-heat/).
+**Watch:** [Heat illness first aid (0:35)](https://commonshade.asia/media/glossary/firstaid.mp4), [Work–rest cycle (0:35)](https://commonshade.asia/media/glossary/workrest.mp4). Or [live through a worker’s week](https://commonshade.asia/a-week-in-the-heat/).
 
 ## Women whose livelihoods are held back by unequal access
 
@@ -151,9 +151,9 @@ In April 2024, about 73,900 households in the Mekong Delta were short of water, 
 
 Among women garment workers in Phnom Penh, reported heat symptoms rose from 68% in cool months to 88% in hot months. [Chea et al., BMC Public Health, 2025](https://link.springer.com/article/10.1186/s12889-025-22787-0)
 
-**What helps:** [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash), [Social protection floors](https://beattheheat.asia/actions/#socialprotection), [Heat action plans](https://beattheheat.asia/actions/#hap), [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing), [Violence prevention in heat planning](https://beattheheat.asia/actions/#safeathome)
+**What helps:** [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash), [Social protection floors](https://commonshade.asia/actions/#socialprotection), [Heat action plans](https://commonshade.asia/actions/#hap), [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing), [Violence prevention in heat planning](https://commonshade.asia/actions/#safeathome)
 
-**Watch:** [Kitchen heat (0:39)](https://beattheheat.asia/media/glossary/kitchenheat.mp4).
+**Watch:** [Kitchen heat (0:39)](https://commonshade.asia/media/glossary/kitchenheat.mp4).
 
 ## Pregnant women, babies and young children
 
@@ -173,9 +173,9 @@ In Dhaka, diarrhoea admissions among children under 5 rose by 13.9% on heatwave 
 
 Among 800 pregnant women doing physical work in Tamil Nadu, 47.3% had high heat exposure at work. [Rekha et al., BJOG, 2023 (PubMed 37814395)](https://pubmed.ncbi.nlm.nih.gov/37814395/)
 
-**What helps:** [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics), [Heat action plans](https://beattheheat.asia/actions/#hap), [Free care for heat illness](https://beattheheat.asia/actions/#freecare), [Social protection floors](https://beattheheat.asia/actions/#socialprotection), [Heat-safe pregnancy and newborn care](https://beattheheat.asia/actions/#maternalheat), [Safe water and rehydration for young children](https://beattheheat.asia/actions/#childwater)
+**What helps:** [Heat-ready health services](https://commonshade.asia/actions/#readyclinics), [Heat action plans](https://commonshade.asia/actions/#hap), [Free care for heat illness](https://commonshade.asia/actions/#freecare), [Social protection floors](https://commonshade.asia/actions/#socialprotection), [Heat-safe pregnancy and newborn care](https://commonshade.asia/actions/#maternalheat), [Safe water and rehydration for young children](https://commonshade.asia/actions/#childwater)
 
-**Watch:** [Heat in pregnancy (0:37)](https://beattheheat.asia/media/glossary/pregnancyheat.mp4), [Babies and young children in heat (0:37)](https://beattheheat.asia/media/glossary/babyheat.mp4). Or [live through a hot night](https://beattheheat.asia/a-night-in-the-heat/).
+**Watch:** [Heat in pregnancy (0:37)](https://commonshade.asia/media/glossary/pregnancyheat.mp4), [Babies and young children in heat (0:37)](https://commonshade.asia/media/glossary/babyheat.mp4). Or [live through a hot night](https://commonshade.asia/a-night-in-the-heat/).
 
 ## Older people
 
@@ -195,9 +195,9 @@ In a survey commissioned by Wellcome, 98% of 1,000 maternity and newborn clinici
 
 For India, the health ministry and UNFPA India published guidance on heat and pregnancy for healthcare providers and community health workers on 6 May 2026, with a heat-risk checklist, preparedness for health facilities including functional referral systems, and counselling that covers breastfeeding. [Ministry of Health and Family Welfare and UNFPA India, 2026: Heat and Pregnancy: Guidance for Healthcare Providers and Community Health Workers](https://india.unfpa.org/en/publications/heat-and-pregnancy-guidance-healthcare-providers-and-community-health-workers)
 
-**What helps:** [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres), [Heat action plans](https://beattheheat.asia/actions/#hap), [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool), [Count every heat death](https://beattheheat.asia/actions/#countdeaths)
+**What helps:** [Cooling centres and check-ins](https://commonshade.asia/actions/#coolingcentres), [Heat action plans](https://commonshade.asia/actions/#hap), [Affordable cooling for the poorest](https://commonshade.asia/actions/#affordablecool), [Count every heat death](https://commonshade.asia/actions/#countdeaths)
 
-**Watch:** [Older people and heat (0:42)](https://beattheheat.asia/media/glossary/olderheat.mp4), [Heat check-ins (0:37)](https://beattheheat.asia/media/glossary/checkins.mp4), [Sleep in the heat (0:36)](https://beattheheat.asia/media/glossary/sleepheat.mp4). Or [live through a hot night](https://beattheheat.asia/a-night-in-the-heat/).
+**Watch:** [Older people and heat (0:42)](https://commonshade.asia/media/glossary/olderheat.mp4), [Heat check-ins (0:37)](https://commonshade.asia/media/glossary/checkins.mp4), [Sleep in the heat (0:36)](https://commonshade.asia/media/glossary/sleepheat.mp4). Or [live through a hot night](https://commonshade.asia/a-night-in-the-heat/).
 
 ## Persons with disabilities or long-term illness
 
@@ -211,11 +211,11 @@ In interviews across three Bangladesh locations in 2025, persons with disabiliti
 
 Among 272 people with chronic kidney disease at a Sri Lankan hospital in 2019, the median monthly cost of haemodialysis care was LKR 38,540, including income lost by patients and carers. The study did not look at heat. [Rathnayake et al., BMC Health Services Research, 2026](https://link.springer.com/article/10.1186/s12913-026-15146-1)
 
-**What helps:** [Heat action plans](https://beattheheat.asia/actions/#hap), [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres), [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics), [Free care for heat illness](https://beattheheat.asia/actions/#freecare), [Mental health in heat plans](https://beattheheat.asia/actions/#mindheat)
+**What helps:** [Heat action plans](https://commonshade.asia/actions/#hap), [Cooling centres and check-ins](https://commonshade.asia/actions/#coolingcentres), [Heat-ready health services](https://commonshade.asia/actions/#readyclinics), [Free care for heat illness](https://commonshade.asia/actions/#freecare), [Mental health in heat plans](https://commonshade.asia/actions/#mindheat)
 
-**In depth:** [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/): eight pathways, the evidence and how far it travels, and who can change each barrier.
+**In depth:** [Disability and extreme heat](https://commonshade.asia/heat-and-disability/): eight pathways, the evidence and how far it travels, and who can change each barrier.
 
-**Watch:** [Heat, kidneys and the heart (0:35)](https://beattheheat.asia/media/glossary/kidneyheat.mp4), [Heat and the mind (0:31)](https://beattheheat.asia/media/glossary/mindheat.mp4). Or [live through a hot night](https://beattheheat.asia/a-night-in-the-heat/).
+**Watch:** [Heat, kidneys and the heart (0:35)](https://commonshade.asia/media/glossary/kidneyheat.mp4), [Heat and the mind (0:31)](https://commonshade.asia/media/glossary/mindheat.mp4). Or [live through a hot night](https://commonshade.asia/a-night-in-the-heat/).
 
 ## Migrants, prisoners and other excluded groups
 
@@ -225,9 +225,9 @@ Among 272 people with chronic kidney disease at a Sri Lankan hospital in 2019, t
 
 Tamil Nadu’s heat strategy names prisoners, held in concrete buildings with little green space, among the groups heat plans are meant to reach, and proposes cool roofs and trees for its jails. [Tamil Nadu Heat Mitigation Strategy, 2024](https://spc.tn.gov.in/wp-content/uploads/Heat_Mitigation_Strategy.pdf)
 
-**What helps:** [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing), [Social protection floors](https://beattheheat.asia/actions/#socialprotection), [Free care for heat illness](https://beattheheat.asia/actions/#freecare), [Heat-safe work](https://beattheheat.asia/actions/#heatrules)
+**What helps:** [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing), [Social protection floors](https://commonshade.asia/actions/#socialprotection), [Free care for heat illness](https://commonshade.asia/actions/#freecare), [Heat-safe work](https://commonshade.asia/actions/#heatrules)
 
-**Watch:** [Heat in closed places (0:34)](https://beattheheat.asia/media/glossary/closedplaces.mp4).
+**Watch:** [Heat in closed places (0:34)](https://commonshade.asia/media/glossary/closedplaces.mp4).
 
 ## Weather, work and the person
 
@@ -264,17 +264,17 @@ Effects depend on exposure, task and the person. That is why a single heat alert
 
 **Workers in hot factories and sheds.** Heat is not only an outdoor problem. In a survey of 753 women at three garment factories in Phnom Penh, the share reporting heat symptoms rose from 68% in the cooler months to 88% in the hot months, as the factory heat index rose from about 25 °C to 29 °C. More said heat slowed their work and cut their motivation. These are workers’ own reports, not measured output. Plans can count indoor workplaces: measure heat where people work, cool the roof and walls, add air flow, water and breaks. [Chea et al., BMC Public Health, 2025](https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-025-22787-0)
 
-**For heat plans:** Ask three questions for every group in a heat plan: how hot is it where they are, what are they doing and wearing, and what do they bring to it, such as age, illness, medicines and a night without sleep. [Print the one-pager](https://beattheheat.asia/print/weather-work-person/) · [Watch the film (1:30)](https://beattheheat.asia/media/films/weather-work-and-the-person.mp4)
+**For heat plans:** Ask three questions for every group in a heat plan: how hot is it where they are, what are they doing and wearing, and what do they bring to it, such as age, illness, medicines and a night without sleep. [Print the one-pager](https://commonshade.asia/print/weather-work-person/) · [Watch the film (1:30)](https://commonshade.asia/media/films/weather-work-and-the-person.mp4)
 
 ## Funding and opportunities
 
 Programmes and calls in the funding dataset whose published remit touches this topic. A programme is not an open call; each record says how it can be reached.
 
-- [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/) Rolling · Readiness support window
-- [Horizon Europe: integrating climate-related exposures into the human exposome (HORIZON-HLTH-2027-01-ENVHLTH-02)](https://beattheheat.asia/opportunities/opp-he-envhlth-02-2027/) Upcoming · Grant call
-- [Call for submissions: heat and health (PLOS Climate)](https://beattheheat.asia/opportunities/opp-plos-climate-heat-health-2026/) Open · Call for contributions (unpaid)
+- [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://commonshade.asia/opportunities/opp-gcf-readiness-2027/) Rolling · Readiness support window
+- [Horizon Europe: integrating climate-related exposures into the human exposome (HORIZON-HLTH-2027-01-ENVHLTH-02)](https://commonshade.asia/opportunities/opp-he-envhlth-02-2027/) Upcoming · Grant call
+- [Call for submissions: heat and health (PLOS Climate)](https://commonshade.asia/opportunities/opp-plos-climate-heat-health-2026/) Open · Call for contributions (unpaid)
 
-[Open calls on this topic](https://beattheheat.asia/opportunities/?view=funding&theme=inclusion) · [The funding landscape](https://beattheheat.asia/heat-economy/money/#landscape) · [Jobs and consultancies](https://beattheheat.asia/opportunities/?view=jobs)
+[Open calls on this topic](https://commonshade.asia/opportunities/?view=funding&theme=inclusion) · [The funding landscape](https://commonshade.asia/heat-economy/money/#landscape) · [Jobs and consultancies](https://commonshade.asia/opportunities/?view=jobs)
 
 ---
-Human edition: https://beattheheat.asia/who-is-at-risk/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/who-is-at-risk/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

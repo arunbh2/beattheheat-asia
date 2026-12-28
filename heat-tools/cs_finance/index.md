@@ -1,5 +1,5 @@
 Title: Common Shade: Paying when heat strikes: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/cs_finance/
+Address: https://commonshade.asia/heat-tools/cs_finance/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -17,8 +17,8 @@ This is one of Common Shade's own pages, listed as a next step. It is not an ind
 
 **Important limit:** Listing is not availability, eligibility, procurement advice or a payout guarantee.
 
-[Open Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=cs_finance#compare)
+[Open Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=cs_finance#compare)
 
 ## What decision it helps with
 
@@ -82,7 +82,7 @@ Air temperature, surface temperature, heat index, WBGT and UTCI measure differen
 
 ## Sources, and what was actually reviewed
 
-- [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) Common Shade · Public description reviewed · accessed 2026-11-10
+- [Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/) Common Shade · Public description reviewed · accessed 2026-11-10
 Public description or selected documentation only; no complete scientific validation or live tool execution.
 
 Provider description plus editorial categorisation; not independent certification. Reviewed on 2026-11-10; next review due 2026-12-10.
@@ -91,11 +91,11 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## Illustrative workflows it appears in
 
-- [A funder assessing a heat proposal](https://beattheheat.asia/heat-tools/#path-funding-diligence)
+- [A funder assessing a heat proposal](https://commonshade.asia/heat-tools/#path-funding-diligence)
 
 ## What to do next
 
-Carry what you learn into [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/cs_finance/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/cs_finance/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

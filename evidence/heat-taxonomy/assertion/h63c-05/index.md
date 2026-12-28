@@ -1,17 +1,17 @@
 Title: South Korea's heat warning system was studied against deaths in seven… · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-05/
+Address: https://commonshade.asia/evidence/heat-taxonomy/assertion/h63c-05/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > South Korea's heat warning system was studied against deaths in seven cities.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Evidence statement
 
 # South Korea's heat warning system was studied against deaths in seven cities.
 
-[Heat early warning service](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/) was studied in [The use of a quasi-experimental study on the mortality effect of a heat wave warning system in Korea](https://europepmc.org/article/PMC/PMC6617315) (International Journal of Environmental Research and Public Health, 2019).
+[Heat early warning service](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000122/) was studied in [The use of a quasi-experimental study on the mortality effect of a heat wave warning system in Korea](https://europepmc.org/article/PMC/PMC6617315) (International Journal of Environmental Research and Public Health, 2019).
 
 **Subject**: CS-C-000122
 
@@ -43,15 +43,15 @@ The ID and URI stay the same in every edition. A change to the statement's words
 
 **URI**: https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ah63c-05
 
-**This page**: [https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-05/](https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-05/)
+**This page**: [https://commonshade.asia/evidence/heat-taxonomy/assertion/h63c-05/](https://commonshade.asia/evidence/heat-taxonomy/assertion/h63c-05/)
 
 ## How to cite this statement
 
-Common Shade (2026). Evidence statement h63c-05. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-05/
+Common Shade (2026). Evidence statement h63c-05. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://commonshade.asia/evidence/heat-taxonomy/assertion/h63c-05/
 
 ## If something here is wrong
 
-Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://beattheheat.asia/corrections/).
+Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://commonshade.asia/corrections/).
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-05/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/assertion/h63c-05/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

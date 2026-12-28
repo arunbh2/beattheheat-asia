@@ -1,11 +1,11 @@
 Title: Community-health-worker heat education and referral
-Address: https://beattheheat.asia/solutions/nonphysical_community_heat_education/
+Address: https://commonshade.asia/solutions/nonphysical_community_heat_education/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Use trusted local workers to support practical heat knowledge, recognition and referral, with actual services behind the advice.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Plans, work and money
+[Solutions library](https://commonshade.asia/solutions/) · Plans, work and money
 
 # Community-health-worker heat education and referral
 
@@ -129,31 +129,31 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The medical-debt trap](https://beattheheat.asia/story/#loop-debt)
+On the map, it can help break: [The medical-debt trap](https://commonshade.asia/story/#loop-debt)
 
-Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
+Related practical actions: [Homes](https://commonshade.asia/practical/#practical-homes) · [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=nonphysical_community_heat_education)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=nonphysical_community_heat_education)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## What the evidence connects
 
-About [Heat awareness and training](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000123/)
+About [Heat awareness and training](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000123/)
 
 ### Home visits on heat by community health workers were studied in a randomised trial in Karachi. There was no significant difference in all-cause mortality.
 
 **What it does not show.** One city; fewer hospital visits were found and deaths did not differ significantly. This says where the measure was studied; it is not a statement that the measure works.
 
-One trial, as the study reports. Source: [Impact of community education on heat-related health outcomes and heat literacy among low-income communities in Karachi, Pakistan: a randomised controlled trial](https://europepmc.org/article/PMC/PMC8804631), BMJ Global Health, 2026; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-educ-karachi/).
+One trial, as the study reports. Source: [Impact of community education on heat-related health outcomes and heat literacy among low-income communities in Karachi, Pakistan: a randomised controlled trial](https://europepmc.org/article/PMC/PMC8804631), BMJ Global Health, 2026; abstract. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-educ-karachi/).
 
-Which part of the advice could a household act on? [Care through heat](https://beattheheat.asia/care-through-heat/)
+Which part of the advice could a household act on? [Care through heat](https://commonshade.asia/care-through-heat/)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/nonphysical_community_heat_education/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/nonphysical_community_heat_education/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

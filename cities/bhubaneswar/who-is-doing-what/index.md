@@ -1,5 +1,5 @@
 Title: Bhubaneswar: who is doing what about heat?
-Address: https://beattheheat.asia/cities/bhubaneswar/who-is-doing-what/
+Address: https://commonshade.asia/cities/bhubaneswar/who-is-doing-what/
 Updated: 2026-12-26
 Licence: CC BY 4.0
 
@@ -21,7 +21,7 @@ Organisations and activities identified in public sources, read on 28 November 2
 
 A city or energy teamThe 2025 plan treats heat and cooling demand together. [Integrated Heat and Cooling Action Plan (2025)](#bbs-ihcap)
 
-Also on Common Shade: [Bhubaneswar: heat today, heat over time and plans](https://beattheheat.asia/cities/bhubaneswar/) · [Organisations working on extreme heat](https://beattheheat.asia/heat-network/) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/) · [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/?q=Bhubaneswar) · [Signals](https://beattheheat.asia/signals/)
+Also on Common Shade: [Bhubaneswar: heat today, heat over time and plans](https://commonshade.asia/cities/bhubaneswar/) · [Organisations working on extreme heat](https://commonshade.asia/heat-network/) · [Heat Tool Finder](https://commonshade.asia/heat-tools/) · [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/?q=Bhubaneswar) · [Signals](https://commonshade.asia/signals/)
 
 ## Who is doing what
 
@@ -160,7 +160,7 @@ Not known
 
 - Its role in carrying out the plan.
 
-[Website](https://iforest.global/) · [In the heat network](https://beattheheat.asia/heat-network/?q=International%20Forum%20for%20Environment%2C%20Sustainability%20and%20Technology%20(iFOREST))
+[Website](https://iforest.global/) · [In the heat network](https://commonshade.asia/heat-network/?q=International%20Forum%20for%20Environment%2C%20Sustainability%20and%20Technology%20(iFOREST))
 
 Sources: [OdishaTV: Bhubaneswar to face extreme heat, sevenfold rise in AC demand by 2050; BMC unveils action plan, 2025](https://odishatv.in/news/odisha/bhubaneswar-to-face-extreme-heat-sevenfold-rise-in-ac-demand-by-2050-bmc-unveils-action-plan-271303) · [Ommcom News: Bhubaneswar Launches Action Plan To Beat Rising Heat And Cooling Demands, 2025](https://ommcomnews.com/odisha-news/bhubaneswar-launches-action-plan-to-beat-rising-heat-and-cooling-demands/)
 
@@ -176,7 +176,7 @@ Activities: [Integrated Heat and Cooling Action Plan (2025)](#bbs-ihcap)
 
 **Outside Bhubaneswar:** Its Singapore work is listed on Singapore's page.
 
-[Website](https://sec.ethz.ch/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Singapore-ETH%20Centre)
+[Website](https://sec.ethz.ch/) · [In the heat network](https://commonshade.asia/heat-network/?q=Singapore-ETH%20Centre)
 
 Sources: [OdishaTV: Bhubaneswar to face extreme heat, sevenfold rise in AC demand by 2050; BMC unveils action plan, 2025](https://odishatv.in/news/odisha/bhubaneswar-to-face-extreme-heat-sevenfold-rise-in-ac-demand-by-2050-bmc-unveils-action-plan-271303) · [Ommcom News: Bhubaneswar Launches Action Plan To Beat Rising Heat And Cooling Demands, 2025](https://ommcomnews.com/odisha-news/bhubaneswar-launches-action-plan-to-beat-rising-heat-and-cooling-demands/)
 
@@ -194,7 +194,7 @@ Not known
 
 - How that plan was used.
 
-[Website](https://irade.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Integrated%20Research%20and%20Action%20for%20Development%20(IRADe))
+[Website](https://irade.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=Integrated%20Research%20and%20Action%20for%20Development%20(IRADe))
 
 Sources: [IRADe, on the Global Heat Health Information Network: Climate Adaptive Heat Action Plan for Bhubaneswar, 2020](https://heathealth.info/wp-content/uploads/Bhubaneswar-Heat-Action-Plan.pdf)
 
@@ -202,7 +202,7 @@ Sources: [IRADe, on the Global Heat Health Information Network: Climate Adaptive
 
 Public bodies with responsibilities that touch heat in the city, under their current names. Older names are kept for older records.
 
-- **Bhubaneswar Municipal Corporation** (BMC): Launched the Integrated Heat and Cooling Action Plan in September 2025. [In the heat network](https://beattheheat.asia/heat-network/?q=Bhubaneswar%20Municipal%20Corporation)
+- **Bhubaneswar Municipal Corporation** (BMC): Launched the Integrated Heat and Cooling Action Plan in September 2025. [In the heat network](https://commonshade.asia/heat-network/?q=Bhubaneswar%20Municipal%20Corporation)
 
 Sources: [OdishaTV: Bhubaneswar to face extreme heat, sevenfold rise in AC demand by 2050; BMC unveils action plan, 2025](https://odishatv.in/news/odisha/bhubaneswar-to-face-extreme-heat-sevenfold-rise-in-ac-demand-by-2050-bmc-unveils-action-plan-271303) · [Ommcom News: Bhubaneswar Launches Action Plan To Beat Rising Heat And Cooling Demands, 2025](https://ommcomnews.com/odisha-news/bhubaneswar-launches-action-plan-to-beat-rising-heat-and-cooling-demands/)
 
@@ -225,11 +225,11 @@ Organisations and activities identified in public sources, read on 28 November 2
 
 Sources were found by web search in English; local-language sources were not searched systematically. Where a source could not be read, nothing rests on it.
 
-The research matrix and the claims are published as files: [research matrix](https://beattheheat.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://beattheheat.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://beattheheat.asia/research/2026-11/city-ecosystems/confirmed.json).
+The research matrix and the claims are published as files: [research matrix](https://commonshade.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://commonshade.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://commonshade.asia/research/2026-11/city-ecosystems/confirmed.json).
 
 ### Correct or add to this profile
 
-Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://beattheheat.asia/corrections/) · [Join Common Shade](https://beattheheat.asia/join/)
+Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://commonshade.asia/corrections/) · [Join Common Shade](https://commonshade.asia/join/)
 
 ---
-Human edition: https://beattheheat.asia/cities/bhubaneswar/who-is-doing-what/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/bhubaneswar/who-is-doing-what/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

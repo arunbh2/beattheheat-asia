@@ -1,5 +1,5 @@
 Title: ARTPARK heat-risk forecasting (Karnataka): Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/artpark_heat_forecast/
+Address: https://commonshade.asia/heat-tools/artpark_heat_forecast/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ ARTPARK (IISc), with KSNDMC, KSDMA and the Karnataka Department of Health. Sub-d
 **Important limit:** A forecast horizon is not evidence of accuracy; no validation is published on the page.
 
 [View source / access information](https://www.artpark.in/about/programs/social-impact)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=artpark_heat_forecast#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=artpark_heat_forecast#compare)
 
 ## What decision it helps with
 
@@ -91,7 +91,7 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [/cities/bengaluru/who-is-doing-what/](https://beattheheat.asia/cities/bengaluru/who-is-doing-what/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [/cities/bengaluru/who-is-doing-what/](https://commonshade.asia/cities/bengaluru/who-is-doing-what/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/artpark_heat_forecast/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/artpark_heat_forecast/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

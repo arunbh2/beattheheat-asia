@@ -1,11 +1,11 @@
 Title: Hearing about heat through official channels, social media and local authorities in central Viet Nam: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/central-vn-heat-info/
+Address: https://commonshade.asia/living-knowledge/central-vn-heat-info/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Among people hospitalised after heat stress in central Viet Nam, weather information came from official agencies, social media and local authorities, and using several channels was linked with lower costs of illness. A large share of people had no access to these channels.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Hearing about heat through official channels, social media and local authorities in central Viet Nam
 
@@ -25,7 +25,7 @@ Neighbourhoods and shared spacesLocal adaptationModelled performanceObserved in 
 
 **Heat type**: Humid heat
 
-**Family**: [Local ways of passing on heat warnings](https://beattheheat.asia/living-knowledge/family/local-warning/)
+**Family**: [Local ways of passing on heat warnings](https://commonshade.asia/living-knowledge/family/local-warning/)
 
 **Knowledge category**: Local adaptation. Where people get weather information before and during heat, recorded in a survey; no claim of tradition.
 
@@ -97,29 +97,29 @@ The sources for this practice do not describe who can or cannot use it, such as 
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Back urban greening and shade with long-term maintenance budgets.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Back urban greening and shade with long-term maintenance budgets.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Map shade and water where people work and wait; plant and maintain trees with residents.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Map shade and water where people work and wait; plant and maintain trees with residents.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Design streets for shade and breeze.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Design streets for shade and breeze.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Provide shaded rest places for outdoor workers.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Provide shaded rest places for outdoor workers.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Point people to cool public places in heatwaves.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Point people to cool public places in heatwaves.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Shade playgrounds and routes to school.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Shade playgrounds and routes to school.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Hearing heat warnings through neighbours in Ahmedabad's slums](https://beattheheat.asia/living-knowledge/neighbour-warnings/)
+- Analogue [Hearing heat warnings through neighbours in Ahmedabad's slums](https://commonshade.asia/living-knowledge/neighbour-warnings/)
 **What matches:** Both describe how people hear about heat through more than one channel, official and informal.
 
 **What differs:** Central Viet Nam's respondents used official agencies, social media and local authorities, and many lacked access; in Ahmedabad's slums, more households heard warnings from other people than from the media. The Vietnamese study links several channels to lower costs of illness; the Ahmedabad study counts channels only.
@@ -142,17 +142,17 @@ Cross-sectional survey with a two-stage regression on cost of illness. Quang Bin
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- Where can people cool down nearby?[Read about community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)
+- Where can people cool down nearby?[Read about community cooling spaces](https://commonshade.asia/community-cooling-spaces/)
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/central-vn-heat-info/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/central-vn-heat-info/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

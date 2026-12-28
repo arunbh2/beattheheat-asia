@@ -1,5 +1,5 @@
 Title: India: how public money can reach a heat action | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/heat-money-india/
+Address: https://commonshade.asia/print/heat-money-india/
 Updated: 2026-10-01
 Licence: CC BY 4.0
 
@@ -52,7 +52,7 @@ Does procurement for these actions name heat-related requirements, such as cool 
 **Climate-responsive fiscal decentralisation**
 Do transfers to cities and districts allow, or encourage, spending on heat? | |
 
-Countries are read one at a time and never set side by side. A country with few lines describes the documents read, not its public finances. "Heat is not named in the rules read" means the text read lists hazards without heat; it says nothing about how a fund is used in practice. Nothing here is legal or financial advice. Turn this into budget lines: the national workbook: beattheheat.asia/plan/national/?country=india
+Countries are read one at a time and never set side by side. A country with few lines describes the documents read, not its public finances. "Heat is not named in the rules read" means the text read lists hazards without heat; it says nothing about how a fund is used in practice. Nothing here is legal or financial advice. Turn this into budget lines: the national workbook: commonshade.asia/plan/national/?country=india
 
 ## Sources
 
@@ -64,13 +64,13 @@ Countries are read one at a time and never set side by side. A country with few 
 - PEFA Secretariat, 2024: Supplementary Framework for Assessing Climate Responsive Public Financial Management (PEFA Climate), First Edition. [pefa.org/sites/default/files/resources/downloads/20240501-PEFA%20Climate%20supplementary%20Framework%20for%20publication%20-%20Clean.pdf](https://www.pefa.org/sites/default/files/resources/downloads/20240501-PEFA%20Climate%20supplementary%20Framework%20for%20publication%20-%20Clean.pdf)
 - Eurostat, 2019: Manual on sources and methods for the compilation of COFOG statistics. [ec.europa.eu/eurostat/documents/3859598/10142242/KS-GQ-19-010-EN-N.pdf](https://ec.europa.eu/eurostat/documents/3859598/10142242/KS-GQ-19-010-EN-N.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/plan/national/?country=india
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/plan/national/?country=india
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/plan/national/?country=india
+commonshade.asia/plan/national/?country=india
 
 ---
-Human edition: https://beattheheat.asia/print/heat-money-india/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/heat-money-india/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,5 +1,5 @@
 Title: Heat and security: the two-page sheet | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/heat-and-security/
+Address: https://commonshade.asia/print/heat-and-security/
 Updated: 2026-12-26
 Licence: CC BY 4.0
 
@@ -71,13 +71,13 @@ When power fails in a heatwave, which household services stop first, such as fan
 - European Commission & High Representative (EEAS), 2023. [eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52023JC0019](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52023JC0019)
 - UK Government, 2026. [gov.uk/government/publications/uk-special-representative-for-climate-security-terms-of-reference/uk-special-representative-for-climate-security-terms-of-reference](https://www.gov.uk/government/publications/uk-special-representative-for-climate-security-terms-of-reference/uk-special-representative-for-climate-security-terms-of-reference)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/heat-and-security
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/heat-and-security
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/heat-and-security
+commonshade.asia/heat-and-security
 
 ---
-Human edition: https://beattheheat.asia/print/heat-and-security/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/heat-and-security/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

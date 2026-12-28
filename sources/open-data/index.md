@@ -1,5 +1,5 @@
 Title: Open data feeds: Sources
-Address: https://beattheheat.asia/sources/open-data/
+Address: https://commonshade.asia/sources/open-data/
 Updated: 2026-12-26
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ Health, work, electricity and sunshine figures for the countries and cities Comm
 - Countries appear in alphabetical order. The figures are national or modelled context, not a measure of heat risk, and they are never ranked.
 - Each figure keeps its own year; years differ between countries and are never mixed into one total.
 
-[Heat warnings](#wmo-warnings) · [Health](#who-gho) · [Informal work](#ilostat-informal) · [Electricity, older people and cities](#worldbank) · [Sunshine by city](#nasa-power) · [Open maps by city](#osm-places) · [All sources](https://beattheheat.asia/sources/)
+[Heat warnings](#wmo-warnings) · [Health](#who-gho) · [Informal work](#ilostat-informal) · [Electricity, older people and cities](#worldbank) · [Sunshine by city](#nasa-power) · [Open maps by city](#osm-places) · [All sources](https://commonshade.asia/sources/)
 
 ## Official heat warnings in the WMO register
 
@@ -28,7 +28,7 @@ No heat warning from a service in the region was in force in the register at the
 
 Services in the region with any warning in the register at the last check: Indonesia (id-inatews-id), Thailand (th-tmd-th). Content last changed 26 December 2026.
 
-Source: [World Meteorological Organization, Severe Weather Information Centre (CAP warnings from national services)](https://severeweather.wmo.int/). Licence: WMO Unified Data Policy (Resolution 1, Cg-Ext 2021); each warning stays its issuing service's. Read every six hours; content last changed 26 December 2026. [JSON](https://beattheheat.asia/data/live/wmo-warnings.json)
+Source: [World Meteorological Organization, Severe Weather Information Centre (CAP warnings from national services)](https://severeweather.wmo.int/). Licence: WMO Unified Data Policy (Resolution 1, Cg-Ext 2021); each warning stays its issuing service's. Read every six hours; content last changed 26 December 2026. [JSON](https://commonshade.asia/data/live/wmo-warnings.json)
 
 ## Health baselines (WHO Global Health Observatory)
 
@@ -45,7 +45,7 @@ Philippines | 16.7 (range 15.6 to 17.9) (2023) | 83.8 (range 64 to 119.3) (2023)
 Sri Lanka | 21.2 (range 16.3 to 28.6) (2023) | 18.3 (range 14.9 to 24.7) (2023) | 5.9 (range 4.9 to 7) (2024) | 17.2% (range 12.5% to 23%) (2023) |
 Thailand | 25 (range 22.8 to 27.2) (2023) | 34.5 (range 25.9 to 48.7) (2023) | 9 (range 7.9 to 11.5) (2024) | 14.2% (range 9.9% to 19.8%) (2023) |
 
-Source: [World Health Organization, Global Health Observatory OData API](https://www.who.int/data/gho/info/gho-odata-api). Licence: WHO's terms of use for Global Health Observatory data (see the source). Read monthly; content last changed 4 December 2026. [JSON](https://beattheheat.asia/data/live/who-gho.json)
+Source: [World Health Organization, Global Health Observatory OData API](https://www.who.int/data/gho/info/gho-odata-api). Licence: WHO's terms of use for Global Health Observatory data (see the source). Read monthly; content last changed 4 December 2026. [JSON](https://commonshade.asia/data/live/who-gho.json)
 
 ## Informal employment (ILOSTAT, SDG indicator 8.3.1)
 
@@ -62,7 +62,7 @@ Philippines | not found | not found | not found |
 Sri Lanka | 64.4% (2025) | 58.1% (2025) | 67.6% (2025) |
 Thailand | 63.2% (2024) | 62.3% (2024) | 63.9% (2024) |
 
-Source: [International Labour Organization, ILOSTAT](https://ilostat.ilo.org/data/). Licence: CC BY 4.0. Read monthly; content last changed 4 December 2026. [JSON](https://beattheheat.asia/data/live/ilostat-informal.json)
+Source: [International Labour Organization, ILOSTAT](https://ilostat.ilo.org/data/). Licence: CC BY 4.0. Read monthly; content last changed 4 December 2026. [JSON](https://commonshade.asia/data/live/ilostat-informal.json)
 
 ## Electricity, older people and cities (World Bank Open Data)
 
@@ -79,7 +79,7 @@ Philippines | 94.8% (2024) | 5.7% (2025) | 55.8% (2025) |
 Sri Lanka | 100% (2024) | 12.5% (2025) | 20.5% (2025) |
 Thailand | 100% (2024) | 16% (2025) | 62.8% (2025) |
 
-Source: [World Bank, World Development Indicators API](https://data.worldbank.org/). Licence: CC BY 4.0. Read monthly; content last changed 4 December 2026. [JSON](https://beattheheat.asia/data/live/worldbank.json)
+Source: [World Bank, World Development Indicators API](https://data.worldbank.org/). Licence: CC BY 4.0. Read monthly; content last changed 4 December 2026. [JSON](https://commonshade.asia/data/live/worldbank.json)
 
 ## Sunshine on a flat surface, by city (NASA POWER)
 
@@ -111,7 +111,7 @@ Chiang Mai | Thailand | 4.8 | April (6.02) |
 Hanoi | Vietnam | 3.74 | June (4.95) |
 Ho Chi Minh City | Vietnam | 5.2 | March (6.16) |
 
-Source: [NASA Langley Research Center, POWER Project (climatology, 2001 to 2020)](https://power.larc.nasa.gov/). Licence: Public domain (US Government work); NASA asks to be acknowledged. Read quarterly; content last changed 4 December 2026. [JSON](https://beattheheat.asia/data/live/nasa-power.json)
+Source: [NASA Langley Research Center, POWER Project (climatology, 2001 to 2020)](https://power.larc.nasa.gov/). Licence: Public domain (US Government work); NASA asks to be acknowledged. Read quarterly; content last changed 4 December 2026. [JSON](https://commonshade.asia/data/live/nasa-power.json)
 
 ## Places tagged in OpenStreetMap, by city
 
@@ -121,33 +121,33 @@ Counts what volunteers and local mappers have tagged within 5 km of each city's 
 
 Each city's counts are shown on its own page, with what they miss and how to add what is missing; they are not set side by side, because tagging differs from place to place.
 
-- [Ahmedabad](https://beattheheat.asia/cities/ahmedabad/#open-map)
-- [Akola](https://beattheheat.asia/cities/akola/#open-map)
-- [Bangkok](https://beattheheat.asia/cities/bangkok/#open-map)
-- [Bengaluru](https://beattheheat.asia/cities/bengaluru/#open-map)
-- [Bhubaneswar](https://beattheheat.asia/cities/bhubaneswar/#open-map)
-- [Chattogram](https://beattheheat.asia/cities/chattogram/#open-map)
-- [Chennai](https://beattheheat.asia/cities/chennai/#open-map)
-- [Chiang Mai](https://beattheheat.asia/cities/chiangmai/#open-map)
-- [Colombo](https://beattheheat.asia/cities/colombo/#open-map)
-- [Delhi](https://beattheheat.asia/cities/delhi/#open-map)
-- [Dhaka](https://beattheheat.asia/cities/dhaka/#open-map)
-- [Hanoi](https://beattheheat.asia/cities/hanoi/#open-map)
-- [Ho Chi Minh City](https://beattheheat.asia/cities/hochiminh/#open-map)
-- [Hyderabad](https://beattheheat.asia/cities/hyderabad/#open-map)
-- [Jakarta](https://beattheheat.asia/cities/jakarta/#open-map)
-- [Jalgaon](https://beattheheat.asia/cities/jalgaon/#open-map)
-- [Kathmandu](https://beattheheat.asia/cities/kathmandu/#open-map)
-- [Kolkata](https://beattheheat.asia/cities/kolkata/#open-map)
-- [Manila](https://beattheheat.asia/cities/manila/#open-map)
-- [Mumbai](https://beattheheat.asia/cities/mumbai/#open-map)
-- [Nanded](https://beattheheat.asia/cities/nanded/#open-map)
-- [Phnom Penh](https://beattheheat.asia/cities/phnompenh/#open-map)
-- [Quezon City](https://beattheheat.asia/cities/quezoncity/#open-map)
-- [Singapore](https://beattheheat.asia/cities/singapore/#open-map)
-- [Surabaya](https://beattheheat.asia/cities/surabaya/#open-map)
+- [Ahmedabad](https://commonshade.asia/cities/ahmedabad/#open-map)
+- [Akola](https://commonshade.asia/cities/akola/#open-map)
+- [Bangkok](https://commonshade.asia/cities/bangkok/#open-map)
+- [Bengaluru](https://commonshade.asia/cities/bengaluru/#open-map)
+- [Bhubaneswar](https://commonshade.asia/cities/bhubaneswar/#open-map)
+- [Chattogram](https://commonshade.asia/cities/chattogram/#open-map)
+- [Chennai](https://commonshade.asia/cities/chennai/#open-map)
+- [Chiang Mai](https://commonshade.asia/cities/chiangmai/#open-map)
+- [Colombo](https://commonshade.asia/cities/colombo/#open-map)
+- [Delhi](https://commonshade.asia/cities/delhi/#open-map)
+- [Dhaka](https://commonshade.asia/cities/dhaka/#open-map)
+- [Hanoi](https://commonshade.asia/cities/hanoi/#open-map)
+- [Ho Chi Minh City](https://commonshade.asia/cities/hochiminh/#open-map)
+- [Hyderabad](https://commonshade.asia/cities/hyderabad/#open-map)
+- [Jakarta](https://commonshade.asia/cities/jakarta/#open-map)
+- [Jalgaon](https://commonshade.asia/cities/jalgaon/#open-map)
+- [Kathmandu](https://commonshade.asia/cities/kathmandu/#open-map)
+- [Kolkata](https://commonshade.asia/cities/kolkata/#open-map)
+- [Manila](https://commonshade.asia/cities/manila/#open-map)
+- [Mumbai](https://commonshade.asia/cities/mumbai/#open-map)
+- [Nanded](https://commonshade.asia/cities/nanded/#open-map)
+- [Phnom Penh](https://commonshade.asia/cities/phnompenh/#open-map)
+- [Quezon City](https://commonshade.asia/cities/quezoncity/#open-map)
+- [Singapore](https://commonshade.asia/cities/singapore/#open-map)
+- [Surabaya](https://commonshade.asia/cities/surabaya/#open-map)
 
-Source: [OpenStreetMap contributors, read through the Overpass API](https://www.openstreetmap.org/copyright). Licence: Open Database Licence (ODbL) 1.0; © OpenStreetMap contributors. Read monthly; content last changed 26 December 2026. [JSON](https://beattheheat.asia/data/live/osm-places.json)
+Source: [OpenStreetMap contributors, read through the Overpass API](https://www.openstreetmap.org/copyright). Licence: Open Database Licence (ODbL) 1.0; © OpenStreetMap contributors. Read monthly; content last changed 26 December 2026. [JSON](https://commonshade.asia/data/live/osm-places.json)
 
 ---
-Human edition: https://beattheheat.asia/sources/open-data/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/sources/open-data/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

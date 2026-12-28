@@ -10,7 +10,7 @@ Since 1 December, employers in Singapore are required to give outdoor workers co
 
 The rule covers work done mainly in the open without permanent shade. No inspection figures since 1 December were found, and the ministry's page does not say whether a break is paid.
 
-Source: [Ministry of Manpower, Singapore](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work) (original). Record: https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026--d-rule--m-effective
+Source: [Ministry of Manpower, Singapore](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work) (original). Record: https://commonshade.asia/signals/#sig-singapore-mandatory-heat-measures-2026--d-rule--m-effective
 
 Common Shade's question: What would show that workers can take the break without losing pay?
 
@@ -31,7 +31,7 @@ Philippines.
 - The decision it touches: How schools move lessons and meals on a suspended day, and who tells families the evening before.
 - What remains unproven: The circular's own text did not open for this check. Whether home is cooler than the classroom is not covered.
 - Sources: [The Chronicle (Philippines)](https://thechronicle.com.ph/deped-government-agencies-issue-unified-guidelines-on-class-suspension-and-resumption/) (report); [GMA News Online](https://www.gmanetwork.com/news/topstories/nation/1011791/explainer-when-are-classes-suspended-under-the-new-eo/story/) (report)
-- Record: https://beattheheat.asia/signals/#sig-philippines-class-suspension-heat-2026
+- Record: https://commonshade.asia/signals/#sig-philippines-class-suspension-heat-2026
 
 ### Dhaka South starts a heat plan, and Makassar looks for a way to write one into regulation
 
@@ -42,7 +42,7 @@ Bangladesh and Indonesia.
 - The decision it touches: Whose working hours, water points and clinics the first draft covers.
 - What remains unproven: Neither plan is adopted, and no budget for either was found in the sources read.
 - Sources: [Sangbad](https://sangbad.net/news/24480) (report); [BugisPos](https://bugispos.com/dkp-makassar-hadiri-workshop-heat-health-bahas-prioritas-intervensi-hingga-peta-jalan-perda/) (report); [ANTARA News Makassar](https://makassar.antaranews.com/berita/646937/makassar-dipilih-who-sebagai-contoh-implementasi-mitigasi-panas-ekstrem) (report)
-- Record: https://beattheheat.asia/signals/#sig-dhaka-south-heat-plan-2026
+- Record: https://commonshade.asia/signals/#sig-dhaka-south-heat-plan-2026
 
 ### More of India's health facilities are reporting heat illness, and about four in ten are yet to appear
 
@@ -53,7 +53,7 @@ India.
 - The decision it touches: Which districts to help report before the first hot weeks of 2027.
 - What remains unproven: The figure counts facilities, not illnesses or deaths. The reports say no state-by-state breakdown was given.
 - Sources: [Daijiworld](https://daijiworld.com/news/newsDisplay?newsID=1339921) (report); [Medgate Today](https://medgatetoday.com/heat-illness-data-india-2026) (report)
-- Record: https://beattheheat.asia/signals/#sig-india-heat-illness-reporting-2026
+- Record: https://commonshade.asia/signals/#sig-india-heat-illness-reporting-2026
 
 ### In Colombo, many people who work outside buy their own protection from heat
 
@@ -64,7 +64,7 @@ Sri Lanka.
 - The decision it touches: Whether the city, contractors or platforms take on water, clothing and rest.
 - What remains unproven: The shares describe the people interviewed, not all outdoor workers in Sri Lanka.
 - Sources: [Centre for a Smart Future](https://www.csf-asia.org/wp-content/uploads/2026/12/Research-Brief_Working-in-a-warming-city.pdf) (original)
-- Record: https://beattheheat.asia/signals/#sig-colombo-outdoor-workers-heat-2026
+- Record: https://commonshade.asia/signals/#sig-colombo-outdoor-workers-heat-2026
 
 ### Two development bank loans name extreme heat in their design
 
@@ -75,7 +75,7 @@ Cambodia and Pakistan.
 - The decision it touches: What indoor temperature a ward holds when the power fails, and what heat sets off an insurance payment.
 - What remains unproven: How much of either loan is for heat is not stated. Approval is not a building, and a signature is not a payment to a borrower.
 - Sources: [Asian Development Bank](https://www.adb.org/news/adb-approves-52-2-million-loan-expand-quality-health-care-cambodia) (original); [Asian Development Bank](https://www.adb.org/news/adb-kashf-foundation-sign-deal-strengthen-women-financial-inclusion-and-resilience-pakistan) (original)
-- Record: https://beattheheat.asia/signals/#sig-adb-cambodia-hospitals-heat-2026
+- Record: https://commonshade.asia/signals/#sig-adb-cambodia-hospitals-heat-2026
 
 ## What connects them
 
@@ -125,4 +125,4 @@ Questions Common Shade is asking. These are open questions, not announced events
 - Will Philippine schools say how lessons and meals continue when classrooms close?
 - Will the pilot insurance in Pakistan name the temperature that sets off a payment?
 
-Permanent address: https://beattheheat.asia/signals/2026-12/. Text: CC BY 4.0.
+Permanent address: https://commonshade.asia/signals/2026-12/. Text: CC BY 4.0.

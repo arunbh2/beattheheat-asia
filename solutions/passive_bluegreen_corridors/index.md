@@ -1,11 +1,11 @@
 Title: Blue-green river corridors and naturalised drainage landscapes
-Address: https://beattheheat.asia/solutions/passive_bluegreen_corridors/
+Address: https://commonshade.asia/solutions/passive_bluegreen_corridors/
 Updated: 2026-12-15
 Licence: CC BY 4.0
 
 > Combine riparian shade and vegetated ground with an open watercourse; the surrounding green strip affects where a river-associated surface cooling signal…
 
-[Solutions library](https://beattheheat.asia/solutions/) · Passive cooling
+[Solutions library](https://commonshade.asia/solutions/) · Passive cooling
 
 # Blue-green river corridors and naturalised drainage landscapes
 
@@ -101,15 +101,15 @@ Transfer mechanism rather than a numerical cooling promise. Check solar geometry
 
 **Uncertain:** Heat exposure benefits of the specific Sungei Tampines project were not verified.
 
-On the map, it can help break: [The dying-green loop](https://beattheheat.asia/story/#loop-deadgreen)
+On the map, it can help break: [The dying-green loop](https://commonshade.asia/story/#loop-deadgreen)
 
-Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+Related practical actions: [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_bluegreen_corridors)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=passive_bluegreen_corridors)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ---
-Human edition: https://beattheheat.asia/solutions/passive_bluegreen_corridors/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/passive_bluegreen_corridors/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

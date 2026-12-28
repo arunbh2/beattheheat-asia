@@ -1,5 +1,5 @@
 Title: Paying for heat protection: who pays, how money arrives, and whether it lasts | Common Shade
-Address: https://beattheheat.asia/paying-for-protection/
+Address: https://commonshade.asia/paying-for-protection/
 Updated: 2026-12-06
 Licence: CC BY 4.0
 
@@ -9,7 +9,7 @@ Licence: CC BY 4.0
 
 Protection only works if someone pays for it, the money arrives in time, and it is still there next season. Start from what needs paying for, not from a product.
 
-[Open the interactive version](https://beattheheat.asia/finance/)
+[Open the interactive version](https://commonshade.asia/finance/)
 
 ## What needs paying for, and when is the money needed?
 
@@ -70,7 +70,7 @@ For any measure, ask who paid to set it up, who pays to run it each season, and 
 
 ## When heat reaches lenders
 
-Heat does not stop at the household. When people earn less in a heatwave, loan repayments slow, and the strain travels up to microfinance institutions and banks. A 2026 commentary sets out how, and what could help. [Watch the 1:34 narrated film](https://beattheheat.asia/media/films/heat-and-lenders.mp4) (transcript: [captions](https://beattheheat.asia/media/films/heat-and-lenders.en.vtt)).
+Heat does not stop at the household. When people earn less in a heatwave, loan repayments slow, and the strain travels up to microfinance institutions and banks. A 2026 commentary sets out how, and what could help. [Watch the 1:34 narrated film](https://commonshade.asia/media/films/heat-and-lenders.mp4) (transcript: [captions](https://commonshade.asia/media/films/heat-and-lenders.en.vtt)).
 
 - Heatwaves in 2025 reduced how much lenders collected in the June quarter across loan books that depend on field visits, with a similar squeeze projected for 2026 in northern and central India.
 - About 60% of India’s ₹3.81 trillion microfinance portfolio is in agriculture and allied activities, and eastern India, among the most climate-vulnerable regions, holds roughly a third of it.
@@ -137,7 +137,7 @@ Sources: [Global Asia Insurance Partnership, Scaling Parametric Insurance in Asi
 
 These reports describe how insurance is regulated, designed and delivered in Asia. The parametric report did not assess consumer outcomes, pricing, contracts or how triggers performed, so it supports design questions, not proof that a heat product works. [Global Asia Insurance Partnership, Scaling Parametric Insurance in Asia, 2026, pp. 14–15](https://www.gaip.global/publications/scaling-parametric-insurance-in-asia/)
 
-[Print the one-pager](https://beattheheat.asia/print/paying-for-protection/) · [Add who pays to a plan](https://beattheheat.asia/plan/#plan-step-3)
+[Print the one-pager](https://commonshade.asia/print/paying-for-protection/) · [Add who pays to a plan](https://commonshade.asia/plan/#plan-step-3)
 
 ---
-Human edition: https://beattheheat.asia/paying-for-protection/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/paying-for-protection/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

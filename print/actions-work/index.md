@@ -1,6 +1,6 @@
 Title: Practical actions: Outdoor and hot workplaces (1 of 2) | Common Shade one-pager
-Address: https://beattheheat.asia/print/actions-work/
-Updated: 2026-12-27
+Address: https://commonshade.asia/print/actions-work/
+Updated: 2026-12-28
 Licence: CC BY 4.0
 
 > What to do, who acts, what it takes to run, what could stop it, and what it only works with.
@@ -80,7 +80,7 @@ Evidence: source 4 below.
 
 Evidence: source 5 below.
 
-**More cards on the next sheet:** [beattheheat.asia/print/actions-work-2/](https://beattheheat.asia/print/actions-work-2/)
+**More cards on the next sheet:** [commonshade.asia/print/actions-work-2/](https://commonshade.asia/print/actions-work-2/)
 
 Costs, where shown, are rough Indian planning ranges from the site’s cooling options, not quotes. Every action also needs a named owner and a running budget. Labels next to each title say what kind of evidence the card cites.
 
@@ -92,13 +92,13 @@ Costs, where shown, are rough Indian planning ranges from the site’s cooling o
 - Kumar, 2024: water security through the Tata Power DDL RO water plants. [researchgate.net/publication/384892155_WATER_SECURITY_THROUGH_CORPORATE_SOCIAL_RESPONSIBILITY_A_CASE_STUDY_OF_RO_WATER_PLANTS_BY_TATA_POWER_DDL](https://www.researchgate.net/publication/384892155_WATER_SECURITY_THROUGH_CORPORATE_SOCIAL_RESPONSIBILITY_A_CASE_STUDY_OF_RO_WATER_PLANTS_BY_TATA_POWER_DDL)
 - AP News, June 2025, via KSAT. [ksat.com/health/2025/06/07/how-an-innovative-portable-shelter-could-help-indias-outdoor-workers-beat-the-heat](https://www.ksat.com/health/2025/06/07/how-an-innovative-portable-shelter-could-help-indias-outdoor-workers-beat-the-heat/)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/practical/#practical-work
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/practical/#practical-work
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-27; check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-28; check the live page for updates.
 
-beattheheat.asia/practical/#practical-work
+commonshade.asia/practical/#practical-work
 
 ---
-Human edition: https://beattheheat.asia/print/actions-work/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/actions-work/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

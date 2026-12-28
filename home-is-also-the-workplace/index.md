@@ -1,5 +1,5 @@
 Title: When home is also the workplace
-Address: https://beattheheat.asia/home-is-also-the-workplace/
+Address: https://commonshade.asia/home-is-also-the-workplace/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -113,10 +113,10 @@ A two-room rented home with a metal roof. One adult does garment piecework here 
 
 ## What could change, and on what it depends
 
-- [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing) Roof and ceiling improvements, external shading and ventilation lower indoor heat; they work differently by climate, building and season.**Watch for:** In 16 Ahmedabad homes compared over one week, most roof treatments lowered daytime indoor heat, but one coating left rooms hotter than untreated roofs. Designs differ, and night-time effects were not measured.
-- [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool) Suitable cooling and electricity people can afford to run, with reliable supply.**Watch for:** In laboratory trials with older adults, fans slightly cooled the body in hot, humid air but raised body temperature in very hot, dry air. These were short trials, not homes.
-- [Cool nights and support](https://beattheheat.asia/actions/#coolnights) Support for cooler nights, so recovery is possible.
-- [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) Cash paid when a measured temperature index crosses a threshold set in the contract (a contract term, not a medical danger line), which can help people afford to stop. Triggers need careful design to limit basis risk: heat that hurts people without triggering a payout.**Watch for:** A payout trigger set too high can pay nothing: the first year of a heat insurance scheme for informal women workers in India paid nothing for that reason, until the threshold was redesigned.
+- [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing) Roof and ceiling improvements, external shading and ventilation lower indoor heat; they work differently by climate, building and season.**Watch for:** In 16 Ahmedabad homes compared over one week, most roof treatments lowered daytime indoor heat, but one coating left rooms hotter than untreated roofs. Designs differ, and night-time effects were not measured.
+- [Affordable cooling for the poorest](https://commonshade.asia/actions/#affordablecool) Suitable cooling and electricity people can afford to run, with reliable supply.**Watch for:** In laboratory trials with older adults, fans slightly cooled the body in hot, humid air but raised body temperature in very hot, dry air. These were short trials, not homes.
+- [Cool nights and support](https://commonshade.asia/actions/#coolnights) Support for cooler nights, so recovery is possible.
+- [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash) Cash paid when a measured temperature index crosses a threshold set in the contract (a contract term, not a medical danger line), which can help people afford to stop. Triggers need careful design to limit basis risk: heat that hurts people without triggering a payout.**Watch for:** A payout trigger set too high can pay nothing: the first year of a heat insurance scheme for informal women workers in India paid nothing for that reason, until the threshold was redesigned.
 
 Trade-offs to plan for
 
@@ -126,7 +126,7 @@ Trade-offs to plan for
 - A fan helps only below humidity-dependent temperature limits, and electricity has to be there and affordable.
 - Contractors and buyers set delivery dates and piece rates; changing them changes whether rest is possible.
 
-Tenant–landlord agreements on improvements and rent, buyer and contractor arrangements on dates and rates, and finance that covers upkeep as well as installation all decide whether a physical fix reaches the people inside. Solutions that name tenant protections: [Solutions library, filtered](https://beattheheat.asia/solutions/?eq=v-tenure&eqs=any#passive).
+Tenant–landlord agreements on improvements and rent, buyer and contractor arrangements on dates and rates, and finance that covers upkeep as well as installation all decide whether a physical fix reaches the people inside. Solutions that name tenant protections: [Solutions library, filtered](https://commonshade.asia/solutions/?eq=v-tenure&eqs=any#passive).
 
 ### What we know, and what we do not
 
@@ -148,29 +148,29 @@ Tenant–landlord agreements on improvements and rent, buyer and contractor arra
 
 Not the same thing: a cooler room and better health; a service being open and people being able to use it; a warning sent and protective action taken; a committee seat and a say in decisions; reported symptoms and a diagnosis; an association and a cause.
 
-Related: [Heat inside factories](https://beattheheat.asia/factory-heat/) · [Care that continues through heat](https://beattheheat.asia/care-through-heat/) · [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
+Related: [Heat inside factories](https://commonshade.asia/factory-heat/) · [Care that continues through heat](https://commonshade.asia/care-through-heat/) · [The sleepless-nights loop](https://commonshade.asia/loops/#sleep)
 
 ## What the evidence connects
 
-About [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/)
+About [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/)
 
 ### In the Kolkata slum homes studied, it was hotter indoors than outdoors throughout the day, and particularly at night.
 
 **What it does not show.** One city. The authors name building materials and the city's own heat acting together, and the study does not separate them. Small devices recorded the heat around people, not illness.
 
-Hot months, with 24-hour monitoring; study published in 2022. Source: [Individually experienced heat stress among elderly residents of an urban slum and rural village in India](https://doi.org/10.1007/s00484-022-02264-8), International Journal of Biometeorology, 2022; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-kolkata-homes/).
+Hot months, with 24-hour monitoring; study published in 2022. Source: [Individually experienced heat stress among elderly residents of an urban slum and rural village in India](https://doi.org/10.1007/s00484-022-02264-8), International Journal of Biometeorology, 2022; abstract. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-kolkata-homes/).
 
-What else is recorded about heat in Kolkata? [Kolkata city page](https://beattheheat.asia/cities/kolkata/)
+What else is recorded about heat in Kolkata? [Kolkata city page](https://commonshade.asia/cities/kolkata/)
 
-About [Roof insulation](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000114/)
+About [Roof insulation](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000114/)
 
 ### Foil roof insulation was studied with sensors placed for 72 hours in low-income homes in Indonesia.
 
 **What it does not show.** Three days in a few homes; homes differ in more than their roofs, and no health outcome was measured. This says where the measure was studied; it is not a statement that the measure works.
 
-One 72-hour period per home. Source: [Thermal resilience by design: combatting extreme heat with passive design solutions for low-income housing](https://documents1.worldbank.org/curated/en/099101325100012491/pdf/P179408-8be195bb-5c2f-4f8e-9373-8eac56af3ab9.pdf), World Bank, 2025; results table. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-roof-indonesia/).
+One 72-hour period per home. Source: [Thermal resilience by design: combatting extreme heat with passive design solutions for low-income housing](https://documents1.worldbank.org/curated/en/099101325100012491/pdf/P179408-8be195bb-5c2f-4f8e-9373-8eac56af3ab9.pdf), World Bank, 2025; results table. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-roof-indonesia/).
 
-What else is recorded about heat in Indonesia? [Indonesia country page](https://beattheheat.asia/countries/indonesia/)
+What else is recorded about heat in Indonesia? [Indonesia country page](https://commonshade.asia/countries/indonesia/)
 
 ---
-Human edition: https://beattheheat.asia/home-is-also-the-workplace/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/home-is-also-the-workplace/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

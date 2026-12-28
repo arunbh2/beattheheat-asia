@@ -1,5 +1,5 @@
 Title: Company giving and heat: what CSR can fund
-Address: https://beattheheat.asia/understand/csr/
+Address: https://commonshade.asia/understand/csr/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -19,7 +19,7 @@ In short
 
 Company giving rules rarely name heat, yet heat protection can sit under health, water, environment and disaster. This page reads the CSR rules of seven countries in their own checked words, and helps prepare a concept note and a checklist for a CSR committee. Not legal, tax or financial advice.
 
-[Open in WhatsApp](https://wa.me/?text=Company%20giving%20rules%20rarely%20name%20heat%2C%20yet%20heat%20protection%20can%20sit%20under%20health%2C%20water%2C%20environment%20and%20disaster.%20This%20page%20reads%20the%20CSR%20rules%20of%20seven%20countries%20in%20their%20own%20checked%20words%2C%20and%20helps%20prepare%20a%20concept%20note%20and%20a%20checklist%20for%20a%20CSR%20committee.%20Not%20legal%2C%20tax%20or%20financial%20advice.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Funderstand%2Fcsr%2F)[Print a two-page sheet](https://beattheheat.asia/print/csr/)
+[Open in WhatsApp](https://wa.me/?text=Company%20giving%20rules%20rarely%20name%20heat%2C%20yet%20heat%20protection%20can%20sit%20under%20health%2C%20water%2C%20environment%20and%20disaster.%20This%20page%20reads%20the%20CSR%20rules%20of%20seven%20countries%20in%20their%20own%20checked%20words%2C%20and%20helps%20prepare%20a%20concept%20note%20and%20a%20checklist%20for%20a%20CSR%20committee.%20Not%20legal%2C%20tax%20or%20financial%20advice.%0A%0Ahttps%3A%2F%2Fcommonshade.asia%2Funderstand%2Fcsr%2F)[Print a two-page sheet](https://commonshade.asia/print/csr/)
 
 ## Prepare a CSR proposal for heat
 
@@ -81,7 +81,7 @@ Common Shade's reading, not the sources'
 
 Bangladesh's CSR rule is written for banks and financial institutions. For other companies, the rules read here ask for reporting rather than spending.
 
-[Print Bangladesh on two pages](https://beattheheat.asia/print/csr-bd/)
+[Print Bangladesh on two pages](https://commonshade.asia/print/csr-bd/)
 
 India
 
@@ -117,7 +117,7 @@ Common Shade's reading, not the sources'
 
 In India, heat protection is eligible through several Schedule VII items rather than one. A State Disaster Management Authority, which often leads the heat action plan, can be a CSR partner.
 
-[Print India on two pages](https://beattheheat.asia/print/csr-in/)
+[Print India on two pages](https://commonshade.asia/print/csr-in/)
 
 Indonesia
 
@@ -146,7 +146,7 @@ Common Shade's reading, not the sources'
 
 Indonesia's rule is a duty rather than a fixed share of profit; how much is spent is left to the company's plan and its sense of what is proper and fair.
 
-[Print Indonesia on two pages](https://beattheheat.asia/print/csr-id/)
+[Print Indonesia on two pages](https://commonshade.asia/print/csr-id/)
 
 Nepal
 
@@ -179,7 +179,7 @@ Common Shade's reading, not the sources'
 
 Nepal's rules are a share of profit for industries and for banks. Whether CSR money is pooled by the government or spent by each company was an open question in 2026.
 
-[Print Nepal on two pages](https://beattheheat.asia/print/csr-np/)
+[Print Nepal on two pages](https://commonshade.asia/print/csr-np/)
 
 Philippines
 
@@ -207,7 +207,7 @@ Common Shade's reading, not the sources'
 
 In the Philippines, most companies are asked to report rather than to spend; the mining rule is the clearest spending duty read here.
 
-[Print Philippines on two pages](https://beattheheat.asia/print/csr-ph/)
+[Print Philippines on two pages](https://commonshade.asia/print/csr-ph/)
 
 Sri Lanka
 
@@ -235,7 +235,7 @@ Common Shade's reading, not the sources'
 
 Sri Lanka's rules read here ask for reporting and reward giving through tax; they do not set how much a company gives.
 
-[Print Sri Lanka on two pages](https://beattheheat.asia/print/csr-lk/)
+[Print Sri Lanka on two pages](https://commonshade.asia/print/csr-lk/)
 
 Thailand
 
@@ -265,7 +265,7 @@ Common Shade's reading, not the sources'
 
 In Thailand, the rules read here shape what companies report, and a certification rewards social responsibility in industry; spending is voluntary.
 
-[Print Thailand on two pages](https://beattheheat.asia/print/csr-th/)
+[Print Thailand on two pages](https://commonshade.asia/print/csr-th/)
 
 ## What is written about company money and heat
 
@@ -300,16 +300,16 @@ Older persons, persons with disabilities, women and workers paid by the day can 
 
 Common Shade's reading, not the sources'
 
-- Where a rule lists disaster management, health, water or the environment, heat protection can often be described under one of them. Which one a company accepts is its own decision, and its committee's. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
-- A share of profit, as in India and Nepal, makes the amount predictable but not the purpose. Without a city's own heat plan to point to, money tends to go where it is easiest to show. [National heat plan workbook](https://beattheheat.asia/plan/national/) · [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
-- Reporting rules, as in Sri Lanka and Thailand, ask companies what they did, not what they gave. A heat line in a sustainability report can be a place to start a conversation, not a commitment. [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
-- Running costs are where heat protection most often fails. A proposal that names who pays from year two is more likely to last than one that only builds. [Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/) · [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
+- Where a rule lists disaster management, health, water or the environment, heat protection can often be described under one of them. Which one a company accepts is its own decision, and its committee's. [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/)
+- A share of profit, as in India and Nepal, makes the amount predictable but not the purpose. Without a city's own heat plan to point to, money tends to go where it is easiest to show. [National heat plan workbook](https://commonshade.asia/plan/national/) · [Public finance and procurement](https://commonshade.asia/fund/public-finance/)
+- Reporting rules, as in Sri Lanka and Thailand, ask companies what they did, not what they gave. A heat line in a sustainability report can be a place to start a conversation, not a commitment. [Corporate ESG and supply chains](https://commonshade.asia/understand/corporate-esg/)
+- Running costs are where heat protection most often fails. A proposal that names who pays from year two is more likely to last than one that only builds. [Community cooling spaces](https://commonshade.asia/community-cooling-spaces/) · [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/)
 
 ## An open question
 
 When company CSR money pays for heat protection, does anyone keep it running once the CSR period ends?
 
-On the [learning agenda](https://beattheheat.asia/evidence-map/#q-csr-heat): Rules on what CSR can fund; few published accounts of what happens to the protection afterwards.
+On the [learning agenda](https://commonshade.asia/evidence-map/#q-csr-heat): Rules on what CSR can fund; few published accounts of what happens to the protection afterwards.
 
 ## In numbers, for your country
 
@@ -352,21 +352,21 @@ Every country's figures are listed below; with JavaScript on, choose one.
 - **Informal employment, share of all employment:** 63.2% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
 - **Urban population:** 62.8% (2025) World Bank. Each country defines urban in its own way.
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/) · [Country snapshots](https://commonshade.asia/countries/)
 
 ## Moving now
 
 Developments Common Shade follows on Signals under Company giving (CSR) rules and Corporate ESG and reporting, newest step first, each with how far its evidence reaches.
 
-- [Nepal's plan to pool CSR funds meets opposition](https://beattheheat.asia/signals/#sig-np-csr-centralise-2026) Announced, reported · latest development May 2026
-- [The Philippines' SEC adopts sustainability disclosure standards](https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025) Adopted, original checked · latest development December 2025
-- [Bangladesh Bank asks lenders for an annual CSR budget](https://beattheheat.asia/signals/#sig-bd-bank-csr-budget-2025) Adopted, reported · latest development September 2025
+- [Nepal's plan to pool CSR funds meets opposition](https://commonshade.asia/signals/#sig-np-csr-centralise-2026) Announced, reported · latest development May 2026
+- [The Philippines' SEC adopts sustainability disclosure standards](https://commonshade.asia/signals/#sig-ph-sec-sustainability-2025) Adopted, original checked · latest development December 2025
+- [Bangladesh Bank asks lenders for an annual CSR budget](https://commonshade.asia/signals/#sig-bd-bank-csr-budget-2025) Adopted, reported · latest development September 2025
 
-- [The EU narrows its corporate due diligence directive](https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026) Adopted, reported · latest development February 2026
-- [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
-- [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
+- [The EU narrows its corporate due diligence directive](https://commonshade.asia/signals/#sig-eu-omnibus-csddd-2026) Adopted, reported · latest development February 2026
+- [Indonesia's bank climate risk assessment](https://commonshade.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
+- [Singapore extends most climate reporting timelines](https://commonshade.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
 
-[Company giving (CSR) rules on Signals](https://beattheheat.asia/signals/?topic=csr) · [Corporate ESG and reporting on Signals](https://beattheheat.asia/signals/?topic=esg)
+[Company giving (CSR) rules on Signals](https://commonshade.asia/signals/?topic=csr) · [Corporate ESG and reporting on Signals](https://commonshade.asia/signals/?topic=esg)
 
 ## Limits
 
@@ -375,7 +375,7 @@ Developments Common Shade follows on Signals under Company giving (CSR) rules an
 - No company, sector or country is compared, rated or ranked, and no CSR spending figures are used.
 - Where a line is missing for a country, it describes the documents read here, not the country's rules.
 
-Read beside this: [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/) · [National heat plan workbook](https://beattheheat.asia/plan/national/) · [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Public finance and procurement](https://beattheheat.asia/fund/public-finance/) · [Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/) · [Organisations working on extreme heat](https://beattheheat.asia/heat-network/)
+Read beside this: [Corporate ESG and supply chains](https://commonshade.asia/understand/corporate-esg/) · [National heat plan workbook](https://commonshade.asia/plan/national/) · [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) · [Public finance and procurement](https://commonshade.asia/fund/public-finance/) · [Community cooling spaces](https://commonshade.asia/community-cooling-spaces/) · [Organisations working on extreme heat](https://commonshade.asia/heat-network/)
 
 ## Checklist before submitting
 
@@ -459,4 +459,4 @@ A source is linked once it opened and the words its lines rest on were found the
 - qualifying payment approved charitable institution · approved charity · Not yet confirmed: could not be checked automatically
 
 ---
-Human edition: https://beattheheat.asia/understand/csr/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/understand/csr/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,5 +1,5 @@
 Title: A night in the heat
-Address: https://beattheheat.asia/a-night-in-the-heat/
+Address: https://commonshade.asia/a-night-in-the-heat/
 Updated: 2026-11-07
 Licence: CC BY 4.0
 
@@ -9,9 +9,9 @@ What does a hot night do to the people we care for?
 
 Stay with an older woman, a pregnant woman or a family with a baby through a hot night and a clinic visit.
 
-**Then:** [See what clinics can do](https://beattheheat.asia/practical/#practical-clinics)
+**Then:** [See what clinics can do](https://commonshade.asia/practical/#practical-clinics)
 
-[Next stop: What does the evidence say?](https://beattheheat.asia/lancet-countdown-2026/)
+[Next stop: What does the evidence say?](https://commonshade.asia/lancet-countdown-2026/)
 
 Care and health
 
@@ -63,7 +63,7 @@ A composite, drawn from the evidence; not a real person, and not a medical predi
 
 - **Clinics in a heatwave** · 0:33
 
-[The other two simulations](https://beattheheat.asia/live-through-a-heatwave/) · [Older people](https://beattheheat.asia/who-is-at-risk/#older) · [Pregnant women and babies](https://beattheheat.asia/who-is-at-risk/#mothers) · [Practical actions at home](https://beattheheat.asia/practical/#practical-homes) · [In clinics](https://beattheheat.asia/practical/#practical-clinics)
+[The other two simulations](https://commonshade.asia/live-through-a-heatwave/) · [Older people](https://commonshade.asia/who-is-at-risk/#older) · [Pregnant women and babies](https://commonshade.asia/who-is-at-risk/#mothers) · [Practical actions at home](https://commonshade.asia/practical/#practical-homes) · [In clinics](https://commonshade.asia/practical/#practical-clinics)
 
 ---
-Human edition: https://beattheheat.asia/a-night-in-the-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/a-night-in-the-heat/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

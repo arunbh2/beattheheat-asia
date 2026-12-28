@@ -1,11 +1,11 @@
 Title: Recognise heat in disaster-funding rules and eligibility
-Address: https://beattheheat.asia/solutions/nonphysical_disaster_law_fund_access/
+Address: https://commonshade.asia/solutions/nonphysical_disaster_law_fund_access/
 Updated: 2026-12-15
 Licence: CC BY 4.0
 
 > Make the legal funding route explicit so public bodies can finance eligible heat relief and mitigation.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Plans, work and money
+[Solutions library](https://commonshade.asia/solutions/) · Plans, work and money
 
 # Recognise heat in disaster-funding rules and eligibility
 
@@ -129,15 +129,15 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The reactive-spending loop](https://beattheheat.asia/story/#loop-reactive) · [The protection-gap loop](https://beattheheat.asia/story/#loop-protection)
+On the map, it can help break: [The reactive-spending loop](https://commonshade.asia/story/#loop-reactive) · [The protection-gap loop](https://commonshade.asia/story/#loop-protection)
 
-Related practical actions: [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+Related practical actions: [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=nonphysical_disaster_law_fund_access)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=nonphysical_disaster_law_fund_access)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ---
-Human edition: https://beattheheat.asia/solutions/nonphysical_disaster_law_fund_access/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/nonphysical_disaster_law_fund_access/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

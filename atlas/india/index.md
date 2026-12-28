@@ -1,11 +1,11 @@
 Title: India, district by district: how the hot season has changed
-Address: https://beattheheat.asia/atlas/india/
+Address: https://commonshade.asia/atlas/india/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Days over 40 °C, nights above 26 °C and 30 °C and the hottest day, in every Indian district where the record can tell districts apart: observed since 1979, projected to 2060, each figure with its period, its source and the check it passed.
 
-Understand · [Atlas](https://beattheheat.asia/atlas/)
+Understand · [Atlas](https://commonshade.asia/atlas/)
 
 # India's heat, district by district
 
@@ -28,77 +28,77 @@ Not shown: did not pass the check, or too small for the grid.
 In alphabetical order. Days over 40 °C from March to May, averaged over each state; every measure and district is on the state's own page, with a CSV.
 
 State or union territory | Observed figures by | Projected figures by | Days over 40 °C, 1991-2020 | Change across the record | By 2041-2060, SSP2-4.5 | Measures that passed the check |
-[Andaman & Nicobar](https://beattheheat.asia/atlas/india/andaman-nicobar/) | The state as a whole | Sub-districts | Not shown: did not pass the check | | **0 days**
+[Andaman & Nicobar](https://commonshade.asia/atlas/india/andaman-nicobar/) | The state as a whole | Sub-districts | Not shown: did not pass the check | | **0 days**
 0 to 0; 0 of 31 agree | 0 of 5 |
-[Andhra Pradesh](https://beattheheat.asia/atlas/india/andhra-pradesh/) | Districts | Districts | 13 days a year | 0 days (not clear) | **+11 days**
+[Andhra Pradesh](https://commonshade.asia/atlas/india/andhra-pradesh/) | Districts | Districts | 13 days a year | 0 days (not clear) | **+11 days**
 +6 to +19; 31 of 31 agree | 3 of 5 |
-[Arunachal Pradesh](https://beattheheat.asia/atlas/india/arunachal-pradesh/) | The state as a whole | Districts | Not shown: did not pass the check | | **0 days**
+[Arunachal Pradesh](https://commonshade.asia/atlas/india/arunachal-pradesh/) | The state as a whole | Districts | Not shown: did not pass the check | | **0 days**
 0 to 0; 16 of 31 agree | 0 of 5 |
-[Assam](https://beattheheat.asia/atlas/india/assam/) | The state as a whole | Districts | 0 days a year | 0 days (not clear) | **0 days**
+[Assam](https://commonshade.asia/atlas/india/assam/) | The state as a whole | Districts | 0 days a year | 0 days (not clear) | **0 days**
 0 to +0; 25 of 31 agree | 3 of 5 |
-[Bihar](https://beattheheat.asia/atlas/india/bihar/) | The state as a whole | Districts | 10 days a year | +2 days (not clear) | **+10 days**
+[Bihar](https://commonshade.asia/atlas/india/bihar/) | The state as a whole | Districts | 10 days a year | +2 days (not clear) | **+10 days**
 +2 to +16; 30 of 31 agree | 3 of 5 |
-[Chandigarh](https://beattheheat.asia/atlas/india/chandigarh/) | The state as a whole | The state as a whole | Not shown: did not pass the check | | **+8 days**
+[Chandigarh](https://commonshade.asia/atlas/india/chandigarh/) | The state as a whole | The state as a whole | Not shown: did not pass the check | | **+8 days**
 +3 to +15; 31 of 31 agree | 1 of 5 |
-[Chhattisgarh](https://beattheheat.asia/atlas/india/chhattisgarh/) | Districts | Sub-districts | 26 days a year | 0 days (not clear) | **+13 days**
+[Chhattisgarh](https://commonshade.asia/atlas/india/chhattisgarh/) | Districts | Sub-districts | 26 days a year | 0 days (not clear) | **+13 days**
 +9 to +20; 31 of 31 agree | 4 of 5 |
-[Dadra and Nagar Haveli and Daman and Diu](https://beattheheat.asia/atlas/india/dadra-and-nagar-haveli-and-daman-and-diu/) | The state as a whole | The state as a whole | Not shown: did not pass the check | | **+4 days**
+[Dadra and Nagar Haveli and Daman and Diu](https://commonshade.asia/atlas/india/dadra-and-nagar-haveli-and-daman-and-diu/) | The state as a whole | The state as a whole | Not shown: did not pass the check | | **+4 days**
 +1 to +7; 31 of 31 agree | 3 of 5 |
-[Delhi](https://beattheheat.asia/atlas/india/delhi/) | The state as a whole | The state as a whole | 23 days a year | +6 days (not clear) | **+11 days**
+[Delhi](https://commonshade.asia/atlas/india/delhi/) | The state as a whole | The state as a whole | 23 days a year | +6 days (not clear) | **+11 days**
 +6 to +20; 31 of 31 agree | 2 of 5 |
-[Goa](https://beattheheat.asia/atlas/india/goa/) | The state as a whole | Districts | Not shown: did not pass the check | | **0 days**
+[Goa](https://commonshade.asia/atlas/india/goa/) | The state as a whole | Districts | Not shown: did not pass the check | | **0 days**
 0 to +1; 25 of 31 agree | 0 of 5 |
-[Gujarat](https://beattheheat.asia/atlas/india/gujarat/) | Districts | Districts | Not shown: did not pass the check | | **+13 days**
+[Gujarat](https://commonshade.asia/atlas/india/gujarat/) | Districts | Districts | Not shown: did not pass the check | | **+13 days**
 +9 to +19; 31 of 31 agree | 1 of 5 |
-[Haryana](https://beattheheat.asia/atlas/india/haryana/) | The state as a whole | Districts | 24 days a year | +5 days (not clear) | **+11 days**
+[Haryana](https://commonshade.asia/atlas/india/haryana/) | The state as a whole | Districts | 24 days a year | +5 days (not clear) | **+11 days**
 +5 to +19; 31 of 31 agree | 3 of 5 |
-[Himachal Pradesh](https://beattheheat.asia/atlas/india/himachal-pradesh/) | Districts | Districts | 1 day a year | +1 day | **0 days**
+[Himachal Pradesh](https://commonshade.asia/atlas/india/himachal-pradesh/) | Districts | Districts | 1 day a year | +1 day | **0 days**
 +0 to +1; 30 of 31 agree | 3 of 5 |
-[Jammu & Kashmir](https://beattheheat.asia/atlas/india/jammu-kashmir/) | The state as a whole | Districts | 1 day a year | 0 days (not clear) | **+1 day**
+[Jammu & Kashmir](https://commonshade.asia/atlas/india/jammu-kashmir/) | The state as a whole | Districts | 1 day a year | 0 days (not clear) | **+1 day**
 +0 to +1; 30 of 31 agree | 3 of 5 |
-[Jharkhand](https://beattheheat.asia/atlas/india/jharkhand/) | Districts | Districts | 15 days a year | +8 days | **+12 days**
+[Jharkhand](https://commonshade.asia/atlas/india/jharkhand/) | Districts | Districts | 15 days a year | +8 days | **+12 days**
 +2 to +19; 30 of 31 agree | 4 of 5 |
-[Karnataka](https://beattheheat.asia/atlas/india/karnataka/) | Districts | Districts | 7 days a year | -1 day (not clear) | **+7 days**
+[Karnataka](https://commonshade.asia/atlas/india/karnataka/) | Districts | Districts | 7 days a year | -1 day (not clear) | **+7 days**
 +4 to +12; 30 of 31 agree | 4 of 5 |
-[Kerala](https://beattheheat.asia/atlas/india/kerala/) | The state as a whole | Districts | 0 days a year | 0 days (not clear) | **0 days**
+[Kerala](https://commonshade.asia/atlas/india/kerala/) | The state as a whole | Districts | 0 days a year | 0 days (not clear) | **0 days**
 0 to +1; 30 of 31 agree | 3 of 5 |
-[Ladakh](https://beattheheat.asia/atlas/india/ladakh/) | Districts | Districts | Not shown: did not pass the check | | **0 days**
+[Ladakh](https://commonshade.asia/atlas/india/ladakh/) | Districts | Districts | Not shown: did not pass the check | | **0 days**
 0 to +0; 30 of 31 agree | 0 of 5 |
-[Lakshadweep](https://beattheheat.asia/atlas/india/lakshadweep/) | The state as a whole | The state as a whole | Not shown: did not pass the check | | **0 days**
+[Lakshadweep](https://commonshade.asia/atlas/india/lakshadweep/) | The state as a whole | The state as a whole | Not shown: did not pass the check | | **0 days**
 0 to 0; 0 of 31 agree | 0 of 5 |
-[Madhya Pradesh](https://beattheheat.asia/atlas/india/madhya-pradesh/) | Districts | Districts | 32 days a year | +4 days (not clear) | **+14 days**
+[Madhya Pradesh](https://commonshade.asia/atlas/india/madhya-pradesh/) | Districts | Districts | 32 days a year | +4 days (not clear) | **+14 days**
 +9 to +22; 31 of 31 agree | 3 of 5 |
-[Maharashtra](https://beattheheat.asia/atlas/india/maharashtra/) | Districts | Sub-districts | 29 days a year | +7 days (not clear) | **+13 days**
+[Maharashtra](https://commonshade.asia/atlas/india/maharashtra/) | Districts | Sub-districts | 29 days a year | +7 days (not clear) | **+13 days**
 +4 to +17; 31 of 31 agree | 4 of 5 |
-[Manipur](https://beattheheat.asia/atlas/india/manipur/) | The state as a whole | Districts | 0 days a year | 0 days (not clear) | **0 days**
+[Manipur](https://commonshade.asia/atlas/india/manipur/) | The state as a whole | Districts | 0 days a year | 0 days (not clear) | **0 days**
 0 to 0; 17 of 31 agree | 3 of 5 |
-[Meghalaya](https://beattheheat.asia/atlas/india/meghalaya/) | The state as a whole | Districts | 0 days a year | 0 days (not clear) | **0 days**
+[Meghalaya](https://commonshade.asia/atlas/india/meghalaya/) | The state as a whole | Districts | 0 days a year | 0 days (not clear) | **0 days**
 0 to 0; 20 of 31 agree | 3 of 5 |
-[Mizoram](https://beattheheat.asia/atlas/india/mizoram/) | The state as a whole | Districts | 0 days a year | 0 days (not clear) | **0 days**
+[Mizoram](https://commonshade.asia/atlas/india/mizoram/) | The state as a whole | Districts | 0 days a year | 0 days (not clear) | **0 days**
 0 to +0; 27 of 31 agree | 3 of 5 |
-[Nagaland](https://beattheheat.asia/atlas/india/nagaland/) | The state as a whole | Districts | 0 days a year | 0 days (not clear) | **0 days**
+[Nagaland](https://commonshade.asia/atlas/india/nagaland/) | The state as a whole | Districts | 0 days a year | 0 days (not clear) | **0 days**
 0 to 0; 8 of 31 agree | 3 of 5 |
-[Odisha](https://beattheheat.asia/atlas/india/odisha/) | Districts | Districts | 13 days a year | +6 days (not clear) | **+8 days**
+[Odisha](https://commonshade.asia/atlas/india/odisha/) | Districts | Districts | 13 days a year | +6 days (not clear) | **+8 days**
 +4 to +13; 30 of 31 agree | 5 of 5 |
-[Puducherry](https://beattheheat.asia/atlas/india/puducherry/) | The state as a whole | The state as a whole | Not shown: did not pass the check | | **+2 days**
+[Puducherry](https://commonshade.asia/atlas/india/puducherry/) | The state as a whole | The state as a whole | Not shown: did not pass the check | | **+2 days**
 +1 to +5; 30 of 31 agree | 1 of 5 |
-[Punjab](https://beattheheat.asia/atlas/india/punjab/) | The state as a whole | Districts | Not shown: did not pass the check | | **+9 days**
+[Punjab](https://commonshade.asia/atlas/india/punjab/) | The state as a whole | Districts | Not shown: did not pass the check | | **+9 days**
 +4 to +16; 31 of 31 agree | 2 of 5 |
-[Rajasthan](https://beattheheat.asia/atlas/india/rajasthan/) | Districts | Districts | 31 days a year | +8 days (not clear) | **+14 days**
+[Rajasthan](https://commonshade.asia/atlas/india/rajasthan/) | Districts | Districts | 31 days a year | +8 days (not clear) | **+14 days**
 +9 to +20; 31 of 31 agree | 3 of 5 |
-[Sikkim](https://beattheheat.asia/atlas/india/sikkim/) | The state as a whole | Districts | 0 days a year | 0 days (not clear) | **0 days**
+[Sikkim](https://commonshade.asia/atlas/india/sikkim/) | The state as a whole | Districts | 0 days a year | 0 days (not clear) | **0 days**
 0 to 0; 0 of 31 agree | 4 of 5 |
-[Tamil Nadu](https://beattheheat.asia/atlas/india/tamil-nadu/) | Districts | Districts | Not shown: did not pass the check | | **+3 days**
+[Tamil Nadu](https://commonshade.asia/atlas/india/tamil-nadu/) | Districts | Districts | Not shown: did not pass the check | | **+3 days**
 +1 to +6; 31 of 31 agree | 2 of 5 |
-[Telangana](https://beattheheat.asia/atlas/india/telangana/) | Districts | Districts | 27 days a year | -3 days (not clear) | **+16 days**
+[Telangana](https://commonshade.asia/atlas/india/telangana/) | Districts | Districts | 27 days a year | -3 days (not clear) | **+16 days**
 +7 to +23; 31 of 31 agree | 3 of 5 |
-[Tripura](https://beattheheat.asia/atlas/india/tripura/) | The state as a whole | Districts | 0 days a year | 0 days (not clear) | **0 days**
+[Tripura](https://commonshade.asia/atlas/india/tripura/) | The state as a whole | Districts | 0 days a year | 0 days (not clear) | **0 days**
 0 to +1; 26 of 31 agree | 3 of 5 |
-[Uttar Pradesh](https://beattheheat.asia/atlas/india/uttar-pradesh/) | Districts | Districts | 23 days a year | +1 day (not clear) | **+13 days**
+[Uttar Pradesh](https://commonshade.asia/atlas/india/uttar-pradesh/) | Districts | Districts | 23 days a year | +1 day (not clear) | **+13 days**
 +6 to +20; 31 of 31 agree | 3 of 5 |
-[Uttarakhand](https://beattheheat.asia/atlas/india/uttarakhand/) | Districts | Districts | 1 day a year | 0 days (not clear) | **+2 days**
+[Uttarakhand](https://commonshade.asia/atlas/india/uttarakhand/) | Districts | Districts | 1 day a year | 0 days (not clear) | **+2 days**
 +1 to +3; 31 of 31 agree | 3 of 5 |
-[West Bengal](https://beattheheat.asia/atlas/india/west-bengal/) | Districts | Districts | 5 days a year | +2 days (not clear) | **+7 days**
+[West Bengal](https://commonshade.asia/atlas/india/west-bengal/) | Districts | Districts | 5 days a year | +2 days (not clear) | **+7 days**
 +1 to +11; 29 of 31 agree | 4 of 5 |
 
 ## What is counted
@@ -127,7 +127,7 @@ The scores for each state are on its page, under "The check".
 
 Where a district's count of days over 40 °C has risen, do its heat action plan's triggers and budget lines move with it at the next revision?
 
-On the [learning agenda](https://beattheheat.asia/evidence-map/#q-atlas-india-districts): District counts from a gridded record checked against India Meteorological Department's own; plans in the archive with their editions; few records of how a plan's triggers were set.
+On the [learning agenda](https://commonshade.asia/evidence-map/#q-atlas-india-districts): District counts from a gridded record checked against India Meteorological Department's own; plans in the archive with their editions; few records of how a plan's triggers were set.
 
 ## How the figures were made
 
@@ -164,13 +164,13 @@ Download the files behind this atlas
 
 These are the working figures the pages are drawn from. All of them cover India only. They are averages for districts and states, never readings for a village, a street or a home.
 
-- [Districts, then and now](https://beattheheat.asia/data/atlas-india/spine.json) (JSON, 792 KB). Which 2011 census district each present-day district came from, and how its people were shared out. Boundaries change, so a shared-out figure is an estimate.
-- [Who lives there](https://beattheheat.asia/data/atlas-india/conditions.json) (JSON, 85 KB). Households with water on the premises and other measures from the 2011 census. They are old, and describe no household today.
-- [Sub-districts](https://beattheheat.asia/data/atlas-india/subdistricts.json) (JSON, 65 KB). Only where the projections are fine enough to say something.
-- [How the half-degree weather grid meets each district](https://beattheheat.asia/data/atlas-india/weights/cpc050.json) (JSON, 156 KB). The share of each square counted for each district. It covers the observed figures.
-- [How the quarter-degree model grid meets each district](https://beattheheat.asia/data/atlas-india/weights/nex025.json) (JSON, 371 KB). The same, for the projections.
-- [How the model grid meets each sub-district](https://beattheheat.asia/data/atlas-india/weights/nex025-sub.json) (JSON, 108 KB). The same, for sub-districts.
-- [How the one-degree grid meets each district](https://beattheheat.asia/data/atlas-india/weights/imd100.json) (JSON, 82 KB). Used only to compare the figures with India Meteorological Department records. It holds shares, not the department’s temperatures.
+- [Districts, then and now](https://commonshade.asia/data/atlas-india/spine.json) (JSON, 792 KB). Which 2011 census district each present-day district came from, and how its people were shared out. Boundaries change, so a shared-out figure is an estimate.
+- [Who lives there](https://commonshade.asia/data/atlas-india/conditions.json) (JSON, 85 KB). Households with water on the premises and other measures from the 2011 census. They are old, and describe no household today.
+- [Sub-districts](https://commonshade.asia/data/atlas-india/subdistricts.json) (JSON, 65 KB). Only where the projections are fine enough to say something.
+- [How the half-degree weather grid meets each district](https://commonshade.asia/data/atlas-india/weights/cpc050.json) (JSON, 156 KB). The share of each square counted for each district. It covers the observed figures.
+- [How the quarter-degree model grid meets each district](https://commonshade.asia/data/atlas-india/weights/nex025.json) (JSON, 371 KB). The same, for the projections.
+- [How the model grid meets each sub-district](https://commonshade.asia/data/atlas-india/weights/nex025-sub.json) (JSON, 108 KB). The same, for sub-districts.
+- [How the one-degree grid meets each district](https://commonshade.asia/data/atlas-india/weights/imd100.json) (JSON, 82 KB). Used only to compare the figures with India Meteorological Department records. It holds shares, not the department’s temperatures.
 
 ### State by state
 
@@ -178,42 +178,42 @@ These are the working figures the pages are drawn from. All of them cover India 
 - **Projected.** Changes from a set of climate models, each against its own 1995 to 2014 average, with the spread between models. A projection is not a forecast for a year.
 - **Outlines.** Simplified district outlines for drawing the map. They are not fit for deciding where a boundary runs.
 
-- Andaman & Nicobar: [observed](https://beattheheat.asia/data/atlas-india/observed/andaman-nicobar.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/andaman-nicobar.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/andaman-nicobar.json)
-- Andhra Pradesh: [observed](https://beattheheat.asia/data/atlas-india/observed/andhra-pradesh.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/andhra-pradesh.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/andhra-pradesh.json)
-- Arunachal Pradesh: [observed](https://beattheheat.asia/data/atlas-india/observed/arunachal-pradesh.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/arunachal-pradesh.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/arunachal-pradesh.json)
-- Assam: [observed](https://beattheheat.asia/data/atlas-india/observed/assam.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/assam.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/assam.json)
-- Bihar: [observed](https://beattheheat.asia/data/atlas-india/observed/bihar.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/bihar.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/bihar.json)
-- Chandigarh: [observed](https://beattheheat.asia/data/atlas-india/observed/chandigarh.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/chandigarh.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/chandigarh.json)
-- Chhattisgarh: [observed](https://beattheheat.asia/data/atlas-india/observed/chhattisgarh.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/chhattisgarh.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/chhattisgarh.json)
-- Dadra and Nagar Haveli and Daman and Diu: [observed](https://beattheheat.asia/data/atlas-india/observed/dadra-and-nagar-haveli-and-daman-and-diu.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/dadra-and-nagar-haveli-and-daman-and-diu.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/dadra-and-nagar-haveli-and-daman-and-diu.json)
-- Delhi: [observed](https://beattheheat.asia/data/atlas-india/observed/delhi.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/delhi.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/delhi.json)
-- Goa: [observed](https://beattheheat.asia/data/atlas-india/observed/goa.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/goa.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/goa.json)
-- Gujarat: [observed](https://beattheheat.asia/data/atlas-india/observed/gujarat.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/gujarat.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/gujarat.json)
-- Haryana: [observed](https://beattheheat.asia/data/atlas-india/observed/haryana.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/haryana.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/haryana.json)
-- Himachal Pradesh: [observed](https://beattheheat.asia/data/atlas-india/observed/himachal-pradesh.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/himachal-pradesh.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/himachal-pradesh.json)
-- Jammu & Kashmir: [observed](https://beattheheat.asia/data/atlas-india/observed/jammu-kashmir.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/jammu-kashmir.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/jammu-kashmir.json)
-- Jharkhand: [observed](https://beattheheat.asia/data/atlas-india/observed/jharkhand.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/jharkhand.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/jharkhand.json)
-- Karnataka: [observed](https://beattheheat.asia/data/atlas-india/observed/karnataka.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/karnataka.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/karnataka.json)
-- Kerala: [observed](https://beattheheat.asia/data/atlas-india/observed/kerala.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/kerala.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/kerala.json)
-- Ladakh: [observed](https://beattheheat.asia/data/atlas-india/observed/ladakh.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/ladakh.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/ladakh.json)
-- Lakshadweep: [observed](https://beattheheat.asia/data/atlas-india/observed/lakshadweep.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/lakshadweep.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/lakshadweep.json)
-- Madhya Pradesh: [observed](https://beattheheat.asia/data/atlas-india/observed/madhya-pradesh.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/madhya-pradesh.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/madhya-pradesh.json)
-- Maharashtra: [observed](https://beattheheat.asia/data/atlas-india/observed/maharashtra.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/maharashtra.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/maharashtra.json)
-- Manipur: [observed](https://beattheheat.asia/data/atlas-india/observed/manipur.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/manipur.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/manipur.json)
-- Meghalaya: [observed](https://beattheheat.asia/data/atlas-india/observed/meghalaya.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/meghalaya.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/meghalaya.json)
-- Mizoram: [observed](https://beattheheat.asia/data/atlas-india/observed/mizoram.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/mizoram.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/mizoram.json)
-- Nagaland: [observed](https://beattheheat.asia/data/atlas-india/observed/nagaland.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/nagaland.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/nagaland.json)
-- Odisha: [observed](https://beattheheat.asia/data/atlas-india/observed/odisha.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/odisha.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/odisha.json)
-- Puducherry: [observed](https://beattheheat.asia/data/atlas-india/observed/puducherry.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/puducherry.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/puducherry.json)
-- Punjab: [observed](https://beattheheat.asia/data/atlas-india/observed/punjab.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/punjab.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/punjab.json)
-- Rajasthan: [observed](https://beattheheat.asia/data/atlas-india/observed/rajasthan.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/rajasthan.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/rajasthan.json)
-- Sikkim: [observed](https://beattheheat.asia/data/atlas-india/observed/sikkim.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/sikkim.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/sikkim.json)
-- Tamil Nadu: [observed](https://beattheheat.asia/data/atlas-india/observed/tamil-nadu.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/tamil-nadu.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/tamil-nadu.json)
-- Telangana: [observed](https://beattheheat.asia/data/atlas-india/observed/telangana.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/telangana.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/telangana.json)
-- Tripura: [observed](https://beattheheat.asia/data/atlas-india/observed/tripura.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/tripura.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/tripura.json)
-- Uttar Pradesh: [observed](https://beattheheat.asia/data/atlas-india/observed/uttar-pradesh.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/uttar-pradesh.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/uttar-pradesh.json)
-- Uttarakhand: [observed](https://beattheheat.asia/data/atlas-india/observed/uttarakhand.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/uttarakhand.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/uttarakhand.json)
-- West Bengal: [observed](https://beattheheat.asia/data/atlas-india/observed/west-bengal.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/west-bengal.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/west-bengal.json)
+- Andaman & Nicobar: [observed](https://commonshade.asia/data/atlas-india/observed/andaman-nicobar.json) · [projected](https://commonshade.asia/data/atlas-india/projections/andaman-nicobar.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/andaman-nicobar.json)
+- Andhra Pradesh: [observed](https://commonshade.asia/data/atlas-india/observed/andhra-pradesh.json) · [projected](https://commonshade.asia/data/atlas-india/projections/andhra-pradesh.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/andhra-pradesh.json)
+- Arunachal Pradesh: [observed](https://commonshade.asia/data/atlas-india/observed/arunachal-pradesh.json) · [projected](https://commonshade.asia/data/atlas-india/projections/arunachal-pradesh.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/arunachal-pradesh.json)
+- Assam: [observed](https://commonshade.asia/data/atlas-india/observed/assam.json) · [projected](https://commonshade.asia/data/atlas-india/projections/assam.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/assam.json)
+- Bihar: [observed](https://commonshade.asia/data/atlas-india/observed/bihar.json) · [projected](https://commonshade.asia/data/atlas-india/projections/bihar.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/bihar.json)
+- Chandigarh: [observed](https://commonshade.asia/data/atlas-india/observed/chandigarh.json) · [projected](https://commonshade.asia/data/atlas-india/projections/chandigarh.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/chandigarh.json)
+- Chhattisgarh: [observed](https://commonshade.asia/data/atlas-india/observed/chhattisgarh.json) · [projected](https://commonshade.asia/data/atlas-india/projections/chhattisgarh.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/chhattisgarh.json)
+- Dadra and Nagar Haveli and Daman and Diu: [observed](https://commonshade.asia/data/atlas-india/observed/dadra-and-nagar-haveli-and-daman-and-diu.json) · [projected](https://commonshade.asia/data/atlas-india/projections/dadra-and-nagar-haveli-and-daman-and-diu.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/dadra-and-nagar-haveli-and-daman-and-diu.json)
+- Delhi: [observed](https://commonshade.asia/data/atlas-india/observed/delhi.json) · [projected](https://commonshade.asia/data/atlas-india/projections/delhi.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/delhi.json)
+- Goa: [observed](https://commonshade.asia/data/atlas-india/observed/goa.json) · [projected](https://commonshade.asia/data/atlas-india/projections/goa.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/goa.json)
+- Gujarat: [observed](https://commonshade.asia/data/atlas-india/observed/gujarat.json) · [projected](https://commonshade.asia/data/atlas-india/projections/gujarat.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/gujarat.json)
+- Haryana: [observed](https://commonshade.asia/data/atlas-india/observed/haryana.json) · [projected](https://commonshade.asia/data/atlas-india/projections/haryana.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/haryana.json)
+- Himachal Pradesh: [observed](https://commonshade.asia/data/atlas-india/observed/himachal-pradesh.json) · [projected](https://commonshade.asia/data/atlas-india/projections/himachal-pradesh.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/himachal-pradesh.json)
+- Jammu & Kashmir: [observed](https://commonshade.asia/data/atlas-india/observed/jammu-kashmir.json) · [projected](https://commonshade.asia/data/atlas-india/projections/jammu-kashmir.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/jammu-kashmir.json)
+- Jharkhand: [observed](https://commonshade.asia/data/atlas-india/observed/jharkhand.json) · [projected](https://commonshade.asia/data/atlas-india/projections/jharkhand.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/jharkhand.json)
+- Karnataka: [observed](https://commonshade.asia/data/atlas-india/observed/karnataka.json) · [projected](https://commonshade.asia/data/atlas-india/projections/karnataka.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/karnataka.json)
+- Kerala: [observed](https://commonshade.asia/data/atlas-india/observed/kerala.json) · [projected](https://commonshade.asia/data/atlas-india/projections/kerala.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/kerala.json)
+- Ladakh: [observed](https://commonshade.asia/data/atlas-india/observed/ladakh.json) · [projected](https://commonshade.asia/data/atlas-india/projections/ladakh.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/ladakh.json)
+- Lakshadweep: [observed](https://commonshade.asia/data/atlas-india/observed/lakshadweep.json) · [projected](https://commonshade.asia/data/atlas-india/projections/lakshadweep.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/lakshadweep.json)
+- Madhya Pradesh: [observed](https://commonshade.asia/data/atlas-india/observed/madhya-pradesh.json) · [projected](https://commonshade.asia/data/atlas-india/projections/madhya-pradesh.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/madhya-pradesh.json)
+- Maharashtra: [observed](https://commonshade.asia/data/atlas-india/observed/maharashtra.json) · [projected](https://commonshade.asia/data/atlas-india/projections/maharashtra.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/maharashtra.json)
+- Manipur: [observed](https://commonshade.asia/data/atlas-india/observed/manipur.json) · [projected](https://commonshade.asia/data/atlas-india/projections/manipur.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/manipur.json)
+- Meghalaya: [observed](https://commonshade.asia/data/atlas-india/observed/meghalaya.json) · [projected](https://commonshade.asia/data/atlas-india/projections/meghalaya.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/meghalaya.json)
+- Mizoram: [observed](https://commonshade.asia/data/atlas-india/observed/mizoram.json) · [projected](https://commonshade.asia/data/atlas-india/projections/mizoram.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/mizoram.json)
+- Nagaland: [observed](https://commonshade.asia/data/atlas-india/observed/nagaland.json) · [projected](https://commonshade.asia/data/atlas-india/projections/nagaland.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/nagaland.json)
+- Odisha: [observed](https://commonshade.asia/data/atlas-india/observed/odisha.json) · [projected](https://commonshade.asia/data/atlas-india/projections/odisha.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/odisha.json)
+- Puducherry: [observed](https://commonshade.asia/data/atlas-india/observed/puducherry.json) · [projected](https://commonshade.asia/data/atlas-india/projections/puducherry.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/puducherry.json)
+- Punjab: [observed](https://commonshade.asia/data/atlas-india/observed/punjab.json) · [projected](https://commonshade.asia/data/atlas-india/projections/punjab.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/punjab.json)
+- Rajasthan: [observed](https://commonshade.asia/data/atlas-india/observed/rajasthan.json) · [projected](https://commonshade.asia/data/atlas-india/projections/rajasthan.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/rajasthan.json)
+- Sikkim: [observed](https://commonshade.asia/data/atlas-india/observed/sikkim.json) · [projected](https://commonshade.asia/data/atlas-india/projections/sikkim.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/sikkim.json)
+- Tamil Nadu: [observed](https://commonshade.asia/data/atlas-india/observed/tamil-nadu.json) · [projected](https://commonshade.asia/data/atlas-india/projections/tamil-nadu.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/tamil-nadu.json)
+- Telangana: [observed](https://commonshade.asia/data/atlas-india/observed/telangana.json) · [projected](https://commonshade.asia/data/atlas-india/projections/telangana.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/telangana.json)
+- Tripura: [observed](https://commonshade.asia/data/atlas-india/observed/tripura.json) · [projected](https://commonshade.asia/data/atlas-india/projections/tripura.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/tripura.json)
+- Uttar Pradesh: [observed](https://commonshade.asia/data/atlas-india/observed/uttar-pradesh.json) · [projected](https://commonshade.asia/data/atlas-india/projections/uttar-pradesh.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/uttar-pradesh.json)
+- Uttarakhand: [observed](https://commonshade.asia/data/atlas-india/observed/uttarakhand.json) · [projected](https://commonshade.asia/data/atlas-india/projections/uttarakhand.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/uttarakhand.json)
+- West Bengal: [observed](https://commonshade.asia/data/atlas-india/observed/west-bengal.json) · [projected](https://commonshade.asia/data/atlas-india/projections/west-bengal.json) · [outlines](https://commonshade.asia/data/atlas-india/geometry/west-bengal.json)
 
 The sources are named with their own terms under Sources. Please credit them as well as Common Shade. The daily weather files they come from are not copied here; their publishers hold them.
 
@@ -248,4 +248,4 @@ Boundaries are indicative. They are drawn to place the figures, not to settle an
 Boundaries: Indicative. Districts: geoBoundaries gbOpen IND ADM2 (2021), from Pathways Data Pvt. Ltd. and the Local Government Directory, ODbL 1.0. States and union territories: geoBoundaries gbOpen IND ADM1, from the DataMeet India community, CC BY 2.5 IN.
 
 ---
-Human edition: https://beattheheat.asia/atlas/india/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/atlas/india/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

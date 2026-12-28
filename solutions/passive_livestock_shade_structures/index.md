@@ -1,11 +1,11 @@
 Title: Artificial shade shelters for livestock
-Address: https://beattheheat.asia/solutions/passive_livestock_shade_structures/
+Address: https://commonshade.asia/solutions/passive_livestock_shade_structures/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > An overhead shading material intercepts solar radiation before it reaches animals.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Passive cooling
+[Solutions library](https://commonshade.asia/solutions/) · Passive cooling
 
 # Artificial shade shelters for livestock
 
@@ -100,19 +100,19 @@ Adapt fabric optical properties, height, anchorage, occupied shade area and vent
 
 **Uncertain:** Longevity, replacement frequency, affordability and Asia-wide performance were not verified.
 
-Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+Related practical actions: [Outdoor and hot workplaces](https://commonshade.asia/practical/#practical-work) · [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_livestock_shade_structures)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=passive_livestock_shade_structures)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-- Is feed running out as well as shade?[Ask whether it would work here](https://beattheheat.asia/plan/will-it-work-here/)
+- Is feed running out as well as shade?[Ask whether it would work here](https://commonshade.asia/plan/will-it-work-here/)
 
-Terms used for this record in the Heat Taxonomy: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/passive_livestock_shade_structures/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/passive_livestock_shade_structures/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

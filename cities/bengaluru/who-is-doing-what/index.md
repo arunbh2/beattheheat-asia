@@ -1,5 +1,5 @@
 Title: Bengaluru: who is doing what about heat?
-Address: https://beattheheat.asia/cities/bengaluru/who-is-doing-what/
+Address: https://commonshade.asia/cities/bengaluru/who-is-doing-what/
 Updated: 2026-12-26
 Licence: CC BY 4.0
 
@@ -27,7 +27,7 @@ A researcherNothing here has been evaluated. Measuring what the centres, kits an
 
 A funderThe announced allocations have no published spending record yet; following them from announcement to delivery is itself useful work.
 
-Also on Common Shade: [Bengaluru: heat today, heat over time and plans](https://beattheheat.asia/cities/bengaluru/) · [Organisations working on extreme heat](https://beattheheat.asia/heat-network/) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/) · [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/?q=Bengaluru) · [Signals](https://beattheheat.asia/signals/)
+Also on Common Shade: [Bengaluru: heat today, heat over time and plans](https://commonshade.asia/cities/bengaluru/) · [Organisations working on extreme heat](https://commonshade.asia/heat-network/) · [Heat Tool Finder](https://commonshade.asia/heat-tools/) · [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/?q=Bengaluru) · [Signals](https://commonshade.asia/signals/)
 
 ## Who is doing what
 
@@ -73,7 +73,7 @@ Who is included, and how
 
 Mentioned, consulted, deciding, receiving and benefiting are different things; a blank means the sources do not say.
 
-On Common Shade: [Practical actions for markets and neighbourhoods](https://beattheheat.asia/practical-actions/#neighbourhoods) · [Worked plans](https://beattheheat.asia/worked-plans/)
+On Common Shade: [Practical actions for markets and neighbourhoods](https://commonshade.asia/practical-actions/#neighbourhoods) · [Worked plans](https://commonshade.asia/worked-plans/)
 
 Sources: [Mongabay India: Ward-level plans bring climate action closer to communities, 2026](https://india.mongabay.com/2026/03/ward-level-plans-bring-climate-action-closer-to-communities/) · [Citizen Matters: Bengaluru is building ward-level climate action plans: Here is how, 2025](https://citizenmatters.in/bengaluru-is-building-ward-level-climate-action-plans-here-is-how/) · [WRI India on Rainmatter Grove: Transforming India's City Regions: partner update (post 9, Bengaluru), 2026](https://grove.rainmatter.org/t/4976/9) · [WRI India on Rainmatter Grove: Transforming India's City Regions: partner update (post 18, Shantinagar WCAP and the Heat Collective convening), 2026](https://grove.rainmatter.org/t/4976/18)
 
@@ -189,7 +189,7 @@ Who is included, and how
 
 Mentioned, consulted, deciding, receiving and benefiting are different things; a blank means the sources do not say.
 
-On Common Shade: [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/) · [Practical actions for outdoor and hot workplaces](https://beattheheat.asia/practical-actions/#work)
+On Common Shade: [Rest without losing income](https://commonshade.asia/rest-without-losing-income/) · [Practical actions for outdoor and hot workplaces](https://commonshade.asia/practical-actions/#work)
 
 Sources: [The Migration Story: Air coolers, ORS and medical aid: Outdoor workers in India find rare relief from heat, 2026](https://themigrationstory.com/?p=19496) · [India Climate Collaborative (blog by Migrants Resilience Collaborative): Centering workers in heat resilience: from lived experience to systemic action, 2026](https://indiaclimatecollaborative.org/blog/centering-workers-in-heat-resilience-from-lived-experience-to-systemic-action)
 
@@ -229,7 +229,7 @@ Who is included, and how
 
 Mentioned, consulted, deciding, receiving and benefiting are different things; a blank means the sources do not say.
 
-On Common Shade: [Practical actions for outdoor and hot workplaces](https://beattheheat.asia/practical-actions/#work)
+On Common Shade: [Practical actions for outdoor and hot workplaces](https://commonshade.asia/practical-actions/#work)
 
 Sources: [Citizen Matters: Cooling kits help Bengaluru workers combat heat stress, 2026](https://citizenmatters.in/cooling-kits-help-bengaluru-workers-combat-heat-stress/)
 
@@ -271,7 +271,7 @@ Mentioned, consulted, deciding, receiving and benefiting are different things; a
 
 Resource: [Rising Heat and Waste Workers (report)](#blr-tool-waste)
 
-On Common Shade: [Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/) · [Who is at risk](https://beattheheat.asia/who-is-at-risk/)
+On Common Shade: [Home is also the workplace](https://commonshade.asia/home-is-also-the-workplace/) · [Who is at risk](https://commonshade.asia/who-is-at-risk/)
 
 Sources: [HeatWatch and Hasiru Dala: Rising Heat and Waste Workers: Impact of Heat Stress on the Livelihood and Health of Waste Workers in Bengaluru, 2025](https://www.heatwatch.in/report/rising-heat-and-waste-workers-impact-of-heat-stress-on-the-livelihood-and-health-of-waste-workers-in-bengaluru/)
 
@@ -313,7 +313,7 @@ Mentioned, consulted, deciding, receiving and benefiting are different things; a
 
 Resource: [Heat Safety Charter for Apartment Workers](#blr-tool-charter)
 
-On Common Shade: [Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/) · [Heat inside factories](https://beattheheat.asia/factory-heat/)
+On Common Shade: [Home is also the workplace](https://commonshade.asia/home-is-also-the-workplace/) · [Heat inside factories](https://commonshade.asia/factory-heat/)
 
 Sources: [HeatWatch: Heat Safety Charter for Workers in Apartments, 2026](https://www.heatwatch.in/blogs/heat-safety-charter-for-workers-in-apartments)
 
@@ -353,7 +353,7 @@ Who is included, and how
 
 Mentioned, consulted, deciding, receiving and benefiting are different things; a blank means the sources do not say.
 
-On Common Shade: [Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)
+On Common Shade: [Home is also the workplace](https://commonshade.asia/home-is-also-the-workplace/)
 
 Sources: [Bengaluru Sustainability Forum: Addressing heat stress among domestic workers in Bangalore, 2025](https://www.bengalurusustainabilityforum.org/addressing-heat-stress-among-domestic-workers-in-bangalore/) · [HeatWatch: Domestic workers, 2026](https://www.heatwatch.in/project/domestic-workers/)
 
@@ -543,13 +543,13 @@ Mentioned, consulted, deciding, receiving and benefiting are different things; a
 
 Resource: [DEFT: Ecosystem-based Adaptation Feasibility Tool](#blr-tool-deft)
 
-On Common Shade: [The solutions library](https://beattheheat.asia/solutions/) · [Cooling options by place](https://beattheheat.asia/cooling-options/)
+On Common Shade: [The solutions library](https://commonshade.asia/solutions/) · [Cooling options by place](https://commonshade.asia/cooling-options/)
 
 Sources: [CSTEP: Developing an Ecosystem-based Adaptation Feasibility Tool (DEFT), 2025](https://cstep.in/projects/developing-an-ecosystem-based-adaptation-feasibility-tool-deft/)
 
 ## Bengaluru Heat Collective
 
-The Bengaluru Heat Collective was launched in Bengaluru on 15 July 2026 by 11 organisations, as a platform to advance coordinated action on rising urban heat. Common Shade is not a member, partner or representative of the Bengaluru Heat Collective, and this page does not speak for it or its members. [The Collective in the heat network](https://beattheheat.asia/heat-network/?q=Bengaluru%20Heat%20Collective)
+The Bengaluru Heat Collective was launched in Bengaluru on 15 July 2026 by 11 organisations, as a platform to advance coordinated action on rising urban heat. Common Shade is not a member, partner or representative of the Bengaluru Heat Collective, and this page does not speak for it or its members. [The Collective in the heat network](https://commonshade.asia/heat-network/?q=Bengaluru%20Heat%20Collective)
 
 **Launch event**: 15 July 2026
 
@@ -676,7 +676,7 @@ Forecast or warning servicePublic access not verified
 
 Limits: A forecast horizon is not proof of accuracy; no validation is published on the page. No public view of the forecasts was found.
 
-[View project](https://www.artpark.in/about/programs/social-impact) [In the Heat Tool Finder](https://beattheheat.asia/heat-tools/artpark_heat_forecast/)
+[View project](https://www.artpark.in/about/programs/social-impact) [In the Heat Tool Finder](https://commonshade.asia/heat-tools/artpark_heat_forecast/)
 
 Sources: [ARTPARK (AI & Robotics Technology Park), IISc: Social impact programmes, 2026](https://www.artpark.in/about/programs/social-impact)
 
@@ -710,7 +710,7 @@ Planning or assessment methodIn development
 
 Limits: Intended outputs are not yet published as a tool. Hyper-local is the project's word; the resolution is not stated.
 
-[View project](https://cstep.in/projects/developing-an-ecosystem-based-adaptation-feasibility-tool-deft/) [In the Heat Tool Finder](https://beattheheat.asia/heat-tools/cstep_deft/)
+[View project](https://cstep.in/projects/developing-an-ecosystem-based-adaptation-feasibility-tool-deft/) [In the Heat Tool Finder](https://commonshade.asia/heat-tools/cstep_deft/)
 
 Sources: [CSTEP: Developing an Ecosystem-based Adaptation Feasibility Tool (DEFT), 2025](https://cstep.in/projects/developing-an-ecosystem-based-adaptation-feasibility-tool-deft/)
 
@@ -744,7 +744,7 @@ Checklist or charterPublicly usable
 
 Limits: No adoption figures found. No licence for reuse stated.
 
-[Read guidance](https://www.heatwatch.in/blogs/heat-safety-charter-for-workers-in-apartments) [In the Heat Tool Finder](https://beattheheat.asia/heat-tools/heatwatch_apartment_charter/)
+[Read guidance](https://www.heatwatch.in/blogs/heat-safety-charter-for-workers-in-apartments) [In the Heat Tool Finder](https://commonshade.asia/heat-tools/heatwatch_apartment_charter/)
 
 Sources: [HeatWatch: Heat Safety Charter for Workers in Apartments, 2026](https://www.heatwatch.in/blogs/heat-safety-charter-for-workers-in-apartments)
 
@@ -885,7 +885,7 @@ about ₹52 crore | Climate action in four of the five corporations' 2026-27 bud
 
 Sources: [WRI India: Eleven Organisations Launch Bengaluru Heat Collective as City Records its Highest July Temperature at 33.6°C, 2026](https://wri-india.org/media/eleven-organisations-launch-bengaluru-heat-collective-city-records-its-highest-july) · [WRI India on Rainmatter Grove: Transforming India's City Regions: partner updates, 2026](https://grove.rainmatter.org/t/transforming-indias-city-regions/4976) · [Mongabay India: Ward-level plans bring climate action closer to communities, 2026](https://india.mongabay.com/2026/03/ward-level-plans-bring-climate-action-closer-to-communities/) · [Citizen Matters: Bengaluru is building ward-level climate action plans: Here is how, 2025](https://citizenmatters.in/bengaluru-is-building-ward-level-climate-action-plans-here-is-how/)
 
-Followed step by step in Signals: [from announcement to delivery](https://beattheheat.asia/signals/#sig-bengaluru-heat-resilience-2026)
+Followed step by step in Signals: [from announcement to delivery](https://commonshade.asia/signals/#sig-bengaluru-heat-resilience-2026)
 
 ### What happened, and when
 
@@ -927,7 +927,7 @@ Not known
 - Whether any public view of the forecasts exists.
 - An earlier news report gave a different forecast horizon from ARTPARK's own page; it was not read for this profile.
 
-[Website](https://www.artpark.in/about/programs/social-impact) · [In the heat network](https://beattheheat.asia/heat-network/?q=ARTPARK)
+[Website](https://www.artpark.in/about/programs/social-impact) · [In the heat network](https://commonshade.asia/heat-network/?q=ARTPARK)
 
 Sources: [ARTPARK (AI & Robotics Technology Park), IISc: Social impact programmes, 2026](https://www.artpark.in/about/programs/social-impact)
 
@@ -946,7 +946,7 @@ Not known
 - The amounts of its heat-related grants.
 - What its role in the Collective is beyond founding membership.
 
-[Website](https://www.bengalurusustainabilityforum.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Bengaluru%20Sustainability%20Forum)
+[Website](https://www.bengalurusustainabilityforum.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=Bengaluru%20Sustainability%20Forum)
 
 Sources: [Bengaluru Sustainability Forum: Bengaluru Sustainability Forum, 2026](https://www.bengalurusustainabilityforum.org/) · [Bengaluru Sustainability Forum: Addressing heat stress among domestic workers in Bangalore, 2025](https://www.bengalurusustainabilityforum.org/addressing-heat-stress-among-domestic-workers-in-bangalore/) · [HeatWatch: Heat Safety Charter for Workers in Apartments, 2026](https://www.heatwatch.in/blogs/heat-safety-charter-for-workers-in-apartments)
 
@@ -964,7 +964,7 @@ Not known
 
 - Which two high impact actions were chosen, and whether their project reports were delivered by the planned end of March 2026.
 
-[Website](https://www.c40.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=C40%20Cities)
+[Website](https://www.c40.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=C40%20Cities)
 
 Sources: [C40 Cities: Request for Proposals: Development of High Impact Actions for Heat Resilience in Bengaluru and Hubballi-Dharwad, 2025](https://www.c40.org/wp-content/uploads/2025/09/RfP-_-Heat-Resilience-in-Bengaluru-Hubballi-Dharwad.pdf) ([archived copy](https://web.archive.org/web/20251001194846/https://www.c40.org/wp-content/uploads/2025/09/RfP-_-Heat-Resilience-in-Bengaluru-Hubballi-Dharwad.pdf)) · [Citizen Matters: Cooling kits help Bengaluru workers combat heat stress, 2026](https://citizenmatters.in/cooling-kits-help-bengaluru-workers-combat-heat-stress/)
 
@@ -985,7 +985,7 @@ Not known
 - When DEFT will be public, and in what form.
 - Whether BHRIGU's six urbanscapes include Bengaluru.
 
-[Website](https://cstep.in/) · [In the heat network](https://beattheheat.asia/heat-network/?q=CSTEP)
+[Website](https://cstep.in/) · [In the heat network](https://commonshade.asia/heat-network/?q=CSTEP)
 
 Sources: [CSTEP: Developing an Ecosystem-based Adaptation Feasibility Tool (DEFT), 2025](https://cstep.in/projects/developing-an-ecosystem-based-adaptation-feasibility-tool-deft/) · [Citizen Matters: Bengaluru is building ward-level climate action plans: Here is how, 2025](https://citizenmatters.in/bengaluru-is-building-ward-level-climate-action-plans-here-is-how/)
 
@@ -1002,7 +1002,7 @@ Not known
 - Which of the similarly named Hasiru Dala entities is the member. The sources name only Hasiru Dala.
 - Whether the survey's recommendations have been taken up.
 
-[Website](https://hasirudala.in/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Hasiru%20Dala)
+[Website](https://hasirudala.in/) · [In the heat network](https://commonshade.asia/heat-network/?q=Hasiru%20Dala)
 
 Sources: [HeatWatch and Hasiru Dala: Rising Heat and Waste Workers: Impact of Heat Stress on the Livelihood and Health of Waste Workers in Bengaluru, 2025](https://www.heatwatch.in/report/rising-heat-and-waste-workers-impact-of-heat-stress-on-the-livelihood-and-health-of-waste-workers-in-bengaluru/) · [Citizen Matters: Cooling kits help Bengaluru workers combat heat stress, 2026](https://citizenmatters.in/cooling-kits-help-bengaluru-workers-combat-heat-stress/) · [Citizen Matters: Bengaluru is building ward-level climate action plans: Here is how, 2025](https://citizenmatters.in/bengaluru-is-building-ward-level-climate-action-plans-here-is-how/)
 
@@ -1022,7 +1022,7 @@ Not known
 
 - How many apartment complexes have adopted the charter.
 
-[Website](https://www.heatwatch.in/) · [In the heat network](https://beattheheat.asia/heat-network/?q=HeatWatch)
+[Website](https://www.heatwatch.in/) · [In the heat network](https://commonshade.asia/heat-network/?q=HeatWatch)
 
 Sources: [HeatWatch and Hasiru Dala: Rising Heat and Waste Workers: Impact of Heat Stress on the Livelihood and Health of Waste Workers in Bengaluru, 2025](https://www.heatwatch.in/report/rising-heat-and-waste-workers-impact-of-heat-stress-on-the-livelihood-and-health-of-waste-workers-in-bengaluru/) · [HeatWatch: Heat Safety Charter for Workers in Apartments, 2026](https://www.heatwatch.in/blogs/heat-safety-charter-for-workers-in-apartments) · [HeatWatch: Domestic workers, 2026](https://www.heatwatch.in/project/domestic-workers/) · [HeatWatch: #OpenOurParks: keeping Bengaluru's parks open when it matters most, 2026](https://www.heatwatch.in/blogs/openourparks-keeping-bengalurus-parks-open-when-it-matters-most/)
 
@@ -1041,7 +1041,7 @@ Not known
 - How many workers used the Bengaluru centres; the published figures are national.
 - Who funds the centres.
 
-[Website](https://jansahasfoundation.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Jan%20Sahas)
+[Website](https://jansahasfoundation.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=Jan%20Sahas)
 
 Sources: [The Migration Story: Air coolers, ORS and medical aid: Outdoor workers in India find rare relief from heat, 2026](https://themigrationstory.com/?p=19496) · [Citizen Matters: Bengaluru is building ward-level climate action plans: Here is how, 2025](https://citizenmatters.in/bengaluru-is-building-ward-level-climate-action-plans-here-is-how/)
 
@@ -1055,7 +1055,7 @@ Not known
 
 - What KHPT will contribute to the Collective's health and community work.
 
-[Website](https://www.khpt.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=KHPT)
+[Website](https://www.khpt.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=KHPT)
 
 Sources: [KHPT: KHPT Joins 10 Organisations to Launch the Bengaluru Heat Collective, 2026](https://www.khpt.org/events-and-updates/khpt-joins-10-organisations-to-launch-the-bengaluru-heat-collective/) · [WRI India: Eleven Organisations Launch Bengaluru Heat Collective as City Records its Highest July Temperature at 33.6°C, 2026](https://wri-india.org/media/eleven-organisations-launch-bengaluru-heat-collective-city-records-its-highest-july)
 
@@ -1071,7 +1071,7 @@ Not known
 
 - Whether NIMHANS will lead or join any heat and mental health work in the Collective. Membership does not establish a role.
 
-[Website](https://nimhans.ac.in/) · [In the heat network](https://beattheheat.asia/heat-network/?q=NIMHANS)
+[Website](https://nimhans.ac.in/) · [In the heat network](https://commonshade.asia/heat-network/?q=NIMHANS)
 
 Sources: [WRI India: Eleven Organisations Launch Bengaluru Heat Collective as City Records its Highest July Temperature at 33.6°C, 2026](https://wri-india.org/media/eleven-organisations-launch-bengaluru-heat-collective-city-records-its-highest-july)
 
@@ -1089,7 +1089,7 @@ Not known
 
 - Its legal name: sources use four variants.
 
-[Website](https://www.globalresiliencepartnership.org/art-for-resilience-in-bengaluru/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Socratus)
+[Website](https://www.globalresiliencepartnership.org/art-for-resilience-in-bengaluru/) · [In the heat network](https://commonshade.asia/heat-network/?q=Socratus)
 
 Sources: [Global Resilience Partnership: Art for Resilience in Bengaluru, 2025](https://www.globalresiliencepartnership.org/art-for-resilience-in-bengaluru/) · [Citizen Matters: Bengaluru is building ward-level climate action plans: Here is how, 2025](https://citizenmatters.in/bengaluru-is-building-ward-level-climate-action-plans-here-is-how/)
 
@@ -1105,7 +1105,7 @@ Not known
 
 - Whether WRI India holds any coordinating role in the Collective. No source names a lead or secretariat.
 
-[Website](https://wri-india.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=WRI%20India)
+[Website](https://wri-india.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=WRI%20India)
 
 Sources: [WRI India on Rainmatter Grove: Transforming India's City Regions: partner update (post 12, Launch of the Bengaluru Heat Collective), 2026](https://grove.rainmatter.org/t/4976/12) · [WRI India: Eleven Organisations Launch Bengaluru Heat Collective as City Records its Highest July Temperature at 33.6°C, 2026](https://wri-india.org/media/eleven-organisations-launch-bengaluru-heat-collective-city-records-its-highest-july)
 
@@ -1117,7 +1117,7 @@ Not a member of the Collective. Joined the cooling kits pilot and the ward clima
 
 Activities: [Cooling kits for outdoor public workers](#blr-cooling-kits); [Ward climate action plans in five pilot wards](#blr-ward-plans)
 
-[Website](https://sensinglocal.in/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Sensing%20Local)
+[Website](https://sensinglocal.in/) · [In the heat network](https://commonshade.asia/heat-network/?q=Sensing%20Local)
 
 Sources: [Citizen Matters: Cooling kits help Bengaluru workers combat heat stress, 2026](https://citizenmatters.in/cooling-kits-help-bengaluru-workers-combat-heat-stress/) · [Citizen Matters: Bengaluru is building ward-level climate action plans: Here is how, 2025](https://citizenmatters.in/bengaluru-is-building-ward-level-climate-action-plans-here-is-how/)
 
@@ -1135,7 +1135,7 @@ Not known
 
 - Any heat-specific work.
 
-[Website](https://welllabs.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=WELL%20Labs)
+[Website](https://welllabs.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=WELL%20Labs)
 
 Sources: [Mongabay India: Ward-level plans bring climate action closer to communities, 2026](https://india.mongabay.com/2026/03/ward-level-plans-bring-climate-action-closer-to-communities/) · [Citizen Matters: Bengaluru is building ward-level climate action plans: Here is how, 2025](https://citizenmatters.in/bengaluru-is-building-ward-level-climate-action-plans-here-is-how/)
 
@@ -1153,7 +1153,7 @@ Not known
 
 - How the federation is promoting the charter among member apartments.
 
-[Website](https://www.baf.org.in/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Bangalore%20Apartment%20Federation)
+[Website](https://www.baf.org.in/) · [In the heat network](https://commonshade.asia/heat-network/?q=Bangalore%20Apartment%20Federation)
 
 Sources: [HeatWatch: Heat Safety Charter for Workers in Apartments, 2026](https://www.heatwatch.in/blogs/heat-safety-charter-for-workers-in-apartments)
 
@@ -1161,16 +1161,16 @@ Sources: [HeatWatch: Heat Safety Charter for Workers in Apartments, 2026](https:
 
 Public bodies with responsibilities that touch heat in the city, under their current names. Older names are kept for older records.
 
-- **Greater Bengaluru Authority** (GBA), since September 2025: City-wide authority over five city corporations (Bengaluru Central, North, South, East and West) since September 2025; its Climate Action Cell leads the ward climate plans. [In the heat network](https://beattheheat.asia/heat-network/?q=Greater%20Bengaluru%20Authority)
-- **Bruhat Bengaluru Mahanagara Palike** (BBMP), until September 2025: The city's former municipal corporation, before the Greater Bengaluru Authority and its five corporations (September 2025). Its name is kept for older records, such as the 2025-26 climate earmark. [In the heat network](https://beattheheat.asia/heat-network/?q=Bruhat%20Bengaluru%20Mahanagara%20Palike)
-- **Bengaluru North City Corporation** (BNCC, North City Corporation): Submitted the city's proposal under the national heat resilience pilot; plans roof coating demonstrations; most cooling kits went to its workers. [In the heat network](https://beattheheat.asia/heat-network/?q=Bengaluru%20North%20City%20Corporation)
-- **Bengaluru South City Corporation** (BSCC, South City Corporation): Announced ₹2 crore for phased implementation of the Begur ward climate plan. [In the heat network](https://beattheheat.asia/heat-network/?q=Bengaluru%20South%20City%20Corporation)
-- **Bengaluru Central City Corporation** (BCCC): Received the completed Shantinagar ward climate plan. [In the heat network](https://beattheheat.asia/heat-network/?q=Bengaluru%20Central%20City%20Corporation)
-- **National Institute of Urban Affairs (Climate Centre for Cities)** (NIUA): Runs the Building Heat Resilient Cities pilot under AMRUT 2.0 of the Ministry of Housing and Urban Affairs, in which Bengaluru takes part. [In the heat network](https://beattheheat.asia/heat-network/?q=National%20Institute%20of%20Urban%20Affairs)
-- **Karnataka State Natural Disaster Monitoring Centre** (KSNDMC): Named by ARTPARK as a partner in its heat-risk forecasts. [In the heat network](https://beattheheat.asia/heat-network/?q=Karnataka%20State%20Natural%20Disaster%20Monitoring%20Centre)
-- **Karnataka State Disaster Management Authority** (KSDMA): Named by ARTPARK as a partner in its heat-risk forecasts. [In the heat network](https://beattheheat.asia/heat-network/?q=Karnataka%20State%20Disaster%20Management%20Authority)
-- **Department of Health, Government of Karnataka**: Named by ARTPARK as a partner in its heat-risk forecasts. [In the heat network](https://beattheheat.asia/heat-network/?q=Department%20of%20Health%2C%20Government%20of%20Karnataka)
-- **India Meteorological Department** (IMD): Runs the city observatory whose records the July 2026 temperature figures come from. [In the heat network](https://beattheheat.asia/heat-network/?q=India%20Meteorological%20Department)
+- **Greater Bengaluru Authority** (GBA), since September 2025: City-wide authority over five city corporations (Bengaluru Central, North, South, East and West) since September 2025; its Climate Action Cell leads the ward climate plans. [In the heat network](https://commonshade.asia/heat-network/?q=Greater%20Bengaluru%20Authority)
+- **Bruhat Bengaluru Mahanagara Palike** (BBMP), until September 2025: The city's former municipal corporation, before the Greater Bengaluru Authority and its five corporations (September 2025). Its name is kept for older records, such as the 2025-26 climate earmark. [In the heat network](https://commonshade.asia/heat-network/?q=Bruhat%20Bengaluru%20Mahanagara%20Palike)
+- **Bengaluru North City Corporation** (BNCC, North City Corporation): Submitted the city's proposal under the national heat resilience pilot; plans roof coating demonstrations; most cooling kits went to its workers. [In the heat network](https://commonshade.asia/heat-network/?q=Bengaluru%20North%20City%20Corporation)
+- **Bengaluru South City Corporation** (BSCC, South City Corporation): Announced ₹2 crore for phased implementation of the Begur ward climate plan. [In the heat network](https://commonshade.asia/heat-network/?q=Bengaluru%20South%20City%20Corporation)
+- **Bengaluru Central City Corporation** (BCCC): Received the completed Shantinagar ward climate plan. [In the heat network](https://commonshade.asia/heat-network/?q=Bengaluru%20Central%20City%20Corporation)
+- **National Institute of Urban Affairs (Climate Centre for Cities)** (NIUA): Runs the Building Heat Resilient Cities pilot under AMRUT 2.0 of the Ministry of Housing and Urban Affairs, in which Bengaluru takes part. [In the heat network](https://commonshade.asia/heat-network/?q=National%20Institute%20of%20Urban%20Affairs)
+- **Karnataka State Natural Disaster Monitoring Centre** (KSNDMC): Named by ARTPARK as a partner in its heat-risk forecasts. [In the heat network](https://commonshade.asia/heat-network/?q=Karnataka%20State%20Natural%20Disaster%20Monitoring%20Centre)
+- **Karnataka State Disaster Management Authority** (KSDMA): Named by ARTPARK as a partner in its heat-risk forecasts. [In the heat network](https://commonshade.asia/heat-network/?q=Karnataka%20State%20Disaster%20Management%20Authority)
+- **Department of Health, Government of Karnataka**: Named by ARTPARK as a partner in its heat-risk forecasts. [In the heat network](https://commonshade.asia/heat-network/?q=Department%20of%20Health%2C%20Government%20of%20Karnataka)
+- **India Meteorological Department** (IMD): Runs the city observatory whose records the July 2026 temperature figures come from. [In the heat network](https://commonshade.asia/heat-network/?q=India%20Meteorological%20Department)
 
 Sources: [The Federal: Greater Bengaluru Authority comes into effect, 2025](https://thefederal.com/category/states/south/karnataka/greater-bengaluru-authority-comes-into-effect-204813) · [Mongabay India: Ward-level plans bring climate action closer to communities, 2026](https://india.mongabay.com/2026/03/ward-level-plans-bring-climate-action-closer-to-communities/) · [Citizen Matters: Bengaluru is building ward-level climate action plans: Here is how, 2025](https://citizenmatters.in/bengaluru-is-building-ward-level-climate-action-plans-here-is-how/) · [WRI India: Eleven Organisations Launch Bengaluru Heat Collective as City Records its Highest July Temperature at 33.6°C, 2026](https://wri-india.org/media/eleven-organisations-launch-bengaluru-heat-collective-city-records-its-highest-july) · [Citizen Matters: Cooling kits help Bengaluru workers combat heat stress, 2026](https://citizenmatters.in/cooling-kits-help-bengaluru-workers-combat-heat-stress/) · [KHPT: KHPT Joins 10 Organisations to Launch the Bengaluru Heat Collective, 2026](https://www.khpt.org/events-and-updates/khpt-joins-10-organisations-to-launch-the-bengaluru-heat-collective/) · [WRI India on Rainmatter Grove: Transforming India's City Regions: partner update (post 18, Shantinagar WCAP and the Heat Collective convening), 2026](https://grove.rainmatter.org/t/4976/18) · [ARTPARK (AI & Robotics Technology Park), IISc: Social impact programmes, 2026](https://www.artpark.in/about/programs/social-impact)
 
@@ -1203,11 +1203,11 @@ Organisations and activities identified in public sources, read between 24 and 2
 
 CSTEP's organisational mapping of heat actors was used to find leads; every entry used here was checked separately.
 
-The research matrix and the claims are published as files: [research matrix](https://beattheheat.asia/research/2026-11/bengaluru-ecosystem/matrix.md) · [claims](https://beattheheat.asia/research/2026-11/bengaluru-ecosystem/claims.json) · [confirmed claims](https://beattheheat.asia/research/2026-11/bengaluru-ecosystem/confirmed.json).
+The research matrix and the claims are published as files: [research matrix](https://commonshade.asia/research/2026-11/bengaluru-ecosystem/matrix.md) · [claims](https://commonshade.asia/research/2026-11/bengaluru-ecosystem/claims.json) · [confirmed claims](https://commonshade.asia/research/2026-11/bengaluru-ecosystem/confirmed.json).
 
 ### Correct or add to this profile
 
-Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://beattheheat.asia/corrections/) · [Join Common Shade](https://beattheheat.asia/join/)
+Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://commonshade.asia/corrections/) · [Join Common Shade](https://commonshade.asia/join/)
 
 ---
-Human edition: https://beattheheat.asia/cities/bengaluru/who-is-doing-what/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/bengaluru/who-is-doing-what/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

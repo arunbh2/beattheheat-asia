@@ -1,11 +1,11 @@
 Title: Service waiting area · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000239/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Service waiting area: The physical place where people wait their turn at a clinic, public counter or service point, indoors or outdoors.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Places where people meet heat
 
@@ -31,14 +31,14 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Exposure setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000029/)
+- [Exposure setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000029/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Health facility](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/)
-- [Shade structure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/)
+- [Health facility](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000041/)
+- [Shade structure](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000112/)
 
 Narrower
 
@@ -54,9 +54,9 @@ None recorded.
 
 This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
 
-- [Practical actions in this setting](https://beattheheat.asia/practical-actions/)
-- [The page this term comes from](https://beattheheat.asia/construction-heat/)
-- [The page this term comes from](https://beattheheat.asia/cotton-and-heat/)
+- [Practical actions in this setting](https://commonshade.asia/practical-actions/)
+- [The page this term comes from](https://commonshade.asia/construction-heat/)
+- [The page this term comes from](https://commonshade.asia/cotton-and-heat/)
 
 ## What this edition does not answer yet
 
@@ -75,7 +75,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -85,7 +85,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/), identifier CS-C-000239
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000239&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000239 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000239&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000239 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000239/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,5 +1,5 @@
 Title: How long do people wait in the sun? | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/heat-check-waiting-in-the-sun/
+Address: https://commonshade.asia/print/heat-check-waiting-in-the-sun/
 Updated: 2026-12-22
 Licence: CC BY 4.0
 
@@ -84,13 +84,13 @@ What to write down | Site A | Site B | Site C |
 - World Bank, Preparing resilient transportation systems for heatwaves (2025). [documents1.worldbank.org/curated/en/099091325152519620/pdf/P177201-49413aff-c813-459d-b0c0-c35bbb61e01d.pdf](https://documents1.worldbank.org/curated/en/099091325152519620/pdf/P177201-49413aff-c813-459d-b0c0-c35bbb61e01d.pdf)
 - World Resources Institute, Beyond the thermometer: 5 heat metrics that drive better decision-making (2025). [wri.org/insights/beyond-thermometer-measuring-heat](https://www.wri.org/insights/beyond-thermometer-measuring-heat)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/plan/field-check/#waiting-in-the-sun
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/plan/field-check/#waiting-in-the-sun
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/plan/field-check/#waiting-in-the-sun
+commonshade.asia/plan/field-check/#waiting-in-the-sun
 
 ---
-Human edition: https://beattheheat.asia/print/heat-check-waiting-in-the-sun/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/heat-check-waiting-in-the-sun/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

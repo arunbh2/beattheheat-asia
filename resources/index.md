@@ -1,5 +1,5 @@
 Title: Resources
-Address: https://beattheheat.asia/resources/
+Address: https://commonshade.asia/resources/
 Updated: 2026-11-19
 Licence: CC BY 4.0
 
@@ -11,15 +11,15 @@ Resources
 
 Collections to search, download and reuse.
 
-- [India heat action plan archive147 verified plans and guidance documents, searchable, with links to each PDF](https://beattheheat.asia/resources/heat-action-plans/india/)
+- [India heat action plan archive147 verified plans and guidance documents, searchable, with links to each PDF](https://commonshade.asia/resources/heat-action-plans/india/)
 
-- [Heat Resilient Cities Framework (NIUA, 2026)India’s national guidance on moving from heat action plans to heat resilience, summarised, with the full document](https://beattheheat.asia/resources/heat-action-plans/india/#resilience)
+- [Heat Resilient Cities Framework (NIUA, 2026)India’s national guidance on moving from heat action plans to heat resilience, summarised, with the full document](https://commonshade.asia/resources/heat-action-plans/india/#resilience)
 
-- [Sources and referencesEvery source the site cites, searchable](https://beattheheat.asia/sources/)
+- [Sources and referencesEvery source the site cites, searchable](https://commonshade.asia/sources/)
 
-- [Printable one-pagersBriefs for officials, partners and funders](https://beattheheat.asia/print/)
+- [Printable one-pagersBriefs for officials, partners and funders](https://commonshade.asia/print/)
 
-- [Learning resourcesGames and materials on heat and health](https://beattheheat.asia/intersections/#resources)
+- [Learning resourcesGames and materials on heat and health](https://commonshade.asia/intersections/#resources)
 
 ---
-Human edition: https://beattheheat.asia/resources/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/resources/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

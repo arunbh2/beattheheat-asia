@@ -1,5 +1,5 @@
 Title: Global Cooling Access Dashboard: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/seforall_cooling_access_dashboard/
+Address: https://commonshade.asia/heat-tools/seforall_cooling_access_dashboard/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ Sustainable Energy for All (SEforALL). Tracks how many people are at risk of lac
 **Important limit:** Country-level estimates; they do not show who lacks cooling within a city or district.
 
 [View source / access information](https://www.seforall.org/global-cooling-access)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=seforall_cooling_access_dashboard#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=seforall_cooling_access_dashboard#compare)
 
 ## What decision it helps with
 
@@ -93,7 +93,7 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [The cooling trap](https://beattheheat.asia/understand/cooling-trap/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [The cooling trap](https://commonshade.asia/understand/cooling-trap/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/seforall_cooling_access_dashboard/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/seforall_cooling_access_dashboard/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

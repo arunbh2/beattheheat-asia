@@ -1,5 +1,5 @@
 Title: Private capital and markets: the two-page sheet | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/private-capital/
+Address: https://commonshade.asia/print/private-capital/
 Updated: 2026-12-07
 Licence: CC BY 4.0
 
@@ -71,13 +71,13 @@ When cooling is financed for one building or site, what happens to heat and even
 - Bureau of Energy Efficiency (BEE) & GIZ India, 2025. [beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf](https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf)
 - World Bank ESMAP, 2024. [documents1.worldbank.org/curated/en/099053124150533090/pdf/P174321194a3b10131a1ee1c550a837e664.pdf](https://documents1.worldbank.org/curated/en/099053124150533090/pdf/P174321194a3b10131a1ee1c550a837e664.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/fund/private-capital
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/fund/private-capital
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/fund/private-capital
+commonshade.asia/fund/private-capital
 
 ---
-Human edition: https://beattheheat.asia/print/private-capital/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/private-capital/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

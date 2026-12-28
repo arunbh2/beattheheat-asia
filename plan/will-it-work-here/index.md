@@ -1,11 +1,11 @@
 Title: Will it work here?
-Address: https://beattheheat.asia/plan/will-it-work-here/
+Address: https://commonshade.asia/plan/will-it-work-here/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Four things people often plan after a drought: a repaired tank, a fodder bank, a women’s food business and a solar pump. Find the question that could change the plan.
 
-[Act](https://beattheheat.asia/act/) · [When the rains fail](https://beattheheat.asia/when-the-rains-fail/)
+[Act](https://commonshade.asia/act/) · [When the rains fail](https://commonshade.asia/when-the-rains-fail/)
 
 # Will it work here?
 
@@ -205,7 +205,7 @@ What people remember of the last two dry years in a row.
 
 An official audit of a state water-storage programme found that in 83 of 120 villages the storage created was less than the village plan said it needed. Seventeen of the 83 still used water tankers. [Source and limit](#ev-tankShort)
 
-Water scarcity is expected when streams, reservoirs and groundwater are low, and it deepens when such years follow each other. [Source and limit](https://beattheheat.asia/when-the-rains-fail/#ev-hydro)
+Water scarcity is expected when streams, reservoirs and groundwater are low, and it deepens when such years follow each other. [Source and limit](https://commonshade.asia/when-the-rains-fail/#ev-hydro)
 
 ### Three choices side by side
 
@@ -222,7 +222,7 @@ When outside money ends | It lasts only if a yearly fee or budget does | Small e
 When it isn’t the answer | If the water is there and can’t be reached | If the tank is dry | If the bank is unsafe: that can’t wait |
 How people would know it helped | Fewer days fetching from elsewhere in May, in every hamlet | The last home on the line fills a pot on its day | A dated record of when it filled and emptied |
 
-In the solutions library: [Water and power that keep going](https://beattheheat.asia/solutions/system_water_power_resilience/) · [Upkeep by the people who use it](https://beattheheat.asia/solutions/nonphysical_community_maintenance/)
+In the solutions library: [Water and power that keep going](https://commonshade.asia/solutions/system_water_power_resilience/) · [Upkeep by the people who use it](https://commonshade.asia/solutions/nonphysical_community_maintenance/)
 
 What studies and records say
 
@@ -267,7 +267,7 @@ What happened in the last bad year: where feed came from, and when it stopped co
 
 In the 2015-16 drought the state stopped fodder moving between districts and out of the state, and prices rose. [Source and limit](#ev-fodTrade)
 
-It suggests that states also watch fodder prices, wages, drinking water and unusual movement for work. [Source and limit](https://beattheheat.asia/when-the-rains-fail/#ev-social)
+It suggests that states also watch fodder prices, wages, drinking water and unusual movement for work. [Source and limit](https://commonshade.asia/when-the-rains-fail/#ev-social)
 
 - Could a family with two goats and no land get feed from it?
 
@@ -397,7 +397,7 @@ What would be left after one bad year, by weight, and where more would come from
 
 In a model of herding households, buying in fodder only in disaster years helped. Doing it in ordinary years too left households more exposed. [Source and limit](#ev-fodImport)
 
-Poor winter-season rain also cuts fodder through the winter and into the following summer. [Source and limit](https://beattheheat.asia/when-the-rains-fail/#ev-later)
+Poor winter-season rain also cuts fodder through the winter and into the following summer. [Source and limit](https://commonshade.asia/when-the-rains-fail/#ev-later)
 
 ### Count the store
 
@@ -420,7 +420,7 @@ When outside money ends | It lasts only if someone is paid between droughts | No
 When it isn’t the answer | If families have few animals, or feed is cheap nearby | If there’s no straw left after harvest | If animals are being sold in distress today |
 How people would know it helped | Fewer forced sales, in homes without land as well | Weeks of feed left in March, beside last year | A count people agree on |
 
-In the solutions library: [Shade for animals](https://beattheheat.asia/solutions/passive_livestock_shade_structures/) · [Trees on grazing land](https://beattheheat.asia/solutions/passive_silvopasture/)
+In the solutions library: [Shade for animals](https://commonshade.asia/solutions/passive_livestock_shade_structures/) · [Trees on grazing land](https://commonshade.asia/solutions/passive_silvopasture/)
 
 What studies and records say
 
@@ -492,7 +492,7 @@ One working day, hour by hour, in the hot months.
 
 **If there’s a problem:** Change the hours, share the care or pay for it. More income with no rest isn’t a gain everyone would choose.
 
-New farm work in dry areas tended to add to women’s working time, on top of housework and care. [Source and limit](https://beattheheat.asia/when-the-rains-fail/making-a-living/#ev-care)
+New farm work in dry areas tended to add to women’s working time, on top of housework and care. [Source and limit](https://commonshade.asia/when-the-rains-fail/making-a-living/#ev-care)
 
 - Has the food safety office said what this product needs?
 
@@ -604,7 +604,7 @@ What was gathered or harvested in the last dry year, and what was kept to eat.
 
 **If there’s a problem:** Plan a smaller season. Selling food a home needs isn’t a success.
 
-Among 264 households that gather forest produce in nine villages, it brought in just over half of the year’s cash income (55.71%). [Source and limit](https://beattheheat.asia/when-the-rains-fail/making-a-living/#ev-ntfp)
+Among 264 households that gather forest produce in nine villages, it brought in just over half of the year’s cash income (55.71%). [Source and limit](https://commonshade.asia/when-the-rains-fail/making-a-living/#ev-ntfp)
 
 ### Three choices side by side
 
@@ -621,7 +621,7 @@ When outside money ends | It lasts if buyers order without the project | Nothing
 When it isn’t the answer | If selling fresh, or wage work nearby, pays more for each hour | If a buyer has already ordered twice | If the season for the raw material is about to end |
 How people would know it helped | Women say what they earned, and that they chose how to use it | A stranger pays, then asks for more | A list of what buyers said, with prices |
 
-In the solutions library: [Clay pots that keep produce cool](https://beattheheat.asia/solutions/passive_clay_pot_produce/) · [A brick chamber that keeps produce cool](https://beattheheat.asia/solutions/passive_brick_evaporative_chamber/)
+In the solutions library: [Clay pots that keep produce cool](https://commonshade.asia/solutions/passive_clay_pot_produce/) · [A brick chamber that keeps produce cool](https://commonshade.asia/solutions/passive_brick_evaporative_chamber/)
 
 What studies and records say
 
@@ -790,9 +790,9 @@ What happened to this well in the last two dry years in a row.
 
 **If there’s a problem:** Agree now what is watered last, and which well is kept for drinking.
 
-Water scarcity is expected when streams, reservoirs and groundwater are low, and it deepens when such years follow each other. [Source and limit](https://beattheheat.asia/when-the-rains-fail/#ev-hydro)
+Water scarcity is expected when streams, reservoirs and groundwater are low, and it deepens when such years follow each other. [Source and limit](https://commonshade.asia/when-the-rains-fail/#ev-hydro)
 
-How long a rain shortage takes to reach groundwater differs by region, and so does the time groundwater takes to recover. [Source and limit](https://beattheheat.asia/when-the-rains-fail/#ev-lag)
+How long a rain shortage takes to reach groundwater differs by region, and so does the time groundwater takes to recover. [Source and limit](https://commonshade.asia/when-the-rains-fail/#ev-lag)
 
 ### Three choices side by side
 
@@ -809,7 +809,7 @@ When outside money ends | Repairs and parts fall to the owner or group | Little 
 When it isn’t the answer | If the canal or the power supply could be made to work | If fields are already watered as sparingly as they can be | If the well has already been measured for years |
 How people would know it helped | The water level holds, and tenants say they got their turn | Fewer pumping hours, and a crop people are content with | A dated record neighbours accept |
 
-In the solutions library: [Water and power that keep going](https://beattheheat.asia/solutions/system_water_power_resilience/) · [Straw or leaves over bare soil](https://beattheheat.asia/solutions/passive_organic_soil_mulch/)
+In the solutions library: [Water and power that keep going](https://commonshade.asia/solutions/system_water_power_resilience/) · [Straw or leaves over bare soil](https://commonshade.asia/solutions/passive_organic_soil_mulch/)
 
 What studies and records say
 
@@ -831,7 +831,7 @@ Studies that point different ways stand beside each other. None of them answers 
 - One national scheme doesn’t pay for new solar pumps where groundwater is officially over-drawn. There it covers only the replacement of existing pumps, with water-saving irrigation. About: India, one national scheme. What it can’t show: A condition of that scheme as described in 2022. State rules on wells are separate. Government release, 2022. [Press Information Bureau, Government of India, PM-KUSUM: solar pumps and groundwater (release 1843536)](https://pib.gov.in/PressReleasePage.aspx?PRID=1843536)
 - The 2025 national assessment puts Maharashtra’s yearly groundwater use at 51.79% of what can be drawn. About: Maharashtra, 2025 assessment. What it can’t show: A state average. It can’t say whether one well, village or taluka has water to spare. Government release, 2025. [Press Information Bureau, Government of India, Dynamic Ground Water Resources Assessment of India, 2025 (release 2206073)](https://pib.gov.in/PressReleasePage.aspx?PRID=2206073)
 
-[Print a blank sheet](https://beattheheat.asia/print/will-it-work-here/) to fill in by hand.
+[Print a blank sheet](https://commonshade.asia/print/will-it-work-here/) to fill in by hand.
 
 ## When someone says “that’s not how it is”
 
@@ -928,7 +928,7 @@ A blank outline for the team’s own closed system. Common Shade keeps no such r
 
 **Delete after**: A date, and who checks that it happened
 
-[Print the community review](https://beattheheat.asia/print/community-inclusion-review/)
+[Print the community review](https://commonshade.asia/print/community-inclusion-review/)
 
 ## Other things people try
 
@@ -940,11 +940,11 @@ Fourteen kinds of help, each with the question that decides whether it fits. The
 
 **Start small:** Ask what the family would keep if it could, and what that would take.
 
-[Support that grows in a bad season](https://beattheheat.asia/solutions/nonphysical_shock_responsive_social_protection/)
+[Support that grows in a bad season](https://commonshade.asia/solutions/nonphysical_shock_responsive_social_protection/)
 
 - In homes that took part in public works, fewer babies were underweight or wasted. Low wages and late payment held back the benefit, and stunting was no different. About: Dungarpur, Rajasthan. What it can’t show: One survey at one time. Families who take part may differ in other ways. Cross-sectional survey and group discussions, 2013. [PLOS ONE, Effect of the Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA) on Malnutrition of Infants in Rajasthan, India: A Mixed Methods Study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3783470/)
 
-Labour contractors paid cash advances in the lean months, and workers repaid them with interest from the season’s earnings. [Source and limit](https://beattheheat.asia/when-the-rains-fail/making-a-living/#ev-advance)
+Labour contractors paid cash advances in the lean months, and workers repaid them with interest from the season’s earnings. [Source and limit](https://commonshade.asia/when-the-rains-fail/making-a-living/#ev-advance)
 
 - Changing the crop when rain is late
 
@@ -956,7 +956,7 @@ Labour contractors paid cash advances in the lean months, and workers repaid the
 
 - Community seed banks can work, and their own case studies say success isn’t easy: it takes time, technical help and a sound business plan. About: India, Nepal, Uganda and Zimbabwe. What it can’t show: Case studies chosen by the authors. Case studies, four countries, 2020. [Bioversity International and CGIAR, Community seed banks as seed producers: cases from India, Nepal, Uganda and Zimbabwe](https://cgspace.cgiar.org/server/api/core/bitstreams/42db11a2-f4fd-4c93-99fd-de372a2acefe/content)
 
-Nandurbar’s farm contingency plan sets out steps for feed and drinking water before, during and after a drought. [Source and limit](https://beattheheat.asia/when-the-rains-fail/maharashtra/#ev-crida)
+Nandurbar’s farm contingency plan sets out steps for feed and drinking water before, during and after a drought. [Source and limit](https://commonshade.asia/when-the-rains-fail/maharashtra/#ev-crida)
 
 - Keeping moisture in the soil
 
@@ -964,7 +964,7 @@ Nandurbar’s farm contingency plan sets out steps for feed and drinking water b
 
 **Start small:** Try it on a corner of one field.
 
-[Straw or leaves over bare soil](https://beattheheat.asia/solutions/passive_organic_soil_mulch/)
+[Straw or leaves over bare soil](https://commonshade.asia/solutions/passive_organic_soil_mulch/)
 
 - Across many trials, mulch raised maize and wheat yields on average. The authors note that single studies had reached contradictory results. About: Many countries, maize and wheat. What it can’t show: Trials, mostly outside India. Straw used as mulch is straw not fed to animals. Meta-analysis, 2015. [Scientific Reports, Soil mulching significantly enhances yields and water and nitrogen use efficiencies of maize and wheat: a meta-analysis](https://doi.org/10.1038/srep16210)
 
@@ -992,9 +992,9 @@ A few years after a well-known project in which farmers measured and shared grou
 
 **Start small:** Find a shaded place with water where animals already pass.
 
-[Shade for animals](https://beattheheat.asia/solutions/passive_livestock_shade_structures/)
+[Shade for animals](https://commonshade.asia/solutions/passive_livestock_shade_structures/)
 
-After the 2015-16 drought, herds and milk output were smaller. Better-off households sold some animals to buy feed for the rest, and poorer households sold too. [Source and limit](https://beattheheat.asia/when-the-rains-fail/#ev-milk)
+After the 2015-16 drought, herds and milk output were smaller. Better-off households sold some animals to buy feed for the rest, and poorer households sold too. [Source and limit](https://commonshade.asia/when-the-rains-fail/#ev-milk)
 
 - Storing and moving feed
 
@@ -1010,7 +1010,7 @@ After the 2015-16 drought, herds and milk output were smaller. Better-off househ
 
 **Start small:** Check whether rations and school meals still arrive in the dry months.
 
-[Support that grows in a bad season](https://beattheheat.asia/solutions/nonphysical_shock_responsive_social_protection/)
+[Support that grows in a bad season](https://commonshade.asia/solutions/nonphysical_shock_responsive_social_protection/)
 
 In homes that took part in public works, fewer babies were underweight or wasted. Low wages and late payment held back the benefit, and stunting was no different. [Source and limit](#ev-nrega)
 
@@ -1020,11 +1020,11 @@ In homes that took part in public works, fewer babies were underweight or wasted
 
 **Start small:** Write down each day’s bundles, with a copy for the gatherer.
 
-In Korchi, forest-dwelling communities record each day’s tendu bundles on a yearly card and are paid at the end of the season. [Source and limit](https://beattheheat.asia/when-the-rains-fail/making-a-living/#ev-korchi)
+In Korchi, forest-dwelling communities record each day’s tendu bundles on a yearly card and are paid at the end of the season. [Source and limit](https://commonshade.asia/when-the-rains-fail/making-a-living/#ev-korchi)
 
-Forest rights can be held by a person or by a community. For a community title, the village assembly holds the paper. [Source and limit](https://beattheheat.asia/when-the-rains-fail/making-a-living/#ev-fra)
+Forest rights can be held by a person or by a community. For a community title, the village assembly holds the paper. [Source and limit](https://commonshade.asia/when-the-rains-fail/making-a-living/#ev-fra)
 
-Tendu leaves open in late April and early May, so this income comes at the hottest, driest time of the year. [Source and limit](https://beattheheat.asia/when-the-rains-fail/making-a-living/#ev-tendu)
+Tendu leaves open in late April and early May, so this income comes at the hottest, driest time of the year. [Source and limit](https://commonshade.asia/when-the-rains-fail/making-a-living/#ev-tendu)
 
 - Women’s enterprises
 
@@ -1040,7 +1040,7 @@ Tendu leaves open in late April and early May, so this income comes at the hotte
 
 **Start small:** Ask three people who claimed what they received and when.
 
-[How a payment is set off, and what it leaves out](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
+[How a payment is set off, and what it leaves out](https://commonshade.asia/paying-when-heat-strikes/insurance/)
 
 - Farmers interviewed in drought-prone Marathwada were unhappy with how crop losses were assessed and with claims that came late. About: Marathwada, Maharashtra. What it can’t show: A field study read as an abstract. Rules have changed since. Research paper, read as its abstract, 2021. [International Food Policy Research Institute (abstract, OpenAlex), When implementation goes wrong: Lessons from crop insurance in India](https://doi.org/10.2499/p15738coll2.134336)
 
@@ -1050,7 +1050,7 @@ Tendu leaves open in late April and early May, so this income comes at the hotte
 
 **Start small:** Try one cool, shaded store near the field.
 
-[Clay pots that keep produce cool](https://beattheheat.asia/solutions/passive_clay_pot_produce/)
+[Clay pots that keep produce cool](https://commonshade.asia/solutions/passive_clay_pot_produce/)
 
 In case studies of producer companies, few members sold through the company, and small memberships left it short of working capital. A public supermarket link made a large difference to some. [Source and limit](#ev-proMarket)
 
@@ -1060,7 +1060,7 @@ In case studies of producer companies, few members sold through the company, and
 
 **Start small:** Agree one name, one number and one yearly amount.
 
-[Upkeep by the people who use it](https://beattheheat.asia/solutions/nonphysical_community_maintenance/)
+[Upkeep by the people who use it](https://commonshade.asia/solutions/nonphysical_community_maintenance/)
 
 Drinking-water points were more often working where a committee met often, collected fees, had savings and could name someone for repairs. [Source and limit](#ev-tankCommittee)
 
@@ -1070,9 +1070,9 @@ Drinking-water points were more often working where a committee met often, colle
 
 **Start small:** Ask the school and the ration shop what a child or a card needs to be served elsewhere.
 
-Homes in drought-hit areas were more likely to have someone away for one to six months. [Source and limit](https://beattheheat.asia/when-the-rains-fail/making-a-living/#ev-migrate)
+Homes in drought-hit areas were more likely to have someone away for one to six months. [Source and limit](https://commonshade.asia/when-the-rains-fail/making-a-living/#ev-migrate)
 
-The same study notes research that sees seasonal work as a way to build savings, not only a way to survive. [Source and limit](https://beattheheat.asia/when-the-rains-fail/making-a-living/#ev-planned)
+The same study notes research that sees seasonal work as a way to build savings, not only a way to survive. [Source and limit](https://commonshade.asia/when-the-rains-fail/making-a-living/#ev-planned)
 
 ## What this can’t tell you
 
@@ -1083,9 +1083,9 @@ The same study notes research that sees seasonal work as a way to build savings,
 
 ## Where to go next
 
-- Ready to go and look?[Prepare a short field visit](https://beattheheat.asia/plan/field-check/)
-- Working out who pays, and what comes back?[Follow a project through the Heat Finance Lab](https://beattheheat.asia/fund/heat-finance-lab/)
-- Know what is missing, but not whom to ask?[Find out who can act](https://beattheheat.asia/when-the-rains-fail/who-can-act/)
+- Ready to go and look?[Prepare a short field visit](https://commonshade.asia/plan/field-check/)
+- Working out who pays, and what comes back?[Follow a project through the Heat Finance Lab](https://commonshade.asia/fund/heat-finance-lab/)
+- Know what is missing, but not whom to ask?[Find out who can act](https://commonshade.asia/when-the-rains-fail/who-can-act/)
 
 ---
-Human edition: https://beattheheat.asia/plan/will-it-work-here/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/plan/will-it-work-here/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

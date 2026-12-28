@@ -1,11 +1,11 @@
 Title: Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/bawku-food-cloth/
+Address: https://commonshade.asia/living-knowledge/bawku-food-cloth/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > In a survey of farmers in Bawku East, the most common traditional way of coping with heat was eating traditional food that leads people to drink water regularly; others wore airy traditional cloth or covered their heads with a traditional scarf. In the field, farmers moved into s
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana
 
@@ -25,7 +25,7 @@ A household survey and focus group asked about impacts of heat and adaptation at
 
 **Heat type**: Dry heat
 
-**Family**: [Seasonal food and drink](https://beattheheat.asia/living-knowledge/family/seasonal-food/)
+**Family**: [Seasonal food and drink](https://commonshade.asia/living-knowledge/family/seasonal-food/)
 
 **Knowledge category**: Traditional or inherited practice. The survey asked about 'traditional or other' methods; farmers named traditional food, cloth and scarves.
 
@@ -97,29 +97,29 @@ The sources for this practice do not describe who can or cannot use it, such as 
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Make hot-season foods affordable through food schemes where people want them.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Make hot-season foods affordable through food schemes where people want them.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Support markets and shade for food vendors.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Support markets and shade for food vendors.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Not usually relevant.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Not usually relevant.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Give meal and water breaks.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Give meal and water breaks.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Document food beliefs respectfully; give official advice on hydration and ORS; do not present foods as treatment.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Document food beliefs respectfully; give official advice on hydration and ORS; do not present foods as treatment.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Serve hot-season meals that are safe to store.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Serve hot-season meals that are safe to store.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Summer foods and drinks: buttermilk, curd, millet and desert beans](https://beattheheat.asia/living-knowledge/summer-foods/)
+- Analogue [Summer foods and drinks: buttermilk, curd, millet and desert beans](https://commonshade.asia/living-knowledge/summer-foods/)
 **What matches:** Both record foods people associate with hot weather, reported as part of how they cope.
 
 **What differs:** Bawku's survey does not name the foods, only that they lead people to drink water; the Asian record names its own foods. Neither is dietary advice, and neither measures an effect on the body.
@@ -142,17 +142,17 @@ Mixed methods: household survey and a focus group. Villages in Bawku East, North
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- Where does heat enter food and farming?[Follow food from seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
+- Where does heat enter food and farming?[Follow food from seed to plate](https://commonshade.asia/understand/food-and-agriculture/)
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/bawku-food-cloth/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/bawku-food-cloth/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

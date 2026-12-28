@@ -1,5 +1,5 @@
 Title: W05 Whose cash flow? · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w05/
+Address: https://commonshade.asia/fund/heat-finance-lab/weeks/w05/
 Updated: 2026-12-16
 Licence: CC BY 4.0
 
@@ -13,7 +13,7 @@ Model receipts and payments by period for the entity that actually pays, includi
 
 Educational pilot. No independent professional review has taken place yet. Educational material, not financial, tax or legal advice. Illustrative figures are not prices, benchmarks or lender terms. Real decisions need local review.
 
-Online finance lab · 90 minutes of instruction and 210 of application · Practice case: [Heat-resilient municipal markets](https://beattheheat.asia/fund/heat-finance-lab/cases/market/)
+Online finance lab · 90 minutes of instruction and 210 of application · Practice case: [Heat-resilient municipal markets](https://commonshade.asia/fund/heat-finance-lab/cases/market/)
 
 ## Understand it
 
@@ -41,13 +41,13 @@ Use either actual receipts or accruals adjusted for working capital, never both 
 
 **Predict first:** Predict the first month the market runs short if the instalment is six months late.
 
-**Then run it:** Open the treasury view on the market workspace and set the delay to six months. [Open the market case](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=market)
+**Then run it:** Open the treasury view on the market workspace and set the delay to six months. [Open the market case](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=market)
 
 **Reverse one assumption:** Reverse: what opening cash would carry the market to the late instalment?
 
 ## Apply it elsewhere
 
-Build a monthly timeline for the paying entity in a clean project. [Open a clean project](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
+Build a monthly timeline for the paying entity in a clean project. [Open a clean project](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
 
 What changes:
 
@@ -105,4 +105,4 @@ Independent modelling: Reconcile to annual totals | application | 90 | Timeline 
 Transfer exercise: Clean mobility transfer task | application | 60 | Transfer note | L, R |
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/weeks/w05/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/weeks/w05/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

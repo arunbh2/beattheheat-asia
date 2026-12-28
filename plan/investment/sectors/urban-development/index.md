@@ -1,5 +1,5 @@
 Title: Urban development: heat investment workbook
-Address: https://beattheheat.asia/plan/investment/sectors/urban-development/
+Address: https://commonshade.asia/plan/investment/sectors/urban-development/
 Updated: 2026-12-15
 Licence: CC BY 4.0
 
@@ -102,9 +102,9 @@ The critical issue in this sector: Whether improvements raise rents or move vend
 
 How sure is this?
 
-The ten questions in [Who can use the investment?](https://beattheheat.asia/plan/investment/gender/) go further, for any sector.
+The ten questions in [Who can use the investment?](https://commonshade.asia/plan/investment/gender/) go further, for any sector.
 
-For the funding case: Will the shaded space be accessible during peak use, and who maintains it when water is scarce? [Will it keep working through the heat?](https://beattheheat.asia/plan/investment/review/#risk)
+For the funding case: Will the shaded space be accessible during peak use, and who maintains it when water is scarce? [Will it keep working through the heat?](https://commonshade.asia/plan/investment/review/#risk)
 
 ## Delivery, running and upkeep
 
@@ -122,15 +122,15 @@ How sure is this?
 
 ## What could be measured
 
-- [Eligible users who could use the measure](https://beattheheat.asia/plan/investment/indicators/#ind-adoption-usable)
-- [Coverage among an intended subgroup](https://beattheheat.asia/plan/investment/indicators/#ind-distribution-coverage)
-- [Documented new burden found in a defined review](https://beattheheat.asia/plan/investment/indicators/#ind-unintended-burden)
+- [Eligible users who could use the measure](https://commonshade.asia/plan/investment/indicators/#ind-adoption-usable)
+- [Coverage among an intended subgroup](https://commonshade.asia/plan/investment/indicators/#ind-distribution-coverage)
+- [Documented new burden found in a defined review](https://commonshade.asia/plan/investment/indicators/#ind-unintended-burden)
 
-[How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
+[How this assessment works](https://commonshade.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
 
 **What to check here** Which rooms and spaces stay hot while people use them?
 
-[What to check on the ground](https://beattheheat.asia/plan/field-check/?sector=urban-development)
+[What to check on the ground](https://commonshade.asia/plan/field-check/?sector=urban-development)
 
 ---
-Human edition: https://beattheheat.asia/plan/investment/sectors/urban-development/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/plan/investment/sectors/urban-development/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,6 +1,6 @@
 Common Shade evidence pack: Indonesia
-Country · https://beattheheat.asia/countries/indonesia/ · built 2026-12-27
-Licence: CC BY 4.0. Credit Common Shade and link to beattheheat.asia; cite each figure's original source too.
+Country · https://commonshade.asia/countries/indonesia/ · built 2026-12-28
+Licence: CC BY 4.0. Credit Common Shade and link to commonshade.asia; cite each figure's original source too.
 
 HOW TO USE THIS PACK
 Load it into a notebook tool, or give it to an assistant and ask it to answer only from this pack and to name the source behind each point. An assistant can be wrong, even with a good pack in front of it. The sources in each pack are the authority: check any answer you rely on against them.
@@ -34,7 +34,7 @@ Explainer
 
 What El Niño has tended to mean for rainfall, fire and haze in Indonesia, what the current outlook says, what it cannot tell any province, and where BMKG's own outlooks come in.
 
-[Open the guide](https://beattheheat.asia/el-nino/#region-maritime)
+[Open the guide](https://commonshade.asia/el-nino/#region-maritime)
 
 ## Heat context
 
@@ -125,7 +125,7 @@ Obtain date-specific installed IDR quotations, separate energy/water/staff/maint
 
 The layers of money we found for heat in Indonesia, from the systems that reach people to risk shared with insurers: Budgets and reserves. Each is shown with how it is released, how it reaches people, and what we could not find.
 
-[See Indonesia, layer by layer](https://beattheheat.asia/paying-when-heat-strikes/#country-indonesia)
+[See Indonesia, layer by layer](https://commonshade.asia/paying-when-heat-strikes/#country-indonesia)
 
 ## Cities
 
@@ -528,7 +528,7 @@ Listing does not imply partnership, endorsement or ranking.
 - **[Universitas Pendidikan Indonesia - Cool Roofs Indonesia ](https://www.upi.edu/)** University-led reflective-roof deployment and research.
 - **[World Health Organization - Indonesia and ACE ](https://www.who.int/indonesia)** Co-launched KATALIS-HEAT with health authorities.
 
-Other snapshots: [Bangladesh](https://beattheheat.asia/countries/bangladesh/) · [India](https://beattheheat.asia/countries/india/) · [Nepal](https://beattheheat.asia/countries/nepal/) · [Philippines](https://beattheheat.asia/countries/philippines/) · [Sri Lanka](https://beattheheat.asia/countries/sri-lanka/) · [Thailand](https://beattheheat.asia/countries/thailand/) · [Solutions library](https://beattheheat.asia/solutions/)
+Other snapshots: [Bangladesh](https://commonshade.asia/countries/bangladesh/) · [India](https://commonshade.asia/countries/india/) · [Nepal](https://commonshade.asia/countries/nepal/) · [Philippines](https://commonshade.asia/countries/philippines/) · [Sri Lanka](https://commonshade.asia/countries/sri-lanka/) · [Thailand](https://commonshade.asia/countries/thailand/) · [Solutions library](https://commonshade.asia/solutions/)
 
 ## Heat resilience, stage by stage
 
@@ -542,20 +542,20 @@ Days above 35 °C a year | 0.2 (0 to 0.7) | 2.1 (0.4 to 7.2) |
 Nights above 26 °C a year | 9.6 (6.8 to 13.4) | 38.2 (24.2 to 63.4) |
 Hottest day of the year | 32.3 °C (31.7 °C to 32.9 °C) | 33.5 °C (32.5 °C to 34.4 °C) |
 
-Averaged by the World Bank's Climate Change Knowledge Portal over the whole country, from the CMIP6 model ensemble: the median, with the 10th to 90th percentile across models in brackets. A national picture, not the figure for any city or district. Where the national met service publishes its own projections and thresholds, those come first; these figures are context. Source: [World Bank Climate Change Knowledge Portal](https://climateknowledgeportal.worldbank.org/) (CC BY 4.0). City grid cells: [Heat futures](https://beattheheat.asia/heat-futures/). El Niño is context for months-ahead preparation, never the trigger for local action. [El Niño and heat in Asia](https://beattheheat.asia/el-nino/).
+Averaged by the World Bank's Climate Change Knowledge Portal over the whole country, from the CMIP6 model ensemble: the median, with the 10th to 90th percentile across models in brackets. A national picture, not the figure for any city or district. Where the national met service publishes its own projections and thresholds, those come first; these figures are context. Source: [World Bank Climate Change Knowledge Portal](https://climateknowledgeportal.worldbank.org/) (CC BY 4.0). City grid cells: [Heat futures](https://commonshade.asia/heat-futures/). El Niño is context for months-ahead preparation, never the trigger for local action. [El Niño and heat in Asia](https://commonshade.asia/el-nino/).
 
 ### 2. See: Where, and who, does heat reach?
 
 Afternoon heat for people in the covered cities, in the hottest month of 2025: estimated wet-bulb globe temperature (WBGT) and the Universal Thermal Climate Index (UTCI), the median and the highest afternoon hour (12:00 to 16:00).
 
-- [Jakarta](https://beattheheat.asia/cities/jakarta/), hottest month October: WBGT median 30.5 °C, highest 34.3 °C; UTCI median 41.2 °C, highest 47 °C.
-- [Surabaya](https://beattheheat.asia/cities/surabaya/), hottest month October: WBGT median 29.9 °C, highest 32.8 °C; UTCI median 41.7 °C, highest 46.9 °C.
+- [Jakarta](https://commonshade.asia/cities/jakarta/), hottest month October: WBGT median 30.5 °C, highest 34.3 °C; UTCI median 41.2 °C, highest 47 °C.
+- [Surabaya](https://commonshade.asia/cities/surabaya/), hottest month October: WBGT median 29.9 °C, highest 32.8 °C; UTCI median 41.7 °C, highest 46.9 °C.
 
 What these figures are
 
 Estimates for a place from modelled weather (ERA5 reanalysis, through Open-Meteo) at each city's centre, in full sun: not a measurement and not any person's exposure. WBGT by the Liljegren method; UTCI from its published polynomial, with radiant temperature approximated. No heat-stress category is attached, and PET is not computed. Shade, indoor air and the work being done change what a person carries. [Weather data by Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0).
 
-Background figures on people (health, informal work, electricity, older people, urban share): [Open data feeds](https://beattheheat.asia/sources/open-data/).
+Background figures on people (health, informal work, electricity, older people, urban share): [Open data feeds](https://commonshade.asia/sources/open-data/).
 
 ### 3. Protect: Who is warned, cared for and kept in income?
 
@@ -563,23 +563,23 @@ Who is warned, cared for and kept in income, as the checked sources describe it.
 
 - **Heat warnings and thresholds** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [El Niño and the season ahead](https://beattheheat.asia/el-nino/) · [Official heat warnings (open data)](https://beattheheat.asia/sources/open-data/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [El Niño and the season ahead](https://commonshade.asia/el-nino/) · [Official heat warnings (open data)](https://commonshade.asia/sources/open-data/)
 
 - **Health system preparedness** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection; Regulatory or institutional. Go further: [Heat, health and equity](https://beattheheat.asia/heat-health-and-equity/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection; Regulatory or institutional. Go further: [Heat, health and equity](https://commonshade.asia/heat-health-and-equity/)
 
 - **Cooling centres and spaces** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public infrastructure; Public good or social protection. Go further: [Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)
+Intervention type, as SEforALL's guide groups them: Public infrastructure; Public good or social protection. Go further: [Community cooling spaces](https://commonshade.asia/community-cooling-spaces/)
 
 - **Cash and social protection in heat** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Who could help a household through a hot season](https://beattheheat.asia/social-protection/) · [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Who could help a household through a hot season](https://commonshade.asia/social-protection/) · [Rest without losing income](https://commonshade.asia/rest-without-losing-income/)
 
 - **Heat insurance and risk finance** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Commercial, revenue-generating or cost-saving; Public good or social protection. Go further: [Heat insurance](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
+Intervention type, as SEforALL's guide groups them: Commercial, revenue-generating or cost-saving; Public good or social protection. Go further: [Heat insurance](https://commonshade.asia/paying-when-heat-strikes/insurance/)
 
 ### 4. Act and fund: Which levers exist, who holds them, and how does money reach them?
 
@@ -587,94 +587,94 @@ The levers a national plan can pull, who holds each one, and how money reaches t
 
 - **National heat plan or guideline** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Plan a response](https://beattheheat.asia/plan/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Plan a response](https://commonshade.asia/plan/)
 
 - **City and district heat action plans** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public good or social protection. Go further: [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) · [Plan a response](https://beattheheat.asia/plan/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public good or social protection. Go further: [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/) · [Plan a response](https://commonshade.asia/plan/)
 
 - **Workplace heat rules** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/)
 
 - **National cooling plan** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [The cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
 - **Appliance efficiency standards** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Commercial, revenue-generating or cost-saving. Go further: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Commercial, revenue-generating or cost-saving. Go further: [The cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
 - **Building codes** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Solutions library](https://beattheheat.asia/solutions/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Solutions library](https://commonshade.asia/solutions/)
 
 - **Cool-surface, shade and greening standards** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public infrastructure. Go further: [Solutions library](https://beattheheat.asia/solutions/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public infrastructure. Go further: [Solutions library](https://commonshade.asia/solutions/)
 
 - **Heat in public budgets and disaster funds** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Public finance and heat](https://beattheheat.asia/fund/public-finance/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Public finance and heat](https://commonshade.asia/fund/public-finance/)
 
 - **Research funding on heat** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Heat Opportunities](https://beattheheat.asia/opportunities/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Heat Opportunities](https://commonshade.asia/opportunities/)
 
-How public money can reach a heat action in Indonesia: [3 checked lines](https://beattheheat.asia/plan/national/?country=indonesia#nhs-money-h) · [Print two pages](https://beattheheat.asia/print/heat-money-indonesia/)
+How public money can reach a heat action in Indonesia: [3 checked lines](https://commonshade.asia/plan/national/?country=indonesia#nhs-money-h) · [Print two pages](https://commonshade.asia/print/heat-money-indonesia/)
 
 ### 5. Learn: What is expected to change, and what was found?
 
 What each lever is expected to change comes from its own source; an evaluation, where one is found, is not proof of cause.
 
 - What is moving here: [the records Signals follows for Indonesia](#sg-ctx-h).
-- An open question: Where a national heat plan names who holds each lever, do warnings turn into action faster than where holders are not named? [On the learning agenda](https://beattheheat.asia/evidence-map/#q-national-handoffs).
+- An open question: Where a national heat plan names who holds each lever, do warnings turn into action faster than where holders are not named? [On the learning agenda](https://commonshade.asia/evidence-map/#q-national-handoffs).
 
-[Turn this into budget lines: the national workbook](https://beattheheat.asia/plan/national/?country=indonesia)
+[Turn this into budget lines: the national workbook](https://commonshade.asia/plan/national/?country=indonesia)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
 Records by part of the economy: Work and earnings (1)
 
-- [The review cites a field trial in Indonesia that observed an 8.22% reduction in labor productivity with local warming from deforestation.](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-id-forest-productivity)
+- [The review cites a field trial in Indonesia that observed an 8.22% reduction in labor productivity with local warming from deforestation.](https://commonshade.asia/heat-economy/where-costs-land/#f-a-id-forest-productivity)
 
-Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://commonshade.asia/heat-economy/work-it-through/)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
 13 businesses work in Indonesia
 
-- [Arashi - fans](https://beattheheat.asia/heat-economy/businesses/arashi/) Established company
-- [Coldspace](https://beattheheat.asia/heat-economy/businesses/coldspace/) Small or medium business
-- [Cosmos - air coolers](https://beattheheat.asia/heat-economy/businesses/cosmos-id/) Established company
-- [Gree Indonesia](https://beattheheat.asia/heat-economy/businesses/gree-id/) Established company
-- [Igloo - weather index insurance](https://beattheheat.asia/heat-economy/businesses/igloo/) Start-up
-- [Kaer](https://beattheheat.asia/heat-economy/businesses/kaer/) Small or medium business
-- [Miyako - fans](https://beattheheat.asia/heat-economy/businesses/miyako/) Established company
-- [Paxel - cold-chain services](https://beattheheat.asia/heat-economy/businesses/paxel/) Small or medium business
-- [Polytron - air conditioning and fans](https://beattheheat.asia/heat-economy/businesses/polytron/) Established company
-- [Recoolit](https://beattheheat.asia/heat-economy/businesses/recoolit/) Start-up
-- [Sharp Indonesia - air conditioning](https://beattheheat.asia/heat-economy/businesses/sharp-id/) Established company
-- [Superkul](https://beattheheat.asia/heat-economy/businesses/superkul/) Start-up
-- [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/) Established company
+- [Arashi - fans](https://commonshade.asia/heat-economy/businesses/arashi/) Established company
+- [Coldspace](https://commonshade.asia/heat-economy/businesses/coldspace/) Small or medium business
+- [Cosmos - air coolers](https://commonshade.asia/heat-economy/businesses/cosmos-id/) Established company
+- [Gree Indonesia](https://commonshade.asia/heat-economy/businesses/gree-id/) Established company
+- [Igloo - weather index insurance](https://commonshade.asia/heat-economy/businesses/igloo/) Start-up
+- [Kaer](https://commonshade.asia/heat-economy/businesses/kaer/) Small or medium business
+- [Miyako - fans](https://commonshade.asia/heat-economy/businesses/miyako/) Established company
+- [Paxel - cold-chain services](https://commonshade.asia/heat-economy/businesses/paxel/) Small or medium business
+- [Polytron - air conditioning and fans](https://commonshade.asia/heat-economy/businesses/polytron/) Established company
+- [Recoolit](https://commonshade.asia/heat-economy/businesses/recoolit/) Start-up
+- [Sharp Indonesia - air conditioning](https://commonshade.asia/heat-economy/businesses/sharp-id/) Established company
+- [Superkul](https://commonshade.asia/heat-economy/businesses/superkul/) Start-up
+- [V-KOOL window films](https://commonshade.asia/heat-economy/businesses/v-kool/) Established company
 
-Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=id) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://commonshade.asia/heat-economy/businesses/?country=id) · [What the market has not built yet](https://commonshade.asia/heat-economy/businesses/#not-built)
 
 ## Read on the newest pages
 
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 4 of the 14 newest pages name Indonesia.
 
-- [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- [The cooling trap](https://commonshade.asia/understand/cooling-trap/)
 - High-energy active, What is sold: In 2021, 6.2 million low-efficiency room air conditioners were sold across six Southeast Asian markets, 74% of total sales; in Indonesia, low-efficiency units were 97% of the market. Source: [UNEP Ozone Secretariat & CLASP, 2023](https://ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf)
 - Indonesia has set a minimum energy performance standard for air conditioners since 2015; a ministerial decree signed on 23 October 2023 raised it to a seasonal efficiency (CSPF) of at least 3.4, and the energy ministry says it reviews the level from time to time partly so that low-efficiency units are not dumped on its market. Source: [Ministry of Energy and Mineral Resources (ESDM), Indonesia, 2023](https://esdm.go.id/en/media-center/news-archives/tingkatkan-efisiensi-energi-pemerintah-terus-perbarui-nilai-skem)
 
-- [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+- [Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/)
 - Indonesia's Minister of Manpower Regulation No. 5 of 2018 on occupational safety and health in the working environment sets heat exposure limits using a wet-bulb globe temperature index. Source: [Ministry of Manpower, Indonesia, 2018](https://jdih.kemnaker.go.id/asset/data_puu/Permen_5_2018.pdf)
 
-- [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/)
+- [Banks, microfinance and regulators](https://commonshade.asia/fund/banks-regulators/)
 - Indonesia, OJK, Climate Risk and Banking Resilience Assessment, 2026: Released to strengthen the banking sector's resilience against transition and physical risks from climate change. Source: [Otoritas Jasa Keuangan (OJK, Indonesia), 2026](https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Climate-Risk-and-Banking-Resilience-Assessment-2026.aspx)
 
-- [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
+- [Rising heat across Asia and the Pacific, read for action](https://commonshade.asia/rising-heat-rising-risk/)
 - Heat is not shared evenly within a city: a study in Bandung, Indonesia, found up to 7°C between the hottest and coolest neighbourhoods, and higher-income areas usually lie in cooler, greener places. Source: [United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download)
 
 ## Company giving rules in Indonesia
@@ -688,7 +688,7 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** Indonesia's rule is a duty rather than a fixed share of profit; how much is spent is left to the company's plan and its sense of what is proper and fair.
 
-[Prepare a CSR proposal for heat in Indonesia](https://beattheheat.asia/understand/csr/?c=id#prepare) · [Read Indonesia's rules](https://beattheheat.asia/understand/csr/#c-id) (3 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Indonesia](https://commonshade.asia/understand/csr/?c=id#prepare) · [Read Indonesia's rules](https://commonshade.asia/understand/csr/#c-id) (3 more lines on the page). Not legal, tax or financial advice.
 
 **Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
 
@@ -701,32 +701,32 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 - Urban population: 59.4% (2025) World Bank
 - Informal employment as a share of all employment: 88.3%; women 89.7%, men 87.3% (2024) ILOSTAT
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/)
 
-**Who is already working here.** Organisations whose listed heat work is in Indonesia, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=ID)
+**Who is already working here.** Organisations whose listed heat work is in Indonesia, by the part each plays. [The heat network](https://commonshade.asia/heat-network/?country=ID)
 
 ## What is moving here
 
 Developments in Indonesia tracked on Signals, newest first, with the furthest step each has evidence for.
 
-- [Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard](https://beattheheat.asia/signals/#sig-indonesia-heat-warning-dashboard-2026) Announced, reported · latest development 19 December 2026
-- [Makassar works out how a heat-health plan could become city regulation](https://beattheheat.asia/signals/#sig-makassar-heat-health-plan-2026) Announced, reported · latest development 14 December 2026
-- [Support for the Southeast Asia Heat Health Hub's next stage](https://beattheheat.asia/signals/#sig-sea-heat-health-hub-2026) Funded, original checked · latest development 8 October 2026
-- [Indonesia adopts a climate action plan for the health sector](https://beattheheat.asia/signals/#sig-indonesia-health-climate-action-plan-2025) Adopted, original checked · latest development 22 January 2026
+- [Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard](https://commonshade.asia/signals/#sig-indonesia-heat-warning-dashboard-2026) Announced, reported · latest development 19 December 2026
+- [Makassar works out how a heat-health plan could become city regulation](https://commonshade.asia/signals/#sig-makassar-heat-health-plan-2026) Announced, reported · latest development 14 December 2026
+- [Support for the Southeast Asia Heat Health Hub's next stage](https://commonshade.asia/signals/#sig-sea-heat-health-hub-2026) Funded, original checked · latest development 8 October 2026
+- [Indonesia adopts a climate action plan for the health sector](https://commonshade.asia/signals/#sig-indonesia-health-climate-action-plan-2025) Adopted, original checked · latest development 22 January 2026
 
-[All 6 for Indonesia on Signals](https://beattheheat.asia/signals/?place=indonesia) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 6 for Indonesia on Signals](https://commonshade.asia/signals/?place=indonesia) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## What the evidence connects
 
-About [Roof insulation](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000114/)
+About [Roof insulation](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000114/)
 
 ### Foil roof insulation was studied with sensors placed for 72 hours in low-income homes in Indonesia.
 
 **What it does not show.** Three days in a few homes; homes differ in more than their roofs, and no health outcome was measured. This says where the measure was studied; it is not a statement that the measure works.
 
-One 72-hour period per home. Source: [Thermal resilience by design: combatting extreme heat with passive design solutions for low-income housing](https://documents1.worldbank.org/curated/en/099101325100012491/pdf/P179408-8be195bb-5c2f-4f8e-9373-8eac56af3ab9.pdf), World Bank, 2025; results table. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-roof-indonesia/).
+One 72-hour period per home. Source: [Thermal resilience by design: combatting extreme heat with passive design solutions for low-income housing](https://documents1.worldbank.org/curated/en/099101325100012491/pdf/P179408-8be195bb-5c2f-4f8e-9373-8eac56af3ab9.pdf), World Bank, 2025; results table. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-roof-indonesia/).
 
-What would a roof change for people who work at home? [Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)
+What would a roof change for people who work at home? [Home is also the workplace](https://commonshade.asia/home-is-also-the-workplace/)
 
 ---
-Human edition: https://beattheheat.asia/countries/indonesia/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/countries/indonesia/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

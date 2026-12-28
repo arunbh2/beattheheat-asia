@@ -1,11 +1,11 @@
 Title: Institutional role · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000141/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000141/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Institutional role: A part an actor plays in heat protection. A role depends on time and context: the same body can hold different roles in different projects.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Who decides, pays and acts
 
@@ -43,18 +43,18 @@ Narrower
 
 A more specific idea inside this term. Use it to move down.
 
-- [Accountability body](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000153/)
-- [Budget holder](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000144/)
-- [Convenor](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000151/)
-- [Decision maker](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000143/)
-- [Evidence provider](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000150/)
-- [Funder](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000145/)
-- [Implementer](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000147/)
-- [Maintainer](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000149/)
-- [Regulator](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000146/)
-- [Rights holder](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000142/)
-- [Risk carrier](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000152/)
-- [Service operator](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000148/)
+- [Accountability body](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000153/)
+- [Budget holder](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000144/)
+- [Convenor](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000151/)
+- [Decision maker](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000143/)
+- [Evidence provider](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000150/)
+- [Funder](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000145/)
+- [Implementer](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000147/)
+- [Maintainer](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000149/)
+- [Regulator](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000146/)
+- [Rights holder](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000142/)
+- [Risk carrier](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000152/)
+- [Service operator](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000148/)
 
 ## Where the term comes from
 
@@ -64,7 +64,7 @@ A more specific idea inside this term. Use it to move down.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [Who decides, pays and maintains a protection](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
+- [Who decides, pays and maintains a protection](https://commonshade.asia/heat-economy/who-keeps-it-running/)
 
 ## What this edition does not answer yet
 
@@ -83,7 +83,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -93,7 +93,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000141/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000141/), identifier CS-C-000141
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000141&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000141 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000141&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000141 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000141/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000141/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

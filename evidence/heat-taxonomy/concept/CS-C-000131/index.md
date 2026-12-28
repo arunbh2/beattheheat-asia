@@ -1,11 +1,11 @@
 Title: Heat action plan · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000131/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Heat action plan: A plan that sets out who does what before, during and after heat. A plan is an instrument; adoption is not proof of delivery.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -25,41 +25,41 @@ Records classified with this term by a recorded decision: 87 in all. A classific
 
 ### India heat action plans (85)
 
-- [Heat Action Plan: Ananthapuramu District](https://beattheheat.asia/resources/heat-action-plans/india/#IN-AP-DISTRICT-ANANTHAPURAMU-2026)
+- [Heat Action Plan: Ananthapuramu District](https://commonshade.asia/resources/heat-action-plans/india/#IN-AP-DISTRICT-ANANTHAPURAMU-2026)
 The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Bihar Heat Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-BR-STATE-BR-2019)
+- [Bihar Heat Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-BR-STATE-BR-2019)
 The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Ahmedabad Heat Action Plan: Easy Read Version](https://beattheheat.asia/resources/heat-action-plans/india/#IN-GJ-CITY-AHMEDABAD-2016)
+- [Ahmedabad Heat Action Plan: Easy Read Version](https://commonshade.asia/resources/heat-action-plans/india/#IN-GJ-CITY-AHMEDABAD-2016)
 The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Ahmedabad Heat Action Plan: Easy Read Version](https://beattheheat.asia/resources/heat-action-plans/india/#IN-GJ-CITY-AHMEDABAD-2017)
+- [Ahmedabad Heat Action Plan: Easy Read Version](https://commonshade.asia/resources/heat-action-plans/india/#IN-GJ-CITY-AHMEDABAD-2017)
 The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Ahmedabad Heat Action Plan: Easy Read Version](https://beattheheat.asia/resources/heat-action-plans/india/#IN-GJ-CITY-AHMEDABAD-2019)
+- [Ahmedabad Heat Action Plan: Easy Read Version](https://commonshade.asia/resources/heat-action-plans/india/#IN-GJ-CITY-AHMEDABAD-2019)
 The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Kerala Heat Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-KL-STATE-KL-2020)
+- [Kerala Heat Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-KL-STATE-KL-2020)
 The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Heat Action Plan: Pimpri-Chinchwad Municipal Corporation](https://beattheheat.asia/resources/heat-action-plans/india/#IN-MH-CITY-PIMPRI-CHINCHWAD-2024)
+- [Heat Action Plan: Pimpri-Chinchwad Municipal Corporation](https://commonshade.asia/resources/heat-action-plans/india/#IN-MH-CITY-PIMPRI-CHINCHWAD-2024)
 The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Heat Action Plan for Thane City](https://beattheheat.asia/resources/heat-action-plans/india/#IN-MH-CITY-THANE-2024)
+- [Heat Action Plan for Thane City](https://commonshade.asia/resources/heat-action-plans/india/#IN-MH-CITY-THANE-2024)
 The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Heat Action Plan: Dhenkanal](https://beattheheat.asia/resources/heat-action-plans/india/#IN-OD-DISTRICT-DHENKANAL-2026)
+- [Heat Action Plan: Dhenkanal](https://commonshade.asia/resources/heat-action-plans/india/#IN-OD-DISTRICT-DHENKANAL-2026)
 The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Heat Action Plan for Odisha](https://beattheheat.asia/resources/heat-action-plans/india/#IN-OD-STATE-OD-2020)
+- [Heat Action Plan for Odisha](https://commonshade.asia/resources/heat-action-plans/india/#IN-OD-STATE-OD-2020)
 The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Churu Heat Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-RJ-CITY-CHURU-UNDATED)
+- [Churu Heat Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-RJ-CITY-CHURU-UNDATED)
 The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Draft Heat Action Plan: India's First Climate Resilience Heat Action Plan for Rural Settings](https://beattheheat.asia/resources/heat-action-plans/india/#IN-RJ-STATE-RJ-2017)
+- [Draft Heat Action Plan: India's First Climate Resilience Heat Action Plan for Rural Settings](https://commonshade.asia/resources/heat-action-plans/india/#IN-RJ-STATE-RJ-2017)
 The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 73 more in this group.
 
 ### Other records (2)
 
-- [Heat action plan](https://beattheheat.asia/glossary/#hap)
+- [Heat action plan](https://commonshade.asia/glossary/#hap)
 The record's own id field reads "hap" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Heat action plans](https://beattheheat.asia/actions/#hap)
+- [Heat action plans](https://commonshade.asia/actions/#hap)
 The record's own id field reads "hap", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
-Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
+Every record is listed in the [record index](https://commonshade.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -69,13 +69,13 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Heat intervention](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000108/)
+- [Heat intervention](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000108/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Adopted](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000212/)
+- [Adopted](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000212/)
 
 Narrower
 
@@ -92,7 +92,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/#hap)
+- [The glossary entry](https://commonshade.asia/glossary/#hap)
 
 ## What this edition does not answer yet
 
@@ -111,7 +111,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -121,7 +121,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/), identifier CS-C-000131
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000131&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000131 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000131&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000131 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000131/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

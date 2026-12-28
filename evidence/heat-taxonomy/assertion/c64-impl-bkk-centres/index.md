@@ -1,11 +1,11 @@
 Title: Bangkok Metropolitan Administration opened 255 cooling centres in 2024 · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-bkk-centres/
+Address: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-impl-bkk-centres/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Bangkok Metropolitan Administration opened 255 cooling centres in 2024.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Evidence statement
 
@@ -43,15 +43,15 @@ The ID and URI stay the same in every edition. A change to the statement's words
 
 **URI**: https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-bkk-centres
 
-**This page**: [https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-bkk-centres/](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-bkk-centres/)
+**This page**: [https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-impl-bkk-centres/](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-impl-bkk-centres/)
 
 ## How to cite this statement
 
-Common Shade (2026). Evidence statement c64-impl-bkk-centres. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-bkk-centres/
+Common Shade (2026). Evidence statement c64-impl-bkk-centres. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-impl-bkk-centres/
 
 ## If something here is wrong
 
-Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://beattheheat.asia/corrections/).
+Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://commonshade.asia/corrections/).
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-bkk-centres/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-impl-bkk-centres/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

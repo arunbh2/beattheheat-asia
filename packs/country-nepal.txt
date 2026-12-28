@@ -1,6 +1,6 @@
 Common Shade evidence pack: Nepal
-Country · https://beattheheat.asia/countries/nepal/ · built 2026-12-27
-Licence: CC BY 4.0. Credit Common Shade and link to beattheheat.asia; cite each figure's original source too.
+Country · https://commonshade.asia/countries/nepal/ · built 2026-12-28
+Licence: CC BY 4.0. Credit Common Shade and link to commonshade.asia; cite each figure's original source too.
 
 HOW TO USE THIS PACK
 Load it into a notebook tool, or give it to an assistant and ask it to answer only from this pack and to name the source behind each point. An assistant can be wrong, even with a good pack in front of it. The sources in each pack are the authority: check any answer you rely on against them.
@@ -34,7 +34,7 @@ Explainer
 
 What El Niño has tended to mean for Nepal's monsoon, as reported from the Department of Hydrology and Meteorology's data, what the current outlook says, what it cannot tell any district, and where the Department's own outlooks come in.
 
-[Open the guide](https://beattheheat.asia/el-nino/#region-bdnp)
+[Open the guide](https://commonshade.asia/el-nino/#region-bdnp)
 
 ## Heat context
 
@@ -102,7 +102,7 @@ Official guidance or data DRRM Act 2017 expressly includes heat wave under natur
 
 The layers of money we found for heat in Nepal, from the systems that reach people to risk shared with insurers: Contingent finance, Budgets and reserves, Anticipatory action. Each is shown with how it is released, how it reaches people, and what we could not find.
 
-[See Nepal, layer by layer](https://beattheheat.asia/paying-when-heat-strikes/#country-nepal)
+[See Nepal, layer by layer](https://commonshade.asia/paying-when-heat-strikes/#country-nepal)
 
 ## Cities
 
@@ -538,7 +538,7 @@ Listing does not imply partnership, endorsement or ranking.
 - **[Youth Innovation Lab ](https://youthinnovationlab.org/)** RAIN implementing partner named in heat account.
 - **[Zurich Climate Resilience Alliance ](https://zcralliance.org/)** Supports documented Nepal school heat work and warning-system learning.
 
-Other snapshots: [Bangladesh](https://beattheheat.asia/countries/bangladesh/) · [India](https://beattheheat.asia/countries/india/) · [Indonesia](https://beattheheat.asia/countries/indonesia/) · [Philippines](https://beattheheat.asia/countries/philippines/) · [Sri Lanka](https://beattheheat.asia/countries/sri-lanka/) · [Thailand](https://beattheheat.asia/countries/thailand/) · [Solutions library](https://beattheheat.asia/solutions/)
+Other snapshots: [Bangladesh](https://commonshade.asia/countries/bangladesh/) · [India](https://commonshade.asia/countries/india/) · [Indonesia](https://commonshade.asia/countries/indonesia/) · [Philippines](https://commonshade.asia/countries/philippines/) · [Sri Lanka](https://commonshade.asia/countries/sri-lanka/) · [Thailand](https://commonshade.asia/countries/thailand/) · [Solutions library](https://commonshade.asia/solutions/)
 
 ## Heat resilience, stage by stage
 
@@ -552,19 +552,19 @@ Days above 35 °C a year | 9.5 (7.5 to 11.3) | 14.2 (10.3 to 19.3) |
 Nights above 26 °C a year | 6.5 (4.2 to 9) | 16.7 (10.2 to 24.3) |
 Hottest day of the year | 29.1 °C (28.1 °C to 30.1 °C) | 30.2 °C (29.1 °C to 31.6 °C) |
 
-Averaged by the World Bank's Climate Change Knowledge Portal over the whole country, from the CMIP6 model ensemble: the median, with the 10th to 90th percentile across models in brackets. A national picture, not the figure for any city or district. Where the national met service publishes its own projections and thresholds, those come first; these figures are context. Source: [World Bank Climate Change Knowledge Portal](https://climateknowledgeportal.worldbank.org/) (CC BY 4.0). City grid cells: [Heat futures](https://beattheheat.asia/heat-futures/). El Niño is context for months-ahead preparation, never the trigger for local action. [El Niño and heat in Asia](https://beattheheat.asia/el-nino/).
+Averaged by the World Bank's Climate Change Knowledge Portal over the whole country, from the CMIP6 model ensemble: the median, with the 10th to 90th percentile across models in brackets. A national picture, not the figure for any city or district. Where the national met service publishes its own projections and thresholds, those come first; these figures are context. Source: [World Bank Climate Change Knowledge Portal](https://climateknowledgeportal.worldbank.org/) (CC BY 4.0). City grid cells: [Heat futures](https://commonshade.asia/heat-futures/). El Niño is context for months-ahead preparation, never the trigger for local action. [El Niño and heat in Asia](https://commonshade.asia/el-nino/).
 
 ### 2. See: Where, and who, does heat reach?
 
 Afternoon heat for people in the covered cities, in the hottest month of 2025: estimated wet-bulb globe temperature (WBGT) and the Universal Thermal Climate Index (UTCI), the median and the highest afternoon hour (12:00 to 16:00).
 
-- [Kathmandu](https://beattheheat.asia/cities/kathmandu/), hottest month July: WBGT median 27 °C, highest 30.5 °C; UTCI median 34.6 °C, highest 40.8 °C.
+- [Kathmandu](https://commonshade.asia/cities/kathmandu/), hottest month July: WBGT median 27 °C, highest 30.5 °C; UTCI median 34.6 °C, highest 40.8 °C.
 
 What these figures are
 
 Estimates for a place from modelled weather (ERA5 reanalysis, through Open-Meteo) at each city's centre, in full sun: not a measurement and not any person's exposure. WBGT by the Liljegren method; UTCI from its published polynomial, with radiant temperature approximated. No heat-stress category is attached, and PET is not computed. Shade, indoor air and the work being done change what a person carries. [Weather data by Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0).
 
-Background figures on people (health, informal work, electricity, older people, urban share): [Open data feeds](https://beattheheat.asia/sources/open-data/).
+Background figures on people (health, informal work, electricity, older people, urban share): [Open data feeds](https://commonshade.asia/sources/open-data/).
 
 ### 3. Protect: Who is warned, cared for and kept in income?
 
@@ -572,23 +572,23 @@ Who is warned, cared for and kept in income, as the checked sources describe it.
 
 - **Heat warnings and thresholds** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [El Niño and the season ahead](https://beattheheat.asia/el-nino/) · [Official heat warnings (open data)](https://beattheheat.asia/sources/open-data/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [El Niño and the season ahead](https://commonshade.asia/el-nino/) · [Official heat warnings (open data)](https://commonshade.asia/sources/open-data/)
 
 - **Health system preparedness** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection; Regulatory or institutional. Go further: [Heat, health and equity](https://beattheheat.asia/heat-health-and-equity/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection; Regulatory or institutional. Go further: [Heat, health and equity](https://commonshade.asia/heat-health-and-equity/)
 
 - **Cooling centres and spaces** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public infrastructure; Public good or social protection. Go further: [Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)
+Intervention type, as SEforALL's guide groups them: Public infrastructure; Public good or social protection. Go further: [Community cooling spaces](https://commonshade.asia/community-cooling-spaces/)
 
 - **Cash and social protection in heat** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Who could help a household through a hot season](https://beattheheat.asia/social-protection/) · [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Who could help a household through a hot season](https://commonshade.asia/social-protection/) · [Rest without losing income](https://commonshade.asia/rest-without-losing-income/)
 
 - **Heat insurance and risk finance** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Commercial, revenue-generating or cost-saving; Public good or social protection. Go further: [Heat insurance](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
+Intervention type, as SEforALL's guide groups them: Commercial, revenue-generating or cost-saving; Public good or social protection. Go further: [Heat insurance](https://commonshade.asia/paying-when-heat-strikes/insurance/)
 
 ### 4. Act and fund: Which levers exist, who holds them, and how does money reach them?
 
@@ -596,86 +596,86 @@ The levers a national plan can pull, who holds each one, and how money reaches t
 
 - **National heat plan or guideline** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Plan a response](https://beattheheat.asia/plan/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Plan a response](https://commonshade.asia/plan/)
 
 - **City and district heat action plans** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public good or social protection. Go further: [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) · [Plan a response](https://beattheheat.asia/plan/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public good or social protection. Go further: [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/) · [Plan a response](https://commonshade.asia/plan/)
 
 - **Workplace heat rules** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/)
 
 - **National cooling plan** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [The cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
 - **Appliance efficiency standards** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Commercial, revenue-generating or cost-saving. Go further: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Commercial, revenue-generating or cost-saving. Go further: [The cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
 - **Building codes** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Solutions library](https://beattheheat.asia/solutions/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Solutions library](https://commonshade.asia/solutions/)
 
 - **Cool-surface, shade and greening standards** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public infrastructure. Go further: [Solutions library](https://beattheheat.asia/solutions/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public infrastructure. Go further: [Solutions library](https://commonshade.asia/solutions/)
 
 - **Heat in public budgets and disaster funds** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Public finance and heat](https://beattheheat.asia/fund/public-finance/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Public finance and heat](https://commonshade.asia/fund/public-finance/)
 
 - **Research funding on heat** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Heat Opportunities](https://beattheheat.asia/opportunities/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Heat Opportunities](https://commonshade.asia/opportunities/)
 
-How public money can reach a heat action in Nepal: [4 checked lines](https://beattheheat.asia/plan/national/?country=nepal#nhs-money-h) · [Print two pages](https://beattheheat.asia/print/heat-money-nepal/)
+How public money can reach a heat action in Nepal: [4 checked lines](https://commonshade.asia/plan/national/?country=nepal#nhs-money-h) · [Print two pages](https://commonshade.asia/print/heat-money-nepal/)
 
 ### 5. Learn: What is expected to change, and what was found?
 
 What each lever is expected to change comes from its own source; an evaluation, where one is found, is not proof of cause.
 
 - What is moving here: [the records Signals follows for Nepal](#sg-ctx-h).
-- An open question: Where a national heat plan names who holds each lever, do warnings turn into action faster than where holders are not named? [On the learning agenda](https://beattheheat.asia/evidence-map/#q-national-handoffs).
+- An open question: Where a national heat plan names who holds each lever, do warnings turn into action faster than where holders are not named? [On the learning agenda](https://commonshade.asia/evidence-map/#q-national-handoffs).
 
-[Turn this into budget lines: the national workbook](https://beattheheat.asia/plan/national/?country=nepal)
+[Turn this into budget lines: the national workbook](https://commonshade.asia/plan/national/?country=nepal)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
 Records by part of the economy: Work and earnings (3), Health and care (2)
 
-- [A 2026 review of Nepali migrant workers abroad finds that limited access to water and toilets led to deliberate fluid restriction to maintain productivity and avoid wage loss.](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-nepal-fluid-restriction)
-- [The review finds that migrant workers who develop kidney disease are typically forced to end overseas employment, resulting in immediate loss of household income.](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-nepal-household-income)
-- [With remittances contributing nearly one quarter of its gross domestic product, the review finds limited political and regulatory incentive to enforce stringent occupational protections for Nepal's workers abroad.](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-nepal-remittance-trap)
-- [For Nepali migrant workers with kidney disease linked to heat stress, return to Nepal is accompanied by high and recurrent costs of renal replacement therapy: monthly hemodialysis costs in Nepal are estimated at NPR 15,000 or more, often exceeding or approaching average rural household income. There is a lack of data on direct and indirect costs.](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-np-dialysis-costs)
-- [A review of Nepali migrant workers' heat stress found that workers collapsing from heat illness often faced termination without medical care or compensation.](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-np-migrant-compensation)
+- [A 2026 review of Nepali migrant workers abroad finds that limited access to water and toilets led to deliberate fluid restriction to maintain productivity and avoid wage loss.](https://commonshade.asia/heat-economy/where-costs-land/#f-a-nepal-fluid-restriction)
+- [The review finds that migrant workers who develop kidney disease are typically forced to end overseas employment, resulting in immediate loss of household income.](https://commonshade.asia/heat-economy/where-costs-land/#f-a-nepal-household-income)
+- [With remittances contributing nearly one quarter of its gross domestic product, the review finds limited political and regulatory incentive to enforce stringent occupational protections for Nepal's workers abroad.](https://commonshade.asia/heat-economy/where-costs-land/#f-a-nepal-remittance-trap)
+- [For Nepali migrant workers with kidney disease linked to heat stress, return to Nepal is accompanied by high and recurrent costs of renal replacement therapy: monthly hemodialysis costs in Nepal are estimated at NPR 15,000 or more, often exceeding or approaching average rural household income. There is a lack of data on direct and indirect costs.](https://commonshade.asia/heat-economy/where-costs-land/#f-c-np-dialysis-costs)
+- [A review of Nepali migrant workers' heat stress found that workers collapsing from heat illness often faced termination without medical care or compensation.](https://commonshade.asia/heat-economy/where-costs-land/#f-c-np-migrant-compensation)
 
-Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://commonshade.asia/heat-economy/work-it-through/)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
 1 business works in Nepal
 
-- [Himstar - air conditioners](https://beattheheat.asia/heat-economy/businesses/himstar-np/) Established company
+- [Himstar - air conditioners](https://commonshade.asia/heat-economy/businesses/himstar-np/) Established company
 
-Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=np) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://commonshade.asia/heat-economy/businesses/?country=np) · [What the market has not built yet](https://commonshade.asia/heat-economy/businesses/#not-built)
 
 ## Read on the newest pages
 
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 4 of the 14 newest pages name Nepal.
 
-- [From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
+- [From seed to plate](https://commonshade.asia/understand/food-and-agriculture/)
 - In Nepal's Terai, a survey of 404 households links heat-tolerant maize with 16% higher yield and 44% higher income in the hot spring season. It asks how the crop did, not how the people working that season did. Source: [Frontiers in Sustainable Food Systems, 2023](https://doi.org/10.3389/fsufs.2023.1101717)
 
-- [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+- [Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/)
 - Nepal's Labour Act, 2017 requires employers to formulate and implement a policy on safety and health at the workplace, and to make a safe environment for work through appropriate safety and health arrangements. Source: [Nepal Law Commission (FAOLEX copy), 2017](https://faolex.fao.org/docs/pdf/NEP225978.pdf)
 
-- [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
+- [Public finance and procurement](https://commonshade.asia/fund/public-finance/)
 - Nepal's Disaster Management Fund has no dedicated financing line for heat, the GHHIN South Asia Hub report notes; it records that Madhesh Province and five municipalities committed 5 per cent of sectoral budgets to adaptation and disaster risk reduction, with support from the Zurich Climate Resilience Alliance through Practical Action and Mercy Corps. Source: [Global Heat Health Information Network (GHHIN) South Asia Hub, 2026](https://www.ceew.in/sites/default/files/ceew-nepal-warming-world-heat-health-action.pdf)
 - Mercy Corps' 2025 policy brief on extreme heat in Nepal proposes that governments at all levels set aside pre-approved, dedicated resources for heat preparedness and response, and that the Disaster Management Fund, often used for floods, be expanded to heat-related hazards; it notes that local and provincial governments often lack staff to interpret weather information. Source: [Mercy Corps, 2025](https://europe.mercycorps.org/sites/default/files/2025-09/extreme-heat-nepal-policy-brief.pdf)
 
-- [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
+- [A Livable Future, read for action](https://commonshade.asia/a-livable-future/)
 - Public employment and public works, such as Nepal's National Employment Promotion Program and the rural employment guarantees in India and Bangladesh: during heat alerts, working hours could move away from the hottest part of the day, with shade, water and rest at worksites. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
 - Community health workers (accredited social health activists in India, female community health volunteers in Nepal, government and NGO networks in Bangladesh): heat warnings, referral and care through the protocols they already use, reaching people a mass-media alert misses. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
 
@@ -690,7 +690,7 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** Nepal's rules are a share of profit for industries and for banks. Whether CSR money is pooled by the government or spent by each company was an open question in 2026.
 
-[Prepare a CSR proposal for heat in Nepal](https://beattheheat.asia/understand/csr/?c=np#prepare) · [Read Nepal's rules](https://beattheheat.asia/understand/csr/#c-np) (8 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Nepal](https://commonshade.asia/understand/csr/?c=np#prepare) · [Read Nepal's rules](https://commonshade.asia/understand/csr/#c-np) (8 more lines on the page). Not legal, tax or financial advice.
 
 **Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
 
@@ -703,40 +703,40 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 - Urban population: 67% (2025) World Bank
 - Informal employment as a share of all employment: 78.3%; women 83.1%, men 75.6% (2022) ILOSTAT
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/)
 
-**Who is already working here.** Organisations whose listed heat work is in Nepal, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=NP)
+**Who is already working here.** Organisations whose listed heat work is in Nepal, by the part each plays. [The heat network](https://commonshade.asia/heat-network/?country=NP)
 
 ## What is moving here
 
 Developments in Nepal tracked on Signals, newest first, with the furthest step each has evidence for.
 
-- [Nepal's plan to pool CSR funds meets opposition](https://beattheheat.asia/signals/#sig-np-csr-centralise-2026) Announced, reported · latest development May 2026
-- [Nepal adopts a national action plan on extreme heat and drought](https://beattheheat.asia/signals/#sig-nepal-heat-drought-plan-2026) Adopted, reported · latest development 2026
+- [Nepal's plan to pool CSR funds meets opposition](https://commonshade.asia/signals/#sig-np-csr-centralise-2026) Announced, reported · latest development May 2026
+- [Nepal adopts a national action plan on extreme heat and drought](https://commonshade.asia/signals/#sig-nepal-heat-drought-plan-2026) Adopted, reported · latest development 2026
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=nepal) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[On Signals, with the evidence](https://commonshade.asia/signals/?place=nepal) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## What the evidence connects
 
-About [Heat-tolerant crop variety](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000232/)
+About [Heat-tolerant crop variety](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000232/)
 
 ### Heat-tolerant maize was studied in a survey of 404 farm households in Nepal's Terai, comparing growers with non-growers.
 
 **What it does not show.** Growers chose the seed, so other differences may remain; it measured the crop and income, not the heat people met in the field. This says where the measure was studied; it is not a statement that the measure works.
 
-One survey, as the study reports. Source: [Impact of adoption of heat-stress tolerant maize hybrid on yield and profitability: evidence from Terai region of Nepal](https://doi.org/10.3389/fsufs.2023.1101717), Frontiers in Sustainable Food Systems, 2023; abstract and methods. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-maize-nepal/).
+One survey, as the study reports. Source: [Impact of adoption of heat-stress tolerant maize hybrid on yield and profitability: evidence from Terai region of Nepal](https://doi.org/10.3389/fsufs.2023.1101717), Frontiers in Sustainable Food Systems, 2023; abstract and methods. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-maize-nepal/).
 
-How was the season for the people in the field? [Heat, crops and the people who grow them](https://beattheheat.asia/understand/food-and-agriculture/)
+How was the season for the people in the field? [Heat, crops and the people who grow them](https://commonshade.asia/understand/food-and-agriculture/)
 
-About [Nature-based measure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000109/)
+About [Nature-based measure](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000109/)
 
 ### Green spaces and water bodies were studied for their cooling effect in Kathmandu Valley.
 
 **What it does not show.** A satellite reads the surface of the ground and roofs, not the air people stand in; no health outcome or access was measured. This says where the measure was studied; it is not a statement that the measure works.
 
-Satellite data from 2003 to 2020. Source: [Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal](https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/), Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme), 2025; summary. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-nature-nepal/).
+Satellite data from 2003 to 2020. Source: [Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal](https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/), Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme), 2025; summary. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-nature-nepal/).
 
-Is there shade where people walk and wait? [Check it on the ground](https://beattheheat.asia/plan/field-check/)
+Is there shade where people walk and wait? [Check it on the ground](https://commonshade.asia/plan/field-check/)
 
 ---
-Human edition: https://beattheheat.asia/countries/nepal/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/countries/nepal/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

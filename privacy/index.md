@@ -1,5 +1,5 @@
 Title: Privacy and terms
-Address: https://beattheheat.asia/privacy/
+Address: https://commonshade.asia/privacy/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -17,21 +17,21 @@ There are no accounts and no sign-up. What you choose on the site, such as a map
 
 A shortlist of solutions is kept for this browser tab only (session storage) and goes when the tab closes. When options move from the solutions library into a plan, the plan page reads the list of options from the site itself and sends nothing; the place, the options and any question or note you write stay in your browser until you save or share them yourself.
 
-Assess a heat investment ([/plan/investment/](https://beattheheat.asia/plan/investment/)) keeps an assessment only when you press Save, in this browser's local storage, after saying what will be kept. In temporary mode nothing is kept, and the work goes when the tab closes. The pages make no request with your answers, never put them in the address, and keep no record of what you entered; the address carries only the site's own action, sector and solution ids. You can download an assessment as a file, import one after seeing what it holds, and delete it after confirming. The forms ask for no names, contact details, health records or exact addresses.
+Assess a heat investment ([/plan/investment/](https://commonshade.asia/plan/investment/)) keeps an assessment only when you press Save, in this browser's local storage, after saying what will be kept. In temporary mode nothing is kept, and the work goes when the tab closes. The pages make no request with your answers, never put them in the address, and keep no record of what you entered; the address carries only the site's own action, sector and solution ids. You can download an assessment as a file, import one after seeing what it holds, and delete it after confirming. The forms ask for no names, contact details, health records or exact addresses.
 
-The field brief in Where will the water and shade come from? ([/cities/land-water-and-heat/](https://beattheheat.asia/cities/land-water-and-heat/)) keeps what you write only when you press Save, in this browser's local storage. Delete removes it. Nothing you write goes into the address or to us. The outside maps on that page open only when you press their links.
+The field brief in Where will the water and shade come from? ([/cities/land-water-and-heat/](https://commonshade.asia/cities/land-water-and-heat/)) keeps what you write only when you press Save, in this browser's local storage. Delete removes it. Nothing you write goes into the address or to us. The outside maps on that page open only when you press their links.
 
-What is changing for you? ([/what-is-changing/](https://beattheheat.asia/what-is-changing/)) keeps nothing. What you choose and write stays in the open page and goes when you clear it, close it or leave. It isn't saved in this browser, put in an address, sent to us or added to My Common Shade, and links to other pages open without it. Copies and printouts are yours to look after.
+What is changing for you? ([/what-is-changing/](https://commonshade.asia/what-is-changing/)) keeps nothing. What you choose and write stays in the open page and goes when you clear it, close it or leave. It isn't saved in this browser, put in an address, sent to us or added to My Common Shade, and links to other pages open without it. Copies and printouts are yours to look after.
 
-When the rains fail ([/when-the-rains-fail/](https://beattheheat.asia/when-the-rains-fail/)) and its two pages keep nothing either. What you tick or search for stays in the open page and goes when you leave. It isn't stored, put in an address or sent.
+When the rains fail ([/when-the-rains-fail/](https://commonshade.asia/when-the-rains-fail/)) and its two pages keep nothing either. What you tick or search for stays in the open page and goes when you leave. It isn't stored, put in an address or sent.
 
-Will it work here? ([/plan/will-it-work-here/](https://beattheheat.asia/plan/will-it-work-here/)) keeps nothing. Your answers, notes and store figures stay in the open page and go when you leave or reload. They aren't stored, put in an address or sent.
+Will it work here? ([/plan/will-it-work-here/](https://commonshade.asia/plan/will-it-work-here/)) keeps nothing. Your answers, notes and store figures stay in the open page and go when you leave or reload. They aren't stored, put in an address or sent.
 
-Can the money reach the right people in time? ([/when-the-rains-fail/money-in-time/](https://beattheheat.asia/when-the-rains-fail/money-in-time/)) and Who can act? ([/when-the-rains-fail/who-can-act/](https://beattheheat.asia/when-the-rains-fail/who-can-act/)) keep nothing. The amounts and dates you type stay in the open page and go when you leave. They aren't stored, put in an address or sent. A file you download is made on your own device.
+Can the money reach the right people in time? ([/when-the-rains-fail/money-in-time/](https://commonshade.asia/when-the-rains-fail/money-in-time/)) and Who can act? ([/when-the-rains-fail/who-can-act/](https://commonshade.asia/when-the-rains-fail/who-can-act/)) keep nothing. The amounts and dates you type stay in the open page and go when you leave. They aren't stored, put in an address or sent. A file you download is made on your own device.
 
-What can we agree today? ([/when-the-rains-fail/cluster-plan/](https://beattheheat.asia/when-the-rains-fail/cluster-plan/)) shows made-up examples and asks for nothing. Who is still going without? ([/when-the-rains-fail/recovery/](https://beattheheat.asia/when-the-rains-fail/recovery/)) lets you type two counts. They stay in the open page and go when you leave. They aren't stored, put in an address or sent.
+What can we agree today? ([/when-the-rains-fail/cluster-plan/](https://commonshade.asia/when-the-rains-fail/cluster-plan/)) shows made-up examples and asks for nothing. Who is still going without? ([/when-the-rains-fail/recovery/](https://commonshade.asia/when-the-rains-fail/recovery/)) lets you type two counts. They stay in the open page and go when you leave. They aren't stored, put in an address or sent.
 
-My Common Shade ([/my/](https://beattheheat.asia/my/)) shows what you saved in this browser: the places, solutions, organisations, evidence, funding programmes, listings, Signals records and searches you pressed Save on, and your plan. It keeps them, with the date you last marked each one reviewed, in this browser's local storage. To see what changed, it reads the site's own public files, the same ones the pages use, and compares them in your browser; it never sends what you saved anywhere. The weekly note is prepared only when you ask for it, and leaves your plan's words out unless you tick the option for that visit. "Download saved references" gives you a file of references only, with no plan, notes or change history. Anyone using the same browser profile may be able to see what is saved; Manage what is saved removes each kind separately. The backup file you can download there is made and read in your browser. It holds what you wrote, so treat it as private.
+My Common Shade ([/my/](https://commonshade.asia/my/)) shows what you saved in this browser: the places, solutions, organisations, evidence, funding programmes, listings, Signals records and searches you pressed Save on, and your plan. It keeps them, with the date you last marked each one reviewed, in this browser's local storage. To see what changed, it reads the site's own public files, the same ones the pages use, and compares them in your browser; it never sends what you saved anywhere. The weekly note is prepared only when you ask for it, and leaves your plan's words out unless you tick the option for that visit. "Download saved references" gives you a file of references only, with no plan, notes or change history. Anyone using the same browser profile may be able to see what is saved; Manage what is saved removes each kind separately. The backup file you can download there is made and read in your browser. It holds what you wrote, so treat it as private.
 
 ## What the site asks other services for
 
@@ -57,21 +57,21 @@ Common Shade is written for adults who work on heat, such as officials, health w
 
 ## Terms of reuse
 
-Text, data and films are shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse them freely and credit Common Shade with a link. Code is under the MIT licence. When you quote a figure, cite its original source as well; each is linked where it appears and listed at [/sources/](https://beattheheat.asia/sources/). See [Cite and reuse](https://beattheheat.asia/cite/) for ready citations.
+Text, data and films are shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse them freely and credit Common Shade with a link. Code is under the MIT licence. When you quote a figure, cite its original source as well; each is linked where it appears and listed at [/sources/](https://commonshade.asia/sources/). See [Cite and reuse](https://commonshade.asia/cite/) for ready citations.
 
-Common Shade offers evidence to help people think and plan. It is not medical, legal or financial advice, and it is not an emergency service. Where it points to an organisation, that implies no partnership or endorsement. Illustrative numbers are labelled illustrative. The same terms are in plain text at [/terms-of-use.md](https://beattheheat.asia/terms-of-use.md).
+Common Shade offers evidence to help people think and plan. It is not medical, legal or financial advice, and it is not an emergency service. Where it points to an organisation, that implies no partnership or endorsement. Illustrative numbers are labelled illustrative. The same terms are in plain text at [/terms-of-use.md](https://commonshade.asia/terms-of-use.md).
 
 ## For AI agents and automated readers
 
-Everything on the site may be read, quoted and used for search, answers and training. No key or login is needed, and none is asked for. Please keep to a gentle pace of requests so the site stays quick for the people who rely on it. The files made for machines are listed on [For AI agents](https://beattheheat.asia/for-ai/).
+Everything on the site may be read, quoted and used for search, answers and training. No key or login is needed, and none is asked for. Please keep to a gentle pace of requests so the site stays quick for the people who rely on it. The files made for machines are listed on [For AI agents](https://commonshade.asia/for-ai/).
 
 A read-only partner API and MCP server answer questions from software over the same data. They run on Cloudflare Workers, which sees each request as any web host does. They need no key or account, store nothing about what is asked and set no cookies; what a person visits on this site is never passed to them.
 
 ## Questions, corrections and security
 
-If something here is wrong or unclear, or you have found a problem with the site itself, tell us on [Corrections](https://beattheheat.asia/corrections/) or through [Help build Common Shade](https://beattheheat.asia/join/). We will say sorry and put it right in the open.
+If something here is wrong or unclear, or you have found a problem with the site itself, tell us on [Corrections](https://commonshade.asia/corrections/) or through [Help build Common Shade](https://commonshade.asia/join/). We will say sorry and put it right in the open.
 
 If you hold the rights to something shown on the site and have a concern about how it is used, tell us the same way, naming the page and the material. We will look at it promptly and, where the concern holds, remove the material or correct its credit.
 
 ---
-Human edition: https://beattheheat.asia/privacy/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/privacy/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

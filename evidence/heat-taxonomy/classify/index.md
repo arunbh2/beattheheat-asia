@@ -1,11 +1,11 @@
 Title: Classify a project · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/classify/
+Address: https://commonshade.asia/evidence/heat-taxonomy/classify/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Describe a project in your own words or choose terms field by field. Suggestions show the words that triggered them, and nothing leaves this browser.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 # Classify a project
 
@@ -16,9 +16,9 @@ Nothing you type is sent anywhere or put in the address. It is kept in this brow
 
 ## Where to go next
 
-- Looking for measures to describe?[Browse the solutions library](https://beattheheat.asia/solutions/)
+- Looking for measures to describe?[Browse the solutions library](https://commonshade.asia/solutions/)
 
 A classification says what a record describes, not that it was delivered or worked.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/classify/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/classify/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

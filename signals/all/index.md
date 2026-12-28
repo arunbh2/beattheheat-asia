@@ -1,5 +1,5 @@
 Title: Signals: every record
-Address: https://beattheheat.asia/signals/all/
+Address: https://commonshade.asia/signals/all/
 Updated: 2026-12-26
 Licence: CC BY 4.0
 
@@ -13,7 +13,7 @@ Every record on Signals, newest first, with its evidence. The main Signals page 
 
 22 December 2026IndiaFinding
 
-### [About 61% of India's mapped health facilities sent in heat illness data in 2026](https://beattheheat.asia/signals/#sig-india-heat-illness-reporting-2026)
+### [About 61% of India's mapped health facilities sent in heat illness data in 2026](https://commonshade.asia/signals/#sig-india-heat-illness-reporting-2026)
 
 In a written reply in the Rajya Sabha on 22 December 2026, reported by the press, India's health ministry said 28,537 of the 46,659 facilities mapped on its reporting platform sent heat-related illness data for March to July 2026: 61.2%, up from 44.6% in 2024 and 48.8% in 2025. The figure counts facilities that report, not illnesses or deaths.
 
@@ -32,7 +32,7 @@ ReviewRecord last reviewed 26 December 2026. Next review due 26 March 2027.
 
 19 December 2026IndonesiaCommitment
 
-### [Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard](https://beattheheat.asia/signals/#sig-indonesia-heat-warning-dashboard-2026)
+### [Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard](https://commonshade.asia/signals/#sig-indonesia-heat-warning-dashboard-2026)
 
 The Indonesian Red Cross (PMI) and the weather agency BMKG launched a dashboard on 19 December 2026 that joins heat warnings to steps communities can take early. A news report describes the launch; which provinces it covers, and what level of heat sets off a warning, are not in it.
 
@@ -40,7 +40,7 @@ Announced: reported. Not known yet: BMKG's own release: did not open for this ch
 
 Every step, its evidence and what is not known
 
-Indonesian Red Cross (PMI) and BMKG Indonesia [2027 hot season watch](https://beattheheat.asia/signals/#hot-season-2027)
+Indonesian Red Cross (PMI) and BMKG Indonesia [2027 hot season watch](https://commonshade.asia/signals/#hot-season-2027)
 
 #### What is tracked (1 deliverable)
 
@@ -103,7 +103,7 @@ ReviewRecord last reviewed 26 December 2026. Next review due 26 March 2027.
 
 17 December 2026PakistanCommitment
 
-### [ADB and Kashf Foundation sign a loan package that includes a pilot of weather insurance for women borrowers](https://beattheheat.asia/signals/#sig-adb-kashf-climate-insurance-2026)
+### [ADB and Kashf Foundation sign a loan package that includes a pilot of weather insurance for women borrowers](https://commonshade.asia/signals/#sig-adb-kashf-climate-insurance-2026)
 
 The Asian Development Bank and Kashf Foundation signed a US$45 million financing package on 17 December 2026 for microloans to women in Pakistan and insurance that eases repayments after extreme weather, naming floods and extreme heat. A US$200,000 grant supports a pilot of the insurance. The package is lending to an institution; how much relates to heat is not stated.
 
@@ -174,7 +174,7 @@ ReviewRecord last reviewed 26 December 2026. Next review due 26 March 2027.
 
 16 December 2026PakistanFinding
 
-### [In Pakistan, heatwaves followed by extreme rain have become about twice as frequent, a study finds](https://beattheheat.asia/signals/#sig-pakistan-heat-rain-study-2026)
+### [In Pakistan, heatwaves followed by extreme rain have become about twice as frequent, a study finds](https://commonshade.asia/signals/#sig-pakistan-heat-rain-study-2026)
 
 Research released on 16 December 2026 by Climate Analytics and Weather and Climate Services finds that a heatwave together with extreme rain has become about twice as common in Pakistan over 45 years. The study is about how often the two come together, not about the harm they cause.
 
@@ -192,7 +192,7 @@ ReviewRecord last reviewed 26 December 2026. Next review due 26 March 2027.
 
 15 December 2026Sri LankaFinding
 
-### [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://beattheheat.asia/signals/#sig-colombo-outdoor-workers-heat-2026)
+### [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://commonshade.asia/signals/#sig-colombo-outdoor-workers-heat-2026)
 
 A research brief by the Centre for a Smart Future, published on 15 December 2026, reports that 66% of the street cleaners and 59% of the platform workers it interviewed pay for their own items to manage heat, such as hats, jackets and creams. The figures describe the workers interviewed in and around Colombo, not all outdoor workers in Sri Lanka.
 
@@ -210,7 +210,7 @@ ReviewRecord last reviewed 26 December 2026. Next review due 26 March 2027.
 
 15 December 2026Viet NamCommitment
 
-### [Ho Chi Minh City tells its agencies to prepare water and power for El Niño](https://beattheheat.asia/signals/#sig-hcmc-el-nino-directive-2026)
+### [Ho Chi Minh City tells its agencies to prepare water and power for El Niño](https://commonshade.asia/signals/#sig-hcmc-el-nino-directive-2026)
 
 A city directive reported on 15 December 2026 (12471/UBND-ĐT) asks agencies and utilities to put water for homes, schools, hospitals and care homes first, and asks the power company to plan for higher demand in hot spells. It is an instruction to prepare; it does not show what is ready.
 
@@ -218,7 +218,7 @@ Adopted: reported. Not known yet: The directive's own text: not found in the sou
 
 Every step, its evidence and what is not known
 
-Ho Chi Minh City People's Committee Ho Chi Minh City, Viet Nam [2027 hot season watch](https://beattheheat.asia/signals/#hot-season-2027)
+Ho Chi Minh City People's Committee Ho Chi Minh City, Viet Nam [2027 hot season watch](https://commonshade.asia/signals/#hot-season-2027)
 
 Heat link: Common Shade's reading The directive is about El Niño as a whole; its heat part is power supply in hot spells and water for people who need it most.
 
@@ -269,7 +269,7 @@ ReviewRecord last reviewed 26 December 2026. Next review due 26 March 2027.
 
 14 December 2026IndonesiaCommitment
 
-### [Makassar works out how a heat-health plan could become city regulation](https://beattheheat.asia/signals/#sig-makassar-heat-health-plan-2026)
+### [Makassar works out how a heat-health plan could become city regulation](https://commonshade.asia/signals/#sig-makassar-heat-health-plan-2026)
 
 On 14 December 2026 city agencies, Hasanuddin University, the Ministry of Health and WHO met in the third workshop on Makassar's heat-health action plan. The draft groups its steps under eight elements, and the meeting worked on a path to a city regulation. ANTARA reports that vulnerability was mapped in 143 urban villages. The plan is in preparation, not adopted.
 
@@ -277,7 +277,7 @@ Announced: reported. Not known yet: The draft plan itself: not found in the sour
 
 Every step, its evidence and what is not known
 
-Makassar City Government, with Hasanuddin University, the Ministry of Health and WHO (KATALIS-HEAT) Makassar, Indonesia [2027 hot season watch](https://beattheheat.asia/signals/#hot-season-2027)
+Makassar City Government, with Hasanuddin University, the Ministry of Health and WHO (KATALIS-HEAT) Makassar, Indonesia [2027 hot season watch](https://commonshade.asia/signals/#hot-season-2027)
 
 #### What is tracked (1 deliverable)
 
@@ -341,7 +341,7 @@ ReviewRecord last reviewed 26 December 2026. Next review due 26 March 2027.
 
 9 December 2026GlobalFinding
 
-### [November 2026 was the first month more than 2 °C above pre-industrial levels, Copernicus reports](https://beattheheat.asia/signals/#sig-copernicus-november-2026)
+### [November 2026 was the first month more than 2 °C above pre-industrial levels, Copernicus reports](https://commonshade.asia/signals/#sig-copernicus-november-2026)
 
 The Copernicus Climate Change Service reported on 9 December 2026 that the global average surface air temperature in November was 2.05 °C above the 1850-1900 average for the month, the first month on record above 2 °C. One month is not a breach of the Paris Agreement, whose limits describe long-term averages, and a global average says little about any one place.
 
@@ -360,7 +360,7 @@ ReviewRecord last reviewed 26 December 2026. Next review due 26 March 2027.
 
 9 December 2026IndiaCommitment
 
-### [Scientists plan to map Hyderabad's hottest localities in summer 2027](https://beattheheat.asia/signals/#sig-hyderabad-heat-mapping-2027)
+### [Scientists plan to map Hyderabad's hottest localities in summer 2027](https://commonshade.asia/signals/#sig-hyderabad-heat-mapping-2027)
 
 The Indian Institute of Tropical Meteorology is planning a citywide temperature survey of Hyderabad in summer 2027, a news report of 9 December 2026 says, to find heat hotspots and improve the city's heat action plan. It is a plan, with no dates given.
 
@@ -416,7 +416,7 @@ ReviewRecord last reviewed 26 December 2026. Next review due 26 March 2027.
 
 8 December 2026IndiaFinding
 
-### [A study finds India's humid heat rising faster than dry heat](https://beattheheat.asia/signals/#sig-india-humid-heat-study-2026)
+### [A study finds India's humid heat rising faster than dry heat](https://commonshade.asia/signals/#sig-india-humid-heat-study-2026)
 
 A modelling study published on 8 December 2026 finds that humid heat in India's summer monsoon has risen faster than dry heat, now driven mainly by greenhouse gases. By the end of the century, high-emission scenarios bring more than three times as many humid heat days in most regions as a low-emission one. These are model results for a season and a century, not a forecast for 2027.
 
@@ -435,7 +435,7 @@ ReviewRecord last reviewed 26 December 2026. Next review due 26 March 2027.
 
 4 December 2026South and Southeast AsiaFinding
 
-### [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://beattheheat.asia/signals/#sig-ilo-el-nino-jobs-asia-2026)
+### [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://commonshade.asia/signals/#sig-ilo-el-nino-jobs-asia-2026)
 
 An ILO brief of 4 December 2026 estimates that 756 million jobs in Asia and the Pacific are highly exposed to risks linked to the 2026-27 El Niño, including heat that could shorten the hours construction workers can work safely. The ILO says this measures exposure to potential risks and does not predict job losses.
 
@@ -453,7 +453,7 @@ ReviewRecord last reviewed 26 December 2026. Next review due 26 March 2027.
 
 4 December 2026PhilippinesCommitment
 
-### [The Philippines sets a heat index of 42 °C for suspending in-person classes](https://beattheheat.asia/signals/#sig-philippines-class-suspension-heat-2026)
+### [The Philippines sets a heat index of 42 °C for suspending in-person classes](https://commonshade.asia/signals/#sig-philippines-class-suspension-heat-2026)
 
 Joint Memorandum Circular No. 1, series of 2026, from the Department of Education and partner agencies sets one national rule for suspending classes. News reports say in-person classes are suspended in an area once PAGASA, the weather agency, issues a heat index of 42 °C or higher. The circular's own text did not open for this check.
 
@@ -461,7 +461,7 @@ Adopted: reported. Not known yet: The circular's own text: did not open for this
 
 Every step, its evidence and what is not known
 
-Department of Education and partner agencies, Philippines Philippines [2027 hot season watch](https://beattheheat.asia/signals/#hot-season-2027)
+Department of Education and partner agencies, Philippines Philippines [2027 hot season watch](https://commonshade.asia/signals/#hot-season-2027)
 
 #### What is tracked (1 deliverable)
 
@@ -526,7 +526,7 @@ ReviewRecord last reviewed 26 December 2026. Next review due 26 March 2027.
 
 2 December 2026CambodiaCommitment
 
-### [ADB approves a loan for Cambodian hospitals designed for floods and extreme heat](https://beattheheat.asia/signals/#sig-adb-cambodia-hospitals-heat-2026)
+### [ADB approves a loan for Cambodian hospitals designed for floods and extreme heat](https://commonshade.asia/signals/#sig-adb-cambodia-hospitals-heat-2026)
 
 The Asian Development Bank approved a US$52.2 million loan on 2 December 2026 for hospitals in six provinces of Cambodia: three new referral hospitals, a specialist maternity hospital and upgrades to two others. The designs include passive cooling, ventilation, and backup power and water. Approval is not construction, and the cost of the heat features is not given apart.
 
@@ -597,7 +597,7 @@ ReviewRecord last reviewed 26 December 2026. Next review due 26 March 2027.
 
 2 December 2026BangladeshCommitment
 
-### [Dhaka South starts work on a heat action plan](https://beattheheat.asia/signals/#sig-dhaka-south-heat-plan-2026)
+### [Dhaka South starts work on a heat action plan](https://commonshade.asia/signals/#sig-dhaka-south-heat-plan-2026)
 
 Dhaka South City Corporation held the first stakeholder workshop for its heat action plan on 2 December 2026, two newspapers report. The work is at its beginning: no draft, adoption date or budget was found.
 
@@ -605,7 +605,7 @@ Announced: reported. Not known yet: When the plan is due, its budget and who too
 
 Every step, its evidence and what is not known
 
-Dhaka South City Corporation Dhaka, Bangladesh [2027 hot season watch](https://beattheheat.asia/signals/#hot-season-2027)
+Dhaka South City Corporation Dhaka, Bangladesh [2027 hot season watch](https://commonshade.asia/signals/#hot-season-2027)
 
 #### What is tracked (1 deliverable)
 
@@ -668,7 +668,7 @@ ReviewRecord last reviewed 26 December 2026. Next review due 26 March 2027.
 
 2 December 2026BangladeshFinding
 
-### [Garment workers in Bangladesh describe heat at work, on the way and at home](https://beattheheat.asia/signals/#sig-eti-bangladesh-garment-heat-2026)
+### [Garment workers in Bangladesh describe heat at work, on the way and at home](https://commonshade.asia/signals/#sig-eti-bangladesh-garment-heat-2026)
 
 The Ethical Trading Initiative reported on 2 December 2026 on a survey of 910 workers in 11 factories, done in August 2026. 46% said extreme heat affects their work or daily life, and 34% said it reduces their efficiency and concentration. It says these are among the industry's leading factories and that the findings do not represent the whole sector.
 
@@ -686,7 +686,7 @@ ReviewRecord last reviewed 26 December 2026. Next review due 26 March 2027.
 
 1 December 2026SingaporeCommitment
 
-### [Singapore's mandatory heat stress measures for outdoor work take effect](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026)
+### [Singapore's mandatory heat stress measures for outdoor work take effect](https://commonshade.asia/signals/#sig-singapore-mandatory-heat-measures-2026)
 
 Since 1 December 2026 employers in Singapore are required to give outdoor workers cool drinking water near the work area, heat stress training, cold water or ice packs on standby and suitable clothing. An hourly break of at least 10 minutes for heavy work applies once the heat stress reading (WBGT) reaches 32 °C. The Ministry of Manpower announced the change on 28 August 2026. The rule covers work done mainly in the open without permanent shade.
 
@@ -765,7 +765,7 @@ ReviewRecord last reviewed 26 December 2026. Next review due 26 February 2027.
 
 December 2026India, PhilippinesFinding
 
-### [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026)
+### [A heat-tolerant hybrid rice line in IRRI's trials](https://commonshade.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026)
 
 IRRI's heat-tolerant hybrid IR173374H recorded a 60% increase in grain yield per plant compared with Nagina 22, a known heat-tolerant variety, in its trials.
 
@@ -783,7 +783,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 22 November 2026South and Southeast AsiaCommitment
 
-### [59 Belém Adaptation Indicators to measure progress on adaptation](https://beattheheat.asia/signals/#sig-belem-adaptation-indicators-2025)
+### [59 Belém Adaptation Indicators to measure progress on adaptation](https://commonshade.asia/signals/#sig-belem-adaptation-indicators-2025)
 
 At the 2025 UN climate conference (CMA 7), countries adopted a set of 59 Belém Adaptation Indicators to measure progress towards the targets for adaptation; reporting on them will serve as an input to the global stocktake.
 
@@ -791,7 +791,7 @@ Adopted: original checked. Not known yet: Who sits on the task force: not verifi
 
 Every step, its evidence and what is not known
 
-Parties to the Paris Agreement (CMA 7) Global (UN climate process) [COP31 watch](https://beattheheat.asia/signals/#cop31)
+Parties to the Paris Agreement (CMA 7) Global (UN climate process) [COP31 watch](https://commonshade.asia/signals/#cop31)
 
 Heat link: Common Shade's reading The indicators measure adaptation in general; which of them bear on heat was not assessed.
 
@@ -862,7 +862,7 @@ ReviewRecord last reviewed 26 November 2026. Next review due 26 February 2027.
 
 22 November 2026South and Southeast AsiaCommitment
 
-### [COP31 lets the Adaptation Fund receive a share of carbon-market proceeds](https://beattheheat.asia/signals/#sig-cop31-adaptation-fund-2026)
+### [COP31 lets the Adaptation Fund receive a share of carbon-market proceeds](https://commonshade.asia/signals/#sig-cop31-adaptation-fund-2026)
 
 Decisions at COP31 enable the Adaptation Fund to receive a share of the proceeds of carbon trading under the Paris Agreement's crediting mechanism. The decision is adopted; no money received under it, and none spent on heat, has been found yet.
 
@@ -870,7 +870,7 @@ Adopted: reported. Not known yet: Money received under the decision: not verifie
 
 Every step, its evidence and what is not known
 
-Parties to the Paris Agreement (CMA 8) Global (UN climate process) [COP31 watch](https://beattheheat.asia/signals/#cop31)
+Parties to the Paris Agreement (CMA 8) Global (UN climate process) [COP31 watch](https://commonshade.asia/signals/#cop31)
 
 Heat link: Common Shade's reading Adaptation finance that could pay for heat measures; the decision does not name heat.
 
@@ -922,7 +922,7 @@ ReviewRecord last reviewed 26 November 2026. Next review due 26 February 2027.
 
 18 November 2026BangladeshCommitment
 
-### [The International Accord pilots heat stress assessments at garment factories](https://beattheheat.asia/signals/#sig-accord-heat-stress-pilot-2026)
+### [The International Accord pilots heat stress assessments at garment factories](https://commonshade.asia/signals/#sig-accord-heat-stress-pilot-2026)
 
 The International Accord for Health and Safety in the Textile and Garment Industry reports that it implemented a heat stress pilot between September and October 2026, assessing heat stress risks at garment factories in Bangladesh and Pakistan. Its findings, and whether heat enters the Accord's routine factory inspections, were not found in the sources read.
 
@@ -979,7 +979,7 @@ ReviewRecord last reviewed 11 December 2026. Next review due 11 March 2027.
 
 16 November 2026South and Southeast AsiaCommitment
 
-### [Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial](https://beattheheat.asia/signals/#sig-cop31-cooling-ministerial-2026)
+### [Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial](https://commonshade.asia/signals/#sig-cop31-cooling-ministerial-2026)
 
 At the third Cooling Pledge Ministerial in Antalya, co-chaired by Singapore and UNEP, governments backed a country-led, voluntary roadmap on heat resilience and sustainable cooling. More than US$20 million in new support was announced for the Cool Coalition's work on the Global Cooling Pledge. The roadmap is backed, not yet adopted, and the money is announced, not yet committed or paid out.
 
@@ -987,7 +987,7 @@ Funding announced: original checked. Not known yet: How much is committed or pai
 
 Every step, its evidence and what is not known
 
-UNEP and the Government of Singapore (co-chairs) Global (UN climate process) [COP31 watch](https://beattheheat.asia/signals/#cop31)
+UNEP and the Government of Singapore (co-chairs) Global (UN climate process) [COP31 watch](https://commonshade.asia/signals/#cop31)
 
 #### What is tracked (2 deliverables)
 
@@ -1057,7 +1057,7 @@ ReviewRecord last reviewed 11 December 2026. Next review due 11 February 2027.
 
 12 November 2026PhilippinesCommitment
 
-### [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026)
+### [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://commonshade.asia/signals/#sig-philippines-heat-stress-advisories-2026)
 
 In October 2026 the Department of Labor and Employment issued a labour advisory setting out steps for employers as the heat index rises during El Niño and other periods of extreme heat, and a second advisory on when heat-related illness at work may be compensated. In November 2026 a further advisory, reported as Labor Advisory No. 22, set out heat protections for delivery riders.
 
@@ -1159,7 +1159,7 @@ ReviewRecord last reviewed 11 December 2026. Next review due 16 February 2027.
 
 9 November 2026GlobalCommitment
 
-### [A climate and health funders coalition that names extreme heat](https://beattheheat.asia/signals/#sig-climate-health-funders-coalition-2025)
+### [A climate and health funders coalition that names extreme heat](https://commonshade.asia/signals/#sig-climate-health-funders-coalition-2025)
 
 Announced on 13 November 2025: a coalition of philanthropies commits $300 million over three years to solutions on climate and health, naming extreme heat among its priorities. On 9 November 2026 it reported $225 million awarded in its first year. How much reaches heat work in South and Southeast Asia is not stated.
 
@@ -1221,7 +1221,7 @@ ReviewRecord last reviewed 5 December 2026. Next review due 5 March 2027.
 
 9 November 2026South and Southeast AsiaGathering
 
-### [COP31 in Antalya](https://beattheheat.asia/signals/#sig-cop31-2026)
+### [COP31 in Antalya](https://commonshade.asia/signals/#sig-cop31-2026)
 
 COP31, the UN climate conference, was held in Antalya from 9 November 2026 and ran past its scheduled end; Carbon Brief describes it as the longest in history. It closed without its cover decision, while texts were agreed on other items, including the global goal on adaptation. IIED writes that governments backed a roadmap on heat resilience and sustainable cooling and an Antalya-to-Addis declaration that carries the agenda towards COP32.
 
@@ -1229,7 +1229,7 @@ Read in the original document.
 
 What to watch, sources and review
 
-UNFCCC Global (UN climate process) [COP31 watch](https://beattheheat.asia/signals/#cop31)
+UNFCCC Global (UN climate process) [COP31 watch](https://commonshade.asia/signals/#cop31)
 
 Heat link: Common Shade's reading The conference covers climate change broadly; following it for heat is Common Shade's choice.
 
@@ -1243,7 +1243,7 @@ ReviewRecord last reviewed 11 December 2026. Next review due 11 March 2027.
 
 9 November 2026South and Southeast AsiaCommitment
 
-### [The Antalya Initiative for Health Resilience (AIR) launches on Health Day](https://beattheheat.asia/signals/#sig-cop31-air-2026)
+### [The Antalya Initiative for Health Resilience (AIR) launches on Health Day](https://commonshade.asia/signals/#sig-cop31-air-2026)
 
 COP31 opened with the launch of the Antalya Initiative for Health Resilience (AIR), a voluntary platform for countries to share their experience of making health systems resilient to climate risks. Health Policy Watch calls it the Antalya Initiative for Resilient Health Systems; this page uses WHO's name. On the launch day no country had yet announced that it would take part. Alongside it, a joint initiative with WHO brings climate information into public health planning: a forecast of dangerously high temperatures, for example, can help hospitals prepare for more patients.
 
@@ -1251,7 +1251,7 @@ Announced: original checked. Not known yet: Which countries take part: none foun
 
 Every step, its evidence and what is not known
 
-Türkiye, as COP31 host, and the World Health Organization Global (UN climate process) [COP31 watch](https://beattheheat.asia/signals/#cop31)
+Türkiye, as COP31 host, and the World Health Organization Global (UN climate process) [COP31 watch](https://commonshade.asia/signals/#cop31)
 
 Heat link: Common Shade's reading The platform concerns climate risks to health in general; heat is one of those risks in UN News' account, not a stated focus.
 
@@ -1303,7 +1303,7 @@ ReviewRecord last reviewed 11 December 2026. Next review due 11 February 2027.
 
 9 November 2026South and Southeast AsiaFinding
 
-### [El Niño set to bring more heat into 2027](https://beattheheat.asia/signals/#sig-el-nino-2026-2027)
+### [El Niño set to bring more heat into 2027](https://commonshade.asia/signals/#sig-el-nino-2026-2027)
 
 WMO's release of 3 December 2026 calls this El Niño the strongest event since the start of modern records in 1950 and puts the likelihood of El Niño conditions through March 2027 at near 100%. On 22 December WMO wrote that the event was near its peak, and that in Southeast Asia warmer and drier conditions could increase heat exposure and add to pressure on agriculture and food security. NOAA's discussion of 10 December 2026 expects a strong-to-very strong El Niño through January to March 2027, and says the chance of a historic event (a three-month RONI of +2.5 °C or more) has decreased to 1 in 4 for November 2026 to January 2027, down from about 60% in its November discussion. WMO calls El Niño a risk multiplier for health and writes that WHO has, for the first time, classified the anticipated health impacts as a health emergency. WHO's own plan describes a Grade 3 response, its internal grading of its operational response; no declaration of a public health emergency under the International Health Regulations was found.
 
@@ -1311,7 +1311,7 @@ Read in the original document.
 
 What to watch, sources and review
 
-World Meteorological Organization Global [COP31 watch](https://beattheheat.asia/signals/#cop31)
+World Meteorological Organization Global [COP31 watch](https://commonshade.asia/signals/#cop31)
 
 What to watchEarly warnings and heat plans ready for the 2027 hot season, above all in Southeast Asia, where El Niño and warming broke records in April 2016.
 
@@ -1325,15 +1325,15 @@ What to watchEarly warnings and heat plans ready for the 2027 hot season, above 
 
 Corrected by Common Shade
 
-- 26 November 2026 An earlier summary said, without qualification, that El Niño was expected to be the strongest on record by December and that WHO had classified its anticipated health impacts as a health emergency. Both are WMO's words. The first is a forecast, now shown beside NOAA's estimate of a historic event; the second is now set beside WHO's own description of a Grade 3 response, an internal operational grading rather than a declaration under the International Health Regulations. [Corrections](https://beattheheat.asia/corrections/)
+- 26 November 2026 An earlier summary said, without qualification, that El Niño was expected to be the strongest on record by December and that WHO had classified its anticipated health impacts as a health emergency. Both are WMO's words. The first is a forecast, now shown beside NOAA's estimate of a historic event; the second is now set beside WHO's own description of a Grade 3 response, an internal operational grading rather than a declaration under the International Health Regulations. [Corrections](https://commonshade.asia/corrections/)
 
-Read with the [El Niño watch](https://beattheheat.asia/signals/#el-nino-watch), which shows the latest official bulletin, and the explainer [El Niño and heat in Asia](https://beattheheat.asia/el-nino/).
+Read with the [El Niño watch](https://commonshade.asia/signals/#el-nino-watch), which shows the latest official bulletin, and the explainer [El Niño and heat in Asia](https://commonshade.asia/el-nino/).
 
 ReviewRecord last reviewed 26 December 2026. Next review due 15 January 2027.
 
 9 November 2026South and Southeast AsiaFinding
 
-### [2026 will be one of the four warmest years on record](https://beattheheat.asia/signals/#sig-wmo-state-of-climate-2026)
+### [2026 will be one of the four warmest years on record](https://commonshade.asia/signals/#sig-wmo-state-of-climate-2026)
 
 WMO's State of the Climate Update 2026, released as COP31 opened, finds that the past 12 years have each been the warmest on record and the past four the top four. The global average surface temperature for January to September 2026 was about 1.47 °C above the pre-industrial average. In early November the EU's Copernicus service said 2026 is most likely to be the second-hottest year on record. It estimates that 146.5 million people in India were exposed to extreme heat in an April 2026 heatwave, and that the number of countries reporting multi-hazard early warning systems rose from 56 in 2015 to 136 in 2025.
 
@@ -1341,7 +1341,7 @@ Read in the original document.
 
 What to watch, sources and review
 
-World Meteorological Organization Global [COP31 watch](https://beattheheat.asia/signals/#cop31)
+World Meteorological Organization Global [COP31 watch](https://commonshade.asia/signals/#cop31)
 
 What to watchA finding, not a commitment: watch whether heat plans and budgets are sized for the heat these years now bring, not the heat people remember.
 
@@ -1353,7 +1353,7 @@ ReviewRecord last reviewed 11 December 2026. Next review due 11 March 2027.
 
 November 2026South and Southeast AsiaCommitment
 
-### [WHO responds to El Niño's health risks at Grade 3](https://beattheheat.asia/signals/#sig-who-el-nino-response-2026)
+### [WHO responds to El Niño's health risks at Grade 3](https://commonshade.asia/signals/#sig-who-el-nino-response-2026)
 
 WHO is responding to El Niño's health risks at Grade 3 under a Strategic Preparedness and Response Plan for October 2026 to September 2027, and names heat among the risks it is preparing for. It is a plan for WHO's own response, published during COP31; it does not show what reaches clinics or households.
 
@@ -1361,7 +1361,7 @@ Adopted: original checked. Not known yet: Funding for the plan: not verified.
 
 Every step, its evidence and what is not known
 
-World Health Organization Global [COP31 watch](https://beattheheat.asia/signals/#cop31)
+World Health Organization Global [COP31 watch](https://commonshade.asia/signals/#cop31)
 
 #### What is tracked (1 deliverable)
 
@@ -1411,7 +1411,7 @@ ReviewRecord last reviewed 11 December 2026. Next review due 15 January 2027.
 
 29 October 2026South and Southeast AsiaCommitment
 
-### [The Antalya Compact for Energy Efficient Buildings opens for endorsement](https://beattheheat.asia/signals/#sig-cop31-antalya-compact-2026)
+### [The Antalya Compact for Energy Efficient Buildings opens for endorsement](https://commonshade.asia/signals/#sig-cop31-antalya-compact-2026)
 
 Ahead of the conference, the COP31 Presidency launched the Antalya Compact for Energy Efficient Buildings, which aims for a 25% cut in the operational energy intensity of buildings worldwide by 2035, compared with 2020. Its actions include stronger energy codes, faster renovation and the electrification of heating and cooling. It covers buildings and energy as a whole, not heat alone; it bears on heat because cooler, more efficient buildings ease the indoor heat people live and work in, and the cost of cooling them.
 
@@ -1419,7 +1419,7 @@ Announced: original checked. Not known yet: Which Parties have endorsed it: not 
 
 Every step, its evidence and what is not known
 
-COP31 Presidency Global (UN climate process) [COP31 watch](https://beattheheat.asia/signals/#cop31)
+COP31 Presidency Global (UN climate process) [COP31 watch](https://commonshade.asia/signals/#cop31)
 
 Heat link: Common Shade's reading The checked text concerns the energy use of buildings; the link to cooling and indoor heat is Common Shade's reading.
 
@@ -1471,7 +1471,7 @@ ReviewRecord last reviewed 11 December 2026. Next review due 11 February 2027.
 
 27 October 2026South and Southeast AsiaFinding
 
-### [The 2026 Lancet Countdown links a record 710,000 deaths in 2023 to heat](https://beattheheat.asia/signals/#sig-lancet-countdown-2026)
+### [The 2026 Lancet Countdown links a record 710,000 deaths in 2023 to heat](https://commonshade.asia/signals/#sig-lancet-countdown-2026)
 
 The 2026 report of the Lancet Countdown, by 146 experts from 71 collaborating institutions tracking 54 indicators, was published on 27 October 2026. Its release says that in 2023 heat was linked to a record 710,000 estimated deaths, and that potential income lost to heat in 2025 was equivalent to 3.9% of GDP in South-East Asia. These are the report's estimates, as its release gives them.
 
@@ -1490,7 +1490,7 @@ ReviewRecord last reviewed 11 December 2026. Next review due 11 March 2027.
 
 8 October 2026South and Southeast Asia, ThailandCommitment
 
-### [HERA and SEADRIF announce an Extreme Heat Insurance Accelerator for Southeast Asia](https://beattheheat.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026)
+### [HERA and SEADRIF announce an Extreme Heat Insurance Accelerator for Southeast Asia](https://commonshade.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026)
 
 HERA (Heat Resilience Action) and the SEADRIF Insurance Company, part of a regional platform owned by ASEAN+3 countries, announced a partnership to develop and deliver parametric insurance for extreme heat across Southeast Asia, combining HERA's work on heat insurance for women informal workers with SEADRIF's experience placing parametric disaster insurance for ASEAN governments.
 
@@ -1546,7 +1546,7 @@ ReviewRecord last reviewed 11 December 2026. Next review due 11 March 2027.
 
 8 October 2026Indonesia, ThailandCommitment
 
-### [Support for the Southeast Asia Heat Health Hub's next stage](https://beattheheat.asia/signals/#sig-sea-heat-health-hub-2026)
+### [Support for the Southeast Asia Heat Health Hub's next stage](https://commonshade.asia/signals/#sig-sea-heat-health-hub-2026)
 
 Announced on 8 October 2026: support for the next stage of the Global Heat Health Information Network's Southeast Asia Hub, including funding for heat-health work in Indonesia (Makassar and two more cities) and Thailand in 2027, and preparations for a second Southeast Asia Heat Health Forum. The amount was not disclosed.
 
@@ -1618,7 +1618,7 @@ ReviewRecord last reviewed 26 December 2026. Next review due 26 March 2027.
 
 6 October 2026Thailand, South and Southeast AsiaGathering
 
-### [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/signals/#sig-global-heat-forum-2026)
+### [The first Global Heat Forum, in Bangkok](https://commonshade.asia/signals/#sig-global-heat-forum-2026)
 
 Nearly 600 scientists, business leaders, philanthropists and health experts met in Bangkok from 6 to 9 October 2026. The Forum released the first country-level heat and health assessments for Bangladesh, Bhutan, India and Nepal. WMO's account of 8 December 2026 counts more than 300 institutions from 70 countries, and says a joint Roadmap for Extreme Heat Investment and Action is to be developed; no published roadmap was found.
 
@@ -1635,13 +1635,13 @@ What to watchThe roadmap published, and money committed against it.
 
 Corrected by Common Shade
 
-- 26 December 2026 This record said the Forum released a roadmap for investment and action. WMO's own account describes a roadmap to be developed, so the wording now says that. [Corrections](https://beattheheat.asia/corrections/)
+- 26 December 2026 This record said the Forum released a roadmap for investment and action. WMO's own account describes a roadmap to be developed, so the wording now says that. [Corrections](https://commonshade.asia/corrections/)
 
 ReviewRecord last reviewed 26 December 2026. Next review due 26 March 2027.
 
 October 2026South and Southeast AsiaFinding
 
-### [Only 35% of countries report health early warning systems for heat-related illness](https://beattheheat.asia/signals/#sig-ifrc-heat-warnings-2026)
+### [Only 35% of countries report health early warning systems for heat-related illness](https://commonshade.asia/signals/#sig-ifrc-heat-warnings-2026)
 
 IFRC's call to action for COP31 notes that only 35% of countries have reported having health early warning systems for heat-related illness. It asks for investment in multi-sector local action for cities and communities to reduce heat risk, from heat action plans and early warning to shock-responsive social protection and nature-based solutions.
 
@@ -1649,7 +1649,7 @@ Read in the original document.
 
 What to watch, sources and review
 
-International Federation of Red Cross and Red Crescent Societies Global [COP31 watch](https://beattheheat.asia/signals/#cop31)
+International Federation of Red Cross and Red Crescent Societies Global [COP31 watch](https://commonshade.asia/signals/#cop31)
 
 What to watchA finding and an ask, not a commitment: watch whether COP31 outcomes fund heat early warning that reaches health services and communities.
 
@@ -1659,7 +1659,7 @@ ReviewRecord last reviewed 11 December 2026. Next review due 11 March 2027.
 
 24 September 2026MalaysiaGuidance
 
-### [Employers in Malaysia advised on heat stress at work](https://beattheheat.asia/signals/#sig-my-heat-stress-employer-liability-2026)
+### [Employers in Malaysia advised on heat stress at work](https://commonshade.asia/signals/#sig-my-heat-stress-employer-liability-2026)
 
 A regional law firm's update sets out what Malaysia's Occupational Safety and Health Act 1994 means for employers managing heat stress at work. Advice to employers is guidance, not a change in the law.
 
@@ -1677,7 +1677,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 September 2026South and Southeast AsiaFinding
 
-### [98% of surveyed maternity and newborn clinicians say they have cared for a pregnant woman they believe heat harmed](https://beattheheat.asia/signals/#sig-clinicians-heat-pregnancy-2026)
+### [98% of surveyed maternity and newborn clinicians say they have cared for a pregnant woman they believe heat harmed](https://commonshade.asia/signals/#sig-clinicians-heat-pregnancy-2026)
 
 A survey commissioned by Wellcome asked 1,000 practising clinicians in pregnancy, childbirth, postnatal and newborn care, 250 of them midwives, in Australia, Brazil, India, the UK and Zimbabwe (fieldwork by Censuswide, September 2026). Across the five countries, 98% said they had cared for a pregnant woman, and 99% for a baby, whose health they believed extreme heat had harmed; 73% reported more heat-related complications in pregnant women over the past five years and 76% in foetal or newborn health, and 92% want more training and resources. As reported by Down To Earth, among the 200 respondents in India, 62% reported more complications in pregnant women and 66% in foetal or newborn health, and 26% had seen pregnancy complications that needed extra monitoring or treatment. The findings were presented on 13 November on the sidelines of COP31 in Antalya, where a UN Climate Change official said that about 1% of formal climate finance goes to health. These are clinicians' reports of what they believe they have seen, not measured outcomes. What clinicians in India can already use: on 6 May 2026 the health ministry and UNFPA India published guidance on heat and pregnancy for healthcare providers and community health workers, with a heat-risk checklist, preparedness for health facilities including functional referral systems, and counselling that covers breastfeeding.
 
@@ -1685,7 +1685,7 @@ Read in the original document.
 
 What to watch, sources and review
 
-Wellcome (commissioned the survey) Australia, Brazil, India, the UK and Zimbabwe [COP31 watch](https://beattheheat.asia/signals/#cop31)
+Wellcome (commissioned the survey) Australia, Brazil, India, the UK and Zimbabwe [COP31 watch](https://commonshade.asia/signals/#cop31)
 
 What to watchA finding, not a commitment: watch whether the guidance clinicians already have reaches antenatal clinics and community health workers before the hot season, and whether national heat plans and health budgets fund it.
 
@@ -1698,7 +1698,7 @@ ReviewRecord last reviewed 11 December 2026. Next review due 11 March 2027.
 
 4 August 2026IndiaCommitment
 
-### [India lists heatwaves among notified disasters](https://beattheheat.asia/signals/#sig-india-heatwave-notified-disaster-2026)
+### [India lists heatwaves among notified disasters](https://commonshade.asia/signals/#sig-india-heatwave-notified-disaster-2026)
 
 India's Sixteenth Finance Commission recommended including heatwaves and lightning among national disasters, and in August 2026 the Ministry of Home Affairs told Parliament it has included them in the list of notified natural calamities, with heat wave mitigation projects eligible under the disaster mitigation funds.
 
@@ -1759,7 +1759,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 August 2026IndiaCommitment
 
-### [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026)
+### [EESL's efficient fans and air conditioners](https://commonshade.asia/signals/#sig-eesl-efficient-appliances-2026)
 
 EESL reports 23.59 lakh energy-efficient fans distributed under its UJALA programme, beside 3,146 air conditioners sold under its super-efficient air conditioner programme.
 
@@ -1817,7 +1817,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 August 2026IndiaCommitment
 
-### [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026)
+### [India adds heatwaves to its notified natural calamities](https://commonshade.asia/signals/#sig-india-heatwave-calamity-2026)
 
 In August 2026 India added heatwaves to its notified natural calamities, so national and state disaster response funds can pay for heatwave relief. Before, states could spend only up to 10% of their response fund on locally declared disasters such as heat. Heat mitigation projects are funded separately, from disaster mitigation funds.
 
@@ -1888,7 +1888,7 @@ ReviewRecord last reviewed 16 November 2026. Next review due 16 February 2027.
 
 29 July 2026South and Southeast AsiaFinding
 
-### [World Bank: extreme heat already costs jobs and growth in South Asia's cities](https://beattheheat.asia/signals/#sig-world-bank-livable-future-2026)
+### [World Bank: extreme heat already costs jobs and growth in South Asia's cities](https://commonshade.asia/signals/#sig-world-bank-livable-future-2026)
 
 The World Bank's report A Livable Future, published on 29 July 2026, finds extreme heat emerging as a major threat to jobs, productivity and growth across South Asia, and sets out how cities can protect them.
 
@@ -1907,7 +1907,7 @@ ReviewRecord last reviewed 16 November 2026. Next review due 16 May 2027.
 
 15 July 2026IndiaCommitment
 
-### [Bengaluru's city corporations announce first heat resilience money](https://beattheheat.asia/signals/#sig-bengaluru-heat-resilience-2026)
+### [Bengaluru's city corporations announce first heat resilience money](https://commonshade.asia/signals/#sig-bengaluru-heat-resilience-2026)
 
 At the launch of the Bengaluru Heat Collective on 15 July 2026, Bengaluru North City Corporation described ₹5 crore allocated for heat resilience by an NIUA pilot under AMRUT 2.0, ₹1 crore of it for vulnerable populations such as outdoor informal workers, and planned roof coating demonstrations on its buildings. Bengaluru South City Corporation announced ₹2 crore for phased implementation of the Begur Ward Climate Action Plan, called a starting point and not a final budget. The figures are reported by WRI India and others; no sanction order or spending record was found.
 
@@ -2004,7 +2004,7 @@ ReviewRecord last reviewed 28 November 2026. Next review due 28 February 2027.
 
 12 July 2026South and Southeast AsiaCommitment
 
-### [South Korea issues its first emergency heatwave warning under a new rating system](https://beattheheat.asia/signals/#sig-korea-heat-emergency-warning-2026)
+### [South Korea issues its first emergency heatwave warning under a new rating system](https://commonshade.asia/signals/#sig-korea-heat-emergency-warning-2026)
 
 In July 2026 South Korea's weather service issued its first emergency heatwave warning, the top level of a new rating system, during a summer of record tropical nights. Workplaces added longer lunches and more breaks.
 
@@ -2066,7 +2066,7 @@ ReviewRecord last reviewed 16 November 2026. Next review due 16 February 2027.
 
 July 2026South and Southeast AsiaGuidance
 
-### [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026)
+### [Green public procurement for room air conditioners in ASEAN](https://commonshade.asia/signals/#sig-ace-asean-ac-green-procurement-2026)
 
 The ASEAN regional roadmap set a target equivalent to 6.09 Wh/Wh CSPF by 2025, and models meeting it are already available, with more than 400 qualifying models in several segments, the ASEAN Centre for Energy finds.
 
@@ -2084,7 +2084,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 July 2026IndiaFinding
 
-### [Heat, lost wages and kidney symptoms among informal workers in India](https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026)
+### [Heat, lost wages and kidney symptoms among informal workers in India](https://commonshade.asia/signals/#sig-iied-heat-wages-kidney-2026)
 
 IIED's survey of 538 informal worker households across three heat-exposed cities, Agra, Ajmer and Delhi, found that 18.7% of workers reported symptoms consistent with acute kidney injury (a symptom survey, not a diagnosis). Extrapolated nationally, heat exposure costs India's informal workforce 15.59 billion workdays and US$78.02 billion in lost wages each year, close to 2% of GDP, IIED estimates.
 
@@ -2102,7 +2102,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 July 2026IndiaFinding
 
-### [Crop insurance claims still pending](https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026)
+### [Crop insurance claims still pending](https://commonshade.asia/signals/#sig-pmfby-pending-claims-2026)
 
 Answering in Parliament in July 2026, India's agriculture ministry listed Rs. 223.24 crore of PMFBY claims pending in Maharashtra, for crop damage caused by heavy rainfall, drought and hailstorms.
 
@@ -2122,7 +2122,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 23 June 2026IndiaCommitment
 
-### [HERA announces heat insurance for pregnancy, to start in Gujarat and Delhi](https://beattheheat.asia/signals/#sig-hera-materna-heat-pregnancy-insurance-2026)
+### [HERA announces heat insurance for pregnancy, to start in Gujarat and Delhi](https://commonshade.asia/signals/#sig-hera-materna-heat-pregnancy-insurance-2026)
 
 HERA (Heat Resilience Action) announced HERA Materna, heat insurance for pregnant women with payouts set at lower temperatures than standard heat cover, alongside early warnings, cooling and maternal health education. HERA says it will launch in the 2027 heat season with Mahila Housing Trust and its members across Gujarat and Delhi, with enrolment through prenatal clinics.
 
@@ -2178,7 +2178,7 @@ ReviewRecord last reviewed 11 December 2026. Next review due 11 March 2027.
 
 June 2026IndiaFinding
 
-### [Heat and food prices in India: effects that last for months](https://beattheheat.asia/signals/#sig-cetex-india-food-inflation-2026)
+### [Heat and food prices in India: effects that last for months](https://commonshade.asia/signals/#sig-cetex-india-food-inflation-2026)
 
 Climate-related food price increases in India remain statistically significant for up to nine months, and temperature shocks produce a delayed but persistent rise in core inflation concentrated in urban markets, CETEx at LSE finds.
 
@@ -2196,7 +2196,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 June 2026GlobalCommitment
 
-### [A Convention on decent work in the platform economy](https://beattheheat.asia/signals/#sig-ilo-platform-economy-convention-2026)
+### [A Convention on decent work in the platform economy](https://commonshade.asia/signals/#sig-ilo-platform-economy-convention-2026)
 
 The International Labour Conference adopted a Convention on decent work in the platform economy (No. 193), with a part on occupational safety and health for digital platform workers.
 
@@ -2254,7 +2254,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 June 2026South and Southeast AsiaFinding
 
-### [Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems](https://beattheheat.asia/signals/#sig-viet-nam-outdoor-workers-2026)
+### [Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems](https://commonshade.asia/signals/#sig-viet-nam-outdoor-workers-2026)
 
 A 2026 study with UNDP surveyed 734 outdoor workers in Hanoi and Ho Chi Minh City; 94% reported at least one heat-related health problem while working during heatwaves.
 
@@ -2272,7 +2272,7 @@ ReviewRecord last reviewed 16 November 2026. Next review due 16 May 2027.
 
 May 2026GlobalFinding
 
-### [Extreme heat and agriculture: the FAO-WMO joint report](https://beattheheat.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026)
+### [Extreme heat and agriculture: the FAO-WMO joint report](https://commonshade.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026)
 
 The loss in global agricultural productivity attributable to heat stress since 1961 is estimated at 21 percent, equivalent to the elimination of seven years of productivity gains, FAO and WMO report. Crop losses from combined heatwaves and low rainfall were observed to be nearly triple, at 24.89 percent.
 
@@ -2290,7 +2290,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 May 2026NepalCommitment
 
-### [Nepal's plan to pool CSR funds meets opposition](https://beattheheat.asia/signals/#sig-np-csr-centralise-2026)
+### [Nepal's plan to pool CSR funds meets opposition](https://commonshade.asia/signals/#sig-np-csr-centralise-2026)
 
 In May 2026, Nepal's private sector opposed a government plan to centralise CSR funds, a news report records. Where the money is pooled decides who a heat proposal is written for: each company, or a government fund.
 
@@ -2348,7 +2348,7 @@ ReviewRecord last reviewed 10 December 2026. Next review due 10 March 2027.
 
 May 2026India, South and Southeast AsiaFinding
 
-### [April's pre-monsoon heatwave was made three times more likely](https://beattheheat.asia/signals/#sig-south-asia-pre-monsoon-2026)
+### [April's pre-monsoon heatwave was made three times more likely](https://commonshade.asia/signals/#sig-south-asia-pre-monsoon-2026)
 
 Fifteen days of heat in late April 2026 pushed India's electricity demand to a record and brought farm drought to more than a million square kilometres. Scientists found climate change made it three times more likely, and that April heat like this now returns about every five years.
 
@@ -2367,7 +2367,7 @@ ReviewRecord last reviewed 16 November 2026. Next review due 16 May 2027.
 
 28 April 2026IndiaGuidance
 
-### [India's labour ministry issues a nationwide heatwave advisory for workers](https://beattheheat.asia/signals/#sig-india-labour-heatwave-advisory-2026)
+### [India's labour ministry issues a nationwide heatwave advisory for workers](https://commonshade.asia/signals/#sig-india-labour-heatwave-advisory-2026)
 
 India's Ministry of Labour and Employment issued a nationwide heatwave advisory to protect workers and labourers, including provision for rest areas and cooling of work places.
 
@@ -2385,7 +2385,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 24 April 2026GlobalGuidance
 
-### [ILO experts adopt the first conclusions on safety and health at work in extreme weather](https://beattheheat.asia/signals/#sig-ilo-osh-extreme-weather-2026)
+### [ILO experts adopt the first conclusions on safety and health at work in extreme weather](https://commonshade.asia/signals/#sig-ilo-osh-extreme-weather-2026)
 
 On 24 April 2026 a tripartite meeting of experts convened by the International Labour Organization adopted the first-ever conclusions on occupational safety and health in extreme weather and changing weather patterns, covering hazards that include heatwaves. The ILO's release says more than 2.4 billion workers are exposed to excessive heat alone. The ILO's record page says the conclusions will be submitted to its Governing Body for consideration; a decision by the Governing Body was not found in the sources read.
 
@@ -2405,7 +2405,7 @@ ReviewRecord last reviewed 11 December 2026. Next review due 11 March 2027.
 
 April 2026IndiaCommitment
 
-### [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026)
+### [Haryana's first cold-chain development policy](https://commonshade.asia/signals/#sig-haryana-cold-chain-policy-2026)
 
 Haryana adopted its first cold-chain development policy, and a proposed USD 320 million risk-sharing facility with SIDBI would support cold chains and packhouses, UNEP's Cool Coalition reports. A net zero packhouse planned with the Mithila dairy union in Bihar is designed to handle 40 MT a day in two 8-hour shifts.
 
@@ -2481,7 +2481,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 31 March 2026BangladeshCommitment
 
-### [Bangladesh adopts its Health National Adaptation Plan](https://beattheheat.asia/signals/#sig-bangladesh-hnap-2026)
+### [Bangladesh adopts its Health National Adaptation Plan](https://commonshade.asia/signals/#sig-bangladesh-hnap-2026)
 
 Bangladesh adopted its Health National Adaptation Plan 2026. It estimates about US$1.4 billion is needed over five years, and plans to draw on public budgets through a climate fiscal framework and on international climate funds such as the Adaptation Fund and the GCF.
 
@@ -2538,7 +2538,7 @@ ReviewRecord last reviewed 16 November 2026. Next review due 16 February 2027.
 
 March 2026IndiaCommitment
 
-### [Odisha bars outdoor labour in the hottest hours](https://beattheheat.asia/signals/#sig-odisha-midday-outdoor-work-2026)
+### [Odisha bars outdoor labour in the hottest hours](https://commonshade.asia/signals/#sig-odisha-midday-outdoor-work-2026)
 
 During the March 2026 heatwave, Odisha's government barred outdoor labour work from 11 am to 3 pm, a news report records.
 
@@ -2594,7 +2594,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 March 2026SingaporeCommitment
 
-### [Singapore sets up a Heat Resilience Policy Office and funds heat research](https://beattheheat.asia/signals/#sig-singapore-heat-office-2026)
+### [Singapore sets up a Heat Resilience Policy Office and funds heat research](https://commonshade.asia/signals/#sig-singapore-heat-office-2026)
 
 In March 2026 a Heat Resilience Policy Office was set up to coordinate action across agencies, oversee research and draft a heat resilience action plan. A S$40 million 'Adapting to Heat Impacts' funding initiative supports research on heat impacts and community heat resilience.
 
@@ -2701,7 +2701,7 @@ ReviewRecord last reviewed 16 November 2026. Next review due 16 February 2027.
 
 20 February 2026South and Southeast AsiaCommitment
 
-### [A South Asia climate-health desk and a heat research consortium](https://beattheheat.asia/signals/#sig-south-asia-climate-health-desk-2026)
+### [A South Asia climate-health desk and a heat research consortium](https://commonshade.asia/signals/#sig-south-asia-climate-health-desk-2026)
 
 Announced on 20 February 2026: The Rockefeller Foundation and Wellcome fund a South Asia Climate-Health Desk under the WHO-WMO Climate and Health Joint Programme, and a South Asia Scientific Research Consortium, through a Rockefeller grant to IISER Pune, to develop tailored heat-risk thresholds. Amounts were not disclosed.
 
@@ -2777,7 +2777,7 @@ ReviewRecord last reviewed 16 November 2026. Next review due 16 February 2027.
 
 February 2026GlobalCommitment
 
-### [The EU narrows its corporate due diligence directive](https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026)
+### [The EU narrows its corporate due diligence directive](https://commonshade.asia/signals/#sig-eu-omnibus-csddd-2026)
 
 The EU's Omnibus I package narrowed the due diligence directive to EU companies with over 5,000 employees and over EUR 1.5 billion in global net turnover, removed an EU-wide civil liability regime, capped penalties at 3% of turnover and moved application to 2029, a law firm's summary records.
 
@@ -2835,7 +2835,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 22 January 2026IndonesiaCommitment
 
-### [Indonesia adopts a climate action plan for the health sector](https://beattheheat.asia/signals/#sig-indonesia-health-climate-action-plan-2025)
+### [Indonesia adopts a climate action plan for the health sector](https://commonshade.asia/signals/#sig-indonesia-health-climate-action-plan-2025)
 
 Indonesia's Ministry of Health published its National Action Plan for Climate Change Mitigation and Adaptation in the Health Sector 2025-2030, set by ministerial decree HK.01.07/MENKES/777/2025; its announcement names more frequent and severe heat-related illnesses among the risks the health system prepares for.
 
@@ -2893,7 +2893,7 @@ ReviewRecord last reviewed 10 December 2026. Next review due 10 March 2027.
 
 16 January 2026ThailandCommitment
 
-### [Thailand combines its two energy-saving labels into one](https://beattheheat.asia/signals/#sig-thailand-label-no5-merged-2026)
+### [Thailand combines its two energy-saving labels into one](https://commonshade.asia/signals/#sig-thailand-label-no5-merged-2026)
 
 Thailand's energy ministry decided to combine EGAT's Energy-saving Label No.5, in use for 30 years, with the energy department's (DEDE) own efficiency label; EGAT said the new label covers 45 products and would reach the market on 16 January 2026. A label or a minimum is a rule for what is sold; it does not show that households can afford or reach a cooler room.
 
@@ -2956,7 +2956,7 @@ ReviewRecord last reviewed 10 December 2026. Next review due 10 March 2027.
 
 2026South and Southeast AsiaFinding
 
-### [Adaptation finance covers a fraction of what is needed](https://beattheheat.asia/signals/#sig-adaptation-gap-2026)
+### [Adaptation finance covers a fraction of what is needed](https://commonshade.asia/signals/#sig-adaptation-gap-2026)
 
 UNEP's Adaptation Gap Report 2026 estimates that developing countries need about US$305 billion a year for adaptation by 2035. International public adaptation finance to developing countries was about US$28 to 32 billion in 2024. Even if the COP30 aim of tripling it is met, it would cover only about 20 to 29% of needs. The report covers adaptation as a whole, not heat alone; it bears on heat because heat plans draw on the same adaptation money.
 
@@ -2964,7 +2964,7 @@ Read in the original document.
 
 What to watch, sources and review
 
-UN Environment Programme Developing countries [COP31 watch](https://beattheheat.asia/signals/#cop31)
+UN Environment Programme Developing countries [COP31 watch](https://commonshade.asia/signals/#cop31)
 
 Heat link: Common Shade's reading The figures are for adaptation finance as a whole; no share for heat is given, and none is implied here.
 
@@ -2976,7 +2976,7 @@ ReviewRecord last reviewed 11 December 2026. Next review due 11 March 2027.
 
 2026ThailandCommitment
 
-### [Bangkok's heat plan opens 304 cooling centres](https://beattheheat.asia/signals/#sig-bangkok-heat-plan-2026)
+### [Bangkok's heat plan opens 304 cooling centres](https://commonshade.asia/signals/#sig-bangkok-heat-plan-2026)
 
 For the 2026 hot season Bangkok opened 304 cooling centres in schools, health centres and district offices. The city's own Urban Heat Management Action Plan for 2026 has 22 indicators, and a 2026 financing strategy with UNDP costs it at about THB 146 million to set up and THB 10.8 million a year to run, noting that running costs are not always covered.
 
@@ -3091,7 +3091,7 @@ ReviewRecord last reviewed 16 November 2026. Next review due 16 February 2027.
 
 2026South and Southeast AsiaCommitment
 
-### [The presidency's health theme: Dynamic and Resilient Health Systems](https://beattheheat.asia/signals/#sig-cop31-health-theme-2026)
+### [The presidency's health theme: Dynamic and Resilient Health Systems](https://commonshade.asia/signals/#sig-cop31-health-theme-2026)
 
 The COP31 presidency's action agenda includes a theme on Dynamic and Resilient Health Systems, which prioritises health systems that can anticipate, respond to and recover from climate-related shocks through preparedness, surveillance and resilient infrastructure. Unlike many other themes, it carries no numerical target for 2035.
 
@@ -3099,7 +3099,7 @@ Announced: original checked. Not known yet: A target or reporting route: none fo
 
 Every step, its evidence and what is not known
 
-COP31 presidency Global (UN climate process) [COP31 watch](https://beattheheat.asia/signals/#cop31)
+COP31 presidency Global (UN climate process) [COP31 watch](https://commonshade.asia/signals/#cop31)
 
 Heat link: Common Shade's reading The theme concerns climate shocks to health systems; whether it names heat was not verified.
 
@@ -3150,7 +3150,7 @@ ReviewRecord last reviewed 11 December 2026. Next review due 11 February 2027.
 
 2026South and Southeast AsiaFinding
 
-### [Warming will overshoot 1.5 °C: the Emissions Gap Report 2026](https://beattheheat.asia/signals/#sig-emissions-gap-2026)
+### [Warming will overshoot 1.5 °C: the Emissions Gap Report 2026](https://commonshade.asia/signals/#sig-emissions-gap-2026)
 
 UNEP's Emissions Gap Report 2026, The Point of Return, finds that with global temperature rise set to exceed 1.5 °C, urgent and stringent cuts are needed to minimise the size and length of the overshoot and return to 1.5 °C by the end of the century. If current policies continue, warming could reach 2.8 °C this century; if all national pledges are delivered, 2.6 °C.
 
@@ -3158,7 +3158,7 @@ Read in the original document.
 
 What to watch, sources and review
 
-UNEP, with PBL Netherlands Environmental Assessment Agency Global [COP31 watch](https://beattheheat.asia/signals/#cop31)
+UNEP, with PBL Netherlands Environmental Assessment Agency Global [COP31 watch](https://commonshade.asia/signals/#cop31)
 
 Heat link: Common Shade's reading A projection of warming; what it means for heat exposure is Common Shade's reading.
 
@@ -3170,7 +3170,7 @@ ReviewRecord last reviewed 11 December 2026. Next review due 11 March 2027.
 
 2026CambodiaCommitment
 
-### [Planting advisories for Cambodia's farmers ahead of El Niño](https://beattheheat.asia/signals/#sig-fao-cambodia-drought-advisories-2026)
+### [Planting advisories for Cambodia's farmers ahead of El Niño](https://commonshade.asia/signals/#sig-fao-cambodia-drought-advisories-2026)
 
 FAO's satellite monitoring identified Cambodia as at high risk of severe drought in the 2026 El Niño, and its planting advisories reached over 4 000 farmers.
 
@@ -3228,7 +3228,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 2026India, ThailandFinding
 
-### [GFDRR moves into the World Bank's infrastructure work and scales up support on extreme heat](https://beattheheat.asia/signals/#sig-gfdrr-annual-report-2025)
+### [GFDRR moves into the World Bank's infrastructure work and scales up support on extreme heat](https://commonshade.asia/signals/#sig-gfdrr-annual-report-2025)
 
 The GFDRR Annual Report 2025 says the facility moved into the World Bank's Infrastructure Vertical in 2025 and is scaling up support for extreme heat resilience, from heatwave alerting to urban cooling. It describes community heat mapping in Surat, an urban heat risk study with the Bangkok Metropolitan Administration, and new work on heat in schools and on transport.
 
@@ -3246,7 +3246,7 @@ ReviewRecord last reviewed 5 December 2026. Next review due 5 June 2027.
 
 2026South and Southeast Asia, CambodiaCommitment
 
-### [The Extreme Heat Risk Governance Framework is piloted in Cambodia, Barbados and Senegal](https://beattheheat.asia/signals/#sig-heat-governance-pilots-2026)
+### [The Extreme Heat Risk Governance Framework is piloted in Cambodia, Barbados and Senegal](https://commonshade.asia/signals/#sig-heat-governance-pilots-2026)
 
 In 2026 the Extreme Heat Risk Governance Framework and Toolkit is being piloted in Barbados, Senegal and Cambodia, with financial support from the Climate Risk and Early Warning Systems (CREWS) initiative. The pilots test practical tools for multi-sector coordination, financing and anticipatory action.
 
@@ -3308,7 +3308,7 @@ ReviewRecord last reviewed 16 November 2026. Next review due 16 February 2027.
 
 2026IndiaFinding
 
-### [Air conditioners and India's coming peak](https://beattheheat.asia/signals/#sig-iecc-india-ac-peak-2026)
+### [Air conditioners and India's coming peak](https://commonshade.asia/signals/#sig-iecc-india-ac-peak-2026)
 
 Without policy intervention, demand driven by air conditioners could reach 120 GW by 2030, and power shortages are expected as early as 2028, UC Berkeley's India Energy and Climate Center warns.
 
@@ -3326,7 +3326,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 2026IndiaCommitment
 
-### [Maharashtra sets up a Centre of Excellence for heat resilience and sustainable cooling](https://beattheheat.asia/signals/#sig-maharashtra-heat-coe)
+### [Maharashtra sets up a Centre of Excellence for heat resilience and sustainable cooling](https://commonshade.asia/signals/#sig-maharashtra-heat-coe)
 
 Maharashtra has set up a Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC). The state disaster management authority's own site describes it as hosted within the Relief and Rehabilitation Department, and NRDC's 2026 review reports that it is to sit within the planned State Institute of Disaster Management.
 
@@ -3388,7 +3388,7 @@ ReviewRecord last reviewed 18 November 2026. Next review due 18 February 2027.
 
 2026IndiaFinding
 
-### [Mumbai's climate budget names urban heat among five key risks](https://beattheheat.asia/signals/#sig-mumbai-climate-budget-2026)
+### [Mumbai's climate budget names urban heat among five key risks](https://commonshade.asia/signals/#sig-mumbai-climate-budget-2026)
 
 Mumbai's climate budget report for 2026-27 identifies an estimated ₹20,730.04 crore as climate-aligned, and names urban heat among five key climate risks. Climate-aligned spending is a tag on the budget, not money for heat alone.
 
@@ -3406,7 +3406,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 2026NepalCommitment
 
-### [Nepal adopts a national action plan on extreme heat and drought](https://beattheheat.asia/signals/#sig-nepal-heat-drought-plan-2026)
+### [Nepal adopts a national action plan on extreme heat and drought](https://commonshade.asia/signals/#sig-nepal-heat-drought-plan-2026)
 
 Nepal's disaster management authority issued a 2026 national action plan for preparing for, acting ahead of and responding to extreme heat and drought. A GHHIN South Asia Hub report describes it as wider than the first federal heat plan of 2024, with actions for health, education, infrastructure and agriculture, and says it gives limited guidance on dedicated financing.
 
@@ -3481,7 +3481,7 @@ ReviewRecord last reviewed 22 December 2026. Next review due 22 March 2027.
 
 2026IndiaGuidance
 
-### [India's Heat Resilient Cities Framework](https://beattheheat.asia/signals/#sig-niua-heat-resilient-cities-2026)
+### [India's Heat Resilient Cities Framework](https://commonshade.asia/signals/#sig-niua-heat-resilient-cities-2026)
 
 India's National Institute of Urban Affairs published a Heat Resilient Cities Framework: a yearly city intervention plan, and a long-term heat resilience perspective.
 
@@ -3499,7 +3499,7 @@ ReviewRecord last reviewed 16 November 2026. Next review due 16 May 2027.
 
 2026IndonesiaGuidance
 
-### [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026)
+### [Indonesia's bank climate risk assessment](https://commonshade.asia/signals/#sig-ojk-climate-risk-banking-2026)
 
 Indonesia's financial services authority runs a Climate Risk and Banking Resilience Assessment (CBRA) of banks' resilience against transition and physical risks.
 
@@ -3519,7 +3519,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 2026SingaporeFinding
 
-### [Singapore's buildings and the energy efficiency target](https://beattheheat.asia/signals/#sig-singapore-bca-efficiency-2026)
+### [Singapore's buildings and the energy efficiency target](https://commonshade.asia/signals/#sig-singapore-bca-efficiency-2026)
 
 Singapore's Building and Construction Authority reports that buildings have achieved a 72% improvement in energy efficiency from 2005 levels, and that more than 40 buildings have adopted advanced cooling technologies.
 
@@ -3539,7 +3539,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 2026GlobalCommitment
 
-### [A Five Eyes assessment of cascading climate security risks](https://beattheheat.asia/signals/#sig-uk-climate-security-five-eyes-2026)
+### [A Five Eyes assessment of cascading climate security risks](https://commonshade.asia/signals/#sig-uk-climate-security-five-eyes-2026)
 
 The terms of reference of the United Kingdom's Special Representative for Climate Security include supporting a Five Eyes joint threat assessment and scenario exercise on climate impacts with cascading security consequences across countries and regions.
 
@@ -3597,7 +3597,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 December 2025PhilippinesCommitment
 
-### [The Philippines' SEC adopts sustainability disclosure standards](https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025)
+### [The Philippines' SEC adopts sustainability disclosure standards](https://commonshade.asia/signals/#sig-ph-sec-sustainability-2025)
 
 In December 2025, the Philippines' Securities and Exchange Commission adopted PFRS S1 and PFRS S2, sustainability and climate-related disclosure standards, by Memorandum Circular No. 16 of 2025; a news report described the change as tightening CSR reporting. Disclosure rules decide what a company tells the public about climate risk and its community work.
 
@@ -3656,7 +3656,7 @@ ReviewRecord last reviewed 10 December 2026. Next review due 10 March 2027.
 
 November 2025IndiaCommitment
 
-### [Tamil Nadu and the UK set up a Heat Resilience Centre for the state](https://beattheheat.asia/signals/#sig-tamil-nadu-heat-resilience-centre)
+### [Tamil Nadu and the UK set up a Heat Resilience Centre for the state](https://commonshade.asia/signals/#sig-tamil-nadu-heat-resilience-centre)
 
 In November 2025 the Government of Tamil Nadu, with the Government of the United Kingdom, announced a Heat Resilience Centre for the state. The Tamil Nadu Green Climate Company runs it, with the British High Commission, UNEP and the World Resources Institute as partners. It is to act as a nodal institution for heat risk across sectors and to support heat action planning. Its programme was set to run until September 2026; whether it continues after that has not been verified.
 
@@ -3714,7 +3714,7 @@ ReviewRecord last reviewed 18 November 2026. Next review due 18 February 2027.
 
 22 September 2025BangladeshCommitment
 
-### [Bangladesh's first urban heatwave action plan, for Narayanganj](https://beattheheat.asia/signals/#sig-narayanganj-hap)
+### [Bangladesh's first urban heatwave action plan, for Narayanganj](https://commonshade.asia/signals/#sig-narayanganj-hap)
 
 Narayanganj City Corporation's heat action plan was approved on 22 September 2025 and published in 2026. It gives each short-term action a tentative cost in taka and names potential funding sources, often development partners and NGOs.
 
@@ -3789,7 +3789,7 @@ ReviewRecord last reviewed 16 November 2026. Next review due 16 February 2027.
 
 September 2025BangladeshCommitment
 
-### [Bangladesh Bank asks lenders for an annual CSR budget](https://beattheheat.asia/signals/#sig-bd-bank-csr-budget-2025)
+### [Bangladesh Bank asks lenders for an annual CSR budget](https://commonshade.asia/signals/#sig-bd-bank-csr-budget-2025)
 
 Bangladesh Bank asked banks and financial institutions to submit their annual CSR budget to it, by February, news reports record. The rule shapes when a heat proposal to a bank's CSR desk can be planned in.
 
@@ -3848,7 +3848,7 @@ ReviewRecord last reviewed 10 December 2026. Next review due 10 March 2027.
 
 August 2025SingaporeCommitment
 
-### [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025)
+### [Singapore extends most climate reporting timelines](https://commonshade.asia/signals/#sig-singapore-climate-reporting-timelines-2025)
 
 Singapore's company and exchange regulators extended most climate reporting timelines; all listed companies continue to report Scope 1 and 2 emissions, while Straits Times Index constituents continue with ISSB-based climate disclosures.
 
@@ -3906,7 +3906,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 August 2025Viet NamCommitment
 
-### [Viet Nam's National Cooling Action Plan](https://beattheheat.asia/signals/#sig-vn-cooling-plan-2025)
+### [Viet Nam's National Cooling Action Plan](https://commonshade.asia/signals/#sig-vn-cooling-plan-2025)
 
 Viet Nam's National Cooling Action Plan, summarised with the Energy Transition Partnership, records that the cooling sector consumed energy representing 25.2% of the country's total generated and purchased power.
 
@@ -3962,7 +3962,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 June 2025IndiaCommitment
 
-### [Delhi's rebate for efficient air conditioners and fans](https://beattheheat.asia/signals/#sig-delhi-ac-rebate-2025)
+### [Delhi's rebate for efficient air conditioners and fans](https://commonshade.asia/signals/#sig-delhi-ac-rebate-2025)
 
 Delhi's electricity regulator approved a scheme for Tata Power-DDL customers to replace air conditioners below 5 stars and buy efficient BLDC fans, estimating savings of 815 kWh a year for each air conditioner and 141 kWh a year for each fan.
 
@@ -4020,7 +4020,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 March 2025IndiaCommitment
 
-### [India eases BRSR Core value-chain reporting](https://beattheheat.asia/signals/#sig-sebi-brsr-core-value-chain-2025)
+### [India eases BRSR Core value-chain reporting](https://commonshade.asia/signals/#sig-sebi-brsr-core-value-chain-2025)
 
 India's securities regulator allowed an assessment or assurance of BRSR Core and made ESG disclosures for the value chain apply to the 250 largest listed entities on a voluntary basis from FY 2025-26.
 
@@ -4078,7 +4078,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 2025BangladeshFinding
 
-### [Bangladesh's climate budget report names heat-related diseases](https://beattheheat.asia/signals/#sig-bangladesh-climate-budget-2025)
+### [Bangladesh's climate budget report names heat-related diseases](https://commonshade.asia/signals/#sig-bangladesh-climate-budget-2025)
 
 Bangladesh's climate budget report for 2025-26 records BDT 41,208.97 crore designated specifically for climate-related initiatives, and names extreme heat and cold-related diseases among the risks. A climate tag on the budget is not money for heat alone.
 
@@ -4096,7 +4096,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 2025IndiaGuidance
 
-### [A district cooling roadmap for India](https://beattheheat.asia/signals/#sig-bee-district-cooling-roadmap-2025)
+### [A district cooling roadmap for India](https://commonshade.asia/signals/#sig-bee-district-cooling-roadmap-2025)
 
 India's district cooling roadmap notes that room air conditioners have been estimated to account for 40-60% of peak electricity load during the hottest hours, and cites GIFT City's planned 180,000 TR as a proof of concept; planned capacity is not capacity in use.
 
@@ -4114,7 +4114,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 2025IndiaFinding
 
-### [India's tighter air conditioner standards and the peak](https://beattheheat.asia/signals/#sig-clasp-india-ac-standards-2025)
+### [India's tighter air conditioner standards and the peak](https://commonshade.asia/signals/#sig-clasp-india-ac-standards-2025)
 
 By 2030, India's new air conditioner efficiency standards could reduce peak electricity load by 8–10 GW, CLASP estimates.
 
@@ -4132,7 +4132,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 2025IndiaFinding
 
-### [Temperature moves India's vegetable prices more than rain](https://beattheheat.asia/signals/#sig-rbi-vegetable-prices-2025)
+### [Temperature moves India's vegetable prices more than rain](https://commonshade.asia/signals/#sig-rbi-vegetable-prices-2025)
 
 A one-unit increase in temperature deviation adds 2.60 to the momentum of India's vegetable prices, against 0.07 for rainfall, an RBI Bulletin study estimates.
 
@@ -4150,7 +4150,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 2025SingaporeGuidance
 
-### [Singapore's Platform Workers Act brings work injury compensation to platform workers](https://beattheheat.asia/signals/#sig-singapore-platform-workers-act-2025)
+### [Singapore's Platform Workers Act brings work injury compensation to platform workers](https://commonshade.asia/signals/#sig-singapore-platform-workers-act-2025)
 
 Singapore's Ministry of Manpower sets out what the Platform Workers Act covers, including work injury compensation for platform workers, many of whom ride and deliver outdoors in the heat.
 
@@ -4170,7 +4170,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 2025GlobalFinding
 
-### [A passive-first path for the world's cooling](https://beattheheat.asia/signals/#sig-unep-global-cooling-watch-2025)
+### [A passive-first path for the world's cooling](https://commonshade.asia/signals/#sig-unep-global-cooling-watch-2025)
 
 Worldwide, installed cooling capacity could more than triple to 68 TW by 2050; a passive-first pathway would cut projected emissions by 64 per cent and bring US$17 trillion in electricity savings, UNEP's Global Cooling Watch estimates.
 
@@ -4188,7 +4188,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 2025IndiaFinding
 
-### [Debt, storage and wheat sold below the support price](https://beattheheat.asia/signals/#sig-wheat-distress-sales-2025)
+### [Debt, storage and wheat sold below the support price](https://commonshade.asia/signals/#sig-wheat-distress-sales-2025)
 
 In India's national survey data, wheat farmers indebted to moneylenders and other informal lenders were 2.6 percentage points less likely to sell at or above the support price, and distress sales went with significantly lower household incomes; the study points to warehousing and short-term credit.
 
@@ -4208,7 +4208,7 @@ ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
 November 2024Sri LankaCommitment
 
-### [Sri Lanka opens a test laboratory for air conditioner efficiency](https://beattheheat.asia/signals/#sig-sri-lanka-ac-test-lab-2024)
+### [Sri Lanka opens a test laboratory for air conditioner efficiency](https://commonshade.asia/signals/#sig-sri-lanka-ac-test-lab-2024)
 
 Sri Lanka had published air conditioner efficiency standards but had no facility to test against them; the Sri Lanka Sustainable Energy Authority reports that a test laboratory opened in November 2024 and that it expects a mandatory label for air conditioners to follow. A label or a minimum is a rule for what is sold; it does not show that households can afford or reach a cooler room.
 
@@ -4266,7 +4266,7 @@ ReviewRecord last reviewed 10 December 2026. Next review due 10 March 2027.
 
 2024BangladeshGuidance
 
-### [Bangladesh issues a national clinical guideline on heat-related illness](https://beattheheat.asia/signals/#sig-bangladesh-heat-illness-guideline-2024)
+### [Bangladesh issues a national clinical guideline on heat-related illness](https://commonshade.asia/signals/#sig-bangladesh-heat-illness-guideline-2024)
 
 Bangladesh's Directorate General of Health Services, with UNICEF, published a National Guideline on Heat-Related Illness, which asks for clinicians, nurses, community health workers and midwives to be trained to prevent, diagnose and treat heat illness, and for facilities to prepare for more emergency admissions. Guidance, not a record of training done.
 
@@ -4284,7 +4284,7 @@ ReviewRecord last reviewed 10 December 2026. Next review due 10 March 2027.
 
 23 October 2023IndonesiaCommitment
 
-### [Indonesia raises its minimum efficiency standard for air conditioners](https://beattheheat.asia/signals/#sig-indonesia-ac-meps-2023)
+### [Indonesia raises its minimum efficiency standard for air conditioners](https://commonshade.asia/signals/#sig-indonesia-ac-meps-2023)
 
 Indonesia's energy ministry, which has set a minimum energy performance standard (SKEM) for air conditioners since 2015, raised it by a decree signed on 23 October 2023 to a seasonal efficiency (CSPF) of at least 3.4, and says it reviews the level partly so that low-efficiency units are not dumped on its market. A label or a minimum is a rule for what is sold; it does not show that households can afford or reach a cooler room.
 
@@ -4340,7 +4340,7 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 ReviewRecord last reviewed 10 December 2026. Next review due 10 March 2027.
 
-[Back to Signals](https://beattheheat.asia/signals/), with what moved, the filters and the watches.
+[Back to Signals](https://commonshade.asia/signals/), with what moved, the filters and the watches.
 
 ---
-Human edition: https://beattheheat.asia/signals/all/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/signals/all/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

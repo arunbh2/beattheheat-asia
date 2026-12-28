@@ -1,11 +1,11 @@
 Title: Wetted garments or towels, including fan-assisted clothing
-Address: https://beattheheat.asia/solutions/active_wetted_garment_cooling/
+Address: https://commonshade.asia/solutions/active_wetted_garment_cooling/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Wetting cloth adds water that can evaporate and carry heat away; fans may increase air movement through the garment.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Active cooling
+[Solutions library](https://commonshade.asia/solutions/) · Active cooling
 
 # Wetted garments or towels, including fan-assisted clothing
 
@@ -123,17 +123,17 @@ Separate low-energy textile wetting from powered fan support; do not publish a u
 
 **Uncertain:** Clinical benefit, safe use for all ages/illnesses, humid full-shift benefit and costs are not established.
 
-Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Homes](https://beattheheat.asia/practical/#practical-homes)
+Related practical actions: [Outdoor and hot workplaces](https://commonshade.asia/practical/#practical-work) · [Homes](https://commonshade.asia/practical/#practical-homes)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=active_wetted_garment_cooling)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=active_wetted_garment_cooling)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/active_wetted_garment_cooling/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/active_wetted_garment_cooling/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

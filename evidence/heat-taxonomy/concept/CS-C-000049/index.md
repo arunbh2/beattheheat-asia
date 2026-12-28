@@ -1,11 +1,11 @@
 Title: Outdoor workers · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000049/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000049/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Outdoor workers: People who work mainly outdoors.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 People and circumstances
 
@@ -31,7 +31,7 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Heat-exposed workers](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000048/)
+- [Heat-exposed workers](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000048/)
 
 Related
 
@@ -43,7 +43,7 @@ Narrower
 
 A more specific idea inside this term. Use it to move down.
 
-- [Street vendors](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000051/)
+- [Street vendors](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000051/)
 
 ## Where the term comes from
 
@@ -53,8 +53,8 @@ A more specific idea inside this term. Use it to move down.
 
 This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
 
-- [The health and equity definitions](https://beattheheat.asia/heat-health-and-equity/)
-- [Who is at risk, and why](https://beattheheat.asia/who-is-at-risk/)
+- [The health and equity definitions](https://commonshade.asia/heat-health-and-equity/)
+- [Who is at risk, and why](https://commonshade.asia/who-is-at-risk/)
 
 ## What this edition does not answer yet
 
@@ -73,7 +73,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -83,7 +83,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000049/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000049/), identifier CS-C-000049
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000049&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000049 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000049&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000049 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000049/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000049/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

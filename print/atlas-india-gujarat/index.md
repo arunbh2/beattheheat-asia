@@ -1,5 +1,5 @@
 Title: Gujarat: the hot season on two pages | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/atlas-india-gujarat/
+Address: https://commonshade.asia/print/atlas-india-gujarat/
 Updated: 2026-12-12
 Licence: CC BY 4.0
 
@@ -87,7 +87,7 @@ The Dangs | Not shown: did not pass the check | | +16 nights (+9 nights to +38 n
 Vadodara | Not shown: did not pass the check | | +51 nights (+35 nights to +87 nights) |
 Valsad | Not shown: did not pass the check | | +43 nights (+26 nights to +76 nights) |
 
-Observed: NOAA CPC Global Unified Temperature, 1981-2025, checked against India Meteorological Department's gridded record. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average. Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Each line is a counting line with its source, not a medical limit or a safety threshold. Not a forecast, a warning or advice. Every measure, district and source: beattheheat.asia/atlas/india/gujarat/
+Observed: NOAA CPC Global Unified Temperature, 1981-2025, checked against India Meteorological Department's gridded record. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average. Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Each line is a counting line with its source, not a medical limit or a safety threshold. Not a forecast, a warning or advice. Every measure, district and source: commonshade.asia/atlas/india/gujarat/
 
 ## Sources
 
@@ -96,13 +96,13 @@ Observed: NOAA CPC Global Unified Temperature, 1981-2025, checked against India 
 - Registry of Open Data on AWS, 2022. [registry.opendata.aws/nex-gddp-cmip6](https://registry.opendata.aws/nex-gddp-cmip6/)
 - geoBoundaries, William & Mary geoLab, 2023. [geoboundaries.org/api/current/gbOpen/IND/ADM2](https://www.geoboundaries.org/api/current/gbOpen/IND/ADM2/)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/atlas/india/gujarat
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/atlas/india/gujarat
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/atlas/india/gujarat
+commonshade.asia/atlas/india/gujarat
 
 ---
-Human edition: https://beattheheat.asia/print/atlas-india-gujarat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/atlas-india-gujarat/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,11 +1,11 @@
 Title: Accessibility check for cooling places and warnings
-Address: https://beattheheat.asia/heat-and-disability/check/
+Address: https://commonshade.asia/heat-and-disability/check/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A printable check of cooling places and heat warnings for persons with disabilities: getting there, getting in, knowing about it, and who decided. No score.
 
-[Back to Disability and extreme heat](https://beattheheat.asia/heat-and-disability/#check) ·
+[Back to Disability and extreme heat](https://commonshade.asia/heat-and-disability/#check) ·
 
 # Accessibility check for cooling places and warnings
 
@@ -45,11 +45,11 @@ ______________________________________________________________
 
 ______________________________________________________________
 
-From Common Shade, beattheheat.asia/heat-and-disability/. Questions drawn from the barriers these sources describe: Matsuo et al., International Journal of Environmental Research and Public Health, 2025: https://pmc.ncbi.nlm.nih.gov/articles/PMC12652914/; Tannenbaum-Baruchi et al., Disaster Health, 2014: https://pmc.ncbi.nlm.nih.gov/articles/PMC5314894/; Pakjouei et al., Journal of Education and Health Promotion, 2018: https://pmc.ncbi.nlm.nih.gov/articles/PMC6009151/; United Nations, United Nations (UN Enable), 2006: https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-9-accessibility.html. No score; passing certifies nothing. Free to use under CC BY 4.0.
+From Common Shade, commonshade.asia/heat-and-disability/. Questions drawn from the barriers these sources describe: Matsuo et al., International Journal of Environmental Research and Public Health, 2025: https://pmc.ncbi.nlm.nih.gov/articles/PMC12652914/; Tannenbaum-Baruchi et al., Disaster Health, 2014: https://pmc.ncbi.nlm.nih.gov/articles/PMC5314894/; Pakjouei et al., Journal of Education and Health Promotion, 2018: https://pmc.ncbi.nlm.nih.gov/articles/PMC6009151/; United Nations, United Nations (UN Enable), 2006: https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-9-accessibility.html. No score; passing certifies nothing. Free to use under CC BY 4.0.
 
 ## Where to go next
 
-- Taking this check on a visit?[Prepare a short field visit](https://beattheheat.asia/plan/field-check/)
+- Taking this check on a visit?[Prepare a short field visit](https://commonshade.asia/plan/field-check/)
 
 ---
-Human edition: https://beattheheat.asia/heat-and-disability/check/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-and-disability/check/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,11 +1,11 @@
 Title: Urban setting · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000224/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Urban setting: A city or town.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Place and conditions
 
@@ -25,34 +25,34 @@ Records classified with this term by a recorded decision: 25 in all. A classific
 
 ### Cities (25)
 
-- [Ahmedabad](https://beattheheat.asia/cities/ahmedabad/)
+- [Ahmedabad](https://commonshade.asia/cities/ahmedabad/)
 Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [Akola](https://beattheheat.asia/cities/akola/)
+- [Akola](https://commonshade.asia/cities/akola/)
 Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [Bangkok](https://beattheheat.asia/cities/bangkok/)
+- [Bangkok](https://commonshade.asia/cities/bangkok/)
 Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [Bengaluru](https://beattheheat.asia/cities/bengaluru/)
+- [Bengaluru](https://commonshade.asia/cities/bengaluru/)
 Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [Bhubaneswar](https://beattheheat.asia/cities/bhubaneswar/)
+- [Bhubaneswar](https://commonshade.asia/cities/bhubaneswar/)
 Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [Chattogram](https://beattheheat.asia/cities/chattogram/)
+- [Chattogram](https://commonshade.asia/cities/chattogram/)
 Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [Chennai](https://beattheheat.asia/cities/chennai/)
+- [Chennai](https://commonshade.asia/cities/chennai/)
 Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [Chiang Mai](https://beattheheat.asia/cities/chiangmai/)
+- [Chiang Mai](https://commonshade.asia/cities/chiangmai/)
 Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [Colombo](https://beattheheat.asia/cities/colombo/)
+- [Colombo](https://commonshade.asia/cities/colombo/)
 Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [Delhi](https://beattheheat.asia/cities/delhi/)
+- [Delhi](https://commonshade.asia/cities/delhi/)
 Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [Dhaka](https://beattheheat.asia/cities/dhaka/)
+- [Dhaka](https://commonshade.asia/cities/dhaka/)
 Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [Hanoi](https://beattheheat.asia/cities/hanoi/)
+- [Hanoi](https://commonshade.asia/cities/hanoi/)
 Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
 
 13 more in this group.
 
-Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
+Every record is listed in the [record index](https://commonshade.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -62,13 +62,13 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Operating context](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000220/)
+- [Operating context](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000220/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Urban heat island](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000008/)
+- [Urban heat island](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000008/)
 
 Narrower
 
@@ -84,7 +84,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The system in the web of consequences](https://beattheheat.asia/the-web/#cities)
+- [The system in the web of consequences](https://commonshade.asia/the-web/#cities)
 
 ## What this edition does not answer yet
 
@@ -103,7 +103,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -113,7 +113,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/), identifier CS-C-000224
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000224&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000224 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000224&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000224 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000224/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

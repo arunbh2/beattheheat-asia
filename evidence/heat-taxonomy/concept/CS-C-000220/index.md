@@ -1,11 +1,11 @@
 Title: Operating context · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000220/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000220/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Operating context: Conditions of a place that shape whether an action fits. Context describes; it never ranks places.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Place and conditions
 
@@ -43,16 +43,16 @@ Narrower
 
 A more specific idea inside this term. Use it to move down.
 
-- [Coastal setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000223/)
-- [Dense settlement](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000227/)
-- [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/)
-- [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/)
-- [Informal or self-built housing](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000228/)
-- [Peri-urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000225/)
-- [Rural setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000226/)
-- [Unreliable electricity supply](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000230/)
-- [Unreliable water supply](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000229/)
-- [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/)
+- [Coastal setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000223/)
+- [Dense settlement](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000227/)
+- [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/)
+- [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/)
+- [Informal or self-built housing](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000228/)
+- [Peri-urban setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000225/)
+- [Rural setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000226/)
+- [Unreliable electricity supply](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000230/)
+- [Unreliable water supply](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000229/)
+- [Urban setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000224/)
 
 ## Where the term comes from
 
@@ -62,7 +62,7 @@ A more specific idea inside this term. Use it to move down.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [What lets people use a local practice](https://beattheheat.asia/living-knowledge/conditions/)
+- [What lets people use a local practice](https://commonshade.asia/living-knowledge/conditions/)
 
 ## What this edition does not answer yet
 
@@ -81,7 +81,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -91,7 +91,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000220/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000220/), identifier CS-C-000220
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000220&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000220 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000220&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000220 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000220/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000220/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

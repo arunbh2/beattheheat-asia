@@ -1,11 +1,11 @@
 Title: Odisha: how the hot season has changed
-Address: https://beattheheat.asia/atlas/india/odisha/
+Address: https://commonshade.asia/atlas/india/odisha/
 Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Odisha, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 
-Understand · [India, district by district](https://beattheheat.asia/atlas/india/)
+Understand · [India, district by district](https://commonshade.asia/atlas/india/)
 
 # Odisha: how the hot season has changed
 
@@ -25,7 +25,7 @@ Choose a district on the map or in the table to see its figures.
 
 Not shown: did not pass the check, or too small for the grid.
 
-[Download the districts as CSV](https://beattheheat.asia/atlas/india/odisha/districts.csv) · [Print this state on two pages](https://beattheheat.asia/print/atlas-india-odisha/)
+[Download the districts as CSV](https://commonshade.asia/atlas/india/odisha/districts.csv) · [Print this state on two pages](https://commonshade.asia/print/atlas-india-odisha/)
 
 ## District by district
 
@@ -560,15 +560,15 @@ Meeting both lines is not a measure of risk, need or any government's work, and 
 
 ## Heat action plans in the archive
 
-- [Odisha: State Action Plan on Climate Change and Human Health](https://beattheheat.asia/resources/heat-action-plans/india/#IN-OD-STATE-OD-HEALTH-2022-27) State-wide · state · 2022-27
-- [Heat Action Plan for Odisha](https://beattheheat.asia/resources/heat-action-plans/india/#IN-OD-STATE-OD-2020) State-wide · state · 2020
-- [Heat Wave Action Plan: Bhubaneswar City](https://beattheheat.asia/resources/heat-action-plans/india/#IN-OD-CITY-BHUBANESWAR-2020) Bhubaneswar · city · 2020 · [documented health and equity provisions](https://beattheheat.asia/resources/heat-action-plans/india/#review-IN-OD-CITY-BHUBANESWAR-2020)
-- [Heat Action Plan: Dhenkanal](https://beattheheat.asia/resources/heat-action-plans/india/#IN-OD-DISTRICT-DHENKANAL-2026) Dhenkanal · district · 2026
-- [Heat Wave Management Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-OD-DISTRICT-DHENKANAL-2023) Dhenkanal · district · 2023
-- [Heat Wave Action Plan for Mayurbhanj](https://beattheheat.asia/resources/heat-action-plans/india/#IN-OD-DISTRICT-MAYURBHANJ-2023) Mayurbhanj · district · 2023
-- [Heat Wave Action Plan: Nuapada](https://beattheheat.asia/resources/heat-action-plans/india/#IN-OD-DISTRICT-NUAPADA-2023) Nuapada · district · 2023
+- [Odisha: State Action Plan on Climate Change and Human Health](https://commonshade.asia/resources/heat-action-plans/india/#IN-OD-STATE-OD-HEALTH-2022-27) State-wide · state · 2022-27
+- [Heat Action Plan for Odisha](https://commonshade.asia/resources/heat-action-plans/india/#IN-OD-STATE-OD-2020) State-wide · state · 2020
+- [Heat Wave Action Plan: Bhubaneswar City](https://commonshade.asia/resources/heat-action-plans/india/#IN-OD-CITY-BHUBANESWAR-2020) Bhubaneswar · city · 2020 · [documented health and equity provisions](https://commonshade.asia/resources/heat-action-plans/india/#review-IN-OD-CITY-BHUBANESWAR-2020)
+- [Heat Action Plan: Dhenkanal](https://commonshade.asia/resources/heat-action-plans/india/#IN-OD-DISTRICT-DHENKANAL-2026) Dhenkanal · district · 2026
+- [Heat Wave Management Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-OD-DISTRICT-DHENKANAL-2023) Dhenkanal · district · 2023
+- [Heat Wave Action Plan for Mayurbhanj](https://commonshade.asia/resources/heat-action-plans/india/#IN-OD-DISTRICT-MAYURBHANJ-2023) Mayurbhanj · district · 2023
+- [Heat Wave Action Plan: Nuapada](https://commonshade.asia/resources/heat-action-plans/india/#IN-OD-DISTRICT-NUAPADA-2023) Nuapada · district · 2023
 
-From the [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
+From the [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
 
 ## What to check locally
 
@@ -586,7 +586,7 @@ From the [India heat action plan archive](https://beattheheat.asia/resources/hea
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=state-odisha)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=state-odisha)
 
 ## How the figures were made
 
@@ -632,4 +632,4 @@ Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ
 Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Each line is a counting line with its source, not a medical limit or a safety threshold.
 
 ---
-Human edition: https://beattheheat.asia/atlas/india/odisha/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/atlas/india/odisha/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

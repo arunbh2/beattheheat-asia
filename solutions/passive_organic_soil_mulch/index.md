@@ -1,11 +1,11 @@
 Title: Organic residue mulch for cooler crop root zones
-Address: https://beattheheat.asia/solutions/passive_organic_soil_mulch/
+Address: https://commonshade.asia/solutions/passive_organic_soil_mulch/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A cover of organic residues shades and buffers the soil surface, altering soil temperature and moisture exchange.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Passive cooling
+[Solutions library](https://commonshade.asia/solutions/) · Passive cooling
 
 # Organic residue mulch for cooler crop root zones
 
@@ -103,11 +103,11 @@ Transfer by soil, crop, rainfall, salinity, material and season. Separate coolin
 
 **Uncertain:** Net costs, labour distribution, long-term effects and human heat-health benefits were not verified.
 
-On the map, it can help break: [The dry-soil loop](https://beattheheat.asia/story/#loop-soil) · [The groundwater loop](https://beattheheat.asia/story/#loop-pumping) · [The farm-debt loop](https://beattheheat.asia/story/#loop-farmdebt)
+On the map, it can help break: [The dry-soil loop](https://commonshade.asia/story/#loop-soil) · [The groundwater loop](https://commonshade.asia/story/#loop-pumping) · [The farm-debt loop](https://commonshade.asia/story/#loop-farmdebt)
 
-Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+Related practical actions: [Outdoor and hot workplaces](https://commonshade.asia/practical/#practical-work) · [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_organic_soil_mulch)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=passive_organic_soil_mulch)
 
 ## What happened elsewhere
 
@@ -115,15 +115,15 @@ Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia
 
 - Across many trials, mulch raised maize and wheat yields on average. The authors note that single studies had reached contradictory results. About: Many countries, maize and wheat. Trials, mostly outside India. Straw used as mulch is straw not fed to animals. [Scientific Reports, 2015](https://doi.org/10.1038/srep16210)
 
-These studies didn’t look at heat. They show what kept this kind of help going, or stopped it. [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/)
+These studies didn’t look at heat. They show what kept this kind of help going, or stopped it. [Will it work here?](https://commonshade.asia/plan/will-it-work-here/)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/passive_organic_soil_mulch/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/passive_organic_soil_mulch/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

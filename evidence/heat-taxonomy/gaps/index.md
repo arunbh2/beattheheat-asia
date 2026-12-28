@@ -1,11 +1,11 @@
 Title: Name what you still need to know · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/gaps/
+Address: https://commonshade.asia/evidence/heat-taxonomy/gaps/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Write one evidence question about a population, a setting, a measure and an outcome, then print or save it with the evidence it needs and the next measurement.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 # Name what you still need to know
 
@@ -18,7 +18,7 @@ Where a page shows no classified record, finding or reading of a framework for a
 
 ## Where to go next
 
-- What does the evidence already show?[Open the evidence map](https://beattheheat.asia/evidence-map/)
+- What does the evidence already show?[Open the evidence map](https://commonshade.asia/evidence-map/)
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/gaps/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/gaps/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

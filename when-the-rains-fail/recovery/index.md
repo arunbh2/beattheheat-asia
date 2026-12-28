@@ -1,11 +1,11 @@
 Title: Who is still going without?
-Address: https://beattheheat.asia/when-the-rains-fail/recovery/
+Address: https://commonshade.asia/when-the-rains-fail/recovery/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > The repair is paid for and the tank is full. Count both hamlets apart, see what a paid bill can’t show, and plan the check for the next dry season.
 
-[Act](https://beattheheat.asia/act/) · [When the rains fail](https://beattheheat.asia/when-the-rains-fail/)
+[Act](https://commonshade.asia/act/) · [When the rains fail](https://commonshade.asia/when-the-rains-fail/)
 
 # Who is still going without?
 
@@ -13,7 +13,7 @@ The bill is paid and the tank is full. Which families still go without water, an
 
 This is a made-up review, a year after the made-up village on the planning page. It supposes that a repair was done there. Nobody counted before the work, so it can’t say that anything got better.
 
-[Print the count sheet](https://beattheheat.asia/print/who-is-going-without/)
+[Print the count sheet](https://commonshade.asia/print/who-is-going-without/)
 
 ## Count each hamlet on its own
 
@@ -533,7 +533,7 @@ Pick two or three. A short list that somebody keeps up beats a long one that nob
 
 **For all of them:** Show the count beside the share. Fewer than five homes on either side: don’t post it.
 
-[Save all 14 as a table](https://beattheheat.asia/when-the-rains-fail/cluster-plan/downloads/measures.csv)
+[Save all 14 as a table](https://commonshade.asia/when-the-rains-fail/cluster-plan/downloads/measures.csv)
 
 ## Checking, and disagreeing with the check
 
@@ -673,12 +673,12 @@ If one of these is “no”, the handover waits, or happens with that gap writte
 
 ## Papers to take away
 
-[Who is still going without? A count to do by hand](https://beattheheat.asia/print/who-is-going-without/)[Before the project leaves, and the year after](https://beattheheat.asia/print/before-the-project-leaves/)
+[Who is still going without? A count to do by hand](https://commonshade.asia/print/who-is-going-without/)[Before the project leaves, and the year after](https://commonshade.asia/print/before-the-project-leaves/)
 
-- [Counts, measures, repairs and complaints, blank (Excel)](https://beattheheat.asia/when-the-rains-fail/cluster-plan/downloads/follow-up-blank.xlsx)
-- [The measures as a table (CSV)](https://beattheheat.asia/when-the-rains-fail/cluster-plan/downloads/measures.csv)
+- [Counts, measures, repairs and complaints, blank (Excel)](https://commonshade.asia/when-the-rains-fail/cluster-plan/downloads/follow-up-blank.xlsx)
+- [The measures as a table (CSV)](https://commonshade.asia/when-the-rains-fail/cluster-plan/downloads/measures.csv)
 
-[Planning something new? Start with one step](https://beattheheat.asia/when-the-rains-fail/cluster-plan/)
+[Planning something new? Start with one step](https://commonshade.asia/when-the-rains-fail/cluster-plan/)
 
 ## What this page can’t do
 
@@ -708,8 +708,8 @@ Read the 12 findings
 
 ## Where to go next
 
-- Is the family still short of money?[Look at how a household makes a living](https://beattheheat.asia/when-the-rains-fail/making-a-living/)
-- Measuring what heat protection changed?[Choose what to measure](https://beattheheat.asia/plan/investment/indicators/)
+- Is the family still short of money?[Look at how a household makes a living](https://commonshade.asia/when-the-rains-fail/making-a-living/)
+- Measuring what heat protection changed?[Choose what to measure](https://commonshade.asia/plan/investment/indicators/)
 
 ---
-Human edition: https://beattheheat.asia/when-the-rains-fail/recovery/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/when-the-rains-fail/recovery/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

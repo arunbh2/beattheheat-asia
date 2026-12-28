@@ -1,21 +1,21 @@
 Title: UNDP India RFP-050-IND-2026: workplan for a 'heat-smart' city and a digital heat-resilience toolkit (UNDP)
-Address: https://beattheheat.asia/opportunities/opp-undp-ind-heatsmart-2026/
+Address: https://commonshade.asia/opportunities/opp-undp-ind-heatsmart-2026/
 Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Consulting RFP or tender at UNDP. India.. Deadline: 19 June 2026, 08:00 ET. Heat resilience in a city is the subject of the procurement.
 
-[Heat Opportunities](https://beattheheat.asia/opportunities/) · Tenders and consulting contracts
+[Heat Opportunities](https://commonshade.asia/opportunities/) · Tenders and consulting contracts
 
 # UNDP India RFP-050-IND-2026: workplan for a 'heat-smart' city and a digital heat-resilience toolkit
 
-[UNDP](https://beattheheat.asia/heat-network/#org-undp) · India.
+[UNDP](https://commonshade.asia/heat-network/#org-undp) · India.
 
 Tenders and consulting contracts Deadline passed Review due
 
 Not openThe published deadline has passed. This listing is kept in the archive for the record.
 
-**Issued by**: [UNDP](https://beattheheat.asia/heat-network/#org-undp) Round: 2026 Reference: RFP-050-IND-2026
+**Issued by**: [UNDP](https://commonshade.asia/heat-network/#org-undp) Round: 2026 Reference: RFP-050-IND-2026
 
 **Form of support**: Tenders and consulting contracts. A contract for services or works (procurement, not a grant).Published type: Request for proposals (firms). Kind of support is read from the listing's published type and instrument together. A readiness window can carry grant money and still be open only through a government route; a prize can be recorded as a grant; a tender buys a service from a supplier; an unpaid call offers no money.
 
@@ -41,9 +41,9 @@ Not openThe published deadline has passed. This listing is kept in the archive f
 
 [View the official listing (closed)](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=46250)
 
-[Add to funding review](https://beattheheat.asia/plan/#review-funding?ids=opp-undp-ind-heatsmart-2026)
+[Add to funding review](https://commonshade.asia/plan/#review-funding?ids=opp-undp-ind-heatsmart-2026)
 
-[Share on WhatsApp](https://wa.me/?text=UNDP%20India%20RFP-050-IND-2026%3A%20workplan%20for%20a%20'heat-smart'%20city%20and%20a%20digital%20heat-resilience%20toolkit%2C%20UNDP%0ALocation%3A%20India.%0ADeadline%3A%2019%20June%202026%2C%2008%3A00%20ET%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-undp-ind-heatsmart-2026%2F)
+[Share on WhatsApp](https://wa.me/?text=UNDP%20India%20RFP-050-IND-2026%3A%20workplan%20for%20a%20'heat-smart'%20city%20and%20a%20digital%20heat-resilience%20toolkit%2C%20UNDP%0ALocation%3A%20India.%0ADeadline%3A%2019%20June%202026%2C%2008%3A00%20ET%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fopp-undp-ind-heatsmart-2026%2F)
 
 Adds this listing to the funding questions in your plan, as something to review. It does not apply, contact the provider or claim any money. Nothing changes until you confirm on the plan page. Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
@@ -55,11 +55,11 @@ Choose an answer above to see what the published terms say about it.
 
 ## Related on Common Shade
 
-- [India](https://beattheheat.asia/countries/india/)
-- [Plan a heat response](https://beattheheat.asia/plan/)
-- [United Nations Development Programme (UNDP) in the heat network](https://beattheheat.asia/heat-network/#org-undp)
+- [India](https://commonshade.asia/countries/india/)
+- [Plan a heat response](https://commonshade.asia/plan/)
+- [United Nations Development Programme (UNDP) in the heat network](https://commonshade.asia/heat-network/#org-undp)
 
-[All listings for organisations](https://beattheheat.asia/opportunities/?view=funding) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/)
+[All listings for organisations](https://commonshade.asia/opportunities/?view=funding) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://commonshade.asia/corrections/)
 
 ---
-Human edition: https://beattheheat.asia/opportunities/opp-undp-ind-heatsmart-2026/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/opportunities/opp-undp-ind-heatsmart-2026/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,11 +1,11 @@
 Title: Avoided heat illness and death · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000200/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000200/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Avoided heat illness and death: Fewer people falling ill or dying from heat than otherwise expected.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Results to look for
 
@@ -31,13 +31,13 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Outcome](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000197/)
+- [Outcome](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000197/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Heat-related illness](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000071/)
+- [Heat-related illness](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000071/)
 
 Narrower
 
@@ -53,7 +53,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/#excessdeaths)
+- [The glossary entry](https://commonshade.asia/glossary/#excessdeaths)
 
 ## What this edition does not answer yet
 
@@ -72,7 +72,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -82,7 +82,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000200/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000200/), identifier CS-C-000200
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000200&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000200 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000200&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000200 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000200/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000200/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

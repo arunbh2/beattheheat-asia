@@ -184,7 +184,7 @@
   function exportView(kind) {
     getRows(function (R) { if (!R) return;
       var pick = visible().map(function (c) { return R[c.id]; }).filter(Boolean), F = R._fields, name = "common-shade-signals-" + iso(today);
-      if (kind === "json") save(name + ".json", JSON.stringify({ about: "Records shown on Common Shade's Signals page for the view " + location.href + ". Missing evidence means not verified, not failed. Every record: https://beattheheat.asia/signals/records.json", licence: "CC BY 4.0", prepared: iso(today), fields: F, records: pick }, null, 1), "application/json");
+      if (kind === "json") save(name + ".json", JSON.stringify({ about: "Records shown on Common Shade's Signals page for the view " + location.href + ". Missing evidence means not verified, not failed. Every record: https://commonshade.asia/signals/records.json", licence: "CC BY 4.0", prepared: iso(today), fields: F, records: pick }, null, 1), "application/json");
       else save(name + ".csv", [F.join(",")].concat(pick.map(function (r) { return F.map(function (k) { var v = String(r[k] == null ? "" : r[k]); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }).join(","); })).join("\n") + "\n", "text/csv;charset=utf-8");
       status.textContent = "Downloaded " + pick.length + " records as " + kind.toUpperCase() + ".";
     });
@@ -205,7 +205,7 @@
   var txt = function (el) { return el ? el.textContent.replace(/\s+/g, " ").trim() : ""; };
   function download() {
     var s = read(), L = ["# Signals briefing, Common Shade", "", "Prepared " + iso(today) + " from " + location.href, "",
-      "What this is: records from beattheheat.asia/signals/ matching the view below. A selection of developments the site has checked, not a census. Evidence states: checked against an original source; reported by secondary sources (original not checked); not verified. Missing evidence means not verified, not failed.", "",
+      "What this is: records from commonshade.asia/signals/ matching the view below. A selection of developments the site has checked, not a census. Evidence states: checked against an original source; reported by secondary sources (original not checked); not verified. Missing evidence means not verified, not failed.", "",
       "View: " + s.view + (FIELDS.filter(function (f) { return s[f]; }).length ? "; filters: " + FIELDS.filter(function (f) { return s[f]; }).map(function (f) { return f + "=" + s[f]; }).join(", ") : "") , ""];
     visible().forEach(function (c) {
       L.push("## " + txt(c.querySelector(".sg-h")), "", [].map.call(c.querySelector(".sg-meta").children, txt).join(" · ") + ". " + txt(c.querySelector(".sg-who")), "", txt(c.querySelector(".sg-sum")), "");

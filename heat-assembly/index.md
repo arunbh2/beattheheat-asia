@@ -1,5 +1,5 @@
 Title: The Heat Assembly
-Address: https://beattheheat.asia/heat-assembly/
+Address: https://commonshade.asia/heat-assembly/
 Updated: 2026-12-13
 Licence: CC BY 4.0
 
@@ -128,7 +128,7 @@ The direction of each relationship comes from evidence already on Common Shade. 
 
 ## Where this sits on the site
 
-[This market town through a whole season](https://beattheheat.asia/shared-heat/) · [Heat-safe work](https://beattheheat.asia/actions/#heatrules) · [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres) · [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) · [On the map: informal work in the heat](https://beattheheat.asia/story/#informal) · [On the map: lost earnings](https://beattheheat.asia/story/#lost) · [On the map: care work](https://beattheheat.asia/story/#care) · [Make it work together](https://beattheheat.asia/together/) · [A week in the heat](https://beattheheat.asia/a-week-in-the-heat/) · [Carry the actions behind this game into a plan](https://beattheheat.asia/plan/?cards=work:breaks,neighbourhoods:centres,work:station,work:income,summer:ready#plan-step-3)
+[This market town through a whole season](https://commonshade.asia/shared-heat/) · [Heat-safe work](https://commonshade.asia/actions/#heatrules) · [Cooling centres and check-ins](https://commonshade.asia/actions/#coolingcentres) · [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash) · [On the map: informal work in the heat](https://commonshade.asia/story/#informal) · [On the map: lost earnings](https://commonshade.asia/story/#lost) · [On the map: care work](https://commonshade.asia/story/#care) · [Make it work together](https://commonshade.asia/together/) · [A week in the heat](https://commonshade.asia/a-week-in-the-heat/) · [Carry the actions behind this game into a plan](https://commonshade.asia/plan/?cards=work:breaks,neighbourhoods:centres,work:station,work:income,summer:ready#plan-step-3)
 
 ---
-Human edition: https://beattheheat.asia/heat-assembly/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-assembly/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt
