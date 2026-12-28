@@ -453,7 +453,7 @@
    "title": "98% of surveyed maternity and newborn clinicians say they have cared for a pregnant woman they believe heat harmed",
    "summary": "A survey commissioned by Wellcome asked 1,000 practising clinicians in pregnancy, childbirth, postnatal and newborn care, 250 of them midwives, in Australia, Brazil, India, the UK and Zimbabwe (fieldwork by Censuswide, September 2026). Across the five countries, 98% said they had cared for a pregnant woman, and 99% for a baby, whose health they believed extreme heat had harmed; 73% reported more heat-related complications in pregnant women over the past five years and 76% in foetal or newborn health, and 92% want more training and resources. As reported by Down To Earth, among the 200 respondents in India, 62% reported more complications in pregnant women and 66% in foetal or newborn health, and 26% had seen pregnancy complications that needed extra monitoring or treatment. The findings were presented on 13 November on the sidelines of COP31 in Antalya, where a UN Climate Change official said that about 1% of formal climate finance goes to health. These are clinicians' reports of what they believe they have seen, not measured outcomes. What clinicians in India can already use: on 6 May 2026 the health ministry and UNFPA India published guidance on heat and pregnancy for healthcare providers and community health workers, with a heat-risk checklist, preparedness for health facilities including functional referral systems, and counselling that covers breastfeeding.",
    "who": "Wellcome (commissioned the survey)",
-   "places": ["region"],
+   "places": ["india","region"],
    "levers": ["maternalheat","readyclinics"],
    "next": "A finding, not a commitment: watch whether the guidance clinicians already have reaches antenatal clinics and community health workers before the hot season, and whether national heat plans and health budgets fund it.",
    "sources": [
@@ -464,7 +464,10 @@
    ],
    "where": "Australia, Brazil, India, the UK and Zimbabwe",
    "relevance": {"basis":"explicit"},
-   "review": {"reviewed":"2026-12-11","due":"2027-03-11"}
+   "review": {"reviewed":"2026-12-11","due":"2027-03-11"},
+   "corrections": [
+    {"date":"2026-12-28","note":"This record was filed under the region only, so it did not appear for India, one of the five countries surveyed. It is now filed under both."}
+   ]
   },
   {
    "id": "sig-india-heatwave-calamity-2026",
@@ -1024,7 +1027,7 @@
    "title": "Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems",
    "summary": "A 2026 study with UNDP surveyed 734 outdoor workers in Hanoi and Ho Chi Minh City; 94% reported at least one heat-related health problem while working during heatwaves.",
    "who": "National Economics University with UNDP Viet Nam",
-   "places": ["region"],
+   "places": ["viet-nam"],
    "levers": ["socialprotection","heatcash"],
    "next": "A finding, not a commitment: watch whether Viet Nam's labour and social protection rules add heat, as the study suggests.",
    "sources": [
@@ -1033,7 +1036,10 @@
    "where": "Hanoi and Ho Chi Minh City, Viet Nam",
    "populations": ["workers"],
    "relevance": {"basis":"explicit"},
-   "review": {"reviewed":"2026-11-16","due":"2027-05-16"}
+   "review": {"reviewed":"2026-11-16","due":"2027-05-16"},
+   "corrections": [
+    {"date":"2026-12-28","note":"This record was filed under the region only, so it did not appear for Viet Nam. It is now filed under Viet Nam."}
+   ]
   },
   {
    "id": "sig-gfdrr-annual-report-2025",
@@ -2459,7 +2465,7 @@
    "title": "The International Accord pilots heat stress assessments at garment factories",
    "summary": "The International Accord for Health and Safety in the Textile and Garment Industry reports that it implemented a heat stress pilot between September and October 2026, assessing heat stress risks at garment factories in Bangladesh and Pakistan. Its findings, and whether heat enters the Accord's routine factory inspections, were not found in the sources read.",
    "who": "International Accord for Health and Safety in the Textile and Garment Industry",
-   "places": ["bangladesh"],
+   "places": ["bangladesh","pakistan"],
    "levers": ["heatrules"],
    "topics": ["labour"],
    "populations": ["workers"],
@@ -2468,6 +2474,9 @@
    "relevance": {"basis":"explicit"},
    "read": "/factory-heat/",
    "review": {"reviewed":"2026-12-11","due":"2027-03-11"},
+   "corrections": [
+    {"date":"2026-12-28","note":"This record was filed under Bangladesh only, so it did not appear for Pakistan, where the pilot also took place. It is now filed under both."}
+   ],
    "sources": [
     {"id":"accord","type":"original","label":"International Accord for Health and Safety in the Textile and Garment Industry, 2026: Updates: Accord Pilot Assesses Heat Stress Risks at Garment Factories in Bangladesh and Pakistan","url":"https://internationalaccord.org/author/newday"}
    ],

@@ -397,7 +397,7 @@ Developments in Singapore tracked on Signals, newest first, with the furthest st
 - [Singapore's buildings and the energy efficiency target](https://commonshade.asia/signals/#sig-singapore-bca-efficiency-2026) Finding · latest development 2026
 - [Singapore extends most climate reporting timelines](https://commonshade.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
 
-[All 5 for Singapore on Signals](https://commonshade.asia/signals/?place=singapore) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
+[All 5 for Singapore on Signals](https://commonshade.asia/signals/?place=singapore) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## Where to go next
 

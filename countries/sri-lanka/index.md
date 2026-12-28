@@ -1,6 +1,6 @@
 Title: Sri Lanka: heat country snapshot
 Address: https://commonshade.asia/countries/sri-lanka/
-Updated: 2026-12-27
+Updated: 2026-12-28
 Licence: CC BY 4.0
 
 > Extreme heat in Sri Lanka: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
@@ -710,7 +710,7 @@ Developments in Sri Lanka tracked on Signals, newest first, with the furthest st
 - [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://commonshade.asia/signals/#sig-colombo-outdoor-workers-heat-2026) Finding · latest development 15 December 2026
 - [Sri Lanka opens a test laboratory for air conditioner efficiency](https://commonshade.asia/signals/#sig-sri-lanka-ac-test-lab-2024) Delivered, original checked · latest development November 2024
 
-[On Signals, with the evidence](https://commonshade.asia/signals/?place=sri-lanka) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
+[On Signals, with the evidence](https://commonshade.asia/signals/?place=sri-lanka) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ---
 Human edition: https://commonshade.asia/countries/sri-lanka/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

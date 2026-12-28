@@ -94,6 +94,10 @@ ok(all, "signals/all/index.html is built: every record for readers without JavaS
 for (const s of R.signals) ok(all.includes(`id="${s.id}"`), `all records page: ${s.id} is listed`);
 ok(!more || /data-more="\/signals\/cards\.json\?v=\d+"/.test(main), "page: points the script at cards.json with a cache version");
 ok(/<h1[^>]*>Signals<\/h1>/.test(main) && main.indexOf('id="sg-find"') < main.indexOf('id="sg-list"') && main.indexOf('id="sg-list"') < main.indexOf('id="moved"'), "page: the permanent title, then the search, the records and what moved");
+// a record is filed under every covered country its "where" names, or the place filter and that country's page miss it
+{ const H = require("./signals-harvest.js"), cs = Object.keys(H.PLACES).filter(p => p !== "region"), named = w => cs.filter(p => new RegExp(`\\b${p.replace(/-/g, "[ -]?")}\\b`, "i").test(w || "")), gap = s => named(s.where).filter(p => !(s.places || []).includes(p));
+  ok(gap({ where: "Hanoi, Viet Nam", places: ["region"] }).join() === "viet-nam" && !gap({ where: "Pakistan", places: ["pakistan"] }).length, "place rule: finds a country left out, and only that");
+  for (const s of R.signals) ok(!gap(s).length, `${s.id}: "where" names ${gap(s).join(", ")}; add it to "places" in data/site/signals.json`); }
 // what is moving here: every country page carries the block (records, or a plain "not tracked yet")
 for (const c of fs.readdirSync(path.join(ROOT, "countries"), { withFileTypes: true }).filter(e => e.isDirectory()).map(e => e.name))
   ok(/<!--sg-ctx-->[\s\S]*What is moving here[\s\S]*<!--\/sg-ctx-->/.test(read(`countries/${c}/index.html`)), `countries/${c}: shows What is moving here`);

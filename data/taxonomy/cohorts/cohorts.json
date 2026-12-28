@@ -6,7 +6,7 @@
    "cohorts": 216,
    "members": 1312,
    "records": 898,
-   "hash": "5aa2095940b6e12d"
+   "hash": "44a99c3c875a48d1"
   }
  },
  "cohorts": [
@@ -17575,7 +17575,7 @@
     {
      "record": "signals:sig-accord-heat-stress-pilot-2026",
      "label": "The International Accord pilots heat stress assessments at garment factories",
-     "sourceHash": "87b2ff5d8e634dc1"
+     "sourceHash": "94ca911d58430bb3"
     },
     {
      "record": "signals:sig-bangkok-heat-plan-2026",
@@ -17621,7 +17621,7 @@
     "adopted goes to CS-C-000212 (Adopted), not here"
    ],
    "meaning": "The record's own stage field reads \"delivered\", which the lookup maps to Operational. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
-   "hash": "57d1d74d9e60cca8",
+   "hash": "4f262674e7d27e09",
    "open": 7
   },
   {

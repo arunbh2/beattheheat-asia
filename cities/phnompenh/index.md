@@ -267,7 +267,7 @@ Developments in Cambodia tracked on Signals, newest first, with the furthest ste
 - [Planting advisories for Cambodia's farmers ahead of El Niño](https://commonshade.asia/signals/#sig-fao-cambodia-drought-advisories-2026) Delivered, original checked · latest development 2026
 - [The Extreme Heat Risk Governance Framework is piloted in Cambodia, Barbados and Senegal](https://commonshade.asia/signals/#sig-heat-governance-pilots-2026) Delivered, original checked · latest development 2026
 
-[On Signals, with the evidence](https://commonshade.asia/signals/?place=cambodia) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
+[On Signals, with the evidence](https://commonshade.asia/signals/?place=cambodia) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## Where to go next
 

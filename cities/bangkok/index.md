@@ -411,7 +411,7 @@ Developments in Thailand tracked on Signals, newest first, with the furthest ste
 - [The first Global Heat Forum, in Bangkok](https://commonshade.asia/signals/#sig-global-heat-forum-2026) Gathering · latest development 6 October 2026
 - [Thailand combines its two energy-saving labels into one](https://commonshade.asia/signals/#sig-thailand-label-no5-merged-2026) Adopted, original checked · latest development 16 January 2026
 
-[All 6 for Thailand on Signals](https://commonshade.asia/signals/?place=thailand) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
+[All 6 for Thailand on Signals](https://commonshade.asia/signals/?place=thailand) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## What the evidence connects
 

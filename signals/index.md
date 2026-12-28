@@ -603,19 +603,19 @@ Records tracked here for each place, in alphabetical order, and when the weekly 
 
 - [8 Bangladesh](https://commonshade.asia/signals/?place=bangladesh#records)Searched 21 December 2026
 - [3 Cambodia](https://commonshade.asia/signals/?place=cambodia#records)Searched 21 December 2026
-- [28 India](https://commonshade.asia/signals/?place=india#records)Searched 21 December 2026
+- [29 India](https://commonshade.asia/signals/?place=india#records)Searched 21 December 2026
 - [6 Indonesia](https://commonshade.asia/signals/?place=indonesia#records)Searched 21 December 2026
 - [0 Lao PDR](https://commonshade.asia/signals/?place=lao#records)Searched 21 December 2026
 - [1 Malaysia](https://commonshade.asia/signals/?place=malaysia#records)Searched 21 December 2026
 - [0 Myanmar](https://commonshade.asia/signals/?place=myanmar#records)Searched 21 December 2026
 - [2 Nepal](https://commonshade.asia/signals/?place=nepal#records)Searched 21 December 2026
-- [2 Pakistan](https://commonshade.asia/signals/?place=pakistan#records)Searched 21 December 2026
+- [3 Pakistan](https://commonshade.asia/signals/?place=pakistan#records)Searched 21 December 2026
 - [4 Philippines](https://commonshade.asia/signals/?place=philippines#records)Searched 21 December 2026
 - [5 Singapore](https://commonshade.asia/signals/?place=singapore#records)Searched 21 December 2026
 - [2 Sri Lanka](https://commonshade.asia/signals/?place=sri-lanka#records)Searched 21 December 2026
 - [6 Thailand](https://commonshade.asia/signals/?place=thailand#records)Searched 21 December 2026
-- [2 Viet Nam](https://commonshade.asia/signals/?place=viet-nam#records)Searched 21 December 2026
-- [25 Region-wide](https://commonshade.asia/signals/?place=region#records)Searched 21 December 2026
+- [3 Viet Nam](https://commonshade.asia/signals/?place=viet-nam#records)Searched 21 December 2026
+- [24 Region-wide](https://commonshade.asia/signals/?place=region#records)Searched 21 December 2026
 
 Questions to bring to a commitmentAn announcement is a start, not protection. These questions help read one; the record shows only what its evidence shows.
 

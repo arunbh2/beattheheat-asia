@@ -1,6 +1,6 @@
 Title: Nepal: heat country snapshot
 Address: https://commonshade.asia/countries/nepal/
-Updated: 2026-12-27
+Updated: 2026-12-28
 Licence: CC BY 4.0
 
 > Extreme heat in Nepal: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
@@ -701,7 +701,7 @@ Developments in Nepal tracked on Signals, newest first, with the furthest step e
 - [Nepal's plan to pool CSR funds meets opposition](https://commonshade.asia/signals/#sig-np-csr-centralise-2026) Announced, reported · latest development May 2026
 - [Nepal adopts a national action plan on extreme heat and drought](https://commonshade.asia/signals/#sig-nepal-heat-drought-plan-2026) Adopted, reported · latest development 2026
 
-[On Signals, with the evidence](https://commonshade.asia/signals/?place=nepal) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
+[On Signals, with the evidence](https://commonshade.asia/signals/?place=nepal) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## What the evidence connects
 

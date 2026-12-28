@@ -325,9 +325,10 @@ The lines on Common Shade's newest pages that name this place, each in its docum
 Developments in Viet Nam tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
 - [Ho Chi Minh City tells its agencies to prepare water and power for El Niño](https://commonshade.asia/signals/#sig-hcmc-el-nino-directive-2026) Adopted, reported · latest development 15 December 2026
+- [Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems](https://commonshade.asia/signals/#sig-viet-nam-outdoor-workers-2026) Finding · latest development June 2026
 - [Viet Nam's National Cooling Action Plan](https://commonshade.asia/signals/#sig-vn-cooling-plan-2025) Announced, original checked · latest development August 2025
 
-[On Signals, with the evidence](https://commonshade.asia/signals/?place=viet-nam) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
+[On Signals, with the evidence](https://commonshade.asia/signals/?place=viet-nam) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## Where to go next
 
