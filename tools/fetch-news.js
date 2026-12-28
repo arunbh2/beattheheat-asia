@@ -12,6 +12,7 @@
    source fails, the file is left as it was and a warning is raised in the Actions log. */
 const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
+const { strip } = require("./contact-details.js"); // a source's error message can quote a contact address, and feeds/news.json is public
 const OUT = path.join(__dirname, "..", "feeds", "news.json");
 const SOUTH = ["India", "Bangladesh", "Nepal", "Sri Lanka", "Pakistan", "Bhutan", "Maldives"];
 const SOUTHEAST = ["Cambodia", "Indonesia", "Philippines", "Singapore", "Thailand", "Vietnam", "Malaysia", "Myanmar", "Laos", "Timor-Leste"];
@@ -62,8 +63,8 @@ function fromGdelt(articles) {
 async function gdelt() {
   const url = "https://api.gdeltproject.org/api/v2/doc/doc?" + new URLSearchParams({ query: QUERY, mode: "ArtList", maxrecords: "150", timespan: "7d", format: "json", sort: "DateDesc" });
   const r = await fetch(url, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(25000) });
-  const text = await r.text(); if (!r.ok) throw new Error(`HTTP ${r.status}: ${text.slice(0, 120)}`);
-  let j; try { j = JSON.parse(text); } catch (e) { throw new Error(`GDELT replied: ${text.slice(0, 200).replace(/\s+/g, " ")}`); }
+  const text = await r.text(); if (!r.ok) throw new Error(`HTTP ${r.status}: ${strip(text).slice(0, 120)}`);
+  let j; try { j = JSON.parse(text); } catch (e) { throw new Error(`GDELT replied: ${strip(text).slice(0, 200).replace(/\s+/g, " ")}`); }
   return fromGdelt(j.articles);
 }
 
