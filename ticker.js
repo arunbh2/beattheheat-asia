@@ -18,7 +18,6 @@
     if ((hi + T) / 2 >= 80) { hi = -42.379 + 2.04901523 * T + 10.14333127 * rh - .22475541 * T * rh - .00683783 * T * T - .05481717 * rh * rh + .00122874 * T * T * rh + .00085282 * T * rh * rh - .00000199 * T * T * rh * rh;
       if (rh < 13 && T >= 80 && T <= 112) hi -= ((13 - rh) / 4) * Math.sqrt((17 - Math.abs(T - 95)) / 17); else if (rh > 85 && T >= 80 && T <= 87) hi += ((rh - 85) / 10) * ((87 - T) / 5); }
     return (hi - 32) * 5 / 9; }
-  // which national warning band the heat falls in: our estimate from model data, never an official warning
   function level(c, d, w) { var L = LEVELS[c.country]; if (!L || !d || (L.only && L.only.indexOf(c.id) < 0)) return null;
     var v = null, what = "";
     if (L.basis === "hi") { v = heatIndex(d.t, d.rh); what = "estimated heat index " + deg(v); }
@@ -32,7 +31,6 @@
     if (!rs.length) return null; var ts = findAll(j, function (o) { return typeof o.datetime === "string" || typeof o.timestamp === "string"; }).map(function (o) { return Date.parse(o.datetime || o.timestamp); }).filter(isFinite);
     var at = ts.length ? Math.max.apply(null, ts) : NaN; if (!isFinite(at) || Date.now() - at > 2 * 3600 * 1000) return null;
     return { max: Math.max.apply(null, rs.map(function (r) { return r.v; })), at: at }; }
-  // the last reading saved by any page of the site, however old (draw() still drops readings over three hours old)
   function saved() { try { var c = JSON.parse(localStorage.getItem(KEY) || "null"); return c && c.cities ? c : null; } catch (e) { return null; } }
   function get() {
     var c = saved(); if (c && Date.now() - c.at < TTL) return Promise.resolve(c);
@@ -47,11 +45,8 @@
       if (!Object.keys(out.cities).length) throw new Error("no data");
       try { localStorage.setItem(KEY, JSON.stringify(out)); } catch (e) {}
       return out; }); }
-  // the line is held from the first paint (a small script beside the markup in tools/build-nav.js); if no reading comes it
-  // says so in place rather than vanishing, so the page never jumps; readings already showing stay
   var wait = bar.querySelector("[data-ticker-wait]");
   function down() { if (rail.childElementCount) return; if (wait) wait.textContent = "Live readings unavailable just now."; }
-  // an old saved reading with nothing fresh enough is not a failure: the line keeps "Loading" until the fresh fetch answers
   function paint(data, saved) {
     var ok = LIVE.filter(function (c) { return data.cities[c.id] && age(data.cities[c.id]) < STALE; }); if (!ok.length) { if (!saved) down(); return; }
     var hot = ok.reduce(function (a, b) { return data.cities[b.id].feels > data.cities[a.id].feels ? b : a; }).id;
@@ -62,8 +57,6 @@
     rail.innerHTML = set(false) + set(true); if (wait) wait.remove(); if (pause) pause.hidden = false; bar.hidden = false;
     rail.style.setProperty("--ticker-dur", Math.max(30, Math.round(rail.scrollWidth / 2 / (reduce ? 22 : 45))) + "s");
   }
-  // show the saved reading at once, then a fresh one; a request that fails is tried again after 1.5 and 5 seconds, then once a minute, three times
-  // "unavailable" only after those quick tries have failed, or after 15 seconds with no answer
   function draw(tries) { var slow = setTimeout(down, 15000);
     get().then(function (d) { clearTimeout(slow); paint(d); }, function () { clearTimeout(slow); var n = tries || 0, wait = [1500, 5000, 60000, 60000, 60000][n]; if (n > 1) down(); if (wait) setTimeout(function () { draw(n + 1); }, wait); }); }
   var last = saved(); if (last) paint(last, true);

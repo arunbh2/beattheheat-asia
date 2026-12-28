@@ -1,6 +1,4 @@
-/* The city dossier (December 2026, the owner's request): hero with the live card beside it, a rail of the sections a
-   city has (220px, sticky) beside a reading column of at most 760px on desktop, a bar of jump pills under the header
-   on phones and tablets. Built by tools/build-static.js and tools/city-dossier.js. Plain CSS, no images. */
+/* The city dossier (docs/stylesheet-notes.md, note 14) */
 /* fallbacks sized to the web fonts, so text does not move when they arrive (city pages do not load styles.css) */
 @font-face { font-family: "Anton fallback"; src: local("Arial"), local("ArialMT"), local("Roboto"), local("Roboto-Regular"), local("Liberation Sans"), local("Helvetica"); size-adjust: 72.5%; }
 @font-face { font-family: "Hanken fallback"; src: local("Arial"), local("ArialMT"), local("Roboto"), local("Roboto-Regular"), local("Liberation Sans"), local("Helvetica"); size-adjust: 102%; }

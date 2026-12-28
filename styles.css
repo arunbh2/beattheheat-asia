@@ -13,9 +13,7 @@
    - Canvas       #FAF7F2  off-white           (the page)
    ========================================================== */
 
-/* While Anton is still loading, titles are set in a common sans scaled to Anton's narrower width (Anton runs about 72% of
-   Arial's width), so a title keeps its line breaks when Anton arrives and the page below it does not jump. Body text
-   does the same for Hanken Grotesk, which runs about 2% wider than Arial. */
+/* While Anton is still loading (note 1) */
 @font-face { font-family: "Anton fallback"; src: local("Arial"), local("ArialMT"), local("Roboto"), local("Roboto-Regular"), local("Liberation Sans"), local("Helvetica"); size-adjust: 72.5%; }
 @font-face { font-family: "Hanken fallback"; src: local("Arial"), local("ArialMT"), local("Roboto"), local("Roboto-Regular"), local("Liberation Sans"), local("Helvetica"); size-adjust: 102%; }
 :root {
@@ -1441,9 +1439,7 @@ body.film-open { overflow: hidden; }
 @keyframes flash { 0%, 30% { box-shadow: 0 0 0 4px var(--orange); } 100% { box-shadow: 0 0 0 0 transparent; } }
 @media (prefers-reduced-motion: reduce) { .risk.is-flash { animation: none; outline: 3px solid var(--orange); } }
 
-/* progressive disclosure, on every screen. Sections in SECTION_SUMMARIES fold to their heading, first paragraph and one
-   button, and sit as compact cards in the journey; the seven in HOME_OPEN stay open, with long lists showing the first few.
-   Whatever links or scrolls into a folded part opens it first (script.js, reveal). */
+/* progressive disclosure (note 2) */
 .pd-open, .pd-all { display: none; }
 .pd-fold .pd-open { display: inline-flex; margin-top: 18px; }
 .pd-fold:not(.pd-is-open) > .container > .pd-body { display: none; }
@@ -2566,9 +2562,7 @@ body:not([data-page="plan"]) a[href^="#plan-"]::after, body:not([data-page="plan
 .refs__where { display: block; font-size: var(--fs-14); color: var(--grey-700); }
 .refs__none { margin-top: 24px; font-weight: 600; }
 
-/* ---------- Hero on desktop: everything down to the closing note fits on the first screen ----------
-   Pair the call to action with the two doors, and the film with the note, and scale type and spacing with the
-   screen's height, so a 768-pixel-high laptop shows the whole hero as a 1440-pixel-high monitor does. */
+/* Hero on desktop (note 3) */
 @media (min-width: 900px) {
   .intro { padding-top: clamp(14px, 3.2vh, 56px); padding-bottom: clamp(14px, 3vh, 44px); }
   .intro .container { display: grid; grid-template-columns: 1fr 1fr; column-gap: 28px; align-items: center; }
@@ -2628,9 +2622,7 @@ body:not([data-page="plan"]) a[href^="#plan-"]::after, body:not([data-page="plan
 }
 .site-footer__tagline { font-size: var(--fs-16); }
 
-/* ---------- The opening scene (cinematic moment 1 of the editorial-spine direction) ----------
-   Ink sky, a low sun, and drawn figures holding up one canopy while others rest in its shade.
-   Everything below is scoped to .intro--canopy so the older hero rules above stay harmless. */
+/* The opening scene (note 4) */
 :root { --sky: #111A24; --cream: #F6E7D7; --cream-2: rgba(246,231,215,.78); --hairline: rgba(246,231,215,.16); --ease-out: cubic-bezier(.16,1,.3,1); }
 .intro--canopy, .scene-sky { background:
     radial-gradient(60% 70% at 78% 18%, rgba(245,166,35,.20), transparent 62%),
@@ -3347,12 +3339,7 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 .news-page .news-page__kept { color: #D9D3CA; }
 .news-page .news-page__kept a { color: var(--canvas); }
 
-/* ==========================================================
-   Editorial pass: /sources/ and /heat-economy/
-   One accent per meaning: ink carries the text, orange marks actions
-   and hover, green marks what breaks a cycle. Surfaces are quiet;
-   rules and spacing do the work that boxes and colour did before.
-   ========================================================== */
+/* Editorial pass (note 5) */
 :root { --rule: var(--line); --rule-soft: var(--line); --link-line: #CFC6B8; }
 
 /* ---------- sources ---------- */
@@ -4137,10 +4124,7 @@ html.jn-js .jn-panel[hidden],html.jn-js .jn-panel-hint[hidden]{display:none}
 .intro__wicked-acts a,.intro__ai a{color:var(--cream);font-weight:600;text-decoration-line:underline;text-decoration-thickness:2px;text-decoration-color:var(--orange);text-underline-offset:4px}
 @media (max-width:899px){.intro--canopy .intro__wicked{order:2;margin-top:4px}.intro--canopy .intro__title{order:2}.intro--canopy .intro__tagline{order:3}}
 
-/* ==========================================================
-   Paying when heat strikes (/paying-when-heat-strikes/): layered canopy, schemes, triggers, countries
-   Layer colours stay within the palette: transfer blue, contingent amber, anticipatory orange, retain ember, social teal
-   ========================================================== */
+/* Paying when heat strikes (note 6) */
 .rf-hero{padding:clamp(40px,7vw,88px) 0 clamp(18px,3vw,30px);background:radial-gradient(ellipse 60% 80% at 82% 0%,rgba(245,166,35,.20),transparent 70%),radial-gradient(ellipse 50% 70% at 10% 100%,rgba(31,122,112,.08),transparent 70%)}
 .rf-hero__in{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
 .rf-hero__art{width:100%;max-width:420px;justify-self:center;filter:drop-shadow(0 18px 30px rgba(74,44,24,.12))}
@@ -4321,9 +4305,7 @@ html:not(.rf-js) .rf-co-tabs{display:none}
 .btn:active:not(:disabled) { transform: scale(.97); }
 button { -webkit-user-select: none; user-select: none; }
 
-/* ==========================================================
-   Live through a heatwave: the three simulations (/live-through-a-heatwave/, /a-night-in-the-heat/, /a-city-under-strain/)
-   ========================================================== */
+/* Live through a heatwave (note 7) */
 .lv-three{list-style:none;padding:0;margin:20px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .lv-card{display:flex;flex-direction:column;gap:6px;height:100%;padding: var(--pad-roomy);border-radius:var(--r-lg);background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:border-color .2s,box-shadow .2s,transform .2s var(--ease-out,ease-out)}
 .lv-card svg{width:100%;height:auto;background:var(--sand-50);border-radius:var(--r-md);margin-bottom:8px}
@@ -4517,9 +4499,7 @@ button { -webkit-user-select: none; user-select: none; }
 
 
 
-/* Signals (/signals/): what this page is for, where the deliverables stand (counts by the furthest step with evidence),
-   the COP31 watch (scope, cut-off, dated check-ins that link to records), then every record with the finder above it.
-   States are carried by words and marks (check, half, circle, clock, dash), never by colour alone; no filled bars. */
+/* Signals (note 8) */
 .sg-intro { padding: clamp(24px, 4vw, 40px) 0 8px; }
 .sg-uses { margin: 0 0 12px; padding-left: 20px; max-width: 72ch; line-height: 1.55; }
 .sg-uses li + li { margin-top: 4px; }
@@ -4760,9 +4740,7 @@ a.sg-tag--watch { color: var(--ink); display: inline-flex; align-items: center; 
   .fa-relay { padding: 18px; } .fa-human { padding: 18px; }
 }
 
-/* ---------- Shared shapes for cards, notes, rows and panels ----------
-   Use these for new work instead of a new one-off class (tools/card-rules.js holds the scale; tools/check-cards.js
-   keeps to it). A note always carries a text label for its meaning; colour is never the only signal. */
+/* Shared shapes for cards (note 9) */
 .cs-card { background: var(--white); border: 1px solid var(--line); border-radius: var(--r-md); padding: var(--pad-std); }
 .cs-row { border: 1px solid var(--line); border-radius: var(--r-sm); padding: var(--pad-compact); }
 .cs-panel { background: var(--ink); color: var(--canvas); border-radius: var(--r-lg); padding: var(--pad-roomy); }
@@ -4795,11 +4773,7 @@ summary { min-height: 24px; }
 .br-table th, .br-table td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .br-table th { font-size: var(--fs-12); letter-spacing: var(--label-track); text-transform: uppercase; color: var(--grey-700); }
 
-/* ---------- The opening, rebuilt (November 2026, the owner's request) ----------
-   Five colours only: --ink, --canvas, --orange, --grey-500 and --line (secondary text on ink is --canvas at 78%, a tint, not a
-   sixth colour). One spacing scale (--s-1 to --s-8: 4, 8, 12, 16, 24, 32, 48, 64) and the house type roles (display, 22, 18, 16,
-   14, 12). No gradients, glows or grain. Order: title, what "wicked" means, the promise and its proof, the two ways in, then
-   the longer words. Every sentence the opening had is still here. */
+/* The opening (note 10) */
 :root { --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px; }
 .intro.intro--canopy { background: var(--ink); color: var(--canvas); padding: var(--s-6) 0 var(--s-7); --on-ink-2: color-mix(in srgb, var(--canvas) 78%, var(--ink)); }
 .intro.intro--canopy::before { content: none; }
@@ -4840,12 +4814,7 @@ summary { min-height: 24px; }
   .intro--canopy .intro__proof, .intro--canopy .intro__trust { display: block; }
 }
 
-/* ---------- Homepage headings and density (November 2026, the owner's request) ----------
-   Headings: the display face stays on the opening title, the head of each story (h2.story__h) and the epilogue. Section heads
-   in folded rows, the text version and panels take the section-heading role (Hanken bold 22); headings inside a section take
-   the subheading role (Hanken bold 18), in sentence case. Figures set in the display face are numbers, not headings, and stay.
-   Surfaces: every band is canvas except the opening, the role door and "happening today", which are ink. Each act opens with
-   a stronger rule and the full 64px of space; every other band is divided by a hairline. Spacing comes from --s-1 to --s-8. */
+/* Homepage headings and density (note 11) */
 main .pd-fold > .container > h2, main .pd-fold:not(.pd-is-open) > .container > h2, .text-version > .container > h2, #explore .panel__title {
   font-family: var(--font-body); font-weight: 700; text-transform: none; letter-spacing: 0; font-size: var(--fs-22); line-height: 1.15; }
 #at-risk h3, #wicked h3, .feeds-link b, #day .hour__title, .lgroup__h, .leverage__h, .stall__name, .toolkit__h, .text-version summary, .story__handoff-line {
@@ -4868,9 +4837,7 @@ main .pd-fold > .container > h2, main .pd-fold:not(.pd-is-open) > .container > h
 /* the 2-line summary is the same paragraph the opened row shows in full, so nothing is lost by opening it */
 .pd-fold:not(.pd-is-open) .pd-open { margin-top: var(--s-3); min-height: 44px; }
 
-/* ---------- Reflow at large text: grids and wrapping rows (November 2026) ----------
-   A grid or flex item defaults to min-width:auto, so one wide item can stretch its column past the screen when text is
-   enlarged on a narrow phone. These let the items shrink to the column instead; nothing changes at normal sizes. */
+/* Reflow at large text (note 12) */
 :is(.sg-list, .sg-card, .gw-cards, .evm-rows, .rf-cards, .lc-list, .atl-grid, .bp-sets, .plan-summary__stats, .join-together > .container, .toolbar, .hv-filters) > * { min-width: 0; }
 .sol > summary > * { min-width: 0; }
 .chip, .fl-bar > * { min-width: 0; max-width: 100%; }
@@ -4974,11 +4941,7 @@ h1, h2, h3, h4, .pg-h1 { overflow-wrap: anywhere; }
 .eq-reach dd { margin: 0; font-size: var(--fs-14); line-height: 1.5; }
 .eq-sum-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--white); }
 
-/* ---------- Page templates (Phase 2, December 2026) ----------
-   Five templates by the reader's task (tools/page-templates.js; docs/design-system.md): editorial, dashboard, database,
-   tool, directory. The marker is data-cs-template on <main>, written by tools/build-nav.js from the registry. The pieces
-   below are shared by all five; each template's own rules follow. Spacing uses --sp-1 to --sp-8 (the --s-* names above
-   are the same values, kept for the story's opening). */
+/* Page templates (note 13) */
 :root {
   --fs-title-ed: clamp(2.25rem, 1.75rem + 2.5vw, 4rem);     /* editorial title: Anton 400, line-height 1.05 */
   --fs-title-fn: clamp(1.75rem, 1.5rem + 1.25vw, 2.5rem);   /* functional title: Hanken 800, line-height 1.15 */

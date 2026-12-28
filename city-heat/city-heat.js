@@ -1,7 +1,4 @@
-// Common Shade: heat today and the next three days on a city page. Reads window.CITY_HEAT (written by
-// tools/build-static.js) and window.CSHeat (city-heat/heat-core.js). One Open-Meteo request for this city, and for
-// Singapore NEA's measured WBGT from data.gov.sg; both cached in the browser for 30 minutes. With no JavaScript, the
-// block keeps its link to the national weather service.
+// Common Shade: heat on a city page (docs/maintaining/places.md, "Script notes")
 (function () {
   "use strict";
   var C = window.CITY_HEAT, H = window.CSHeat, box = document.querySelector("[data-city-heat]");
@@ -13,7 +10,6 @@
   var say = function (msg) { box.innerHTML = '<p class="ch-msg">' + msg + ' Official warnings: ' + ext(C.warn.url, C.warn.label) + '.</p>'; };
   var dayName = function (iso, i) { return i === 0 ? "Today" : new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", timeZone: "UTC" }); };
 
-  // NEA's measured WBGT: the highest station, dropped if missing or more than two hours old
   function measured(j) {
     var rs = [], at = NaN;
     (function walk(o) { if (Array.isArray(o)) o.forEach(walk); else if (o && typeof o === "object") {
@@ -28,7 +24,6 @@
     try { var c = JSON.parse(localStorage.getItem(KEY) || "null"); if (c && Date.now() - c.at < TTL) return Promise.resolve(c); } catch (e) {}
     var q = "https://api.open-meteo.com/v1/forecast?latitude=" + C.lat + "&longitude=" + C.lon +
       "&current=temperature_2m,apparent_temperature,relative_humidity_2m&hourly=temperature_2m,relative_humidity_2m&daily=temperature_2m_max&timezone=auto&forecast_days=4";
-    // a request that fails is tried again after 1.5 and 5 seconds before the page says it could not load
     var ask = function (n) { return fetch(q).then(function (r) { if (!r.ok) throw new Error("model " + r.status); return r.json(); }).catch(function (e) {
       if (n > 1 || navigator.onLine === false) throw e; return new Promise(function (go) { setTimeout(go, n ? 5000 : 1500); }).then(function () { return ask(n + 1); }); }); };
     var model = ask(0);
@@ -43,7 +38,6 @@
       return out;
     });
   }
-  // the country's own warning bands for heat index or the day's high, as on the homepage: our estimate, never a warning
   function national(d) {
     var L = C.levels; if (!L || L.basis === "wbgt") return "";
     var v = L.basis === "hi" ? H.heatIndex(d.t, d.rh) : L.basis === "tmax" && d.days[0] ? d.days[0].max : null;
@@ -66,8 +60,6 @@
       '<p class="ch-note">' + esc(W.noLevel) + ' ' + esc(W.not) + ' Official warnings: ' + ext(C.warn.url, C.warn.label) + '.</p>' +
       '<p class="ch-src">Updated ' + new Date(d.at).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }) + ' your time. ' + C.credit + '</p>';
   }
-  // always try: navigator.onLine can read false on a working connection (some phones, WebViews and VPNs), so it only
-  // chooses the words once a request has actually failed
   box.innerHTML = '<p class="ch-msg" aria-busy="true">Loading today’s readings…</p>';
   load().then(render, function () { say(navigator.onLine === false ? "You appear to be offline, so today’s readings cannot load." : "Live data could not be loaded just now."); });
 })();

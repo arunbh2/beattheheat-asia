@@ -552,15 +552,15 @@
   "notes": "// Heat in the news, and new research. News comes from a feed the site's GitHub Action refreshes every six hours\n// (tools/fetch-news.js, GDELT); research is searched live in Europe PMC. Headlines are outside sources, not reviewed by us.\n// Heat in the news, and new research now has its own page (/news/); its settings live in news.js.",
   "inside": [
    "/* ---------- 22. VISIT COUNTING ---------- */",
-   "// Privacy-friendly visit counts with GoatCounter (no cookies, no personal data). Off while the code is empty.",
-   "// Sign up free at https://www.goatcounter.com/signup, choose a code (e.g. \"beattheheat\" for beattheheat.goatcounter.com)",
-   "// and type it between the quote marks below. Only lowercase letters, numbers and hyphens."
+   "// The GoatCounter account that visits are counted in (no cookies). Read when the site is built, by tools/build-visits.js;",
+   "// \"beattheheat\" is beattheheat.goatcounter.com, which holds every count since the site began: keep it.",
+   "// What is counted, and the switch that stops it, are in data/site/analytics.json (docs/analytics.md)."
   ]
  },
  {
   "name": "SITE_ANALYTICS",
   "file": "SITE_ANALYTICS.json",
-  "notes": "/* ---------- 22. VISIT COUNTING ---------- */\n// Privacy-friendly visit counts with GoatCounter (no cookies, no personal data). Off while the code is empty.\n// Sign up free at https://www.goatcounter.com/signup, choose a code (e.g. \"beattheheat\" for beattheheat.goatcounter.com)\n// and type it between the quote marks below. Only lowercase letters, numbers and hyphens.",
+  "notes": "/* ---------- 22. VISIT COUNTING ---------- */\n// The GoatCounter account that visits are counted in (no cookies). Read when the site is built, by tools/build-visits.js;\n// \"beattheheat\" is beattheheat.goatcounter.com, which holds every count since the site began: keep it.\n// What is counted, and the switch that stops it, are in data/site/analytics.json (docs/analytics.md).",
   "inside": [
    "/* ---------- 23. START HERE: what people want to do, an optional role, and the first five minutes ---------- */",
    "// Roles are the institutions in part 5, so no extra content is needed for each one.",

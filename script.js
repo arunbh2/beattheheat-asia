@@ -6,12 +6,9 @@
 (function () {
   "use strict";
 
-  // visit counting (part 22 of data.js): GoatCounter, no cookies; nothing loads until a code is set
-  const GC = typeof SITE_ANALYTICS !== "undefined" && /^[a-z0-9-]+$/.test(SITE_ANALYTICS.goatcounter || "") ? SITE_ANALYTICS.goatcounter : "";
-  if (GC) { const sc = document.createElement("script"); sc.async = true; sc.src = "https://gc.zgo.at/count.js"; sc.dataset.goatcounter = `https://${GC}.goatcounter.com/count`; document.head.appendChild(sc); }
   // the map's films and pictures are named from the site's root in data.js ("media/…"); the map lives at /story/
   const siteUrl = u => /^(https?:|\/)/.test(u) ? u : "/" + u;
-  // a few anonymous events show which tools get used: films watched, plans printed, cities checked
+  // a few anonymous events show which tools get used, through /visits.js, which lets only listed names pass (docs/analytics.md)
   // progressive disclosure on phones: whatever scrolls to, or links into, a collapsed section or list opens it first
   function reveal(el) {
     for (let n = el; n && n.classList; n = n.parentElement) {
@@ -43,7 +40,7 @@
     list.classList.add("is-all");
     const b = list.nextElementSibling; if (b && b.classList.contains("pd-all")) b.hidden = true;
   }
-  const track = name => { try { if (GC && window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: name, title: name, event: true }); } catch (e) {} };
+  const track = name => { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: name, title: name, event: true }); } catch (e) {} };
 
   const SVGNS = "http://www.w3.org/2000/svg";
   const HUB_R = 150, DOMAIN_RING = 470, DOMAIN_R = 40, RIM = 1330;
@@ -3077,7 +3074,7 @@
   // so they add nothing to the first view of the homepage
   let CITIES = [], cityById = {}, profilesPromise = null, cityDrawn = false, cityWanted = null;
   function loadProfiles() {
-    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=389").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
+    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=398").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
       .then(list => { CITIES = Array.isArray(list) ? list.filter(p => LIVE.some(c => c.id === p.id)) : []; cityById = Object.fromEntries(CITIES.map(p => [p.id, p])); if (!CITIES.length) throw new Error("no profiles"); return CITIES; })
       .catch(e => { profilesPromise = null; throw e; });
     return profilesPromise;

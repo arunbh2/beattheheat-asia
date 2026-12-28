@@ -14,7 +14,7 @@ const fs = require("fs"), path = require("path"), os = require("os");
 const B = process.env.BASE || "http://localhost:8765", R = B + "/fund/heat-finance-lab/";
 const KEY = "cs-c2c-v1";
 // the site-wide services already named on /privacy/ (live heat, analytics); nothing else may be asked
-const ALLOWED = /^https:\/\/(api\.open-meteo\.com|api-open\.data\.gov\.sg|[a-z0-9-]+\.goatcounter\.com|gc\.zgo\.at)\//;
+const ALLOWED = /^https:\/\/(api\.open-meteo\.com|api-open\.data\.gov\.sg)\//;
 let fails = 0; const ok = (c, m) => { console.log(`  ${c ? "ok  " : "FAIL"} ${m}`); if (!c) fails++; };
 const wide = p => p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 const num = s => Number(String(s).replace(/[^0-9.\-]/g, ""));

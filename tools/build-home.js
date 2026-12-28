@@ -226,7 +226,6 @@ ${goRow}
   const IDS = ["main", "scale", "sectors", "do", "heat-finance-lab", "climate-to-capital", "evidence", "day"];
   // the saved-work question, written once in tools/home-my.js and inlined as text, so the check runs the same code
   const MYW = require("./home-my.js").work.toString().replace(/\n\s*/g, "");
-  const GC = (D.SITE_ANALYTICS || {}).goatcounter || "";
   const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -273,7 +272,6 @@ function mark(){if(a)W(get,function(y){a.classList.toggle("is-back",!!y)},ps)}
 mark();addEventListener("pageshow",function(e){if(e.persisted)mark()});addEventListener("storage",mark);
 var d=document.querySelector("[data-hp-open]");if(d&&matchMedia("(min-width: 960px)").matches)d.open=true;
 })();</script>${clockLoad}${LIV ? LIV.loader : ""}
-${GC ? `<script>addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.dataset.goatcounter="https://${GC}.goatcounter.com/count";document.head.appendChild(s)})</script>` : ""}
 </body>
 </html>
 `;
