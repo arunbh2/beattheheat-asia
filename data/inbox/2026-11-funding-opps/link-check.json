@@ -137,8 +137,8 @@
    "resilience": true
   },
   "https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health": {
-   "climate and health": true,
-   "heat": true,
+   "climate and health": false,
+   "heat": false,
    "FCDO": false
   },
   "https://idrc-crdi.ca/en/funding": {
@@ -636,12 +636,12 @@
    "November 30, 2026": false
   },
   "https://selcofoundation.org/careers/consultant-project-architect-be-for-health/": {
-   "Consultant Project Architect": false,
-   "thermal comfort": false,
-   "healthcare": false,
-   "2–4 years of experience": false,
-   "Bachelor’s degree in Architecture": false,
-   "application form": false
+   "Consultant Project Architect": true,
+   "thermal comfort": true,
+   "healthcare": true,
+   "2–4 years of experience": true,
+   "Bachelor’s degree in Architecture": true,
+   "application form": true
   },
   "https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/": {
    "Program Manager": true,
@@ -922,7 +922,7 @@
  "https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2": "OK",
  "https://wellcome.org/our-priorities/climate-and-health": "OK",
  "https://idrc-crdi.ca/en/initiative/climate-adaptation-and-resilience-clare": "OK",
- "https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health": "OK",
+ "https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health": "FAIL",
  "https://idrc-crdi.ca/en/funding": "OK",
  "https://www.climateworks.org/programs/adaptation-and-resilience/fund/": "OK",
  "https://www.climateworks.org/blog/meet-the-grantees-from-our-global-call-for-extreme-heat-solutions/": "OK",
@@ -997,7 +997,7 @@
  "https://www.nrdcindia.org/jobdetail/Administrative-assistant": "OK",
  "https://www.nrdcindia.org/jobdetail/Climate-resilience-associate": "OK",
  "https://www.nrdcindia.org/jobdetail/Director-of-program": "OK",
- "https://selcofoundation.org/careers/consultant-project-architect-be-for-health/": "FAIL",
+ "https://selcofoundation.org/careers/consultant-project-architect-be-for-health/": "OK",
  "https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/": "OK",
  "https://www.clasp.ngo/associate-india-program/": "OK",
  "https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/": "OK",
