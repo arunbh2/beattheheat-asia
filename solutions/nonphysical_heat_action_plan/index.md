@@ -1,11 +1,11 @@
 Title: Heat action plans with a seasonal responsibility matrix
-Address: https://beattheheat.asia/solutions/nonphysical_heat_action_plan/
+Address: https://commonshade.asia/solutions/nonphysical_heat_action_plan/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Connect forecasts, sector responsibilities and pre-agreed actions in a place-specific plan.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Plans, work and money
+[Solutions library](https://commonshade.asia/solutions/) · Plans, work and money
 
 # Heat action plans with a seasonal responsibility matrix
 
@@ -130,47 +130,47 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The reactive-spending loop](https://beattheheat.asia/story/#loop-reactive)
+On the map, it can help break: [The reactive-spending loop](https://commonshade.asia/story/#loop-reactive)
 
-Related practical actions: [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
+Related practical actions: [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer) · [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=nonphysical_heat_action_plan)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=nonphysical_heat_action_plan)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## What the evidence connects
 
-About [Heat action plan](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/)
+About [Heat action plan](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000131/)
 
 ### Ahmedabad's 2013 heat action plan was studied by comparing deaths before and after it.
 
 **What it does not show.** A before-and-after comparison; the authors could not rule out other reasons. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.
 
-2007 to 2010 compared with 2014 to 2015. Source: [Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality](https://europepmc.org/article/PMC/PMC6236972), Journal of Environmental and Public Health (Hess et al.), 2018; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-03/).
+2007 to 2010 compared with 2014 to 2015. Source: [Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality](https://europepmc.org/article/PMC/PMC6236972), Journal of Environmental and Public Health (Hess et al.), 2018; abstract. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/h63c-03/).
 
-What did other evaluations find? [The studies, side by side](https://beattheheat.asia/plan/investment/warnings/#do-warnings-save-lives)
+What did other evaluations find? [The studies, side by side](https://commonshade.asia/plan/investment/warnings/#do-warnings-save-lives)
 
-About [Heat action plan](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/)
+About [Heat action plan](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000131/)
 
 ### Montreal's heat action plan was studied by comparing days above and below its trigger, before and after the plan.
 
 **What it does not show.** The range includes no change; one city outside Asia. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.
 
-Summers before and after the plan, as the study sets out. Source: [Evaluating Montreal's heat action plan with a difference-in-differences design](https://europepmc.org/article/PMC/PMC5089885), Environmental Health Perspectives, 2016; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-04/).
+Summers before and after the plan, as the study sets out. Source: [Evaluating Montreal's heat action plan with a difference-in-differences design](https://europepmc.org/article/PMC/PMC5089885), Environmental Health Perspectives, 2016; abstract. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/h63c-04/).
 
-Who can say go when the trigger is reached? [Follow a warning from alert to action](https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when)
+Who can say go when the trigger is reached? [Follow a warning from alert to action](https://commonshade.asia/plan/investment/warnings/#who-does-what-by-when)
 
-About [Heat action plan](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/)
+About [Heat action plan](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000131/)
 
 ### Heat prevention plans at 102 locations in 14 European countries were studied by comparing estimated deaths with a modelled world without the plans.
 
 **What it does not show.** The comparison world is modelled, not observed, and plans differ between places. This says where the measure was studied; it is not a statement that the measure works.
 
-As the study reports; plans begin in different years. Source: [The effectiveness of heat prevention plans in reducing heat-related mortality across Europe](https://europepmc.org/article/PMC/PMC12724396), Environmental Research Letters, 2025; abstract and results. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-plan-europe/).
+As the study reports; plans begin in different years. Source: [The effectiveness of heat prevention plans in reducing heat-related mortality across Europe](https://europepmc.org/article/PMC/PMC12724396), Environmental Research Letters, 2025; abstract and results. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-plan-europe/).
 
-Is the estimate counted, or worked out against a modelled world? [The studies, side by side](https://beattheheat.asia/plan/investment/warnings/#do-warnings-save-lives)
+Is the estimate counted, or worked out against a modelled world? [The studies, side by side](https://commonshade.asia/plan/investment/warnings/#do-warnings-save-lives)
 
 ---
-Human edition: https://beattheheat.asia/solutions/nonphysical_heat_action_plan/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/nonphysical_heat_action_plan/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

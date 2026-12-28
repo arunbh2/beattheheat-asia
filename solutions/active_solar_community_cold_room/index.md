@@ -1,11 +1,11 @@
 Title: Shared solar-powered food cold rooms
-Address: https://beattheheat.asia/solutions/active_solar_community_cold_room/
+Address: https://commonshade.asia/solutions/active_solar_community_cold_room/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Solar electricity supplies compressor-based cooling in insulated storage.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Active cooling
+[Solutions library](https://commonshade.asia/solutions/) · Active cooling
 
 # Shared solar-powered food cold rooms
 
@@ -122,11 +122,11 @@ Transfer mechanisms rather than copying equipment sizes, tariffs or reported out
 
 **Uncertain:** Independent thermal/food-loss/income effects, crop-specific operation, current fees, refrigerants and poorest-user affordability remain to verify.
 
-On the map, it can help break: [The storage gap](https://beattheheat.asia/story/#loop-coldgap)
+On the map, it can help break: [The storage gap](https://commonshade.asia/story/#loop-coldgap)
 
-Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
+Related practical actions: [Outdoor and hot workplaces](https://commonshade.asia/practical/#practical-work) · [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=active_solar_community_cold_room)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=active_solar_community_cold_room)
 
 ## What happened elsewhere
 
@@ -135,11 +135,11 @@ Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia
 - In twelve similar clusters, women gained confidence and some income, but the gains were uneven. Machines did not match the work and support faded after training. About: Bodoland, Assam. Mainly interviews, read as an abstract. [Journal of Commerce and Public Policy (abstract, Crossref), 2026](https://doi.org/10.35782/jcpp.2026.3.02)
 - In case studies of producer companies, few members sold through the company, and small memberships left it short of working capital. A public supermarket link made a large difference to some. About: West Bengal. Case studies, read as an abstract. [Annals of Public and Cooperative Economics (abstract, Crossref), 2023](https://doi.org/10.1111/apce.12436)
 
-These studies didn’t look at heat. They show what kept this kind of help going, or stopped it. [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/)
+These studies didn’t look at heat. They show what kept this kind of help going, or stopped it. [Will it work here?](https://commonshade.asia/plan/will-it-work-here/)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ---
-Human edition: https://beattheheat.asia/solutions/active_solar_community_cold_room/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/active_solar_community_cold_room/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

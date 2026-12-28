@@ -1,5 +1,5 @@
 Title: Heat and security: what defence documents see, and what they miss
-Address: https://beattheheat.asia/heat-and-security/
+Address: https://commonshade.asia/heat-and-security/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -15,7 +15,7 @@ In short
 
 Defence and intelligence documents plan for heat: troops, equipment, power grids, cascading failure. This page reads them in their own checked words, then sets out, as Common Shade's reading, what a continuity plan for people would add: the household, the clinic and the water pump when power fails.
 
-[Open in WhatsApp](https://wa.me/?text=Defence%20and%20intelligence%20documents%20plan%20for%20heat%3A%20troops%2C%20equipment%2C%20power%20grids%2C%20cascading%20failure.%20This%20page%20reads%20them%20in%20their%20own%20checked%20words%2C%20then%20sets%20out%2C%20as%20Common%20Shade's%20reading%2C%20what%20a%20continuity%20plan%20for%20people%20would%20add%3A%20the%20household%2C%20the%20clinic%20and%20the%20water%20pump%20when%20power%20fails.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Fheat-and-security%2F)[Print a two-page sheet](https://beattheheat.asia/print/heat-and-security/)
+[Open in WhatsApp](https://wa.me/?text=Defence%20and%20intelligence%20documents%20plan%20for%20heat%3A%20troops%2C%20equipment%2C%20power%20grids%2C%20cascading%20failure.%20This%20page%20reads%20them%20in%20their%20own%20checked%20words%2C%20then%20sets%20out%2C%20as%20Common%20Shade's%20reading%2C%20what%20a%20continuity%20plan%20for%20people%20would%20add%3A%20the%20household%2C%20the%20clinic%20and%20the%20water%20pump%20when%20power%20fails.%0A%0Ahttps%3A%2F%2Fcommonshade.asia%2Fheat-and-security%2F)[Print a two-page sheet](https://commonshade.asia/print/heat-and-security/)
 
 [Image: Power lines run to a pole with a hot transformer, then on to a home, a clinic, a cold store and a water pump, which all hang from the same line.]A home, a clinic, a cold store and a pump, all on one line. Illustrative drawing.
 
@@ -68,11 +68,11 @@ Intelligence and foreign-policy documents read heat at the scale of states and r
 
 Common Shade's reading, not the documents'
 
-- In the documents read here, heat is mostly measured where an institution's own people and machines meet it: troops on exercise, aircraft on hot runways, installations and grids. The people who carry heat every day, at work and at home, appear mainly as displacement or as demand on systems. [Who is at risk](https://beattheheat.asia/who-is-at-risk/) · [A city under strain](https://beattheheat.asia/a-city-under-strain/)
-- The same chain the Dutch assessment describes, one failure setting off the next, runs through a household: a power cut at night stops a fan, a clinic's cold chain or a water pump, and the next day's work and income. Continuity of essential services is where the security reading and the household reading meet. [Vicious cycles](https://beattheheat.asia/story/#loops) · [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/)
-- Militaries plan rest, water, shade and protective clothing for people who train in heat. The documents read here do not ask what would make the same possible for outdoor and informal workers, for whom a break can mean a day's pay lost. [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/) · [Solutions library](https://beattheheat.asia/solutions/)
-- Limits found in young, healthy volunteers do not describe older persons, persons with disabilities, pregnant women or people working hard. A threshold set for soldiers is not a threshold for a city. [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/) · [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/)
-- Displacement figures count people who leave. They do not count people who stay in heat they cannot escape, or the social protection that could help a household through a hot season. [Who could help a household through a hot season](https://beattheheat.asia/social-protection/) · [Heat, health and equity](https://beattheheat.asia/heat-health-and-equity/)
+- In the documents read here, heat is mostly measured where an institution's own people and machines meet it: troops on exercise, aircraft on hot runways, installations and grids. The people who carry heat every day, at work and at home, appear mainly as displacement or as demand on systems. [Who is at risk](https://commonshade.asia/who-is-at-risk/) · [A city under strain](https://commonshade.asia/a-city-under-strain/)
+- The same chain the Dutch assessment describes, one failure setting off the next, runs through a household: a power cut at night stops a fan, a clinic's cold chain or a water pump, and the next day's work and income. Continuity of essential services is where the security reading and the household reading meet. [Vicious cycles](https://commonshade.asia/story/#loops) · [Where heat's costs land](https://commonshade.asia/heat-economy/where-costs-land/)
+- Militaries plan rest, water, shade and protective clothing for people who train in heat. The documents read here do not ask what would make the same possible for outdoor and informal workers, for whom a break can mean a day's pay lost. [Rest without losing income](https://commonshade.asia/rest-without-losing-income/) · [Solutions library](https://commonshade.asia/solutions/)
+- Limits found in young, healthy volunteers do not describe older persons, persons with disabilities, pregnant women or people working hard. A threshold set for soldiers is not a threshold for a city. [The wet-bulb wall](https://commonshade.asia/wet-bulb-wall/) · [Disability and extreme heat](https://commonshade.asia/heat-and-disability/)
+- Displacement figures count people who leave. They do not count people who stay in heat they cannot escape, or the social protection that could help a household through a hot season. [Who could help a household through a hot season](https://commonshade.asia/social-protection/) · [Heat, health and equity](https://commonshade.asia/heat-health-and-equity/)
 
 Whose framing
 
@@ -119,27 +119,27 @@ Every country's figures are listed below; with JavaScript on, choose one.
 - **Access to electricity:** 100% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
 - **Urban population:** 62.8% (2025) World Bank. Each country defines urban in its own way.
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/) · [Country snapshots](https://commonshade.asia/countries/)
 
 ## Moving now
 
 Developments Common Shade follows on Signals under Labour and cities and Cooling, newest step first, each with how far its evidence reaches.
 
-- [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://beattheheat.asia/signals/#sig-colombo-outdoor-workers-heat-2026) Finding · latest development 15 December 2026
-- [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://beattheheat.asia/signals/#sig-ilo-el-nino-jobs-asia-2026) Finding · latest development 4 December 2026
-- [Garment workers in Bangladesh describe heat at work, on the way and at home](https://beattheheat.asia/signals/#sig-eti-bangladesh-garment-heat-2026) Finding · latest development 2 December 2026
+- [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://commonshade.asia/signals/#sig-colombo-outdoor-workers-heat-2026) Finding · latest development 15 December 2026
+- [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://commonshade.asia/signals/#sig-ilo-el-nino-jobs-asia-2026) Finding · latest development 4 December 2026
+- [Garment workers in Bangladesh describe heat at work, on the way and at home](https://commonshade.asia/signals/#sig-eti-bangladesh-garment-heat-2026) Finding · latest development 2 December 2026
 
-- [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
-- [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
-- [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
+- [EESL's efficient fans and air conditioners](https://commonshade.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
+- [Green public procurement for room air conditioners in ASEAN](https://commonshade.asia/signals/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
+- [Haryana's first cold-chain development policy](https://commonshade.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
 
-[Labour and cities on Signals](https://beattheheat.asia/signals/?topic=labour) · [Cooling on Signals](https://beattheheat.asia/signals/?topic=cooling)
+[Labour and cities on Signals](https://commonshade.asia/signals/?topic=labour) · [Cooling on Signals](https://commonshade.asia/signals/?topic=cooling)
 
 ## Open questions
 
 What the documents read here do not yet measure. Each question is also on the learning agenda, dated, with what could answer it.
 
-- When power fails in a heatwave, which household services stop first, such as fans, medicine cold chains and water pumps, and for how long? What there is: Security assessments model failures between infrastructure systems; household effects are described only in general. · [On the learning agenda](https://beattheheat.asia/evidence-map/#q-household-continuity)
+- When power fails in a heatwave, which household services stop first, such as fans, medicine cold chains and water pumps, and for how long? What there is: Security assessments model failures between infrastructure systems; household effects are described only in general. · [On the learning agenda](https://commonshade.asia/evidence-map/#q-household-continuity)
 
 ## Limits
 
@@ -148,7 +148,7 @@ What the documents read here do not yet measure. Each question is also on the le
 - Figures stay in their source's frame: a temperature recorded at one mission, an estimate cited from another body, a drop in one province's output. None is added to another or read as a trend for the region.
 - Agencies are not compared or ranked, and no document is a measure of a country's preparedness.
 
-Read beside this: [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/) · [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/) · [Signals](https://beattheheat.asia/signals/) · [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/) · [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/) · [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+Read beside this: [Heat as an economic risk, read for action](https://commonshade.asia/heat-economic-risk/) · [Rising heat across Asia and the Pacific, read for action](https://commonshade.asia/rising-heat-rising-risk/) · [Signals](https://commonshade.asia/signals/) · [The wet-bulb wall](https://commonshade.asia/wet-bulb-wall/) · [Corporate ESG and supply chains](https://commonshade.asia/understand/corporate-esg/) · [Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/)
 
 ## The documents, checked one by one
 
@@ -182,4 +182,4 @@ Government, multilateral and independent documents on heat and security, from 20
 - [UK Special Representative for Climate Security: Terms of Reference](https://www.gov.uk/government/publications/uk-special-representative-for-climate-security-terms-of-reference/uk-special-representative-for-climate-security-terms-of-reference) UK Government · 2026 · Opened and checked
 
 ---
-Human edition: https://beattheheat.asia/heat-and-security/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-and-security/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

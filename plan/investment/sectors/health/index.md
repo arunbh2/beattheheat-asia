@@ -1,5 +1,5 @@
 Title: Health: heat investment workbook
-Address: https://beattheheat.asia/plan/investment/sectors/health/
+Address: https://commonshade.asia/plan/investment/sectors/health/
 Updated: 2026-12-22
 Licence: CC BY 4.0
 
@@ -106,9 +106,9 @@ The critical issue in this sector: Whether the fallback works in a real event, n
 
 How sure is this?
 
-The ten questions in [Who can use the investment?](https://beattheheat.asia/plan/investment/gender/) go further, for any sector.
+The ten questions in [Who can use the investment?](https://commonshade.asia/plan/investment/gender/) go further, for any sector.
 
-For the funding case: Which authorised facility function is most sensitive to simultaneous heat and electricity interruption? [Will it keep working through the heat?](https://beattheheat.asia/plan/investment/review/#risk)
+For the funding case: Which authorised facility function is most sensitive to simultaneous heat and electricity interruption? [Will it keep working through the heat?](https://commonshade.asia/plan/investment/review/#risk)
 
 ## Delivery, running and upkeep
 
@@ -126,15 +126,15 @@ How sure is this?
 
 ## What could be measured
 
-- [Functional service hours during an event](https://beattheheat.asia/plan/investment/indicators/#ind-continuity-hours)
-- [Required actions with authority, finance and a recent test](https://beattheheat.asia/plan/investment/indicators/#ind-preparedness-confirmed)
-- [Coverage among an intended subgroup](https://beattheheat.asia/plan/investment/indicators/#ind-distribution-coverage)
+- [Functional service hours during an event](https://commonshade.asia/plan/investment/indicators/#ind-continuity-hours)
+- [Required actions with authority, finance and a recent test](https://commonshade.asia/plan/investment/indicators/#ind-preparedness-confirmed)
+- [Coverage among an intended subgroup](https://commonshade.asia/plan/investment/indicators/#ind-distribution-coverage)
 
-[How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
+[How this assessment works](https://commonshade.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
 
 **What to check here** Which services in the clinic keep working when the power goes off?
 
-[What to check on the ground](https://beattheheat.asia/plan/field-check/?sector=health)
+[What to check on the ground](https://commonshade.asia/plan/field-check/?sector=health)
 
 ---
-Human edition: https://beattheheat.asia/plan/investment/sectors/health/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/plan/investment/sectors/health/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

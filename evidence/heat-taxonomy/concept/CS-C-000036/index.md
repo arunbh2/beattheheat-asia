@@ -1,11 +1,11 @@
 Title: Construction site · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000036/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000036/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Construction site: A site where buildings or infrastructure are being built.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Places where people meet heat
 
@@ -31,7 +31,7 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/)
+- [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/)
 
 Related
 
@@ -53,7 +53,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The page this term comes from](https://beattheheat.asia/construction-heat/)
+- [The page this term comes from](https://commonshade.asia/construction-heat/)
 
 ## What this edition does not answer yet
 
@@ -72,7 +72,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -82,7 +82,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000036/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000036/), identifier CS-C-000036
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000036&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000036 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000036&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000036 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000036/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000036/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

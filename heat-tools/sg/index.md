@@ -1,5 +1,5 @@
 Title: Singapore Heat Stress Advisory: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/sg/
+Address: https://commonshade.asia/heat-tools/sg/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ Public documentation reviewed
 **Important limit:** General-population outdoor advisory; local workplace conditions and occupational requirements need separate assessment.
 
 [View source / access information](https://www.weather.gov.sg/heat-stress)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=sg#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=sg#compare)
 
 ## What decision it helps with
 
@@ -89,15 +89,15 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## Illustrative workflows it appears in
 
-- [I need to prepare for El Niño-related seasonal risk](https://beattheheat.asia/heat-tools/#path-enso-season)
+- [I need to prepare for El Niño-related seasonal risk](https://commonshade.asia/heat-tools/#path-enso-season)
 
 ## What to do next
 
-Carry what you learn into [Plan a response](https://beattheheat.asia/plan/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Plan a response](https://commonshade.asia/plan/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Wet bulb globe temperature (WBGT)](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000023/) (what the record describes); [Heat early warning service](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Wet bulb globe temperature (WBGT)](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000023/) (what the record describes); [Heat early warning service](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000122/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/sg/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/sg/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

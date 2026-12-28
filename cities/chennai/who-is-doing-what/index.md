@@ -1,5 +1,5 @@
 Title: Chennai: who is doing what about heat?
-Address: https://beattheheat.asia/cities/chennai/who-is-doing-what/
+Address: https://commonshade.asia/cities/chennai/who-is-doing-what/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -21,7 +21,7 @@ Organisations and activities identified in public sources, read on 28 November 2
 
 A school or education departmentThe school roofs programme pairs coatings with training for staff. [Cool roofs on 55 schools](#che-school-roofs)
 
-Also on Common Shade: [Chennai: heat today, heat over time and plans](https://beattheheat.asia/cities/chennai/) · [Organisations working on extreme heat](https://beattheheat.asia/heat-network/) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/) · [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/?q=Chennai) · [Signals](https://beattheheat.asia/signals/)
+Also on Common Shade: [Chennai: heat today, heat over time and plans](https://commonshade.asia/cities/chennai/) · [Organisations working on extreme heat](https://commonshade.asia/heat-network/) · [Heat Tool Finder](https://commonshade.asia/heat-tools/) · [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/?q=Chennai) · [Signals](https://commonshade.asia/signals/)
 
 ## Who is doing what
 
@@ -200,7 +200,7 @@ Partner on the school cool roofs, and mapped the city's heat with CEPT Universit
 
 Activities: [Cool roofs on 55 schools](#che-school-roofs); [City heat mapping for the master plan](#che-heat-map)
 
-[Website](https://coolcoalition.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=UNEP%20and%20its%20Cool%20Coalition)
+[Website](https://coolcoalition.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=UNEP%20and%20its%20Cool%20Coalition)
 
 Sources: [DT Next: Chennai Corporation expands cool roof initiative to 55 schools, 2026](https://www.dtnext.in/news/chennai/chennai-corporation-expands-cool-roof-initiative-to-55-schools-2) · [United Nations in India (from UNEP): Amid scorching temperatures, India turns to ideas both old and new to beat the heat, 2025](https://india.un.org/en/node/295625)
 
@@ -218,7 +218,7 @@ Not known
 
 - Whether the unit has been set up.
 
-[Website](https://www.ceew.in/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Council%20on%20Energy%2C%20Environment%20and%20Water%20(CEEW))
+[Website](https://www.ceew.in/) · [In the heat network](https://commonshade.asia/heat-network/?q=Council%20on%20Energy%2C%20Environment%20and%20Water%20(CEEW))
 
 Sources: [DT Next: GCC partners with CEEW to boost city's extreme heat resilience, 2026](https://www.dtnext.in/news/chennai/gcc-partners-with-ceew-to-boost-citys-extreme-heat-resilience)
 
@@ -230,7 +230,7 @@ Mapped Chennai's heat with UNEP's Cool Coalition.
 
 Activities: [City heat mapping for the master plan](#che-heat-map)
 
-[Website](https://cept.ac.in/) · [In the heat network](https://beattheheat.asia/heat-network/?q=CEPT%20University)
+[Website](https://cept.ac.in/) · [In the heat network](https://commonshade.asia/heat-network/?q=CEPT%20University)
 
 Sources: [United Nations in India (from UNEP): Amid scorching temperatures, India turns to ideas both old and new to beat the heat, 2025](https://india.un.org/en/node/295625)
 
@@ -238,8 +238,8 @@ Sources: [United Nations in India (from UNEP): Amid scorching temperatures, Indi
 
 Public bodies with responsibilities that touch heat in the city, under their current names. Older names are kept for older records.
 
-- **Greater Chennai Corporation** (GCC, Chennai Corporation): Runs the school cool roof expansion locally and signed the heat agreement with CEEW. [In the heat network](https://beattheheat.asia/heat-network/?q=Greater%20Chennai%20Corporation)
-- **TN Green Climate Company** (TNGCC): The Tamil Nadu company through which the school cool roofs are implemented, under the TN Climate Change Mission. [In the heat network](https://beattheheat.asia/heat-network/?q=TN%20Green%20Climate%20Company)
+- **Greater Chennai Corporation** (GCC, Chennai Corporation): Runs the school cool roof expansion locally and signed the heat agreement with CEEW. [In the heat network](https://commonshade.asia/heat-network/?q=Greater%20Chennai%20Corporation)
+- **TN Green Climate Company** (TNGCC): The Tamil Nadu company through which the school cool roofs are implemented, under the TN Climate Change Mission. [In the heat network](https://commonshade.asia/heat-network/?q=TN%20Green%20Climate%20Company)
 - **Government of Tamil Nadu**: Has declared heat a disaster.
 
 Sources: [DT Next: Chennai Corporation expands cool roof initiative to 55 schools, 2026](https://www.dtnext.in/news/chennai/chennai-corporation-expands-cool-roof-initiative-to-55-schools-2) · [DT Next: GCC partners with CEEW to boost city's extreme heat resilience, 2026](https://www.dtnext.in/news/chennai/gcc-partners-with-ceew-to-boost-citys-extreme-heat-resilience) · [United Nations in India (from UNEP): Amid scorching temperatures, India turns to ideas both old and new to beat the heat, 2025](https://india.un.org/en/node/295625)
@@ -263,18 +263,18 @@ Organisations and activities identified in public sources, read on 28 November 2
 
 Sources were found by web search in English; local-language sources were not searched systematically. Where a source could not be read, nothing rests on it.
 
-The research matrix and the claims are published as files: [research matrix](https://beattheheat.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://beattheheat.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://beattheheat.asia/research/2026-11/city-ecosystems/confirmed.json).
+The research matrix and the claims are published as files: [research matrix](https://commonshade.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://commonshade.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://commonshade.asia/research/2026-11/city-ecosystems/confirmed.json).
 
 ### Correct or add to this profile
 
-Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://beattheheat.asia/corrections/) · [Join Common Shade](https://beattheheat.asia/join/)
+Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://commonshade.asia/corrections/) · [Join Common Shade](https://commonshade.asia/join/)
 
 ## Where to go next
 
-- What would a visit to one of these schools check?[Prepare a field visit to a school](https://beattheheat.asia/plan/field-check/)
-- Which measures work together in a school?[See measures that work together, schools first](https://beattheheat.asia/solutions/together/)
+- What would a visit to one of these schools check?[Prepare a field visit to a school](https://commonshade.asia/plan/field-check/)
+- Which measures work together in a school?[See measures that work together, schools first](https://commonshade.asia/solutions/together/)
 
 A planned expansion and work reported complete are separate records here; neither is a measure of indoor cooling during school hours, and no completion rate is drawn from them.
 
 ---
-Human edition: https://beattheheat.asia/cities/chennai/who-is-doing-what/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/chennai/who-is-doing-what/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

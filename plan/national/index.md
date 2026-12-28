@@ -1,5 +1,5 @@
 Title: National heat plan workbook
-Address: https://beattheheat.asia/plan/national/
+Address: https://commonshade.asia/plan/national/
 Updated: 2026-12-11
 Licence: CC BY 4.0
 
@@ -15,7 +15,7 @@ Everything you enter stays in this browser. Nothing is sent anywhere.
 
 ## Start from a country
 
-Each country page reads Common Shade's checked records in five stages. [Bangladesh](https://beattheheat.asia/countries/bangladesh/#stage-by-stage) · [India](https://beattheheat.asia/countries/india/#stage-by-stage) · [Indonesia](https://beattheheat.asia/countries/indonesia/#stage-by-stage) · [Nepal](https://beattheheat.asia/countries/nepal/#stage-by-stage) · [Philippines](https://beattheheat.asia/countries/philippines/#stage-by-stage) · [Sri Lanka](https://beattheheat.asia/countries/sri-lanka/#stage-by-stage) · [Thailand](https://beattheheat.asia/countries/thailand/#stage-by-stage)
+Each country page reads Common Shade's checked records in five stages. [Bangladesh](https://commonshade.asia/countries/bangladesh/#stage-by-stage) · [India](https://commonshade.asia/countries/india/#stage-by-stage) · [Indonesia](https://commonshade.asia/countries/indonesia/#stage-by-stage) · [Nepal](https://commonshade.asia/countries/nepal/#stage-by-stage) · [Philippines](https://commonshade.asia/countries/philippines/#stage-by-stage) · [Sri Lanka](https://commonshade.asia/countries/sri-lanka/#stage-by-stage) · [Thailand](https://commonshade.asia/countries/thailand/#stage-by-stage)
 
 - **Know**: How hot is it, and how hot could it get?
 - **See**: Where, and who, does heat reach?
@@ -70,7 +70,7 @@ Country by country, what the laws, finance commission reports, budget calendars 
 
 - Heat named in the rules read The Disaster Management Act, 2012 counts heat wave among the disasters it covers, beside cold wave and long-term water logging. [Government of Bangladesh (English text published by FAOLEX), 2012](https://faolex.fao.org/docs/pdf/bgd167044.pdf)
 
-[Print two pages for Bangladesh](https://beattheheat.asia/print/heat-money-bangladesh/)
+[Print two pages for Bangladesh](https://commonshade.asia/print/heat-money-bangladesh/)
 
 - **India** 5 checked lines
 
@@ -88,7 +88,7 @@ Country by country, what the laws, finance commission reports, budget calendars 
 
 - In the chart of accounts, relief sits under Major Head 2245 (Relief on account of Natural Calamities), which carries a sub-major head 08 for the State Disaster Mitigation Fund; correction slips of October 2026 revamp 2245 and open a new Major Head 2246 (Disaster Risk Mitigation). [Controller General of Accounts, Ministry of Finance, Government of India, 2026](https://cga.gov.in/Book/CorrectionSlip/Published/List-of-Major-and-Minor-Heads-of-Account-of-Union-and-States-LMMH.aspx)
 
-[Print two pages for India](https://beattheheat.asia/print/heat-money-india/)
+[Print two pages for India](https://commonshade.asia/print/heat-money-india/)
 
 - **Indonesia** 3 checked lines
 
@@ -101,7 +101,7 @@ Country by country, what the laws, finance commission reports, budget calendars 
 - Heat is not named in the rules read Law No. 24 of 2007 defines natural disasters as events caused by nature such as earthquake, tsunami, volcanic eruption, flood and drought; heat is not among the examples, and the list is open. [Government of Indonesia (English text published by the IFRC Disaster Law database), 2007](https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/956EN.pdf)
 - Regional governments' responsibilities include the allocation of sufficient disaster management budget in the regional budget (APBD). [Government of Indonesia (English text published by the IFRC Disaster Law database), 2007](https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/956EN.pdf)
 
-[Print two pages for Indonesia](https://beattheheat.asia/print/heat-money-indonesia/)
+[Print two pages for Indonesia](https://commonshade.asia/print/heat-money-indonesia/)
 
 - **Nepal** 4 checked lines
 
@@ -118,7 +118,7 @@ Country by country, what the laws, finance commission reports, budget calendars 
 
 - The central fund's money is not to be used for regular administrative functions. [Government of Nepal (English text published by the Disaster Preparedness Network-Nepal), 2017](https://dpnet.org.np/uploads/files/DRRM_Act_and_Regulation_english%202022-04-13%2007-11-33.pdf)
 
-[Print two pages for Nepal](https://beattheheat.asia/print/heat-money-nepal/)
+[Print two pages for Nepal](https://commonshade.asia/print/heat-money-nepal/)
 
 - **Philippines** 4 checked lines
 
@@ -135,7 +135,7 @@ Country by country, what the laws, finance commission reports, budget calendars 
 
 - Unexpended LDRRMF money accrues to a special trust fund rather than lapsing. [Congress of the Philippines (text published by the Lawphil Project), 2010](https://lawphil.net/statutes/repacts/ra2010/ra_10121_2010.html)
 
-[Print two pages for Philippines](https://beattheheat.asia/print/heat-money-philippines/)
+[Print two pages for Philippines](https://commonshade.asia/print/heat-money-philippines/)
 
 - **Sri Lanka** 2 checked lines
 
@@ -147,7 +147,7 @@ Country by country, what the laws, finance commission reports, budget calendars 
 
 - Heat is not named in the rules read The Disaster Management Act, No. 13 of 2005 defines a disaster as an event that endangers the safety or health of any person and includes a list (drought among them); heat is not in the list read, and the definition is open. [Parliament of Sri Lanka (text published by Laws of Sri Lanka), 2005](https://www.srilankalaw.lk/sri-lanka-disaster-management-act/)
 
-[Print two pages for Sri Lanka](https://beattheheat.asia/print/heat-money-sri-lanka/)
+[Print two pages for Sri Lanka](https://commonshade.asia/print/heat-money-sri-lanka/)
 
 - **Thailand** 2 checked lines
 
@@ -159,7 +159,7 @@ Country by country, what the laws, finance commission reports, budget calendars 
 
 - Heat is not named in the rules read The Disaster Prevention and Mitigation Act B.E. 2550 (2007) defines a disaster as fire, storm, strong wind, flood, drought, epidemic and other public disaster; heat is not named, and the definition is open. [Government of Thailand (English text published by the IFRC Disaster Law database), 2007](https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/Thailand_DMAct_2007.pdf)
 
-[Print two pages for Thailand](https://beattheheat.asia/print/heat-money-thailand/)
+[Print two pages for Thailand](https://commonshade.asia/print/heat-money-thailand/)
 
 Countries are read one at a time and never set side by side. A country with few lines describes the documents read, not its public finances. "Heat is not named in the rules read" means the text read lists hazards without heat; it says nothing about how a fund is used in practice.
 
@@ -190,13 +190,13 @@ Unit costs read from awarded public contracts that governments and civil society
 
 - **Hand pump installed (a drinking water point)**, per hand pump: 2013-2015, 3 awards: median 156,856, 154,600 to 199,965 INR; 2016-2018, 5 awards: median 171,183, 135,100 to 224,726 INR.
 
-Read from [CivicDataLab (Himachal Pradesh e-procurement)](https://data.open-contracting.org/en/publication/77) (Creative Commons Attribution 4.0 International (CC BY 4.0)) · [Assam State Government Finance Department](https://data.open-contracting.org/en/publication/131) (Government Open Data License - India). [The figures as open data (JSON)](https://beattheheat.asia/data/static/heat-unit-costs-india.json)
+Read from [CivicDataLab (Himachal Pradesh e-procurement)](https://data.open-contracting.org/en/publication/77) (Creative Commons Attribution 4.0 International (CC BY 4.0)) · [Assam State Government Finance Department](https://data.open-contracting.org/en/publication/131) (Government Open Data License - India). [The figures as open data (JSON)](https://commonshade.asia/data/static/heat-unit-costs-india.json)
 
 ### Indonesia
 
 - **Borehole built for water (sumur bor)**, per borehole: 2019-2021, 3 awards: median 156,401,721, 126,832,170 to 162,554,795 IDR; 2022-2024, 3 awards: median 1,440,000,000, 53,530,879 to 1,452,501,522 IDR.
 
-Read from [Indonesia Corruption Watch (opentender.net)](https://data.open-contracting.org/en/publication/101) (Open Data Commons Open Database License (ODbL)). [The figures as open data (JSON)](https://beattheheat.asia/data/static/heat-unit-costs-indonesia.json)
+Read from [Indonesia Corruption Watch (opentender.net)](https://data.open-contracting.org/en/publication/101) (Open Data Commons Open Database License (ODbL)). [The figures as open data (JSON)](https://commonshade.asia/data/static/heat-unit-costs-indonesia.json)
 
 What these figures are, and are not
 
@@ -227,7 +227,7 @@ Public-good actions are not judged against revenue-generating ones: their value 
 
 The intervention types, the readiness stages, the budget and planning integration checklist (ending with who funds running costs after a grant) and the measures for public-good actions follow [SEforALL's Investment Prospectus Guide for Heat and Cooling Action Plans](https://www.seforall.org/system/files/2026-11/SEforALL-Investment%20Prospectus%20Guide%20for%20Heat%20and%20Cooling%20Action%20Plans.pdf) (2026), written for subnational governments; its examples are from Kenya and Europe. The roles follow the usual responsible, accountable, consulted and informed split. Nothing here rates a project, a city or a country, and nothing is advice.
 
-Read beside this: [Plan a response](https://beattheheat.asia/plan/) · [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Public finance and heat](https://beattheheat.asia/fund/public-finance/) · [Heat Opportunities](https://beattheheat.asia/opportunities/) · [Heat insurance](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
+Read beside this: [Plan a response](https://commonshade.asia/plan/) · [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) · [Public finance and heat](https://commonshade.asia/fund/public-finance/) · [Heat Opportunities](https://commonshade.asia/opportunities/) · [Heat insurance](https://commonshade.asia/paying-when-heat-strikes/insurance/)
 
 ---
-Human edition: https://beattheheat.asia/plan/national/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/plan/national/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,11 +1,11 @@
 Title: Uttar Pradesh: how the hot season has changed
-Address: https://beattheheat.asia/atlas/india/uttar-pradesh/
+Address: https://commonshade.asia/atlas/india/uttar-pradesh/
 Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Uttar Pradesh, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 
-Understand · [India, district by district](https://beattheheat.asia/atlas/india/)
+Understand · [India, district by district](https://commonshade.asia/atlas/india/)
 
 # Uttar Pradesh: how the hot season has changed
 
@@ -29,7 +29,7 @@ Held back here
 
 Nights above 26 °C; Nights above 30 °C. Not shown here: the record and the observations disagree by more than the test allows.
 
-[Download the districts as CSV](https://beattheheat.asia/atlas/india/uttar-pradesh/districts.csv) · [Print this state on two pages](https://beattheheat.asia/print/atlas-india-uttar-pradesh/)
+[Download the districts as CSV](https://commonshade.asia/atlas/india/uttar-pradesh/districts.csv) · [Print this state on two pages](https://commonshade.asia/print/atlas-india-uttar-pradesh/)
 
 ## District by district
 
@@ -1129,39 +1129,39 @@ Meeting both lines is not a measure of risk, need or any government's work, and 
 
 ## Heat action plans in the archive
 
-- [Uttar Pradesh Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-STATE-UP-2024) State-wide · state · 2024
-- [Uttar Pradesh: State Action Plan on Climate Change and Human Health](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-STATE-UP-HEALTH-2022-27) State-wide · state · 2022-27
-- [Heatwave / Loo Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-ALIGARH-2024-25) Aligarh · district · 2024-25
-- [District Level Heat Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-AMETHI-2024-25) Amethi · district · 2024-25
-- [Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-BAGHPAT-2026) Baghpat · district · 2026
-- [Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-BAGHPAT-2024) Baghpat · district · 2024
-- [Heat Wave Action Plan: Banda (repository 2026)](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-BANDA-UNDATED) Banda · district · undated
-- [Heat Wave Management Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-BANDA-2025-2026) Banda · district · 2025-2026
-- [Heat Wave Management Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-BANDA-2024-2025) Banda · district · 2024-2025
-- [Heatwave (Loo) Management Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-BARABANKI-2025-26) Barabanki · district · 2025-26
-- [Loo (Heat Wave) Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-BULANDSHAHR-2025) Bulandshahr · district · 2025
-- [Heat Wave (Loo) Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-DEORIA-2025) Deoria · district · 2025
-- [Heatwave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-FATEHPUR-2025-26) Fatehpur · district · 2025-26
-- [Heat Wave Action Plan: Gonda (repository 2026)](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-GONDA-UNDATED) Gonda · district · undated
-- [Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-GONDA-2024) Gonda · district · 2024
-- [Standard Operating Procedure for Heat Wave in Gorakhpur](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-GORAKHPUR-2019) Gorakhpur · district · 2019
-- [Jhansi City Heat Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-CITY-JHANSI-2025) Jhansi · city · 2025
-- [District Level Heat Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-JHANSI-2024) Jhansi · district · 2024
-- [Heat Wave Management Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-KANPUR-NAGAR-2025) Kanpur Nagar · district · 2025
-- [Heatwave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-LAKHIMPUR-KHERI-2026-27) Lakhimpur Kheri · district · 2026-27
-- [Loo (Heat Wave/Stroke) Control Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-LAKHIMPUR-KHERI-2025) Lakhimpur Kheri · district · 2025
-- [Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-LAKHIMPUR-KHERI-2024-25) Lakhimpur Kheri · district · 2024-25
-- [Heat Wave (Loo) Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-LUCKNOW-2025) Lucknow · district · 2025
-- [Heat Wave (Loo) Management Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-MATHURA-2024) Mathura · district · 2024
-- [Heatwave Action Plan: Departmental Plans](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-MIRZAPUR-2025) Mirzapur · district · 2025
-- [City Heat Action Plan: Shahjahanpur](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-CITY-SHAHJAHANPUR-UNDATED) Shahjahanpur · city · undated
-- [Heat Wave (Loo) Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-SHAHJAHANPUR-2026) Shahjahanpur · district · 2026
-- [Heat Wave (Loo) Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-SHAHJAHANPUR-2025) Shahjahanpur · district · 2025
-- [Heat Wave (Loo) Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-SHAHJAHANPUR-2024) Shahjahanpur · district · 2024
-- [Heat Wave (Loo) Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-SHAHJAHANPUR-2023) Shahjahanpur · district · 2023
-- [Varanasi Heat Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-UP-CITY-VARANASI-UNDATED) Varanasi · city · undated
+- [Uttar Pradesh Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-STATE-UP-2024) State-wide · state · 2024
+- [Uttar Pradesh: State Action Plan on Climate Change and Human Health](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-STATE-UP-HEALTH-2022-27) State-wide · state · 2022-27
+- [Heatwave / Loo Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-ALIGARH-2024-25) Aligarh · district · 2024-25
+- [District Level Heat Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-AMETHI-2024-25) Amethi · district · 2024-25
+- [Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-BAGHPAT-2026) Baghpat · district · 2026
+- [Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-BAGHPAT-2024) Baghpat · district · 2024
+- [Heat Wave Action Plan: Banda (repository 2026)](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-BANDA-UNDATED) Banda · district · undated
+- [Heat Wave Management Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-BANDA-2025-2026) Banda · district · 2025-2026
+- [Heat Wave Management Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-BANDA-2024-2025) Banda · district · 2024-2025
+- [Heatwave (Loo) Management Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-BARABANKI-2025-26) Barabanki · district · 2025-26
+- [Loo (Heat Wave) Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-BULANDSHAHR-2025) Bulandshahr · district · 2025
+- [Heat Wave (Loo) Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-DEORIA-2025) Deoria · district · 2025
+- [Heatwave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-FATEHPUR-2025-26) Fatehpur · district · 2025-26
+- [Heat Wave Action Plan: Gonda (repository 2026)](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-GONDA-UNDATED) Gonda · district · undated
+- [Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-GONDA-2024) Gonda · district · 2024
+- [Standard Operating Procedure for Heat Wave in Gorakhpur](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-GORAKHPUR-2019) Gorakhpur · district · 2019
+- [Jhansi City Heat Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-CITY-JHANSI-2025) Jhansi · city · 2025
+- [District Level Heat Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-JHANSI-2024) Jhansi · district · 2024
+- [Heat Wave Management Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-KANPUR-NAGAR-2025) Kanpur Nagar · district · 2025
+- [Heatwave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-LAKHIMPUR-KHERI-2026-27) Lakhimpur Kheri · district · 2026-27
+- [Loo (Heat Wave/Stroke) Control Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-LAKHIMPUR-KHERI-2025) Lakhimpur Kheri · district · 2025
+- [Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-LAKHIMPUR-KHERI-2024-25) Lakhimpur Kheri · district · 2024-25
+- [Heat Wave (Loo) Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-LUCKNOW-2025) Lucknow · district · 2025
+- [Heat Wave (Loo) Management Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-MATHURA-2024) Mathura · district · 2024
+- [Heatwave Action Plan: Departmental Plans](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-MIRZAPUR-2025) Mirzapur · district · 2025
+- [City Heat Action Plan: Shahjahanpur](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-CITY-SHAHJAHANPUR-UNDATED) Shahjahanpur · city · undated
+- [Heat Wave (Loo) Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-SHAHJAHANPUR-2026) Shahjahanpur · district · 2026
+- [Heat Wave (Loo) Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-SHAHJAHANPUR-2025) Shahjahanpur · district · 2025
+- [Heat Wave (Loo) Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-SHAHJAHANPUR-2024) Shahjahanpur · district · 2024
+- [Heat Wave (Loo) Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-DISTRICT-SHAHJAHANPUR-2023) Shahjahanpur · district · 2023
+- [Varanasi Heat Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-UP-CITY-VARANASI-UNDATED) Varanasi · city · undated
 
-From the [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
+From the [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
 
 ## What to check locally
 
@@ -1179,7 +1179,7 @@ From the [India heat action plan archive](https://beattheheat.asia/resources/hea
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=state-uttar-pradesh)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=state-uttar-pradesh)
 
 ## How the figures were made
 
@@ -1225,4 +1225,4 @@ Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ
 Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Each line is a counting line with its source, not a medical limit or a safety threshold.
 
 ---
-Human edition: https://beattheheat.asia/atlas/india/uttar-pradesh/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/atlas/india/uttar-pradesh/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

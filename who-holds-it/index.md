@@ -1,5 +1,5 @@
 Title: Who holds it up
-Address: https://beattheheat.asia/who-holds-it/
+Address: https://commonshade.asia/who-holds-it/
 Updated: 2026-11-19
 Licence: CC BY 4.0
 
@@ -9,9 +9,9 @@ Who could carry it to people?
 
 For each action, who could permit it, pay for it, deliver it and check it, with the organisations already at work and the parts where we found no one yet.
 
-**Then:** [See all 389 organisations](https://beattheheat.asia/heat-network/)
+**Then:** [See all 389 organisations](https://commonshade.asia/heat-network/)
 
-[Next stop: How could a few grants work together?](https://beattheheat.asia/build/)
+[Next stop: How could a few grants work together?](https://commonshade.asia/build/)
 
 Act
 
@@ -29,11 +29,11 @@ The organisations shown are those whose published work relates to each action. I
 
 - **No scores, no comparisons**Counts describe our research, not anyone’s performance. Organisations are never ranked against each other.
 
-- **Help fill the gaps**If you hold one of these parts, or know who does, [please tell us](https://beattheheat.asia/corrections/) and we will add it with credit.
+- **Help fill the gaps**If you hold one of these parts, or know who does, [please tell us](https://commonshade.asia/corrections/) and we will add it with credit.
 
-People in the same street, market or workplace share the same hot afternoon, but not the same exposure, money, rights or say over what changes. Shared consequences do not make responsibility equal, and they do not create agreement on their own. Protection tends to hold better when the people most exposed take a real part in decisions: organising, negotiating, and bringing what they know about their own day. [Follow one market through a hot season](https://beattheheat.asia/shared-heat/).
+People in the same street, market or workplace share the same hot afternoon, but not the same exposure, money, rights or say over what changes. Shared consequences do not make responsibility equal, and they do not create agreement on their own. Protection tends to hold better when the people most exposed take a real part in decisions: organising, negotiating, and bringing what they know about their own day. [Follow one market through a hot season](https://commonshade.asia/shared-heat/).
 
-[Make it work together](https://beattheheat.asia/together/): agree who does what in one place · [The heat network](https://beattheheat.asia/heat-network/): every organisation · [Worked plans](https://beattheheat.asia/worked-plans/)
+[Make it work together](https://commonshade.asia/together/): agree who does what in one place · [The heat network](https://commonshade.asia/heat-network/): every organisation · [Worked plans](https://commonshade.asia/worked-plans/)
 
 ---
-Human edition: https://beattheheat.asia/who-holds-it/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/who-holds-it/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,11 +1,11 @@
 Title: Village information groups that pass on heat alerts: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/village-alert-group/
+Address: https://commonshade.asia/living-knowledge/village-alert-group/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A village council in Jodhpur district runs an informal group called Sajag to pass on weather updates; when the state meteorological department warns of heat, scheme hours are adjusted and residents told to drink water. Older people without smartphones may miss such messages.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Village information groups that pass on heat alerts
 
@@ -27,7 +27,7 @@ Members are mainly workers, labourers and shopkeepers; messages are meant to rea
 
 **Heat type**: Dry heat
 
-**Family**: [Local ways of passing on heat warnings](https://beattheheat.asia/living-knowledge/family/local-warning/)
+**Family**: [Local ways of passing on heat warnings](https://commonshade.asia/living-knowledge/family/local-warning/)
 
 **Knowledge category**: Local adaptation. A contemporary village arrangement described by a village council head.
 
@@ -87,29 +87,29 @@ The sources for this practice do not describe who can or cannot use it, such as 
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Back changed hours with rules that protect earnings and paid rest.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Back changed hours with rules that protect earnings and paid rest.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Shift public works hours on heat alerts, as some villages already do; keep transport running early and late.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Shift public works hours on heat alerts, as some villages already do; keep transport running early and late.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Plan sites with shaded rest areas.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Plan sites with shaded rest areas.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Change hours only with pay protected; give paid breaks, shade and water; let workers report heat safely.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Change hours only with pay protected; give paid breaks, shade and water; let workers report heat safely.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Use alerts to reach outdoor workers.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Use alerts to reach outdoor workers.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Move outdoor activities out of the hottest hours.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Move outdoor activities out of the hottest hours.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Hearing heat warnings through neighbours in Ahmedabad's slums](https://beattheheat.asia/living-knowledge/neighbour-warnings/)
+- Analogue [Hearing heat warnings through neighbours in Ahmedabad's slums](https://commonshade.asia/living-knowledge/neighbour-warnings/)
 **What matches:** Both carry an official heat warning the last step to households through local relationships.
 
 **What differs:** Word of mouth among neighbours in Ahmedabad's slums, measured in a survey; a village council's phone group in Jodhpur district, described in interviews. The phone group misses people without smartphones; word of mouth can miss isolated or newly arrived households.
@@ -124,7 +124,7 @@ Common Shade's comparison of the two records' own fields and sources.
 
 ## Related on Common Shade
 
-- [Plan a heat response](https://beattheheat.asia/plan/)
+- [Plan a heat response](https://commonshade.asia/plan/)
 
 ## Sources
 
@@ -136,18 +136,18 @@ Exploratory descriptive qualitative study: 3 focus groups, 11 in-depth and 5 key
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- What applies to a workplace in heat?[Read the workplace heat law guide](https://beattheheat.asia/act/workplace-heat-law/)
-- What else is documented for heat in India?[Read the India heat snapshot](https://beattheheat.asia/countries/india/)
+- What applies to a workplace in heat?[Read the workplace heat law guide](https://commonshade.asia/act/workplace-heat-law/)
+- What else is documented for heat in India?[Read the India heat snapshot](https://commonshade.asia/countries/india/)
 
-Terms used for this record in the Heat Taxonomy: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/village-alert-group/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/village-alert-group/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

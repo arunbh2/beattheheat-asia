@@ -1,5 +1,5 @@
 Title: Choose what to measure
-Address: https://beattheheat.asia/plan/investment/indicators/
+Address: https://commonshade.asia/plan/investment/indicators/
 Updated: 2026-12-14
 Licence: CC BY 4.0
 
@@ -1709,7 +1709,7 @@ Full definition
 
 A blank value is never read as zero. A baseline or target stays pending until the team sets it. No sample values are shown.
 
-[How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
+[How this assessment works](https://commonshade.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
 
 ---
-Human edition: https://beattheheat.asia/plan/investment/indicators/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/plan/investment/indicators/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

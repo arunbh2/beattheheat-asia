@@ -59,7 +59,7 @@
     { "id": "linkedin", "name": "LinkedIn", "label": "Common Shade on LinkedIn", "url": "https://www.linkedin.com/company/commonshade-asia/", "verified": "blocked: LinkedIn refused automated requests (27 November 2026); the link is kept as supplied" }
   ],
   "rights": {
-    "content": "The site’s text, data, films and illustrations are shared under CC BY 4.0: credit “Common Shade” with a link to https://beattheheat.asia, and say if you made changes.",
+    "content": "The site’s text, data, films and illustrations are shared under CC BY 4.0: credit “Common Shade” with a link to https://commonshade.asia, and say if you made changes.",
     "logo": "No licence for the Common Shade name and logo has been published, and the site’s licence file lists names, logos and trademarks among what CC BY 4.0 does not cover. Use the logo to refer or link to Common Shade.",
     "voice": "The narration voice in the films is LibriTTS (CC BY 4.0), via Piper.",
     "formal": "These are practical notes, not formal brand guidelines. No minimum size, clear space or other formal rule has been set."
@@ -70,7 +70,7 @@
     "Do not crop, recolour, outline, rotate or add effects to the logo.",
     "Choose the version that stays legible: the light-background files on white or cream, the dark-background files on dark colours.",
     "Do not use the logo in a way that suggests Common Shade endorses, funds or partners with an organisation, product or event, unless that has been agreed.",
-    "When you show a film or an image, credit Common Shade and link to beattheheat.asia."
+    "When you show a film or an image, credit Common Shade and link to commonshade.asia."
   ],
   "contact": { "url": "/join/", "label": "Help build Common Shade", "note": "For questions about using the logo or a film, write to Common Shade through the form on" },
   "videos": {

@@ -1,5 +1,5 @@
 Title: Cooling India, read for action
-Address: https://beattheheat.asia/cooling-investment-india/
+Address: https://commonshade.asia/cooling-investment-india/
 Updated: 2026-12-07
 Licence: CC BY 4.0
 
@@ -17,7 +17,7 @@ In short
 
 Who in India has cooling, and where could investment go? The World Bank's 2022 report on India's cooling sector, read for action: the India Cooling Action Plan, investment opportunities with figures kept in the report's frame, limits, every reference checked, and a meeting sheet for your role.
 
-[Open in WhatsApp](https://wa.me/?text=Who%20in%20India%20has%20cooling%2C%20and%20where%20could%20investment%20go%3F%20The%20World%20Bank's%202022%20report%20on%20India's%20cooling%20sector%2C%20read%20for%20action%3A%20the%20India%20Cooling%20Action%20Plan%2C%20investment%20opportunities%20with%20figures%20kept%20in%20the%20report's%20frame%2C%20limits%2C%20every%20reference%20checked%2C%20and%20a%20meeting%20sheet%20for%20your%20role.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Fcooling-investment-india%2F)[Print a two-page sheet](https://beattheheat.asia/print/cooling-investment-india/)
+[Open in WhatsApp](https://wa.me/?text=Who%20in%20India%20has%20cooling%2C%20and%20where%20could%20investment%20go%3F%20The%20World%20Bank's%202022%20report%20on%20India's%20cooling%20sector%2C%20read%20for%20action%3A%20the%20India%20Cooling%20Action%20Plan%2C%20investment%20opportunities%20with%20figures%20kept%20in%20the%20report's%20frame%2C%20limits%2C%20every%20reference%20checked%2C%20and%20a%20meeting%20sheet%20for%20your%20role.%0A%0Ahttps%3A%2F%2Fcommonshade.asia%2Fcooling-investment-india%2F)[Print a two-page sheet](https://commonshade.asia/print/cooling-investment-india/)
 
 ## Use this report in a meeting
 
@@ -95,7 +95,7 @@ Common Shade's reading, not the report's
 
 Read beside the low share of homes with air conditioning, the report's emphasis on thermal comfort in affordable housing, passive design in planning and efficient fans points to protection that reaches most households first. That is Common Shade's reading: the report's own figures are by sector, and it does not set a share of households that will still lack air conditioning in 2040.
 
-[Cooling options compared](https://beattheheat.asia/cooling-options/) · [Solutions library](https://beattheheat.asia/solutions/) · [Businesses offering protection](https://beattheheat.asia/heat-economy/businesses/) · [The funding landscape](https://beattheheat.asia/heat-economy/money/) · [Living Knowledge](https://beattheheat.asia/living-knowledge/) · [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/)
+[Cooling options compared](https://commonshade.asia/cooling-options/) · [Solutions library](https://commonshade.asia/solutions/) · [Businesses offering protection](https://commonshade.asia/heat-economy/businesses/) · [The funding landscape](https://commonshade.asia/heat-economy/money/) · [Living Knowledge](https://commonshade.asia/living-knowledge/) · [The wet-bulb wall](https://commonshade.asia/wet-bulb-wall/)
 
 ## In numbers, for your country
 
@@ -138,17 +138,17 @@ Every country's figures are listed below; with JavaScript on, choose one.
 - **Access to electricity:** 100% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
 - **Urban population:** 62.8% (2025) World Bank. Each country defines urban in its own way.
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/) · [Country snapshots](https://commonshade.asia/countries/)
 
 ## Moving now
 
 Developments Common Shade follows on Signals under Cooling, newest step first, each with how far its evidence reaches.
 
-- [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
-- [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
-- [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
+- [EESL's efficient fans and air conditioners](https://commonshade.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
+- [Green public procurement for room air conditioners in ASEAN](https://commonshade.asia/signals/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
+- [Haryana's first cold-chain development policy](https://commonshade.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
 
-[Cooling on Signals](https://beattheheat.asia/signals/?topic=cooling)
+[Cooling on Signals](https://commonshade.asia/signals/?topic=cooling)
 
 ## Limits
 
@@ -290,4 +290,4 @@ Opened and checked: 23 · Not yet confirmed: 32 · No link found: 70
 - South Africa Pioneers Innovative Wildlife Conservation Bond to Protect Black Rhinos and Support Local Communities 2022 · No link found
 
 ---
-Human edition: https://beattheheat.asia/cooling-investment-india/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cooling-investment-india/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,11 +1,11 @@
 Title: Who can act?
-Address: https://beattheheat.asia/when-the-rains-fail/who-can-act/
+Address: https://commonshade.asia/when-the-rains-fail/who-can-act/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Four plans for a village after a dry season: which part is missing, which office to ask, what paper to ask for, and what shows that help arrived.
 
-[Act](https://beattheheat.asia/act/) · [When the rains fail](https://beattheheat.asia/when-the-rains-fail/)
+[Act](https://commonshade.asia/act/) · [When the rains fail](https://commonshade.asia/when-the-rains-fail/)
 
 # Who can act?
 
@@ -13,7 +13,7 @@ Which part is missing, who could provide it, and what would show that it arrived
 
 The village and its amounts are made up. The rules come from public documents, mostly for Maharashtra, read on 23 December 2026. This page can’t say that anyone will be given money.
 
-Is the question about one family’s money? [See what a late payment does](https://beattheheat.asia/when-the-rains-fail/money-in-time/).
+Is the question about one family’s money? [See what a late payment does](https://commonshade.asia/when-the-rains-fail/money-in-time/).
 
 ## Pick the plan closest to yours
 
@@ -72,7 +72,7 @@ If water reaches the upper tap in full and people still go without, look at turn
 
 The upkeep is due again, whether or not the tank fills. Ask who pays in a year with no crop.
 
-[Check this plan in “Will it work here?”](https://beattheheat.asia/plan/will-it-work-here/#tank)
+[Check this plan in “Will it work here?”](https://commonshade.asia/plan/will-it-work-here/#tank)
 
 ### The feed is paid for, but it arrives after the store is empty
 
@@ -131,7 +131,7 @@ If half the order can come by 10 May, there are no empty days. If the poorest ke
 
 The store starts the next summer empty unless someone has paid to fill it. Buying feed twice isn’t a store that lasts.
 
-[Check this plan in “Will it work here?”](https://beattheheat.asia/plan/will-it-work-here/#fodder)
+[Check this plan in “Will it work here?”](https://commonshade.asia/plan/will-it-work-here/#fodder)
 
 ### The order makes a profit, and there’s no cash to fill it
 
@@ -197,7 +197,7 @@ If the buyer pays half on delivery, most of the wait goes. If the women who’d 
 
 Vegetables cost more and water is short. Ask what the group could make in a dry year, and whether anyone would buy it.
 
-[Check this plan in “Will it work here?”](https://beattheheat.asia/plan/will-it-work-here/#food)
+[Check this plan in “Will it work here?”](https://commonshade.asia/plan/will-it-work-here/#food)
 
 ### The pump is free, and the well is still low
 
@@ -257,7 +257,7 @@ One thing to try that needs no extra pumping: a crop that uses less water, or sh
 
 A well that has had two dry years gives the least water just when the pump is wanted most. Decide now who stops first.
 
-[Check this plan in “Will it work here?”](https://beattheheat.asia/plan/will-it-work-here/#solar)
+[Check this plan in “Will it work here?”](https://commonshade.asia/plan/will-it-work-here/#solar)
 
 ## How far has the help got?
 
@@ -331,7 +331,7 @@ Banks | Change the dates of a crop loan, if the farmer agrees. [Source](#ev-loan
 State finance and public lenders | Fund a public work through a department. | Pay a family’s bill. |
 Private buyers | Pay part on delivery, and write down the date for the rest. | Count as a payment until they pay. |
 Company giving (CSR) | Fund a named part, through a registered body. [Source](#ev-siltCombine)
-[What Indian CSR rules say](https://beattheheat.asia/understand/csr/) | Fill a gap nobody has described, or run the service for ever. |
+[What Indian CSR rules say](https://commonshade.asia/understand/csr/) | Fill a gap nobody has described, or run the service for ever. |
 Local organisations | Go with people to an office, and check who was missed. | Sign for someone. |
 Groundwater survey office | Say what class the area is in, and what the well has done. [Source](#ev-pumpPapers) | Promise water in one well. |
 
@@ -346,7 +346,7 @@ If a link is broken or an order has run out, take the title and date to the offi
 
 Three one-page sheets to print and fill in by hand.
 
-[One plan, one hour, one next step](https://beattheheat.asia/print/who-can-act-meeting/)[Register: who pays for which part](https://beattheheat.asia/print/funding-register/)[What is paid for, and what isn’t](https://beattheheat.asia/print/funding-note/)
+[One plan, one hour, one next step](https://commonshade.asia/print/who-can-act-meeting/)[Register: who pays for which part](https://commonshade.asia/print/funding-register/)[What is paid for, and what isn’t](https://commonshade.asia/print/funding-note/)
 
 ## What this page can’t do
 
@@ -395,7 +395,7 @@ Read the 29 findings
 
 ## Where to go next
 
-- Ready to go and look?[Prepare a short field visit](https://beattheheat.asia/plan/field-check/)
+- Ready to go and look?[Prepare a short field visit](https://commonshade.asia/plan/field-check/)
 
 ---
-Human edition: https://beattheheat.asia/when-the-rains-fail/who-can-act/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/when-the-rains-fail/who-can-act/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

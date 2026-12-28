@@ -1,11 +1,11 @@
 Title: White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/cool-roof-views-africa/
+Address: https://commonshade.asia/living-knowledge/cool-roof-views-africa/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Before cool roof trials in rural Burkina Faso and peri-urban South Africa, residents said they would welcome a cooler home but named the conditions: a price people without work can pay, a coating that lasts, local production and upkeep they can do themselves. In Umlazi, homes wit
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up
 
@@ -25,7 +25,7 @@ In Nouna, focus groups judged a cool roof acceptable if it was affordable, effec
 
 **Heat type**: Dry heat, Humid heat
 
-**Family**: [Earth, lime and thatch in homes](https://beattheheat.asia/living-knowledge/family/earth-lime-thatch/)
+**Family**: [Earth, lime and thatch in homes](https://commonshade.asia/living-knowledge/family/earth-lime-thatch/)
 
 **Knowledge category**: Local adaptation. A modern coating discussed before trials, recorded here for what residents say would let them use it; not a traditional practice.
 
@@ -83,11 +83,11 @@ Where: Methods. Source: [Frontiers in Climate: "The heat really troubles us": co
 
 ## Who can use it, as the sources show
 
-- People in slums and informal settlements The source shows limits for this group [Condition: income that does not stop when people protect themselves](https://beattheheat.asia/living-knowledge/conditions/#income)In Umlazi, residents said the cost of paint may put cool roofs out of reach of those most in need, since most people were unemployed.
+- People in slums and informal settlements The source shows limits for this group [Condition: income that does not stop when people protect themselves](https://commonshade.asia/living-knowledge/conditions/#income)In Umlazi, residents said the cost of paint may put cool roofs out of reach of those most in need, since most people were unemployed.
 
 From claim: Umlazi participants felt the current cost of paint may make the intervention inaccessible to those most in need of it, as most people were unemployed.
 
-- People in slums and informal settlements The source shows limits for this group [Condition: secure tenure, or changes a household can take with it](https://beattheheat.asia/living-knowledge/conditions/#tenure)Residents asked whether a coating would suit informal homes that lack traditional roofs.
+- People in slums and informal settlements The source shows limits for this group [Condition: secure tenure, or changes a household can take with it](https://commonshade.asia/living-knowledge/conditions/#tenure)Residents asked whether a coating would suit informal homes that lack traditional roofs.
 
 From claim: Umlazi participants questioned whether cool roofs would suit existing informal housing structures lacking traditional roofs.
 
@@ -117,29 +117,29 @@ Each line comes from one of this record's checked claims. A group not listed her
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Ask in procurement for measured indoor temperatures and maintenance plans; involve residents in design.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Ask in procurement for measured indoor temperatures and maintenance plans; involve residents in design.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Keep and pass on local skills; get qualified structural, fire and moisture checks before retrofits.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Keep and pass on local skills; get qualified structural, fire and moisture checks before retrofits.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Not usually the decision-maker.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Not usually the decision-maker.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Ask about home heat at visits, especially for older and ill people.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Ask about home heat at visits, especially for older and ill people.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
+- Analogue [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://commonshade.asia/living-knowledge/plan-light-roofs/)
 **What matches:** Both concern light or reflective coats on the roofs of low-income homes to keep rooms cooler, and both name cost and tenure as deciding who can use them.
 
 **What differs:** Nouna and Umlazi record residents' views before any roof was painted; Ahmedabad measured indoor temperature in slum homes under reflective paint. Umlazi residents doubted that homes without proper roofs could take a coating; in Ahmedabad the source notes the roofs can be taken down and moved, which helps households without secure tenure.
@@ -155,7 +155,7 @@ Common Shade's comparison of the two records' own fields and sources.
 
 ## Related on Common Shade
 
-- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating) (solutions library: performance evidence)
+- [Solar-reflective roof coatings](https://commonshade.asia/solutions/#passive_cool_roof_coating) (solutions library: performance evidence)
 
 ## Sources
 
@@ -170,17 +170,17 @@ Qualitative pilot study with focus groups and visual aids of cool roofs. Umlazi,
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- How do passive cooling and air conditioning compare?[Read the cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- How do passive cooling and air conditioning compare?[Read the cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes); [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes); [Dry heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/cool-roof-views-africa/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/cool-roof-views-africa/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

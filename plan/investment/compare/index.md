@@ -1,5 +1,5 @@
 Title: Compare investment options
-Address: https://beattheheat.asia/plan/investment/compare/
+Address: https://commonshade.asia/plan/investment/compare/
 Updated: 2026-12-22
 Licence: CC BY 4.0
 
@@ -96,7 +96,7 @@ Shade, airflow and building design | Everyone in the building | Up to 8°C lower
 A fan with its own battery | One or two people close to it | Described as running more than ten hours on a charge. [UN Environment Programme (2025)](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf) | A charged battery, and a new one when it wears out | The user | Hours it ran in the last three outages |
 A community cooling space | People who can reach it and stay | A manual that plans for a generator and lamps; no measured result. [German Red Cross and Viet Nam Red Cross (2021)](https://www.drk.de/fileadmin/user_upload/02_Hilfe_weltweit/023_Was_wir_tun/Gesundheit/Community_Cooling_Centre_Manual.pdf) | Staff, water, opening hours and backup power | The host, long after the opening day | Who came, who did not, and why |
 
-[Open a blank sheet to print](https://beattheheat.asia/print/heat-check-power-cut/)
+[Open a blank sheet to print](https://commonshade.asia/print/heat-check-power-cut/)
 
 ## 3. Evidence for each criterion
 
@@ -174,9 +174,9 @@ The tests below (each weight times 0.8 and 1.2, each criterion left out, ranges 
 
 **More evidence needed**: Some weighted values are unknown, or totals are indistinguishable at the precision shown.
 
-[Review the funding case](https://beattheheat.asia/plan/investment/review/) Optional: what the money for the chosen option would change, and what could still stop it working.
+[Review the funding case](https://commonshade.asia/plan/investment/review/) Optional: what the money for the chosen option would change, and what could still stop it working.
 
-[How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
+[How this assessment works](https://commonshade.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
 
 ---
-Human edition: https://beattheheat.asia/plan/investment/compare/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/plan/investment/compare/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

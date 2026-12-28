@@ -1,11 +1,11 @@
 Title: Walk the market together
-Address: https://beattheheat.asia/market-heat/worksheet/
+Address: https://commonshade.asia/market-heat/worksheet/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A one-page printable heat check for vendor associations, women's collectives, market committees and ward teams: six quick checks, a protection check before any upgrade, and three steps for the next 30 days.
 
-[← Back to Heat in markets and street vending](https://beattheheat.asia/market-heat/#worksheet) ·
+[← Back to Heat in markets and street vending](https://commonshade.asia/market-heat/#worksheet) ·
 
 # Walk the market together: a heat check for street vendors, porters and market teams
 
@@ -38,11 +38,11 @@ Action we want to try | Who in the market leads | Who else needs to agree or hel
 2. | | | |
 3. | | | |
 
-Adapted from Common Shade, Heat in markets and street vending. Free to copy, translate and print with your own association's name, under CC BY 4.0. Source: beattheheat.asia/market-heat/
+Adapted from Common Shade, Heat in markets and street vending. Free to copy, translate and print with your own association's name, under CC BY 4.0. Source: commonshade.asia/market-heat/
 
 ## Where to go next
 
-- Planning a visit before money is committed?[Prepare a short field visit](https://beattheheat.asia/plan/field-check/)
+- Planning a visit before money is committed?[Prepare a short field visit](https://commonshade.asia/plan/field-check/)
 
 ---
-Human edition: https://beattheheat.asia/market-heat/worksheet/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/market-heat/worksheet/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

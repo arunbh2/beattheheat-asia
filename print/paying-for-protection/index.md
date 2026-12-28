@@ -1,6 +1,6 @@
 Title: Paying for heat protection | Common Shade one-pager
-Address: https://beattheheat.asia/print/paying-for-protection/
-Updated: 2026-12-27
+Address: https://commonshade.asia/print/paying-for-protection/
+Updated: 2026-12-28
 Licence: CC BY 4.0
 
 > Protection only works if someone pays for it, the money arrives in time, and it is still there next season.
@@ -80,13 +80,13 @@ These reports describe how insurance is regulated, designed and delivered in Asi
 - SEADRIF, 2025: lessons from Laos. [seadrif.org/wp-content/uploads/2025/11/IDF_Case_Study_SEADRIF_Laos_2025.pdf](https://seadrif.org/wp-content/uploads/2025/11/IDF_Case_Study_SEADRIF_Laos_2025.pdf)
 - WTW, November 2025: Willis and Rare launch insurance for fishers in the Philippines. [wtwco.com/en-my/news/2025/11/willis-and-rare-partners-to-launch-innovative-insurance-solution-for-fishers-in-the-philippines](https://www.wtwco.com/en-my/news/2025/11/willis-and-rare-partners-to-launch-innovative-insurance-solution-for-fishers-in-the-philippines)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/finance
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/finance
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-27; check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-28; check the live page for updates.
 
-beattheheat.asia/finance
+commonshade.asia/finance
 
 ---
-Human edition: https://beattheheat.asia/print/paying-for-protection/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/paying-for-protection/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

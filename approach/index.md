@@ -1,5 +1,5 @@
 Title: How Common Shade sees heat
-Address: https://beattheheat.asia/approach/
+Address: https://commonshade.asia/approach/
 Updated: 2026-12-12
 Licence: CC BY 4.0
 
@@ -19,7 +19,7 @@ A shared map for everyone working to protect people from extreme heat in South a
 
 One hot night costs sleep; lost sleep costs a shift; a lost shift costs a repayment. The map follows these links, so protection can be aimed where a cycle breaks.
 
-[The map](https://beattheheat.asia/story/#explore)
+[The map](https://commonshade.asia/story/#explore)
 
 - 2
 
@@ -27,7 +27,7 @@ One hot night costs sleep; lost sleep costs a shift; a lost shift costs a repaym
 
 A shaded rest point needs land, water, someone to open it and money to keep it going, and each belongs to a different body. Protection reaches people only when every part holds.
 
-[Make it work together](https://beattheheat.asia/together/)
+[Make it work together](https://commonshade.asia/together/)
 
 - 3
 
@@ -35,7 +35,7 @@ A shaded rest point needs land, water, someone to open it and money to keep it g
 
 A hot day ties people together through the places, work and services they share, without giving them the same exposure or the same say over those conditions. Protection lasts when the people who depend on a shared arrangement help shape it, and someone is responsible for keeping it going.
 
-[Who shares the heat](https://beattheheat.asia/shared-heat/)
+[Who shares the heat](https://commonshade.asia/shared-heat/)
 
 - 4
 
@@ -43,7 +43,7 @@ A hot day ties people together through the places, work and services they share,
 
 The damage of heat is widely reported. The question asked less often is how protection is organised, paid for and kept going: who pays, who decides, who checks.
 
-[How heat is reported](https://beattheheat.asia/how-heat-is-reported/)
+[How heat is reported](https://commonshade.asia/how-heat-is-reported/)
 
 - 5
 
@@ -51,7 +51,7 @@ The damage of heat is widely reported. The question asked less often is how prot
 
 Every claim says what kind of evidence stands behind it. Known means measured in a study, or set out in an official record; models and projections are inferred; reports not yet confirmed are uncertain. An official record can show that a rule, plan or scheme exists and what it promises. Whether it was carried out, or worked, takes an evaluation or an independent report: where none is cited, read the claim as saying only that it exists.
 
-[Sources and references](https://beattheheat.asia/sources/)
+[Sources and references](https://commonshade.asia/sources/)
 
 - 6
 
@@ -59,7 +59,7 @@ Every claim says what kind of evidence stands behind it. Known means measured in
 
 Common Shade is built with the people who use it. When something here is wrong, unfair or unclear, we say sorry, correct it in the open and keep a record of what changed.
 
-[Corrections](https://beattheheat.asia/corrections/)
+[Corrections](https://commonshade.asia/corrections/)
 
 - 7
 
@@ -67,7 +67,7 @@ Common Shade is built with the people who use it. When something here is wrong, 
 
 Where the research found nothing, the site says so plainly. A gap describes what we found, never a fault of any country, city or organisation.
 
-[The heat network](https://beattheheat.asia/heat-network/)
+[The heat network](https://commonshade.asia/heat-network/)
 
 ## Connected by the heat
 
@@ -94,7 +94,7 @@ When something is said to build resilience, it helps to ask:
 - Who is responsible for keeping it going?
 - Who could still be left out, or end up paying more?
 
-[Follow one market through a hot season](https://beattheheat.asia/shared-heat/)
+[Follow one market through a hot season](https://commonshade.asia/shared-heat/)
 
 ## How we check facts
 
@@ -109,7 +109,7 @@ When something is said to build resilience, it helps to ask:
 
 ## An open collaborative
 
-Common Shade is free to use, share and adapt under CC BY 4.0. It grows with the people who use it: corrections, studies, plans and data are welcome, and contributions are credited. [Help build Common Shade](https://beattheheat.asia/join/) · [Cite and reuse](https://beattheheat.asia/cite/)
+Common Shade is free to use, share and adapt under CC BY 4.0. It grows with the people who use it: corrections, studies, plans and data are welcome, and contributions are credited. [Help build Common Shade](https://commonshade.asia/join/) · [Cite and reuse](https://commonshade.asia/cite/)
 
 ---
-Human edition: https://beattheheat.asia/approach/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/approach/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

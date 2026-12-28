@@ -1,17 +1,17 @@
 Title: Heat alerts in 2,817 United States counties were studied against deaths… · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-01/
+Address: https://commonshade.asia/evidence/heat-taxonomy/assertion/h63c-01/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Heat alerts in 2,817 United States counties were studied against deaths and hospital stays among older people.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Evidence statement
 
 # Heat alerts in 2,817 United States counties were studied against deaths and hospital stays among older people.
 
-[Heat early warning service](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/) was studied in [Effectiveness of heat alerts in 2,817 counties of the United States](https://europepmc.org/article/PMC/PMC11549953) (Environment International, 2021).
+[Heat early warning service](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000122/) was studied in [Effectiveness of heat alerts in 2,817 counties of the United States](https://europepmc.org/article/PMC/PMC11549953) (Environment International, 2021).
 
 **Subject**: CS-C-000122
 
@@ -43,15 +43,15 @@ The ID and URI stay the same in every edition. A change to the statement's words
 
 **URI**: https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ah63c-01
 
-**This page**: [https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-01/](https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-01/)
+**This page**: [https://commonshade.asia/evidence/heat-taxonomy/assertion/h63c-01/](https://commonshade.asia/evidence/heat-taxonomy/assertion/h63c-01/)
 
 ## How to cite this statement
 
-Common Shade (2026). Evidence statement h63c-01. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-01/
+Common Shade (2026). Evidence statement h63c-01. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://commonshade.asia/evidence/heat-taxonomy/assertion/h63c-01/
 
 ## If something here is wrong
 
-Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://beattheheat.asia/corrections/).
+Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://commonshade.asia/corrections/).
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-01/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/assertion/h63c-01/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

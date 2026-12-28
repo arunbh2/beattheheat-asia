@@ -1,5 +1,5 @@
 Title: Heat Safety Charter for Apartment Workers (Bengaluru): Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/heatwatch_apartment_charter/
+Address: https://commonshade.asia/heat-tools/heatwatch_apartment_charter/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ HeatWatch Foundation and the Bangalore Apartment Federation, with support from t
 **Important limit:** No adoption figures were found.
 
 [View source / access information](https://www.heatwatch.in/blogs/heat-safety-charter-for-workers-in-apartments)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=heatwatch_apartment_charter#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=heatwatch_apartment_charter#compare)
 
 ## What decision it helps with
 
@@ -90,7 +90,7 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [/cities/bengaluru/who-is-doing-what/](https://beattheheat.asia/cities/bengaluru/who-is-doing-what/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [/cities/bengaluru/who-is-doing-what/](https://commonshade.asia/cities/bengaluru/who-is-doing-what/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/heatwatch_apartment_charter/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/heatwatch_apartment_charter/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

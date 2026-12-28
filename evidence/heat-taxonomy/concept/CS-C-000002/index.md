@@ -1,11 +1,11 @@
 Title: Heatwave · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000002/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Heatwave: A spell of unusually hot weather lasting at least two to three days with a noticeable effect on people, measured against local thresholds rather than one universal number.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of heat
 
@@ -25,7 +25,7 @@ Records classified with this term by a recorded decision: 11 in all. A classific
 
 ### Other records (11)
 
-- [Heatwave](https://beattheheat.asia/glossary/#heatwave)
+- [Heatwave](https://commonshade.asia/glossary/#heatwave)
 The record's own id field reads "heatwave", which the lookup maps to Heatwave. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 - The heatwave behind South Asia’s first city heat plan
 Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
@@ -56,13 +56,13 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Ambient extreme heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000001/)
+- [Ambient extreme heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000001/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Departure from normal temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000017/)
+- [Departure from normal temperature](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000017/)
 
 Narrower
 
@@ -80,7 +80,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/#heatwave)
+- [The glossary entry](https://commonshade.asia/glossary/#heatwave)
 
 ## What this edition does not answer yet
 
@@ -99,7 +99,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -109,7 +109,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/), identifier CS-C-000002
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000002&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000002 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000002&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000002 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000002/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

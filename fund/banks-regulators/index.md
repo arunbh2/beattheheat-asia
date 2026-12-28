@@ -1,11 +1,11 @@
 Title: Banks, microfinance and regulators: how financial supervision sees extreme heat
-Address: https://beattheheat.asia/fund/banks-regulators/
+Address: https://commonshade.asia/fund/banks-regulators/
 Updated: 2026-12-14
 Licence: CC BY 4.0
 
 > How central banks, banks, microfinance institutions and insurance regulators in South and Southeast Asia treat extreme heat, line by line in their own checked words, with instruments already working, Common Shade's reading of what supervision does not yet see, labelled proposals and every document with its check.
 
-[Fund Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
+[Fund Institutional and system lenses](https://commonshade.asia/understand/#lenses)
 
 # Banks, microfinance and regulators: how financial supervision sees extreme heat
 
@@ -19,7 +19,7 @@ In short
 
 How do central banks, lenders, microfinance institutions and insurance regulators see extreme heat? Their own checked words, the instruments already working, and a tool that walks a supervisor, lender, insurer or investor through where heat enters a loan or an investment. Nothing here is financial advice.
 
-[Open in WhatsApp](https://wa.me/?text=How%20do%20central%20banks%2C%20lenders%2C%20microfinance%20institutions%20and%20insurance%20regulators%20see%20extreme%20heat%3F%20Their%20own%20checked%20words%2C%20the%20instruments%20already%20working%2C%20and%20a%20tool%20that%20walks%20a%20supervisor%2C%20lender%2C%20insurer%20or%20investor%20through%20where%20heat%20enters%20a%20loan%20or%20an%20investment.%20Nothing%20here%20is%20financial%20advice.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Ffund%2Fbanks-regulators%2F)[Print a two-page sheet](https://beattheheat.asia/print/banks-regulators/)
+[Open in WhatsApp](https://wa.me/?text=How%20do%20central%20banks%2C%20lenders%2C%20microfinance%20institutions%20and%20insurance%20regulators%20see%20extreme%20heat%3F%20Their%20own%20checked%20words%2C%20the%20instruments%20already%20working%2C%20and%20a%20tool%20that%20walks%20a%20supervisor%2C%20lender%2C%20insurer%20or%20investor%20through%20where%20heat%20enters%20a%20loan%20or%20an%20investment.%20Nothing%20here%20is%20financial%20advice.%0A%0Ahttps%3A%2F%2Fcommonshade.asia%2Ffund%2Fbanks-regulators%2F)[Print a two-page sheet](https://commonshade.asia/print/banks-regulators/)
 
 On this page
 
@@ -90,10 +90,10 @@ Some instruments that reach people facing heat already exist. Each is described 
 
 Common Shade's reading, not the documents'
 
-- In the supervisory documents read here, heat is often named among physical risks, but the exercises that turn risk into numbers mostly model floods and cyclones. A hot season that cuts earnings for weeks does not look like a flood on a balance sheet. [Vicious cycles](https://beattheheat.asia/story/#loops) · [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/)
-- Heat reaches lenders through borrowers' working hours, health and stock. The industry reviews read here name heat beside elections and debt stress, so its own share in missed repayments is not separated out. [When heat reaches lenders, a short film](https://beattheheat.asia/finance/#fin-lenders) · [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/) · [Who is at risk](https://beattheheat.asia/who-is-at-risk/)
-- The lenders closest to people living with heat, small banks, cooperatives and microfinance institutions, sit partly outside the climate rules read here. That is where a heat shock is felt first. [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) · [Who could help a household through a hot season](https://beattheheat.asia/social-protection/)
-- Rules for parametric insurance already exist in the region. Whether a payout reaches a worker in time, and matches the heat that stopped their work, depends on the trigger and the data behind it. [Heat insurance and financial protection](https://beattheheat.asia/paying-when-heat-strikes/insurance/) · [How it works](https://beattheheat.asia/paying-when-heat-strikes/insurance/how-it-works/)
+- In the supervisory documents read here, heat is often named among physical risks, but the exercises that turn risk into numbers mostly model floods and cyclones. A hot season that cuts earnings for weeks does not look like a flood on a balance sheet. [Vicious cycles](https://commonshade.asia/story/#loops) · [Where heat's costs land](https://commonshade.asia/heat-economy/where-costs-land/)
+- Heat reaches lenders through borrowers' working hours, health and stock. The industry reviews read here name heat beside elections and debt stress, so its own share in missed repayments is not separated out. [When heat reaches lenders, a short film](https://commonshade.asia/finance/#fin-lenders) · [Rest without losing income](https://commonshade.asia/rest-without-losing-income/) · [Who is at risk](https://commonshade.asia/who-is-at-risk/)
+- The lenders closest to people living with heat, small banks, cooperatives and microfinance institutions, sit partly outside the climate rules read here. That is where a heat shock is felt first. [Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/) · [Who could help a household through a hot season](https://commonshade.asia/social-protection/)
+- Rules for parametric insurance already exist in the region. Whether a payout reaches a worker in time, and matches the heat that stopped their work, depends on the trigger and the data behind it. [Heat insurance and financial protection](https://commonshade.asia/paying-when-heat-strikes/insurance/) · [How it works](https://commonshade.asia/paying-when-heat-strikes/insurance/how-it-works/)
 
 ## Proposals, not findings
 
@@ -145,27 +145,27 @@ Every country's figures are listed below; with JavaScript on, choose one.
 - **Informal employment, share of all employment:** 63.2% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
 - **Urban population:** 62.8% (2025) World Bank. Each country defines urban in its own way.
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/) · [Country snapshots](https://commonshade.asia/countries/)
 
 ## Moving now
 
 Developments Common Shade follows on Signals under Corporate ESG and reporting and Food and agriculture, newest step first, each with how far its evidence reaches.
 
-- [The EU narrows its corporate due diligence directive](https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026) Adopted, reported · latest development February 2026
-- [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
-- [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
+- [The EU narrows its corporate due diligence directive](https://commonshade.asia/signals/#sig-eu-omnibus-csddd-2026) Adopted, reported · latest development February 2026
+- [Indonesia's bank climate risk assessment](https://commonshade.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
+- [Singapore extends most climate reporting timelines](https://commonshade.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
 
-- [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
-- [Heat, lost wages and kidney symptoms among informal workers in India](https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026) Finding · latest development July 2026
-- [Crop insurance claims still pending](https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026) Finding · latest development July 2026
+- [A heat-tolerant hybrid rice line in IRRI's trials](https://commonshade.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
+- [Heat, lost wages and kidney symptoms among informal workers in India](https://commonshade.asia/signals/#sig-iied-heat-wages-kidney-2026) Finding · latest development July 2026
+- [Crop insurance claims still pending](https://commonshade.asia/signals/#sig-pmfby-pending-claims-2026) Finding · latest development July 2026
 
-[Corporate ESG and reporting on Signals](https://beattheheat.asia/signals/?topic=esg) · [Food and agriculture on Signals](https://beattheheat.asia/signals/?topic=food)
+[Corporate ESG and reporting on Signals](https://commonshade.asia/signals/?topic=esg) · [Food and agriculture on Signals](https://commonshade.asia/signals/?topic=food)
 
 ## Open questions
 
 What the documents read here do not yet measure. Each question is also on the learning agenda, dated, with what could answer it.
 
-- How do hot months change repayment for small borrowers, told apart from elections, debt levels and other pressures? What there is: Industry reviews and rating notes name heat beside other factors; none read here separates heat's share. · [On the learning agenda](https://beattheheat.asia/evidence-map/#q-heat-repayment)
+- How do hot months change repayment for small borrowers, told apart from elections, debt levels and other pressures? What there is: Industry reviews and rating notes name heat beside other factors; none read here separates heat's share. · [On the learning agenda](https://commonshade.asia/evidence-map/#q-heat-repayment)
 
 ## Limits
 
@@ -174,11 +174,11 @@ What the documents read here do not yet measure. Each question is also on the le
 - Figures stay in their source's frame and currency: an allocation is not spending, a target is not an outcome, a fund's size is not money reaching people, and none is added to another or converted.
 - Places, institutions, funds and companies are not compared or ranked, and no document is a measure of a country's preparedness.
 
-The other lenses on money: [Public finance and procurement](https://beattheheat.asia/fund/public-finance/) · [Private capital and markets](https://beattheheat.asia/fund/private-capital/) · Read beside this: [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) · [Heat Opportunities](https://beattheheat.asia/opportunities/) · [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/) · [Institutional and system lenses](https://beattheheat.asia/understand/#lenses) · [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
+The other lenses on money: [Public finance and procurement](https://commonshade.asia/fund/public-finance/) · [Private capital and markets](https://commonshade.asia/fund/private-capital/) · Read beside this: [Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/) · [Heat Opportunities](https://commonshade.asia/opportunities/) · [Heat as an economic risk, read for action](https://commonshade.asia/heat-economic-risk/) · [Institutional and system lenses](https://commonshade.asia/understand/#lenses) · [Corporate ESG and supply chains](https://commonshade.asia/understand/corporate-esg/)
 
 ## The documents, checked one by one
 
-Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 23 of 28 are checked so far; the list is also [open data](https://beattheheat.asia/data/static/finance-and-banking-sources.json).
+Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 23 of 28 are checked so far; the list is also [open data](https://commonshade.asia/data/static/finance-and-banking-sources.json).
 
 - [Circular Letter No. 2015-53: Parametric MicroAgri Insurance Rules](https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2015_53.pdf) Insurance Commission (Republic of the Philippines) · 2015 · Official · Opened and checked
 - Sustainable Finance Policy for Banks and Financial Institutions (SFD Circular No. 03, Oct 2023) Bangladesh Bank (Sustainable Finance Department) · 2023 · Official · Not yet confirmed: could not be checked automatically
@@ -210,4 +210,4 @@ Every document behind this page, with its kind. A document is linked once it ope
 - [Climate Risk and Banking Resilience Assessment (CBRA 2026) & CRMS Banking Guideline 2026](https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Climate-Risk-and-Banking-Resilience-Assessment-2026.aspx) Otoritas Jasa Keuangan (OJK, Indonesia) · 2026 · Official · Opened and checked
 
 ---
-Human edition: https://beattheheat.asia/fund/banks-regulators/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/banks-regulators/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

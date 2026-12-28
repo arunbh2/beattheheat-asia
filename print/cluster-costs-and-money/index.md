@@ -1,5 +1,5 @@
 Title: What it costs, and how far the money has got | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/cluster-costs-and-money/
+Address: https://commonshade.asia/print/cluster-costs-and-money/
 Updated: 2026-10-01
 Licence: CC BY 4.0
 
@@ -51,13 +51,13 @@ What was changed from the plan, and who agreed | |
 
 A finished list isn’t a certificate. The office that gave the money decides what it accepts.
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/when-the-rains-fail/cluster-plan/#pay
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/when-the-rains-fail/cluster-plan/#pay
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/when-the-rains-fail/cluster-plan/#pay
+commonshade.asia/when-the-rains-fail/cluster-plan/#pay
 
 ---
-Human edition: https://beattheheat.asia/print/cluster-costs-and-money/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/cluster-costs-and-money/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

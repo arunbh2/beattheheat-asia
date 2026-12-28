@@ -1,5 +1,5 @@
 Title: Heatwaves that shaped South and Southeast Asia, 1998 to 2026 | Common Shade
-Address: https://beattheheat.asia/heatwaves/
+Address: https://commonshade.asia/heatwaves/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -11,7 +11,7 @@ Licence: CC BY 4.0
 
 **Watch: What makes heat deadly** · 0:20 · narrated, with captions
 
-[Open the Atlas of Asia’s heat](https://beattheheat.asia/atlas/)
+[Open the Atlas of Asia’s heat](https://commonshade.asia/atlas/)
 
 **Watch: Ten heatwaves, 1998 to 2026** · 0:48 · narrated, captions in the picture
 
@@ -23,9 +23,9 @@ Heat struck a coastal state with little past experience of extreme heat, and hos
 
 **What changed:** Odisha wrote its first heat action plan in 1999. The next year, recorded heat deaths fell to 91.
 
-[Where this happens: see it on the Atlas](https://beattheheat.asia/atlas/#odisha1998)
+[Where this happens: see it on the Atlas](https://commonshade.asia/atlas/#odisha1998)
 
-On the map: [Heatstroke and heat exhaustion](https://beattheheat.asia/story/#heatstroke) · [Heat deaths](https://beattheheat.asia/story/#deaths)
+On the map: [Heatstroke and heat exhaustion](https://commonshade.asia/story/#heatstroke) · [Heat deaths](https://commonshade.asia/story/#deaths)
 
 Sources: [Down To Earth: how to fight heat wave the Odisha way](https://www.downtoearth.org.in/environment/how-to-fight-heat-wave-the-odisha-way-49950)
 
@@ -37,9 +37,9 @@ A long spell of heat before the monsoon killed more than 1,300 people in Andhra 
 
 **What changed:** The same region would be hit again, even harder, in 2015.
 
-[Where this happens: see it on the Atlas](https://beattheheat.asia/atlas/#ap2003)
+[Where this happens: see it on the Atlas](https://commonshade.asia/atlas/#ap2003)
 
-On the map: [Heat deaths](https://beattheheat.asia/story/#deaths) · [Informal workers can’t stop work](https://beattheheat.asia/story/#informal)
+On the map: [Heat deaths](https://commonshade.asia/story/#deaths) · [Informal workers can’t stop work](https://commonshade.asia/story/#informal)
 
 Sources: [The Tribune, 8 June 2003](https://www.tribuneindia.com/2003/20030608/main6.htm)
 
@@ -51,9 +51,9 @@ The toll was measured as excess deaths: the deaths above normal for those weeks,
 
 **What changed:** In 2013 Ahmedabad launched South Asia’s first heat action plan: early warnings, prepared hospitals and outreach. An estimated 1,190 deaths a year were later avoided. That figure comes from one before-and-after study: its range runs from 162 to 2,218, and other causes were not ruled out.
 
-[Where this happens: see it on the Atlas](https://beattheheat.asia/atlas/#ahmedabad2010)
+[Where this happens: see it on the Atlas](https://commonshade.asia/atlas/#ahmedabad2010)
 
-On the map: [Heat deaths under-recorded](https://beattheheat.asia/story/#underreport) · [Heat deaths](https://beattheheat.asia/story/#deaths) · [Health systems overwhelmed](https://beattheheat.asia/story/#hsys)
+On the map: [Heat deaths under-recorded](https://commonshade.asia/story/#underreport) · [Heat deaths](https://commonshade.asia/story/#deaths) · [Health systems overwhelmed](https://commonshade.asia/story/#hsys)
 
 Sources: [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
 
@@ -65,9 +65,9 @@ Heat swept India’s south-east in May, then struck Karachi in June.
 
 **What changed:** In the years after, Indian states and cities wrote dozens of heat action plans, and a 2023 review of 37 found that most had yet to secure funding or a vulnerability assessment.
 
-[Where this happens: see it on the Atlas](https://beattheheat.asia/atlas/#southasia2015)
+[Where this happens: see it on the Atlas](https://commonshade.asia/atlas/#southasia2015)
 
-On the map: [Heat deaths](https://beattheheat.asia/story/#deaths) · [Heat protection underfunded](https://beattheheat.asia/story/#underfund)
+On the map: [Heat deaths](https://commonshade.asia/story/#deaths) · [Heat protection underfunded](https://commonshade.asia/story/#underfund)
 
 Sources: [Encyclopaedia Britannica: India–Pakistan heat wave of 2015](https://www.britannica.com/print/article/2028529) · [Centre for Policy Research, 2023: how is India adapting to heatwaves?](https://cprindia.org/briefsreports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action/)
 
@@ -79,9 +79,9 @@ A strong El Niño drove record heat across mainland Southeast Asia. Researchers 
 
 **What changed:** The researchers found that since 1980 every April after an El Niño has set a new temperature record in the region.
 
-[Where this happens: see it on the Atlas](https://beattheheat.asia/atlas/#sea2016)
+[Where this happens: see it on the Atlas](https://commonshade.asia/atlas/#sea2016)
 
-On the map: [Droughts](https://beattheheat.asia/story/#droughts) · [Cooling demand peaks](https://beattheheat.asia/story/#demand)
+On the map: [Droughts](https://commonshade.asia/story/#droughts) · [Cooling demand peaks](https://commonshade.asia/story/#demand)
 
 Sources: [NASA Earth Observatory, 2016](https://earthobservatory.nasa.gov/NaturalHazards/view.php?id=87981) · [University of Texas Institute for Geophysics, on Thirumalai et al., Nature Communications, 2017](https://www.jsg.utexas.edu/news/2017/06/scientists-unravel-how-el-nino-and-global-warming-combine-to-cause-record-breaking-heat-in-southeast-asia/)
 
@@ -93,9 +93,9 @@ Heat arrived in March, before the wheat was ready. Yields fell by an estimated 1
 
 **What changed:** Scientists found climate change made it about 30 times more likely, and about 1 °C hotter.
 
-[Where this happens: see it on the Atlas](https://beattheheat.asia/atlas/#southasia2022)
+[Where this happens: see it on the Atlas](https://commonshade.asia/atlas/#southasia2022)
 
-On the map: [Failing harvests](https://beattheheat.asia/story/#harvests) · [Food price spikes](https://beattheheat.asia/story/#prices) · [Power cuts and grid stress](https://beattheheat.asia/story/#power)
+On the map: [Failing harvests](https://commonshade.asia/story/#harvests) · [Food price spikes](https://commonshade.asia/story/#prices) · [Power cuts and grid stress](https://commonshade.asia/story/#power)
 
 Sources: [World Meteorological Organization, 2022: climate change made the heatwave 30 times more likely](https://public.wmo.int/node/14883) · [Carbon Brief, 2022](https://www.carbonbrief.org/climate-change-made-india-and-pakistans-2022-early-heatwave-30-times-more-likely)
 
@@ -107,9 +107,9 @@ The heat index passed the dangerous 41 °C mark across large parts of South and 
 
 **What changed:** Scientists found it at least 30 times more likely because of climate change, and the heat in Laos and Thailand virtually impossible without it.
 
-[Where this happens: see it on the Atlas](https://beattheheat.asia/atlas/#asia2023)
+[Where this happens: see it on the Atlas](https://commonshade.asia/atlas/#asia2023)
 
-On the map: [Heatstroke and heat exhaustion](https://beattheheat.asia/story/#heatstroke) · [Cooling demand peaks](https://beattheheat.asia/story/#demand)
+On the map: [Heatstroke and heat exhaustion](https://commonshade.asia/story/#heatstroke) · [Cooling demand peaks](https://commonshade.asia/story/#demand)
 
 Sources: [World Weather Attribution, 2023](https://www.worldweatherattribution.org/?p=1870) · [Yale Environment 360, 2023](https://e360.yale.edu/digest/april-2023-heat-wave-india-thailand-climate-change)
 
@@ -121,9 +121,9 @@ Bangladesh closed schools for about 33 million children and the Philippines move
 
 **What changed:** Scientists found climate change made it about 1 °C hotter. Surges in heat deaths were also reported in Thailand and the Philippines.
 
-[Where this happens: see it on the Atlas](https://beattheheat.asia/atlas/#asia2024)
+[Where this happens: see it on the Atlas](https://commonshade.asia/atlas/#asia2024)
 
-On the map: [Schools close in heatwaves](https://beattheheat.asia/story/#schoolclose) · [Learning suffers in hot classrooms](https://beattheheat.asia/story/#learning) · [Heat deaths](https://beattheheat.asia/story/#deaths)
+On the map: [Schools close in heatwaves](https://commonshade.asia/story/#schoolclose) · [Learning suffers in hot classrooms](https://commonshade.asia/story/#learning) · [Heat deaths](https://commonshade.asia/story/#deaths)
 
 Sources: [World Weather Attribution, reported by Down To Earth, 2024](https://www.downtoearth.org.in/news/climate-change/climate-change-responsible-for-over-80-of-temperature-rise-within-asia-last-month-the-hottest-april-ever-wwa-96153) · [Borneo Post (AFP), 2024: Myanmar records 48.2 °C](https://www.theborneopost.com/2024/04/30/myanmar-records-hottest-ever-april-temperature-of-48-2c/) · [NBC News, 2024: school closures in the Philippines and Bangladesh](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485)
 
@@ -135,9 +135,9 @@ On the final day of voting, 33 polling staff died of heat in Uttar Pradesh alone
 
 **What changed:** Central government hospitals were told to set up heatwave units. Officials said the real toll was expected to be higher.
 
-[Where this happens: see it on the Atlas](https://beattheheat.asia/atlas/#india2024)
+[Where this happens: see it on the Atlas](https://commonshade.asia/atlas/#india2024)
 
-On the map: [Public services disrupted](https://beattheheat.asia/story/#elections) · [Heatstroke and heat exhaustion](https://beattheheat.asia/story/#heatstroke) · [Heat deaths under-recorded](https://beattheheat.asia/story/#underreport)
+On the map: [Public services disrupted](https://commonshade.asia/story/#elections) · [Heatstroke and heat exhaustion](https://commonshade.asia/story/#heatstroke) · [Heat deaths under-recorded](https://commonshade.asia/story/#underreport)
 
 Sources: [The Tribune (PTI), 2024: 110 deaths, 40,000 suspected heatstroke cases](https://www.tribuneindia.com/news/india/india-reports-110-deaths-40-000-heatstroke-cases-this-summer-632500/amp) · [AFP via Malay Mail, 2 June 2024](https://www.malaymail.com/amp/news/world/2024/06/02/heatstroke-killed-33-indian-polling-staff-on-last-voting-day-says-state-election-chief/137732)
 
@@ -149,11 +149,11 @@ Fifteen days of heat in late April pushed India’s electricity demand to a reco
 
 **What changed:** Scientists found April heat like this now returns about every five years.
 
-[Where this happens: see it on the Atlas](https://beattheheat.asia/atlas/#southasia2026)
+[Where this happens: see it on the Atlas](https://commonshade.asia/atlas/#southasia2026)
 
-On the map: [Cooling demand peaks](https://beattheheat.asia/story/#demand) · [Droughts](https://beattheheat.asia/story/#droughts)
+On the map: [Cooling demand peaks](https://commonshade.asia/story/#demand) · [Droughts](https://commonshade.asia/story/#droughts)
 
 Sources: [World Weather Attribution, 2026](https://www.worldweatherattribution.org/climate-change-exposes-hundreds-of-millions-to-longer-and-deadlier-pre-monsoon-heat-in-south-asia/) · [Mongabay, 2026](https://news.mongabay.com/short-article/2026/05/climate-change-triples-chance-of-deadly-2026-south-asia-pre-monsoon-heatwave-report/)
 
 ---
-Human edition: https://beattheheat.asia/heatwaves/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heatwaves/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

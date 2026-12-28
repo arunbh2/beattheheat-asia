@@ -1,5 +1,5 @@
 Title: Corporate ESG and supply chains: who counts heat?
-Address: https://beattheheat.asia/understand/corporate-esg/
+Address: https://commonshade.asia/understand/corporate-esg/
 Updated: 2026-12-07
 Licence: CC BY 4.0
 
@@ -19,7 +19,7 @@ In short
 
 When companies report on climate, heat often goes uncounted. A plain-English guide to ESG reporting and extreme heat in Asia: the rules that now ask for numbers, what raters and lenders look at, where heat lands in supply chains, and questions buyers and investors can ask. Not investment advice.
 
-[Open in WhatsApp](https://wa.me/?text=When%20companies%20report%20on%20climate%2C%20heat%20often%20goes%20uncounted.%20A%20plain-English%20guide%20to%20ESG%20reporting%20and%20extreme%20heat%20in%20Asia%3A%20the%20rules%20that%20now%20ask%20for%20numbers%2C%20what%20raters%20and%20lenders%20look%20at%2C%20where%20heat%20lands%20in%20supply%20chains%2C%20and%20questions%20buyers%20and%20investors%20can%20ask.%20Not%20investment%20advice.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Funderstand%2Fcorporate-esg%2F)[Print a two-page sheet](https://beattheheat.asia/print/corporate-esg/)
+[Open in WhatsApp](https://wa.me/?text=When%20companies%20report%20on%20climate%2C%20heat%20often%20goes%20uncounted.%20A%20plain-English%20guide%20to%20ESG%20reporting%20and%20extreme%20heat%20in%20Asia%3A%20the%20rules%20that%20now%20ask%20for%20numbers%2C%20what%20raters%20and%20lenders%20look%20at%2C%20where%20heat%20lands%20in%20supply%20chains%2C%20and%20questions%20buyers%20and%20investors%20can%20ask.%20Not%20investment%20advice.%0A%0Ahttps%3A%2F%2Fcommonshade.asia%2Funderstand%2Fcorporate-esg%2F)[Print a two-page sheet](https://commonshade.asia/print/corporate-esg/)
 
 ## Questions to ask about heat
 
@@ -88,10 +88,10 @@ Much of the heat a company's business depends on is felt in factories, fields, w
 
 Common Shade's reading, not the sources'
 
-- In the reporting formats read here, injuries are reported by kind and severity, not by cause. Heat illness can sit inside those totals without being named. [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
-- Contract, gig and piece-rate workers are often outside a company's own workforce figures, yet they carry much of the heat its business depends on. [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/) · [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
-- Two common summaries need care. The EU's due diligence directive was narrowed by Omnibus I in 2026 and applies to fewer companies, later. India's value-chain disclosures under BRSR Core became voluntary in March 2025, so supplier checks are not required by that rule. [Banks and regulators](https://beattheheat.asia/fund/banks-regulators/)
-- Physical risk tools often map hazards to assets: a factory, a warehouse, a port. The people inside those buildings, and their pay when work stops, are a different question. [Private capital and heat](https://beattheheat.asia/fund/private-capital/) · [Heat insurance](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
+- In the reporting formats read here, injuries are reported by kind and severity, not by cause. Heat illness can sit inside those totals without being named. [Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/)
+- Contract, gig and piece-rate workers are often outside a company's own workforce figures, yet they carry much of the heat its business depends on. [Where heat's costs land](https://commonshade.asia/heat-economy/where-costs-land/) · [Rest without losing income](https://commonshade.asia/rest-without-losing-income/)
+- Two common summaries need care. The EU's due diligence directive was narrowed by Omnibus I in 2026 and applies to fewer companies, later. India's value-chain disclosures under BRSR Core became voluntary in March 2025, so supplier checks are not required by that rule. [Banks and regulators](https://commonshade.asia/fund/banks-regulators/)
+- Physical risk tools often map hazards to assets: a factory, a warehouse, a port. The people inside those buildings, and their pay when work stops, are a different question. [Private capital and heat](https://commonshade.asia/fund/private-capital/) · [Heat insurance](https://commonshade.asia/paying-when-heat-strikes/insurance/)
 
 ## Proposals under discussion
 
@@ -135,23 +135,23 @@ Every country's figures are listed below; with JavaScript on, choose one.
 
 - **Informal employment, share of all employment:** 63.2% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/) · [Country snapshots](https://commonshade.asia/countries/)
 
 ## Moving now
 
 Developments Common Shade follows on Signals under Corporate ESG and reporting, newest step first, each with how far its evidence reaches.
 
-- [The EU narrows its corporate due diligence directive](https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026) Adopted, reported · latest development February 2026
-- [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
-- [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
+- [The EU narrows its corporate due diligence directive](https://commonshade.asia/signals/#sig-eu-omnibus-csddd-2026) Adopted, reported · latest development February 2026
+- [Indonesia's bank climate risk assessment](https://commonshade.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
+- [Singapore extends most climate reporting timelines](https://commonshade.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
 
-[Corporate ESG and reporting on Signals](https://beattheheat.asia/signals/?topic=esg)
+[Corporate ESG and reporting on Signals](https://commonshade.asia/signals/?topic=esg)
 
 ## Open questions
 
 What the documents read here do not yet measure. Each question is also on the learning agenda, dated, with what could answer it.
 
-- How much heat illness at work is recorded as heat illness in company and injury reports? What there is: Reporting formats count injuries by kind and severity, not by cause. · [On the learning agenda](https://beattheheat.asia/evidence-map/#q-heat-injury-recorded)
+- How much heat illness at work is recorded as heat illness in company and injury reports? What there is: Reporting formats count injuries by kind and severity, not by cause. · [On the learning agenda](https://commonshade.asia/evidence-map/#q-heat-injury-recorded)
 
 ## Limits
 
@@ -159,7 +159,7 @@ What the documents read here do not yet measure. Each question is also on the le
 - Rules change fast. Dates and scopes are as the sources state them; a later change may not show here yet.
 - Figures stay in their source's frame and are never added together.
 
-Read beside this: [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/) · [Heat and security](https://beattheheat.asia/heat-and-security/) · [Banks and regulators](https://beattheheat.asia/fund/banks-regulators/) · [Private capital and heat](https://beattheheat.asia/fund/private-capital/) · [The cooling trap](https://beattheheat.asia/understand/cooling-trap/) · [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/)
+Read beside this: [Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/) · [Heat and security](https://commonshade.asia/heat-and-security/) · [Banks and regulators](https://commonshade.asia/fund/banks-regulators/) · [Private capital and heat](https://commonshade.asia/fund/private-capital/) · [The cooling trap](https://commonshade.asia/understand/cooling-trap/) · [Where heat's costs land](https://commonshade.asia/heat-economy/where-costs-land/)
 
 ## The sources, checked one by one
 
@@ -186,4 +186,4 @@ A source is linked once it opened and the words its lines rest on were found the
 - [A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities](https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf) World Bank · 2026 · Opened and checked
 
 ---
-Human edition: https://beattheheat.asia/understand/corporate-esg/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/understand/corporate-esg/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

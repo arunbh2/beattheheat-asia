@@ -1,11 +1,11 @@
 Title: Check a heat investment · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/invest/
+Address: https://commonshade.asia/evidence/heat-taxonomy/invest/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Ten questions on whether an investment protects people from heat, as a checklist you fill in yourself. No tier, rating, advice or eligibility finding.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 # Does this investment protect people from heat?
 
@@ -14,7 +14,7 @@ Ten questions as a checklist you fill in yourself, with India's Climate Finance 
 Stays in this browser
 Nothing you type is sent anywhere or put in the address. It is kept in this browser only if you tick "Keep this in this browser", and Clear removes it.
 
-Already working on a plan? Continue in [Assess a heat investment](https://beattheheat.asia/plan/investment/) or the [Heat Finance Lab](https://beattheheat.asia/fund/heat-finance-lab/).
+Already working on a plan? Continue in [Assess a heat investment](https://commonshade.asia/plan/investment/) or the [Heat Finance Lab](https://commonshade.asia/fund/heat-finance-lab/).
 
 - Which local heat risk was identified, by what measure and during what occupied period?
 - Is reducing that risk an explicit objective, with a baseline or plausible comparison?
@@ -29,9 +29,9 @@ Already working on a plan? Continue in [Assess a heat investment](https://beatth
 
 ## Where to go next
 
-- How do public budgets carry heat?[Read how treasuries see heat](https://beattheheat.asia/fund/public-finance/)
+- How do public budgets carry heat?[Read how treasuries see heat](https://commonshade.asia/fund/public-finance/)
 
 Potential relevance to a framework is not eligibility: no tier is assigned and no official classification is drawn here.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/invest/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/invest/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

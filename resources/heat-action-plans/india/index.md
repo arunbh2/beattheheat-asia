@@ -1,5 +1,5 @@
 Title: India heat action plan archive
-Address: https://beattheheat.asia/resources/heat-action-plans/india/
+Address: https://commonshade.asia/resources/heat-action-plans/india/
 Updated: 2026-12-15
 Licence: CC BY 4.0
 
@@ -32,7 +32,7 @@ Before summer 2027
 
 A practical guide for municipal teams and community organisations in Tier 2 and Tier 3 cities: choose where people already have to be in the hottest hours (a school, a market, a clinic or a waiting space), agree who keeps it working, and decide what changes when a local warning arrives.
 
-[Open the guide](https://beattheheat.asia/el-nino-and-cities/)
+[Open the guide](https://commonshade.asia/el-nino-and-cities/)
 
 Years are as printed on each document. A period such as 2022-27 is a planning period, not a publication date, and “undated” means no printed year was found.
 
@@ -3172,7 +3172,7 @@ India’s Ministry of Housing and Urban Affairs has a national urban heat resili
 
 The framework treats this perspective as an extension of a city’s heat action plan or climate action plan, not a separate document. It notes that the Disaster Management (Amendment) Act, 2025 lets cities with municipal corporations set up urban disaster management authorities, and that Chennai, Bengaluru and Visakhapatnam are moving to establish them. One line from it sums up the spirit: Early warning systems are meaningful only when they are communicated to the ones most in need (p. 6).
 
-Source: National Institute of Urban Affairs, Climate Centre for Cities (C-Cube), 2026, *Heat Resilient Cities Framework*, pp. 1-10, on [the publisher’s page](https://niua.in/publication-details/Heat_Resilient_Cities_Framework). Shared under CC BY-SA 4.0; [an unchanged copy (PDF, 5.8 MB)](https://beattheheat.asia/resources/guidance/niua-heat-resilient-cities-framework-2026.pdf) is also kept here, with credit to its publishers, in case the original moves. More of their work is at [niua.in/c-cube](https://niua.in/c-cube). The framework is guidance, not a heat action plan, so it is not counted in the archive above.
+Source: National Institute of Urban Affairs, Climate Centre for Cities (C-Cube), 2026, *Heat Resilient Cities Framework*, pp. 1-10, on [the publisher’s page](https://niua.in/publication-details/Heat_Resilient_Cities_Framework). Shared under CC BY-SA 4.0; [an unchanged copy (PDF, 5.8 MB)](https://commonshade.asia/resources/guidance/niua-heat-resilient-cities-framework-2026.pdf) is also kept here, with credit to its publishers, in case the original moves. More of their work is at [niua.in/c-cube](https://niua.in/c-cube). The framework is guidance, not a heat action plan, so it is not counted in the archive above.
 
 ## Documented health and equity provisions
 
@@ -3182,7 +3182,7 @@ What a defined set of plans *says* about pregnancy and newborns, children and ol
 
 A first pass, by script
 
-Each finding comes from a keyword search of the document’s extracted text, with the passage and page shown so you can judge it. **Explicit** means one paragraph names the issue, a concrete action and a responsible body; **Partial or mention** means the issue is named without all three; **Not found** means the reviewed text did not contain it, which says nothing about practice or other documents. A plan that cites national guidance is not credited with that guidance’s provisions. Nobody has checked these by hand yet. [Tell us if a finding is wrong](https://beattheheat.asia/corrections/).
+Each finding comes from a keyword search of the document’s extracted text, with the passage and page shown so you can judge it. **Explicit** means one paragraph names the issue, a concrete action and a responsible body; **Partial or mention** means the issue is named without all three; **Not found** means the reviewed text did not contain it, which says nothing about practice or other documents. A plan that cites national guidance is not credited with that guidance’s provisions. Nobody has checked these by hand yet. [Tell us if a finding is wrong](https://commonshade.asia/corrections/).
 
 Documented provisions by plan (first pass, by script). Page numbers point to the passage shown in each plan’s details below.Dimension | Delhistate plan, 2025 | Mumbaistate plan, 2024 | Ahmedabadcity plan, 2019 | Kolkatastate plan, 2023 | Hyderabadstate plan, 2021 | Bengalurustate plan, 2024-25 | Bhubaneswarcity plan, 2020 |
 Maternal, postpartum and newborn needs | Explicitp. 139 | Not assessed | Explicitp. 21 | Partial or mentionp. 9 | Explicitp. 54 | Partial or mentionp. 14 | Explicitp. 33 |
@@ -3204,7 +3204,7 @@ Monitoring and accountability | Explicitp. 32 | Not assessed | Explicitp. 5 | Ex
 
 **Delhi: Heat Wave Action Plan for Delhi** 2025 · Delhi
 
-[The document as published](https://ddma.delhi.gov.in/sites/default/files/ddma/generic_multiple_files/hap_delhi_21.4.25_3.pdf) · 164 pages · file fingerprint (SHA-256) cf932eea21b0274a… · [text reviewed](https://beattheheat.asia/research/hap-text/IN-DL-STATE-DL-2025.txt) · reviewed 2026-11-27 · automated first pass, not yet checked by a person
+[The document as published](https://ddma.delhi.gov.in/sites/default/files/ddma/generic_multiple_files/hap_delhi_21.4.25_3.pdf) · 164 pages · file fingerprint (SHA-256) cf932eea21b0274a… · [text reviewed](https://commonshade.asia/research/hap-text/IN-DL-STATE-DL-2025.txt) · reviewed 2026-11-27 · automated first pass, not yet checked by a person
 
 **Limits:** Text extracted with pdftotext; tables, maps and images may be missed, and layout can split sentences.
 
@@ -3225,7 +3225,7 @@ Monitoring and accountability | Explicitp. 32 | Not assessed | Explicitp. 5 | Ex
 
 **Mumbai: Maharashtra State Heat Wave Action Plan** 2024 · Maharashtra
 
-[The document as published](https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf) · 93 pages · file fingerprint (SHA-256) 67bd114e2c96c6d4… · [text reviewed](https://beattheheat.asia/research/hap-text/IN-MH-STATE-MH-2024.txt) · reviewed 2026-11-27 · automated first pass, not yet checked by a person
+[The document as published](https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf) · 93 pages · file fingerprint (SHA-256) 67bd114e2c96c6d4… · [text reviewed](https://commonshade.asia/research/hap-text/IN-MH-STATE-MH-2024.txt) · reviewed 2026-11-27 · automated first pass, not yet checked by a person
 
 **Limits:** Most of the text is in an Indian language (Marathi for Maharashtra); this first pass searched English terms only, so every dimension is Not assessed until a reader of that language reviews it.
 
@@ -3246,7 +3246,7 @@ Monitoring and accountability | Explicitp. 32 | Not assessed | Explicitp. 5 | Ex
 
 **Ahmedabad: Ahmedabad Heat Action Plan: Easy Read Version** 2019 · Ahmedabad, Gujarat
 
-[The document as published](https://heathealth.info/wp-content/uploads/ahmedabad-heat-action-plan-2018.pdf) · 27 pages · file fingerprint (SHA-256) 8f613131ea053d8f… · [text reviewed](https://beattheheat.asia/research/hap-text/IN-GJ-CITY-AHMEDABAD-2019.txt) · reviewed 2026-11-27 · automated first pass, not yet checked by a person
+[The document as published](https://heathealth.info/wp-content/uploads/ahmedabad-heat-action-plan-2018.pdf) · 27 pages · file fingerprint (SHA-256) 8f613131ea053d8f… · [text reviewed](https://commonshade.asia/research/hap-text/IN-GJ-CITY-AHMEDABAD-2019.txt) · reviewed 2026-11-27 · automated first pass, not yet checked by a person
 
 **Limits:** Text extracted with pdftotext; tables, maps and images may be missed, and layout can split sentences.
 
@@ -3267,7 +3267,7 @@ Monitoring and accountability | Explicitp. 32 | Not assessed | Explicitp. 5 | Ex
 
 **Kolkata: Action Plan on Heat Wave: West Bengal** 2023 · West Bengal
 
-[The document as published](https://heathealth.info/wp-content/uploads/Action-plan-heat-Wave-West-Bengal-.pdf) · 14 pages · file fingerprint (SHA-256) b5d49f3bef4cca98… · [text reviewed](https://beattheheat.asia/research/hap-text/IN-WB-STATE-WB-2023.txt) · reviewed 2026-11-27 · automated first pass, not yet checked by a person
+[The document as published](https://heathealth.info/wp-content/uploads/Action-plan-heat-Wave-West-Bengal-.pdf) · 14 pages · file fingerprint (SHA-256) b5d49f3bef4cca98… · [text reviewed](https://commonshade.asia/research/hap-text/IN-WB-STATE-WB-2023.txt) · reviewed 2026-11-27 · automated first pass, not yet checked by a person
 
 **Limits:** Text extracted with pdftotext; tables, maps and images may be missed, and layout can split sentences.
 
@@ -3288,7 +3288,7 @@ Monitoring and accountability | Explicitp. 32 | Not assessed | Explicitp. 5 | Ex
 
 **Hyderabad: Telangana State Heatwave Action Plan** 2021 · Telangana
 
-[The document as published](https://heathealth.info/wp-content/uploads/ts-heatwave-action-plan-2021-signed-compressed.pdf) · 112 pages · file fingerprint (SHA-256) b666cfc74f25bc73… · [text reviewed](https://beattheheat.asia/research/hap-text/IN-TG-STATE-TG-2021.txt) · reviewed 2026-11-27 · automated first pass, not yet checked by a person
+[The document as published](https://heathealth.info/wp-content/uploads/ts-heatwave-action-plan-2021-signed-compressed.pdf) · 112 pages · file fingerprint (SHA-256) b666cfc74f25bc73… · [text reviewed](https://commonshade.asia/research/hap-text/IN-TG-STATE-TG-2021.txt) · reviewed 2026-11-27 · automated first pass, not yet checked by a person
 
 **Limits:** Text extracted with pdftotext; tables, maps and images may be missed, and layout can split sentences.
 
@@ -3309,7 +3309,7 @@ Monitoring and accountability | Explicitp. 32 | Not assessed | Explicitp. 5 | Ex
 
 **Bengaluru: Karnataka State Heat Wave Action Plan** 2024-25 · Karnataka
 
-[The document as published](https://heathealth.info/wp-content/uploads/Karnataka-heat-action-plan-.pdf) · 161 pages · file fingerprint (SHA-256) 583081fc17c112f5… · [text reviewed](https://beattheheat.asia/research/hap-text/IN-KA-STATE-KA-2024-25.txt) · reviewed 2026-11-27 · automated first pass, not yet checked by a person
+[The document as published](https://heathealth.info/wp-content/uploads/Karnataka-heat-action-plan-.pdf) · 161 pages · file fingerprint (SHA-256) 583081fc17c112f5… · [text reviewed](https://commonshade.asia/research/hap-text/IN-KA-STATE-KA-2024-25.txt) · reviewed 2026-11-27 · automated first pass, not yet checked by a person
 
 **Limits:** Text extracted with pdftotext; tables, maps and images may be missed, and layout can split sentences.
 
@@ -3330,7 +3330,7 @@ Monitoring and accountability | Explicitp. 32 | Not assessed | Explicitp. 5 | Ex
 
 **Bhubaneswar: Heat Wave Action Plan: Bhubaneswar City** 2020 · Bhubaneswar, Odisha
 
-[The document as published](https://heathealth.info/wp-content/uploads/Bhubaneswar-Heat-Action-Plan.pdf) · 125 pages · file fingerprint (SHA-256) c0dc963d88e09088… · [text reviewed](https://beattheheat.asia/research/hap-text/IN-OD-CITY-BHUBANESWAR-2020.txt) · reviewed 2026-11-27 · automated first pass, not yet checked by a person
+[The document as published](https://heathealth.info/wp-content/uploads/Bhubaneswar-Heat-Action-Plan.pdf) · 125 pages · file fingerprint (SHA-256) c0dc963d88e09088… · [text reviewed](https://commonshade.asia/research/hap-text/IN-OD-CITY-BHUBANESWAR-2020.txt) · reviewed 2026-11-27 · automated first pass, not yet checked by a person
 
 **Limits:** Text extracted with pdftotext; tables, maps and images may be missed, and layout can split sentences.
 
@@ -3349,7 +3349,7 @@ Monitoring and accountability | Explicitp. 32 | Not assessed | Explicitp. 5 | Ex
 - **Budget or financing provisions:** Partial provision or general mention✓ Mention✓ Concrete action– Named responsible body✓ Resources– MonitoringThe average (77%) electricity bill in the sample survey is observed to be ranging from Rs. 100 to Rs. 500. page 108; also mentioned on pages 7, 8, 54, 62, 115, 120
 - **Monitoring and accountability:** Explicit provision found✓ Mention✓ Concrete action✓ Named responsible body– Resources✓ Monitoringby giving adequate and emergency medical care. This would require continuous planning, coordination, capacity building, monitoring, appraising, and acting in accordance with the laid down procedures along with collaborative efforts … page 33; also mentioned on pages 14, 30, 34, 35, 37, 40
 
-The same records as data: [hap-equity-review.json](https://beattheheat.asia/data/site/hap-equity-review.json). Something wrong? [Corrections](https://beattheheat.asia/corrections/).
+The same records as data: [hap-equity-review.json](https://commonshade.asia/data/site/hap-equity-review.json). Something wrong? [Corrections](https://commonshade.asia/corrections/).
 
 ## Read one action in a plan
 
@@ -3389,7 +3389,7 @@ No action has been reviewed with this guide on Common Shade yet.
 
 - **Drafts and caveats stay visible.** Drafts, proposals, presentation-format plans and uncertain editions are kept with the researchers' notes, rather than smoothed over.
 
-Links open the source PDFs where they were found, on government and partner websites. Websites change; if a link no longer works, the catalogue ID and title will help find the document again, and we would be grateful to [hear about it](https://beattheheat.asia/corrections/).
+Links open the source PDFs where they were found, on government and partner websites. Websites change; if a link no longer works, the catalogue ID and title will help find the document again, and we would be grateful to [hear about it](https://commonshade.asia/corrections/).
 
 ## Research gaps
 
@@ -3595,16 +3595,16 @@ Official repository indexes Sultanpur HAP; page fetch returned 502 and PDF conte
 
 ## Download the data
 
-- [Verified catalogue (CSV)All 147 verified documents, with the 16 original columnsIndia_HAP_Combined_Verified.csv · 55 KB](https://beattheheat.asia/resources/heat-action-plans/india/India_HAP_Combined_Verified.csv)
-- [Verified catalogue (JSON)The same records, with each document's type and verification date as fieldsIndia_HAP_Combined_Verified.json · 112 KB](https://beattheheat.asia/resources/heat-action-plans/india/India_HAP_Combined_Verified.json)
-- [Coverage report, second search (Markdown)What the second search added, the corrections it made, and the combined totalsIndia_HAP_Batch_2_Coverage_Report.md · 7 KB](https://beattheheat.asia/resources/heat-action-plans/india/India_HAP_Batch_2_Coverage_Report.md)
-- [Coverage report, first search (Markdown)How documents were first found, checked and countedIndia_HAP_Coverage_Report.md · 10 KB](https://beattheheat.asia/resources/heat-action-plans/india/India_HAP_Coverage_Report.md)
-- [Leads not yet verified, second search (CSV)67 documents listed or located but not verified, with the reason for eachIndia_HAP_Batch_2_Unverified_Leads.csv · 24 KB](https://beattheheat.asia/resources/heat-action-plans/india/India_HAP_Batch_2_Unverified_Leads.csv)
-- [Documents not yet verified, first search (CSV)The first search's list, including 3 since verifiedIndia_Heat_Action_Plans_Unresolved.csv · 9 KB](https://beattheheat.asia/resources/heat-action-plans/india/India_Heat_Action_Plans_Unresolved.csv)
+- [Verified catalogue (CSV)All 147 verified documents, with the 16 original columnsIndia_HAP_Combined_Verified.csv · 55 KB](https://commonshade.asia/resources/heat-action-plans/india/India_HAP_Combined_Verified.csv)
+- [Verified catalogue (JSON)The same records, with each document's type and verification date as fieldsIndia_HAP_Combined_Verified.json · 112 KB](https://commonshade.asia/resources/heat-action-plans/india/India_HAP_Combined_Verified.json)
+- [Coverage report, second search (Markdown)What the second search added, the corrections it made, and the combined totalsIndia_HAP_Batch_2_Coverage_Report.md · 7 KB](https://commonshade.asia/resources/heat-action-plans/india/India_HAP_Batch_2_Coverage_Report.md)
+- [Coverage report, first search (Markdown)How documents were first found, checked and countedIndia_HAP_Coverage_Report.md · 10 KB](https://commonshade.asia/resources/heat-action-plans/india/India_HAP_Coverage_Report.md)
+- [Leads not yet verified, second search (CSV)67 documents listed or located but not verified, with the reason for eachIndia_HAP_Batch_2_Unverified_Leads.csv · 24 KB](https://commonshade.asia/resources/heat-action-plans/india/India_HAP_Batch_2_Unverified_Leads.csv)
+- [Documents not yet verified, first search (CSV)The first search's list, including 3 since verifiedIndia_Heat_Action_Plans_Unresolved.csv · 9 KB](https://commonshade.asia/resources/heat-action-plans/india/India_Heat_Action_Plans_Unresolved.csv)
 
 Free to reuse with credit to Common Shade, under CC BY 4.0. The documents themselves belong to their publishers. A script that downloads every PDF in the catalogue, with retries and checks, is kept with the research files in the site’s repository.
 
-See also: [Worked plans](https://beattheheat.asia/worked-plans/) · [Plan a response](https://beattheheat.asia/plan/) · [Cities](https://beattheheat.asia/cities/)
+See also: [Worked plans](https://commonshade.asia/worked-plans/) · [Plan a response](https://commonshade.asia/plan/) · [Cities](https://commonshade.asia/cities/)
 
 ---
-Human edition: https://beattheheat.asia/resources/heat-action-plans/india/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/resources/heat-action-plans/india/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

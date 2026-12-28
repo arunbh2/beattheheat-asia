@@ -1,11 +1,11 @@
 Title: Method and rights: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/method/
+Address: https://commonshade.asia/living-knowledge/method/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
 > How the Living Knowledge repository was researched, what each evidence label means, how knowledge rights are handled, and how it is updated and corrected.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Method and rights
 
@@ -61,7 +61,7 @@ A monthly workflow repeats the logged searches from the last search date and ope
 
 ## Corrections and contributions
 
-Suggest a correction, a missing practice or a better source through the corrections page or the join form. A person reviews every suggestion. This edition takes no community contributions; a future route would let contributors choose attribution and reuse limits and ask for withdrawal. [Corrections](https://beattheheat.asia/corrections/) · [Join](https://beattheheat.asia/join/)
+Suggest a correction, a missing practice or a better source through the corrections page or the join form. A person reviews every suggestion. This edition takes no community contributions; a future route would let contributors choose attribution and reuse limits and ask for withdrawal. [Corrections](https://commonshade.asia/corrections/) · [Join](https://commonshade.asia/join/)
 
 ## All sources
 
@@ -156,7 +156,7 @@ Suggest a correction, a missing practice or a better source through the correcti
 - **A History of Heat Health Management Policies in the Singapore Military**. Healthcare (MDPI). Historical review of policy documents, reports and essays. Licence: CC BY (as listed by Europe PMC). Check: opened, read 29 November 2026. [Open](https://doi.org/10.3390/healthcare11020211)A history of one military's policies; reported falls in heat injury are not evidence of cause. Soldiers' working conditions differ from informal work.
 - **The health impact of climate change on the women in reproductive age: a study of coastal communities in Satkhira, Bangladesh**. Frontiers in Public Health. Qualitative study: in-depth interviews and key-informant interviews with health workers and medical officers. Licence: CC BY (as listed by Europe PMC). Check: opened, read 29 November 2026. [Open](https://doi.org/10.3389/fpubh.2025.1560498)A small qualitative study in one upazila; drinking and bathing are described, not measured.
 
-Files: [protocol, search log, screening, appraisal and blocked-source register](https://github.com/arunbh2/beattheheat-asia/tree/main/research/2026-11/living-knowledge) · [public data (JSON)](https://beattheheat.asia/living-knowledge/practices.json)
+Files: [protocol, search log, screening, appraisal and blocked-source register](https://github.com/arunbh2/beattheheat-asia/tree/main/research/2026-11/living-knowledge) · [public data (JSON)](https://commonshade.asia/living-knowledge/practices.json)
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/method/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/method/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

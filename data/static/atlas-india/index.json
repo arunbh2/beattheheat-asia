@@ -2,7 +2,7 @@
  "_meta": {
   "title": "India, district by district: how the hot season has changed",
   "licence": "CC BY 4.0, Common Shade; each source keeps its own terms",
-  "page": "https://beattheheat.asia/atlas/india/",
+  "page": "https://commonshade.asia/atlas/india/",
   "indicators": {
    "hot40": "Days over 40 °C, March to May (days a year)",
    "night26": "Nights above 26 °C (nights a year)",
@@ -27,7 +27,7 @@
    "id": "andaman-nicobar",
    "name": "Andaman & Nicobar",
    "file": "andaman-nicobar.json",
-   "url": "https://beattheheat.asia/atlas/india/andaman-nicobar/",
+   "url": "https://commonshade.asia/atlas/india/andaman-nicobar/",
    "districts": [
     {
      "id": "nicobars",
@@ -47,7 +47,7 @@
    "id": "andhra-pradesh",
    "name": "Andhra Pradesh",
    "file": "andhra-pradesh.json",
-   "url": "https://beattheheat.asia/atlas/india/andhra-pradesh/",
+   "url": "https://commonshade.asia/atlas/india/andhra-pradesh/",
    "districts": [
     {
      "id": "anantapur",
@@ -111,7 +111,7 @@
    "id": "arunachal-pradesh",
    "name": "Arunachal Pradesh",
    "file": "arunachal-pradesh.json",
-   "url": "https://beattheheat.asia/atlas/india/arunachal-pradesh/",
+   "url": "https://commonshade.asia/atlas/india/arunachal-pradesh/",
    "districts": [
     {
      "id": "anjaw",
@@ -219,7 +219,7 @@
    "id": "assam",
    "name": "Assam",
    "file": "assam.json",
-   "url": "https://beattheheat.asia/atlas/india/assam/",
+   "url": "https://commonshade.asia/atlas/india/assam/",
    "districts": [
     {
      "id": "baksa",
@@ -359,7 +359,7 @@
    "id": "bihar",
    "name": "Bihar",
    "file": "bihar.json",
-   "url": "https://beattheheat.asia/atlas/india/bihar/",
+   "url": "https://commonshade.asia/atlas/india/bihar/",
    "districts": [
     {
      "id": "araria",
@@ -519,7 +519,7 @@
    "id": "chandigarh",
    "name": "Chandigarh",
    "file": "chandigarh.json",
-   "url": "https://beattheheat.asia/atlas/india/chandigarh/",
+   "url": "https://commonshade.asia/atlas/india/chandigarh/",
    "districts": [
     {
      "id": "chandigarh",
@@ -531,7 +531,7 @@
    "id": "chhattisgarh",
    "name": "Chhattisgarh",
    "file": "chhattisgarh.json",
-   "url": "https://beattheheat.asia/atlas/india/chhattisgarh/",
+   "url": "https://commonshade.asia/atlas/india/chhattisgarh/",
    "districts": [
     {
      "id": "balod",
@@ -651,7 +651,7 @@
    "id": "dadra-and-nagar-haveli-and-daman-and-diu",
    "name": "Dadra and Nagar Haveli and Daman and Diu",
    "file": "dadra-and-nagar-haveli-and-daman-and-diu.json",
-   "url": "https://beattheheat.asia/atlas/india/dadra-and-nagar-haveli-and-daman-and-diu/",
+   "url": "https://commonshade.asia/atlas/india/dadra-and-nagar-haveli-and-daman-and-diu/",
    "districts": [
     {
      "id": "dadra-nagar-haveli",
@@ -671,7 +671,7 @@
    "id": "delhi",
    "name": "Delhi",
    "file": "delhi.json",
-   "url": "https://beattheheat.asia/atlas/india/delhi/",
+   "url": "https://commonshade.asia/atlas/india/delhi/",
    "districts": [
     {
      "id": "central",
@@ -723,7 +723,7 @@
    "id": "goa",
    "name": "Goa",
    "file": "goa.json",
-   "url": "https://beattheheat.asia/atlas/india/goa/",
+   "url": "https://commonshade.asia/atlas/india/goa/",
    "districts": [
     {
      "id": "north-goa",
@@ -739,7 +739,7 @@
    "id": "gujarat",
    "name": "Gujarat",
    "file": "gujarat.json",
-   "url": "https://beattheheat.asia/atlas/india/gujarat/",
+   "url": "https://commonshade.asia/atlas/india/gujarat/",
    "districts": [
     {
      "id": "ahmadabad",
@@ -879,7 +879,7 @@
    "id": "haryana",
    "name": "Haryana",
    "file": "haryana.json",
-   "url": "https://beattheheat.asia/atlas/india/haryana/",
+   "url": "https://commonshade.asia/atlas/india/haryana/",
    "districts": [
     {
      "id": "ambala",
@@ -971,7 +971,7 @@
    "id": "himachal-pradesh",
    "name": "Himachal Pradesh",
    "file": "himachal-pradesh.json",
-   "url": "https://beattheheat.asia/atlas/india/himachal-pradesh/",
+   "url": "https://commonshade.asia/atlas/india/himachal-pradesh/",
    "districts": [
     {
      "id": "bilaspur",
@@ -1027,7 +1027,7 @@
    "id": "jammu-kashmir",
    "name": "Jammu & Kashmir",
    "file": "jammu-kashmir.json",
-   "url": "https://beattheheat.asia/atlas/india/jammu-kashmir/",
+   "url": "https://commonshade.asia/atlas/india/jammu-kashmir/",
    "districts": [
     {
      "id": "anantnag",
@@ -1115,7 +1115,7 @@
    "id": "jharkhand",
    "name": "Jharkhand",
    "file": "jharkhand.json",
-   "url": "https://beattheheat.asia/atlas/india/jharkhand/",
+   "url": "https://commonshade.asia/atlas/india/jharkhand/",
    "districts": [
     {
      "id": "bokaro",
@@ -1219,7 +1219,7 @@
    "id": "karnataka",
    "name": "Karnataka",
    "file": "karnataka.json",
-   "url": "https://beattheheat.asia/atlas/india/karnataka/",
+   "url": "https://commonshade.asia/atlas/india/karnataka/",
    "districts": [
     {
      "id": "bagalkot",
@@ -1347,7 +1347,7 @@
    "id": "kerala",
    "name": "Kerala",
    "file": "kerala.json",
-   "url": "https://beattheheat.asia/atlas/india/kerala/",
+   "url": "https://commonshade.asia/atlas/india/kerala/",
    "districts": [
     {
      "id": "alappuzha",
@@ -1411,7 +1411,7 @@
    "id": "ladakh",
    "name": "Ladakh",
    "file": "ladakh.json",
-   "url": "https://beattheheat.asia/atlas/india/ladakh/",
+   "url": "https://commonshade.asia/atlas/india/ladakh/",
    "districts": [
     {
      "id": "data-not-available",
@@ -1431,7 +1431,7 @@
    "id": "lakshadweep",
    "name": "Lakshadweep",
    "file": "lakshadweep.json",
-   "url": "https://beattheheat.asia/atlas/india/lakshadweep/",
+   "url": "https://commonshade.asia/atlas/india/lakshadweep/",
    "districts": [
     {
      "id": "lakshadweep",
@@ -1443,7 +1443,7 @@
    "id": "madhya-pradesh",
    "name": "Madhya Pradesh",
    "file": "madhya-pradesh.json",
-   "url": "https://beattheheat.asia/atlas/india/madhya-pradesh/",
+   "url": "https://commonshade.asia/atlas/india/madhya-pradesh/",
    "districts": [
     {
      "id": "agar",
@@ -1659,7 +1659,7 @@
    "id": "maharashtra",
    "name": "Maharashtra",
    "file": "maharashtra.json",
-   "url": "https://beattheheat.asia/atlas/india/maharashtra/",
+   "url": "https://commonshade.asia/atlas/india/maharashtra/",
    "districts": [
     {
      "id": "ahmadnagar",
@@ -1811,7 +1811,7 @@
    "id": "manipur",
    "name": "Manipur",
    "file": "manipur.json",
-   "url": "https://beattheheat.asia/atlas/india/manipur/",
+   "url": "https://commonshade.asia/atlas/india/manipur/",
    "districts": [
     {
      "id": "bishnupur",
@@ -1883,7 +1883,7 @@
    "id": "meghalaya",
    "name": "Meghalaya",
    "file": "meghalaya.json",
-   "url": "https://beattheheat.asia/atlas/india/meghalaya/",
+   "url": "https://commonshade.asia/atlas/india/meghalaya/",
    "districts": [
     {
      "id": "east-garo-hills",
@@ -1935,7 +1935,7 @@
    "id": "mizoram",
    "name": "Mizoram",
    "file": "mizoram.json",
-   "url": "https://beattheheat.asia/atlas/india/mizoram/",
+   "url": "https://commonshade.asia/atlas/india/mizoram/",
    "districts": [
     {
      "id": "aizawl",
@@ -1987,7 +1987,7 @@
    "id": "nagaland",
    "name": "Nagaland",
    "file": "nagaland.json",
-   "url": "https://beattheheat.asia/atlas/india/nagaland/",
+   "url": "https://commonshade.asia/atlas/india/nagaland/",
    "districts": [
     {
      "id": "dimapur",
@@ -2039,7 +2039,7 @@
    "id": "odisha",
    "name": "Odisha",
    "file": "odisha.json",
-   "url": "https://beattheheat.asia/atlas/india/odisha/",
+   "url": "https://commonshade.asia/atlas/india/odisha/",
    "districts": [
     {
      "id": "anugul",
@@ -2167,7 +2167,7 @@
    "id": "puducherry",
    "name": "Puducherry",
    "file": "puducherry.json",
-   "url": "https://beattheheat.asia/atlas/india/puducherry/",
+   "url": "https://commonshade.asia/atlas/india/puducherry/",
    "districts": [
     {
      "id": "karaikal",
@@ -2187,7 +2187,7 @@
    "id": "punjab",
    "name": "Punjab",
    "file": "punjab.json",
-   "url": "https://beattheheat.asia/atlas/india/punjab/",
+   "url": "https://commonshade.asia/atlas/india/punjab/",
    "districts": [
     {
      "id": "amritsar",
@@ -2283,7 +2283,7 @@
    "id": "rajasthan",
    "name": "Rajasthan",
    "file": "rajasthan.json",
-   "url": "https://beattheheat.asia/atlas/india/rajasthan/",
+   "url": "https://commonshade.asia/atlas/india/rajasthan/",
    "districts": [
     {
      "id": "ajmer",
@@ -2423,7 +2423,7 @@
    "id": "sikkim",
    "name": "Sikkim",
    "file": "sikkim.json",
-   "url": "https://beattheheat.asia/atlas/india/sikkim/",
+   "url": "https://commonshade.asia/atlas/india/sikkim/",
    "districts": [
     {
      "id": "east-district",
@@ -2447,7 +2447,7 @@
    "id": "tamil-nadu",
    "name": "Tamil Nadu",
    "file": "tamil-nadu.json",
-   "url": "https://beattheheat.asia/atlas/india/tamil-nadu/",
+   "url": "https://commonshade.asia/atlas/india/tamil-nadu/",
    "districts": [
     {
      "id": "ariyalur",
@@ -2607,7 +2607,7 @@
    "id": "telangana",
    "name": "Telangana",
    "file": "telangana.json",
-   "url": "https://beattheheat.asia/atlas/india/telangana/",
+   "url": "https://commonshade.asia/atlas/india/telangana/",
    "districts": [
     {
      "id": "adilabad",
@@ -2747,7 +2747,7 @@
    "id": "tripura",
    "name": "Tripura",
    "file": "tripura.json",
-   "url": "https://beattheheat.asia/atlas/india/tripura/",
+   "url": "https://commonshade.asia/atlas/india/tripura/",
    "districts": [
     {
      "id": "dhalai",
@@ -2787,7 +2787,7 @@
    "id": "uttar-pradesh",
    "name": "Uttar Pradesh",
    "file": "uttar-pradesh.json",
-   "url": "https://beattheheat.asia/atlas/india/uttar-pradesh/",
+   "url": "https://commonshade.asia/atlas/india/uttar-pradesh/",
    "districts": [
     {
      "id": "agra",
@@ -3095,7 +3095,7 @@
    "id": "uttarakhand",
    "name": "Uttarakhand",
    "file": "uttarakhand.json",
-   "url": "https://beattheheat.asia/atlas/india/uttarakhand/",
+   "url": "https://commonshade.asia/atlas/india/uttarakhand/",
    "districts": [
     {
      "id": "almora",
@@ -3155,7 +3155,7 @@
    "id": "west-bengal",
    "name": "West Bengal",
    "file": "west-bengal.json",
-   "url": "https://beattheheat.asia/atlas/india/west-bengal/",
+   "url": "https://commonshade.asia/atlas/india/west-bengal/",
    "districts": [
     {
      "id": "alipurduar",

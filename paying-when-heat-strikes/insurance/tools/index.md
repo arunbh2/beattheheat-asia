@@ -1,5 +1,5 @@
 Title: Heat insurance tools: Heat insurance
-Address: https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/
+Address: https://commonshade.asia/paying-when-heat-strikes/insurance/tools/
 Updated: 2026-12-17
 Licence: CC BY 4.0
 
@@ -27,8 +27,8 @@ Before summer. Before the hottest day. After a loss.
 
 Picture a vendor at her stall through one hot season. It is an illustrative situation, not a place where all three of these are known to work together. Three kinds of protection could reach her, at three different times, and each is a different question with its own evidence.
 
-- **Before summer.** Prevention: is there shade over the stall when the sun is hottest and people are there? [Where does the shade fall when people need it?](https://beattheheat.asia/plan/field-check/#shade-time)
-- **Before the hottest day.** Forecast-based action: once a forecast is out, can anyone authorise, release and deliver help before the heat arrives? [Can anyone act before the heat arrives?](https://beattheheat.asia/plan/investment/warnings/#act-in-time)
+- **Before summer.** Prevention: is there shade over the stall when the sun is hottest and people are there? [Where does the shade fall when people need it?](https://commonshade.asia/plan/field-check/#shade-time)
+- **Before the hottest day.** Forecast-based action: once a forecast is out, can anyone authorise, release and deliver help before the heat arrives? [Can anyone act before the heat arrives?](https://commonshade.asia/plan/investment/warnings/#act-in-time)
 - **After a loss.** Financial protection: if the heat costs her a week's takings, would the cover she holds pay, and when? (this page)
 
 The three are kept apart on purpose: shade is not a payout, a payout is not early action, and early action is not compensation.
@@ -52,7 +52,7 @@ Change one value to 39 and the rule fails; leave the middle day blank and the an
 - A late payment: the money comes after the time it was needed.
 - Missing data: a gap in the record decides the outcome.
 
-**Basis risk.** Basis risk is the gap between the index a contract pays on and the loss a person has. A grid or a distant station measures the place's weather, not the stall's afternoon. See [basis risk](https://beattheheat.asia/glossary/#basisrisk) and [trigger](https://beattheheat.asia/glossary/#trigger) in the glossary.
+**Basis risk.** Basis risk is the gap between the index a contract pays on and the loss a person has. A grid or a distant station measures the place's weather, not the stall's afternoon. See [basis risk](https://commonshade.asia/glossary/#basisrisk) and [trigger](https://commonshade.asia/glossary/#trigger) in the glossary.
 
 Invented values only. No real policy terms, premiums or payout amounts are used, and the result is not a quote, an offer or a prediction.
 
@@ -87,4 +87,4 @@ Who the cover is forCountry and placeThe loss or disruption addressedWhen money 
 These are learning tools: educational, not validated against observed losses. The same functions are documented for agents in docs/mcp/heat-insurance-tools.md (no live service). Common Shade's summary of the documented record, not a recommendation of any product, provider or arrangement.
 
 ---
-Human edition: https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/paying-when-heat-strikes/insurance/tools/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

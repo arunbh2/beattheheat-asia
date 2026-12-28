@@ -1,5 +1,5 @@
 Title: W06 What is a credible return? · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w06/
+Address: https://commonshade.asia/fund/heat-finance-lab/weeks/w06/
 Updated: 2026-12-16
 Licence: CC BY 4.0
 
@@ -13,7 +13,7 @@ Discount from first principles, and read NPV, IRR, payback, cash available for d
 
 Educational pilot. No independent professional review has taken place yet. Educational material, not financial, tax or legal advice. Illustrative figures are not prices, benchmarks or lender terms. Real decisions need local review.
 
-In person · 90 minutes of instruction and 210 of application · Practice case: [Solar-powered agricultural cold storage](https://beattheheat.asia/fund/heat-finance-lab/cases/storage/) · Gate 2
+In person · 90 minutes of instruction and 210 of application · Practice case: [Solar-powered agricultural cold storage](https://commonshade.asia/fund/heat-finance-lab/cases/storage/) · Gate 2
 
 ## Understand it
 
@@ -41,13 +41,13 @@ Economic benefits are real, but only cash to the borrower can service debt. With
 
 **Predict first:** Predict the first-year cover ratio at 40% utilisation.
 
-**Then run it:** Set utilisation to 40% on the storage workspace. [Open the cold storage case](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=storage)
+**Then run it:** Set utilisation to 40% on the storage workspace. [Open the cold storage case](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=storage)
 
 **Reverse one assumption:** Find the utilisation at which the lowest cover ratio is 1.
 
 ## Apply it elsewhere
 
-Build an unlevered NPV and a debt schedule for a clean project. [Open a clean project](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
+Build an unlevered NPV and a debt schedule for a clean project. [Open a clean project](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
 
 What changes:
 
@@ -92,4 +92,4 @@ Spreadsheet audit: Trace three results to their inputs | application | 90 | Audi
 One-to-one review: Gate 2 feedback (15 minutes each, rotating) | application | 60 | Gate 2 feedback | C, L |
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/weeks/w06/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/weeks/w06/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

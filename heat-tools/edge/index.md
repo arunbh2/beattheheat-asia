@@ -1,5 +1,5 @@
 Title: IFC EDGE: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/edge/
+Address: https://commonshade.asia/heat-tools/edge/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ Public documentation reviewed
 **Important limit:** Energy savings do not demonstrate safe indoor conditions during extreme heat. Software access and certification costs are separate.
 
 [View source / access information](https://www.ifc.org/en/pressroom/2023/ifc-recognizes-20-global-edge-champions-for-sustainable-building-commitment)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=edge#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=edge#compare)
 
 ## What decision it helps with
 
@@ -89,7 +89,7 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [Build protection](https://beattheheat.asia/build/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Build protection](https://commonshade.asia/build/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/edge/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/edge/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

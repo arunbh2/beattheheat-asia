@@ -1,5 +1,5 @@
 Title: Intersections: same heat, different lives
-Address: https://beattheheat.asia/intersections/
+Address: https://commonshade.asia/intersections/
 Updated: 2026-11-30
 Licence: CC BY 4.0
 
@@ -18,7 +18,7 @@ Intersectionality is a way of seeing how the parts of a person’s life combine.
 
 In a heatwave, the parts of a life do not simply add up. They meet. An older woman is at risk; an older woman who lives alone, cannot walk far and has no phone may be reached by nothing at all. A warning, a cooling centre and a cash payment can each work well for most people, and still miss the same person, for different reasons, at the same time.
 
-This is why protection designed for an average person tends to miss people at the crossings. The barriers set out on [Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/) rarely come alone.
+This is why protection designed for an average person tends to miss people at the crossings. The barriers set out on [Who heat hits hardest](https://commonshade.asia/who-is-at-risk/) rarely come alone.
 
 Seeing the crossings is not about ranking people by how much they suffer. Everyone on this page also has strengths, and the people closest to a barrier usually know best how to get round it.
 
@@ -68,15 +68,15 @@ A thinking exercise. The people are composites, not real individuals, and the ru
 - **[Minecraft: Extreme Heat Series](https://onebillionresilient.org/project/minecraft-extreme-heat-series/)**
 From the Climate Resilience Center (Arsht-Rock’s One Billion Resilient), with Minecraft Education and Rewrite Edu: two games, Heat Wave Survival and Power Grid Hero, and a Build Challenge. Students learn to recognise heat exhaustion and heatstroke and respond with simple steps such as fans and water, and see how parks, reflective surfaces and shade can cool a city.
 
-- **[A night in the heat](https://beattheheat.asia/a-night-in-the-heat/)**Stay with an older woman living alone, a pregnant woman or a family with a baby through a hot night and a clinic visit.
+- **[A night in the heat](https://commonshade.asia/a-night-in-the-heat/)**Stay with an older woman living alone, a pregnant woman or a family with a baby through a hot night and a clinic visit.
 
-- **[Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/)**10 groups, the barriers between them and safety, and what helps.
+- **[Who heat hits hardest](https://commonshade.asia/who-is-at-risk/)**10 groups, the barriers between them and safety, and what helps.
 
-- **[Who shares the heat](https://beattheheat.asia/shared-heat/)**The same heat ties a porter, a carer and a tea seller together, without giving them the same say. One market followed through a hot season.
+- **[Who shares the heat](https://commonshade.asia/shared-heat/)**The same heat ties a porter, a carer and a tea seller together, without giving them the same say. One market followed through a hot season.
 
-- **[Heat in markets and street vending](https://beattheheat.asia/market-heat/)**The street vendor, porter and stall-holder's heat, zone by zone and hour by hour, with measures that let people drink, rest and keep their pitch.
+- **[Heat in markets and street vending](https://commonshade.asia/market-heat/)**The street vendor, porter and stall-holder's heat, zone by zone and hour by hour, with measures that let people drink, rest and keep their pitch.
 
-We will be adding many more resources. If you know one that belongs here, we would be glad to [hear about it](https://beattheheat.asia/join/#join-form).
+We will be adding many more resources. If you know one that belongs here, we would be glad to [hear about it](https://commonshade.asia/join/#join-form).
 
 ---
-Human edition: https://beattheheat.asia/intersections/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/intersections/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

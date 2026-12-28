@@ -11,7 +11,7 @@
 (function () {
   "use strict";
   var P = function () { return window.CS_PLAN; };
-  var ID = /^[A-Za-z0-9_-]{1,80}$/, MAX = 3, SITE = "https://beattheheat.asia";
+  var ID = /^[A-Za-z0-9_-]{1,80}$/, MAX = 3, SITE = "https://commonshade.asia";
   var esc = function (t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var stop = function (t) { return String(t || "").trim().replace(/[.?!:;,]+$/, ""); };
   var dot = function (t) { var s = String(t || "").trim(); return /[.?!]$/.test(s) ? s : s + "."; };

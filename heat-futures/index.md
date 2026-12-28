@@ -1,5 +1,5 @@
 Title: Heat futures: 2035–2050
-Address: https://beattheheat.asia/heat-futures/
+Address: https://commonshade.asia/heat-futures/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -248,10 +248,10 @@ Illustrative Situations, not interviews. Gender, age, disability, migration stat
 
 Explanatory pathways from the systems map, each with its evidence. They are not calculated by this dashboard.
 
-- [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep) established evidenceHot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still.
-- [The poverty–heat trap](https://beattheheat.asia/loops/#poverty) established evidencePeople who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable.
-- [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty) emerging evidencePeople who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach.
-- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic) emerging evidenceHeat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe.
+- [The sleepless-nights loop](https://commonshade.asia/loops/#sleep) established evidenceHot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still.
+- [The poverty–heat trap](https://commonshade.asia/loops/#poverty) established evidencePeople who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable.
+- [The energy-poverty trap](https://commonshade.asia/loops/#energypoverty) emerging evidencePeople who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach.
+- [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic) emerging evidenceHeat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe.
 
 ## What can change this trajectory?
 
@@ -261,27 +261,27 @@ Adaptation can reduce consequences but does not remove every risk, and local pro
 
 Changes how much heat comes; local action does not replace it.
 
-**Action**: [Deep emission cuts](https://beattheheat.asia/actions/#emissions)
+**Action**: [Deep emission cuts](https://commonshade.asia/actions/#emissions)
 
 **Intended benefit**: Every fraction of a degree avoided weakens every loop that runs through land, ice and forests at once. It also keeps more places within the limits to adaptation, where protecting people still works.
 
 **Who acts**: national government, international partners, funders
 
-**Evidence**: [Examples and sources on Actions](https://beattheheat.asia/actions/#emissions)
+**Evidence**: [Examples and sources on Actions](https://commonshade.asia/actions/#emissions)
 
 ### Reduced local exposure
 
 Shade and cooler surfaces lower the heat people meet.
 
-**Action**: [Green, cool cities](https://beattheheat.asia/actions/#greencity)
+**Action**: [Green, cool cities](https://commonshade.asia/actions/#greencity)
 
 **Intended benefit**: Trees, water, cool roofs and cool pavements lower city temperatures and flatten peak demand.
 
 **Who acts**: city government, communities
 
-**Evidence**: [Examples and sources on Actions](https://beattheheat.asia/actions/#greencity)
+**Evidence**: [Examples and sources on Actions](https://commonshade.asia/actions/#greencity)
 
-**Action**: [Cool by design](https://beattheheat.asia/actions/#coolbydesign)
+**Action**: [Cool by design](https://commonshade.asia/actions/#coolbydesign)
 
 **Intended benefit**: Shading, ventilation, reflective roofs and efficient cooling cut the need for air conditioning, and the waste heat it dumps outside.
 
@@ -289,13 +289,13 @@ Shade and cooler surfaces lower the heat people meet.
 
 **Watch for**: What works depends on the roof it goes on: in Ahmedabad's informal settlements, a translucent ventilation roof made homes hotter than plain tin and asbestos roofs, while an insulated modular roof kept them cooler.
 
-**Evidence**: [Examples and sources on Actions](https://beattheheat.asia/actions/#coolbydesign)
+**Evidence**: [Examples and sources on Actions](https://commonshade.asia/actions/#coolbydesign)
 
 ### Better buildings and public spaces
 
 Cooler homes help nights give recovery.
 
-**Action**: [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing)
+**Action**: [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing)
 
 **Intended benefit**: Upgrading informal settlements with ventilation, shade and cool roofs, and planning homes for people who arrive.
 
@@ -303,13 +303,13 @@ Cooler homes help nights give recovery.
 
 **Watch for**: In 16 Ahmedabad homes compared over one week, most roof treatments lowered daytime indoor heat, but one coating left rooms hotter than untreated roofs. Designs differ, and night-time effects were not measured.
 
-**Evidence**: [Examples and sources on Actions](https://beattheheat.asia/actions/#coolhousing)
+**Evidence**: [Examples and sources on Actions](https://commonshade.asia/actions/#coolhousing)
 
 ### Work and income protection
 
 Makes stopping or slowing work possible without losing pay.
 
-**Action**: [Heat-safe work](https://beattheheat.asia/actions/#heatrules)
+**Action**: [Heat-safe work](https://commonshade.asia/actions/#heatrules)
 
 **Intended benefit**: Rest, shade and water during dangerous heat, with paid breaks so that stopping work doesn’t mean losing pay.
 
@@ -317,9 +317,9 @@ Makes stopping or slowing work possible without losing pay.
 
 **Watch for**: Protections work only when workers can use them. In Hong Kong, some outdoor cleaners given cooling vests were stopped from wearing them because the vests covered a company logo; in Cambodia, researchers found workers whose unions had bargained over heat exposure better protected, as Oxfam America reports.
 
-**Evidence**: [Examples and sources on Actions](https://beattheheat.asia/actions/#heatrules)
+**Evidence**: [Examples and sources on Actions](https://commonshade.asia/actions/#heatrules)
 
-**Action**: [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)
+**Action**: [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash)
 
 **Intended benefit**: Cash paid when a measured temperature index crosses a threshold set in the contract (a contract term, not a medical danger line), which can help people afford to stop. Triggers need careful design to limit basis risk: heat that hurts people without triggering a payout.
 
@@ -329,21 +329,21 @@ Makes stopping or slowing work possible without losing pay.
 
 **Watch for**: Payouts that take weeks to arrive weaken the link between the heat and the help.
 
-**Evidence**: [Examples and sources on Actions](https://beattheheat.asia/actions/#heatcash)
+**Evidence**: [Examples and sources on Actions](https://commonshade.asia/actions/#heatcash)
 
 ### Care and health-service continuity
 
 Keeps help open and reachable during heat.
 
-**Action**: [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
+**Action**: [Heat-ready health services](https://commonshade.asia/actions/#readyclinics)
 
 **Intended benefit**: Cooling, backup power, surge plans and trained frontline workers keep clinics working through heatwaves.
 
 **Who acts**: health services, funders
 
-**Evidence**: [Examples and sources on Actions](https://beattheheat.asia/actions/#readyclinics)
+**Evidence**: [Examples and sources on Actions](https://commonshade.asia/actions/#readyclinics)
 
-**Action**: [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres)
+**Action**: [Cooling centres and check-ins](https://commonshade.asia/actions/#coolingcentres)
 
 **Intended benefit**: Public cooling spaces, water points and check-ins on older people living alone can offer relief in a heatwave. How much they protect health depends on who can reach them, how long people stay, and how hot it is once they leave.
 
@@ -353,13 +353,13 @@ Keeps help open and reachable during heat.
 
 **Watch for**: Running costs can decide whether a cooling space keeps working. Bangkok reported that money to build is generally available but running costs are not always covered; consultation participants said some childcare centres held back from air conditioning over electricity costs.
 
-**Evidence**: [Examples and sources on Actions](https://beattheheat.asia/actions/#coolingcentres)
+**Evidence**: [Examples and sources on Actions](https://commonshade.asia/actions/#coolingcentres)
 
 ### Reliable utilities
 
 Cooling and water only help when power holds.
 
-**Action**: [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool)
+**Action**: [Affordable cooling for the poorest](https://commonshade.asia/actions/#affordablecool)
 
 **Intended benefit**: Lifeline electricity tariffs, cool roofs and cooling suited to the local heat bring safer cooling within reach of households that cannot afford it. Which kind helps depends on the climate and the person: a fan that helps in humid heat may not help in very hot, dry air.
 
@@ -369,21 +369,21 @@ Cooling and water only help when power holds.
 
 **Watch for**: Studies disagree on when fans stop helping. A 2021 model of 108 cities found fans alone would often have worsened heat stress in northern India and Pakistan, where heat is dry. A 2024 review argues that above 35 °C fans do too little to lower body temperature, especially for older adults. Neither is a trial in homes.
 
-**Evidence**: [Examples and sources on Actions](https://beattheheat.asia/actions/#affordablecool)
+**Evidence**: [Examples and sources on Actions](https://commonshade.asia/actions/#affordablecool)
 
-**Action**: [Backup power for water](https://beattheheat.asia/actions/#pumpbackup)
+**Action**: [Backup power for water](https://commonshade.asia/actions/#pumpbackup)
 
 **Intended benefit**: Solar pumps and backup supply keep water flowing when the grid fails.
 
 **Who acts**: water utilities, utilities
 
-**Evidence**: [Examples and sources on Actions](https://beattheheat.asia/actions/#pumpbackup)
+**Evidence**: [Examples and sources on Actions](https://commonshade.asia/actions/#pumpbackup)
 
 ### Institutional capacity and operating finance
 
 Plans and budgets that last beyond one season.
 
-**Action**: [Heat action plans](https://beattheheat.asia/actions/#hap)
+**Action**: [Heat action plans](https://commonshade.asia/actions/#hap)
 
 **Intended benefit**: Early warnings, public cooling spaces and outreach to the people most at risk prevent illness before it reaches hospital.
 
@@ -393,15 +393,15 @@ Plans and budgets that last beyond one season.
 
 **Watch for**: Humid heat is a separate test. A 2025 study using WBGT and UTCI projects that people in Southeast Asia exposed to at least a week in a row of extreme WBGT could rise from 0.1 million to 7 to 17 million, and that Myanmar, Thailand and Cambodia face 6 to 9 hours of severe heat stress a day in peak months.
 
-**Evidence**: [Examples and sources on Actions](https://beattheheat.asia/actions/#hap)
+**Evidence**: [Examples and sources on Actions](https://commonshade.asia/actions/#hap)
 
-**Action**: [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget)
+**Action**: [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget)
 
 **Intended benefit**: Ring-fenced funding for heat action, set aside before the season, so protection doesn’t compete with the emergency.
 
 **Who acts**: national government, city government, funders
 
-**Evidence**: [Examples and sources on Actions](https://beattheheat.asia/actions/#heatbudget)
+**Evidence**: [Examples and sources on Actions](https://commonshade.asia/actions/#heatbudget)
 
 ## What remains uncertain
 
@@ -444,9 +444,9 @@ Limitations | Outdoor air at about 2 m over a 28 km cell; city heat islands, ind
 
 Why there is no humid-heat projection here
 
-A humid-heat measure needs temperature and humidity from the same day. Combining separately averaged or separately maximised values would invent extremes, so this dashboard uses only measures computed by the data provider from daily values. For how heat and humidity combine, see [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/).
+A humid-heat measure needs temperature and humidity from the same day. Combining separately averaged or separately maximised values would invent extremes, so this dashboard uses only measures computed by the data provider from daily values. For how heat and humidity combine, see [The wet-bulb wall](https://commonshade.asia/wet-bulb-wall/).
 
-See also: [The World Bank Climate Change Knowledge Portal in the Heat Tool Finder](https://beattheheat.asia/heat-tools/cckp/) · [City pages, with station records in “Heat over time”](https://beattheheat.asia/cities/) · [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/).
+See also: [The World Bank Climate Change Knowledge Portal in the Heat Tool Finder](https://commonshade.asia/heat-tools/cckp/) · [City pages, with station records in “Heat over time”](https://commonshade.asia/cities/) · [The wet-bulb wall](https://commonshade.asia/wet-bulb-wall/).
 
 ---
-Human edition: https://beattheheat.asia/heat-futures/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-futures/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

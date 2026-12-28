@@ -1,11 +1,11 @@
 Title: Shade breaks, water and head cloths among Nepal's outdoor workers: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/nepal-worker-shade/
+Address: https://commonshade.asia/living-knowledge/nepal-worker-shade/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Street vendors, farm workers, rickshaw drivers, labourers and service workers across eight districts of Nepal described taking breaks in the shade, drinking plenty of water and covering their heads with hats or shawls. Many said these were often not practical: daily wage earners 
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Shade breaks, water and head cloths among Nepal's outdoor workers
 
@@ -25,7 +25,7 @@ A survey of 356 outdoor workers and 11 focus groups. Women had higher protective
 
 **Heat type**: Humid heat, Dry heat
 
-**Family**: [Rest during work](https://beattheheat.asia/living-knowledge/family/rest-breaks/)
+**Family**: [Rest during work](https://commonshade.asia/living-knowledge/family/rest-breaks/)
 
 **Knowledge category**: Local adaptation. Protective strategies outdoor workers described in focus groups; no claim of tradition.
 
@@ -71,7 +71,7 @@ Where: Results, regression. Source: [PLOS ONE: Exploring outdoor workers' knowle
 
 ## Who can use it, as the sources show
 
-- Informal and outdoor workers The source shows limits for this group [Condition: income that does not stop when people protect themselves](https://beattheheat.asia/living-knowledge/conditions/#income)Daily wage earners struggled to take breaks or change hours because a day not worked meant no food that evening.
+- Informal and outdoor workers The source shows limits for this group [Condition: income that does not stop when people protect themselves](https://commonshade.asia/living-knowledge/conditions/#income)Daily wage earners struggled to take breaks or change hours because a day not worked meant no food that evening.
 
 From claim: Daily wage earners in particular struggled to take breaks or modify work hours because of economic constraints; a participant said that without a day's work there is no food in the evening.
 
@@ -101,23 +101,23 @@ Each line comes from one of this record's checked claims. A group not listed her
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Back changed hours with rules that protect earnings and paid rest.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Back changed hours with rules that protect earnings and paid rest.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Shift public works hours on heat alerts, as some villages already do; keep transport running early and late.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Shift public works hours on heat alerts, as some villages already do; keep transport running early and late.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Plan sites with shaded rest areas.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Plan sites with shaded rest areas.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Change hours only with pay protected; give paid breaks, shade and water; let workers report heat safely.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Change hours only with pay protected; give paid breaks, shade and water; let workers report heat safely.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Use alerts to reach outdoor workers.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Use alerts to reach outdoor workers.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Move outdoor activities out of the hottest hours.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Move outdoor activities out of the hottest hours.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Questions an evaluation could answer
 
@@ -133,18 +133,18 @@ Cross-sectional mixed-methods study with 11 focus groups. Eight districts in fiv
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- What applies to a workplace in heat?[Read the workplace heat law guide](https://beattheheat.asia/act/workplace-heat-law/)
-- What else is documented for heat in Nepal?[Read the Nepal heat snapshot](https://beattheheat.asia/countries/nepal/)
+- What applies to a workplace in heat?[Read the workplace heat law guide](https://commonshade.asia/act/workplace-heat-law/)
+- What else is documented for heat in Nepal?[Read the Nepal heat snapshot](https://commonshade.asia/countries/nepal/)
 
-Terms used for this record in the Heat Taxonomy: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes); [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes); [Dry heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/nepal-worker-shade/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/nepal-worker-shade/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

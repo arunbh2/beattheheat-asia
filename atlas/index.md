@@ -1,5 +1,5 @@
 Title: Atlas of Asia's heat
-Address: https://beattheheat.asia/atlas/
+Address: https://commonshade.asia/atlas/
 Updated: 2026-12-06
 Licence: CC BY 4.0
 
@@ -26,9 +26,9 @@ Where, and when, heat has changed what places do. Drag the timeline, or press pl
 
 - **Heat right now is an estimate**Live model data, refreshed every 30 minutes. It is not an official warning: for alerts, follow the national weather service linked on each city.
 
-- **Missing a step?**Plans and rules are added each month. If one is missing, [please tell us](https://beattheheat.asia/corrections/).
+- **Missing a step?**Plans and rules are added each month. If one is missing, [please tell us](https://commonshade.asia/corrections/).
 
-[Heatwaves that shaped Asia](https://beattheheat.asia/heatwaves/) · [Worked plans](https://beattheheat.asia/worked-plans/) · [Cities](https://beattheheat.asia/cities/) · [Countries](https://beattheheat.asia/countries/)
+[Heatwaves that shaped Asia](https://commonshade.asia/heatwaves/) · [Worked plans](https://commonshade.asia/worked-plans/) · [Cities](https://commonshade.asia/cities/) · [Countries](https://commonshade.asia/countries/)
 
 ---
-Human edition: https://beattheheat.asia/atlas/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/atlas/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

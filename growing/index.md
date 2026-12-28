@@ -1,5 +1,5 @@
 Title: Watch Common Shade grow
-Address: https://beattheheat.asia/growing/
+Address: https://commonshade.asia/growing/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -27,9 +27,9 @@ Why it matters our readingPlans, saved cities, workbooks and notes live only in 
 
 ReviewThe file is made and read on the reader's own device, and nothing is sent anywhere. Restoring shows what would change first, and work already there stays unless the reader chooses to replace it..
 
-[Keep a copy](https://beattheheat.asia/my/#backup)
+[Keep a copy](https://commonshade.asia/my/#backup)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Keep%20a%20copy%20of%20what%20you%20saved%20here&ref=g-saved-work-backup#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Keep%20a%20copy%20of%20what%20you%20saved%20here&ref=g-saved-work-backup#way-share)
 
 Tool improved · Practical measures
 
@@ -43,10 +43,10 @@ Why it matters our readingOne page helps a meeting leave with a single next step
 
 ReviewThe words behind each finding were found in their sources. Every plan and count shown is made up, and no village meeting has used either page yet..
 
-[Start with one problem](https://beattheheat.asia/when-the-rains-fail/cluster-plan/)
-[Who is still going without?](https://beattheheat.asia/when-the-rains-fail/recovery/)[A guide for one meeting](https://beattheheat.asia/print/cluster-meeting-guide/)
+[Start with one problem](https://commonshade.asia/when-the-rains-fail/cluster-plan/)
+[Who is still going without?](https://commonshade.asia/when-the-rains-fail/recovery/)[A guide for one meeting](https://commonshade.asia/print/cluster-meeting-guide/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=From%20a%20village%20discussion%20to%20a%20plan%2C%20and%20back%20again&ref=g-cluster-plan#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=From%20a%20village%20discussion%20to%20a%20plan%2C%20and%20back%20again&ref=g-cluster-plan#way-share)
 
 Evidence added · Evidence
 
@@ -58,10 +58,10 @@ Why it matters our readingSignals now opens with December 2026: what changed, fo
 
 ReviewFifteen new records and four updated ones, each tied to words found in its source. Several rest on news reports, and say so. December stays open until a last search in January. No step was found for ten countries, which describes the sources read, not the places..
 
-[Read December](https://beattheheat.asia/signals/2026-12/)
-[Signals](https://beattheheat.asia/signals/)
+[Read December](https://commonshade.asia/signals/2026-12/)
+[Signals](https://commonshade.asia/signals/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20month%20of%20heat%20news%20you%20can%20read%20in%20five%20minutes&ref=g-signals-december-2026#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20month%20of%20heat%20news%20you%20can%20read%20in%20five%20minutes&ref=g-signals-december-2026#way-share)
 
 Evidence added · Evidence
 
@@ -75,9 +75,9 @@ Why it matters our readingThe heat taxonomy can now name a clinic queue, an esti
 
 ReviewEach term rests on a source whose words were found. No record is classified with the new terms yet..
 
-[Ask the taxonomy a question](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
+[Ask the taxonomy a question](https://commonshade.asia/evidence/heat-taxonomy/explore/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20name%20for%20the%20place%20where%20people%20queue&ref=g-taxonomy-waiting-place#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20name%20for%20the%20place%20where%20people%20queue&ref=g-taxonomy-waiting-place#way-share)
 
 Tool improved · Practical measures
 
@@ -92,10 +92,10 @@ Why it matters our readingFive short paths, for a market, a clinic, a pond, a fa
 
 ReviewThe words behind each line about the maps and the cities’ water were found in their sources. The questions have not been tested with field teams yet..
 
-[Plan a visit](https://beattheheat.asia/cities/land-water-and-heat/)
-[Cities](https://beattheheat.asia/cities/)[Tools for land, water and shade](https://beattheheat.asia/heat-tools/?decision=check_land_water)
+[Plan a visit](https://commonshade.asia/cities/land-water-and-heat/)
+[Cities](https://commonshade.asia/cities/)[Tools for land, water and shade](https://commonshade.asia/heat-tools/?decision=check_land_water)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Where%20will%20the%20water%20and%20shade%20come%20from%3F&ref=g-land-water-heat#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Where%20will%20the%20water%20and%20shade%20come%20from%3F&ref=g-land-water-heat#way-share)
 
 Tool improved · Practical measures
 
@@ -109,10 +109,10 @@ Why it matters our readingFor someone who has noticed a change and isn’t sure 
 
 ReviewThe words behind each study line were found in their sources. No family, community worker or translator has tried it yet..
 
-[Start with what you’ve noticed](https://beattheheat.asia/what-is-changing/)
-[Conversation guide to read aloud](https://beattheheat.asia/print/what-is-changing-conversation-guide/)[Blank sheet](https://beattheheat.asia/print/what-i-want-to-understand/)
+[Start with what you’ve noticed](https://commonshade.asia/what-is-changing/)
+[Conversation guide to read aloud](https://commonshade.asia/print/what-is-changing-conversation-guide/)[Blank sheet](https://commonshade.asia/print/what-i-want-to-understand/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20is%20changing%20for%20you%3F&ref=g-what-is-changing#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=What%20is%20changing%20for%20you%3F&ref=g-what-is-changing#way-share)
 
 Tool improved · Practical measures
 
@@ -126,10 +126,10 @@ Why it matters our readingThis follows a dry season from the sky to the soil, th
 
 ReviewThe words behind each study line and order were found in their sources. No farmer, village assembly or field worker has tried it yet..
 
-[Follow one season](https://beattheheat.asia/when-the-rains-fail/)
-[How a household makes a living](https://beattheheat.asia/when-the-rains-fail/making-a-living/)[Maharashtra: what can we establish about a place?](https://beattheheat.asia/when-the-rains-fail/maharashtra/)
+[Follow one season](https://commonshade.asia/when-the-rains-fail/)
+[How a household makes a living](https://commonshade.asia/when-the-rains-fail/making-a-living/)[Maharashtra: what can we establish about a place?](https://commonshade.asia/when-the-rains-fail/maharashtra/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=When%20the%20rains%20fail&ref=g-when-the-rains-fail#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=When%20the%20rains%20fail&ref=g-when-the-rains-fail#way-share)
 
 Tool improved · Practical measures
 
@@ -143,10 +143,10 @@ Why it matters our readingA repaired tank, a fodder bank, a women’s food busin
 
 ReviewThe words behind each study line were found in their sources. Nobody has used it in a real village meeting yet..
 
-[Ask the first question](https://beattheheat.asia/plan/will-it-work-here/)
-[Who is missing? A community review](https://beattheheat.asia/print/community-inclusion-review/)
+[Ask the first question](https://commonshade.asia/plan/will-it-work-here/)
+[Who is missing? A community review](https://commonshade.asia/print/community-inclusion-review/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Will%20it%20work%20here%3F&ref=g-will-it-work-here#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Will%20it%20work%20here%3F&ref=g-will-it-work-here#way-share)
 
 Tool improved · Practical measures
 
@@ -160,10 +160,10 @@ Why it matters our readingHelp that comes after the bill falls due can leave a f
 
 ReviewThe words behind each rule were found in their sources. No family, committee or office has tried either page yet..
 
-[Follow one late payment](https://beattheheat.asia/when-the-rains-fail/money-in-time/)
-[Who can act?](https://beattheheat.asia/when-the-rains-fail/who-can-act/)[Register: who pays for which part](https://beattheheat.asia/print/funding-register/)
+[Follow one late payment](https://commonshade.asia/when-the-rains-fail/money-in-time/)
+[Who can act?](https://commonshade.asia/when-the-rains-fail/who-can-act/)[Register: who pays for which part](https://commonshade.asia/print/funding-register/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Can%20the%20money%20reach%20the%20right%20people%20in%20time%3F&ref=g-money-in-time#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Can%20the%20money%20reach%20the%20right%20people%20in%20time%3F&ref=g-money-in-time#way-share)
 
 Evidence added · Evidence
 
@@ -179,10 +179,10 @@ Why it matters our readingA 2026 study in San Diego County found slightly more e
 
 ReviewFour passages found in the open full text; one hospital group, and an association only..
 
-[Check a warning, link by link](https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when)
-[The studies, side by side](https://beattheheat.asia/plan/investment/warnings/#do-warnings-save-lives)[Evidence map](https://beattheheat.asia/evidence-map/)
+[Check a warning, link by link](https://commonshade.asia/plan/investment/warnings/#who-does-what-by-when)
+[The studies, side by side](https://commonshade.asia/plan/investment/warnings/#do-warnings-save-lives)[Evidence map](https://commonshade.asia/evidence-map/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20busier%20clinics%20say%20about%20a%20heat%20alert&ref=g-heat-alerts-san-diego#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=What%20busier%20clinics%20say%20about%20a%20heat%20alert&ref=g-heat-alerts-san-diego#way-share)
 
 Practical experience contributed · Evidence
 
@@ -196,10 +196,10 @@ Why it matters our readingSeventeen places heat reaches now have a drawing of th
 
 ReviewLooked at on phones and desktops across the site's page families; reader testing has not taken place yet..
 
-[Find a city on the map](https://beattheheat.asia/cities/)
-[Vicious cycles](https://beattheheat.asia/loops/)[Understand](https://beattheheat.asia/understand/)
+[Find a city on the map](https://commonshade.asia/cities/)
+[Vicious cycles](https://commonshade.asia/loops/)[Understand](https://commonshade.asia/understand/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Every%20section%2C%20drawn%20in%20the%20map's%20language&ref=g-visual-families-2026-12#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Every%20section%2C%20drawn%20in%20the%20map's%20language&ref=g-visual-families-2026-12#way-share)
 
 Practical experience contributed · Evidence
 
@@ -213,9 +213,9 @@ Why it matters our readingThe systems map now carries its own names, one path at
 
 ReviewLooked at on phones and desktops at several widths; reader testing has not taken place yet..
 
-[Open the map](https://beattheheat.asia/)
+[Open the map](https://commonshade.asia/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20homepage%2C%20drawn%20around%20the%20map&ref=g-homepage-map-2026-12#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20homepage%2C%20drawn%20around%20the%20map&ref=g-homepage-map-2026-12#way-share)
 
 Evidence added · Evidence
 
@@ -232,10 +232,10 @@ Why it matters our readingEight studies stand side by side: some found fewer dea
 
 ReviewEach line shows only once its words were found in the study. No clinician has reviewed the wording yet..
 
-[See what eight studies found](https://beattheheat.asia/plan/investment/warnings/#do-warnings-save-lives)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-reactive)
+[See what eight studies found](https://commonshade.asia/plan/investment/warnings/#do-warnings-save-lives)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-reactive)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Do%20heat%20warnings%20and%20plans%20save%20lives%3F&ref=g-heat-health-evaluations#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Do%20heat%20warnings%20and%20plans%20save%20lives%3F&ref=g-heat-health-evaluations#way-share)
 
 Tool improved · Practical measures
 
@@ -250,10 +250,10 @@ Why it matters our readingShade beside a clinic helps only if moving into it doe
 
 ReviewThe example is invented and says so. The check asks for no names, photos or health details. It has not been tried at a clinic yet..
 
-[Watch one queue](https://beattheheat.asia/plan/field-check/#waiting-in-the-sun)
-[The sheet to print](https://beattheheat.asia/print/heat-check-waiting-in-the-sun/)
+[Watch one queue](https://commonshade.asia/plan/field-check/#waiting-in-the-sun)
+[The sheet to print](https://commonshade.asia/print/heat-check-waiting-in-the-sun/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Can%20they%20wait%20in%20the%20shade%20and%20keep%20their%20turn%3F&ref=g-clinic-queue#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Can%20they%20wait%20in%20the%20shade%20and%20keep%20their%20turn%3F&ref=g-clinic-queue#way-share)
 
 Correction published · Evidence
 
@@ -268,10 +268,10 @@ Why it matters our readingAhmedabad's plan is often said to avoid 1,190 deaths a
 
 ReviewChecked against the study's own text..
 
-[Read the correction](https://beattheheat.asia/corrections/)
-[Ahmedabad](https://beattheheat.asia/cities/ahmedabad/)
+[Read the correction](https://commonshade.asia/corrections/)
+[Ahmedabad](https://commonshade.asia/cities/ahmedabad/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20famous%20number%2C%20with%20its%20range&ref=g-ahmedabad-range#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20famous%20number%2C%20with%20its%20range&ref=g-ahmedabad-range#way-share)
 
 Question advanced · Evidence
 
@@ -288,13 +288,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The reactive-spending loop](https://beattheheat.asia/loops/#reactive) Vicious cycle · from the site's records
+- [The reactive-spending loop](https://commonshade.asia/loops/#reactive) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-reactive)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-reactive)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Beyond%20Ahmedabad%2C%20do%20plans%20save%20lives%3F&ref=g-q-hap-outcomes-2026-12-22#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Beyond%20Ahmedabad%2C%20do%20plans%20save%20lives%3F&ref=g-q-hap-outcomes-2026-12-22#way-share)
 
 Question advanced · Evidence
 
@@ -311,13 +311,13 @@ ReviewMoved by a study found in its source by the content check; the question st
 
 How it connects
 
-- [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep) Vicious cycle · from the site's records
+- [The sleepless-nights loop](https://commonshade.asia/loops/#sleep) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-sleep)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-sleep)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20night%20before%20the%20clinic&ref=g-q-night-recovery-2026-12-22#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20night%20before%20the%20clinic&ref=g-q-night-recovery-2026-12-22#way-share)
 
 Practical experience contributed · Evidence
 
@@ -332,10 +332,10 @@ Why it matters our readingOn the pages about market shade and early action in Dh
 
 ReviewOnly statements a person has approved are shown. Reader testing has not taken place yet..
 
-[See the connections](https://beattheheat.asia/evidence/heat-taxonomy/connections/)
-[Heat in markets: what the evidence connects](https://beattheheat.asia/market-heat/#ec-h)
+[See the connections](https://commonshade.asia/evidence/heat-taxonomy/connections/)
+[Heat in markets: what the evidence connects](https://commonshade.asia/market-heat/#ec-h)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20the%20evidence%20connects&ref=g-evidence-connects#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=What%20the%20evidence%20connects&ref=g-evidence-connects#way-share)
 
 Correction published · Evidence
 
@@ -350,10 +350,10 @@ Why it matters our readingThe Singapore card on heat at work now says which meas
 
 ReviewRead again on the ministry's own page, as the content check kept it..
 
-[Read the correction](https://beattheheat.asia/corrections/)
-[Singapore: who is doing what about heat](https://beattheheat.asia/cities/singapore/who-is-doing-what/)
+[Read the correction](https://commonshade.asia/corrections/)
+[Singapore: who is doing what about heat](https://commonshade.asia/cities/singapore/who-is-doing-what/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Required%20and%20listed%20measures%2C%20told%20apart%20in%20Singapore&ref=g-singapore-breaks#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Required%20and%20listed%20measures%2C%20told%20apart%20in%20Singapore&ref=g-singapore-breaks#way-share)
 
 Evidence added · Evidence
 
@@ -371,12 +371,12 @@ ReviewEach study's words were found in its abstract or full text. Most are read 
 
 How it connects
 
-- [The poverty–heat trap](https://beattheheat.asia/loops/#poverty) Vicious cycle · from the site's records
+- [The poverty–heat trap](https://commonshade.asia/loops/#poverty) Vicious cycle · from the site's records
 Two of the studies sit on this cycle.
 
-[See the studies, cycle by cycle](https://beattheheat.asia/evidence-map/)
+[See the studies, cycle by cycle](https://commonshade.asia/evidence-map/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Six%20studies%20from%20South%20Asia's%20hot%20seasons&ref=g-review-queue-studies#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Six%20studies%20from%20South%20Asia's%20hot%20seasons&ref=g-review-queue-studies#way-share)
 
 Evidence added · Evidence
 
@@ -391,10 +391,10 @@ Why it matters our readingThe plan now reaches beyond health to schools, farms a
 
 ReviewRead from the South Asia Hub's report; the authority's own page did not open to the check, and no exact date was found..
 
-[Follow the plan on Signals](https://beattheheat.asia/signals/#sig-nepal-heat-drought-plan-2026)
-[Nepal](https://beattheheat.asia/countries/nepal/)
+[Follow the plan on Signals](https://commonshade.asia/signals/#sig-nepal-heat-drought-plan-2026)
+[Nepal](https://commonshade.asia/countries/nepal/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Nepal's%202026%20plan%20for%20heat%20and%20drought&ref=g-nepal-heat-plan-2026#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Nepal's%202026%20plan%20for%20heat%20and%20drought&ref=g-nepal-heat-plan-2026#way-share)
 
 Tool improved · Evidence
 
@@ -408,10 +408,10 @@ Why it matters our readingA question such as "shade rather than cool roofs" now 
 
 ReviewTested on questions written before the change, with no earlier match lost..
 
-[Ask the taxonomy a question](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
-[Evidence map](https://beattheheat.asia/evidence-map/)
+[Ask the taxonomy a question](https://commonshade.asia/evidence/heat-taxonomy/explore/)
+[Evidence map](https://commonshade.asia/evidence-map/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Search%20in%20the%20heat%20taxonomy%20says%20what%20it%20left%20out&ref=g-search-left-out#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Search%20in%20the%20heat%20taxonomy%20says%20what%20it%20left%20out&ref=g-search-left-out#way-share)
 
 Interpretation revised · Practical measures
 
@@ -425,10 +425,10 @@ Why it matters our readingA bus stop roof shades the queue in the morning and an
 
 ReviewThe street is an illustrative drawing with its shadows worked out from the sun's angle. Facts beside it come from records already on the site. No reader has tested it yet..
 
-[Move the sun over the bus stop](https://beattheheat.asia/story/)
-[What to check on the ground](https://beattheheat.asia/plan/field-check/)
+[Move the sun over the bus stop](https://commonshade.asia/story/)
+[What to check on the ground](https://commonshade.asia/plan/field-check/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20story%20now%20follows%20a%20patch%20of%20shade&ref=g-story-shade-moves#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20story%20now%20follows%20a%20patch%20of%20shade&ref=g-story-shade-moves#way-share)
 
 Evidence added · Evidence
 
@@ -447,10 +447,10 @@ Why it matters our readingCity, country and solution pages now show what one che
 
 ReviewOnly statements a person has approved are shown; approval covers the wording of each link and its limit, not whether a measure works. Reader testing has not taken place yet..
 
-[See the connections](https://beattheheat.asia/evidence/heat-taxonomy/connections/)
-[Ahmedabad](https://beattheheat.asia/cities/ahmedabad/#ec-h)[Care through heat](https://beattheheat.asia/care-through-heat/#ec-h)
+[See the connections](https://commonshade.asia/evidence/heat-taxonomy/connections/)
+[Ahmedabad](https://commonshade.asia/cities/ahmedabad/#ec-h)[Care through heat](https://commonshade.asia/care-through-heat/#ec-h)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Thirty%20more%20things%20the%20evidence%20connects&ref=g-evidence-statements-30#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Thirty%20more%20things%20the%20evidence%20connects&ref=g-evidence-statements-30#way-share)
 
 Evidence added · Evidence
 
@@ -466,10 +466,10 @@ Why it matters our readingTwo review papers were followed to their sources and t
 
 ReviewEach line rests on the study's own words, found on its page or record; a paper that argues a case is named as an argument, with the measured evidence that tests it beside it..
 
-[Read what is new](https://beattheheat.asia/heat-health-risks/#since-2021)
-[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Care through heat](https://beattheheat.asia/care-through-heat/)[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+[Read what is new](https://commonshade.asia/heat-health-risks/#since-2021)
+[Home is also the workplace](https://commonshade.asia/home-is-also-the-workplace/)[Care through heat](https://commonshade.asia/care-through-heat/)[Rest without losing income](https://commonshade.asia/rest-without-losing-income/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20studies%20since%202021%20add%20on%20heat%20and%20health&ref=g-study-updates#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=What%20studies%20since%202021%20add%20on%20heat%20and%20health&ref=g-study-updates#way-share)
 
 Question advanced · Evidence
 
@@ -485,13 +485,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic) Vicious cycle · from the site's records
+- [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-clinic)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-clinic)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20and%20clinics&ref=g-q-clinic-load-2026-12-21#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20and%20clinics&ref=g-q-clinic-load-2026-12-21#way-share)
 
 Question advanced · Evidence
 
@@ -507,13 +507,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The reactive-spending loop](https://beattheheat.asia/loops/#reactive) Vicious cycle · from the site's records
+- [The reactive-spending loop](https://commonshade.asia/loops/#reactive) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-reactive)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-reactive)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Does%20prevention%20pay&ref=g-q-prevention-pays-2026-12-21#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Does%20prevention%20pay&ref=g-q-prevention-pays-2026-12-21#way-share)
 
 Question advanced · Evidence
 
@@ -529,13 +529,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep) Vicious cycle · from the site's records
+- [The sleepless-nights loop](https://commonshade.asia/loops/#sleep) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-sleep)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-sleep)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Recovering%20at%20night&ref=g-q-night-recovery-2026-12-21#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Recovering%20at%20night&ref=g-q-night-recovery-2026-12-21#way-share)
 
 Question opened · Evidence
 
@@ -551,13 +551,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep) Vicious cycle · from the site's records
+- [The sleepless-nights loop](https://commonshade.asia/loops/#sleep) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-sleep)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-sleep)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Does%20heat%20strain%20build%20up&ref=g-q-strain-builds-2026-12-21#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Does%20heat%20strain%20build%20up&ref=g-q-strain-builds-2026-12-21#way-share)
 
 Tool improved · Practical measures
 
@@ -571,10 +571,10 @@ Why it matters our readingSeven short checks sit where the question comes up: a 
 
 ReviewExamples are invented and say so; no check gives a score; answers stay in the browser tab. Reader testing has not taken place yet..
 
-[Try the power cut check](https://beattheheat.asia/plan/investment/compare/#when-power-fails)
-[A break without losing pay](https://beattheheat.asia/rest-without-losing-income/#a-break-without-losing-pay)[Follow the payment](https://beattheheat.asia/paying-when-heat-strikes/#follow-the-payment)[Trace a budget to heat](https://beattheheat.asia/fund/public-finance/#trace-the-budget)[Blank sheets to print](https://beattheheat.asia/print/)
+[Try the power cut check](https://commonshade.asia/plan/investment/compare/#when-power-fails)
+[A break without losing pay](https://commonshade.asia/rest-without-losing-income/#a-break-without-losing-pay)[Follow the payment](https://commonshade.asia/paying-when-heat-strikes/#follow-the-payment)[Trace a budget to heat](https://commonshade.asia/fund/public-finance/#trace-the-budget)[Blank sheets to print](https://commonshade.asia/print/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Seven%20heat%20checks%20to%20fill%20in%2C%20on%20screen%20or%20on%20paper&ref=g-heat-checks#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Seven%20heat%20checks%20to%20fill%20in%2C%20on%20screen%20or%20on%20paper&ref=g-heat-checks#way-share)
 
 Evidence added · Evidence
 
@@ -592,10 +592,10 @@ Why it matters our readingThe heat work of C40 Cities, UNEP, the Red Cross and R
 
 ReviewEach line shows only once its words were found in the document; simulated, measured and self-reported results are named as such..
 
-[See where four budgets' trails end](https://beattheheat.asia/fund/public-finance/#where-the-trail-ends)
-[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Care through heat](https://beattheheat.asia/care-through-heat/)[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
+[See where four budgets' trails end](https://commonshade.asia/fund/public-finance/#where-the-trail-ends)
+[Home is also the workplace](https://commonshade.asia/home-is-also-the-workplace/)[Care through heat](https://commonshade.asia/care-through-heat/)[The cooling trap](https://commonshade.asia/understand/cooling-trap/)[From seed to plate](https://commonshade.asia/understand/food-and-agriculture/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20eight%20groups%20of%20institutions%20add%20on%20heat&ref=g-institutions-read#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=What%20eight%20groups%20of%20institutions%20add%20on%20heat&ref=g-institutions-read#way-share)
 
 Question advanced · Evidence
 
@@ -611,13 +611,13 @@ ReviewMoved by sources found in their documents by the content check; the questi
 
 How it connects
 
-- [The lost-schooling loop](https://beattheheat.asia/loops/#school) Vicious cycle · from the site's records
+- [The lost-schooling loop](https://commonshade.asia/loops/#school) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-school)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-school)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20and%20school&ref=g-q-classroom-heat-2026-12-21#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20and%20school&ref=g-q-classroom-heat-2026-12-21#way-share)
 
 Question advanced · Evidence
 
@@ -633,13 +633,13 @@ ReviewMoved by sources found in their documents by the content check; the questi
 
 How it connects
 
-- [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty) Vicious cycle · from the site's records
+- [The energy-poverty trap](https://commonshade.asia/loops/#energypoverty) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-energypoverty)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-energypoverty)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Cooler%20homes%2C%20measured&ref=g-q-cooling-package-2026-12-21#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Cooler%20homes%2C%20measured&ref=g-q-cooling-package-2026-12-21#way-share)
 
 Question opened · Evidence
 
@@ -656,13 +656,13 @@ ReviewMoved by sources found in their documents by the content check; the questi
 
 How it connects
 
-- [The farm-debt loop](https://beattheheat.asia/loops/#farmdebt) Vicious cycle · from the site's records
+- [The farm-debt loop](https://commonshade.asia/loops/#farmdebt) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-farmdebt)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-farmdebt)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20saved%20crop%2C%20and%20the%20people%20who%20saved%20it&ref=g-q-crop-and-workers-2026-12-21#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20saved%20crop%2C%20and%20the%20people%20who%20saved%20it&ref=g-q-crop-and-workers-2026-12-21#way-share)
 
 Evidence added · Financing
 
@@ -687,12 +687,12 @@ What it took to add this
 
 - **What is still open.** Pages from AFD and DFAT, and one ADB project page, did not open in the source check, so their records are held; references the check has not yet reached are listed as not reached.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-institutional-heat/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-institutional-heat/link-check.json)
 
-[Open the plan](https://beattheheat.asia/plan/)
-[Heat money](https://beattheheat.asia/heat-economy/money/)[Sources](https://beattheheat.asia/sources/#institutional-heat)
+[Open the plan](https://commonshade.asia/plan/)
+[Heat money](https://commonshade.asia/heat-economy/money/)[Sources](https://commonshade.asia/sources/#institutional-heat)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Three%20ADB%20documents%20on%20extreme%20heat%2C%20five%20institutions%2C%20and%20Check%20a%20heat%20investment%20on%20the%20plan&ref=g-institutional-heat#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Three%20ADB%20documents%20on%20extreme%20heat%2C%20five%20institutions%2C%20and%20Check%20a%20heat%20investment%20on%20the%20plan&ref=g-institutional-heat#way-share)
 
 Tool improved · Practical measures
 
@@ -706,10 +706,10 @@ Why it matters our readingA set of pages for checking a proposed heat investment
 
 ReviewNo assessment is published or prefilled; the method names its source, or says it is Common Shade's design choice, for every rule; a comparison reports the conditions under which its order holds, never a single answer; usability testing with real participants is still pending..
 
-[Start an assessment](https://beattheheat.asia/plan/investment/)
-[How the assessment works](https://beattheheat.asia/plan/investment/method/)
+[Start an assessment](https://commonshade.asia/plan/investment/)
+[How the assessment works](https://commonshade.asia/plan/investment/method/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Assess%20a%20heat%20investment&ref=g-heat-investment-assessment#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Assess%20a%20heat%20investment&ref=g-heat-investment-assessment#way-share)
 
 Tool improved · Evidence
 
@@ -723,9 +723,9 @@ Why it matters our readingCity, district and state teams can read hot days and n
 
 ReviewObserved figures show only where the check passed in that state, and the rest are held with their reason; a district map is not a ranking, and the two overlap lines describe the records, not protection..
 
-[Open the atlas](https://beattheheat.asia/atlas/india/)
+[Open the atlas](https://commonshade.asia/atlas/india/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=India%E2%80%99s%20heat%2C%20district%20by%20district&ref=g-india-heat-atlas#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=India%E2%80%99s%20heat%2C%20district%20by%20district&ref=g-india-heat-atlas#way-share)
 
 Tool improved · Evidence
 
@@ -739,9 +739,9 @@ Why it matters our readingEach district’s panel now adds how hot days, warm ni
 
 ReviewProjections describe what climate models give for a scenario, not a forecast for any year; India’s projected change agrees with the World Bank figures the site already shows, and Telangana’s with the Telangana atlas where the methods match..
 
-[Open the atlas](https://beattheheat.asia/atlas/india/)
+[Open the atlas](https://commonshade.asia/atlas/india/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Projections%20to%202060%20in%20India%E2%80%99s%20heat%20atlas&ref=g-india-heat-atlas-projections#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Projections%20to%202060%20in%20India%E2%80%99s%20heat%20atlas&ref=g-india-heat-atlas-projections#way-share)
 
 Practical experience contributed · Experience
 
@@ -753,10 +753,10 @@ Why it matters our readingThe homepage now opens on the map itself, with search 
 
 ReviewA change to how the site is arranged, not to what it says: every figure on the homepage is read from the same data as the pages it opens..
 
-[Open the homepage](https://beattheheat.asia/)
-[The story in five acts](https://beattheheat.asia/story/)
+[Open the homepage](https://commonshade.asia/)
+[The story in five acts](https://commonshade.asia/story/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20new%20front%20door%3A%20the%20homepage&ref=g-homepage-front-door#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20new%20front%20door%3A%20the%20homepage&ref=g-homepage-front-door#way-share)
 
 Evidence added · Evidence
 
@@ -781,12 +781,12 @@ What it took to add this
 
 - **What is still open.** Counting the Cost of Heat in full and HERA's 2025 programme counts were not read line by line; they would follow from the full report and an annual report.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-heat-orgs-3f/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-heat-orgs-3f/link-check.json)
 
-[See heat insurance beside rest and income](https://beattheheat.asia/rest-without-losing-income/)
-[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Care through heat](https://beattheheat.asia/care-through-heat/)[Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[Public finance](https://beattheheat.asia/fund/public-finance/)
+[See heat insurance beside rest and income](https://commonshade.asia/rest-without-losing-income/)
+[Home is also the workplace](https://commonshade.asia/home-is-also-the-workplace/)[Care through heat](https://commonshade.asia/care-through-heat/)[Community cooling spaces](https://commonshade.asia/community-cooling-spaces/)[Assessing a city's heat risk](https://commonshade.asia/heat-risk-assessment/)[Public finance](https://commonshade.asia/fund/public-finance/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20insurance%20for%20women%20workers%2C%20pregnancy%20cover%20and%20a%20regional%20heat%20insurance%20accelerator%2C%20credited%20to%20HERA&ref=g-heat-orgs-3f#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20insurance%20for%20women%20workers%2C%20pregnancy%20cover%20and%20a%20regional%20heat%20insurance%20accelerator%2C%20credited%20to%20HERA&ref=g-heat-orgs-3f#way-share)
 
 Evidence added · Institutions and plans
 
@@ -813,11 +813,11 @@ What it took to add this
 
 - **What is still open.** The ILO Governing Body's decision on the conclusions, the Accord pilot's findings, the Philippine riders advisory's own text and inspection reports in Singapore were not found; a trade report on the Accord pilot did not open in the source check.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-signals-update/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-signals-update/link-check.json)
 
-[See what moved on Signals](https://beattheheat.asia/signals/)
+[See what moved on Signals](https://commonshade.asia/signals/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Signals%20brought%20up%20to%20date%3A%20ILO%20experts'%20conclusions%2C%20the%20Lancet%20Countdown%2C%20a%20garment%20factory%20heat%20pilot%2C%20Singapore's%20measures%20in%20force&ref=g-signals-update-2026-12#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Signals%20brought%20up%20to%20date%3A%20ILO%20experts'%20conclusions%2C%20the%20Lancet%20Countdown%2C%20a%20garment%20factory%20heat%20pilot%2C%20Singapore's%20measures%20in%20force&ref=g-signals-update-2026-12#way-share)
 
 Tool improved · Institutions and plans
 
@@ -831,10 +831,10 @@ Why it matters our readingSignals opens a watch for South and Southeast Asia's 2
 
 ReviewA plan, a warning system or a rule in force is not protection reached; each item enters at the step its source shows, and the closing synthesis follows a review after the cut-off..
 
-[Follow the hot season watch](https://beattheheat.asia/signals/#hot-season-2027)
-[Signals](https://beattheheat.asia/signals/)
+[Follow the hot season watch](https://commonshade.asia/signals/#hot-season-2027)
+[Signals](https://commonshade.asia/signals/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20watch%20on%20Signals%20for%20the%202027%20hot%20season&ref=g-hot-season-watch-2027#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20watch%20on%20Signals%20for%20the%202027%20hot%20season&ref=g-hot-season-watch-2027#way-share)
 
 Tool improved · Institutions and plans
 
@@ -854,9 +854,9 @@ Why it matters our readingCity and county teams turning a heat plan into budget 
 
 ReviewThe law opening a fund is not money reaching a heat action; contract prices are past awards in a few places, not a quote; nothing is scored or compared across countries..
 
-[Open the workbook](https://beattheheat.asia/plan/national/)
+[Open the workbook](https://commonshade.asia/plan/national/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20national%20heat%20plan%20workbook%2C%20with%20the%20money%20map%20and%20unit%20costs&ref=g-national-workbook-v2#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20national%20heat%20plan%20workbook%2C%20with%20the%20money%20map%20and%20unit%20costs&ref=g-national-workbook-v2#way-share)
 
 Connection documented · Financing
 
@@ -879,12 +879,12 @@ What it took to add this
 
 - **What is still open.** When company CSR money pays for heat protection, does anyone keep it running once the CSR period ends?
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-csr-100x/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-csr-100x/link-check.json)
 
-[Print a country](https://beattheheat.asia/print/)
-[CSR rules, open data](https://beattheheat.asia/data/static/csr-rules.json)[India on two pages](https://beattheheat.asia/print/csr-in/)
+[Print a country](https://commonshade.asia/print/)
+[CSR rules, open data](https://commonshade.asia/data/static/csr-rules.json)[India on two pages](https://commonshade.asia/print/csr-in/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Company%20giving%20rules%20for%20heat%2C%20as%20open%20data%2C%20through%20the%20partner%20API%20and%20on%20paper%20by%20country&ref=g-csr-open#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Company%20giving%20rules%20for%20heat%2C%20as%20open%20data%2C%20through%20the%20partner%20API%20and%20on%20paper%20by%20country&ref=g-csr-open#way-share)
 
 Evidence added · Financing
 
@@ -907,12 +907,12 @@ What it took to add this
 
 - **What is still open.** The scanned official texts that opened with no words found.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-csr-100x/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-csr-100x/link-check.json)
 
-[Read the four common questions](https://beattheheat.asia/understand/csr/#countries)
-[Corrections](https://beattheheat.asia/corrections/)
+[Read the four common questions](https://commonshade.asia/understand/csr/#countries)
+[Corrections](https://commonshade.asia/corrections/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=CSR%20rules%20read%20from%20more%20primary%20texts%2C%20with%20four%20common%20questions%20answered%20country%20by%20country&ref=g-csr-primary#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=CSR%20rules%20read%20from%20more%20primary%20texts%2C%20with%20four%20common%20questions%20answered%20country%20by%20country&ref=g-csr-primary#way-share)
 
 Tool improved · Financing
 
@@ -935,11 +935,11 @@ What it took to add this
 
 - **What is still open.** Whether proposals that name a year-two payer stay open longer.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-csr-heat/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-csr-heat/link-check.json)
 
-[Plan year two](https://beattheheat.asia/understand/csr/#prepare)
+[Plan year two](https://commonshade.asia/understand/csr/#prepare)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20CSR%20proposal%20for%20heat%20now%20plans%20years%20two%20and%20three%2C%20and%20a%20company's%20CSR%20team%20can%20read%20one&ref=g-csr-workbook#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20CSR%20proposal%20for%20heat%20now%20plans%20years%20two%20and%20three%2C%20and%20a%20company's%20CSR%20team%20can%20read%20one&ref=g-csr-workbook#way-share)
 
 Connection documented · Financing
 
@@ -962,12 +962,12 @@ What it took to add this
 
 - **What is still open.** Whether CSR money reaches heat protection after the rule changes followed here.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-csr-heat/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-csr-heat/link-check.json)
 
-[Prepare a CSR proposal for heat](https://beattheheat.asia/understand/csr/#prepare)
-[Company giving and heat](https://beattheheat.asia/understand/csr/)[Signals: company giving rules](https://beattheheat.asia/signals/?topic=csr)[Company giving and heat: the two-page sheet](https://beattheheat.asia/print/csr/)
+[Prepare a CSR proposal for heat](https://commonshade.asia/understand/csr/#prepare)
+[Company giving and heat](https://commonshade.asia/understand/csr/)[Signals: company giving rules](https://commonshade.asia/signals/?topic=csr)[Company giving and heat: the two-page sheet](https://commonshade.asia/print/csr/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Company%20giving%20rules%20reach%20country%20and%20city%20pages%2C%20and%20CSR%20rule%20changes%20are%20followed&ref=g-csr-follow#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Company%20giving%20rules%20reach%20country%20and%20city%20pages%2C%20and%20CSR%20rule%20changes%20are%20followed&ref=g-csr-follow#way-share)
 
 Evidence added · Evidence
 
@@ -992,12 +992,12 @@ What it took to add this
 
 - **What is still open.** Independent evaluations of the shelter, cool roof and rider programmes described; C40's own guidance, whose pages the source check could not read.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-five-orgs-heat/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-five-orgs-heat/link-check.json)
 
-[Find Cool Cities Lab in the Tool Finder](https://beattheheat.asia/heat-tools/wri_cool_cities_lab/)
-[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[Public finance](https://beattheheat.asia/fund/public-finance/)[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+[Find Cool Cities Lab in the Tool Finder](https://commonshade.asia/heat-tools/wri_cool_cities_lab/)
+[Assessing a city's heat risk](https://commonshade.asia/heat-risk-assessment/)[Public finance](https://commonshade.asia/fund/public-finance/)[The cooling trap](https://commonshade.asia/understand/cooling-trap/)[Community cooling spaces](https://commonshade.asia/community-cooling-spaces/)[Home is also the workplace](https://commonshade.asia/home-is-also-the-workplace/)[Rest without losing income](https://commonshade.asia/rest-without-losing-income/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20work%20by%20SEEDS%2C%20CEEW%2C%20WRI%2C%20C40%20and%20Socratus%2C%20read%20into%20existing%20pages&ref=g-five-orgs-heat#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20work%20by%20SEEDS%2C%20CEEW%2C%20WRI%2C%20C40%20and%20Socratus%2C%20read%20into%20existing%20pages&ref=g-five-orgs-heat#way-share)
 
 Evidence added · Evidence
 
@@ -1022,12 +1022,12 @@ What it took to add this
 
 - **What is still open.** Independent evaluations of the cool roof policy, the transit proposals and the factory cooling estimates; People's Courage International's own heat survey, not found in its own words.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-heat-orgs-2/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-heat-orgs-2/link-check.json)
 
-[See the cooling trap](https://beattheheat.asia/understand/cooling-trap/)
-[Public finance](https://beattheheat.asia/fund/public-finance/)[Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[Care that continues through heat](https://beattheheat.asia/care-through-heat/)[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)[Heat futures](https://beattheheat.asia/heat-futures/)
+[See the cooling trap](https://commonshade.asia/understand/cooling-trap/)
+[Public finance](https://commonshade.asia/fund/public-finance/)[Community cooling spaces](https://commonshade.asia/community-cooling-spaces/)[Assessing a city's heat risk](https://commonshade.asia/heat-risk-assessment/)[Care that continues through heat](https://commonshade.asia/care-through-heat/)[Home is also the workplace](https://commonshade.asia/home-is-also-the-workplace/)[Rest without losing income](https://commonshade.asia/rest-without-losing-income/)[Heat futures](https://commonshade.asia/heat-futures/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20work%20by%20Climate%20Group%2C%20CDRI%2C%20CLASP%2C%20Cornell%2C%20PCI%20and%20Climate%20Impact%20Lab%2C%20read%20into%20existing%20pages&ref=g-heat-orgs-2#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20work%20by%20Climate%20Group%2C%20CDRI%2C%20CLASP%2C%20Cornell%2C%20PCI%20and%20Climate%20Impact%20Lab%2C%20read%20into%20existing%20pages&ref=g-heat-orgs-2#way-share)
 
 Evidence added · Evidence
 
@@ -1058,12 +1058,12 @@ What it took to add this
 
 - **What is still open.** The Philippines heat early warning case study and a Colombo policy brief, whose sites refused the source check; the heat measures inside Indonesia's health-sector plan.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-heat-orgs-3a/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-heat-orgs-3a/link-check.json)
 
-[See what the city assessment guide adds](https://beattheheat.asia/heat-risk-assessment/)
-[Public finance](https://beattheheat.asia/fund/public-finance/)[Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)[Care that continues through heat](https://beattheheat.asia/care-through-heat/)[Heat network](https://beattheheat.asia/heat-network/)[Signals](https://beattheheat.asia/signals/)
+[See what the city assessment guide adds](https://commonshade.asia/heat-risk-assessment/)
+[Public finance](https://commonshade.asia/fund/public-finance/)[Community cooling spaces](https://commonshade.asia/community-cooling-spaces/)[Home is also the workplace](https://commonshade.asia/home-is-also-the-workplace/)[Rest without losing income](https://commonshade.asia/rest-without-losing-income/)[Care that continues through heat](https://commonshade.asia/care-through-heat/)[Heat network](https://commonshade.asia/heat-network/)[Signals](https://commonshade.asia/signals/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20work%20in%20Bangladesh%2C%20Indonesia%2C%20Nepal%2C%20the%20Philippines%2C%20Sri%20Lanka%20and%20Thailand%2C%20read%20into%20existing%20pages&ref=g-heat-orgs-3a#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20work%20in%20Bangladesh%2C%20Indonesia%2C%20Nepal%2C%20the%20Philippines%2C%20Sri%20Lanka%20and%20Thailand%2C%20read%20into%20existing%20pages&ref=g-heat-orgs-3a#way-share)
 
 Evidence added · Evidence
 
@@ -1091,12 +1091,12 @@ What it took to add this
 
 - **What is still open.** The ASEAN Centre for Energy's workshop report and blog, whose site refused the source check; the Philippines' own labelling rules; Bangladesh's fan standards in the authority's own text.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-heat-orgs-3c/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-heat-orgs-3c/link-check.json)
 
-[See the standards on the cooling trap](https://beattheheat.asia/understand/cooling-trap/#standards)
-[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[Signals](https://beattheheat.asia/signals/)[Evidence map](https://beattheheat.asia/evidence-map/)
+[See the standards on the cooling trap](https://commonshade.asia/understand/cooling-trap/#standards)
+[The cooling trap](https://commonshade.asia/understand/cooling-trap/)[Signals](https://commonshade.asia/signals/)[Evidence map](https://commonshade.asia/evidence-map/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Cooling%20standards%20in%20Bangladesh%2C%20India%2C%20Indonesia%2C%20Sri%20Lanka%20and%20Thailand%2C%20followed%20step%20by%20step&ref=g-heat-orgs-3c#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Cooling%20standards%20in%20Bangladesh%2C%20India%2C%20Indonesia%2C%20Sri%20Lanka%20and%20Thailand%2C%20followed%20step%20by%20step&ref=g-heat-orgs-3c#way-share)
 
 Evidence added · Evidence
 
@@ -1121,12 +1121,12 @@ What it took to add this
 
 - **What is still open.** IBM's heat work in a covered country; Social Alpha's other programmes named in the request; the landscape review India Water Portal reports on, read in its own text.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-heat-orgs-3d/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-heat-orgs-3d/link-check.json)
 
-[See where money in cooling goes](https://beattheheat.asia/understand/cooling-trap/#markets)
-[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[Care through heat](https://beattheheat.asia/care-through-heat/)[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)[From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)[Heat network](https://beattheheat.asia/heat-network/)
+[See where money in cooling goes](https://commonshade.asia/understand/cooling-trap/#markets)
+[The cooling trap](https://commonshade.asia/understand/cooling-trap/)[Care through heat](https://commonshade.asia/care-through-heat/)[Rest without losing income](https://commonshade.asia/rest-without-losing-income/)[From seed to plate](https://commonshade.asia/understand/food-and-agriculture/)[Heat network](https://commonshade.asia/heat-network/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20cooling%20challenge%2C%20a%20clinic%20cooling%20award%20and%20India's%202022%20farm%20losses%2C%20read%20into%20existing%20pages&ref=g-heat-orgs-3d#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20cooling%20challenge%2C%20a%20clinic%20cooling%20award%20and%20India's%202022%20farm%20losses%2C%20read%20into%20existing%20pages&ref=g-heat-orgs-3d#way-share)
 
 Evidence added · Evidence
 
@@ -1150,12 +1150,12 @@ What it took to add this
 
 - **What is still open.** Whether IBM's CSR funded the Jalgaon Climate Action Plan: no document read says so; IBM India's CSR action plan or a Mahila Housing Trust document naming IBM would settle it.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-heat-orgs-3e/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-heat-orgs-3e/link-check.json)
 
-[See how cities count heat risk when records are thin](https://beattheheat.asia/heat-risk-assessment/#thin-records)
-[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[Care through heat](https://beattheheat.asia/care-through-heat/)[Heat network](https://beattheheat.asia/heat-network/)
+[See how cities count heat risk when records are thin](https://commonshade.asia/heat-risk-assessment/#thin-records)
+[Assessing a city's heat risk](https://commonshade.asia/heat-risk-assessment/)[Care through heat](https://commonshade.asia/care-through-heat/)[Heat network](https://commonshade.asia/heat-network/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20free%20heat%20risk%20tool%20piloted%20in%20India%2C%20with%20labelled%20learning%20from%20Africa%20and%20the%20United%20States&ref=g-heat-orgs-3e#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20free%20heat%20risk%20tool%20piloted%20in%20India%2C%20with%20labelled%20learning%20from%20Africa%20and%20the%20United%20States&ref=g-heat-orgs-3e#way-share)
 
 Tool improved · Institutions and plans
 
@@ -1186,17 +1186,17 @@ What it took to add this
 
 - **What is still open.** Independent evaluations of any measure in the five cities; Thai, Hindi and Marathi sources read more fully; what the Jakarta measures of October 2025 and March 2026 delivered; spending records behind the Mumbai climate budget.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-ecosystems/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/city-ecosystems/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-city-ecosystems/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/city-ecosystems/dropped-after-check.json)
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 City heat plans, cooling centres, workplace heat rules and health preparations, each at the stage its source shows.
 
-[Explore who is doing what in Bangkok](https://beattheheat.asia/cities/bangkok/who-is-doing-what/#directory)
-[Singapore: who is doing what about heat?](https://beattheheat.asia/cities/singapore/who-is-doing-what/)[Bangkok: who is doing what about heat?](https://beattheheat.asia/cities/bangkok/who-is-doing-what/)[Jakarta: who is doing what about heat?](https://beattheheat.asia/cities/jakarta/who-is-doing-what/)[Delhi: who is doing what about heat?](https://beattheheat.asia/cities/delhi/who-is-doing-what/)[Mumbai: who is doing what about heat?](https://beattheheat.asia/cities/mumbai/who-is-doing-what/)
+[Explore who is doing what in Bangkok](https://commonshade.asia/cities/bangkok/who-is-doing-what/#directory)
+[Singapore: who is doing what about heat?](https://commonshade.asia/cities/singapore/who-is-doing-what/)[Bangkok: who is doing what about heat?](https://commonshade.asia/cities/bangkok/who-is-doing-what/)[Jakarta: who is doing what about heat?](https://commonshade.asia/cities/jakarta/who-is-doing-what/)[Delhi: who is doing what about heat?](https://commonshade.asia/cities/delhi/who-is-doing-what/)[Mumbai: who is doing what about heat?](https://commonshade.asia/cities/mumbai/who-is-doing-what/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Who%20is%20doing%20what%20about%20heat%3A%20Singapore%2C%20Bangkok%20and%20Jakarta%2C%20and%20deeper%20Delhi%20and%20Mumbai&ref=g-city-ecosystems-five#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Who%20is%20doing%20what%20about%20heat%3A%20Singapore%2C%20Bangkok%20and%20Jakarta%2C%20and%20deeper%20Delhi%20and%20Mumbai&ref=g-city-ecosystems-five#way-share)
 
 Evidence added · Experience
 
@@ -1210,10 +1210,10 @@ Why it matters our readingA 2026 field assessment by GIZ India with ADRA India, 
 
 ReviewEach line shows only when the terms it rests on were found in the report; accounts are participant-reported and local, and no participant or staff member is named.
 
-[Read what people said about rest and income](https://beattheheat.asia/rest-without-losing-income/)
-[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Care through heat](https://beattheheat.asia/care-through-heat/)[Heat on construction sites](https://beattheheat.asia/construction-heat/)[Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+[Read what people said about rest and income](https://commonshade.asia/rest-without-losing-income/)
+[Home is also the workplace](https://commonshade.asia/home-is-also-the-workplace/)[Care through heat](https://commonshade.asia/care-through-heat/)[Heat on construction sites](https://commonshade.asia/construction-heat/)[Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20workers%2C%20health%20staff%20and%20families%20in%20Delhi%20and%20Amravati%20said%20about%20heat&ref=g-adra-heat-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=What%20workers%2C%20health%20staff%20and%20families%20in%20Delhi%20and%20Amravati%20said%20about%20heat&ref=g-adra-heat-1#way-share)
 
 Tool improved · Practical measures
 
@@ -1240,12 +1240,12 @@ What it took to add this
 
 - **What is still open.** Published health outcomes from any Asian cooling-centre programme; who used a space, who did not, and why; night refuge use in Asia; vendors and night refuges in Bangladesh.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-cooling-spaces/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-cooling-spaces/link-check.json)
 
-[Design a cool-hours experiment](https://beattheheat.asia/community-cooling-spaces/#experiment)
-[Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)
+[Design a cool-hours experiment](https://commonshade.asia/community-cooling-spaces/#experiment)
+[Community cooling spaces](https://commonshade.asia/community-cooling-spaces/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Community%20cooling%20spaces%3A%20a%20masterclass%20in%20cool%20hours&ref=g-cooling-spaces#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Community%20cooling%20spaces%3A%20a%20masterclass%20in%20cool%20hours&ref=g-cooling-spaces#way-share)
 
 Evidence added · Evidence
 
@@ -1271,12 +1271,12 @@ What it took to add this
 
 - **What is still open.** Whether any city or county in South or Southeast Asia has used the investment prospectus guide; sub-national figures behind the cooling access estimates.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-seforall-heat/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-seforall-heat/link-check.json)
 
-[Find the Global Cooling Access Dashboard in the Tool Finder](https://beattheheat.asia/heat-tools/)
-[Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[Public finance](https://beattheheat.asia/fund/public-finance/)[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)[Heat inside factories](https://beattheheat.asia/factory-heat/)
+[Find the Global Cooling Access Dashboard in the Tool Finder](https://commonshade.asia/heat-tools/)
+[Community cooling spaces](https://commonshade.asia/community-cooling-spaces/)[The cooling trap](https://commonshade.asia/understand/cooling-trap/)[Public finance](https://commonshade.asia/fund/public-finance/)[Assessing a city's heat risk](https://commonshade.asia/heat-risk-assessment/)[Rest without losing income](https://commonshade.asia/rest-without-losing-income/)[Heat inside factories](https://commonshade.asia/factory-heat/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Sustainable%20Energy%20for%20All's%20work%20on%20extreme%20heat%2C%20read%20into%20existing%20pages&ref=g-seforall-heat#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Sustainable%20Energy%20for%20All's%20work%20on%20extreme%20heat%2C%20read%20into%20existing%20pages&ref=g-seforall-heat#way-share)
 
 Tool improved · Practical measures
 
@@ -1299,12 +1299,12 @@ What it took to add this
 
 - **What is still open.** Lever-by-lever records for Indonesia, Nepal, the Philippines, Sri Lanka and Thailand; which agency holds each hand-off from warning to response.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-national-scaffold/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-national-scaffold/link-check.json)
 
-[Open the workbook](https://beattheheat.asia/plan/national/)
-[India](https://beattheheat.asia/countries/india/)[Bangladesh](https://beattheheat.asia/countries/bangladesh/)
+[Open the workbook](https://commonshade.asia/plan/national/)
+[India](https://commonshade.asia/countries/india/)[Bangladesh](https://commonshade.asia/countries/bangladesh/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20resilience%2C%20stage%20by%20stage%2C%20for%20each%20country%2C%20and%20a%20workbook%20for%20budget%20lines&ref=g-national-scaffold#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20resilience%2C%20stage%20by%20stage%2C%20for%20each%20country%2C%20and%20a%20workbook%20for%20budget%20lines&ref=g-national-scaffold#way-share)
 
 Tool improved · Financing
 
@@ -1327,12 +1327,12 @@ What it took to add this
 
 - **What is still open.** National CSR Portal spending data; published accounts of what happens to CSR-funded protection after the CSR period ends.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-csr-heat/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-csr-heat/link-check.json)
 
-[Prepare a CSR proposal for heat](https://beattheheat.asia/understand/csr/#prepare)
-[Company giving and heat](https://beattheheat.asia/understand/csr/)
+[Prepare a CSR proposal for heat](https://commonshade.asia/understand/csr/#prepare)
+[Company giving and heat](https://commonshade.asia/understand/csr/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Company%20giving%20and%20heat%3A%20what%20CSR%20can%20fund%2C%20in%20seven%20countries&ref=g-csr-heat#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Company%20giving%20and%20heat%3A%20what%20CSR%20can%20fund%2C%20in%20seven%20countries&ref=g-csr-heat#way-share)
 
 Tool improved · Institutions and plans
 
@@ -1344,10 +1344,10 @@ Why it matters our readingWorkplace heat law in Asia was good reading but stoppe
 
 ReviewDraws only on lines whose terms were found; the matching is Common Shade's reading of each line's own words, labelled; no score; choices stay in the address; not legal advice.
 
-[Find what applies to a workplace](https://beattheheat.asia/act/workplace-heat-law/#what-applies)
-[Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/)
+[Find what applies to a workplace](https://commonshade.asia/act/workplace-heat-law/#what-applies)
+[Workplace heat law in Asia: a practical guide](https://commonshade.asia/act/workplace-heat-law/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20applies%20to%20my%20workplace%3A%20the%20heat%20law%20guide%20turned%20into%20a%20tool&ref=g-100x-law-tool-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=What%20applies%20to%20my%20workplace%3A%20the%20heat%20law%20guide%20turned%20into%20a%20tool&ref=g-100x-law-tool-1#way-share)
 
 Tool improved · Institutions and plans
 
@@ -1359,10 +1359,10 @@ Why it matters our readingA buyer or an investor who has read the ESG guide can 
 
 ReviewEach question shows only while the line it rests on passes the source check; the questions are Common Shade's, labelled; no company is named or rated; not investment advice.
 
-[Find questions to ask about heat](https://beattheheat.asia/understand/corporate-esg/#questions)
-[Corporate ESG and supply chains: who counts heat?](https://beattheheat.asia/understand/corporate-esg/)
+[Find questions to ask about heat](https://commonshade.asia/understand/corporate-esg/#questions)
+[Corporate ESG and supply chains: who counts heat?](https://commonshade.asia/understand/corporate-esg/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Questions%20to%20ask%20about%20heat%3A%20the%20ESG%20guide%20turned%20into%20a%20tool&ref=g-100x-esg-questions-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Questions%20to%20ask%20about%20heat%3A%20the%20ESG%20guide%20turned%20into%20a%20tool&ref=g-100x-esg-questions-1#way-share)
 
 Tool improved · Institutions and plans
 
@@ -1376,10 +1376,10 @@ Why it matters our readingA budget officer can find where heat sits in a budget,
 
 ReviewEach suggestion shows only while the line it rests on passes the source check; suggestions and readings are Common Shade's, labelled; no score, rating or recommendation; each tool carries its not-advice note.
 
-[Find heat in a budget](https://beattheheat.asia/fund/public-finance/#find-heat)
-[Public finance and procurement](https://beattheheat.asia/fund/public-finance/)[Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/)[Private capital and markets](https://beattheheat.asia/fund/private-capital/)[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)[Heat and security](https://beattheheat.asia/heat-and-security/)[A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/)[Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/)[Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/)[Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
+[Find heat in a budget](https://commonshade.asia/fund/public-finance/#find-heat)
+[Public finance and procurement](https://commonshade.asia/fund/public-finance/)[Banks, microfinance and regulators](https://commonshade.asia/fund/banks-regulators/)[Private capital and markets](https://commonshade.asia/fund/private-capital/)[The cooling trap](https://commonshade.asia/understand/cooling-trap/)[From seed to plate](https://commonshade.asia/understand/food-and-agriculture/)[Heat and security](https://commonshade.asia/heat-and-security/)[A Livable Future, read for action](https://commonshade.asia/a-livable-future/)[Assessing a city's heat risk](https://commonshade.asia/heat-risk-assessment/)[How heat harms health, read for action](https://commonshade.asia/heat-health-risks/)[Cooling India, read for action](https://commonshade.asia/cooling-investment-india/)[Heat as an economic risk, read for action](https://commonshade.asia/heat-economic-risk/)[Rising heat across Asia and the Pacific, read for action](https://commonshade.asia/rising-heat-rising-risk/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Tools%20on%20the%20lens%20and%20report%20pages%3A%20from%20reading%20to%20a%20next%20step&ref=g-100x-lens-tools-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Tools%20on%20the%20lens%20and%20report%20pages%3A%20from%20reading%20to%20a%20next%20step&ref=g-100x-lens-tools-1#way-share)
 
 Tool improved · Institutions and plans
 
@@ -1393,10 +1393,10 @@ Why it matters our readingEach of the fourteen newest pages now shows background
 
 ReviewFigures keep their own year and source and say what they are not; countries are never set side by side; a place a page does not name reads Not found yet, describing the page; six open questions added to the learning agenda.
 
-[Read on the newest pages, for Akola](https://beattheheat.asia/cities/akola/#newest-pages)
-[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)[Heat and security](https://beattheheat.asia/heat-and-security/)[Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)[Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)[Public finance and procurement](https://beattheheat.asia/fund/public-finance/)[Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/)[Private capital and markets](https://beattheheat.asia/fund/private-capital/)[A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/)[Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/)[Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/)[Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
+[Read on the newest pages, for Akola](https://commonshade.asia/cities/akola/#newest-pages)
+[The cooling trap](https://commonshade.asia/understand/cooling-trap/)[From seed to plate](https://commonshade.asia/understand/food-and-agriculture/)[Heat and security](https://commonshade.asia/heat-and-security/)[Corporate ESG and supply chains](https://commonshade.asia/understand/corporate-esg/)[Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/)[Public finance and procurement](https://commonshade.asia/fund/public-finance/)[Banks, microfinance and regulators](https://commonshade.asia/fund/banks-regulators/)[Private capital and markets](https://commonshade.asia/fund/private-capital/)[A Livable Future, read for action](https://commonshade.asia/a-livable-future/)[Assessing a city's heat risk](https://commonshade.asia/heat-risk-assessment/)[How heat harms health, read for action](https://commonshade.asia/heat-health-risks/)[Cooling India, read for action](https://commonshade.asia/cooling-investment-india/)[Heat as an economic risk, read for action](https://commonshade.asia/heat-economic-risk/)[Rising heat across Asia and the Pacific, read for action](https://commonshade.asia/rising-heat-rising-risk/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20newest%20pages%2C%20for%20your%20place%20and%20to%20follow&ref=g-100x-page-follow-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20newest%20pages%2C%20for%20your%20place%20and%20to%20follow&ref=g-100x-page-follow-1#way-share)
 
 Tool improved · Institutions and plans
 
@@ -1410,10 +1410,10 @@ Why it matters our readingEach of the fourteen newest pages now opens with a fif
 
 ReviewThe sheets carry only lines that passed the source check, each with its source number, and the page's not-advice note; drafts of the openings in seven languages wait for review by speakers and are not published.
 
-[Print the sheet for A Livable Future](https://beattheheat.asia/print/a-livable-future/)
-[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)[Heat and security](https://beattheheat.asia/heat-and-security/)[Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)[Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)[Public finance and procurement](https://beattheheat.asia/fund/public-finance/)[Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/)[Private capital and markets](https://beattheheat.asia/fund/private-capital/)[A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/)[Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/)[Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/)[Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
+[Print the sheet for A Livable Future](https://commonshade.asia/print/a-livable-future/)
+[The cooling trap](https://commonshade.asia/understand/cooling-trap/)[From seed to plate](https://commonshade.asia/understand/food-and-agriculture/)[Heat and security](https://commonshade.asia/heat-and-security/)[Corporate ESG and supply chains](https://commonshade.asia/understand/corporate-esg/)[Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/)[Public finance and procurement](https://commonshade.asia/fund/public-finance/)[Banks, microfinance and regulators](https://commonshade.asia/fund/banks-regulators/)[Private capital and markets](https://commonshade.asia/fund/private-capital/)[A Livable Future, read for action](https://commonshade.asia/a-livable-future/)[Assessing a city's heat risk](https://commonshade.asia/heat-risk-assessment/)[How heat harms health, read for action](https://commonshade.asia/heat-health-risks/)[Cooling India, read for action](https://commonshade.asia/cooling-investment-india/)[Heat as an economic risk, read for action](https://commonshade.asia/heat-economic-risk/)[Rising heat across Asia and the Pacific, read for action](https://commonshade.asia/rising-heat-rising-risk/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20newest%20pages%2C%20in%20short%20and%20on%20paper&ref=g-100x-in-short-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20newest%20pages%2C%20in%20short%20and%20on%20paper&ref=g-100x-in-short-1#way-share)
 
 Tool improved · Institutions and plans
 
@@ -1427,10 +1427,10 @@ Why it matters our readingA narrated film of under a minute now opens a page in 
 
 ReviewNo figures in the films; facts traced in research/2026-12/new-pages-100x/films.md; the workplace film says it is not legal advice and the money film that it is not financial advice.
 
-[Watch the film on workplace heat law](https://beattheheat.asia/act/workplace-heat-law/)
-[Public finance and procurement](https://beattheheat.asia/fund/public-finance/)[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
+[Watch the film on workplace heat law](https://commonshade.asia/act/workplace-heat-law/)
+[Public finance and procurement](https://commonshade.asia/fund/public-finance/)[The cooling trap](https://commonshade.asia/understand/cooling-trap/)[A Livable Future, read for action](https://commonshade.asia/a-livable-future/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Four%20short%20films%20for%20the%20newest%20pages&ref=g-100x-films-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Four%20short%20films%20for%20the%20newest%20pages&ref=g-100x-films-1#way-share)
 
 Practical experience contributed · Practical measures
 
@@ -1444,10 +1444,10 @@ Why it matters our readingA guide that follows heat across a building site, from
 
 ReviewEach line shows only when its source passed the check; measures without a checked source are marked proposals requiring validation, and no site, contractor or person is named.
 
-[Walk a site with the worksheet](https://beattheheat.asia/construction-heat/worksheet/)
-[Heat on construction sites](https://beattheheat.asia/construction-heat/)
+[Walk a site with the worksheet](https://commonshade.asia/construction-heat/worksheet/)
+[Heat on construction sites](https://commonshade.asia/construction-heat/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20on%20construction%20sites%2C%20zone%20by%20zone&ref=g-construction-heat-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20on%20construction%20sites%2C%20zone%20by%20zone&ref=g-construction-heat-1#way-share)
 
 Practical experience contributed · Practical measures
 
@@ -1461,10 +1461,10 @@ Why it matters our readingA guide that follows heat across a brick kiln, from th
 
 ReviewEach line shows only when its source passed the check; the evidence is thin and the page says so, measures without a checked source are marked proposals requiring validation, and no kiln, owner, contractor or person is named.
 
-[Walk a kiln with the worksheet](https://beattheheat.asia/kiln-heat/worksheet/)
-[Heat at brick kilns](https://beattheheat.asia/kiln-heat/)
+[Walk a kiln with the worksheet](https://commonshade.asia/kiln-heat/worksheet/)
+[Heat at brick kilns](https://commonshade.asia/kiln-heat/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20at%20brick%20kilns%2C%20zone%20by%20zone&ref=g-kiln-heat-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20at%20brick%20kilns%2C%20zone%20by%20zone&ref=g-kiln-heat-1#way-share)
 
 Interpretation revised · Institutions and plans
 
@@ -1487,11 +1487,11 @@ What it took to add this
 
 - **What is still open.** Two documents could not be confirmed automatically, and no line rests on them.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-heat-security//link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-heat-security//link-check.json)
 
-[Read the page](https://beattheheat.asia/heat-and-security/)
+[Read the page](https://commonshade.asia/heat-and-security/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=How%20defence%20and%20intelligence%20documents%20read%20extreme%20heat%2C%20and%20what%20they%20do%20not%20yet%20see&ref=g-heat-security-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=How%20defence%20and%20intelligence%20documents%20read%20extreme%20heat%2C%20and%20what%20they%20do%20not%20yet%20see&ref=g-heat-security-1#way-share)
 
 Interpretation revised · Institutions and plans
 
@@ -1514,12 +1514,12 @@ What it took to add this
 
 - **What is still open.** Some documents could not be confirmed automatically, and no line rests on them.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-fund-lenses//link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-fund-lenses//link-check.json)
 
-[Read the lenses](https://beattheheat.asia/understand/#lenses)
-[Public finance and extreme heat: what budgets show, and what they do not yet see](https://beattheheat.asia/fund/public-finance/)[Banks, microfinance and regulators: how financial supervision sees extreme heat](https://beattheheat.asia/fund/banks-regulators/)[Private capital and extreme heat: what investors price, and what they cannot yet see](https://beattheheat.asia/fund/private-capital/)
+[Read the lenses](https://commonshade.asia/understand/#lenses)
+[Public finance and extreme heat: what budgets show, and what they do not yet see](https://commonshade.asia/fund/public-finance/)[Banks, microfinance and regulators: how financial supervision sees extreme heat](https://commonshade.asia/fund/banks-regulators/)[Private capital and extreme heat: what investors price, and what they cannot yet see](https://commonshade.asia/fund/private-capital/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Three%20lenses%20on%20money%3A%20how%20treasuries%2C%20supervisors%20and%20investors%20read%20extreme%20heat&ref=g-fund-lenses-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Three%20lenses%20on%20money%3A%20how%20treasuries%2C%20supervisors%20and%20investors%20read%20extreme%20heat&ref=g-fund-lenses-1#way-share)
 
 Interpretation revised · Institutions and plans
 
@@ -1542,12 +1542,12 @@ What it took to add this
 
 - **What is still open.** Some documents could not be confirmed automatically, and no line rests on them.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-system-lenses//link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-system-lenses//link-check.json)
 
-[Read the cooling trap](https://beattheheat.asia/understand/cooling-trap/)
-[From seed to plate: extreme heat across the food system](https://beattheheat.asia/understand/food-and-agriculture/)[Institutional and system lenses: how power sees extreme heat](https://beattheheat.asia/understand/#lenses)
+[Read the cooling trap](https://commonshade.asia/understand/cooling-trap/)
+[From seed to plate: extreme heat across the food system](https://commonshade.asia/understand/food-and-agriculture/)[Institutional and system lenses: how power sees extreme heat](https://commonshade.asia/understand/#lenses)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Two%20system%20lenses%3A%20the%20cooling%20trap%2C%20and%20heat%20from%20seed%20to%20plate&ref=g-system-lenses-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Two%20system%20lenses%3A%20the%20cooling%20trap%2C%20and%20heat%20from%20seed%20to%20plate&ref=g-system-lenses-1#way-share)
 
 Interpretation revised · Institutions and plans
 
@@ -1570,12 +1570,12 @@ What it took to add this
 
 - **What is still open.** The storage gap is marked as emerging evidence.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-map-cooling-food//link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-map-cooling-food//link-check.json)
 
-[Follow the household squeeze](https://beattheheat.asia/story/#route-squeeze4)
-[The cooling trap, on the map](https://beattheheat.asia/story/#loop-cooling)[The storage gap, on the map](https://beattheheat.asia/story/#loop-coldgap)[Routes, not cycles](https://beattheheat.asia/loops/#routes)[Cooling on Signals](https://beattheheat.asia/signals/?topic=cooling)
+[Follow the household squeeze](https://commonshade.asia/story/#route-squeeze4)
+[The cooling trap, on the map](https://commonshade.asia/story/#loop-cooling)[The storage gap, on the map](https://commonshade.asia/story/#loop-coldgap)[Routes, not cycles](https://commonshade.asia/loops/#routes)[Cooling on Signals](https://commonshade.asia/signals/?topic=cooling)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20map%20tells%20the%20cooling%20and%20food%20stories%20itself&ref=g-map-cooling-food-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20map%20tells%20the%20cooling%20and%20food%20stories%20itself&ref=g-map-cooling-food-1#way-share)
 
 Interpretation revised · Institutions and plans
 
@@ -1598,12 +1598,12 @@ What it took to add this
 
 - **What is still open.** Lines whose sources could not be checked automatically are held back.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-esg-workplace//link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-esg-workplace//link-check.json)
 
-[Read what the rules require at work](https://beattheheat.asia/act/workplace-heat-law/)
-[Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
+[Read what the rules require at work](https://commonshade.asia/act/workplace-heat-law/)
+[Corporate ESG and supply chains](https://commonshade.asia/understand/corporate-esg/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Corporate%20ESG%20and%20workplace%20heat%20law%2C%20read%20side%20by%20side&ref=g-esg-workplace-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Corporate%20ESG%20and%20workplace%20heat%20law%2C%20read%20side%20by%20side&ref=g-esg-workplace-1#way-share)
 
 Connection documented · Institutions and plans
 
@@ -1626,12 +1626,12 @@ What it took to add this
 
 - **What is still open.** Documents that could not be checked automatically are not listed.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-esg-workplace//link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-esg-workplace//link-check.json)
 
-[Follow the commitments on Signals](https://beattheheat.asia/signals/)
-[Behind the newest pages](https://beattheheat.asia/news/#new-reads)
+[Follow the commitments on Signals](https://commonshade.asia/signals/)
+[Behind the newest pages](https://commonshade.asia/news/#new-reads)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20laws%2C%20rules%20and%20reports%20behind%20the%20newest%20pages%2C%20on%20News%20and%20Signals&ref=g-news-reads-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20laws%2C%20rules%20and%20reports%20behind%20the%20newest%20pages%2C%20on%20News%20and%20Signals&ref=g-news-reads-1#way-share)
 
 Evidence added · Evidence
 
@@ -1654,12 +1654,12 @@ What it took to add this
 
 - **What is still open.** No weather station near the three cities has enough complete years for a station history; the regional background is shown instead.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat//link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-city-heat//link-check.json)
 
-[Read the El Niño section for Akola](https://beattheheat.asia/cities/akola/#el-nino)
-[Akola](https://beattheheat.asia/cities/akola/)[Nanded](https://beattheheat.asia/cities/nanded/)[Jalgaon](https://beattheheat.asia/cities/jalgaon/)[Heat futures](https://beattheheat.asia/heat-futures/)[The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/)
+[Read the El Niño section for Akola](https://commonshade.asia/cities/akola/#el-nino)
+[Akola](https://commonshade.asia/cities/akola/)[Nanded](https://commonshade.asia/cities/nanded/)[Jalgaon](https://commonshade.asia/cities/jalgaon/)[Heat futures](https://commonshade.asia/heat-futures/)[The wet-bulb wall](https://commonshade.asia/wet-bulb-wall/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Akola%2C%20Nanded%20and%20Jalgaon%20join%20the%20city%20pages%2C%20with%20El%20Ni%C3%B1o%20preparation%20and%20heat%20news%20for%20every%20city&ref=g-maharashtra-cities-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Akola%2C%20Nanded%20and%20Jalgaon%20join%20the%20city%20pages%2C%20with%20El%20Ni%C3%B1o%20preparation%20and%20heat%20news%20for%20every%20city&ref=g-maharashtra-cities-1#way-share)
 
 Tool improved · Evidence
 
@@ -1681,10 +1681,10 @@ What it took to add this
 
 See for yourself:
 
-[See what open maps show near Akola](https://beattheheat.asia/cities/akola/#open-map)
-[Akola](https://beattheheat.asia/cities/akola/)[Open data feeds](https://beattheheat.asia/sources/open-data/)
+[See what open maps show near Akola](https://commonshade.asia/cities/akola/#open-map)
+[Akola](https://commonshade.asia/cities/akola/)[Open data feeds](https://commonshade.asia/sources/open-data/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20open%20maps%20show%2C%20and%20miss%2C%20on%20every%20city%20page&ref=g-open-maps-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=What%20open%20maps%20show%2C%20and%20miss%2C%20on%20every%20city%20page&ref=g-open-maps-1#way-share)
 
 Tool improved · Evidence
 
@@ -1707,12 +1707,12 @@ What it took to add this
 
 - **What is still open.** The longer-term baseline (Aqueduct, surface water, JMP) is planned; no local report has been confirmed yet; the reservoir notes for Akola and Jalgaon are held until their source opens with the terms found.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-water-pulse//link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-water-pulse//link-check.json)
 
-[Read the water figures for Jalgaon](https://beattheheat.asia/cities/jalgaon/#water-pulse)
-[Akola](https://beattheheat.asia/cities/akola/#water-pulse)[For AI agents](https://beattheheat.asia/for-ai/)
+[Read the water figures for Jalgaon](https://commonshade.asia/cities/jalgaon/#water-pulse)
+[Akola](https://commonshade.asia/cities/akola/#water-pulse)[For AI agents](https://commonshade.asia/for-ai/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Compound%20heat%20and%20water%20stress%3A%20modelled%20water%20figures%20on%20every%20city%20page%20and%20in%20the%20partner%20API&ref=g-water-pulse-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Compound%20heat%20and%20water%20stress%3A%20modelled%20water%20figures%20on%20every%20city%20page%20and%20in%20the%20partner%20API&ref=g-water-pulse-1#way-share)
 
 Evidence added · Institutions and plans
 
@@ -1737,12 +1737,12 @@ What it took to add this
 
 - **What is still open.** The Philippine advisories and Viet Nam technical regulation did not open in the check; the Odisha order and Thailand regulation are still read through summaries; Laos, Bhutan, Brunei, Maldives and Timor-Leste have no row yet.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-100x-esg-workplace//link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-100x-esg-workplace//link-check.json)
 
-[Read the workplace heat law guide](https://beattheheat.asia/act/workplace-heat-law/)
-[Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
+[Read the workplace heat law guide](https://commonshade.asia/act/workplace-heat-law/)
+[Corporate ESG and supply chains](https://commonshade.asia/understand/corporate-esg/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Workplace%20heat%20law%20and%20corporate%20ESG%2C%20read%20from%20the%20primary%20texts&ref=g-100x-law-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Workplace%20heat%20law%20and%20corporate%20ESG%2C%20read%20from%20the%20primary%20texts&ref=g-100x-law-1#way-share)
 
 Evidence added · Institutions and plans
 
@@ -1766,12 +1766,12 @@ What it took to add this
 
 - **What is still open.** Bangladesh Bank's two circulars show GitHub's runners a robot check, so their rows stay held; Indonesia's adaptation plan names heat, but its measures are not yet read; MAS's guidelines for insurers and asset managers were not read.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-100x-fund//link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-100x-fund//link-check.json)
 
-[Read how financial supervision sees heat](https://beattheheat.asia/fund/banks-regulators/)
-[Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
+[Read how financial supervision sees heat](https://commonshade.asia/fund/banks-regulators/)
+[Public finance and procurement](https://commonshade.asia/fund/public-finance/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20money%20lenses%2C%20read%20from%20the%20primary%20texts&ref=g-100x-money-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20money%20lenses%2C%20read%20from%20the%20primary%20texts&ref=g-100x-money-1#way-share)
 
 Evidence added · Institutions and plans
 
@@ -1795,12 +1795,12 @@ What it took to add this
 
 - **What is still open.** The IEA commentary on night-time demand refuses GitHub's runners, and no Ministry of Power release was found for the 270.82 GW peak, so that line stays held; the Australian Senate committee's chapters were not read.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-100x-systems//link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-100x-systems//link-check.json)
 
-[Read how heat reaches the food system](https://beattheheat.asia/understand/food-and-agriculture/)
-[The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia](https://beattheheat.asia/understand/cooling-trap/)
+[Read how heat reaches the food system](https://commonshade.asia/understand/food-and-agriculture/)
+[The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia](https://commonshade.asia/understand/cooling-trap/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20system%20lenses%2C%20read%20from%20the%20primary%20texts&ref=g-100x-systems-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20system%20lenses%2C%20read%20from%20the%20primary%20texts&ref=g-100x-systems-1#way-share)
 
 Evidence added · Institutions and plans
 
@@ -1821,11 +1821,11 @@ What it took to add this
 
 - **What is still open.** The IMF's 2026 paper refuses GitHub's runners at its current address and has no archived copy yet, so its three lines stay held; the 2021 US National Intelligence Estimate opens from here but not from the runners.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-100x-reports//link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-100x-reports//link-check.json)
 
-[Read heat as an economic risk](https://beattheheat.asia/heat-economic-risk/)
+[Read heat as an economic risk](https://commonshade.asia/heat-economic-risk/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20report%20pages%2C%20checked%20against%20the%20reports%20where%20they%20now%20live&ref=g-100x-reports-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20report%20pages%2C%20checked%20against%20the%20reports%20where%20they%20now%20live&ref=g-100x-reports-1#way-share)
 
 Connection documented · Institutions and plans
 
@@ -1848,11 +1848,11 @@ What it took to add this
 
 - **What is still open.** Several research bodies whose pages turned away the checker, and listings that appear twice under different names.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-research-ecosystem/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-research-ecosystem/link-check.json)
 
-[Browse the network](https://beattheheat.asia/heat-network/)
+[Browse the network](https://commonshade.asia/heat-network/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20heat%20network%3A%20research%20bodies%20added%2C%20and%20places%20corrected&ref=g-research-ecosystem-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20heat%20network%3A%20research%20bodies%20added%2C%20and%20places%20corrected&ref=g-research-ecosystem-1#way-share)
 
 Connection documented · Institutions and plans
 
@@ -1875,12 +1875,12 @@ What it took to add this
 
 - **What is still open.** A question on basis risk in parametric insurance, and the infrastructure coalition's heat work, wait for sources that pass the check.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-research-ecosystem-2/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-research-ecosystem-2/link-check.json)
 
-[Browse the network by focus](https://beattheheat.asia/heat-network/)
-[Heat Tool Finder](https://beattheheat.asia/heat-tools/)[Signals](https://beattheheat.asia/signals/)[Evidence map](https://beattheheat.asia/evidence-map/)
+[Browse the network by focus](https://commonshade.asia/heat-network/)
+[Heat Tool Finder](https://commonshade.asia/heat-tools/)[Signals](https://commonshade.asia/signals/)[Evidence map](https://commonshade.asia/evidence-map/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Research%20focus%20on%20the%20heat%20network%2C%20four%20tools%2C%20a%20funders'%20coalition%20and%20a%20question%20on%20heat%20plans&ref=g-research-ecosystem-2#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Research%20focus%20on%20the%20heat%20network%2C%20four%20tools%2C%20a%20funders'%20coalition%20and%20a%20question%20on%20heat%20plans&ref=g-research-ecosystem-2#way-share)
 
 Connection documented · Institutions and plans
 
@@ -1903,12 +1903,12 @@ What it took to add this
 
 - **What is still open.** Articles inside its newsletter issues on small towns, early finance, infrastructure and homes, each needing its own check.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-aidmi/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-aidmi/link-check.json)
 
-[See heat insurance products](https://beattheheat.asia/paying-when-heat-strikes/insurance/products/)
-[Heat insurance and financial protection](https://beattheheat.asia/paying-when-heat-strikes/insurance/)[Heat from field to factory](https://beattheheat.asia/cotton-and-heat/)[Evidence map](https://beattheheat.asia/evidence-map/)
+[See heat insurance products](https://commonshade.asia/paying-when-heat-strikes/insurance/products/)
+[Heat insurance and financial protection](https://commonshade.asia/paying-when-heat-strikes/insurance/)[Heat from field to factory](https://commonshade.asia/cotton-and-heat/)[Evidence map](https://commonshade.asia/evidence-map/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20small-business%20heat%20insurance%20pilot%2C%20school%20guidance%20in%20four%20languages%2C%20and%20cotton%20farmers'%20heatwaves&ref=g-aidmi-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20small-business%20heat%20insurance%20pilot%2C%20school%20guidance%20in%20four%20languages%2C%20and%20cotton%20farmers'%20heatwaves&ref=g-aidmi-1#way-share)
 
 Connection documented · Institutions and plans
 
@@ -1931,10 +1931,10 @@ What it took to add this
 
 See for yourself:
 
-[See the issues](https://beattheheat.asia/sources/#aidmi)
-[Sources and references](https://beattheheat.asia/sources/)[Evidence map](https://beattheheat.asia/evidence-map/)
+[See the issues](https://commonshade.asia/sources/#aidmi)
+[Sources and references](https://commonshade.asia/sources/)[Evidence map](https://commonshade.asia/evidence-map/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=An%20index%20of%20an%20Ahmedabad%20institute's%20newsletter%20issues%20on%20extreme%20heat&ref=g-aidmi-corpus-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=An%20index%20of%20an%20Ahmedabad%20institute's%20newsletter%20issues%20on%20extreme%20heat&ref=g-aidmi-corpus-1#way-share)
 
 Connection documented · Institutions and plans
 
@@ -1957,12 +1957,12 @@ What it took to add this
 
 - **What is still open.** The cited studies whose pages could not be read automatically, held back until they can be checked.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-wb-heat//link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-wb-heat//link-check.json)
 
-[Read it for action](https://beattheheat.asia/a-livable-future/)
-[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)
+[Read it for action](https://commonshade.asia/a-livable-future/)
+[Assessing a city's heat risk](https://commonshade.asia/heat-risk-assessment/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Two%20World%20Bank%20reports%20on%20urban%20heat%20in%20South%20Asia%2C%20read%20for%20the%20people%20who%20act%20on%20them&ref=g-wb-heat-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Two%20World%20Bank%20reports%20on%20urban%20heat%20in%20South%20Asia%2C%20read%20for%20the%20people%20who%20act%20on%20them&ref=g-wb-heat-1#way-share)
 
 Connection documented · Institutions and plans
 
@@ -1986,12 +1986,12 @@ What it took to add this
 
 - **What is still open.** Two IMF working papers and a 2021 security assessment could not be read from the checker, so the lines resting on them stay held back.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-heat-reports//link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-heat-reports//link-check.json)
 
-[Read the regional report](https://beattheheat.asia/rising-heat-rising-risk/)
-[How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/)[Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/)[Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/)
+[Read the regional report](https://commonshade.asia/rising-heat-rising-risk/)
+[How heat harms health, read for action](https://commonshade.asia/heat-health-risks/)[Cooling India, read for action](https://commonshade.asia/cooling-investment-india/)[Heat as an economic risk, read for action](https://commonshade.asia/heat-economic-risk/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Four%20readings%20of%20major%20reports%20on%20heat%2C%20health%2C%20cooling%2C%20economic%20risk%20and%20regional%20resilience&ref=g-heat-reports-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Four%20readings%20of%20major%20reports%20on%20heat%2C%20health%2C%20cooling%2C%20economic%20risk%20and%20regional%20resilience&ref=g-heat-reports-1#way-share)
 
 Question advanced · Evidence
 
@@ -2008,13 +2008,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The energy–water loop](https://beattheheat.asia/loops/#energywater) Vicious cycle · from the site's records
+- [The energy–water loop](https://commonshade.asia/loops/#energywater) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-energywater)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-energywater)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Power%20cuts%20in%20hot%20weather&ref=g-q-outage-heat-2026-12-01#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Power%20cuts%20in%20hot%20weather&ref=g-q-outage-heat-2026-12-01#way-share)
 
 Question advanced · Evidence
 
@@ -2032,13 +2032,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The energy–water loop](https://beattheheat.asia/loops/#energywater) Vicious cycle · from the site's records
+- [The energy–water loop](https://commonshade.asia/loops/#energywater) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-energywater)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-energywater)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=People%20who%20depend%20on%20power&ref=g-q-power-dependent-2026-12-01#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=People%20who%20depend%20on%20power&ref=g-q-power-dependent-2026-12-01#way-share)
 
 Question advanced · Evidence
 
@@ -2054,13 +2054,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic) Vicious cycle · from the site's records
+- [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-clinic)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-clinic)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Hot%20and%20polluted%20days&ref=g-q-joint-alerts-2026-12-01#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Hot%20and%20polluted%20days&ref=g-q-joint-alerts-2026-12-01#way-share)
 
 Question advanced · Evidence
 
@@ -2076,13 +2076,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The green-displacement loop](https://beattheheat.asia/loops/#greendisplace) Vicious cycle · from the site's records
+- [The green-displacement loop](https://commonshade.asia/loops/#greendisplace) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-greendisplace)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-greendisplace)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Greening%20and%20who%20stays&ref=g-q-green-rents-2026-12-01#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Greening%20and%20who%20stays&ref=g-q-green-rents-2026-12-01#way-share)
 
 Question advanced · Evidence
 
@@ -2098,13 +2098,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty) Vicious cycle · from the site's records
+- [The energy-poverty trap](https://commonshade.asia/loops/#energypoverty) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-energypoverty)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-energypoverty)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Who%20can%20afford%20to%20keep%20cool&ref=g-q-cooling-access-2026-12-01#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Who%20can%20afford%20to%20keep%20cool&ref=g-q-cooling-access-2026-12-01#way-share)
 
 Question advanced · Evidence
 
@@ -2122,13 +2122,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The displacement loop](https://beattheheat.asia/loops/#displacement) Vicious cycle · from the site's records
+- [The displacement loop](https://commonshade.asia/loops/#displacement) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-displacement)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-displacement)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20and%20moving%20away&ref=g-q-heat-moves-2026-12-01#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20and%20moving%20away&ref=g-q-heat-moves-2026-12-01#way-share)
 
 Question advanced · Evidence
 
@@ -2146,13 +2146,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The displacement loop](https://beattheheat.asia/loops/#displacement) Vicious cycle · from the site's records
+- [The displacement loop](https://commonshade.asia/loops/#displacement) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-displacement)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-displacement)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Reaching%20a%20cool%20place&ref=g-q-cool-refuge-access-2026-12-01#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Reaching%20a%20cool%20place&ref=g-q-cool-refuge-access-2026-12-01#way-share)
 
 Question advanced · Evidence
 
@@ -2169,13 +2169,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic) Vicious cycle · from the site's records
+- [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-clinic)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-clinic)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Keeping%20in%20touch%20with%20people%20living%20alone&ref=g-q-assisted-access-2026-12-01#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Keeping%20in%20touch%20with%20people%20living%20alone&ref=g-q-assisted-access-2026-12-01#way-share)
 
 Question advanced · Evidence
 
@@ -2192,13 +2192,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The poverty–heat trap](https://beattheheat.asia/loops/#poverty) Vicious cycle · from the site's records
+- [The poverty–heat trap](https://commonshade.asia/loops/#poverty) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-poverty)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-poverty)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20and%20severe%20diarrhoea&ref=g-q-child-diarrhoea-2026-12-01#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20and%20severe%20diarrhoea&ref=g-q-child-diarrhoea-2026-12-01#way-share)
 
 Question advanced · Evidence
 
@@ -2215,13 +2215,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep) Vicious cycle · from the site's records
+- [The sleepless-nights loop](https://commonshade.asia/loops/#sleep) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-sleep)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-sleep)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20inside%20informal%20homes&ref=g-q-night-recovery-2026-12-01#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20inside%20informal%20homes&ref=g-q-night-recovery-2026-12-01#way-share)
 
 Question advanced · Evidence
 
@@ -2237,13 +2237,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible) Vicious cycle · from the site's records
+- [The invisible-deaths loop](https://commonshade.asia/loops/#invisible) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-invisible)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-invisible)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Counting%20heat%20deaths&ref=g-q-uncounted-2026-12-01#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Counting%20heat%20deaths&ref=g-q-uncounted-2026-12-01#way-share)
 
 Evidence added · Financing
 
@@ -2269,12 +2269,12 @@ See for yourself:
 
 How it connects
 
-- [The protection-gap loop](https://beattheheat.asia/loops/#protection) Vicious cycle · our reading
+- [The protection-gap loop](https://commonshade.asia/loops/#protection) Vicious cycle · our reading
 Knowing who already funds heat work helps close the protection gap.
 
-[See the funders](https://beattheheat.asia/heat-economy/money/#investors)
+[See the funders](https://commonshade.asia/heat-economy/money/#investors)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Foundation%20grants%20for%20heat%2C%20confirmed%20on%20the%20funders'%20own%20records&ref=g-oecd-philanthropy-grants#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Foundation%20grants%20for%20heat%2C%20confirmed%20on%20the%20funders'%20own%20records&ref=g-oecd-philanthropy-grants#way-share)
 
 Evidence added · Evidence
 
@@ -2300,13 +2300,13 @@ See for yourself:
 
 How it connects
 
-- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic) Vicious cycle · from the site's records
+- [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic) Vicious cycle · from the site's records
 Most of the new studies speak to care in heat: reaching a clinic, training staff, pregnancy.
 
-[Evidence map](https://beattheheat.asia/evidence-map/)
-[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)[Care that continues through heat](https://beattheheat.asia/care-through-heat/)[When home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)
+[Evidence map](https://commonshade.asia/evidence-map/)
+[Rest without losing income](https://commonshade.asia/rest-without-losing-income/)[Care that continues through heat](https://commonshade.asia/care-through-heat/)[When home is also the workplace](https://commonshade.asia/home-is-also-the-workplace/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=New%20studies%20on%20heat%2C%20health%2C%20work%20and%20homes&ref=g-pmc-frontiers-scan#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=New%20studies%20on%20heat%2C%20health%2C%20work%20and%20homes&ref=g-pmc-frontiers-scan#way-share)
 
 Question advanced · Evidence
 
@@ -2322,13 +2322,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic) Vicious cycle · from the site's records
+- [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-clinic)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-clinic)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Training%20emergency%20and%20frontline%20health%20staff&ref=g-q-clinic-load-2026-11-30#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Training%20emergency%20and%20frontline%20health%20staff&ref=g-q-clinic-load-2026-11-30#way-share)
 
 Question advanced · Evidence
 
@@ -2344,13 +2344,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic) Vicious cycle · from the site's records
+- [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-poverty)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-poverty)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20at%20work%20and%20kidney%20disease&ref=g-q-kidney-persist-2026-11-30#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20at%20work%20and%20kidney%20disease&ref=g-q-kidney-persist-2026-11-30#way-share)
 
 Question advanced · Evidence
 
@@ -2366,13 +2366,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The poverty–heat trap](https://beattheheat.asia/loops/#poverty) Vicious cycle · from the site's records
+- [The poverty–heat trap](https://commonshade.asia/loops/#poverty) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-poverty)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-poverty)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Nutrition%20and%20heat%20in%20pregnancy&ref=g-q-pregnancy-heat-2026-11-30#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Nutrition%20and%20heat%20in%20pregnancy&ref=g-q-pregnancy-heat-2026-11-30#way-share)
 
 Question advanced · Evidence
 
@@ -2388,13 +2388,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The poverty–heat trap](https://beattheheat.asia/loops/#poverty) Vicious cycle · from the site's records
+- [The poverty–heat trap](https://commonshade.asia/loops/#poverty) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-poverty)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-poverty)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Drought%2C%20heat%20and%20partner%20violence&ref=g-q-heat-ipv-2026-11-30#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Drought%2C%20heat%20and%20partner%20violence&ref=g-q-heat-ipv-2026-11-30#way-share)
 
 Practical experience contributed · Experience
 
@@ -2419,13 +2419,13 @@ See for yourself:
 
 How it connects
 
-- [Persons with disabilities or long-term illness](https://beattheheat.asia/who-is-at-risk/#disability) People at risk · from the site's records
+- [Persons with disabilities or long-term illness](https://commonshade.asia/who-is-at-risk/#disability) People at risk · from the site's records
 The group on Who heat hits hardest, now with its own page in depth.
 
-[Disability and extreme heat](https://beattheheat.asia/heat-and-disability/)
-[Accessibility check](https://beattheheat.asia/heat-and-disability/check/)
+[Disability and extreme heat](https://commonshade.asia/heat-and-disability/)
+[Accessibility check](https://commonshade.asia/heat-and-disability/check/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Disability%20and%20extreme%20heat&ref=g-heat-and-disability#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Disability%20and%20extreme%20heat&ref=g-heat-and-disability#way-share)
 
 Question advanced · Evidence
 
@@ -2442,13 +2442,13 @@ ReviewMoved by studies found in their sources by the content check; the question
 
 How it connects
 
-- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic) Vicious cycle · from the site's records
+- [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic) Vicious cycle · from the site's records
 The question sits on this cycle.
 
-[Open questions](https://beattheheat.asia/evidence-map/)
-[Evidence map](https://beattheheat.asia/evidence-map/#ev-clinic)
+[Open questions](https://commonshade.asia/evidence-map/)
+[Evidence map](https://commonshade.asia/evidence-map/#ev-clinic)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Accessible%20warnings%20and%20help%20to%20travel&ref=g-q-assisted-access-2026-11-30#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Accessible%20warnings%20and%20help%20to%20travel&ref=g-q-assisted-access-2026-11-30#way-share)
 
 Evidence added · Financing
 
@@ -2475,12 +2475,12 @@ See for yourself:
 
 How it connects
 
-- [The poverty–heat trap](https://beattheheat.asia/loops/#poverty) Vicious cycle · our reading
+- [The poverty–heat trap](https://commonshade.asia/loops/#poverty) Vicious cycle · our reading
 Lost pay and extra costs feed the poverty-heat trap.
 
-[Who carries the cost](https://beattheheat.asia/heat-economy/#who-carries)
+[Who carries the cost](https://commonshade.asia/heat-economy/#who-carries)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Who%20carries%20the%20cost%3A%20gender%2C%20disability%20and%20inclusion&ref=g-heat-economy-inclusion#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Who%20carries%20the%20cost%3A%20gender%2C%20disability%20and%20inclusion&ref=g-heat-economy-inclusion#way-share)
 
 Practical experience contributed · Financing
 
@@ -2507,13 +2507,13 @@ See for yourself:
 
 How it connects
 
-- [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty) Vicious cycle · our reading
+- [The energy-poverty trap](https://commonshade.asia/loops/#energypoverty) Vicious cycle · our reading
 Who pays for cooling decides who keeps cool when energy is costly.
 
-[Find a business](https://beattheheat.asia/heat-economy/businesses/)
-[What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+[Find a business](https://commonshade.asia/heat-economy/businesses/)
+[What the market has not built yet](https://commonshade.asia/heat-economy/businesses/#not-built)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Businesses%20offering%20protection%20from%20heat%2C%20country%20by%20country&ref=g-heat-businesses#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Businesses%20offering%20protection%20from%20heat%2C%20country%20by%20country&ref=g-heat-businesses#way-share)
 
 Tool improved · Practical measures
 
@@ -2541,17 +2541,17 @@ What it took to add this
 
 - **What is still open.** Kerala, coastal Andhra Pradesh, the Konkan and Mumbai, Bihar, Uttar Pradesh, Punjab and Haryana, the northeast and Kutch; searches in local languages; any study that measures what changes for a group when a condition such as toilets or paid rest changes.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-lk-wave1-india/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-lk-wave1-india/link-check.json)
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 The conditions page sets out what the sources say lets workers rest, drink and keep earning while they protect themselves.
 
-[What lets people use a practice](https://beattheheat.asia/living-knowledge/conditions/)
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[What lets people use a practice](https://commonshade.asia/living-knowledge/conditions/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Living%20Knowledge%20across%20India%2C%20and%20what%20lets%20people%20use%20a%20practice&ref=g-living-knowledge-india#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Living%20Knowledge%20across%20India%2C%20and%20what%20lets%20people%20use%20a%20practice&ref=g-living-knowledge-india#way-share)
 
 Tool improved · Practical measures
 
@@ -2581,17 +2581,17 @@ What it took to add this
 
 - **What is still open.** Jacobabad, windcatchers in Hyderabad, Sindh, Tharu mud houses, char and coastal houses in Bangladesh, Red Crescent early action and Sri Lanka's dry-zone tank villages, whose studies sit on hosts this session could not reach; searches in Bangla, Urdu, Sindhi, Nepali, Sinhala and Tamil.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-lk-wave2-south-asia/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-lk-wave2-south-asia/link-check.json)
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 Records from Nepal and Bangladesh show daily wages deciding whether outdoor workers can rest.
 
-[Browse the practices](https://beattheheat.asia/living-knowledge/#browse)
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)[Conditions named in one place so far](https://beattheheat.asia/living-knowledge/coverage/#emerging)
+[Browse the practices](https://commonshade.asia/living-knowledge/#browse)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)[Conditions named in one place so far](https://commonshade.asia/living-knowledge/coverage/#emerging)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Living%20Knowledge%20in%20Bangladesh%2C%20Pakistan%2C%20Nepal%20and%20Sri%20Lanka&ref=g-living-knowledge-south-asia#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Living%20Knowledge%20in%20Bangladesh%2C%20Pakistan%2C%20Nepal%20and%20Sri%20Lanka&ref=g-living-knowledge-south-asia#way-share)
 
 Tool improved · Practical measures
 
@@ -2618,17 +2618,17 @@ What it took to add this
 
 - **What is still open.** Swahili stone houses in Mombasa and Moroccan courtyards in a readable copy; Senegal, Sudan, Kano, market traders in Accra and Lagos, and nomadic shelter; sources in French, Hausa, Arabic, Amharic and Swahili.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-lk-wave4-africa/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-lk-wave4-africa/link-check.json)
 
 How it connects
 
-- [Cool by design](https://beattheheat.asia/actions/#coolbydesign) Action · from the site's records
+- [Cool by design](https://commonshade.asia/actions/#coolbydesign) Action · from the site's records
 Earth roofs, vaults and windcatchers from Africa sit beside Asian roofs and courtyards with the conditions compared.
 
-[Browse the practices](https://beattheheat.asia/living-knowledge/#browse)
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Browse the practices](https://commonshade.asia/living-knowledge/#browse)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Living%20Knowledge%3A%20learning%20from%20elsewhere%2C%20Africa&ref=g-living-knowledge-africa#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Living%20Knowledge%3A%20learning%20from%20elsewhere%2C%20Africa&ref=g-living-knowledge-africa#way-share)
 
 Tool improved · Practical measures
 
@@ -2656,17 +2656,17 @@ What it took to add this
 
 - **What is still open.** School timetables and yards, sacred and shared spaces, local heat indicators beside official warnings, and practices rather than risks around pregnancy, infants, older people, disability and sleep.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-lk-wave5-domains/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-lk-wave5-domains/link-check.json)
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 Garment, kiln and traffic police records show quotas, missing breaks and clothing deciding whether workers can cool down.
 
-[What lets people use a practice](https://beattheheat.asia/living-knowledge/conditions/)
-[Clothing people are expected to wear](https://beattheheat.asia/living-knowledge/conditions/#clothing)
+[What lets people use a practice](https://commonshade.asia/living-knowledge/conditions/)
+[Clothing people are expected to wear](https://commonshade.asia/living-knowledge/conditions/#clothing)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Living%20Knowledge%3A%20clothing%2C%20work%20and%20rest%2C%20water%20and%20livestock&ref=g-living-knowledge-domains#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Living%20Knowledge%3A%20clothing%2C%20work%20and%20rest%2C%20water%20and%20livestock&ref=g-living-knowledge-domains#way-share)
 
 Tool improved · Practical measures
 
@@ -2697,17 +2697,17 @@ What it took to add this
 
 - **What is still open.** Myanmar and Timor-Leste; Singapore's estates and five-foot ways; Toraja and Minangkabau houses; Manila's settlements; Bangkok's canals; Viet Nam's tube and stilt houses; Malacca shophouses; searches in Bahasa Indonesia, Bahasa Melayu, Filipino, Thai, Vietnamese, Khmer and Burmese.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-lk-wave3-southeast-asia/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-lk-wave3-southeast-asia/link-check.json)
 
 How it connects
 
-- [Cool by design](https://beattheheat.asia/actions/#coolbydesign) Action · from the site's records
+- [Cool by design](https://commonshade.asia/actions/#coolbydesign) Action · from the site's records
 Raised timber houses, roof openings and alleys show how buildings in humid heat are shaped for air and shade.
 
-[Browse the practices](https://beattheheat.asia/living-knowledge/#browse)
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Browse the practices](https://commonshade.asia/living-knowledge/#browse)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Living%20Knowledge%20across%20Southeast%20Asia&ref=g-living-knowledge-southeast-asia#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Living%20Knowledge%20across%20Southeast%20Asia&ref=g-living-knowledge-southeast-asia#way-share)
 
 Tool improved · Practical measures
 
@@ -2739,12 +2739,12 @@ See for yourself:
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 Records on piece pay, quotas and missing toilets show how work arrangements pass heat's costs to workers.
 
-[Follow the costs](https://beattheheat.asia/heat-economy/where-costs-land/)
+[Follow the costs](https://commonshade.asia/heat-economy/where-costs-land/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Where%20heat's%20costs%20land&ref=g-heat-economy-costs-land#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Where%20heat's%20costs%20land&ref=g-heat-economy-costs-land#way-share)
 
 Tool improved · Practical measures
 
@@ -2775,12 +2775,12 @@ See for yourself:
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 Rest breaks, water and toilets at work are where the payer and the person protected most often differ.
 
-[See who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
+[See who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Who%20keeps%20heat%20protection%20running&ref=g-heat-economy-ledger#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Who%20keeps%20heat%20protection%20running&ref=g-heat-economy-ledger#way-share)
 
 Evidence added · Practical measures
 
@@ -2813,16 +2813,16 @@ What it took to add this
 
 - **What is still open.** Employer costs, outage costs, hot-season tariffs, tanker water, vendors' spoilage, out-of-pocket spending on heat illness, budget tagging and microfinance have no checked figure yet; local-language sources have not been searched.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-heat-economy-wave-a/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-12-heat-economy-wave-a/link-check.json)
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 Garment, migrant and informal workers' records show how heat's costs are passed to those least able to carry them.
 
-[Follow the costs](https://beattheheat.asia/heat-economy/where-costs-land/)
+[Follow the costs](https://commonshade.asia/heat-economy/where-costs-land/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat's%20costs%2C%20followed%20through%20every%20part%20of%20the%20economy&ref=g-heat-economy-waves#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat's%20costs%2C%20followed%20through%20every%20part%20of%20the%20economy&ref=g-heat-economy-waves#way-share)
 
 Tool improved · Practical measures
 
@@ -2849,12 +2849,12 @@ See for yourself:
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 The rest tool shows who carries the cost of a break under each way of paying.
 
-[Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+[Work it through](https://commonshade.asia/heat-economy/work-it-through/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Work%20it%20through%3A%20heat's%20costs%20in%20your%20own%20figures&ref=g-heat-economy-tools#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Work%20it%20through%3A%20heat's%20costs%20in%20your%20own%20figures&ref=g-heat-economy-tools#way-share)
 
 Tool improved · Practical measures
 
@@ -2879,12 +2879,12 @@ See for yourself:
 
 How it connects
 
-- [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) Action · our reading
+- [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash) Action · our reading
 Insurance is one way money arranged in advance reaches people when heat strikes.
 
-[Heat insurance](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
+[Heat insurance](https://commonshade.asia/paying-when-heat-strikes/insurance/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20insurance%2C%20in%20depth&ref=g-heat-insurance#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20insurance%2C%20in%20depth&ref=g-heat-insurance#way-share)
 
 Tool improved · Institutions and plans
 
@@ -2914,17 +2914,17 @@ What it took to add this
 
 - **What is still open.** Delivery of Delhi's promised water coolers and cool roofs; progress against Telangana's cool roof targets; a city heat plan for Kolkata, Mumbai or Kathmandu; what Dhaka North's heat office has delivered since 2023; local-language sources.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-ecosystems/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/city-ecosystems/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-city-ecosystems/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/city-ecosystems/dropped-after-check.json)
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 City and state heat plans in nine cities, each at the stage its source shows.
 
-[Explore Delhi's heat work](https://beattheheat.asia/cities/delhi/who-is-doing-what/#directory)
-[Delhi: who is doing what about heat?](https://beattheheat.asia/cities/delhi/who-is-doing-what/)[Dhaka: who is doing what about heat?](https://beattheheat.asia/cities/dhaka/who-is-doing-what/)[Ahmedabad: who is doing what about heat?](https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/)
+[Explore Delhi's heat work](https://commonshade.asia/cities/delhi/who-is-doing-what/#directory)
+[Delhi: who is doing what about heat?](https://commonshade.asia/cities/delhi/who-is-doing-what/)[Dhaka: who is doing what about heat?](https://commonshade.asia/cities/dhaka/who-is-doing-what/)[Ahmedabad: who is doing what about heat?](https://commonshade.asia/cities/ahmedabad/who-is-doing-what/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Who%20is%20doing%20what%20about%20heat%2C%20in%20nine%20more%20cities&ref=g-city-ecosystems-nine#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Who%20is%20doing%20what%20about%20heat%2C%20in%20nine%20more%20cities&ref=g-city-ecosystems-nine#way-share)
 
 Tool improved · Institutions and plans
 
@@ -2951,16 +2951,16 @@ What it took to add this
 
 - **What is still open.** Organisations whose opportunity pages need a login, JavaScript or a person to read; national-language listings; government procurement portals; an approved app name for ReliefWeb jobs.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-funding-opps/link-check.json) · [how it was built](https://beattheheat.asia/research/2026-11/opportunities/review-2026-11-28.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-funding-opps/link-check.json) · [how it was built](https://commonshade.asia/research/2026-11/opportunities/review-2026-11-28.json)
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 Roles supporting heat action planning, including Maharashtra's centre of excellence for heat resilience.
 
-[Find a heat opportunity](https://beattheheat.asia/opportunities/)
+[Find a heat opportunity](https://commonshade.asia/opportunities/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20Opportunities%3A%20where%20you%20could%20help%2C%20and%20what%20is%20open%20now&ref=g-heat-opportunities#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20Opportunities%3A%20where%20you%20could%20help%2C%20and%20what%20is%20open%20now&ref=g-heat-opportunities#way-share)
 
 Tool improved · Practical measures
 
@@ -2989,17 +2989,17 @@ What it took to add this
 
 - **What is still open.** Local-language searches; traditional houses in Malaysia, Indonesia and the Philippines in journals not read in full; measured effects of any local practice on people's heat strain; findings on women's adaptation in pregnancy; community and expert review.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-living-knowledge/link-check.json) · [how it was built](https://beattheheat.asia/research/2026-11/living-knowledge/screening.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-living-knowledge/link-check.json) · [how it was built](https://commonshade.asia/research/2026-11/living-knowledge/screening.json)
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 The Churu plan writes traditional clothing, food and architecture into named public measures.
 
-[Browse the practices](https://beattheheat.asia/living-knowledge/#browse)
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)[Churu worked example](https://beattheheat.asia/living-knowledge/churu/)
+[Browse the practices](https://commonshade.asia/living-knowledge/#browse)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)[Churu worked example](https://commonshade.asia/living-knowledge/churu/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Living%20Knowledge%3A%20local%20practices%20for%20living%20with%20heat&ref=g-living-knowledge#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Living%20Knowledge%3A%20local%20practices%20for%20living%20with%20heat&ref=g-living-knowledge#way-share)
 
 Tool improved · Institutions and plans
 
@@ -3027,17 +3027,17 @@ What it took to add this
 
 - **What is still open.** Sanction and spending records for the announced ₹5 crore and ₹2 crore; the Collective's charter and strategy note; Bengaluru user numbers for the cooling centres; any evaluation of a heat measure in the city; Kannada-language sources.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-bengaluru-ecosystem/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/bengaluru-ecosystem/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-bengaluru-ecosystem/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/bengaluru-ecosystem/dropped-after-check.json)
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 Ward climate plans, the Collective's priorities and the city corporations' first heat money, each at the stage its source shows.
 
-[Explore who is doing what](https://beattheheat.asia/cities/bengaluru/who-is-doing-what/#directory)
-[Bengaluru: who is doing what about heat?](https://beattheheat.asia/cities/bengaluru/who-is-doing-what/)
+[Explore who is doing what](https://commonshade.asia/cities/bengaluru/who-is-doing-what/#directory)
+[Bengaluru: who is doing what about heat?](https://commonshade.asia/cities/bengaluru/who-is-doing-what/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Bengaluru%3A%20who%20is%20doing%20what%20about%20heat%3F&ref=g-bengaluru-ecosystem#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Bengaluru%3A%20who%20is%20doing%20what%20about%20heat%3F&ref=g-bengaluru-ecosystem#way-share)
 
 Tool improved · Practical measures
 
@@ -3064,17 +3064,17 @@ What it took to add this
 
 - **What is still open.** The full Greenpeace India and National Hawkers Federation report with its exact Delhi figures; the WIEGO Bangkok brief in readable text; any evaluation of market shade, toilets or stall-minding on vendors' health or earnings.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-market-heat/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/market-heat/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-market-heat/link-check.json) · [the list of what was set aside (empty)](https://commonshade.asia/research/2026-11/market-heat/dropped-after-check.json)
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 The intervention library sets out what lets vendors and porters drink, rest and stop in an open market, measure by measure.
 
-[Explore a market](https://beattheheat.asia/market-heat/#explore)
-[Heat in markets and street vending](https://beattheheat.asia/market-heat/)[Walk the market together](https://beattheheat.asia/market-heat/worksheet/)
+[Explore a market](https://commonshade.asia/market-heat/#explore)
+[Heat in markets and street vending](https://commonshade.asia/market-heat/)[Walk the market together](https://commonshade.asia/market-heat/worksheet/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20in%20markets%20and%20street%20vending%3A%20a%20market%20plan%2C%20an%20intervention%20library%20and%20a%20worksheet&ref=g-market-heat#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20in%20markets%20and%20street%20vending%3A%20a%20market%20plan%2C%20an%20intervention%20library%20and%20a%20worksheet&ref=g-market-heat#way-share)
 
 Tool improved · Practical measures
 
@@ -3096,10 +3096,10 @@ What it took to add this
 
 See for yourself:
 
-[Start the route](https://beattheheat.asia/heat-health-and-equity/)
-[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+[Start the route](https://commonshade.asia/heat-health-and-equity/)
+[Rest without losing income](https://commonshade.asia/rest-without-losing-income/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%2C%20health%20and%20the%20ability%20to%20act%3A%20who%20can%20use%20protection%2C%20and%20what%20makes%20it%20possible&ref=g-heat-health-equity#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%2C%20health%20and%20the%20ability%20to%20act%3A%20who%20can%20use%20protection%2C%20and%20what%20makes%20it%20possible&ref=g-heat-health-equity#way-share)
 
 Tool improved · Practical measures
 
@@ -3121,10 +3121,10 @@ What it took to add this
 
 See for yourself:
 
-[Try the equity filter](https://beattheheat.asia/plan/#plan-step-6)
-[Solutions library](https://beattheheat.asia/solutions/)[Documented provisions in heat plans](https://beattheheat.asia/resources/heat-action-plans/india/#provisions)
+[Try the equity filter](https://commonshade.asia/plan/#plan-step-6)
+[Solutions library](https://commonshade.asia/solutions/)[Documented provisions in heat plans](https://commonshade.asia/resources/heat-action-plans/india/#provisions)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Equity%20questions%20now%20run%20through%20planning%2C%20solutions%2C%20heat%20plans%20and%20funding&ref=g-equity-across-tools#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Equity%20questions%20now%20run%20through%20planning%2C%20solutions%2C%20heat%20plans%20and%20funding&ref=g-equity-across-tools#way-share)
 
 Tool improved · Practical measures
 
@@ -3146,9 +3146,9 @@ What it took to add this
 
 See for yourself:
 
-[Explore the wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/)
+[Explore the wet-bulb wall](https://commonshade.asia/wet-bulb-wall/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20wet-bulb%20wall%20shows%20how%20heat%20and%20humidity%20together%20limit%20cooling&ref=g-wet-bulb-wall#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20wet-bulb%20wall%20shows%20how%20heat%20and%20humidity%20together%20limit%20cooling&ref=g-wet-bulb-wall#way-share)
 
 Tool improved · Practical measures
 
@@ -3170,9 +3170,9 @@ What it took to add this
 
 See for yourself:
 
-[Open Heat futures](https://beattheheat.asia/heat-futures/)
+[Open Heat futures](https://commonshade.asia/heat-futures/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20futures%20sets%20projected%20heat%20near%20six%20cities%20beside%20who%20could%20be%20protected&ref=g-heat-futures#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20futures%20sets%20projected%20heat%20near%20six%20cities%20beside%20who%20could%20be%20protected&ref=g-heat-futures#way-share)
 
 Tool improved · Practical measures
 
@@ -3194,9 +3194,9 @@ What it took to add this
 
 See for yourself:
 
-[Open Brand & Media](https://beattheheat.asia/brand/)
+[Open Brand & Media](https://commonshade.asia/brand/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Common%20Shade%E2%80%99s%20logo%2C%20colours%2C%20films%20and%20channels%20now%20sit%20together%20on%20one%20Brand%20%26%20Media%20page&ref=g-brand-media#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Common%20Shade%E2%80%99s%20logo%2C%20colours%2C%20films%20and%20channels%20now%20sit%20together%20on%20one%20Brand%20%26%20Media%20page&ref=g-brand-media#way-share)
 
 Evidence added · Evidence
 
@@ -3223,16 +3223,16 @@ What it took to add this
 
 - **What is still open.** The decision texts themselves, the task force's guidance date, and any proceeds the Adaptation Fund receives.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-signals-cop31-8/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/signals-cop31-8/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-signals-cop31-8/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/signals-cop31-8/dropped-after-check.json)
 
 How it connects
 
-- [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget) Action · from the site's records
+- [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget) Action · from the site's records
 The Adaptation Fund decision concerns money that could pay for heat measures; none received or spent on heat has been found yet.
 
-[See the COP31 watch](https://beattheheat.asia/signals/#cop31)
+[See the COP31 watch](https://commonshade.asia/signals/#cop31)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20COP31%20adopted%20for%20heat%2C%20and%20what%20it%20did%20not&ref=g-cop31-closing#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=What%20COP31%20adopted%20for%20heat%2C%20and%20what%20it%20did%20not&ref=g-cop31-closing#way-share)
 
 Tool improved · Practical measures
 
@@ -3254,10 +3254,10 @@ What it took to add this
 
 See for yourself:
 
-[Share the map](https://beattheheat.asia/)
-[El Niño and India's smaller cities](https://beattheheat.asia/el-nino-and-cities/)
+[Share the map](https://commonshade.asia/)
+[El Niño and India's smaller cities](https://commonshade.asia/el-nino-and-cities/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Every%20page%20can%20now%20be%20passed%20on%20through%20WhatsApp%20or%20LinkedIn%2C%20with%20its%20own%20message&ref=g-share-this-page#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Every%20page%20can%20now%20be%20passed%20on%20through%20WhatsApp%20or%20LinkedIn%2C%20with%20its%20own%20message&ref=g-share-this-page#way-share)
 
 Evidence added · Evidence
 
@@ -3288,17 +3288,17 @@ What it took to add this
 
 - **What is still open.** NOAA's next discussion (due 10 December 2026), IMD's November bulletin, WMO's December to February update, and the national guidance documents the checker could not open.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-enso-update/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/enso-update/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-enso-update/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/enso-update/dropped-after-check.json)
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 The four protections are what a heat plan has working before the season; El Niño sets the lead time, not the trigger.
 
-[Read the outlook](https://beattheheat.asia/el-nino/#outlook)
-[El Niño and heat in Asia](https://beattheheat.asia/el-nino/)[Four protections](https://beattheheat.asia/el-nino-and-cities/#protections)[El Niño route](https://beattheheat.asia/heat-tools/#el-nino)
+[Read the outlook](https://commonshade.asia/el-nino/#outlook)
+[El Niño and heat in Asia](https://commonshade.asia/el-nino/)[Four protections](https://commonshade.asia/el-nino-and-cities/#protections)[El Niño route](https://commonshade.asia/heat-tools/#el-nino)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20El%20Ni%C3%B1o%20pages%20now%20read%20from%20one%20checked%20outlook%2C%20from%20the%20Pacific%20to%20a%20local%20warning&ref=g-el-nino-pages-update#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20El%20Ni%C3%B1o%20pages%20now%20read%20from%20one%20checked%20outlook%2C%20from%20the%20Pacific%20to%20a%20local%20warning&ref=g-el-nino-pages-update#way-share)
 
 Tool improved · Practical measures
 
@@ -3317,13 +3317,13 @@ ReviewNo new claims: the next step restates each record's own fields, and weekly
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 The grid shows where heat plans and rules are tracked and where none is yet.
 
-[See where records are](https://beattheheat.asia/signals/#coverage)
-[Signals](https://beattheheat.asia/signals/)
+[See where records are](https://commonshade.asia/signals/#coverage)
+[Signals](https://commonshade.asia/signals/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Signals%20shows%20the%20next%20step%20for%20each%20promise%2C%20and%20a%20weekly%20search%20looks%20for%20what%20it%20is%20missing&ref=g-signals-wider#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Signals%20shows%20the%20next%20step%20for%20each%20promise%2C%20and%20a%20weekly%20search%20looks%20for%20what%20it%20is%20missing&ref=g-signals-wider#way-share)
 
 Tool improved · Practical measures
 
@@ -3342,13 +3342,13 @@ ReviewBuilt from existing records and source checks only: no new claims. Sentenc
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 Places and actions now show the heat plans and rules tracked for them.
 
-[See what is moving](https://beattheheat.asia/signals/#moved)
-[Signals](https://beattheheat.asia/signals/)[State of the field](https://beattheheat.asia/whats-new/)[Practical actions](https://beattheheat.asia/actions/)
+[See what is moving](https://commonshade.asia/signals/#moved)
+[Signals](https://commonshade.asia/signals/)[State of the field](https://commonshade.asia/whats-new/)[Practical actions](https://commonshade.asia/actions/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Signals%20shows%20each%20source's%20own%20words%2C%20and%20appears%20on%20every%20country%2C%20city%20and%20action%20page&ref=g-signals-sof-connected#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Signals%20shows%20each%20source's%20own%20words%2C%20and%20appears%20on%20every%20country%2C%20city%20and%20action%20page&ref=g-signals-sof-connected#way-share)
 
 Tool improved · Practical measures
 
@@ -3367,13 +3367,13 @@ ReviewBuilt from the existing records only: no new claims or sources. Dates in W
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 Signals tracks heat plans and rules step by step; following their dates helps teams prepare.
 
-[See what moved](https://beattheheat.asia/signals/#moved)
-[Signals](https://beattheheat.asia/signals/)[State of the field](https://beattheheat.asia/whats-new/)
+[See what moved](https://commonshade.asia/signals/#moved)
+[Signals](https://commonshade.asia/signals/)[State of the field](https://commonshade.asia/whats-new/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Signals%20opens%20with%20what%20moved%2C%20and%20both%20briefings%20can%20be%20followed%20without%20visiting&ref=g-signals-sof-reach#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Signals%20opens%20with%20what%20moved%2C%20and%20both%20briefings%20can%20be%20followed%20without%20visiting&ref=g-signals-sof-reach#way-share)
 
 Tool improved · Practical measures
 
@@ -3405,17 +3405,17 @@ What it took to add this
 
 - **What is still open.** More verified current calls and jobs, especially in national languages and from national schemes; funding for recurring delivery, worker organisations and locally led work; ReliefWeb jobs once its app name is approved.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-funding-opps/link-check.json) · [what was set aside, and why](https://beattheheat.asia/data/funding/rejected.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-funding-opps/link-check.json) · [what was set aside, and why](https://commonshade.asia/data/funding/rejected.json)
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 Several programmes and calls fund heat action planning and the institutions that carry it out.
 
-[Find an open call](https://beattheheat.asia/heat-economy/money/opportunities/)
-[Funders and funding](https://beattheheat.asia/heat-economy/money/)[Careers](https://beattheheat.asia/heat-economy/money/careers/)
+[Find an open call](https://commonshade.asia/heat-economy/money/opportunities/)
+[Funders and funding](https://commonshade.asia/heat-economy/money/)[Careers](https://commonshade.asia/heat-economy/money/careers/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Funding%20landscape%2C%20open%20calls%20and%20careers%2C%20checked%20against%20official%20pages&ref=g-funding-opportunities#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Funding%20landscape%2C%20open%20calls%20and%20careers%2C%20checked%20against%20official%20pages&ref=g-funding-opportunities#way-share)
 
 Evidence added · Practical measures
 
@@ -3449,17 +3449,17 @@ What it took to add this
 
 - **What is still open.** Measured field studies from Pakistan and Bangladesh; any field trial of shade, water or rest in Asian agriculture; heat and pesticides measured together in cotton.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-agri-heat/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/agri-heat/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-agri-heat/link-check.json) · [the list of what was set aside (empty)](https://commonshade.asia/research/2026-11/agri-heat/dropped-after-check.json)
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 The studies show heat at work exceeding occupational limits in rice, sugarcane and salt work, which is what heat-safe work rules address.
 
-[Read the nearby evidence](https://beattheheat.asia/cotton-and-heat/#nearby-evidence)
-[Heat from field to factory](https://beattheheat.asia/cotton-and-heat/)
+[Read the nearby evidence](https://commonshade.asia/cotton-and-heat/#nearby-evidence)
+[Heat from field to factory](https://commonshade.asia/cotton-and-heat/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20strain%20measured%20in%20Asian%20field%20work%2C%20beside%20the%20cotton%20page&ref=g-agri-heat-strain#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20strain%20measured%20in%20Asian%20field%20work%2C%20beside%20the%20cotton%20page&ref=g-agri-heat-strain#way-share)
 
 Tool improved · Practical measures
 
@@ -3493,17 +3493,17 @@ What it took to add this
 
 - **What is still open.** Any measured study of heat strain among cotton pickers, yard or gin workers in Asia; evaluations of shade, water or paid breaks in cotton; checked picking calendars by region.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-cotton-heat/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/cotton-heat/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-cotton-heat/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/cotton-heat/dropped-after-check.json)
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 The page sets out what heat-safe work needs in cotton fields, yards and gins, and who can provide it.
 
-[Follow the cotton](https://beattheheat.asia/cotton-and-heat/#journey)
-[Heat from field to factory](https://beattheheat.asia/cotton-and-heat/)[Heat inside factories](https://beattheheat.asia/factory-heat/)
+[Follow the cotton](https://commonshade.asia/cotton-and-heat/#journey)
+[Heat from field to factory](https://commonshade.asia/cotton-and-heat/)[Heat inside factories](https://commonshade.asia/factory-heat/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20from%20field%20to%20factory%3A%20cotton%2C%20informal%20work%20and%20who%20can%20stop&ref=g-cotton-heat#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20from%20field%20to%20factory%3A%20cotton%2C%20informal%20work%20and%20who%20can%20stop&ref=g-cotton-heat#way-share)
 
 Plan or guidance added · Institutions and plans
 
@@ -3529,16 +3529,16 @@ What it took to add this
 
 - **What is still open.** A formally passed Jalgaon heat action plan, and its alert thresholds, if and when published.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-jalgaon-hap/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/jalgaon-hap/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-jalgaon-hap/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/jalgaon-hap/dropped-after-check.json)
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 The plan's heat chapter and its call for a formal heat action plan.
 
-[Open the record](https://beattheheat.asia/resources/heat-action-plans/india/#IN-MH-CITY-JALGAON-CAP)
+[Open the record](https://commonshade.asia/resources/heat-action-plans/india/#IN-MH-CITY-JALGAON-CAP)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20India%20archive%20adds%20Jalgaon's%20climate%20action%20plan%2C%20with%20its%20heat%20chapter&ref=g-hap-jalgaon#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20India%20archive%20adds%20Jalgaon's%20climate%20action%20plan%2C%20with%20its%20heat%20chapter&ref=g-hap-jalgaon#way-share)
 
 Tool improved · Practical measures
 
@@ -3570,17 +3570,17 @@ What it took to add this
 
 - **What is still open.** Independent before-and-after evaluations in operating garment factories; women's experiences of menstruation, menopause and protective-equipment fit in heat; EU-OSHA's guidance once the checker can reach it.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-factory-heat/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/factory-heat/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-factory-heat/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/factory-heat/dropped-after-check.json)
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 The intervention library sets out how heat-safe work is done inside factories, measure by measure.
 
-[Explore a factory](https://beattheheat.asia/factory-heat/#explore)
-[Heat inside factories](https://beattheheat.asia/factory-heat/)[Factory heat worksheet](https://beattheheat.asia/factory-heat/worksheet/)
+[Explore a factory](https://commonshade.asia/factory-heat/#explore)
+[Heat inside factories](https://commonshade.asia/factory-heat/)[Factory heat worksheet](https://commonshade.asia/factory-heat/worksheet/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20inside%20factories%3A%20sources%2C%20protection%20and%20an%20intervention%20library&ref=g-factory-heat#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20inside%20factories%3A%20sources%2C%20protection%20and%20an%20intervention%20library&ref=g-factory-heat#way-share)
 
 Connection documented · Practical measures
 
@@ -3598,13 +3598,13 @@ ReviewThe guidance page passed the source check in the gap-lens batch with every
 
 How it connects
 
-- [Heat-safe pregnancy and newborn care](https://beattheheat.asia/actions/#maternalheat) Action · from the site's records
+- [Heat-safe pregnancy and newborn care](https://commonshade.asia/actions/#maternalheat) Action · from the site's records
 The guidance is written for the people who deliver heat-safe pregnancy and newborn care.
 
-[See the guides for heat-safe pregnancy](https://beattheheat.asia/actions/#maternalheat)
-[Signals](https://beattheheat.asia/signals/)[Who is at risk](https://beattheheat.asia/who-is-at-risk/)[Actions](https://beattheheat.asia/actions/)
+[See the guides for heat-safe pregnancy](https://commonshade.asia/actions/#maternalheat)
+[Signals](https://commonshade.asia/signals/)[Who is at risk](https://commonshade.asia/who-is-at-risk/)[Actions](https://commonshade.asia/actions/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=From%20what%20clinicians%20report%20to%20the%20guidance%20they%20can%20already%20use&ref=g-maternal-guidance-india#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=From%20what%20clinicians%20report%20to%20the%20guidance%20they%20can%20already%20use&ref=g-maternal-guidance-india#way-share)
 
 Evidence added · Evidence
 
@@ -3635,17 +3635,17 @@ What it took to add this
 
 - **What is still open.** Wellcome's own India breakdown, and a UNFCCC document for the share of climate finance that goes to health.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-signals-cop31-6/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/signals-cop31-6/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-signals-cop31-6/link-check.json) · [the list of what was set aside (empty)](https://commonshade.asia/research/2026-11/signals-cop31-6/dropped-after-check.json)
 
 How it connects
 
-- [Heat-safe pregnancy and newborn care](https://beattheheat.asia/actions/#maternalheat) Action · from the site's records
+- [Heat-safe pregnancy and newborn care](https://commonshade.asia/actions/#maternalheat) Action · from the site's records
 Clinicians in pregnancy and newborn care report heat harming the women and babies they treat, and ask for training and resources.
 
-[Read the COP31 watch](https://beattheheat.asia/signals/#cop31)
-[Signals](https://beattheheat.asia/signals/)[Who is at risk](https://beattheheat.asia/who-is-at-risk/)
+[Read the COP31 watch](https://commonshade.asia/signals/#cop31)
+[Signals](https://commonshade.asia/signals/)[Who is at risk](https://commonshade.asia/who-is-at-risk/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=COP31%2C%20fourth%20check-in%3A%20what%20maternity%20and%20newborn%20clinicians%20report%20seeing&ref=g-signals-cop31-checkin-4#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=COP31%2C%20fourth%20check-in%3A%20what%20maternity%20and%20newborn%20clinicians%20report%20seeing&ref=g-signals-cop31-checkin-4#way-share)
 
 Evidence added · Institutions and plans
 
@@ -3670,16 +3670,16 @@ What it took to add this
 
 - **What is still open.** What each centre delivers, whether Tamil Nadu's continues after September 2026, and Maharashtra's move into the State Institute of Disaster Management.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-signals-india-heat-centres/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/signals-india-heat-centres/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-signals-india-heat-centres/link-check.json) · [the list of what was set aside (empty)](https://commonshade.asia/research/2026-11/signals-india-heat-centres/dropped-after-check.json)
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 Both centres are to support heat action planning across their states.
 
-[Read the signals of the year](https://beattheheat.asia/signals/)
+[Read the signals of the year](https://commonshade.asia/signals/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Signals%20follows%20two%20new%20state%20heat%20institutions%20in%20India&ref=g-signals-india-heat-centres#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Signals%20follows%20two%20new%20state%20heat%20institutions%20in%20India&ref=g-signals-india-heat-centres#way-share)
 
 Evidence added · Institutions and plans
 
@@ -3708,17 +3708,17 @@ What it took to add this
 
 - **What is still open.** The national figures the review cites, checked at their originals, and the state heat institutions it describes once they operate.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-heat-india-policy/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/heat-india-policy/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-heat-india-policy/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/heat-india-policy/dropped-after-check.json)
 
 How it connects
 
-- [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget) Action · from the site's records
+- [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget) Action · from the site's records
 Mitigation funds can now pay for heatwave projects, and a state funds district heat protection directly.
 
-[See heat action plans in practice](https://beattheheat.asia/actions/#hap)
-[Actions](https://beattheheat.asia/actions/)[Heat network](https://beattheheat.asia/heat-network/)
+[See heat action plans in practice](https://commonshade.asia/actions/#hap)
+[Actions](https://commonshade.asia/actions/)[Heat network](https://commonshade.asia/heat-network/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=How%20India's%20heat%20policy%20is%20changing%3A%20state%20examples%2C%20guides%20and%20the%20money%20gap&ref=g-heat-india-policy#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=How%20India's%20heat%20policy%20is%20changing%3A%20state%20examples%2C%20guides%20and%20the%20money%20gap&ref=g-heat-india-policy#way-share)
 
 Evidence added · Institutions and plans
 
@@ -3744,17 +3744,17 @@ What it took to add this
 
 - **What is still open.** The World Bank originals behind the primer's heat figures, and the two notes on finance and institutions.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-niua-cities-climate/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/niua-cities-climate/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-niua-cities-climate/link-check.json) · [the list of what was set aside (empty)](https://commonshade.asia/research/2026-11/niua-cities-climate/dropped-after-check.json)
 
 How it connects
 
-- [Cool by design](https://beattheheat.asia/actions/#coolbydesign) Action · from the site's records
+- [Cool by design](https://commonshade.asia/actions/#coolbydesign) Action · from the site's records
 The guide pairs roofs treated with lower indoor temperatures and less heat illness.
 
-[See the guides on Cool by design](https://beattheheat.asia/actions/#coolbydesign)
-[Actions](https://beattheheat.asia/actions/)[Heat network](https://beattheheat.asia/heat-network/)
+[See the guides on Cool by design](https://commonshade.asia/actions/#coolbydesign)
+[Actions](https://commonshade.asia/actions/)[Heat network](https://commonshade.asia/heat-network/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=NIUA's%20learning%20notes%20for%20city%20officials%3A%20showing%20results%2C%20and%20where%20heat%20lands&ref=g-niua-learning-notes#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=NIUA's%20learning%20notes%20for%20city%20officials%3A%20showing%20results%2C%20and%20where%20heat%20lands&ref=g-niua-learning-notes#way-share)
 
 Evidence added · Evidence
 
@@ -3780,17 +3780,17 @@ What it took to add this
 
 - **What is still open.** Whether the closing decisions name heat, and when the cooling roadmap is launched.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-signals-cop31-5/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/signals-cop31-5/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-signals-cop31-5/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/signals-cop31-5/dropped-after-check.json)
 
 How it connects
 
-- [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool) Action · from the site's records
+- [Clean, efficient cooling](https://commonshade.asia/actions/#cleancool) Action · from the site's records
 The roadmap and its support are for sustainable cooling and heat resilience.
 
-[Read the COP31 watch](https://beattheheat.asia/signals/#cop31)
-[Signals](https://beattheheat.asia/signals/)
+[Read the COP31 watch](https://commonshade.asia/signals/#cop31)
+[Signals](https://commonshade.asia/signals/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=COP31%2C%20third%20check-in%3A%20a%20cooling%20roadmap%20and%20WHO's%20El%20Ni%C3%B1o%20plan&ref=g-signals-cop31-checkin-3#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=COP31%2C%20third%20check-in%3A%20a%20cooling%20roadmap%20and%20WHO's%20El%20Ni%C3%B1o%20plan&ref=g-signals-cop31-checkin-3#way-share)
 
 Evidence added · Evidence
 
@@ -3814,11 +3814,11 @@ What it took to add this
 
 - **What is still open.** Country-level results for South and Southeast Asia, and how irrigated plains change the picture.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-compound-dry-hot/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-compound-dry-hot/link-check.json)
 
-[See drying soils on the map](https://beattheheat.asia/story/#drysoil)
+[See drying soils on the map](https://commonshade.asia/story/#drysoil)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Dry%20soils%20and%20heat%20arriving%20together%2C%20from%20a%20daily%20global%20record&ref=g-compound-dry-hot#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Dry%20soils%20and%20heat%20arriving%20together%2C%20from%20a%20daily%20global%20record&ref=g-compound-dry-hot#way-share)
 
 Tool improved · Evidence
 
@@ -3841,11 +3841,11 @@ What it took to add this
 
 - **What is still open.** Whether ERA5 reads cool in hot extremes in Southern Asia, from the blog once its address is in hand.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-chirts-era5/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-chirts-era5/link-check.json)
 
-[Open the listing](https://beattheheat.asia/heat-tools/chirts_era5/)
+[Open the listing](https://commonshade.asia/heat-tools/chirts_era5/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20daily%20heat%20data%20set%20covering%20the%20region%2C%20in%20the%20Heat%20Tool%20Finder&ref=g-chirts-era5#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20daily%20heat%20data%20set%20covering%20the%20region%2C%20in%20the%20Heat%20Tool%20Finder&ref=g-chirts-era5#way-share)
 
 Evidence added · Experience
 
@@ -3870,16 +3870,16 @@ What it took to add this
 
 - **What is still open.** The Cambodia study itself, and whether Hong Kong's sensor and smartwatch alerts changed how often cleaners rested.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-oxfam-heat-work/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-oxfam-heat-work/link-check.json)
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 A watch-out: protections that workers are not able to use.
 
-[See Heat-safe work](https://beattheheat.asia/actions/#heatrules)
+[See Heat-safe work](https://commonshade.asia/actions/#heatrules)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat-safe%20work%3A%20protections%20that%20workers%20cannot%20use&ref=g-oxfam-heat-work#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat-safe%20work%3A%20protections%20that%20workers%20cannot%20use&ref=g-oxfam-heat-work#way-share)
 
 Evidence added · Evidence
 
@@ -3904,16 +3904,16 @@ What it took to add this
 
 - **What is still open.** How many people in Southeast Asia were exposed to extreme heat in 2026, and whether early warning systems reach people working outdoors.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-wmo-soc-heat/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-wmo-soc-heat/link-check.json)
 
 How it connects
 
-- [Anticipatory action](https://beattheheat.asia/actions/#anticipatory) Action · from the site's records
+- [Anticipatory action](https://commonshade.asia/actions/#anticipatory) Action · from the site's records
 Early warning systems reported by more countries.
 
-[See the records on Signals](https://beattheheat.asia/signals/)
+[See the records on Signals](https://commonshade.asia/signals/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20year's%20climate%20findings%3A%20India's%20April%20heat%2C%20early%20warnings%20and%20El%20Ni%C3%B1o's%20health%20risks&ref=g-wmo-soc-heat#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20year's%20climate%20findings%3A%20India's%20April%20heat%2C%20early%20warnings%20and%20El%20Ni%C3%B1o's%20health%20risks&ref=g-wmo-soc-heat#way-share)
 
 Tool improved · Practical measures
 
@@ -3931,12 +3931,12 @@ ReviewDrawn to the checked watch-out only: no second figure, a blank badge, the 
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · our reading
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · our reading
 An illustrative drawing of its watch-out.
 
-[See the drawing](https://beattheheat.asia/actions/#heatrules)
+[See the drawing](https://commonshade.asia/actions/#heatrules)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20drawing%20beside%20Heat-safe%20work%3A%20the%20cooling%20vest&ref=g-scene-cooling-vest#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20drawing%20beside%20Heat-safe%20work%3A%20the%20cooling%20vest&ref=g-scene-cooling-vest#way-share)
 
 Tool improved · Practical measures
 
@@ -3953,12 +3953,12 @@ ReviewA browser check saves a seeded plan, starts again, opens the file and find
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · our reading
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · our reading
 A plan can pass between the people who sign it off.
 
-[Make a plan](https://beattheheat.asia/plan/)
+[Make a plan](https://commonshade.asia/plan/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Plan%20a%20response%3A%20save%20the%20whole%20plan%20as%20a%20file%2C%20and%20open%20it%20again&ref=g-plan-file#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Plan%20a%20response%3A%20save%20the%20whole%20plan%20as%20a%20file%2C%20and%20open%20it%20again&ref=g-plan-file#way-share)
 
 Connection documented · Institutions and plans
 
@@ -3981,11 +3981,11 @@ What it took to add this
 
 - **What is still open.** The organisations still linked to a homepage, many of them sites that turn away automated checks.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-heat-network/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-heat-network/link-check.json)
 
-[Browse the network](https://beattheheat.asia/heat-network/)
+[Browse the network](https://commonshade.asia/heat-network/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20heat%20network%3A%2040%20more%20organisations%20link%20to%20their%20own%20heat%20work&ref=g-network-depth-3#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20heat%20network%3A%2040%20more%20organisations%20link%20to%20their%20own%20heat%20work&ref=g-network-depth-3#way-share)
 
 Tool improved · Evidence
 
@@ -4012,16 +4012,16 @@ What it took to add this
 
 - **What is still open.** The original texts behind records that rest on secondary reports, and content checks for sources that have only been opened.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-signals-cop31/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/signals-cop31/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-signals-cop31/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/signals-cop31/dropped-after-check.json)
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 Several tracked rules concern heat at work, each now with its effective date and evidence.
 
-[See Signals](https://beattheheat.asia/signals/)
+[See Signals](https://commonshade.asia/signals/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Signals%20now%20shows%20what%20the%20evidence%20confirms%20for%20each%20promise&ref=g-signals-evidence-records#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Signals%20now%20shows%20what%20the%20evidence%20confirms%20for%20each%20promise&ref=g-signals-evidence-records#way-share)
 
 Tool improved · Evidence
 
@@ -4047,17 +4047,17 @@ What it took to add this
 
 - **What is still open.** The Philippines advisory texts behind the November edition have not been located; the edition says so.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-10/link-check.json) · [how it was built](https://beattheheat.asia/research/2026-11/sof-rebuild/README.md)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-10/link-check.json) · [how it was built](https://commonshade.asia/research/2026-11/sof-rebuild/README.md)
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 The October edition's opportunity concerns heat-safe work, with what the evidence supports and what the funding trace cannot see.
 
-[Read State of the field](https://beattheheat.asia/whats-new/)
-[November 2026 edition](https://beattheheat.asia/whats-new/2026-11/)[October 2026 edition](https://beattheheat.asia/whats-new/2026-10/)
+[Read State of the field](https://commonshade.asia/whats-new/)
+[November 2026 edition](https://commonshade.asia/whats-new/2026-11/)[October 2026 edition](https://commonshade.asia/whats-new/2026-10/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=State%20of%20the%20field%20becomes%20a%20dated%2C%20sourced%20monthly%20briefing%20with%20an%20archive&ref=g-state-of-the-field-editions#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=State%20of%20the%20field%20becomes%20a%20dated%2C%20sourced%20monthly%20briefing%20with%20an%20archive&ref=g-state-of-the-field-editions#way-share)
 
 Tool improved · Evidence
 
@@ -4080,17 +4080,17 @@ What it took to add this
 
 - **What is still open.** A speaker's review of each translated headline (the review sheet is published), a human second coder (a protocol is proposed, not scheduled), and the pilot's original codebook (working definitions as applied are published instead).
 
-See for yourself: [how it was built](https://beattheheat.asia/research/2026-11/media-rebuild/README.md)
+See for yourself: [how it was built](https://commonshade.asia/research/2026-11/media-rebuild/README.md)
 
 How it connects
 
-- [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) Action · from the site's records
+- [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash) Action · from the site's records
 Two reviewed stories on heat insurance for informal women workers are compared side by side.
 
-[Find reporting](https://beattheheat.asia/how-heat-is-reported/#explore)
-[How heat is reported](https://beattheheat.asia/how-heat-is-reported/)
+[Find reporting](https://commonshade.asia/how-heat-is-reported/#explore)
+[How heat is reported](https://commonshade.asia/how-heat-is-reported/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=How%20heat%20is%20reported%3A%20one%20explorer%20over%20both%20collections%2C%20with%20each%20reviewed%20article's%20reporting%20trail&ref=g-how-heat-is-reported-explorer#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=How%20heat%20is%20reported%3A%20one%20explorer%20over%20both%20collections%2C%20with%20each%20reviewed%20article's%20reporting%20trail&ref=g-how-heat-is-reported-explorer#way-share)
 
 Evidence added · Evidence
 
@@ -4115,17 +4115,17 @@ What it took to add this
 
 - **What is still open.** Humid heat, nights and Southeast Asia, which the study does not cover.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-future-heatwaves/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/future-heatwaves/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-future-heatwaves/link-check.json) · [the list of what was set aside (empty)](https://commonshade.asia/research/2026-11/future-heatwaves/dropped-after-check.json)
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 A watch-out on plans sized to the worst heatwave in memory.
 
-[See the open question](https://beattheheat.asia/evidence-map/#q-longer-heat)
-[Heat action plans](https://beattheheat.asia/actions/#hap)
+[See the open question](https://commonshade.asia/evidence-map/#q-longer-heat)
+[Heat action plans](https://commonshade.asia/actions/#hap)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20plans%20and%20the%20heatwave%20longer%20than%20any%20on%20record&ref=g-future-heatwaves#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20plans%20and%20the%20heatwave%20longer%20than%20any%20on%20record&ref=g-future-heatwaves#way-share)
 
 Evidence added · Evidence
 
@@ -4150,17 +4150,17 @@ What it took to add this
 
 - **What is still open.** Whether heat plans in Southeast Asia trigger on humid heat measures, and how long the longest humid heatwaves could last.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-sea-humid-heat/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/sea-humid-heat/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-sea-humid-heat/link-check.json) · [the list of what was set aside (empty)](https://commonshade.asia/research/2026-11/sea-humid-heat/dropped-after-check.json)
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 A second watch-out, on humid heat in Southeast Asia.
 
-[See the open question](https://beattheheat.asia/evidence-map/#q-longer-heat)
-[Heat action plans](https://beattheheat.asia/actions/#hap)
+[See the open question](https://commonshade.asia/evidence-map/#q-longer-heat)
+[Heat action plans](https://commonshade.asia/actions/#hap)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Humid%20heat%20in%20Southeast%20Asia%2C%20beside%20the%20longer%20heatwaves&ref=g-sea-humid-heat#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Humid%20heat%20in%20Southeast%20Asia%2C%20beside%20the%20longer%20heatwaves&ref=g-sea-humid-heat#way-share)
 
 Tool improved · Practical measures
 
@@ -4178,13 +4178,13 @@ ReviewTested in a browser: three actions carried across, notes typed, the eviden
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 Paid rest breaks, the action that showed the gap, now arrive in the plan under heat-safe work.
 
-[Build a package](https://beattheheat.asia/build/)
-[Plan a response](https://beattheheat.asia/plan/)
+[Build a package](https://commonshade.asia/build/)
+[Plan a response](https://commonshade.asia/plan/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Actions%20chosen%20in%20Build%20protection%20now%20carry%20into%20a%20plan&ref=g-build-to-plan#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Actions%20chosen%20in%20Build%20protection%20now%20carry%20into%20a%20plan&ref=g-build-to-plan#way-share)
 
 Tool improved · Experience
 
@@ -4204,13 +4204,13 @@ ReviewEvery path through the rules was walked: none reaches every break without 
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 A break that costs a paid turn is the game's opening problem.
 
-[Play the game](https://beattheheat.asia/heat-assembly/)
-[Live through a heatwave](https://beattheheat.asia/live-through-a-heatwave/)
+[Play the game](https://commonshade.asia/heat-assembly/)
+[Live through a heatwave](https://commonshade.asia/live-through-a-heatwave/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20Heat%20Assembly%3A%20a%20game%20about%20who%20can%20use%20heat%20protection&ref=g-heat-assembly#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20Heat%20Assembly%3A%20a%20game%20about%20who%20can%20use%20heat%20protection&ref=g-heat-assembly#way-share)
 
 Evidence added · Institutions and plans
 
@@ -4235,17 +4235,17 @@ What it took to add this
 
 - **What is still open.** The advisory texts: whether further illnesses are compensable now or under review, and whether the 2026 advisory replaces the 2023 one.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-ph-labor-advisories/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-ph-labor-advisories/link-check.json)
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 Employers' duties tied to public heat index levels.
 
-[See the record on Signals](https://beattheheat.asia/signals/)
-[Plan a response](https://beattheheat.asia/plan/)
+[See the record on Signals](https://commonshade.asia/signals/)
+[Plan a response](https://commonshade.asia/plan/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20Philippines'%20heat%20advisories%3A%20two%20more%20checked%20reports%2C%20and%20the%20open%20question%20named&ref=g-ph-labor-advisories-reports#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20Philippines'%20heat%20advisories%3A%20two%20more%20checked%20reports%2C%20and%20the%20open%20question%20named&ref=g-ph-labor-advisories-reports#way-share)
 
 Evidence added · Practical measures
 
@@ -4276,19 +4276,19 @@ What it took to add this
 
 - **What is still open.** Several figures from the session wait for a public source.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-csd9-heat/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/csd9-heat/ledger.md)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-csd9-heat/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/csd9-heat/ledger.md)
 
 How it connects
 
-- [Social protection floors](https://beattheheat.asia/actions/#socialprotection) Action · our reading
+- [Social protection floors](https://commonshade.asia/actions/#socialprotection) Action · our reading
 The brief sets out how the social protection lever could respond to heat.
-- [Social protection](https://beattheheat.asia/social-protection/) Page · our reading
+- [Social protection](https://commonshade.asia/social-protection/) Page · our reading
 The brief sits in the social protection section, beside the scheme finder.
 
-[Read the policy brief](https://beattheheat.asia/briefs/heat-ready-social-security/)
-[Who could help a household](https://beattheheat.asia/social-protection/)
+[Read the policy brief](https://commonshade.asia/briefs/heat-ready-social-security/)
+[Who could help a household](https://commonshade.asia/social-protection/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20policy%20brief%20on%20heat-ready%20social%20security%2C%20with%20examples%20from%20across%20Asia&ref=g-heat-ready-social-security#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20policy%20brief%20on%20heat-ready%20social%20security%2C%20with%20examples%20from%20across%20Asia&ref=g-heat-ready-social-security#way-share)
 
 Evidence added · Evidence
 
@@ -4314,17 +4314,17 @@ What it took to add this
 
 - **What is still open.** Which countries endorse the Compact, and what the Cooling Ministerial on 16 November agrees.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-signals-cop31-4/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/signals-cop31-4/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-signals-cop31-4/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/signals-cop31-4/dropped-after-check.json)
 
 How it connects
 
-- [Cool by design](https://beattheheat.asia/actions/#coolbydesign) Action · from the site's records
+- [Cool by design](https://commonshade.asia/actions/#coolbydesign) Action · from the site's records
 The Compact's building codes and renovation bear on how hot homes and workplaces get.
 
-[Read the COP31 watch](https://beattheheat.asia/signals/#cop31)
-[Signals](https://beattheheat.asia/signals/)
+[Read the COP31 watch](https://commonshade.asia/signals/#cop31)
+[Signals](https://commonshade.asia/signals/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=COP31%2C%20second%20check-in%3A%20a%20compact%20on%20cooler%2C%20more%20efficient%20buildings&ref=g-signals-cop31-checkin-2#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=COP31%2C%20second%20check-in%3A%20a%20compact%20on%20cooler%2C%20more%20efficient%20buildings&ref=g-signals-cop31-checkin-2#way-share)
 
 Tool improved · Institutions and plans
 
@@ -4350,17 +4350,17 @@ What it took to add this
 
 - **What is still open.** Whether a fuller method that also uses sun and wind can be added without a new service.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat/link-check.json) · [how it was built](https://beattheheat.asia/research/2026-11/city-heat/README.md)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-city-heat/link-check.json) · [how it was built](https://commonshade.asia/research/2026-11/city-heat/README.md)
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · our reading
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · our reading
 Rules for heat at work are usually set in WBGT, the measure the estimate approximates.
 
-[See a city](https://beattheheat.asia/cities/bangkok/#heat-today)
-[Cities](https://beattheheat.asia/cities/)
+[See a city](https://commonshade.asia/cities/bangkok/#heat-today)
+[Cities](https://commonshade.asia/cities/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20today%20and%20the%20next%20three%20days%20on%20every%20city%20page&ref=g-city-heat-today#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20today%20and%20the%20next%20three%20days%20on%20every%20city%20page&ref=g-city-heat-today#way-share)
 
 Evidence added · Institutions and plans
 
@@ -4385,17 +4385,17 @@ What it took to add this
 
 - **What is still open.** Whether Kolkata, Chennai and Hyderabad publish city heat action plans of their own.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat/link-check.json) · [how it was built](https://beattheheat.asia/research/2026-11/city-heat/README.md)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-city-heat/link-check.json) · [how it was built](https://commonshade.asia/research/2026-11/city-heat/README.md)
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 Each new city's page records where its heat plan stands.
 
-[Read Kolkata](https://beattheheat.asia/cities/kolkata/)
-[Cities](https://beattheheat.asia/cities/)
+[Read Kolkata](https://commonshade.asia/cities/kolkata/)
+[Cities](https://commonshade.asia/cities/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Five%20more%20Indian%20cities%2C%20Kolkata%20first&ref=g-cities-batch-a#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Five%20more%20Indian%20cities%2C%20Kolkata%20first&ref=g-cities-batch-a#way-share)
 
 Evidence added · Institutions and plans
 
@@ -4420,17 +4420,17 @@ What it took to add this
 
 - **What is still open.** Whether Quezon City's heat action team publishes a city heat action plan, and whether Chiang Mai's haze plans come to cover heat.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat/link-check.json) · [how it was built](https://beattheheat.asia/research/2026-11/city-heat/README.md)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-city-heat/link-check.json) · [how it was built](https://commonshade.asia/research/2026-11/city-heat/README.md)
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 Each new city's page records where its heat plan stands.
 
-[Read Ho Chi Minh City](https://beattheheat.asia/cities/hochiminh/)
-[Cities](https://beattheheat.asia/cities/)
+[Read Ho Chi Minh City](https://commonshade.asia/cities/hochiminh/)
+[Cities](https://commonshade.asia/cities/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Five%20more%20cities%20across%20Southeast%20Asia%20and%20Bangladesh%2C%20Ho%20Chi%20Minh%20City%20first&ref=g-cities-batch-b#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Five%20more%20cities%20across%20Southeast%20Asia%20and%20Bangladesh%2C%20Ho%20Chi%20Minh%20City%20first&ref=g-cities-batch-b#way-share)
 
 Tool improved · Institutions and plans
 
@@ -4457,17 +4457,17 @@ What it took to add this
 
 - **What is still open.** Hanoi is held back until its city and district outlines line up; which other cities have open outlines good enough to repeat this.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat/link-check.json) · [how it was built](https://beattheheat.asia/research/2026-11/city-heat/README.md)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-city-heat/link-check.json) · [how it was built](https://commonshade.asia/research/2026-11/city-heat/README.md)
 
 How it connects
 
-- [Cool by design](https://beattheheat.asia/actions/#coolbydesign) Action · our reading
+- [Cool by design](https://commonshade.asia/actions/#coolbydesign) Action · our reading
 Built-up ground and park area are what cooler design changes.
 
-[See Bangkok's districts](https://beattheheat.asia/cities/bangkok/#districts)
-[Bangkok](https://beattheheat.asia/cities/bangkok/)
+[See Bangkok's districts](https://commonshade.asia/cities/bangkok/#districts)
+[Bangkok](https://commonshade.asia/cities/bangkok/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20heat%20briefing%20on%20every%20city%20page%2C%20and%20districts%20side%20by%20side%20in%20five%20cities&ref=g-city-brief-districts#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20heat%20briefing%20on%20every%20city%20page%2C%20and%20districts%20side%20by%20side%20in%20five%20cities&ref=g-city-brief-districts#way-share)
 
 Connection documented · Evidence
 
@@ -4495,19 +4495,19 @@ What it took to add this
 
 - **What is still open.** Whether each commitment moves up the ladder.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-csd9-heat/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/csd9-heat/ledger.md)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-csd9-heat/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/csd9-heat/ledger.md)
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 Three of the new signals are rules for heat-safe work.
-- [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) Action · from the site's records
+- [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash) Action · from the site's records
 The new Watch for notes sit on income protection in heatwaves.
 
-[See the signals](https://beattheheat.asia/signals/)
-[Actions](https://beattheheat.asia/actions/)
+[See the signals](https://commonshade.asia/signals/)
+[Actions](https://commonshade.asia/actions/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=New%20signals%20from%20Asia%20on%20heat%20at%20work%2C%20and%20lessons%20on%20heat%20insurance%20on%20the%20map&ref=g-heat-signals-asia-2026#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=New%20signals%20from%20Asia%20on%20heat%20at%20work%2C%20and%20lessons%20on%20heat%20insurance%20on%20the%20map&ref=g-heat-signals-asia-2026#way-share)
 
 Tool improved · Evidence
 
@@ -4535,17 +4535,17 @@ What it took to add this
 
 - **What is still open.** Which other cities have a station record complete enough to repeat this.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat/link-check.json) · [how it was built](https://beattheheat.asia/research/2026-11/city-heat/README.md)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-city-heat/link-check.json) · [how it was built](https://commonshade.asia/research/2026-11/city-heat/README.md)
 
 How it connects
 
-- [Anticipatory action](https://beattheheat.asia/actions/#anticipatory) Action · our reading
+- [Anticipatory action](https://commonshade.asia/actions/#anticipatory) Action · our reading
 More warm nights and hot days are what early warning is planned around.
 
-[See Bangkok's heat over time](https://beattheheat.asia/cities/bangkok/#history)
-[Bangkok](https://beattheheat.asia/cities/bangkok/)[Kolkata](https://beattheheat.asia/cities/kolkata/)
+[See Bangkok's heat over time](https://commonshade.asia/cities/bangkok/#history)
+[Bangkok](https://commonshade.asia/cities/bangkok/)[Kolkata](https://commonshade.asia/cities/kolkata/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20over%20time%20on%20the%20Bangkok%20and%20Kolkata%20pages&ref=g-city-heat-history#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20over%20time%20on%20the%20Bangkok%20and%20Kolkata%20pages&ref=g-city-heat-history#way-share)
 
 Tool improved · Evidence
 
@@ -4577,17 +4577,17 @@ What it took to add this
 
 - **What is still open.** Records for Ahmedabad, Chattogram, Colombo, Dhaka, Kathmandu, Phnom Penh, Quezon City and Surabaya; whether national weather services publish longer series than NOAA holds.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-city-heat/link-check.json) · [how it was built](https://beattheheat.asia/research/2026-11/city-heat/README.md)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-city-heat/link-check.json) · [how it was built](https://commonshade.asia/research/2026-11/city-heat/README.md)
 
 How it connects
 
-- [Anticipatory action](https://beattheheat.asia/actions/#anticipatory) Action · our reading
+- [Anticipatory action](https://commonshade.asia/actions/#anticipatory) Action · our reading
 More warm nights and hot days are what early warning is planned around.
 
-[See the cities](https://beattheheat.asia/cities/)
-[Corrections](https://beattheheat.asia/corrections/)
+[See the cities](https://commonshade.asia/cities/)
+[Corrections](https://commonshade.asia/corrections/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20over%20time%20on%20every%20city%20page%2C%20with%20a%20check%20for%20changes%20at%20the%20station&ref=g-city-heat-history-all#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20over%20time%20on%20every%20city%20page%2C%20with%20a%20check%20for%20changes%20at%20the%20station&ref=g-city-heat-history-all#way-share)
 
 Tool improved · Institutions and plans
 
@@ -4603,12 +4603,12 @@ ReviewPlaces are read from each listing’s own words, with reviewed corrections
 
 How it connects
 
-- [Heat network](https://beattheheat.asia/heat-network/) Page · our reading
+- [Heat network](https://commonshade.asia/heat-network/) Page · our reading
 The finder is on the heat network page.
 
-[Find who works where](https://beattheheat.asia/heat-network/)
+[Find who works where](https://commonshade.asia/heat-network/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20heat%20network%20can%20be%20narrowed%20by%20place%2C%20action%20and%20part%20played&ref=g-heat-network-finder#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20heat%20network%20can%20be%20narrowed%20by%20place%2C%20action%20and%20part%20played&ref=g-heat-network-finder#way-share)
 
 Connection documented · Institutions and plans
 
@@ -4624,12 +4624,12 @@ ReviewA link was used only if its page opened and held the words staged for it; 
 
 How it connects
 
-- [Heat network](https://beattheheat.asia/heat-network/) Page · our reading
+- [Heat network](https://commonshade.asia/heat-network/) Page · our reading
 The deeper links are on the heat network page.
 
-[Open the heat network](https://beattheheat.asia/heat-network/)
+[Open the heat network](https://commonshade.asia/heat-network/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Listings%20in%20the%20heat%20network%20now%20open%20on%20the%20heat%20work%20itself&ref=g-heat-network-depth-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Listings%20in%20the%20heat%20network%20now%20open%20on%20the%20heat%20work%20itself&ref=g-heat-network-depth-1#way-share)
 
 Evidence added · Evidence
 
@@ -4658,17 +4658,17 @@ What it took to add this
 
 - **What is still open.** Whether any South or Southeast Asian government makes a heat commitment at COP31.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-signals-cop31-3/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/signals-cop31-3/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-signals-cop31-3/link-check.json) · [the list of what was set aside (empty)](https://commonshade.asia/research/2026-11/signals-cop31-3/dropped-after-check.json)
 
 How it connects
 
-- [Anticipatory action](https://beattheheat.asia/actions/#anticipatory) Action · from the site's records
+- [Anticipatory action](https://commonshade.asia/actions/#anticipatory) Action · from the site's records
 IFRC's finding is about early warning that reaches health services.
 
-[Read the COP31 watch](https://beattheheat.asia/signals/#cop31)
-[Signals](https://beattheheat.asia/signals/)
+[Read the COP31 watch](https://commonshade.asia/signals/#cop31)
+[Signals](https://commonshade.asia/signals/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=COP31%2C%20first%20check-in%3A%20health%2C%20early%20warning%20and%20money&ref=g-signals-cop31-checkin-1#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=COP31%2C%20first%20check-in%3A%20health%2C%20early%20warning%20and%20money&ref=g-signals-cop31-checkin-1#way-share)
 
 Tool improved · Practical measures
 
@@ -4684,12 +4684,12 @@ ReviewOne line in the hero's own small type; no new script, the pop-ups untouche
 
 How it connects
 
-- [For ai](https://beattheheat.asia/for-ai/) Page · our reading
+- [For ai](https://commonshade.asia/for-ai/) Page · our reading
 The line points to the page for AI agents.
 
-[Read the page for AI agents](https://beattheheat.asia/for-ai/)
+[Read the page for AI agents](https://commonshade.asia/for-ai/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20line%20for%20AI%20agents%20under%20the%20homepage's%20opening&ref=g-for-ai-home-line#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20line%20for%20AI%20agents%20under%20the%20homepage's%20opening&ref=g-for-ai-home-line#way-share)
 
 Tool improved · Practical measures
 
@@ -4703,9 +4703,9 @@ Why it matters our readingMany readers already think with an AI assistant or not
 
 ReviewPacks are built from the site's own records at every build, country packs word for word from their snapshots; a check fails if a pack is missing, lacks its questions, warning or sources, or uses an em dash. Actions with no example on the map say so.
 
-[Get an evidence pack](https://beattheheat.asia/use-with-ai/)
+[Get an evidence pack](https://commonshade.asia/use-with-ai/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Evidence%20packs%20to%20use%20with%20your%20own%20AI&ref=g-use-with-ai#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Evidence%20packs%20to%20use%20with%20your%20own%20AI&ref=g-use-with-ai#way-share)
 
 Tool improved · Practical measures
 
@@ -4721,12 +4721,12 @@ ReviewA researched starter catalogue: each record says how far its source was re
 
 How it connects
 
-- [Plan](https://beattheheat.asia/plan/) Page · our reading
+- [Plan](https://commonshade.asia/plan/) Page · our reading
 Each tool profile ends with a next step in Common Shade's own workbench, such as Plan a response.
 
-[Find a heat tool](https://beattheheat.asia/heat-tools/)
+[Find a heat tool](https://commonshade.asia/heat-tools/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20Heat%20Tool%20Finder%3A%20which%20tool%20fits%20the%20decision%20in%20front%20of%20you&ref=g-heat-tools#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20Heat%20Tool%20Finder%3A%20which%20tool%20fits%20the%20decision%20in%20front%20of%20you&ref=g-heat-tools#way-share)
 
 Tool improved · Practical measures
 
@@ -4742,13 +4742,13 @@ ReviewEach file lists only what exists, and a check fails naming the path if one
 
 How it connects
 
-- [For ai](https://beattheheat.asia/for-ai/) Page · our reading
+- [For ai](https://commonshade.asia/for-ai/) Page · our reading
 The page for AI agents lists the new files.
 
-[Read what the site keeps and shares](https://beattheheat.asia/privacy/)
-[For AI agents](https://beattheheat.asia/for-ai/)
+[Read what the site keeps and shares](https://commonshade.asia/privacy/)
+[For AI agents](https://commonshade.asia/for-ai/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Open%20files%20for%20the%20tools%20that%20read%20the%20web%2C%20and%20a%20privacy%20page&ref=g-agent-files#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Open%20files%20for%20the%20tools%20that%20read%20the%20web%2C%20and%20a%20privacy%20page&ref=g-agent-files#way-share)
 
 Tool improved · Practical measures
 
@@ -4764,13 +4764,13 @@ ReviewMeasured before and after on a throttled phone profile; prefetch only, nev
 
 How it connects
 
-- [Solutions](https://beattheheat.asia/solutions/) Page · our reading
+- [Solutions](https://commonshade.asia/solutions/) Page · our reading
 The solutions list is one of the long lists that now opens faster.
 
-[Open the solutions library](https://beattheheat.asia/solutions/)
-[Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/)
+[Open the solutions library](https://commonshade.asia/solutions/)
+[Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Pages%20arrive%20a%20little%20sooner%2C%20and%20long%20lists%20open%20faster&ref=g-faster-pages#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Pages%20arrive%20a%20little%20sooner%2C%20and%20long%20lists%20open%20faster&ref=g-faster-pages#way-share)
 
 Tool improved · Practical measures
 
@@ -4786,14 +4786,14 @@ ReviewWritten only from standards the site already publishes; every count is cal
 
 How it connects
 
-- [Approach](https://beattheheat.asia/approach/) Page · our reading
+- [Approach](https://commonshade.asia/approach/) Page · our reading
 The evidence labels and standards the page asks an assistant to pass on are explained there.
-- [Cite](https://beattheheat.asia/cite/) Page · our reading
+- [Cite](https://commonshade.asia/cite/) Page · our reading
 How to cite the site, and where the open data is, is set out there.
 
-[Read the page for AI agents](https://beattheheat.asia/for-ai/)
+[Read the page for AI agents](https://commonshade.asia/for-ai/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20page%20for%20the%20AI%20agents%20that%20read%20the%20site&ref=g-for-ai#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20page%20for%20the%20AI%20agents%20that%20read%20the%20site&ref=g-for-ai#way-share)
 
 Evidence added · Institutions and plans
 
@@ -4823,19 +4823,19 @@ What it took to add this
 
 - **What is still open.** Whether any city in the region budgets the running costs of its heat plan every season.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-heat-plan-running-costs/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/heat-plan-running-costs/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-heat-plan-running-costs/link-check.json) · [the list of what was set aside (empty)](https://commonshade.asia/research/2026-11/heat-plan-running-costs/dropped-after-check.json)
 
 How it connects
 
-- [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget) Action · from the site's records
+- [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget) Action · from the site's records
 Few plans name where the money comes from, which is what a dedicated heat budget would fix.
-- [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres) Action · from the site's records
+- [Cooling centres and check-ins](https://commonshade.asia/actions/#coolingcentres) Action · from the site's records
 Narayanganj counts daily users of its cooling centres.
 
-[Read Bangladesh's page](https://beattheheat.asia/countries/bangladesh/)
-[Actions](https://beattheheat.asia/actions/)
+[Read Bangladesh's page](https://commonshade.asia/countries/bangladesh/)
+[Actions](https://commonshade.asia/actions/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Are%20heat%20plans%20budgeted%2C%20or%20only%20hoped%20for%3F&ref=g-heat-plan-running-costs#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Are%20heat%20plans%20budgeted%2C%20or%20only%20hoped%20for%3F&ref=g-heat-plan-running-costs#way-share)
 
 Tool improved · Practical measures
 
@@ -4853,12 +4853,12 @@ ReviewA question for planners, not a factual claim; the study behind it waits fo
 
 How it connects
 
-- [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget) Action · our reading
+- [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget) Action · our reading
 A longer heatwave means more days of running costs to pay for.
 
-[Open the planning workbook](https://beattheheat.asia/plan/)
+[Open the planning workbook](https://commonshade.asia/plan/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20planning%20question%20for%20heatwaves%20longer%20than%20any%20on%20record&ref=g-longer-than-record#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20planning%20question%20for%20heatwaves%20longer%20than%20any%20on%20record&ref=g-longer-than-record#way-share)
 
 Tool improved · Institutions and plans
 
@@ -4881,14 +4881,14 @@ ReviewCOP31 facts checked against the UNFCCC's own pages; one claim set aside (B
 
 How it connects
 
-- [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget) Action · our reading
+- [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget) Action · our reading
 Several signals are promises of money; the ladder shows which have been funded.
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · our reading
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · our reading
 Most signals touch heat action plans: adopted, funded or delivered.
 
-[Read the signals](https://beattheheat.asia/signals/)
+[Read the signals](https://commonshade.asia/signals/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Signals%3A%20which%20way%20heat%20policy%20is%20moving&ref=g-signals#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Signals%3A%20which%20way%20heat%20policy%20is%20moving&ref=g-signals#way-share)
 
 Evidence added · Evidence
 
@@ -4917,17 +4917,17 @@ What it took to add this
 
 - **What is still open.** How heat appears in COP31's final decisions.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-signals-cop31-2/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/signals-cop31-2/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-signals-cop31-2/link-check.json) · [the list of what was set aside (empty)](https://commonshade.asia/research/2026-11/signals-cop31-2/dropped-after-check.json)
 
 How it connects
 
-- [Anticipatory action](https://beattheheat.asia/actions/#anticipatory) Action · from the site's records
+- [Anticipatory action](https://commonshade.asia/actions/#anticipatory) Action · from the site's records
 A strong El Niño into 2027 is a forecast that early action can use.
 
-[Read the COP31 watch](https://beattheheat.asia/signals/#cop31)
-[Signals](https://beattheheat.asia/signals/)
+[Read the COP31 watch](https://commonshade.asia/signals/#cop31)
+[Signals](https://commonshade.asia/signals/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=COP31%20opens%3A%20the%20climate%20behind%20this%20year's%20heat&ref=g-signals-cop31-opening#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=COP31%20opens%3A%20the%20climate%20behind%20this%20year's%20heat&ref=g-signals-cop31-opening#way-share)
 
 Evidence added · Institutions and plans
 
@@ -4958,21 +4958,21 @@ What it took to add this
 
 - **What is still open.** Whether spending tagged as climate spending will show what a city spends before heatwaves.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-bangkok-heat-finance/link-check.json) · [the list of what was set aside (empty)](https://beattheheat.asia/research/2026-11/bangkok-heat-finance/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-bangkok-heat-finance/link-check.json) · [the list of what was set aside (empty)](https://commonshade.asia/research/2026-11/bangkok-heat-finance/dropped-after-check.json)
 
 How it connects
 
-- [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget) Action · from the site's records
+- [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget) Action · from the site's records
 A costed heat plan and proposed climate budgeting add a Bangkok example to dedicated heat budgets.
-- [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres) Action · from the site's records
+- [Cooling centres and check-ins](https://commonshade.asia/actions/#coolingcentres) Action · from the site's records
 Running costs join the watch-outs for cooling centres.
-- [Older people](https://beattheheat.asia/who-is-at-risk/#older) People at risk · from the site's records
+- [Older people](https://commonshade.asia/who-is-at-risk/#older) People at risk · from the site's records
 Consultation participants said heat response may not reach older and bedridden people in metal-roofed homes.
 
-[Read Bangkok's page](https://beattheheat.asia/cities/bangkok/)
-[Thailand](https://beattheheat.asia/countries/thailand/)[The learning agenda](https://beattheheat.asia/evidence-map/#q-prevention-pays)
+[Read Bangkok's page](https://commonshade.asia/cities/bangkok/)
+[Thailand](https://commonshade.asia/countries/thailand/)[The learning agenda](https://commonshade.asia/evidence-map/#q-prevention-pays)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20Bangkok's%20heat%20plan%20costs%2C%20and%20what%20stands%20between%20plans%20and%20money&ref=g-bangkok-heat-finance#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=What%20Bangkok's%20heat%20plan%20costs%2C%20and%20what%20stands%20between%20plans%20and%20money&ref=g-bangkok-heat-finance#way-share)
 
 Evidence added · Evidence
 
@@ -4999,16 +4999,16 @@ What it took to add this
 
 - **What is still open.** Several early events stay graded uncertain because their sources could not be read.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-heat-visibility/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/heat-visibility/dropped.md)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-heat-visibility/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/heat-visibility/dropped.md)
 
 How it connects
 
-- [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible) Vicious cycle · our reading
+- [The invisible-deaths loop](https://commonshade.asia/loops/#invisible) Vicious cycle · our reading
 The timeline traces how heat moved out of the cycle that kept it invisible.
 
-[Read the timeline](https://beattheheat.asia/how-heat-became-visible/)
+[Read the timeline](https://commonshade.asia/how-heat-became-visible/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=How%20heat%20became%20visible%3A%20a%20graded%20timeline%20of%20when%20the%20world%20began%20to%20notice&ref=g-heat-visibility#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=How%20heat%20became%20visible%3A%20a%20graded%20timeline%20of%20when%20the%20world%20began%20to%20notice&ref=g-heat-visibility#way-share)
 
 Correction published · Practical measures
 
@@ -5020,7 +5020,7 @@ Why it matters our readingReaders plan real protection from these pages. Saying 
 
 What the source says quoted“Two actions said more than the evidence shows: that public cooling spaces and check-ins save lives in every heatwave, and that efficient fans put safe cooling within reach of every household.”
 
-[Corrections](https://beattheheat.asia/corrections/)
+[Corrections](https://commonshade.asia/corrections/)
 
 - South and Southeast Asia
 - Older people
@@ -5031,15 +5031,15 @@ ReviewPublished on /corrections/, with an apology.
 
 How it connects
 
-- [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres) Action · from the site's records
+- [Cooling centres and check-ins](https://commonshade.asia/actions/#coolingcentres) Action · from the site's records
 The cooling centres action now says what its benefit depends on.
-- [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool) Action · from the site's records
+- [Affordable cooling for the poorest](https://commonshade.asia/actions/#affordablecool) Action · from the site's records
 The affordable cooling action now matches cooling to the local heat.
 
-[Read the correction](https://beattheheat.asia/corrections/)
-[Actions](https://beattheheat.asia/actions/)
+[Read the correction](https://commonshade.asia/corrections/)
+[Actions](https://commonshade.asia/actions/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Correction%3A%20what%20cooling%20centres%20and%20fans%20can%20and%20cannot%20do&ref=g-correction-cooling#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Correction%3A%20what%20cooling%20centres%20and%20fans%20can%20and%20cannot%20do&ref=g-correction-cooling#way-share)
 
 Evidence added · Evidence
 
@@ -5073,19 +5073,19 @@ What it took to add this
 
 - **What is still open.** Each lens opened research questions on the learning agenda.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-gap-lenses/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/gap-lenses/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-gap-lenses/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/gap-lenses/dropped-after-check.json)
 
 How it connects
 
-- [Count every heat death](https://beattheheat.asia/actions/#countdeaths) Action · from the site's records
+- [Count every heat death](https://commonshade.asia/actions/#countdeaths) Action · from the site's records
 An empty field in a national profile keeps the gap in counting deaths visible.
-- [Migrants, prisoners and other excluded groups](https://beattheheat.asia/who-is-at-risk/#excluded) People at risk · our reading
+- [Migrants, prisoners and other excluded groups](https://commonshade.asia/who-is-at-risk/#excluded) People at risk · our reading
 The lenses separate people the map had grouped together.
 
-[Read the evidence](https://beattheheat.asia/evidence-map/)
-[The map](https://beattheheat.asia/)
+[Read the evidence](https://commonshade.asia/evidence-map/)
+[The map](https://commonshade.asia/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Lenses%20on%20what%20the%20map%20was%20missing&ref=g-gap-lenses#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Lenses%20on%20what%20the%20map%20was%20missing&ref=g-gap-lenses#way-share)
 
 Interpretation revised · Practical measures
 
@@ -5107,14 +5107,14 @@ ReviewEach side effect carries its sources.
 
 How it connects
 
-- [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing) Action · from the site's records
+- [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing) Action · from the site's records
 Most roof treatments lowered indoor heat in one study, but one coating left rooms hotter; the action now says so.
-- [Smart irrigation and groundwater rules](https://beattheheat.asia/actions/#irrigate) Action · from the site's records
+- [Smart irrigation and groundwater rules](https://commonshade.asia/actions/#irrigate) Action · from the site's records
 Watering fields can raise the humid heat farmworkers feel; the action now carries that watch-out.
 
-[See what to watch for](https://beattheheat.asia/actions/)
+[See what to watch for](https://commonshade.asia/actions/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Watch%20for%3A%20documented%20side%20effects%20of%20actions%20that%20otherwise%20help&ref=g-watch-outs#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Watch%20for%3A%20documented%20side%20effects%20of%20actions%20that%20otherwise%20help&ref=g-watch-outs#way-share)
 
 Evidence added · Practical measures
 
@@ -5154,19 +5154,19 @@ What it took to add this
 
 - **What is still open.** Questions remain for every step of access nobody has measured.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-social-protection/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/social-protection/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-social-protection/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/social-protection/dropped-after-check.json)
 
 How it connects
 
-- [Social protection floors](https://beattheheat.asia/actions/#socialprotection) Action · from the site's records
+- [Social protection floors](https://commonshade.asia/actions/#socialprotection) Action · from the site's records
 The schemes are the social protection floors the lever describes, country by country.
-- [The poverty–heat trap](https://beattheheat.asia/loops/#poverty) Vicious cycle · our reading
+- [The poverty–heat trap](https://commonshade.asia/loops/#poverty) Vicious cycle · our reading
 Support that arrives in time can keep a hot season from pushing a household into the poverty cycle.
 
-[Find support by country](https://beattheheat.asia/social-protection/#find)
-[Who could help a household](https://beattheheat.asia/social-protection/)
+[Find support by country](https://commonshade.asia/social-protection/#find)
+[Who could help a household](https://commonshade.asia/social-protection/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Who%20could%20help%20a%20household%20through%20a%20hot%20season%2C%20country%20by%20country&ref=g-social-protection#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Who%20could%20help%20a%20household%20through%20a%20hot%20season%2C%20country%20by%20country&ref=g-social-protection#way-share)
 
 Tool improved · Evidence
 
@@ -5183,13 +5183,13 @@ ReviewPapers reach the map only after a reviewer accepts them; headlines are tra
 
 How it connects
 
-- [Evidence map](https://beattheheat.asia/evidence-map/) Page · from the site's records
+- [Evidence map](https://commonshade.asia/evidence-map/) Page · from the site's records
 Accepted papers join their cycles on the Evidence map.
 
-[See what became of each item](https://beattheheat.asia/news/)
-[The weekly evidence review](https://beattheheat.asia/evidence-map/#living)
+[See what became of each item](https://commonshade.asia/news/)
+[The weekly evidence review](https://commonshade.asia/evidence-map/#living)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20news%20page%20now%20shows%20what%20became%20of%20each%20paper%20and%20headline&ref=g-news-to-evidence#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20news%20page%20now%20shows%20what%20became%20of%20each%20paper%20and%20headline&ref=g-news-to-evidence#way-share)
 
 Tool improved · Evidence
 
@@ -5207,12 +5207,12 @@ ReviewOpening dates taken from the repository history; later steps are checked a
 
 How it connects
 
-- [Evidence map](https://beattheheat.asia/evidence-map/) Page · from the site's records
+- [Evidence map](https://commonshade.asia/evidence-map/) Page · from the site's records
 The evidence map shows each question with its history.
 
-[See the open questions](https://beattheheat.asia/evidence-map/)
+[See the open questions](https://commonshade.asia/evidence-map/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Every%20open%20question%20now%20carries%20its%20own%20dated%20history&ref=g-question-history#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Every%20open%20question%20now%20carries%20its%20own%20dated%20history&ref=g-question-history#way-share)
 
 Question opened · Practical measures
 
@@ -5236,13 +5236,13 @@ ReviewEach question restates only what the checked findings measure; designs are
 
 How it connects
 
-- [Social protection floors](https://beattheheat.asia/actions/#socialprotection) Action · from the site's records
+- [Social protection floors](https://commonshade.asia/actions/#socialprotection) Action · from the site's records
 The questions ask whether social protection reaches households in time and in full.
 
-[Help answer a question](https://beattheheat.asia/join/)
-[Steps of access](https://beattheheat.asia/social-protection/#steps)
+[Help answer a question](https://commonshade.asia/join/)
+[Steps of access](https://commonshade.asia/social-protection/#steps)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Questions%20opened%20for%20every%20step%20of%20access%20nobody%20has%20measured&ref=g-step-questions#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Questions%20opened%20for%20every%20step%20of%20access%20nobody%20has%20measured&ref=g-step-questions#way-share)
 
 Evidence added · Institutions and plans
 
@@ -5274,21 +5274,21 @@ What it took to add this
 
 - **What is still open.** How many heat illnesses Singapore's clinics see is still being studied.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-singapore-brief/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/singapore-brief/dropped-after-check.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-singapore-brief/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/singapore-brief/dropped-after-check.json)
 
 How it connects
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Action · from the site's records
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Action · from the site's records
 The 2024 revision of the outdoor work rules updates the lever's Singapore example.
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 A clear heatwave trigger tied to measures for each sector is what a heat action plan sets out.
-- [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers) People at risk · from the site's records
+- [Workers in heat-exposed jobs](https://commonshade.asia/who-is-at-risk/#workers) People at risk · from the site's records
 Delivery riders, newly described on the workers' profile, have little room to stop in the heat.
 
-[Read Singapore's page](https://beattheheat.asia/cities/singapore/)
-[Plan a response](https://beattheheat.asia/plan/)[The learning agenda](https://beattheheat.asia/evidence-map/#q-clinic-load)
+[Read Singapore's page](https://commonshade.asia/cities/singapore/)
+[Plan a response](https://commonshade.asia/plan/)[The learning agenda](https://commonshade.asia/evidence-map/#q-clinic-load)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=How%20Singapore%20organises%20for%20heat%2C%20traced%20to%20its%20own%20sources&ref=g-singapore-brief#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=How%20Singapore%20organises%20for%20heat%2C%20traced%20to%20its%20own%20sources&ref=g-singapore-brief#way-share)
 
 Correction published · Evidence
 
@@ -5304,12 +5304,12 @@ ReviewPrompted by an outside review of the site; menu counts now read from each 
 
 How it connects
 
-- [Sources](https://beattheheat.asia/sources/) Page · from the site's records
+- [Sources](https://commonshade.asia/sources/) Page · from the site's records
 Every claim's source is listed with its kind.
 
-[Read how evidence is labelled](https://beattheheat.asia/approach/)
+[Read how evidence is labelled](https://commonshade.asia/approach/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20rule%20on%20paper%20is%20no%20longer%20read%20as%20a%20result&ref=g-official-not-effect#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20rule%20on%20paper%20is%20no%20longer%20read%20as%20a%20result&ref=g-official-not-effect#way-share)
 
 Connection documented · Practical measures
 
@@ -5325,13 +5325,13 @@ ReviewBuilt from the map's own links between harms and actions.
 
 How it connects
 
-- [The map](https://beattheheat.asia/) Page · from the site's records
+- [The map](https://commonshade.asia/) Page · from the site's records
 The pairing uses the links already on the map.
 
-[Explore this connection](https://beattheheat.asia/story/#explore)
-[The map](https://beattheheat.asia/)
+[Explore this connection](https://commonshade.asia/story/#explore)
+[The map](https://commonshade.asia/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Every%20harm%20paired%20with%20hope%3A%20the%20nearest%20places%20to%20act%2C%20or%20an%20honest%20gap&ref=g-harm-hope#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Every%20harm%20paired%20with%20hope%3A%20the%20nearest%20places%20to%20act%2C%20or%20an%20honest%20gap&ref=g-harm-hope#way-share)
 
 Plan or guidance added · Institutions and plans
 
@@ -5355,13 +5355,13 @@ ReviewCited from the publisher's own page.
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 The framework extends what a heat action plan covers.
 
-[Open the planning tool](https://beattheheat.asia/plan/)
-[Glossary](https://beattheheat.asia/glossary/)
+[Open the planning tool](https://commonshade.asia/plan/)
+[Glossary](https://commonshade.asia/glossary/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=India's%20Heat%20Resilient%20Cities%20Framework%20(2026)%2C%20across%20the%20site&ref=g-niua-framework#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=India's%20Heat%20Resilient%20Cities%20Framework%20(2026)%2C%20across%20the%20site&ref=g-niua-framework#way-share)
 
 Plan or guidance added · Institutions and plans
 
@@ -5387,16 +5387,16 @@ What it took to add this
 
 - **What is still open.** Unverified leads remain, and plan scoring against the rubric is planned.
 
-See for yourself: [how the archive was verified](https://beattheheat.asia/research/india-hap-archive/README.md)
+See for yourself: [how the archive was verified](https://commonshade.asia/research/india-hap-archive/README.md)
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 The archive gathers the plans the heat action plan lever describes.
 
-[Search the plans](https://beattheheat.asia/resources/heat-action-plans/india/)
+[Search the plans](https://commonshade.asia/resources/heat-action-plans/india/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=India%20heat%20action%20plan%20archive%3A%20verified%20plans%20and%20guidance%20from%20across%20India&ref=g-hap-archive#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=India%20heat%20action%20plan%20archive%3A%20verified%20plans%20and%20guidance%20from%20across%20India&ref=g-hap-archive#way-share)
 
 Evidence added · Evidence
 
@@ -5423,18 +5423,18 @@ What it took to add this
 
 - **What is still open.** The learning agenda carries the questions this evidence leaves open.
 
-See for yourself: [the check results](https://beattheheat.asia/research/2026-11/health-deepening/link-check.json)
+See for yourself: [the check results](https://commonshade.asia/research/2026-11/health-deepening/link-check.json)
 
 How it connects
 
-- [Heat-safe pregnancy and newborn care](https://beattheheat.asia/actions/#maternalheat) Action · from the site's records
+- [Heat-safe pregnancy and newborn care](https://commonshade.asia/actions/#maternalheat) Action · from the site's records
 The new evidence sits under the lever for protecting pregnancy and newborns.
-- [Pregnant women, babies and young children](https://beattheheat.asia/who-is-at-risk/#mothers) People at risk · from the site's records
+- [Pregnant women, babies and young children](https://commonshade.asia/who-is-at-risk/#mothers) People at risk · from the site's records
 Mothers and newborns are one of the groups the map now separates.
 
-[Read the evidence brief](https://beattheheat.asia/briefs/heat-mothers-children-minds/)
+[Read the evidence brief](https://commonshade.asia/briefs/heat-mothers-children-minds/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20and%20the%20health%20of%20mothers%2C%20children%20and%20minds&ref=g-health-deepening#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20and%20the%20health%20of%20mothers%2C%20children%20and%20minds&ref=g-health-deepening#way-share)
 
 Tool improved · Evidence
 
@@ -5450,12 +5450,12 @@ ReviewEach study accepted by a person before it joins the map.
 
 How it connects
 
-- [Evidence map](https://beattheheat.asia/evidence-map/) Page · from the site's records
+- [Evidence map](https://commonshade.asia/evidence-map/) Page · from the site's records
 Accepted studies join their cycles on the evidence map.
 
-[See the evidence map](https://beattheheat.asia/evidence-map/)
+[See the evidence map](https://commonshade.asia/evidence-map/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20weekly%20evidence%20review%2C%20signed%20off%20by%20a%20person&ref=g-living-evidence#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20weekly%20evidence%20review%2C%20signed%20off%20by%20a%20person&ref=g-living-evidence#way-share)
 
 Evidence added · Evidence
 
@@ -5474,12 +5474,12 @@ ReviewEvery link checked; journalist names removed; unverified links held back.
 
 How it connects
 
-- [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible) Vicious cycle · our reading
+- [The invisible-deaths loop](https://commonshade.asia/loops/#invisible) Vicious cycle · our reading
 Harms that coverage misses are part of the cycle that keeps heat invisible.
 
-[Read the coverage review](https://beattheheat.asia/how-heat-is-reported/)
+[Read the coverage review](https://commonshade.asia/how-heat-is-reported/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=How%20heat%20is%20reported%3A%20a%20bibliography%20of%20coverage%20in%20many%20languages&ref=g-media#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=How%20heat%20is%20reported%3A%20a%20bibliography%20of%20coverage%20in%20many%20languages&ref=g-media#way-share)
 
 Correction published · Institutions and plans
 
@@ -5491,7 +5491,7 @@ Why it matters our readingThe people closest to the heat know their places best.
 
 What the source says quoted“Many pages spoke in an instructing voice, telling cities, employers, funders and others what to do.”
 
-[Corrections](https://beattheheat.asia/corrections/)
+[Corrections](https://commonshade.asia/corrections/)
 
 - South and Southeast Asia
 
@@ -5499,12 +5499,12 @@ ReviewPublished on /corrections/, with an apology; a check keeps it from returni
 
 How it connects
 
-- [Corrections](https://beattheheat.asia/corrections/) Page · from the site's records
+- [Corrections](https://commonshade.asia/corrections/) Page · from the site's records
 Every correction is listed with what changed and why.
 
-[Read the correction](https://beattheheat.asia/corrections/)
+[Read the correction](https://commonshade.asia/corrections/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Correction%3A%20the%20site%20stopped%20telling%20people%20what%20to%20do&ref=g-correction-voice#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Correction%3A%20the%20site%20stopped%20telling%20people%20what%20to%20do&ref=g-correction-voice#way-share)
 
 Interpretation revised · Institutions and plans
 
@@ -5521,12 +5521,12 @@ ReviewEditorial revision, enforced by the voice check.
 
 How it connects
 
-- [Approach](https://beattheheat.asia/approach/) Page · our reading
+- [Approach](https://commonshade.asia/approach/) Page · our reading
 The approach page explains how the site words what it cannot confirm.
 
-[See how facts are checked](https://beattheheat.asia/approach/)
+[See how facts are checked](https://commonshade.asia/approach/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Describing%20what%20we%20could%20see%2C%20never%20what%20someone%20did%20not%20do&ref=g-what-we-could-see#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Describing%20what%20we%20could%20see%2C%20never%20what%20someone%20did%20not%20do&ref=g-what-we-could-see#way-share)
 
 Question opened · Evidence
 
@@ -5547,12 +5547,12 @@ ReviewEach question restates limits its cited studies give themselves; designs a
 
 How it connects
 
-- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic) Vicious cycle · from the site's records
+- [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic) Vicious cycle · from the site's records
 One question asks how much of the load on clinics in a heatwave is heat illness.
 
-[See the open questions](https://beattheheat.asia/evidence-map/)
+[See the open questions](https://commonshade.asia/evidence-map/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20learning%20agenda%3A%20the%20questions%20the%20evidence%20has%20not%20yet%20answered&ref=g-learning-agenda#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20learning%20agenda%3A%20the%20questions%20the%20evidence%20has%20not%20yet%20answered&ref=g-learning-agenda#way-share)
 
 Evidence added · Financing
 
@@ -5581,16 +5581,16 @@ What it took to add this
 
 - **What is still open.** For many instruments, no public record yet shows a payout reaching people.
 
-See for yourself: [the link check](https://beattheheat.asia/research/2026-10/riskfin/link-status.json)
+See for yourself: [the link check](https://commonshade.asia/research/2026-10/riskfin/link-status.json)
 
 How it connects
 
-- [Anticipatory action](https://beattheheat.asia/actions/#anticipatory) Action · from the site's records
+- [Anticipatory action](https://commonshade.asia/actions/#anticipatory) Action · from the site's records
 Forecast-based funds are one of the instruments followed.
 
-[Read the evidence on payouts](https://beattheheat.asia/paying-when-heat-strikes/)
+[Read the evidence on payouts](https://commonshade.asia/paying-when-heat-strikes/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Paying%20when%20heat%20strikes%3A%20insurance%2C%20pools%2C%20credit%20and%20forecast%20funds&ref=g-risk-finance#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Paying%20when%20heat%20strikes%3A%20insurance%2C%20pools%2C%20credit%20and%20forecast%20funds&ref=g-risk-finance#way-share)
 
 Evidence added · Institutions and plans
 
@@ -5620,17 +5620,17 @@ What it took to add this
 
 - **What is still open.** How heat-health pilots keep their footing once funding ends.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-10/link-check.json) · [the records held back](https://beattheheat.asia/data/inbox/held/2026-10.json)
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-10/link-check.json) · [the records held back](https://commonshade.asia/data/inbox/held/2026-10.json)
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 Bangladesh's first urban heatwave action plan joins the plans on the Atlas.
 
-[Read the State of the field](https://beattheheat.asia/whats-new/)
-[Atlas](https://beattheheat.asia/atlas/)
+[Read the State of the field](https://commonshade.asia/whats-new/)
+[Atlas](https://commonshade.asia/atlas/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20first%20monthly%20update%3A%20new%20plans%2C%20a%20regional%20forum%20and%20funding%2C%20October%202026&ref=g-trial-month#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20first%20monthly%20update%3A%20new%20plans%2C%20a%20regional%20forum%20and%20funding%2C%20October%202026&ref=g-trial-month#way-share)
 
 Question opened · Financing
 
@@ -5647,13 +5647,13 @@ ReviewKnowledge-base question record, checked with its source.
 
 How it connects
 
-- [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget) Action · our reading
+- [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget) Action · our reading
 Lasting budgets are one answer the question points towards.
 
-[Share what you have seen](https://beattheheat.asia/join/)
-[State of the field](https://beattheheat.asia/whats-new/)
+[Share what you have seen](https://commonshade.asia/join/)
+[State of the field](https://commonshade.asia/whats-new/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Question%20opened%3A%20how%20do%20heat-health%20pilots%20keep%20their%20footing%20once%20funding%20ends%3F&ref=g-question-pilots#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Question%20opened%3A%20how%20do%20heat-health%20pilots%20keep%20their%20footing%20once%20funding%20ends%3F&ref=g-question-pilots#way-share)
 
 Tool improved · Institutions and plans
 
@@ -5670,12 +5670,12 @@ ReviewEach heatwave and milestone links to its source.
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 Each milestone on the Atlas is a plan, rule, role or programme.
 
-[Open the Atlas](https://beattheheat.asia/atlas/)
+[Open the Atlas](https://commonshade.asia/atlas/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Atlas%20of%20Asia's%20heat%3A%20heatwaves%20since%201998%20and%20the%20plans%20that%20followed&ref=g-atlas#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Atlas%20of%20Asia's%20heat%3A%20heatwaves%20since%201998%20and%20the%20plans%20that%20followed&ref=g-atlas#way-share)
 
 Evidence added · Practical measures
 
@@ -5708,17 +5708,17 @@ What it took to add this
 
 - **What is still open.** Many measures have no published evaluation yet; the library says so where that is the case.
 
-See for yourself: [the link check](https://beattheheat.asia/research/2026-10/link-status.json)
+See for yourself: [the link check](https://commonshade.asia/research/2026-10/link-status.json)
 
 How it connects
 
-- [Cool by design](https://beattheheat.asia/actions/#coolbydesign) Action · from the site's records
+- [Cool by design](https://commonshade.asia/actions/#coolbydesign) Action · from the site's records
 Cooling by design is among the measures the library documents.
 
-[Browse the solutions](https://beattheheat.asia/solutions/)
-[Countries](https://beattheheat.asia/countries/)
+[Browse the solutions](https://commonshade.asia/solutions/)
+[Countries](https://commonshade.asia/countries/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20solutions%20library%20and%20country%20snapshots%2C%20from%20the%20October%202026%20research&ref=g-solutions-library#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20solutions%20library%20and%20country%20snapshots%2C%20from%20the%20October%202026%20research&ref=g-solutions-library#way-share)
 
 Connection documented · Practical measures
 
@@ -5738,12 +5738,12 @@ ReviewEditorial mapping, reviewed.
 
 How it connects
 
-- [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty) Vicious cycle · from the site's records
+- [The energy-poverty trap](https://commonshade.asia/loops/#energypoverty) Vicious cycle · from the site's records
 Measures such as protecting households from disconnection in a heatwave are mapped to the energy poverty cycle.
 
-[Explore this connection](https://beattheheat.asia/solutions/)
+[Explore this connection](https://commonshade.asia/solutions/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Solutions%20joined%20to%20the%20vicious%20cycle%20each%20one%20could%20break&ref=g-cycle-solutions#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Solutions%20joined%20to%20the%20vicious%20cycle%20each%20one%20could%20break&ref=g-cycle-solutions#way-share)
 
 Connection documented · Institutions and plans
 
@@ -5762,12 +5762,12 @@ ReviewEach organisation links to its own page; listing is not endorsement.
 
 How it connects
 
-- [Heat network](https://beattheheat.asia/heat-network/) Page · from the site's records
+- [Heat network](https://commonshade.asia/heat-network/) Page · from the site's records
 Each organisation record names the actions it works on.
 
-[Find organisations in the network](https://beattheheat.asia/heat-network/)
+[Find organisations in the network](https://commonshade.asia/heat-network/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20heat%20network%3A%20who%20holds%20the%20need%2C%20who%20supplies%2C%20who%20connects&ref=g-heat-network#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=The%20heat%20network%3A%20who%20holds%20the%20need%2C%20who%20supplies%2C%20who%20connects&ref=g-heat-network#way-share)
 
 Tool improved · Practical measures
 
@@ -5786,12 +5786,12 @@ ReviewEach step links to its guidance.
 
 How it connects
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap) Action · from the site's records
+- [Heat action plans](https://commonshade.asia/actions/#hap) Action · from the site's records
 The workbook walks through what a heat action plan covers.
 
-[Open the planning tool](https://beattheheat.asia/plan/)
+[Open the planning tool](https://commonshade.asia/plan/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Plan%20a%20response%3A%20a%20step-by-step%20workbook%2C%20with%20additions%20from%20MCR2030&ref=g-plan-workbook#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Plan%20a%20response%3A%20a%20step-by-step%20workbook%2C%20with%20additions%20from%20MCR2030&ref=g-plan-workbook#way-share)
 
 Evidence added · Evidence
 
@@ -5812,12 +5812,12 @@ ReviewEach figure links to its source.
 
 How it connects
 
-- [The poverty–heat trap](https://beattheheat.asia/loops/#poverty) Vicious cycle · from the site's records
+- [The poverty–heat trap](https://commonshade.asia/loops/#poverty) Vicious cycle · from the site's records
 The costs follow the cycles on the map, one by one.
 
-[Read the costs of each cycle](https://beattheheat.asia/loops/)
+[Read the costs of each cycle](https://commonshade.asia/loops/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20each%20vicious%20cycle%20costs%2C%20with%20Southeast%20Asian%20figures&ref=g-cycle-costs#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=What%20each%20vicious%20cycle%20costs%2C%20with%20Southeast%20Asian%20figures&ref=g-cycle-costs#way-share)
 
 Tool improved · Experience
 
@@ -5837,12 +5837,12 @@ ReviewIllustrative; each figure links to its source.
 
 How it connects
 
-- [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) Action · our reading
+- [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash) Action · our reading
 The week shows where a payout on a hot day could change the outcome.
 
-[Follow the week](https://beattheheat.asia/a-week-in-the-heat/)
+[Follow the week](https://commonshade.asia/a-week-in-the-heat/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20week%20in%20the%20heat%3A%20one%20worker's%20money%20through%20a%20heatwave&ref=g-week-in-heat#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=A%20week%20in%20the%20heat%3A%20one%20worker's%20money%20through%20a%20heatwave&ref=g-week-in-heat#way-share)
 
 Plan or guidance added · Financing
 
@@ -5863,14 +5863,14 @@ ReviewEach case links to its source.
 
 How it connects
 
-- [Shared risk pools](https://beattheheat.asia/actions/#riskpools) Action · from the site's records
+- [Shared risk pools](https://commonshade.asia/actions/#riskpools) Action · from the site's records
 Risk pools are one of the routes the guide compares.
-- [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) Action · from the site's records
+- [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash) Action · from the site's records
 Heat-triggered payouts are explained with their basis risk.
 
-[Compare the routes to payment](https://beattheheat.asia/paying-for-protection/)
+[Compare the routes to payment](https://commonshade.asia/paying-for-protection/)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Paying%20for%20protection%3A%20routes%2C%20triggers%2C%20basis%20risk%20and%20cases&ref=g-paying-protection#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Paying%20for%20protection%3A%20routes%2C%20triggers%2C%20basis%20risk%20and%20cases&ref=g-paying-protection#way-share)
 
 Tool improved · Evidence
 
@@ -5889,12 +5889,12 @@ ReviewLive data from Open-Meteo and data.gov.sg; readings are not checked by han
 
 How it connects
 
-- [Anticipatory action](https://beattheheat.asia/actions/#anticipatory) Action · our reading
+- [Anticipatory action](https://commonshade.asia/actions/#anticipatory) Action · our reading
 Live readings and forecasts are where early action starts.
 
-[Open the live readings](https://beattheheat.asia/story/#heat-now)
+[Open the live readings](https://commonshade.asia/story/#heat-now)
 
-Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20right%20now%3A%20live%20readings%20for%20Asian%20cities&ref=g-live-heat#way-share)
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=Heat%20right%20now%3A%20live%20readings%20for%20Asian%20cities&ref=g-live-heat#way-share)
 
 ## The canopy
 
@@ -5928,7 +5928,7 @@ Common Shade began gathering in October 2026. The work it draws on is much older
 
 205 works published, 98 of them with a known month; 687 in all by the end of the year. 25 of the verified Indian heat action plans carry this year.
 
-Steps toward protection this year: [Nepal adopts a national plan of action on heat waves](https://beattheheat.asia/atlas/); [Thane plans ward by ward](https://beattheheat.asia/atlas/); [Tamil Nadu builds a state-wide heat network](https://beattheheat.asia/atlas/).
+Steps toward protection this year: [Nepal adopts a national plan of action on heat waves](https://commonshade.asia/atlas/); [Thane plans ward by ward](https://commonshade.asia/atlas/); [Tamil Nadu builds a state-wide heat network](https://commonshade.asia/atlas/).
 
 - Evidence290
 - Experience50
@@ -5940,7 +5940,7 @@ Steps toward protection this year: [Nepal adopts a national plan of action on he
 
 222 works published, 126 of them with a known month; 909 in all by the end of the year. 24 of the verified Indian heat action plans carry this year.
 
-Steps toward protection this year: [Delhi launches its 2025 Heat Action Plan](https://beattheheat.asia/atlas/); [Bangladesh’s first urban heatwave action plan, for Narayanganj](https://beattheheat.asia/atlas/).
+Steps toward protection this year: [Delhi launches its 2025 Heat Action Plan](https://commonshade.asia/atlas/); [Bangladesh’s first urban heatwave action plan, for Narayanganj](https://commonshade.asia/atlas/).
 
 - Evidence350
 - Experience76
@@ -5952,7 +5952,7 @@ Steps toward protection this year: [Delhi launches its 2025 Heat Action Plan](ht
 
 262 works published, 153 of them with a known month; 1,171 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
 
-Steps toward protection this year: [Bangkok opens 304 cooling centres](https://beattheheat.asia/atlas/); [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/atlas/).
+Steps toward protection this year: [Bangkok opens 304 cooling centres](https://commonshade.asia/atlas/); [The first Global Heat Forum, in Bangkok](https://commonshade.asia/atlas/).
 
 - Evidence434
 - Experience111
@@ -5980,25 +5980,25 @@ Corrections and changed readings are part of how the commons learns. Each one sa
 - [Correction: the site stopped telling people what to do](#g-correction-voice) Correction published · 31 October 2026
 - [Describing what we could see, never what someone did not do](#g-what-we-could-see) Interpretation revised · 31 October 2026
 
-Every correction, with an apology, is on [Corrections](https://beattheheat.asia/corrections/).
+Every correction, with an apology, is on [Corrections](https://commonshade.asia/corrections/).
 
 ## Know something that would improve this?
 
 Evidence, practical experience, a correction or a question nobody has answered: each one helps the commons grow. Contributing does not make anyone a formal partner, and everything shared is checked before it appears.
 
-[Share what you know](https://beattheheat.asia/join/#way-share) [Share a correction](https://beattheheat.asia/corrections/)
+[Share what you know](https://commonshade.asia/join/#way-share) [Share a correction](https://commonshade.asia/corrections/)
 
 ## How this record works
 
-- One record, [growth.json](https://beattheheat.asia/data/site/growth.json), holds every change; both views and the text for AI systems are built from it. Each change traces to the pull request that made it.
+- One record, [growth.json](https://commonshade.asia/data/site/growth.json), holds every change; both views and the text for AI systems are built from it. Each change traces to the pull request that made it.
 
 - "Why it matters" is our reading. "What the source says" is quoted from the source, and the build checks that the quotation appears in the site's own records.
 
 - A changed file is not progress by itself. Changes are reviewed by a person before they are recorded; nothing is counted twice because it appears on several pages.
 
-- Publication dates come from [growth-dates.json](https://beattheheat.asia/data/site/growth-dates.json), with how each date is known. Dates looked up online are from Crossref or the page's own metadata; an "online by" date is never shown as a publication date.
+- Publication dates come from [growth-dates.json](https://commonshade.asia/data/site/growth-dates.json), with how each date is known. Dates looked up online are from Crossref or the page's own metadata; an "online by" date is never shown as a publication date.
 
 Inspired by [Wystem.ai](https://wystem.ai/)'s approach to a living knowledge commons. Designed and implemented independently for Common Shade.
 
 ---
-Human edition: https://beattheheat.asia/growing/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/growing/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

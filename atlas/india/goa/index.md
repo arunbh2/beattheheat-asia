@@ -1,11 +1,11 @@
 Title: Goa: how the hot season has changed
-Address: https://beattheheat.asia/atlas/india/goa/
+Address: https://commonshade.asia/atlas/india/goa/
 Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Goa, as a whole: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 
-Understand · [India, district by district](https://beattheheat.asia/atlas/india/)
+Understand · [India, district by district](https://commonshade.asia/atlas/india/)
 
 # Goa: how the hot season has changed
 
@@ -33,7 +33,7 @@ Held back here
 
 Days over 40 °C, March to May; Nights above 26 °C; Nights above 30 °C; Longest run of days over 40 °C, March to May; The hottest day of the year. Not shown here: the record and the observations disagree by more than the test allows.
 
-[Download the districts as CSV](https://beattheheat.asia/atlas/india/goa/districts.csv) · [Print this state on two pages](https://beattheheat.asia/print/atlas-india-goa/)
+[Download the districts as CSV](https://commonshade.asia/atlas/india/goa/districts.csv) · [Print this state on two pages](https://commonshade.asia/print/atlas-india-goa/)
 
 ## District by district
 
@@ -180,9 +180,9 @@ Meeting both lines is not a measure of risk, need or any government's work, and 
 
 ## Heat action plans in the archive
 
-- [Goa: State Action Plan on Climate Change and Human Health](https://beattheheat.asia/resources/heat-action-plans/india/#IN-GA-STATE-GA-HEALTH-2022-27) State-wide · state · 2022-27
+- [Goa: State Action Plan on Climate Change and Human Health](https://commonshade.asia/resources/heat-action-plans/india/#IN-GA-STATE-GA-HEALTH-2022-27) State-wide · state · 2022-27
 
-From the [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
+From the [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
 
 ## What to check locally
 
@@ -200,7 +200,7 @@ From the [India heat action plan archive](https://beattheheat.asia/resources/hea
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=state-goa)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=state-goa)
 
 ## How the figures were made
 
@@ -246,4 +246,4 @@ Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ
 Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Each line is a counting line with its source, not a medical limit or a safety threshold.
 
 ---
-Human edition: https://beattheheat.asia/atlas/india/goa/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/atlas/india/goa/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -6,7 +6,7 @@
 - Evidence cut-off: 31 October 2026
 - Published: 31 October 2026
 - Revised: 16 November 2026
-- Stable link: https://beattheheat.asia/whats-new/2026-10/
+- Stable link: https://commonshade.asia/whats-new/2026-10/
 
 > Corrected 16 November 2026: Narayanganj's heat plan was approved on 22 September 2025; October 2026 is when it was reported.
 
@@ -132,7 +132,7 @@ Several solutions for safer work in the heat have been measured in a study, whil
 
 The first monthly update to pass every check: new records joined the knowledge base and two were held back. New sections included the Atlas, the Evidence map, Follow the money, Who holds it up, Build protection, a public corrections log, Paying when heat strikes, and two simulations beside A week in the heat.
 
-The full record of changes: https://beattheheat.asia/growing/
+The full record of changes: https://commonshade.asia/growing/
 
 ## Sources
 
@@ -141,8 +141,8 @@ The full record of changes: https://beattheheat.asia/growing/
 3. Global Heat Forum gathers 600 leaders to scale investment for extreme heat action, ClimateWorks Foundation, 6 October 2026. Secondary report; content checked 31 October 2026. https://www.climateworks.org/press-release/global-heat-forum-gathers-600-leaders-to-scale-investment-for-extreme-heat-action/ (archived: https://web.archive.org/web/20261007123528/https://www.climateworks.org/press-release/global-heat-forum-gathers-600-leaders-to-scale-investment-for-extreme-heat-action/)
 4. Bangladesh, 3 other South Asian countries launch new initiative to tackle extreme heat, Prothom Alo, 8 October 2026. Secondary report; content checked 31 October 2026. https://en.prothomalo.com/environment/climate-change/qq8g2g85o8 (archived: https://web.archive.org/web/20261010212259/https://en.prothomalo.com/environment/climate-change/qq8g2g85o8)
 5. Narayanganj City Corporation: Heat Action Plan, 2025, 22 September 2025. Original source; content checked 9 November 2026. https://southasia.iclei.org/wp-content/uploads/2026/02/Heat-Action-Plan_Narayanganj_Final_9th-Sept_2025_compressed.pdf
-6. Common Shade: Stronger evidence, little funding traced, 31 October 2026. Common Shade's own analysis; Common Shade's own page. https://beattheheat.asia/evidence-map/#stronger
-7. Common Shade: Follow the money (the funding trace), 31 October 2026. Common Shade's own analysis; Common Shade's own page. https://beattheheat.asia/heat-economy/flows/
+6. Common Shade: Stronger evidence, little funding traced, 31 October 2026. Common Shade's own analysis; Common Shade's own page. https://commonshade.asia/evidence-map/#stronger
+7. Common Shade: Follow the money (the funding trace), 31 October 2026. Common Shade's own analysis; Common Shade's own page. https://commonshade.asia/heat-economy/flows/
 
 ## Revisions and corrections
 
@@ -152,4 +152,4 @@ The full record of changes: https://beattheheat.asia/growing/
 - 16 November 2026, revision: One funder's name was removed from the text as first published, in line with the site's rule for evidence briefs; the removal is marked where it was. The funding record still names every funder.
 
 ---
-Common Shade, CC BY 4.0. Written from checked records; Common Shade's reading is labelled as interpretation. Corrections: https://beattheheat.asia/corrections/
+Common Shade, CC BY 4.0. Written from checked records; Common Shade's reading is labelled as interpretation. Corrections: https://commonshade.asia/corrections/

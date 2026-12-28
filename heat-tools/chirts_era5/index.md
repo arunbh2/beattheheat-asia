@@ -1,5 +1,5 @@
 Title: CHIRTS-ERA5 daily temperature and heat data: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/chirts_era5/
+Address: https://commonshade.asia/heat-tools/chirts_era5/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ Public documentation reviewed
 **Important limit:** A gridded estimate built partly from reanalysis, not a local measurement; outdoor grid values do not describe indoor rooms or specific workloads.
 
 [View source / access information](https://chc.ucsb.edu/node/499)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=chirts_era5#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=chirts_era5#compare)
 
 ## What decision it helps with
 
@@ -90,11 +90,11 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [Build protection](https://beattheheat.asia/build/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Build protection](https://commonshade.asia/build/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Air temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000014/) (what the record describes); [Wet bulb globe temperature (WBGT)](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000023/) (what the record describes); [Heat index](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000025/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Air temperature](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000014/) (what the record describes); [Wet bulb globe temperature (WBGT)](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000023/) (what the record describes); [Heat index](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000025/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/chirts_era5/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/chirts_era5/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

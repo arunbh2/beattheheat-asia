@@ -2,7 +2,7 @@
 
 **Protection from extreme heat, built together.**
 
-Common Shade is a free, open and non-commercial evidence platform on extreme heat in South and Southeast Asia. Read it at **[beattheheat.asia](https://beattheheat.asia/)**.
+Common Shade is a free, open and non-commercial evidence platform on extreme heat in South and Southeast Asia. Read it at **[commonshade.asia](https://commonshade.asia/)**.
 
 ## What Common Shade does
 
@@ -31,19 +31,19 @@ What a reader types into a tool stays in their own browser.
 - Illustrative examples are labelled as illustrative.
 - Software helps to prepare drafts, and a maintainer authorises each release. That is not an independent review; where a collection has had none, its page says so.
 
-The [approach](https://beattheheat.asia/approach/) page explains the method. The records behind it are here: checked sources in `data/inbox/`, and research protocols, screening decisions and items left out in `research/`.
+The [approach](https://commonshade.asia/approach/) page explains the method. The records behind it are here: checked sources in `data/inbox/`, and research protocols, screening decisions and items left out in `research/`.
 
 ## Open data, licensing and citation
 
 Text, data, films and illustrations are under [CC BY 4.0](LICENSE). Code is under the [MIT licence](LICENSE-CODE). Linked sources, quotations, and the names and logos of other organisations keep their own terms, and some datasets carry their own licence, named beside them.
 
-- [Cite and reuse](https://beattheheat.asia/cite/) gives a ready citation. Please also cite the original source of any figure.
-- [Sources and references](https://beattheheat.asia/sources/) lists what the site draws on.
+- [Cite and reuse](https://commonshade.asia/cite/) gives a ready citation. Please also cite the original source of any figure.
+- [Sources and references](https://commonshade.asia/sources/) lists what the site draws on.
 - Published editions of the heat vocabulary stay available with their checksums, and identifiers are never reused or renumbered.
 
 ## Public API and MCP access
 
-The site's open files need no key: [llms.txt](https://beattheheat.asia/llms.txt), [llms-full.txt](https://beattheheat.asia/llms-full.txt) and the JSON and CSV files listed on [For AI agents](https://beattheheat.asia/for-ai/).
+The site's open files need no key: [llms.txt](https://commonshade.asia/llms.txt), [llms-full.txt](https://commonshade.asia/llms-full.txt) and the JSON and CSV files listed on [For AI agents](https://commonshade.asia/for-ai/).
 
 A read-only REST API and MCP server is in `workers/api/`. The same page says whether it is live and gives its address once it has been tested in use.
 
@@ -62,8 +62,8 @@ npm run check        # adds the browser checks
 
 ## Contribution and corrections
 
-- **Found an error?** Use the [corrections](https://beattheheat.asia/corrections/) page. What was changed, and why, is listed there.
-- **Have a source, a practice or a translation to offer?** Start at [Join](https://beattheheat.asia/join/).
+- **Found an error?** Use the [corrections](https://commonshade.asia/corrections/) page. What was changed, and why, is listed there.
+- **Have a source, a practice or a translation to offer?** Start at [Join](https://commonshade.asia/join/).
 - **Found a security problem?** Follow [SECURITY.md](SECURITY.md).
 
 Common Shade was first published as BeatTheHeat.Asia. It is independent of the Beat the Heat initiative of UNEP's Cool Coalition.

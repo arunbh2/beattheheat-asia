@@ -1,11 +1,11 @@
 Title: Simulation modelling · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000188/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000188/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Simulation modelling: Estimating conditions with a physical model rather than measuring them.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 How we know
 
@@ -31,7 +31,7 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Evidence method](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000185/)
+- [Evidence method](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000185/)
 
 Related
 
@@ -53,9 +53,9 @@ None recorded.
 
 This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
 
-- [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/)
-- [The evidence map](https://beattheheat.asia/evidence-map/)
-- [The page this term comes from](https://beattheheat.asia/living-knowledge/)
+- [Where heat's costs land](https://commonshade.asia/heat-economy/where-costs-land/)
+- [The evidence map](https://commonshade.asia/evidence-map/)
+- [The page this term comes from](https://commonshade.asia/living-knowledge/)
 
 ## What this edition does not answer yet
 
@@ -74,7 +74,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -84,7 +84,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000188/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000188/), identifier CS-C-000188
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000188&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000188 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000188&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000188 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000188/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000188/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

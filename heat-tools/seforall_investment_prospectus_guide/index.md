@@ -1,5 +1,5 @@
 Title: Investment Prospectus Guide for Heat and Cooling Action Plans: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/seforall_investment_prospectus_guide/
+Address: https://commonshade.asia/heat-tools/seforall_investment_prospectus_guide/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ Sustainable Energy for All (SEforALL). A step-by-step guide for subnational gove
 **Important limit:** Developed with county governments in Kenya; finance rules and budget processes differ in South and Southeast Asia.
 
 [View source / access information](https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=seforall_investment_prospectus_guide#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=seforall_investment_prospectus_guide#compare)
 
 ## What decision it helps with
 
@@ -91,7 +91,7 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [Public finance and procurement](https://beattheheat.asia/fund/public-finance/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Public finance and procurement](https://commonshade.asia/fund/public-finance/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/seforall_investment_prospectus_guide/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/seforall_investment_prospectus_guide/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,5 +1,5 @@
 Title: Heat early warning and income protection · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/cases/warning/
+Address: https://commonshade.asia/fund/heat-finance-lab/cases/warning/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -15,7 +15,7 @@ Educational pilot. No independent professional review has taken place yet. Educa
 
 Illustrative practice · Fictional setting. Every figure is an invented exercise.
 
-[Open this case in the workspace](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=warning) [Download its files](https://beattheheat.asia/fund/heat-finance-lab/downloads/#warning)
+[Open this case in the workspace](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=warning) [Download its files](https://commonshade.asia/fund/heat-finance-lab/downloads/#warning)
 
 ## The case in brief
 
@@ -198,7 +198,7 @@ Move the case to flood early warning for river communities. Water level replaces
 
 ## Where to go next
 
-- Can people act on a heat warning?[Follow a warning through to action](https://beattheheat.asia/plan/investment/warnings/)
+- Can people act on a heat warning?[Follow a warning through to action](https://commonshade.asia/plan/investment/warnings/)
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/cases/warning/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/cases/warning/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

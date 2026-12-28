@@ -1,11 +1,11 @@
 Title: Fit questions: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/fit/
+Address: https://commonshade.asia/living-knowledge/fit/
 Updated: 2026-11-29
 Licence: CC BY 4.0
 
 > Four questions about your setting return the documented practices that may fit, with the reasons and limits for each. No prediction of cooling, no safety verdict.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Which practices might fit your setting?
 
@@ -14,4 +14,4 @@ Four questions. The answers stay in your browser. Each result says why it is sho
 What this is notThese are simple rules from each record's own fields. They do not predict how much cooler anything will be and do not say any practice is safe for a person or place. In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/fit/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/fit/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

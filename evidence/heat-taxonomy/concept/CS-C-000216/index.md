@@ -1,11 +1,11 @@
 Title: Institutionalised · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000216/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000216/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Institutionalised: Built into budgets, rules or routine so it continues without project funding.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 How far along it is
 
@@ -31,13 +31,13 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Implementation status](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000208/)
+- [Implementation status](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000208/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Operating and maintenance expenditure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000169/)
+- [Operating and maintenance expenditure](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000169/)
 
 Narrower
 
@@ -53,7 +53,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The health and equity definitions](https://beattheheat.asia/heat-health-and-equity/#v-funding)
+- [The health and equity definitions](https://commonshade.asia/heat-health-and-equity/#v-funding)
 
 ## What this edition does not answer yet
 
@@ -72,7 +72,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -82,7 +82,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000216/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000216/), identifier CS-C-000216
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000216&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000216 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000216&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000216 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000216/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000216/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

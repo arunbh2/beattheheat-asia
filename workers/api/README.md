@@ -64,4 +64,4 @@ Once it passes at the custom address, set `"live": true` and `"confirmed": "YYYY
 - Claude Desktop: Settings, Connectors, Add custom connector, with the `/mcp` address.
 - Any HTTP client: `curl -s "https://api.commonshade.asia/v1/solutions?setting=work&evidence=measured&limit=5"`
 
-Please keep to a few requests a second and reuse answers for an hour. Credit "Common Shade (beattheheat.asia)", CC BY 4.0, and link each record's `url`.
+Please keep to a few requests a second and reuse answers for an hour. Credit "Common Shade (commonshade.asia)", CC BY 4.0, and link each record's `url`.

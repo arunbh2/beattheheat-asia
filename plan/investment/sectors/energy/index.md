@@ -1,5 +1,5 @@
 Title: Energy: heat investment workbook
-Address: https://beattheheat.asia/plan/investment/sectors/energy/
+Address: https://commonshade.asia/plan/investment/sectors/energy/
 Updated: 2026-12-15
 Licence: CC BY 4.0
 
@@ -102,9 +102,9 @@ The critical issue in this sector: Whether cooling stays affordable for the peop
 
 How sure is this?
 
-The ten questions in [Who can use the investment?](https://beattheheat.asia/plan/investment/gender/) go further, for any sector.
+The ten questions in [Who can use the investment?](https://commonshade.asia/plan/investment/gender/) go further, for any sector.
 
-For the funding case: Which critical load loses cooling first, and does the fallback depend on the same supply? [Will it keep working through the heat?](https://beattheheat.asia/plan/investment/review/#risk)
+For the funding case: Which critical load loses cooling first, and does the fallback depend on the same supply? [Will it keep working through the heat?](https://commonshade.asia/plan/investment/review/#risk)
 
 ## Delivery, running and upkeep
 
@@ -122,15 +122,15 @@ How sure is this?
 
 ## What could be measured
 
-- [Functional service hours during an event](https://beattheheat.asia/plan/investment/indicators/#ind-continuity-hours)
-- [Coverage among an intended subgroup](https://beattheheat.asia/plan/investment/indicators/#ind-distribution-coverage)
-- [New costs to users after the measure](https://beattheheat.asia/plan/investment/indicators/#ind-unintended-cost)
+- [Functional service hours during an event](https://commonshade.asia/plan/investment/indicators/#ind-continuity-hours)
+- [Coverage among an intended subgroup](https://commonshade.asia/plan/investment/indicators/#ind-distribution-coverage)
+- [New costs to users after the measure](https://commonshade.asia/plan/investment/indicators/#ind-unintended-cost)
 
-[How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
+[How this assessment works](https://commonshade.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
 
 **What to check here** Can households afford the power a measure needs through the hot season?
 
-[What to check on the ground](https://beattheheat.asia/plan/field-check/?sector=energy)
+[What to check on the ground](https://commonshade.asia/plan/field-check/?sector=energy)
 
 ---
-Human edition: https://beattheheat.asia/plan/investment/sectors/energy/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/plan/investment/sectors/energy/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

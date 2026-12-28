@@ -1,5 +1,5 @@
 Title: El Niño preparedness worksheet (one A4 page): Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/cs_enso_worksheet/
+Address: https://commonshade.asia/heat-tools/cs_enso_worksheet/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -17,8 +17,8 @@ This is one of Common Shade's own pages, listed as a next step. It is not an ind
 
 **Important limit:** It does not forecast anything; local warnings set the timing.
 
-[Open /print/el-nino-worksheet/](https://beattheheat.asia/print/el-nino-worksheet/)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=cs_enso_worksheet#compare)
+[Open /print/el-nino-worksheet/](https://commonshade.asia/print/el-nino-worksheet/)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=cs_enso_worksheet#compare)
 
 ## What decision it helps with
 
@@ -82,7 +82,7 @@ Air temperature, surface temperature, heat index, WBGT and UTCI measure differen
 
 ## Sources, and what was actually reviewed
 
-- [El Niño preparedness worksheet](https://beattheheat.asia/print/el-nino-worksheet/) Common Shade · Public description reviewed · accessed 2026-11-26
+- [El Niño preparedness worksheet](https://commonshade.asia/print/el-nino-worksheet/) Common Shade · Public description reviewed · accessed 2026-11-26
 Common Shade's own page; not an external source.
 
 Provider description plus editorial categorisation; not independent certification. Reviewed on 2026-11-26; next review due 2026-12-10.
@@ -91,11 +91,11 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## Illustrative workflows it appears in
 
-- [I need to prepare for El Niño-related seasonal risk](https://beattheheat.asia/heat-tools/#path-enso-season)
+- [I need to prepare for El Niño-related seasonal risk](https://commonshade.asia/heat-tools/#path-enso-season)
 
 ## What to do next
 
-Carry what you learn into [El Niño and smaller cities](https://beattheheat.asia/el-nino-and-cities/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [El Niño and smaller cities](https://commonshade.asia/el-nino-and-cities/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/cs_enso_worksheet/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/cs_enso_worksheet/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

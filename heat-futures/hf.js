@@ -64,7 +64,7 @@
     var t = function (x, y, s, w) { return '<text x="' + x + '" y="' + y + '" style="font:' + (w || "13px") + ' sans-serif;fill:#16202B">' + esc(s) + "</text>"; };
     var lines = $("[data-hf-printsel]").textContent.match(/.{1,170}(\s|$)/g) || [];
     var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="' + W + '" height="' + H + '"><style>' + css + '</style><rect width="100%" height="100%" fill="#FAF7F2"/>' +
-      t(30, 36, "Common Shade · Heat futures: 2035–2050 · beattheheat.asia/heat-futures/", "700 18px") + lines.map(function (l, i) { return t(30, 62 + i * 18, l.trim()); }).join("") +
+      t(30, 36, "Common Shade · Heat futures: 2035–2050 · commonshade.asia/heat-futures/", "700 18px") + lines.map(function (l, i) { return t(30, 62 + i * 18, l.trim()); }).join("") +
       '<g transform="translate(20 120)">' + a.replace("<svg", '<svg width="640" height="340"') + "</g>" + '<g transform="translate(670 120)">' + b.replace("<svg", '<svg width="640" height="300"') + "</g>" +
       t(30, 500, "Left: PROJECTED. World Bank CCKP, CMIP6 0.25° multi-model ensemble, one grid cell near the city; median and 10th to 90th percentile of models.", "700 13px") +
       t(30, 522, "Right: ILLUSTRATIVE. Editorial protection assumptions, not a prediction of any government's performance. Coverage only, not illness, deaths or costs.", "700 13px") +

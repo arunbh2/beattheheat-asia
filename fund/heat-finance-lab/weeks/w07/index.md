@@ -1,5 +1,5 @@
 Title: W07 What could fail? · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w07/
+Address: https://commonshade.asia/fund/heat-finance-lab/weeks/w07/
 Updated: 2026-12-16
 Licence: CC BY 4.0
 
@@ -13,7 +13,7 @@ Build a risk register with owners, controls and residual risk, and write one rea
 
 Educational pilot. No independent professional review has taken place yet. Educational material, not financial, tax or legal advice. Illustrative figures are not prices, benchmarks or lender terms. Real decisions need local review.
 
-Online · 90 minutes of instruction and 210 of application · Practice case: [Heat early warning and income protection](https://beattheheat.asia/fund/heat-finance-lab/cases/warning/)
+Online · 90 minutes of instruction and 210 of application · Practice case: [Heat early warning and income protection](https://commonshade.asia/fund/heat-finance-lab/cases/warning/)
 
 ## Understand it
 
@@ -41,13 +41,13 @@ A risk without an owner has no one to act on it. Name a role for each.
 
 **Predict first:** Predict the annual gap if the premium rises 25% and the allocation is cut to 100,000.
 
-**Then run it:** Run the compound shock on the warning workspace. [Open the warning case](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=warning)
+**Then run it:** Run the compound shock on the warning workspace. [Open the warning case](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=warning)
 
 **Reverse one assumption:** Find the allocation that closes the gap.
 
 ## Apply it elsewhere
 
-Build a risk register for a clean project. [Open a clean project](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
+Build a risk register for a clean project. [Open a clean project](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
 
 What changes:
 
@@ -107,4 +107,4 @@ Independent work: Controls, residuals and a stop condition | application | 90 | 
 Transfer exercise: Resilient infrastructure transfer task | application | 60 | Transfer note | L, R |
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/weeks/w07/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/weeks/w07/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

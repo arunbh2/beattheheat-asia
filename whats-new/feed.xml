@@ -2,15 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Common Shade: State of the field</title>
   <subtitle>A monthly briefing on heat resilience in South and Southeast Asia: one argument about what changed, what the evidence establishes, what it could mean for decisions, and what to watch next.</subtitle>
-  <link rel="alternate" type="text/html" href="https://beattheheat.asia/whats-new/"/>
-  <link rel="self" type="application/atom+xml" href="https://beattheheat.asia/whats-new/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://commonshade.asia/whats-new/"/>
+  <link rel="self" type="application/atom+xml" href="https://commonshade.asia/whats-new/feed.xml"/>
   <id>https://beattheheat.asia/whats-new/</id>
   <updated>2026-11-16T00:00:00Z</updated>
-  <author><name>Common Shade</name><uri>https://beattheheat.asia/</uri></author>
+  <author><name>Common Shade</name><uri>https://commonshade.asia/</uri></author>
   <rights>CC BY 4.0</rights>
   <entry>
     <title>State of the field, November 2026: A heat rule for outdoor work is scheduled to take effect; whether rules reach workers is not yet visible</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/whats-new/2026-11/"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/whats-new/2026-11/"/>
     <id>https://beattheheat.asia/whats-new/2026-11/</id>
     <published>2026-11-16T00:00:00Z</published>
     <updated>2026-11-16T00:00:00Z</updated>
@@ -18,7 +18,7 @@
   </entry>
   <entry>
     <title>State of the field, October 2026: Support announced for the work between institutions, with amounts and delivery still to show</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/whats-new/2026-10/"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/whats-new/2026-10/"/>
     <id>https://beattheheat.asia/whats-new/2026-10/</id>
     <published>2026-10-31T00:00:00Z</published>
     <updated>2026-11-16T00:00:00Z</updated>
