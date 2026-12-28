@@ -142,4 +142,4 @@ async function main() {
 }
 
 if (require.main === module) main();
-module.exports = { build, fromGdelt, fromFeed, FEEDS, QUERY };
+module.exports = { build, attempt, gdelt, fromGdelt, fromFeed, FEEDS, QUERY };
