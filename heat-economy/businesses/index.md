@@ -1,5 +1,5 @@
 Title: Businesses offering protection from heat
-Address: https://beattheheat.asia/heat-economy/businesses/
+Address: https://commonshade.asia/heat-economy/businesses/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -9,9 +9,9 @@ Who offers it?
 
 Businesses offering protection, with what to ask before buying.
 
-**Then:** [Ask the right questions first](https://beattheheat.asia/heat-economy/conditions/)
+**Then:** [Ask the right questions first](https://commonshade.asia/heat-economy/conditions/)
 
-[Last stop: How could you take part?](https://beattheheat.asia/join/)
+[Last stop: How could you take part?](https://commonshade.asia/join/)
 
 The heat economy · Businesses
 
@@ -22,7 +22,7 @@ Start-ups, small businesses, social enterprises, non-profits and established com
 
 **Watch: Businesses that protect from heat** · 0:36 · narrated, captions in the picture
 
-**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
+**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://commonshade.asia/join/).
 
 Each listing says what the business offers in its own words, who buys and uses it, who pays, and the questions to ask. Nothing here is tested by Common Shade, and being listed is not a recommendation. [What the market has not built yet](#not-built).
 
@@ -58,7 +58,7 @@ People occupying treated buildings
 
 [Dulux roof - original source ](https://www.dulux.com.sg/en/products/dulux-weathershield-roof)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/akzonobel/) · [Questions to ask](#q-cool-roofs)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/akzonobel/) · [Questions to ask](#q-cool-roofs)
 
 Asian Paints - SmartCare roof lineEstablished companyIndiaSmartCare Damp Proof Ultra roof waterproofing/coating with heat-reflective properties.
 
@@ -72,7 +72,7 @@ Building occupants
 
 [Asian Paints - original source ](https://www.asianpaints.com/waterproofing-products/smartcare-damp-proof-ultra.html)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/asianpaints/) · [Questions to ask](#q-cool-roofs)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/asianpaints/) · [Questions to ask](#q-cool-roofs)
 
 Berger Paints India - Roof Kool & SealEstablished companyIndiaHomeShield Roof Kool & Seal acrylic coating with published heat-reflection purpose.
 
@@ -86,7 +86,7 @@ Residents and other building users
 
 [Berger cool roof - original source ](https://www.bergerpaints.com/products/waterproofing/homeshield-roof-kool-and-seal)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/berger/) · [Questions to ask](#q-cool-roofs)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/berger/) · [Questions to ask](#q-cool-roofs)
 
 Everest Industries - cool roofingEstablished companyIndiaFibre cement and cool roofing sheets, which the company says keep homes and animal sheds cooler.
 
@@ -104,7 +104,7 @@ Households
 
 [Everest Industries - own website ](https://www.everestind.com/roofing)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/everest-roofing/) · [Questions to ask](#q-cool-roofs)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/everest-roofing/) · [Questions to ask](#q-cool-roofs)
 
 i2CoolStart-upHK, Chinai2Coating and i2Film radiative-cooling products for exposed surfaces and buildings.
 
@@ -118,7 +118,7 @@ Building users and asset operators
 
 [i2Cool - original source ](https://www.i2cool.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/i2cool/) · [Questions to ask](#q-cool-roofs)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/i2cool/) · [Questions to ask](#q-cool-roofs)
 
 Indigo Paints - Leakproof EmulsionEstablished companyIndiaA coating that combines waterproofing and heat reflect properties to keep rooms cooler.
 
@@ -136,7 +136,7 @@ Households
 
 [Indigo Paints - own website ](https://indigopaints.com/product/leakproof-emulsion/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/indigo-paints/) · [Questions to ask](#q-cool-roofs)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/indigo-paints/) · [Questions to ask](#q-cool-roofs)
 
 Kansai Nerolac - Perma No HeatEstablished companyIndiaA reflective waterproofing roof paint that the company says lowers surface temperature.
 
@@ -154,7 +154,7 @@ Households
 
 [Kansai Nerolac - own website ](https://www.nerolac.com/waterproofing/product/perma-no-heat)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/kansai-nerolac/) · [Questions to ask](#q-cool-roofs)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/kansai-nerolac/) · [Questions to ask](#q-cool-roofs)
 
 Mahila Housing Trust - cool roofsNon-profit organisationIndiaHabitat work with women in informal settlements, including cool roofs and support for city heat action plans.
 
@@ -172,7 +172,7 @@ Several payers
 
 [Mahila Housing Trust - own website ](https://www.mahilahousingtrust.org/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/mahila-housing-trust/) · [Questions to ask](#q-cool-roofs)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/mahila-housing-trust/) · [Questions to ask](#q-cool-roofs)
 
 Nippon Paint - India cool-roof lineEstablished companyIndia, JapanWalltron Cool Roof coating documented in the manufacturer’s technical data sheet.
 
@@ -186,7 +186,7 @@ Occupants beneath treated roofs
 
 [Nippon Walltron Cool Roof TDS - original source ](https://nipponpaint.co.in/wp-content/uploads/2024/10/nippon-paint-walltron-cool-poof-TDS_compressed.pdf)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/nippon/) · [Questions to ask](#q-cool-roofs)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/nippon/) · [Questions to ask](#q-cool-roofs)
 
 Pidilite Industries - Dr. Fixit RoofsealEstablished companyIndiaRoofseal Classic and related heat-reflective roof waterproofing products.
 
@@ -200,7 +200,7 @@ Building occupants
 
 [DrFixit heat-reflective coatings - original source ](https://www.drfixit.co.in/search/results?q=Roofseal)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/pidilite/) · [Questions to ask](#q-cool-roofs)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/pidilite/) · [Questions to ask](#q-cool-roofs)
 
 Radi-CoolSmall or medium businessChinaRadiative cooling materials that the company says cool surfaces with no energy consumption.
 
@@ -218,7 +218,7 @@ Employers and businesses
 
 [Radi-Cool - own website ](https://www.radi-cool.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/radi-cool/) · [Questions to ask](#q-cool-roofs)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/radi-cool/) · [Questions to ask](#q-cool-roofs)
 
 SPACECOOLSmall or medium businessJapanRadiative-cooling films and related sheet products for structures and equipment.
 
@@ -232,7 +232,7 @@ People or equipment protected by a treated enclosure
 
 [SPACECOOL - original source ](https://spacecool.jp/en/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/spacecool/) · [Questions to ask](#q-cool-roofs)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/spacecool/) · [Questions to ask](#q-cool-roofs)
 
 Tata BlueScope Steel - roofingEstablished companyIndiaCoated steel roofing sheets that the company says keep interiors cooler by reducing heat radiation.
 
@@ -250,7 +250,7 @@ Households
 
 [Tata BlueScope Steel - own website ](https://tatasteelcolors.com/products-solutions/building-products-roofing-solutions/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/tata-steel-colors/) · [Questions to ask](#q-cool-roofs)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/tata-steel-colors/) · [Questions to ask](#q-cool-roofs)
 
 ## Cooler building design 10
 
@@ -279,7 +279,7 @@ Employers and businesses
 
 [Environmental Design Solutions - own website ](https://www.edsglobal.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/environmental-design/) · [Questions to ask](#q-passive-buildings)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/environmental-design/) · [Questions to ask](#q-passive-buildings)
 
 GreenJamsSmall or medium businessIndiaAgrocrete building blocks made with agricultural residues, marketed for thermal insulation and lower embodied carbon.
 
@@ -293,7 +293,7 @@ Building occupants
 
 [GreenJams - original source ](https://www.greenjams.org/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/greenjams/) · [Questions to ask](#q-passive-buildings)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/greenjams/) · [Questions to ask](#q-passive-buildings)
 
 Greentech Knowledge SolutionsSmall or medium businessIndiaConsultancy on passive cooling: external shading, insulation, natural ventilation and low-energy cooling.
 
@@ -311,7 +311,7 @@ Public and donor programmes
 
 [Greentech Knowledge Solutions - own website ](https://www.gkspl.in/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/greentech-knowledge/) · [Questions to ask](#q-passive-buildings)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/greentech-knowledge/) · [Questions to ask](#q-passive-buildings)
 
 GushSmall or medium businessSingaporeSolar-control window films and exterior coating products intended to reduce solar heat gain.
 
@@ -325,7 +325,7 @@ Residents and other building occupants
 
 [Gush films - original source ](https://gush.earth/pages/faq)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/gush/) · [Questions to ask](#q-passive-buildings)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/gush/) · [Questions to ask](#q-passive-buildings)
 
 LLumar window filmsEstablished companyUnited StatesSolar control window films that the company says reduce heat and glare.
 
@@ -343,7 +343,7 @@ Households
 
 [LLumar window films - own website ](https://llumar.com/en/coverage/architectural-film/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/llumar/) · [Questions to ask](#q-passive-buildings)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/llumar/) · [Questions to ask](#q-passive-buildings)
 
 Owens Corning insulationEstablished companyUnited StatesResidential and commercial insulation for walls, attics and floors.
 
@@ -361,7 +361,7 @@ Households
 
 [Owens Corning insulation - own website ](https://www.owenscorning.com/en-us/insulation/residential)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/owens-corning/) · [Questions to ask](#q-passive-buildings)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/owens-corning/) · [Questions to ask](#q-passive-buildings)
 
 ROCKWOOL insulationEstablished companyDenmarkStone wool insulation for walls, roofs and floors, sold for thermal performance.
 
@@ -379,7 +379,7 @@ Households
 
 [ROCKWOOL insulation - own website ](https://www.rockwool.com/north-america/products/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/rockwool/) · [Questions to ask](#q-passive-buildings)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/rockwool/) · [Questions to ask](#q-passive-buildings)
 
 Saint-Gobain - India thermal-comfort materialsEstablished companyIndiaBuilding materials and glazing/insulation-related thermal-comfort solutions documented on its India site.
 
@@ -393,7 +393,7 @@ Building occupants
 
 [Saint-Gobain - original source ](https://www.saint-gobain.co.in/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/saintgobain/) · [Questions to ask](#q-passive-buildings)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/saintgobain/) · [Questions to ask](#q-passive-buildings)
 
 Solar Gard window filmEstablished companyUnited StatesWindow films that the company says reject solar heat and keep rooms cool.
 
@@ -411,7 +411,7 @@ Households
 
 [Solar Gard window film - own website ](https://www.solargard.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/solar-gard/) · [Questions to ask](#q-passive-buildings)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/solar-gard/) · [Questions to ask](#q-passive-buildings)
 
 V-KOOL window filmsEstablished companySingapore, Indonesia, Malaysia, Thailand and moreArchitectural window films that the company says reduce infra-red heat build-up in homes and buildings.
 
@@ -429,7 +429,7 @@ Households
 
 [V-KOOL window films - own website ](https://www.v-kool.com/architectural-window-film)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/v-kool/) · [Questions to ask](#q-passive-buildings)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/v-kool/) · [Questions to ask](#q-passive-buildings)
 
 ## Shade and greenery 3
 
@@ -458,7 +458,7 @@ Several payers
 
 [SankalpTaru - own website ](https://sankalptaru.org/trees-for-air-pollution/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/sankalptaru/) · [Questions to ask](#q-shade-greening)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/sankalptaru/) · [Questions to ask](#q-shade-greening)
 
 SayTreesNon-profit organisationIndiaDense urban forests planted with the Miyawaki method, which the organisation says reduce the urban heat island effect, funded by companies.
 
@@ -476,7 +476,7 @@ Employers and businesses
 
 [SayTrees - own website ](https://www.saytrees.org/urban-forestry)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/saytrees/) · [Questions to ask](#q-shade-greening)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/saytrees/) · [Questions to ask](#q-shade-greening)
 
 SUGi - urban forestsNon-profit organisationUnited Kingdom, United StatesPocket forests planted in cities, with an urban heat profile recorded for each forest.
 
@@ -494,7 +494,7 @@ Several payers
 
 [SUGi - own website ](https://www.sugiproject.com/forests/danehy-park-forest)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/sugi/) · [Questions to ask](#q-shade-greening)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/sugi/) · [Questions to ask](#q-shade-greening)
 
 ## Efficient fans 22
 
@@ -523,7 +523,7 @@ Households
 
 [Abans - own website ](https://buyabans.com/home-appliance/fans)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/abans/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/abans/) · [Questions to ask](#q-efficient-fans)
 
 Arashi - fansEstablished companyIndonesiaStand, wall, desk and multi-purpose fans for Indonesian homes.
 
@@ -541,7 +541,7 @@ Households
 
 [Arashi - own website ](https://www.arashi.co.id/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/arashi/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/arashi/) · [Questions to ask](#q-efficient-fans)
 
 Atomberg Technologies - fansEstablished companyIndiaCeiling and other fans, including BLDC product ranges and current direct retail offers.
 
@@ -559,7 +559,7 @@ Residents, home-based workers and other occupants
 
 [Atomberg - original source ](https://atomberg.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/atomberg/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/atomberg/) · [Questions to ask](#q-efficient-fans)
 
 Bajaj ElectricalsEstablished companyIndiaCommercially offered household/room fans
 
@@ -573,7 +573,7 @@ Residents, workers and other occupants
 
 [Bajaj Electricals - original source ](https://www.bajajelectricals.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/bajaj/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/bajaj/) · [Questions to ask](#q-efficient-fans)
 
 Big Ass FansEstablished companyUnited StatesLarge ceiling (HVLS), floor and wall fans and evaporative coolers for industrial, commercial and outdoor spaces.
 
@@ -591,7 +591,7 @@ Employers and businesses
 
 [Big Ass Fans - own website ](https://bigassfans.com/fans/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/big-ass-fans/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/big-ass-fans/) · [Questions to ask](#q-efficient-fans)
 
 Climax FansSmall or medium businessPakistanCeiling, pedestal, exhaust and bracket fans made in Pakistan.
 
@@ -609,7 +609,7 @@ Households
 
 [Climax Fans - own website ](https://climaxfans.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/climax-fans/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/climax-fans/) · [Questions to ask](#q-efficient-fans)
 
 Crompton Greaves Consumer ElectricalsEstablished companyIndiaCommercially offered household/room fans
 
@@ -623,7 +623,7 @@ Residents, workers and other occupants
 
 [Crompton - original source ](https://www.crompton.co.in/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/crompton/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/crompton/) · [Questions to ask](#q-efficient-fans)
 
 Dien Quang - fansEstablished companyVietnamRechargeable handheld mini fans that the company presents for people moving about outdoors in hot weather.
 
@@ -641,7 +641,7 @@ Households
 
 [Dien Quang - own website ](https://dienquang.com/collections/quat-cam-tay-mini)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/dien-quang/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/dien-quang/) · [Questions to ask](#q-efficient-fans)
 
 Fanco - ceiling fansSmall or medium businessSingaporeCeiling fans for homes in Singapore.
 
@@ -659,7 +659,7 @@ Households
 
 [Fanco - own website ](https://fanco.com.sg/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/fanco-sg/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/fanco-sg/) · [Questions to ask](#q-efficient-fans)
 
 HatariEstablished companyThailandPortable, ceiling, industrial and ventilation fans and air coolers made in Thailand.
 
@@ -677,7 +677,7 @@ Households
 
 [Hatari - own website ](https://hatari.co.th/products/industrial-fan)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/hatari/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/hatari/) · [Questions to ask](#q-efficient-fans)
 
 Havells India - fans/coolingEstablished companyIndiaCommercially offered household/room fans
 
@@ -691,7 +691,7 @@ Residents, workers and other occupants
 
 [Havells - original source ](https://havells.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/havells/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/havells/) · [Questions to ask](#q-efficient-fans)
 
 KDK Malaysia - fansEstablished companyMalaysiaCeiling, general and ventilating fans sold in Malaysia.
 
@@ -709,7 +709,7 @@ Households
 
 [KDK Malaysia - own website ](https://www.kdk.com.my/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/kdk-my/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/kdk-my/) · [Questions to ask](#q-efficient-fans)
 
 KHIND - Malaysia fansEstablished companyMalaysiaHousehold and workplace fans and air movers offered through its Malaysia storefront.
 
@@ -723,7 +723,7 @@ People in rooms or workspaces served by fans
 
 [Khind Malaysia - original source ](https://khind.com.my/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/khind/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/khind/) · [Questions to ask](#q-efficient-fans)
 
 Minister Hi-Tech Park - fans and air conditioningEstablished companyBangladeshFans, including rechargeable fans, and air conditioners made and sold in Bangladesh, with instalment purchase.
 
@@ -741,7 +741,7 @@ Households
 
 [Minister Hi-Tech Park - own website ](https://ministerbd.com/home-appliances/small-appliances/fan.html)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/minister-bd/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/minister-bd/) · [Questions to ask](#q-efficient-fans)
 
 Miyako - fansEstablished companyIndonesiaWall, stand, desk, box, exhaust and industrial fans made in Indonesia.
 
@@ -759,7 +759,7 @@ Households
 
 [Miyako - own website ](https://miyako.co.id/produk-kategori/kipas-angin/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/miyako/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/miyako/) · [Questions to ask](#q-efficient-fans)
 
 Orient ElectricEstablished companyIndiaCommercially offered household/room fans
 
@@ -773,7 +773,7 @@ Residents, workers and other occupants
 
 [Orient Electric - original source ](https://orientelectric.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/orient/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/orient/) · [Questions to ask](#q-efficient-fans)
 
 Pensonic - fans and air conditioningEstablished companyMalaysiaCeiling, tower and floor fans, air coolers and air conditioners for Malaysian homes.
 
@@ -791,7 +791,7 @@ Households
 
 [Pensonic - own website ](https://www.pensonic.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/pensonic/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/pensonic/) · [Questions to ask](#q-efficient-fans)
 
 Sunhouse - fans and air coolersEstablished companyVietnamCeiling, standing and mini fans, air coolers and air conditioners for Vietnamese homes.
 
@@ -809,7 +809,7 @@ Households
 
 [Sunhouse - own website ](https://sunhouse.com.vn/quat-mat/quat-tran)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/sunhouse/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/sunhouse/) · [Questions to ask](#q-efficient-fans)
 
 Tamoor FansSmall or medium businessPakistanCeiling fans, including an energy-saving series, rechargeable fans and hybrid AC/DC fans.
 
@@ -827,7 +827,7 @@ Households
 
 [Tamoor Fans - own website ](https://www.tamoorfans.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/tamoor-fans/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/tamoor-fans/) · [Questions to ask](#q-efficient-fans)
 
 Usha InternationalEstablished companyIndiaCommercially offered household/room fans
 
@@ -841,7 +841,7 @@ Residents, workers and other occupants
 
 [Usha International - original source ](https://www.usha.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/usha/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/usha/) · [Questions to ask](#q-efficient-fans)
 
 V-Guard IndustriesEstablished companyIndiaCommercially offered household/room fans
 
@@ -855,7 +855,7 @@ Residents, workers and other occupants
 
 [V-Guard - original source ](https://www.vguard.in/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/vguard/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/vguard/) · [Questions to ask](#q-efficient-fans)
 
 Versa Drives - SuperfanEstablished companyIndiaSuperfan BLDC ceiling fans.
 
@@ -869,7 +869,7 @@ Residents, pupils and workplace users
 
 [Superfan - original source ](https://superfan.in/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/superfan/) · [Questions to ask](#q-efficient-fans)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/superfan/) · [Questions to ask](#q-efficient-fans)
 
 ## Evaporative coolers 15
 
@@ -894,7 +894,7 @@ Workers, pupils and other building users
 
 [Ambiator - original source ](https://www.ambiator.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/ambiator/) · [Questions to ask](#q-evaporative-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/ambiator/) · [Questions to ask](#q-evaporative-cooling)
 
 CoolAnt / Ant StudioSmall or medium businessIndiaTerracotta evaporative installations, including Cooling Cacti, for buildings and shared spaces.
 
@@ -908,7 +908,7 @@ People using the treated space
 
 [CoolAnt - original source ](https://www.coolant.co/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/coolant/) · [Questions to ask](#q-evaporative-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/coolant/) · [Questions to ask](#q-evaporative-cooling)
 
 Cosmos - air coolersEstablished companyIndonesiaAir coolers and fans among its home appliances in Indonesia.
 
@@ -926,7 +926,7 @@ Households
 
 [Cosmos - own website ](https://cosmos.id/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/cosmos-id/) · [Questions to ask](#q-evaporative-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/cosmos-id/) · [Questions to ask](#q-evaporative-cooling)
 
 Desiccant Rotors International - evaporative coolingEstablished companyIndiaEvaporative cooling pads and modules, alongside energy recovery and dehumidification wheels.
 
@@ -944,7 +944,7 @@ Employers and businesses
 
 [Desiccant Rotors International - own website ](https://www.drirotors.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/dri/) · [Questions to ask](#q-evaporative-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/dri/) · [Questions to ask](#q-evaporative-cooling)
 
 Hindware - air coolersEstablished companyIndiaAir coolers that the company presents for relief in India's hot summers.
 
@@ -962,7 +962,7 @@ Households
 
 [Hindware - own website ](https://hindware.com/c/home-appliances/air-coolers)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/hindware-coolers/) · [Questions to ask](#q-evaporative-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/hindware-coolers/) · [Questions to ask](#q-evaporative-cooling)
 
 Kangaroo - air coolersEstablished companyVietnamAir coolers and fans among its home appliances in Vietnam.
 
@@ -980,7 +980,7 @@ Households
 
 [Kangaroo - own website ](https://kangaroo.vn/danh-muc/hang-gia-dung-vi/may-lam-mat-khong-khi)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/kangaroo/) · [Questions to ask](#q-evaporative-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/kangaroo/) · [Questions to ask](#q-evaporative-cooling)
 
 Kenstar - air coolersEstablished companyIndiaPersonal, desert and energy-saving air coolers among its home appliances.
 
@@ -998,7 +998,7 @@ Households
 
 [Kenstar - own website ](https://kenstar.in/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/kenstar/) · [Questions to ask](#q-evaporative-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/kenstar/) · [Questions to ask](#q-evaporative-cooling)
 
 Marcel - air coolers and air conditioningEstablished companyBangladeshAir coolers and air conditioners among its home appliances in Bangladesh.
 
@@ -1016,7 +1016,7 @@ Households
 
 [Marcel - own website ](https://marcelbd.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/marcel-bd/) · [Questions to ask](#q-evaporative-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/marcel-bd/) · [Questions to ask](#q-evaporative-cooling)
 
 MasterkoolSmall or medium businessThailandEvaporative coolers and evaporative cooling systems for factories, warehouses, shopping centres and gyms.
 
@@ -1034,7 +1034,7 @@ Employers and businesses
 
 [Masterkool - own website ](https://masterkool.com/evaporative-air-cooler/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/masterkool/) · [Questions to ask](#q-evaporative-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/masterkool/) · [Questions to ask](#q-evaporative-cooling)
 
 MuntersEstablished companySwedenIndustrial evaporative cooling and climate-control products, alongside dehumidification equipment.
 
@@ -1052,7 +1052,7 @@ No complete country deployment list checked. No independently checked current us
 
 [Munters - original source ](https://www.munters.com/en-gb/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/munters/) · [Questions to ask](#q-evaporative-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/munters/) · [Questions to ask](#q-evaporative-cooling)
 
 Nas Gas - air and water coolersSmall or medium businessPakistanRoom air coolers and water coolers among its home appliances.
 
@@ -1070,7 +1070,7 @@ Households
 
 [Nas Gas - own website ](https://nasgas.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/nas-gas/) · [Questions to ask](#q-evaporative-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/nas-gas/) · [Questions to ask](#q-evaporative-cooling)
 
 OxycomSmall or medium businessIntrCooll two-stage adiabatic cooling and related pre-cooling for industrial/commercial settings.
 
@@ -1088,7 +1088,7 @@ No complete country deployment list checked. No independently checked current us
 
 [Oxycom - original source ](https://www.oxycom.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/oxycool/) · [Questions to ask](#q-evaporative-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/oxycool/) · [Questions to ask](#q-evaporative-cooling)
 
 Ram CoolersSmall or medium businessIndiaDesert, duct, industrial, tent, room and tower air coolers.
 
@@ -1106,7 +1106,7 @@ Households
 
 [Ram Coolers - own website ](https://ramcoolers.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/ram-coolers/) · [Questions to ask](#q-evaporative-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/ram-coolers/) · [Questions to ask](#q-evaporative-cooling)
 
 Seeley InternationalEstablished companyAustraliaEvaporative and indirect evaporative cooling equipment sold under its cooling brands.
 
@@ -1124,7 +1124,7 @@ No complete country deployment list checked. No independently checked current us
 
 [Seeley International - original source ](https://www.seeleyinternational.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/seeley/) · [Questions to ask](#q-evaporative-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/seeley/) · [Questions to ask](#q-evaporative-cooling)
 
 SymphonyEstablished companyIndiaDirect evaporative room/desert coolers; it also sells tower fans.
 
@@ -1142,7 +1142,7 @@ People in the served room
 
 [Symphony - original source ](https://shop.symphonylimited.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/symphony/) · [Questions to ask](#q-evaporative-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/symphony/) · [Questions to ask](#q-evaporative-cooling)
 
 ## Efficient air conditioning 37
 
@@ -1171,7 +1171,7 @@ Households
 
 [Acson Malaysia - own website ](https://www.acson.com.my/product-aircond-cleaning/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/acson-my/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/acson-my/) · [Questions to ask](#q-efficient-ac)
 
 Blue FrontierStart-upUnited StatesCommercial cooling combining desiccant dehumidification, indirect evaporative cooling and stored regeneration capacity.
 
@@ -1185,7 +1185,7 @@ Building occupants and operators
 
 [BlueFrontier product - original source ](https://bluefrontierac.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/bluefrontier/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/bluefrontier/) · [Questions to ask](#q-efficient-ac)
 
 Blue StarEstablished companyIndiaRoom or commercial air-conditioning equipment from the named supplier’s published cooling catalogue.
 
@@ -1199,7 +1199,7 @@ People using cooled spaces
 
 [Blue Star - original source ](https://www.bluestarindia.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/bluestar/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/bluestar/) · [Questions to ask](#q-efficient-ac)
 
 Carrier - India commercial HVACEstablished companyIndiaRoom or commercial air-conditioning equipment from the named supplier’s published cooling catalogue.
 
@@ -1213,7 +1213,7 @@ People using cooled spaces
 
 [Carrier - original source ](https://www.carrier.com/commercial/en/in/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/carrier/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/carrier/) · [Questions to ask](#q-efficient-ac)
 
 Carrier Philippines - air conditioningEstablished companyPhilippinesWindow, split and other air conditioners for Philippine homes and businesses.
 
@@ -1231,7 +1231,7 @@ Households
 
 [Carrier Philippines - own website ](https://www.carrier.com.ph/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/carrier-ph/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/carrier-ph/) · [Questions to ask](#q-efficient-ac)
 
 Daikin - India AC businessEstablished companyIndiaRoom or commercial air-conditioning equipment from the named supplier’s published cooling catalogue.
 
@@ -1245,7 +1245,7 @@ People using cooled spaces
 
 [Daikin India - original source ](https://daikinindia.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/daikin/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/daikin/) · [Questions to ask](#q-efficient-ac)
 
 Daikin Air Conditioning (Vietnam)Established companyVietnamAir conditioners for the Vietnamese market, presented for cooling rooms quickly in hot summer weather.
 
@@ -1263,7 +1263,7 @@ Households
 
 [Daikin Air Conditioning (Vietnam) - own website ](https://www.daikin.com.vn/truyen-thong/tin-tuc/dieu-hoa-2-chieu-daikin-fthb-thoai-mai-quanh-nam-de-chiu-moi-mua)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/daikin-vn/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/daikin-vn/) · [Questions to ask](#q-efficient-ac)
 
 Dawlance - Pakistan air conditioningEstablished companyPakistanSplit and floor-standing air-conditioning product families offered in Pakistan.
 
@@ -1277,7 +1277,7 @@ People using cooled spaces
 
 [Dawlance Pakistan - original source ](https://www.dawlance.com.pk/air-conditioners)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/dawlance/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/dawlance/) · [Questions to ask](#q-efficient-ac)
 
 Funiki - air conditioningEstablished companyVietnamWall, standing and ceiling air conditioners, freezers and coolers under the Funiki and Hoa Phat brands.
 
@@ -1295,7 +1295,7 @@ Households
 
 [Funiki - own website ](https://funiki.com.vn/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/funiki/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/funiki/) · [Questions to ask](#q-efficient-ac)
 
 Gradient - window heat pumpStart-upUnited StatesA window heat pump that heats and cools and plugs into a standard outlet.
 
@@ -1313,7 +1313,7 @@ Households
 
 [Gradient - own website ](https://www.gradientcomfort.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/gradient/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/gradient/) · [Questions to ask](#q-efficient-ac)
 
 Gree Electric AppliancesEstablished companyChinaRoom or commercial air-conditioning equipment from the named supplier’s published cooling catalogue.
 
@@ -1327,7 +1327,7 @@ People using cooled spaces
 
 [Gree - original source ](https://global.gree.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/gree/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/gree/) · [Questions to ask](#q-efficient-ac)
 
 Gree IndonesiaEstablished companyIndonesiaAir conditioners, tower air coolers and mist fans sold in Indonesia, promoted against hot, stuffy rooms.
 
@@ -1345,7 +1345,7 @@ Households
 
 [Gree Indonesia - own website ](https://gree.co.id/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/gree-id/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/gree-id/) · [Questions to ask](#q-efficient-ac)
 
 Haier - India cooling businessEstablished companyIndiaRoom or commercial air-conditioning equipment from the named supplier’s published cooling catalogue.
 
@@ -1359,7 +1359,7 @@ People using cooled spaces
 
 [Haier - original source ](https://www.haier.com/in/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/haier/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/haier/) · [Questions to ask](#q-efficient-ac)
 
 Haier Pakistan - air conditioningEstablished companyPakistanInverter air conditioners for the Pakistan market, including a model the company presents as built for Pakistan's summers and unstable grid.
 
@@ -1377,7 +1377,7 @@ Households
 
 [Haier Pakistan - own website ](https://www.haier.com/pk/about-haier/news/20261128_297099.shtml)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/haier-pk/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/haier-pk/) · [Questions to ask](#q-efficient-ac)
 
 Haier Thailand - air conditioningEstablished companyThailandInverter and solar-assisted air conditioners for the Thai market.
 
@@ -1395,7 +1395,7 @@ Households
 
 [Haier Thailand - own website ](https://www.haier.com/th/air-conditioners/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/haier-th/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/haier-th/) · [Questions to ask](#q-efficient-ac)
 
 Hayleys Fentons - air conditioning and ventilationEstablished companySri LankaDesign and installation of air-conditioning and ventilation systems for buildings in Sri Lanka.
 
@@ -1413,7 +1413,7 @@ Employers and businesses
 
 [Hayleys Fentons - own website ](https://hayleysfentons.com/air-conditioning-and-ventilation/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/hayleys-fentons/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/hayleys-fentons/) · [Questions to ask](#q-efficient-ac)
 
 Himstar - air conditionersEstablished companyNepalAir conditioners among its appliances sold in Nepal.
 
@@ -1431,7 +1431,7 @@ Households
 
 [Himstar - own website ](https://himstar.com.np/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/himstar-np/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/himstar-np/) · [Questions to ask](#q-efficient-ac)
 
 Johnson Controls - HVAC equipmentEstablished companyRoom or commercial air-conditioning equipment from the named supplier’s published cooling catalogue.
 
@@ -1449,7 +1449,7 @@ No complete country deployment list checked. No independently checked current us
 
 [Johnson Controls - original source ](https://www.johnsoncontrols.com/hvac-equipment)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/jci/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/jci/) · [Questions to ask](#q-efficient-ac)
 
 Koppel - air conditioningEstablished companyPhilippinesInverter wall-mounted air conditioners for the Philippine market.
 
@@ -1467,7 +1467,7 @@ Households
 
 [Koppel - own website ](https://koppel.ph/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/koppel/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/koppel/) · [Questions to ask](#q-efficient-ac)
 
 LG Electronics - India AC businessEstablished companyIndiaRoom or commercial air-conditioning equipment from the named supplier’s published cooling catalogue.
 
@@ -1481,7 +1481,7 @@ People using cooled spaces
 
 [LG - original source ](https://www.lg.com/in/air-conditioners/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/lg/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/lg/) · [Questions to ask](#q-efficient-ac)
 
 Midea - air conditioningEstablished companyRoom or commercial air-conditioning equipment from the named supplier’s published cooling catalogue.
 
@@ -1499,7 +1499,7 @@ No complete country deployment list checked. No independently checked current us
 
 [Midea - original source ](https://www.midea.com/global)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/midea/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/midea/) · [Questions to ask](#q-efficient-ac)
 
 Mitsubishi Electric - India AC businessEstablished companyIndiaRoom or commercial air-conditioning equipment from the named supplier’s published cooling catalogue.
 
@@ -1513,7 +1513,7 @@ People using cooled spaces
 
 [Mitsubishi Electric India HVAC - original source ](https://in.mitsubishielectric.com/en/products-solutions/air-conditioning/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/mitsubishi/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/mitsubishi/) · [Questions to ask](#q-efficient-ac)
 
 Nagakawa - air conditioningEstablished companyVietnamInverter and central air conditioners made in Vietnam for homes and commercial buildings.
 
@@ -1531,7 +1531,7 @@ Households
 
 [Nagakawa - own website ](https://nagakawa.com.vn/dieu-hoa-thuong-mai)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/nagakawa/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/nagakawa/) · [Questions to ask](#q-efficient-ac)
 
 Onida - air conditioningEstablished companyIndiaInverter air conditioners for Indian homes.
 
@@ -1549,7 +1549,7 @@ Households
 
 [Onida - own website ](https://onida.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/onida/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/onida/) · [Questions to ask](#q-efficient-ac)
 
 Orient Electronics - Pakistan air conditioningEstablished companyPakistanInverter air conditioners for the Pakistan market.
 
@@ -1567,7 +1567,7 @@ Households
 
 [Orient Electronics - own website ](https://www.orient.com.pk/air-conditioners.html)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/orient-pk/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/orient-pk/) · [Questions to ask](#q-efficient-ac)
 
 Panasonic - India AC businessEstablished companyIndiaRoom or commercial air-conditioning equipment from the named supplier’s published cooling catalogue.
 
@@ -1581,7 +1581,7 @@ People using cooled spaces
 
 [Panasonic - original source ](https://www.panasonic.com/in/consumer/air-conditioners.html)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/panasonic/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/panasonic/) · [Questions to ask](#q-efficient-ac)
 
 Polytron - air conditioning and fansEstablished companyIndonesiaSplit and multi-split air conditioners, air coolers and fans for the Indonesian market.
 
@@ -1599,7 +1599,7 @@ Households
 
 [Polytron - own website ](https://polytron.co.id/kategori-produk/home-appliances/air-conditioner/tipe-ac/split)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/polytron/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/polytron/) · [Questions to ask](#q-efficient-ac)
 
 Reetech - Vietnam air conditioningEstablished companyVietnamWall-mounted, multi-split, VRF, fan-coil and chiller cooling product families.
 
@@ -1613,7 +1613,7 @@ Building occupants and workers
 
 [Reetech Vietnam - original source ](https://reetech.com.vn/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/reetech/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/reetech/) · [Questions to ask](#q-efficient-ac)
 
 Saijo DenkiEstablished companyThailandAir conditioners made in Thailand, sold as energy saving.
 
@@ -1631,7 +1631,7 @@ Households
 
 [Saijo Denki - own website ](https://www.saijo-denki.co.th/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/saijo-denki/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/saijo-denki/) · [Questions to ask](#q-efficient-ac)
 
 Sharp Indonesia - air conditioningEstablished companyIndonesiaSplit, cassette and portable air conditioners for the Indonesian market.
 
@@ -1649,7 +1649,7 @@ Households
 
 [Sharp Indonesia - own website ](https://id.sharp/products/split)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/sharp-id/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/sharp-id/) · [Questions to ask](#q-efficient-ac)
 
 TCL Pakistan - air conditioningEstablished companyPakistanInverter air conditioners for Pakistan, with models the company says keep full capacity in high temperatures.
 
@@ -1667,7 +1667,7 @@ Households
 
 [TCL Pakistan - own website ](https://www.tcl.com/pk/en/air-conditioners)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/tcl-pk/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/tcl-pk/) · [Questions to ask](#q-efficient-ac)
 
 Trane - India commercial HVACEstablished companyIndiaRoom or commercial air-conditioning equipment from the named supplier’s published cooling catalogue.
 
@@ -1681,7 +1681,7 @@ People using cooled spaces
 
 [Trane Technologies - original source ](https://www.trane.com/commercial/asia-pacific/in/en.html)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/trane/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/trane/) · [Questions to ask](#q-efficient-ac)
 
 Transcom Digital - air conditionersEstablished companyBangladeshA retailer selling residential and commercial air conditioners in Bangladesh, with installation and brand warranty.
 
@@ -1699,7 +1699,7 @@ Households
 
 [Transcom Digital - own website ](https://transcomdigital.com/air-conditioner)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/transcom-digital/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/transcom-digital/) · [Questions to ask](#q-efficient-ac)
 
 Vision Electronics (RFL) - cooling appliancesEstablished companyBangladeshCooling appliances, including air conditioners and refrigerators, made and sold in Bangladesh under the Vision brand.
 
@@ -1717,7 +1717,7 @@ Households
 
 [Vision Electronics (RFL) - own website ](https://www.rflbd.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/vision-rfl/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/vision-rfl/) · [Questions to ask](#q-efficient-ac)
 
 VoltasEstablished companyIndiaRoom or commercial air-conditioning equipment from the named supplier’s published cooling catalogue.
 
@@ -1735,7 +1735,7 @@ People using cooled spaces
 
 [Voltas - original source ](https://www.voltas.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/voltas/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/voltas/) · [Questions to ask](#q-efficient-ac)
 
 Walton - Bangladesh air conditioningEstablished companyBangladeshSplit and commercial/industrial air-conditioning products listed for the Bangladesh market.
 
@@ -1749,7 +1749,7 @@ People using cooled premises
 
 [Walton Bangladesh - original source ](https://waltonbd.com/air-conditioner)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/walton/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/walton/) · [Questions to ask](#q-efficient-ac)
 
 Windmill - window air conditionersStart-upUnited StatesWindow air conditioners sold direct to households, with an app.
 
@@ -1767,7 +1767,7 @@ Households
 
 [Windmill - own website ](https://windmillair.com/products/the-windmill-ac)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/windmill/) · [Questions to ask](#q-efficient-ac)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/windmill/) · [Questions to ask](#q-efficient-ac)
 
 ## Safe servicing of cooling gases 3
 
@@ -1796,7 +1796,7 @@ Employers and businesses
 
 [A-Gas - own website ](https://www.agas.com/products-and-services/refrigerant-recovery-services/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/a-gas/) · [Questions to ask](#q-refrigerant-services)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/a-gas/) · [Questions to ask](#q-refrigerant-services)
 
 RecoolitStart-upIndonesiaRecovery of used refrigerant gas from air conditioners and its destruction, with records of equipment, servicing, recovered gas and end-of-life treatment, financed by carbon credits.
 
@@ -1814,7 +1814,7 @@ Several payers
 
 [Recoolit - own website ](https://www.recoolit.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/recoolit/) · [Questions to ask](#q-refrigerant-services)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/recoolit/) · [Questions to ask](#q-refrigerant-services)
 
 TradewaterSmall or medium businessUnited StatesCollection and destruction of old refrigerants and halons, financed through carbon credits.
 
@@ -1832,7 +1832,7 @@ Several payers
 
 [Tradewater - own website ](https://tradewater.co/refrigerant-solutions)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/tradewater/) · [Questions to ask](#q-refrigerant-services)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/tradewater/) · [Questions to ask](#q-refrigerant-services)
 
 ## Shared cooling networks 6
 
@@ -1857,7 +1857,7 @@ Occupants and facility users
 
 [ENGIE - original source ](https://www.engie-sea.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/engie/) · [Questions to ask](#q-district-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/engie/) · [Questions to ask](#q-district-cooling)
 
 KaerSmall or medium businessSingapore, Malaysia, Indonesia, IndiaKaer Air cooling-as-a-service, including central plants and associated operation and maintenance.
 
@@ -1871,7 +1871,7 @@ People using contracted buildings
 
 [Kaer - original source ](https://www.kaer.com/services)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/kaer/) · [Questions to ask](#q-district-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/kaer/) · [Questions to ask](#q-district-cooling)
 
 Kirloskar ChillersEstablished companyIndiaCentrifugal, screw and scroll chillers and heat pumps for hospitals, airports, data centres and industry, with rental chillers.
 
@@ -1889,7 +1889,7 @@ Employers and businesses
 
 [Kirloskar Chillers - own website ](https://www.kirloskarchillers.com/data-center-chillers1)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/kirloskar-chillers/) · [Questions to ask](#q-district-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/kirloskar-chillers/) · [Questions to ask](#q-district-cooling)
 
 National Central Cooling Company (Tabreed)Established companyUnited Arab EmiratesDistrict cooling plant development and operation serving contracted buildings.
 
@@ -1903,7 +1903,7 @@ Occupants of connected buildings
 
 [Tabreed - original source ](https://www.tabreed.ae/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/tabreed/) · [Questions to ask](#q-district-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/tabreed/) · [Questions to ask](#q-district-cooling)
 
 Smart JoulesSmall or medium businessIndiaJouleCOOL central cooling services and JoulePAYS/automation efficiency services for hospitals and other large buildings.
 
@@ -1917,7 +1917,7 @@ Patients, staff and building users
 
 [Smart Joules company publication: KIMS Thane cooling, 2026 - original source ](https://www.linkedin.com/posts/smartjoules_bw-healthcare-awards-x-kims-hospital-thane-activity-7464988451843751936-Tk6E)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/smartjoules/) · [Questions to ask](#q-district-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/smartjoules/) · [Questions to ask](#q-district-cooling)
 
 SP Group - district/centralised coolingEstablished companySingapore, ChinaDistrict and distributed cooling, with operating Singapore and Chongqing examples described.
 
@@ -1935,7 +1935,7 @@ People using connected premises
 
 [SP district cooling - original source ](https://www.spgroup.com.sg/sustainable-energy-solutions/district-cooling-and-heating)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/spgroup/) · [Questions to ask](#q-district-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/spgroup/) · [Questions to ask](#q-district-cooling)
 
 ## Cold storage for food and medicine 31
 
@@ -1960,7 +1960,7 @@ Produce sellers and food buyers
 
 [ColdHubs - original source ](https://coldhubs.com/our-solution/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/coldhubs/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/coldhubs/) · [Questions to ask](#q-cold-chains)
 
 ColdspaceSmall or medium businessIndonesiaCold storage, refrigerated transport and fulfilment services with Indonesian facilities listed on its site.
 
@@ -1974,7 +1974,7 @@ Temperature-sensitive-product users and sellers
 
 [Coldspace - original source ](https://coldspace.id/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/coldspace/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/coldspace/) · [Questions to ask](#q-cold-chains)
 
 ColdStar LogisticsSmall or medium businessIndiaCold storage, refrigerated transport and monitored handling for food, retail and healthcare across India.
 
@@ -1992,7 +1992,7 @@ Employers and businesses
 
 [ColdStar Logistics - own website ](https://coldstarlogistics.com/industries/ambient-transport-and-logistics-service/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/coldstar/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/coldstar/) · [Questions to ask](#q-cold-chains)
 
 CoolCrop TechnologiesSmall or medium businessIndiaDecentralised cold-storage rooms for horticulture and farm-gate collection.
 
@@ -2006,7 +2006,7 @@ Farmers and produce-market participants
 
 [CoolCrop - original source ](https://coolcrop.in/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/coolcrop/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/coolcrop/) · [Questions to ask](#q-cold-chains)
 
 Crystal Group - cold chainEstablished companyIndiaRefrigerated containers, portable cold storage, cold rooms and temperature-controlled warehousing, to rent or buy.
 
@@ -2024,7 +2024,7 @@ Employers and businesses
 
 [Crystal Group - own website ](https://www.crystalgroup.in/store/reefer-containers/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/onkar-crystal/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/onkar-crystal/) · [Questions to ask](#q-cold-chains)
 
 Devidayal Solar SolutionsSmall or medium businessIndiaSolar refrigeration and livelihood-linked cold-chain solutions, with pay-as-you-go and finance routes advertised.
 
@@ -2038,7 +2038,7 @@ Small enterprises and food-chain users
 
 [Devidayal Solar Solutions - original source ](https://ddsolar.in/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/devidayal/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/devidayal/) · [Questions to ask](#q-cold-chains)
 
 DIMO - refrigeration solutionsEstablished companySri LankaRefrigeration solutions among its engineering businesses in Sri Lanka.
 
@@ -2056,7 +2056,7 @@ Employers and businesses
 
 [DIMO - own website ](https://www.dimolanka.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/dimo/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/dimo/) · [Questions to ask](#q-cold-chains)
 
 Ecozen - EcofrostStart-upIndiaSolar-powered modular cold storage with thermal storage for horticultural produce.
 
@@ -2070,7 +2070,7 @@ Growers and produce sellers
 
 [Ecozen - original source ](https://www.ecozensolutions.com/ecofrost)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/ecozen/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/ecozen/) · [Questions to ask](#q-cold-chains)
 
 FreshBoxStart-upKenyaA network of cold storage for fresh produce across Africa, with solar and grid-powered facilities rented by the kilogram.
 
@@ -2088,7 +2088,7 @@ Households
 
 [FreshBox - own website ](https://www.freshbox.co.ke/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/freshbox-ke/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/freshbox-ke/) · [Questions to ask](#q-cold-chains)
 
 Godrej Enterprises - commercial appliancesEstablished companyIndiaCommercial refrigeration equipment for food and other temperature-controlled applications.
 
@@ -2102,7 +2102,7 @@ Food sellers, cold-chain customers and end users
 
 [Godrej Appliances - original source ](https://www.godrejenterprises.com/commercial-appliances)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/godrej/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/godrej/) · [Questions to ask](#q-cold-chains)
 
 InficoldStart-upIndiaSolar cold rooms and refrigeration using integrated thermal storage.
 
@@ -2116,7 +2116,7 @@ Producers and food-chain users
 
 [Inficold - original source ](https://www.inficold.com/products/solar-cold-storage)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/inficold/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/inficold/) · [Questions to ask](#q-cold-chains)
 
 InspiraFarms CoolingSmall or medium businessCold rooms, pre-cooling, packhouses and related post-harvest cooling services for agricultural businesses.
 
@@ -2134,7 +2134,7 @@ No complete country deployment list checked. No independently checked current us
 
 [InspiraFarms - original source ](https://www.inspirafarms.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/inspirafarms/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/inspirafarms/) · [Questions to ask](#q-cold-chains)
 
 Keep IT CoolSocial enterpriseKenyaCold-chain and distribution services linking fish and other food producers to markets.
 
@@ -2148,7 +2148,7 @@ Fishers, farmers, vendors and food buyers
 
 [Keep IT Cool - original source ](https://keepitcool.africa/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/keepitcool/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/keepitcool/) · [Questions to ask](#q-cold-chains)
 
 Kirloskar Pneumatic - refrigeration and air conditioningEstablished companyIndiaAir-conditioning and refrigeration compressors and packages for cold storage, process cooling and buildings.
 
@@ -2166,7 +2166,7 @@ Employers and businesses
 
 [Kirloskar Pneumatic - own website ](https://www.kirloskarpneumatic.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/kirloskar-pneumatic/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/kirloskar-pneumatic/) · [Questions to ask](#q-cold-chains)
 
 KoolboksSmall or medium businessNG, FranceSolar-powered freezer systems with pay-as-you-go purchasing routes.
 
@@ -2180,7 +2180,7 @@ Enterprise owners and their customers
 
 [Koolboks - original source ](https://www.koolboks.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/koolboks/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/koolboks/) · [Questions to ask](#q-cold-chains)
 
 Kooltech EngineeringSmall or medium businessPakistanCold-room and refrigeration design, manufacture, installation and after-sales support.
 
@@ -2194,7 +2194,7 @@ Users of temperature-sensitive food and medicines
 
 [Kooltech refrigerants - original source ](https://www.kooltecheng.com/refrigeration-equipment/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/kooltech/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/kooltech/) · [Questions to ask](#q-cold-chains)
 
 New Leaf Dynamic TechnologiesSmall or medium businessIndiaGreenCHILL biomass-powered refrigeration for farm and food-storage applications.
 
@@ -2208,7 +2208,7 @@ Growers and food sellers
 
 [New Leaf Dynamic - original source ](https://www.newleafdynamic.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/newleaf/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/newleaf/) · [Questions to ask](#q-cold-chains)
 
 Paxel - cold-chain servicesSmall or medium businessIndonesiaDelivery and fulfilment with documented same-day cold-chain services, refrigerated vehicles and transit cold storage.
 
@@ -2222,7 +2222,7 @@ Food sellers and recipients
 
 [Paxel cold chain - original source ](https://east.vc/news/insights/exploring-southeast-asias-logistics-horizon)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/paxel/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/paxel/) · [Questions to ask](#q-cold-chains)
 
 Phaesun - SelfChill/off-grid coolingEstablished companyGermanyOff-grid cooling and SelfChill-related cold-chain solutions described alongside solar power equipment.
 
@@ -2240,7 +2240,7 @@ No complete country deployment list checked. No independently checked current us
 
 [Phaesun - original source ](https://www.phaesun.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/phaesun/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/phaesun/) · [Questions to ask](#q-cold-chains)
 
 Promethean Power SystemsSmall or medium businessIndia, Bangladesh, Sri Lanka, TZ and moreMilk chilling systems using thermal storage; its company history also describes subscription chilling and dairy-linked farmer services.
 
@@ -2254,7 +2254,7 @@ Milk producers and milk buyers
 
 [Promethean Power Systems - original source ](https://promethean-power.com/about-us/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/promethean/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/promethean/) · [Questions to ask](#q-cold-chains)
 
 Rockwell IndustriesSmall or medium businessIndiaCommercial and medical refrigeration: freezers, visi coolers and refrigeration for dairy, frozen food and medical uses.
 
@@ -2272,7 +2272,7 @@ Employers and businesses
 
 [Rockwell Industries - own website ](https://www.rockwell.co.in/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/rockwell/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/rockwell/) · [Questions to ask](#q-cold-chains)
 
 RukartSocial enterpriseIndiaSubjee Cooler and related produce-storage products using water-based evaporative cooling.
 
@@ -2286,7 +2286,7 @@ Small producers and vendors
 
 [Rukart - original source ](https://rukart.co/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/rukart/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/rukart/) · [Questions to ask](#q-cold-chains)
 
 SCGJWD - cold chainEstablished companyThailandTemperature-controlled logistics: cold storage, refrigerated transport and cold chain management.
 
@@ -2304,7 +2304,7 @@ Employers and businesses
 
 [SCGJWD - own website ](https://www.scgjwd.com/services/industry/cold-chain)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/scgjwd/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/scgjwd/) · [Questions to ask](#q-cold-chains)
 
 SokoFreshSocial enterpriseKenya, MG, SCSolar cold storage, collection and market-access services for horticulture.
 
@@ -2318,7 +2318,7 @@ Growers and food-market participants
 
 [SokoFresh - original source ](https://sokofresh.co.ke/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/sokofresh/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/sokofresh/) · [Questions to ask](#q-cold-chains)
 
 Stellapps - cold chain managementStart-upIndiaMonitoring and control of milk chilling centres and dairy cold chains.
 
@@ -2336,7 +2336,7 @@ Employers and businesses
 
 [Stellapps - own website ](https://www.stellapps.com/contrak/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/stellapps/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/stellapps/) · [Questions to ask](#q-cold-chains)
 
 SunDanzerSmall or medium businessSolar household/freezer and medical refrigeration products.
 
@@ -2354,7 +2354,7 @@ No complete country deployment list checked. No independently checked current us
 
 [SunDanzer - original source ](https://sundanzer.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/sundanzer/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/sundanzer/) · [Questions to ask](#q-cold-chains)
 
 SuperkulStart-upIndonesiaChilled last-mile and mid-mile delivery for temperature-sensitive products.
 
@@ -2368,7 +2368,7 @@ Sellers and recipients of chilled products
 
 [Superkul - original source ](https://superkul.id/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/superkul/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/superkul/) · [Questions to ask](#q-cold-chains)
 
 Tan90 Thermal SolutionsStart-upIndiaPhase-change packs, insulated bags, shippers, thermal panels and blast freezers for food and pharmaceuticals.
 
@@ -2382,7 +2382,7 @@ Recipients of temperature-sensitive food and medicines
 
 [Tan90 - original source ](https://www.tan90thermal.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/tan90/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/tan90/) · [Questions to ask](#q-cold-chains)
 
 TESSOL (Thermal Energy Service Solutions)Small or medium businessIndiaPLUGnCHILL/SWAP cold-distribution systems using electrically charged phase-change storage and insulated compartments.
 
@@ -2396,7 +2396,7 @@ Food and medicine users
 
 [TESSOL tertiary distribution - original source ](https://tessol.in/tertiary-distribution-solutions/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/tessol/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/tessol/) · [Questions to ask](#q-cold-chains)
 
 Transimex - cold storageEstablished companyVietnamLogistics centres with cold and cool storage alongside bonded and distribution warehouses.
 
@@ -2414,7 +2414,7 @@ Employers and businesses
 
 [Transimex - own website ](https://transimex.com.vn/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/transimex/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/transimex/) · [Questions to ask](#q-cold-chains)
 
 Western RefrigerationSmall or medium businessIndiaCommercial refrigeration, including visi coolers, deep freezers and medical refrigeration.
 
@@ -2432,7 +2432,7 @@ Employers and businesses
 
 [Western Refrigeration - own website ](https://westernequipments.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/western-refrigeration/) · [Questions to ask](#q-cold-chains)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/western-refrigeration/) · [Questions to ask](#q-cold-chains)
 
 ## Cooling for workers 8
 
@@ -2461,7 +2461,7 @@ Employers and businesses
 
 [Coolcore - own website ](https://coolcore.com/en-us/resources/heat-stress)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/coolcore/) · [Questions to ask](#q-personal-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/coolcore/) · [Questions to ask](#q-personal-cooling)
 
 EZCooldownSmall or medium businessPhase-change and evaporative cooling vests and accessory products.
 
@@ -2479,7 +2479,7 @@ No complete country deployment list checked. No independently checked current us
 
 [EZCooldown - original source ](https://www.ezcooldown.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/ezcooldown/) · [Questions to ask](#q-personal-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/ezcooldown/) · [Questions to ask](#q-personal-cooling)
 
 Glacier Tek - cooling vestsSmall or medium businessUnited StatesCooling vests and products for work, sport and medical relief, including relief for heat illness and for people with multiple sclerosis.
 
@@ -2497,7 +2497,7 @@ Households
 
 [Glacier Tek - own website ](https://glaciertek.com/products/oasis-cooling-mat)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/glacier-tek/) · [Questions to ask](#q-personal-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/glacier-tek/) · [Questions to ask](#q-personal-cooling)
 
 INUTEQ - cooling vestsSmall or medium businessNetherlandsEvaporative, phase-change and ventilated cooling vests, with guidance on heat stress.
 
@@ -2515,7 +2515,7 @@ Employers and businesses
 
 [INUTEQ - own website ](https://inuteq.com/products/cooling-vests/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/inuteq/) · [Questions to ask](#q-personal-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/inuteq/) · [Questions to ask](#q-personal-cooling)
 
 Kuchofuku - fan-cooled clothingSmall or medium businessJapanWork clothing with built-in fans that cool the body by evaporating sweat.
 
@@ -2533,7 +2533,7 @@ Employers and businesses
 
 [Kuchofuku - own website ](https://9229.co.jp/lp/evaporative-cooling/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/kuchofuku/) · [Questions to ask](#q-personal-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/kuchofuku/) · [Questions to ask](#q-personal-cooling)
 
 Polar Products - body coolingSmall or medium businessUnited StatesBody cooling vests and accessories, including products for people with medical heat intolerance and multiple sclerosis.
 
@@ -2551,7 +2551,7 @@ Households
 
 [Polar Products - own website ](https://polarproducts.com/pages/medical-heat-intolerance)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/polar-products/) · [Questions to ask](#q-personal-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/polar-products/) · [Questions to ask](#q-personal-cooling)
 
 Qore PerformanceSmall or medium businessUnited StatesICEPLATE wearable ice/water cooling and hydration products used in work and other demanding settings.
 
@@ -2565,7 +2565,7 @@ Wearers and work crews
 
 [Qore Performance - original source ](https://www.qoreperformance.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/qore/) · [Questions to ask](#q-personal-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/qore/) · [Questions to ask](#q-personal-cooling)
 
 TechNicheSmall or medium businessEvaporative and phase-change cooling garments for workers and other heat-exposed users.
 
@@ -2583,7 +2583,7 @@ No complete country deployment list checked. No independently checked current us
 
 [TechNiche - original source ](https://techniche-intl.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/techniche/) · [Questions to ask](#q-personal-cooling)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/techniche/) · [Questions to ask](#q-personal-cooling)
 
 ## Heat sensors 7
 
@@ -2612,7 +2612,7 @@ Cities and public agencies
 
 [Airveda - own website ](https://www.airveda.com/airveda-weather-station)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/airveda/) · [Questions to ask](#q-heat-sensing)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/airveda/) · [Questions to ask](#q-heat-sensing)
 
 AurassureStart-upIndiaWeather and climate monitoring with AI analysis: temperature, humidity, rainfall and wind, for cities and enterprises.
 
@@ -2630,7 +2630,7 @@ Cities and public agencies
 
 [Aurassure - own website ](https://aurassure.com/weather-and-climate-intelligence/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/aurassure/) · [Questions to ask](#q-heat-sensing)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/aurassure/) · [Questions to ask](#q-heat-sensing)
 
 BodytrakSmall or medium businessWearable physiological monitoring and alerts for heat-exposed work.
 
@@ -2648,7 +2648,7 @@ No complete country deployment list checked. No independently checked current us
 
 [Bodytrak - original source ](https://bodytrak.co/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/bodytrak/) · [Questions to ask](#q-heat-sensing)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/bodytrak/) · [Questions to ask](#q-heat-sensing)
 
 Epicore BiosystemsSmall or medium businessUnited StatesSweat, hydration and skin-based wearable monitoring for work and other high-heat activities.
 
@@ -2666,7 +2666,7 @@ No complete country deployment list checked. No independently checked current us
 
 [Epicore Biosystems - original source ](https://epicorebiosystems.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/epicore/) · [Questions to ask](#q-heat-sensing)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/epicore/) · [Questions to ask](#q-heat-sensing)
 
 Nielsen-Kellerman - Kestrel heat instrumentsEstablished companyUnited StatesKestrel 5400 portable WBGT and heat-stress instrumentation.
 
@@ -2684,7 +2684,7 @@ People whose environments are assessed
 
 [Nielsen-Kellerman Kestrel - original source ](https://kestrelinstruments.com/kestrel-5400-heat-stress-tracker)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/kestrel/) · [Questions to ask](#q-heat-sensing)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/kestrel/) · [Questions to ask](#q-heat-sensing)
 
 Oizom - weather monitoringStart-upIndiaAutomatic weather stations measuring temperature and wind, alongside air quality monitors.
 
@@ -2702,7 +2702,7 @@ Cities and public agencies
 
 [Oizom - own website ](https://oizom.com/product/weathercom-automatic-weather-station/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/oizom/) · [Questions to ask](#q-heat-sensing)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/oizom/) · [Questions to ask](#q-heat-sensing)
 
 TSI - QUESTemp instrumentsEstablished companyUnited StatesQUESTemp WBGT area heat-stress monitors and associated data-management tools.
 
@@ -2720,7 +2720,7 @@ No complete country deployment list checked. No independently checked current us
 
 [TSI heat stress - original source ](https://tsi.com/indoor-environments/products/heat-stress-monitors)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/tsi/) · [Questions to ask](#q-heat-sensing)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/tsi/) · [Questions to ask](#q-heat-sensing)
 
 ## Heat warnings and data 6
 
@@ -2749,7 +2749,7 @@ Employers and businesses
 
 [Ambee - own website ](https://www.getambee.com/api/weather)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/ambee/) · [Questions to ask](#q-heat-data-warnings)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/ambee/) · [Questions to ask](#q-heat-data-warnings)
 
 Climate XSmall or medium businessUnited KingdomPhysical-climate risk and adaptation analysis, explicitly including extreme heat in asset-risk modelling.
 
@@ -2763,7 +2763,7 @@ Institutional clients and people affected by their investment decisions
 
 [ClimateX funding - original source ](https://www.climate-x.com/articles/press-releases/series-a)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/climatex/) · [Questions to ask](#q-heat-data-warnings)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/climatex/) · [Questions to ask](#q-heat-data-warnings)
 
 Jupiter IntelligenceSmall or medium businessUnited StatesClimate-risk analysis; its HeatScore manual documents urban heat, hot-day frequency and heat-index modelling.
 
@@ -2775,7 +2775,7 @@ Asset owners, financial institutions, utilities and public authorities
 
 Decision-makers; affected communities only if analysis changes action
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/jupiter/) · [Questions to ask](#q-heat-data-warnings)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/jupiter/) · [Questions to ask](#q-heat-data-warnings)
 
 MeteomaticsSmall or medium businessSwitzerlandA weather API with severe-weather indicators including temperature extremes, and weather alerts by e-mail or SMS.
 
@@ -2793,7 +2793,7 @@ Employers and businesses
 
 [Meteomatics - own website ](https://www.meteomatics.com/en/weather-api/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/meteomatics/) · [Questions to ask](#q-heat-data-warnings)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/meteomatics/) · [Questions to ask](#q-heat-data-warnings)
 
 Tomorrow.io - WBGT dataSmall or medium businessPremium WBGT weather-data layer and weather-intelligence services.
 
@@ -2811,7 +2811,7 @@ No complete country deployment list checked. No independently checked current us
 
 [Tomorrow.io - original source ](https://support.tomorrow.io/hc/en-us/articles/38449597664532-Wet-Bulb-Globe-Temperature-WBGT-Premium-Layer)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/tomorrow/) · [Questions to ask](#q-heat-data-warnings)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/tomorrow/) · [Questions to ask](#q-heat-data-warnings)
 
 XDI (Cross Dependency Initiative)Small or medium businessAsset-level climate-risk analysis; the Hub documentation includes extreme-heat risk information.
 
@@ -2829,7 +2829,7 @@ No complete country deployment list checked. No independently checked current us
 
 [XDI heat - original source ](https://xdi.systems/hub)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/xdi/) · [Questions to ask](#q-heat-data-warnings)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/xdi/) · [Questions to ask](#q-heat-data-warnings)
 
 ## Drinking water in the heat 2
 
@@ -2858,7 +2858,7 @@ Employers and businesses
 
 [Blue Star - own website ](https://www.bluestarindia.com/products/water-coolers)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/blue-star-water/) · [Questions to ask](#q-heat-water-services)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/blue-star-water/) · [Questions to ask](#q-heat-water-services)
 
 ElanproSmall or medium businessIndiaCommercial stainless steel water coolers, alongside commercial refrigeration and pharmacy and vaccine coolers.
 
@@ -2876,7 +2876,7 @@ Employers and businesses
 
 [Elanpro - own website ](https://elanpro.net/category/water-cooler)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/elanpro/) · [Questions to ask](#q-heat-water-services)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/elanpro/) · [Questions to ask](#q-heat-water-services)
 
 ## Workplace heat safety 3
 
@@ -2905,7 +2905,7 @@ Employers and businesses
 
 [Ergodyne - own website ](https://www.ergodyne.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/ergodyne/) · [Questions to ask](#q-workplace-heat-services)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/ergodyne/) · [Questions to ask](#q-workplace-heat-services)
 
 KenzenStart-upUnited StatesWearable monitoring with predictive insights so employers can intervene before heat stress puts workers at risk.
 
@@ -2923,7 +2923,7 @@ Employers and businesses
 
 [Kenzen - own website ](https://kenzen.com/heat-stress-illness-prevention/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/kenzen/) · [Questions to ask](#q-workplace-heat-services)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/kenzen/) · [Questions to ask](#q-workplace-heat-services)
 
 PortacoolSmall or medium businessUnited StatesPortable evaporative coolers for worksites, warehouses and other hot open spaces.
 
@@ -2941,7 +2941,7 @@ Employers and businesses
 
 [Portacool - own website ](https://www.portacool.com/products/apex-series/apex-500-portable-evaporative-coolers/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/portacool/) · [Questions to ask](#q-workplace-heat-services)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/portacool/) · [Questions to ask](#q-workplace-heat-services)
 
 ## Heat-tolerant farming 3
 
@@ -2970,7 +2970,7 @@ Households
 
 [Mahyco - own website ](https://www.mahyco.com/climate-smart-agriculture.html)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/mahyco/) · [Questions to ask](#q-heat-resilient-agriculture)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/mahyco/) · [Questions to ask](#q-heat-resilient-agriculture)
 
 Netafim - greenhouse coolingEstablished companyIsraelClimate-controlled greenhouse systems, including cooling systems with pads and fans and screen systems.
 
@@ -2988,7 +2988,7 @@ Households
 
 [Netafim - own website ](https://www.netafim.com/en/greenhouse/greenhouse-technology/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/netafim/) · [Questions to ask](#q-heat-resilient-agriculture)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/netafim/) · [Questions to ask](#q-heat-resilient-agriculture)
 
 Rivulis - greenhouse foggersEstablished companyIsraelFoggers and misters that the company describes as a solution for cooling and humidifying greenhouses.
 
@@ -3006,7 +3006,7 @@ Households
 
 [Rivulis - own website ](https://www.rivulis.com/category_product/products/sprinklers-jets/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/rivulis/) · [Questions to ask](#q-heat-resilient-agriculture)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/rivulis/) · [Questions to ask](#q-heat-resilient-agriculture)
 
 ## Heat-ready health care 8
 
@@ -3035,7 +3035,7 @@ No complete country deployment list checked. No independently checked current us
 
 [B Medical Systems - original source ](https://www.bmedicalsystems.com/en/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/bmedical/) · [Questions to ask](#q-heat-ready-healthcare)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/bmedical/) · [Questions to ask](#q-heat-ready-healthcare)
 
 CoolarStart-upGermanyMedical refrigerators that run on warm water from solar heat instead of electricity.
 
@@ -3053,7 +3053,7 @@ Public and donor programmes
 
 [Coolar - own website ](https://coolar.co/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/coolar/) · [Questions to ask](#q-heat-ready-healthcare)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/coolar/) · [Questions to ask](#q-heat-ready-healthcare)
 
 Coolfinity MedicalSmall or medium businessMedical refrigerators using thermal holdover intended to maintain product temperatures during interrupted power.
 
@@ -3071,7 +3071,7 @@ No complete country deployment list checked. No independently checked current us
 
 [Coolfinity about - original source ](https://coolfinity.com/about-us/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/coolfinity/) · [Questions to ask](#q-heat-ready-healthcare)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/coolfinity/) · [Questions to ask](#q-heat-ready-healthcare)
 
 DulasSmall or medium businessNG, India, United KingdomSolar vaccine refrigeration, including reported health-programme and boat-clinic applications.
 
@@ -3085,7 +3085,7 @@ Patients and vaccination programmes
 
 [Dulas - original source ](https://dulas.org.uk/solar-refrigeration-for-hiv-aids-programmes-in-nigeriasolar/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/dulas/) · [Questions to ask](#q-heat-ready-healthcare)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/dulas/) · [Questions to ask](#q-heat-ready-healthcare)
 
 Haier BiomedicalEstablished companyChinaVaccine storage and transport: pharmacy refrigerators, freezers and active and passive transport coolers.
 
@@ -3103,7 +3103,7 @@ Public and donor programmes
 
 [Haier Biomedical - own website ](https://www.haiermedical.com/solutions/u-vaccine-network.html)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/haier-biomedical/) · [Questions to ask](#q-heat-ready-healthcare)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/haier-biomedical/) · [Questions to ask](#q-heat-ready-healthcare)
 
 Nexleaf Analytics - vaccine cold chainNon-profit organisationUnited StatesSensors and data that monitor vaccine refrigerators, so health systems can stop vaccines being damaged by temperature.
 
@@ -3121,7 +3121,7 @@ Public and donor programmes
 
 [Nexleaf Analytics - own website ](https://www.nexleaf.org/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/nexleaf/) · [Questions to ask](#q-heat-ready-healthcare)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/nexleaf/) · [Questions to ask](#q-heat-ready-healthcare)
 
 Pluss Advanced TechnologiesSmall or medium businessIndiaPhase change materials, including a neonate cooler for treating newborns and temperature-controlled packaging for pharmaceuticals and food.
 
@@ -3139,7 +3139,7 @@ Public and donor programmes
 
 [Pluss Advanced Technologies - own website ](https://www.pluss.co.in/business-areas/life-sciences-and-healthcare/miracradle/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/pluss/) · [Questions to ask](#q-heat-ready-healthcare)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/pluss/) · [Questions to ask](#q-heat-ready-healthcare)
 
 Vestfrost Solutions - vaccine cold chainEstablished companyDenmarkMedical refrigerators and freezers, including solar direct-drive vaccine refrigerators, for clinics and hospitals.
 
@@ -3157,7 +3157,7 @@ Public and donor programmes
 
 [Vestfrost Solutions - own website ](https://www.vestfrostsolutions.com/biomedical/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/vestfrost/) · [Questions to ask](#q-heat-ready-healthcare)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/vestfrost/) · [Questions to ask](#q-heat-ready-healthcare)
 
 ## Power for cooling 6
 
@@ -3186,7 +3186,7 @@ No complete country deployment list checked. No independently checked current us
 
 [75F - original source ](https://www.75f.io/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/75f/) · [Questions to ask](#q-cooling-power-flexibility)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/75f/) · [Questions to ask](#q-cooling-power-flexibility)
 
 Azendian SolutionsSmall or medium businessSingaporeEVOLV building analysis and optimisation, including Heating, ventilation and air conditioning operation.
 
@@ -3200,7 +3200,7 @@ Building occupants and facility managers
 
 [Azendian Solutions - original source ](https://azendian.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/azendian/) · [Questions to ask](#q-cooling-power-flexibility)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/azendian/) · [Questions to ask](#q-cooling-power-flexibility)
 
 Barghest Building Performance (bbp)Small or medium businessSingaporeHeating, ventilation and air conditioning optimisation and selected equipment upgrades supported through Energy-Savings-as-a-Service.
 
@@ -3214,7 +3214,7 @@ Building users and facility operators
 
 [bbp acquisition - original source ](https://bbp.sg/actis-acquires-leading-asia-cooling-systems-energy-efficiency-provider-bbp/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/bbp/) · [Questions to ask](#q-cooling-power-flexibility)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/bbp/) · [Questions to ask](#q-cooling-power-flexibility)
 
 BeeBryteSmall or medium businessFrancePredictive control and maintenance for refrigeration and Heating, ventilation and air conditioning equipment.
 
@@ -3228,7 +3228,7 @@ Facility users and cold-chain customers
 
 [BeeBryte - original source ](https://beebryte.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/beebryte/) · [Questions to ask](#q-cooling-power-flexibility)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/beebryte/) · [Questions to ask](#q-cooling-power-flexibility)
 
 SensorFlowSmall or medium businessSingaporeHotel occupancy sensing, room controls and energy-management tools that adjust Heating, ventilation and air conditioning operation.
 
@@ -3242,7 +3242,7 @@ Guests, hotel staff and hotel owners
 
 [SensorFlow - original source ](https://www.sensorflow.co/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/sensorflow/) · [Questions to ask](#q-cooling-power-flexibility)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/sensorflow/) · [Questions to ask](#q-cooling-power-flexibility)
 
 SkyCool SystemsSmall or medium businessUnited StatesRadiative-cooling panels and roof products intended to reduce mechanical cooling loads.
 
@@ -3256,7 +3256,7 @@ People using cooled buildings; equipment operators
 
 [SkyCool Systems - original source ](https://www.skycoolsystems.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/skycool/) · [Questions to ask](#q-cooling-power-flexibility)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/skycool/) · [Questions to ask](#q-cooling-power-flexibility)
 
 ## Heat insurance 9
 
@@ -3285,7 +3285,7 @@ Several payers
 
 [Arbol - own website ](https://www.arbol.io/post/how-ai-is-transforming-agricultural-and-crop-insurance)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/arbol/) · [Questions to ask](#q-heat-insurance)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/arbol/) · [Questions to ask](#q-heat-insurance)
 
 AXA Climate - parametric heat-risk solutionsEstablished companyFranceParametric risk-transfer solutions whose publication explicitly discusses heat-stress triggers.
 
@@ -3303,7 +3303,7 @@ No complete country deployment list checked. No independently checked current us
 
 [AXA heat cover - original source ](https://climate.axa/publications/parametric-insurance-closing-climate-protection-gaps/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/axa/) · [Questions to ask](#q-heat-insurance)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/axa/) · [Questions to ask](#q-heat-insurance)
 
 Bajaj Allianz - weather-based crop insuranceEstablished companyIndiaWeather-based crop insurance that uses weather parameters as indicators, with compensation for crop losses from conditions including heatwaves.
 
@@ -3321,7 +3321,7 @@ Public and donor programmes
 
 [Bajaj Allianz - own website ](https://www.bajajgeneralinsurance.com/weather-based-crop-insurance.html)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/bajaj-allianz-weather/) · [Questions to ask](#q-heat-insurance)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/bajaj-allianz-weather/) · [Questions to ask](#q-heat-insurance)
 
 Blue MarbleSmall or medium businessUnited StatesClimate risk insurance, including parametric cover triggered by data such as temperature thresholds; extreme heat is one of the risks it lists.
 
@@ -3339,7 +3339,7 @@ Several payers
 
 [Blue Marble - own website ](https://bluemarblemicro.com/climate-risk-insurance/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/blue-marble/) · [Questions to ask](#q-heat-insurance)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/blue-marble/) · [Questions to ask](#q-heat-insurance)
 
 Descartes UnderwritingStart-upFranceParametric insurance with measurable triggers such as rainfall or temperature; extreme temperatures are among the risks it lists.
 
@@ -3357,7 +3357,7 @@ Several payers
 
 [Descartes Underwriting - own website ](https://descartesunderwriting.com/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/descartes/) · [Questions to ask](#q-heat-insurance)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/descartes/) · [Questions to ask](#q-heat-insurance)
 
 IBISASmall or medium businessIndia, LuxembourgParametric insurance design/platform services, including Ushma Kavach for heat-related dairy risk.
 
@@ -3371,7 +3371,7 @@ Eligible dairy producers and other policyholders
 
 [IBISA heat - original source ](https://www.ibisa.network/en/blog/ushma-kavach-a-climate-resilient-shield-for-indias-dairy-farmers)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/ibisa/) · [Questions to ask](#q-heat-insurance)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/ibisa/) · [Questions to ask](#q-heat-insurance)
 
 ICICI Lombard - Heat Index CoverEstablished companyIndiaHeat Index Cover described for women associated with SEWA in its FY2025 ESG report.
 
@@ -3385,7 +3385,7 @@ Eligible insured women workers
 
 [ICICI Lombard ESG report FY2025 - original source ](https://www.icicilombard.com/docs/default-source/esg/icici-lombard-esg-report-fy2025.pdf)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/icici/) · [Questions to ask](#q-heat-insurance)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/icici/) · [Questions to ask](#q-heat-insurance)
 
 Igloo - weather index insuranceStart-upSingapore, Indonesia, Vietnam, Thailand and moreParametric weather index insurance for agriculture businesses and farmers, with claims triggered by indices such as rainfall and temperature.
 
@@ -3403,7 +3403,7 @@ Several payers
 
 [Igloo - own website ](https://iglooinsure.com/products/weather-index-insurance/)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/igloo/) · [Questions to ask](#q-heat-insurance)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/igloo/) · [Questions to ask](#q-heat-insurance)
 
 Swiss Re - India extreme-heat coverEstablished companyIndia, SwitzerlandReinsurance/risk-transfer involvement in a documented India extreme-heat insurance initiative.
 
@@ -3417,7 +3417,7 @@ Eligible insured workers via the programme
 
 [Swiss Re - original source ](https://www.swissre.com/our-business/public-sector-solutions/case-studies/india-extreme-heat-cover.html)
 
-[Full record: price, reach, evidence, risks](https://beattheheat.asia/heat-economy/businesses/swissre/) · [Questions to ask](#q-heat-insurance)
+[Full record: price, reach, evidence, risks](https://commonshade.asia/heat-economy/businesses/swissre/) · [Questions to ask](#q-heat-insurance)
 
 ## What the market has not built yet
 
@@ -3439,9 +3439,9 @@ Where this list is thin, there may be room for a business, a public service or a
 - **Timor-Leste**: No business listed yet. No business from this country has been looked for yet.
 - **Nepal**: 1 listed. Fan, air-conditioner, roofing, cold storage and solar businesses in Nepal were searched; most pages could not be checked automatically.
 
-[Ideas for businesses and services](https://beattheheat.asia/heat-economy/opportunities/) · [Tell us about a business](https://beattheheat.asia/join/) · [Funding and support](https://beattheheat.asia/heat-economy/money/)
+[Ideas for businesses and services](https://commonshade.asia/heat-economy/opportunities/) · [Tell us about a business](https://commonshade.asia/join/) · [Funding and support](https://commonshade.asia/heat-economy/money/)
 
-Know a business we have missed? [Tell us](https://beattheheat.asia/join/). Download every record: [spreadsheet (CSV)](https://beattheheat.asia/heat-economy/data/businesses.csv) · [data (JSON)](https://beattheheat.asia/heat-economy/data/businesses.json).
+Know a business we have missed? [Tell us](https://commonshade.asia/join/). Download every record: [spreadsheet (CSV)](https://commonshade.asia/heat-economy/data/businesses.csv) · [data (JSON)](https://commonshade.asia/heat-economy/data/businesses.json).
 
 ---
-Human edition: https://beattheheat.asia/heat-economy/businesses/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-economy/businesses/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

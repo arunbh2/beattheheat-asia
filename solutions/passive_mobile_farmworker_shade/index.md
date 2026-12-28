@@ -1,11 +1,11 @@
 Title: Mobile shaded rest shelters for agricultural workers
-Address: https://beattheheat.asia/solutions/passive_mobile_farmworker_shade/
+Address: https://commonshade.asia/solutions/passive_mobile_farmworker_shade/
 Updated: 2026-12-15
 Licence: CC BY 4.0
 
 > A movable canopy intercepts direct sunlight at a rest location near the work area.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Passive cooling
+[Solutions library](https://commonshade.asia/solutions/) · Passive cooling
 
 # Mobile shaded rest shelters for agricultural workers
 
@@ -101,13 +101,13 @@ Adapt mobility to work patterns, break access to employment/payment arrangements
 
 **Uncertain:** The separate causal contribution or price of shade, transfer to smallholder/informal work and chronic-disease prevention remain unestablished.
 
-Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+Related practical actions: [Outdoor and hot workplaces](https://commonshade.asia/practical/#practical-work) · [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_mobile_farmworker_shade)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=passive_mobile_farmworker_shade)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ---
-Human edition: https://beattheheat.asia/solutions/passive_mobile_farmworker_shade/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/passive_mobile_farmworker_shade/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

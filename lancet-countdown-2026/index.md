@@ -1,5 +1,5 @@
 Title: The Lancet Countdown 2026, for extreme heat in Asia
-Address: https://beattheheat.asia/lancet-countdown-2026/
+Address: https://commonshade.asia/lancet-countdown-2026/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -11,9 +11,9 @@ The decade’s health evidence on heat, read for South and Southeast Asia.
 
 **Read first:** [What it means for health workers](#for-health)
 
-**Then:** [Find the references](https://beattheheat.asia/lancet-countdown-2026/#references)
+**Then:** [Find the references](https://commonshade.asia/lancet-countdown-2026/#references)
 
-[Next stop: How do clinics prepare?](https://beattheheat.asia/practical-actions/)
+[Next stop: How do clinics prepare?](https://commonshade.asia/practical-actions/)
 
 What does the evidence ask of governments?
 
@@ -21,9 +21,9 @@ The report’s targets, and what they mean for national action.
 
 **Read first:** [What it means for national governments](#for-national) · [The targets](#targets)
 
-**Then:** [See the gaps in the evidence](https://beattheheat.asia/lancet-countdown-2026/#blind-spots)
+**Then:** [See the gaps in the evidence](https://commonshade.asia/lancet-countdown-2026/#blind-spots)
 
-[Next stop: What has worked elsewhere?](https://beattheheat.asia/worked-plans/)
+[Next stop: What has worked elsewhere?](https://commonshade.asia/worked-plans/)
 
 What does the evidence say?
 
@@ -31,9 +31,9 @@ Eight numbers, read for the region, with every reference.
 
 **Read first:** [Gaps in the evidence](#blind-spots)
 
-**Then:** [Check a term](https://beattheheat.asia/glossary/)
+**Then:** [Check a term](https://commonshade.asia/glossary/)
 
-[Next stop: How does one harm lead to another?](https://beattheheat.asia/the-web/)
+[Next stop: How does one harm lead to another?](https://commonshade.asia/the-web/)
 
 New evidence · October 2026
 
@@ -77,7 +77,7 @@ The 2026 report of the Lancet Countdown, conclusion
 
 - **Humidity matters more here than the headline figures show.** The heatwave measure used across the report counts temperature only, not humidity. In our reading, in humid Asian cities, where sweat cools the body less well, the real danger on many days is likely greater than the heatwave count suggests. The report’s work-hours and outdoor-activity measures do include humidity. indicator 1.1.1, appendix
 
-Some news coverage of the report: [India among top countries with highest heatwave exposure for infants, older adults](https://www.thehindu.com/sci-tech/energy-and-environment/india-among-top-countries-with-highest-heatwave-exposure-for-infants-older-adults-report/article71634194.ece) (The Hindu) and [Climate-linked heat deaths rise 36% since Paris Agreement](https://www.hindustantimes.com/india-news/climatelinked-heat-deaths-rise-36-since-paris-agreement-india-also-affected-lancet-101793153952423.html) (Hindustan Times). More in [Heat in the news ](https://beattheheat.asia/news/)
+Some news coverage of the report: [India among top countries with highest heatwave exposure for infants, older adults](https://www.thehindu.com/sci-tech/energy-and-environment/india-among-top-countries-with-highest-heatwave-exposure-for-infants-older-adults-report/article71634194.ece) (The Hindu) and [Climate-linked heat deaths rise 36% since Paris Agreement](https://www.hindustantimes.com/india-news/climatelinked-heat-deaths-rise-36-since-paris-agreement-india-also-affected-lancet-101793153952423.html) (Hindustan Times). More in [Heat in the news ](https://commonshade.asia/news/)
 
 ## What it means for you, and what you can do this season
 
@@ -93,10 +93,10 @@ What the report found
 
 Where to start
 
-- [Turn this into a one-page heat plan for your city ](https://beattheheat.asia/plan/)
-- [Choose cooling that works where people are ](https://beattheheat.asia/cooling-options/)
-- [Passive cooling solutions, with their evidence ](https://beattheheat.asia/solutions/#passive)
-- [See what twelve Asian cities already do ](https://beattheheat.asia/cities/)
+- [Turn this into a one-page heat plan for your city ](https://commonshade.asia/plan/)
+- [Choose cooling that works where people are ](https://commonshade.asia/cooling-options/)
+- [Passive cooling solutions, with their evidence ](https://commonshade.asia/solutions/#passive)
+- [See what twelve Asian cities already do ](https://commonshade.asia/cities/)
 
 **A question to ask:** Which neighbourhoods have the least shade and the most people without cooling, and are they first in our plan?
 
@@ -111,9 +111,9 @@ What the report found
 
 Where to start
 
-- [Practical actions for clinics and hospitals ](https://beattheheat.asia/practical-actions/#clinics)
-- [The overwhelmed-clinic cycle, and where it breaks ](https://beattheheat.asia/loops/#clinic)
-- [A printable brief for your facility ](https://beattheheat.asia/print/actions-clinics/)
+- [Practical actions for clinics and hospitals ](https://commonshade.asia/practical-actions/#clinics)
+- [The overwhelmed-clinic cycle, and where it breaks ](https://commonshade.asia/loops/#clinic)
+- [A printable brief for your facility ](https://commonshade.asia/print/actions-clinics/)
 
 **A question to ask:** Do our clinics know, before a heatwave, which patients to call first, and does the warning reach them in time?
 
@@ -128,10 +128,10 @@ What the report found
 
 Where to start
 
-- [Practical actions at work: water, shade, rest, hours ](https://beattheheat.asia/practical-actions/#work)
-- [Follow one worker’s week, and test what protects them ](https://beattheheat.asia/a-week-in-the-heat/)
-- [The poverty–heat trap ](https://beattheheat.asia/loops/#poverty)
-- [Ideas such as paid rest and worker-run income support ](https://beattheheat.asia/heat-economy/opportunities/)
+- [Practical actions at work: water, shade, rest, hours ](https://commonshade.asia/practical-actions/#work)
+- [Follow one worker’s week, and test what protects them ](https://commonshade.asia/a-week-in-the-heat/)
+- [The poverty–heat trap ](https://commonshade.asia/loops/#poverty)
+- [Ideas such as paid rest and worker-run income support ](https://commonshade.asia/heat-economy/opportunities/)
 
 **A question to ask:** When it is too hot to work safely, who decides to stop, and does anyone lose pay for it?
 
@@ -145,10 +145,10 @@ What the report found
 
 Where to start
 
-- [Practical actions for homes ](https://beattheheat.asia/practical-actions/#homes)
-- [Run a community heat workshop ](https://beattheheat.asia/print/community-workshop-guide/)
-- [The sleepless-nights cycle ](https://beattheheat.asia/loops/#sleep)
-- [Who heat hits hardest, and why ](https://beattheheat.asia/who-is-at-risk/)
+- [Practical actions for homes ](https://commonshade.asia/practical-actions/#homes)
+- [Run a community heat workshop ](https://commonshade.asia/print/community-workshop-guide/)
+- [The sleepless-nights cycle ](https://commonshade.asia/loops/#sleep)
+- [Who heat hits hardest, and why ](https://commonshade.asia/who-is-at-risk/)
 
 **A question to ask:** Who on our street lives alone, and who will check on them on the hottest days?
 
@@ -163,10 +163,10 @@ What the report found
 
 Where to start
 
-- [Paying for protection: who pays, and whether it lasts ](https://beattheheat.asia/finance/)
-- [The heat economy: businesses, funders and ideas ](https://beattheheat.asia/heat-economy/)
-- [Questions to ask before funding anything ](https://beattheheat.asia/heat-economy/conditions/)
-- [The protection-gap cycle ](https://beattheheat.asia/loops/#protection)
+- [Paying for protection: who pays, and whether it lasts ](https://commonshade.asia/finance/)
+- [The heat economy: businesses, funders and ideas ](https://commonshade.asia/heat-economy/)
+- [Questions to ask before funding anything ](https://commonshade.asia/heat-economy/conditions/)
+- [The protection-gap cycle ](https://commonshade.asia/loops/#protection)
 
 **A question to ask:** Does this money reach the people least able to cope with heat, and who keeps the protection working after the grant ends?
 
@@ -181,10 +181,10 @@ What the report found
 
 Where to start
 
-- [Plan a response, from the map ](https://beattheheat.asia/plan/)
-- [Worked plans for real places ](https://beattheheat.asia/worked-plans/)
-- [Seven country snapshots ](https://beattheheat.asia/countries/)
-- [The reactive-spending cycle ](https://beattheheat.asia/loops/#reactive)
+- [Plan a response, from the map ](https://commonshade.asia/plan/)
+- [Worked plans for real places ](https://commonshade.asia/worked-plans/)
+- [Seven country snapshots ](https://commonshade.asia/countries/)
+- [The reactive-spending cycle ](https://commonshade.asia/loops/#reactive)
 
 **A question to ask:** When our heat warning is issued, what does each ministry and city do in the next 24 hours, and who checks it happened?
 
@@ -239,33 +239,33 @@ The report is open about its limits. These matter most for heat in Asia. They ar
 
 The map shows how heat’s harms feed each other. Each finding below adds evidence to one of its vicious cycles, and each cycle links to solutions that can break it.
 
-- [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)Heat deaths that are never recorded, so the problem looks smaller than it is (1.1.5).
+- [The invisible-deaths loop](https://commonshade.asia/loops/#invisible)Heat deaths that are never recorded, so the problem looks smaller than it is (1.1.5).
 
-- [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)48 hours of sleep lost a year to hot nights (1.1.4).
+- [The sleepless-nights loop](https://commonshade.asia/loops/#sleep)48 hours of sleep lost a year to hot nights (1.1.4).
 
-- [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)US$1.07 trillion in lost income, most of it in poorer countries (4.1.3).
+- [The poverty–heat trap](https://commonshade.asia/loops/#poverty)US$1.07 trillion in lost income, most of it in poorer countries (4.1.3).
 
-- [The cooling trap](https://beattheheat.asia/loops/#cooling)Air conditioning saves lives and adds heat and emissions (2.2.2).
+- [The cooling trap](https://commonshade.asia/loops/#cooling)Air conditioning saves lives and adds heat and emissions (2.2.2).
 
-- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)Health emergency capacity is weakest where risk is highest (2.2.4).
+- [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic)Health emergency capacity is weakest where risk is highest (2.2.4).
 
-- [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)Most large cities have little greenery, and it is falling in the poorest (2.2.3).
+- [The dying-green loop](https://commonshade.asia/loops/#deadgreen)Most large cities have little greenery, and it is falling in the poorest (2.2.3).
 
-- [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)2.1 billion people still rely on polluting fuels at home (3.1.2).
+- [The energy-poverty trap](https://commonshade.asia/loops/#energypoverty)2.1 billion people still rely on polluting fuels at home (3.1.2).
 
-- [The farm-debt loop](https://beattheheat.asia/loops/#farmdebt)Heat and drought added 127.9 million people to food insecurity in 2024 (1.4).
+- [The farm-debt loop](https://commonshade.asia/loops/#farmdebt)Heat and drought added 127.9 million people to food insecurity in 2024 (1.4).
 
-- [The protection-gap loop](https://beattheheat.asia/loops/#protection)Health adaptation money covers about a third of declared needs (4.3.3).
+- [The protection-gap loop](https://commonshade.asia/loops/#protection)Health adaptation money covers about a third of declared needs (4.3.3).
 
-- [The reactive-spending loop](https://beattheheat.asia/loops/#reactive)Early warning reduces how many people are affected (2.3.2).
+- [The reactive-spending loop](https://commonshade.asia/loops/#reactive)Early warning reduces how many people are affected (2.3.2).
 
-- [The wildfire loop](https://beattheheat.asia/loops/#fire)Most countries saw more days of very high wildfire risk (1.2.1).
+- [The wildfire loop](https://commonshade.asia/loops/#fire)Most countries saw more days of very high wildfire risk (1.2.1).
 
-- [The global cooling loop](https://beattheheat.asia/loops/#global)Higher demand for cooling drove about 80% of the rise in energy emissions in 2024 (3.1.1).
+- [The global cooling loop](https://commonshade.asia/loops/#global)Higher demand for cooling drove about 80% of the rise in energy emissions in 2024 (3.1.1).
 
 ## The report and all 397 of its references
 
-Romanello M, Walawender M, Israelsson J, Hasan MM, et al. [The 2026 report of the Lancet Countdown on health and climate change: a decade of escalating health harms and a decisive moment for all](https://doi.org/10.1016/S0140-6736(26)01779-4). *The Lancet*, 2026. [Technical appendix (PDF)](https://www.thelancet.com/cms/10.1016/S0140-6736(26)01779-4/attachment/f1638b7e-8037-4f1d-a407-81e006e8bd17/mmc6.pdf). Numbered as in the report. Where a reference has no web address, its link searches for it on Google Scholar. All of them are also in [Sources and references ](https://beattheheat.asia/sources/#lancet)
+Romanello M, Walawender M, Israelsson J, Hasan MM, et al. [The 2026 report of the Lancet Countdown on health and climate change: a decade of escalating health harms and a decisive moment for all](https://doi.org/10.1016/S0140-6736(26)01779-4). *The Lancet*, 2026. [Technical appendix (PDF)](https://www.thelancet.com/cms/10.1016/S0140-6736(26)01779-4/attachment/f1638b7e-8037-4f1d-a407-81e006e8bd17/mmc6.pdf). Numbered as in the report. Where a reference has no web address, its link searches for it on Google Scholar. All of them are also in [Sources and references ](https://commonshade.asia/sources/#lancet)
 
 Search the references
 
@@ -1066,4 +1066,4 @@ Search the references
 - [United Nations (2025). Counting what counts: a compass of progress for people and planet. High-level expert group on beyond GDP.](https://www.un.org/sites/un2.un.org/files/high-level_expert_group_on_beyond_gdp_final_report.pdf)
 
 ---
-Human edition: https://beattheheat.asia/lancet-countdown-2026/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/lancet-countdown-2026/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

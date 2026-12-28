@@ -1,5 +1,5 @@
 Title: Nippon Paint - India cool-roof line: cool roofs
-Address: https://beattheheat.asia/heat-economy/businesses/nippon/
+Address: https://commonshade.asia/heat-economy/businesses/nippon/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -11,7 +11,7 @@ The heat economy · Cool roofs
 
 Walltron Cool Roof coating documented in the manufacturer’s technical data sheet.
 
-**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
+**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://commonshade.asia/join/).
 
 Each listing says what the business offers in its own words, who buys and uses it, who pays, and the questions to ask. Nothing here is tested by Common Shade, and being listed is not a recommendation.
 
@@ -59,7 +59,7 @@ Works in dry and humid heat
 
 #### Can help break
 
-[The cooling trap](https://beattheheat.asia/story/#loop-cooling) · [The energy-poverty trap](https://beattheheat.asia/story/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/story/#loop-sleep)
+[The cooling trap](https://commonshade.asia/story/#loop-cooling) · [The energy-poverty trap](https://commonshade.asia/story/#loop-energypoverty) · [The sleepless-nights loop](https://commonshade.asia/story/#loop-sleep)
 
 #### Website
 
@@ -101,13 +101,13 @@ The questions are Common Shade's suggestions, drawn from the evidence above.
 
 ## Connected on Common Shade
 
-[India: country snapshot](https://beattheheat.asia/countries/india/) · [Other businesses: Cool roofs](https://beattheheat.asia/heat-economy/businesses/#g-cool-roofs) · [Ideas for businesses and services](https://beattheheat.asia/heat-economy/opportunities/) · [Funding and support](https://beattheheat.asia/heat-economy/money/)
+[India: country snapshot](https://commonshade.asia/countries/india/) · [Other businesses: Cool roofs](https://commonshade.asia/heat-economy/businesses/#g-cool-roofs) · [Ideas for businesses and services](https://commonshade.asia/heat-economy/opportunities/) · [Funding and support](https://commonshade.asia/heat-economy/money/)
 
-[← All businesses](https://beattheheat.asia/heat-economy/businesses/#nippon)
+[← All businesses](https://commonshade.asia/heat-economy/businesses/#nippon)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible); [Health facility](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/) (a setting the record names as possible); [Cool roof](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [School and childcare](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible); [Health facility](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000041/) (a setting the record names as possible); [Cool roof](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000113/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/heat-economy/businesses/nippon/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-economy/businesses/nippon/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

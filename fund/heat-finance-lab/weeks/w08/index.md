@@ -1,5 +1,5 @@
 Title: W08 When does the decision change? · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w08/
+Address: https://commonshade.asia/fund/heat-finance-lab/weeks/w08/
 Updated: 2026-12-16
 Licence: CC BY 4.0
 
@@ -13,7 +13,7 @@ Stress a model one variable at a time, in combination and in reverse, and revise
 
 Educational pilot. No independent professional review has taken place yet. Educational material, not financial, tax or legal advice. Illustrative figures are not prices, benchmarks or lender terms. Real decisions need local review.
 
-Online · 90 minutes of instruction and 210 of application · Practice case: [Factory heat and productivity](https://beattheheat.asia/fund/heat-finance-lab/cases/factory/)
+Online · 90 minutes of instruction and 210 of application · Practice case: [Factory heat and productivity](https://commonshade.asia/fund/heat-finance-lab/cases/factory/)
 
 ## Understand it
 
@@ -41,13 +41,13 @@ A stress test shows what would happen if; it says nothing about how likely that 
 
 **Predict first:** Predict which input moves the factory's NPV most.
 
-**Then run it:** Open the sensitivity view on the factory workspace. [Open the factory case](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=factory)
+**Then run it:** Open the sensitivity view on the factory workspace. [Open the factory case](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=factory)
 
 **Reverse one assumption:** Run the reverse stress for annual savings.
 
 ## Apply it elsewhere
 
-Stress a clean project. [Open a clean project](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
+Stress a clean project. [Open a clean project](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
 
 What changes:
 
@@ -105,4 +105,4 @@ Independent modelling: Reverse stress and redesign | application | 90 | Scenario
 Transfer exercise: Industrial decarbonisation transfer task | application | 60 | Transfer note | L, R |
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/weeks/w08/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/weeks/w08/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

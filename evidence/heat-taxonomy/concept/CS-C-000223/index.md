@@ -1,11 +1,11 @@
 Title: Coastal setting · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000223/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000223/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Coastal setting: A place on or near a coast, as a source states.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Place and conditions
 
@@ -25,13 +25,13 @@ Records classified with this term by a recorded decision: 4 in all. A classifica
 
 ### Local practices (4)
 
-- [Trees shading tin-roofed homes in coastal Chakaria](https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/)
+- [Trees shading tin-roofed homes in coastal Chakaria](https://commonshade.asia/living-knowledge/homestead-shade-chakaria/)
 The record's own heat_type field reads "coastal-humid", which the lookup maps to Coastal setting. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Tree shade, airflow and water for mothers and newborns in coastal Kilifi](https://beattheheat.asia/living-knowledge/kilifi-mothers-shade/)
+- [Tree shade, airflow and water for mothers and newborns in coastal Kilifi](https://commonshade.asia/living-knowledge/kilifi-mothers-shade/)
 The record's own heat_type field reads "coastal-humid", which the lookup maps to Coastal setting. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads](https://beattheheat.asia/living-knowledge/satkhira-water-summer/)
+- [Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads](https://commonshade.asia/living-knowledge/satkhira-water-summer/)
 The record's own heat_type field reads "coastal-humid", which the lookup maps to Coastal setting. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Slowing down and seeking shade on building sites in East Sumba](https://beattheheat.asia/living-knowledge/sumba-site-pace/)
+- [Slowing down and seeking shade on building sites in East Sumba](https://commonshade.asia/living-knowledge/sumba-site-pace/)
 The record's own heat_type field reads "coastal-humid", which the lookup maps to Coastal setting. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
@@ -42,7 +42,7 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Operating context](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000220/)
+- [Operating context](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000220/)
 
 Related
 
@@ -64,7 +64,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [Who is at risk, and why](https://beattheheat.asia/who-is-at-risk/#coastal)
+- [Who is at risk, and why](https://commonshade.asia/who-is-at-risk/#coastal)
 
 ## What this edition does not answer yet
 
@@ -83,7 +83,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -93,7 +93,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000223/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000223/), identifier CS-C-000223
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000223&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000223 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000223&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000223 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000223/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000223/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

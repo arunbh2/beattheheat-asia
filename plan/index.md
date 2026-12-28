@@ -1,6 +1,6 @@
 Title: Plan a response to extreme heat | Common Shade
-Address: https://beattheheat.asia/plan/
-Updated: 2026-12-27
+Address: https://commonshade.asia/plan/
+Updated: 2026-12-28
 Licence: CC BY 4.0
 
 > A six-step workbook for a workshop or a team meeting: who you are protecting, the actions, who leads and pays, the alert levels that switch them on, what could stop it, and a check against WHO’s eight core elements of a heat-health action plan.
@@ -9,17 +9,17 @@ How do we turn this into a plan?
 
 Six steps, from who you protect to the alerts that switch actions on.
 
-**Then:** [Agree who does what](https://beattheheat.asia/together/)
+**Then:** [Agree who does what](https://commonshade.asia/together/)
 
-[Next stop: How will we pay for it?](https://beattheheat.asia/finance/)
+[Next stop: How will we pay for it?](https://commonshade.asia/finance/)
 
 How do we plan the season?
 
 A workbook that checks your plan against WHO’s core elements.
 
-**Then:** [Learn from worked plans](https://beattheheat.asia/worked-plans/)
+**Then:** [Learn from worked plans](https://commonshade.asia/worked-plans/)
 
-[Last stop: How could you take part?](https://beattheheat.asia/join/)
+[Last stop: How could you take part?](https://commonshade.asia/join/)
 
 Plan a response
 
@@ -47,7 +47,7 @@ People at risk
 Exposure questions prompts to discuss, not a risk score
 
 2 Choose the actions
-Actions suggested for the people you chose are marked. Add or remove any. Not sure what to do? See [practical actions by setting](https://beattheheat.asia/practical/) and [cooling options by place](https://beattheheat.asia/cooling-options/). In depth, guides by setting: [Factories](https://beattheheat.asia/factory-heat/) · [Markets and street vending](https://beattheheat.asia/market-heat/) · [Cotton, from field to gin](https://beattheheat.asia/cotton-and-heat/) · [Construction sites](https://beattheheat.asia/construction-heat/) · [Brick kilns](https://beattheheat.asia/kiln-heat/).
+Actions suggested for the people you chose are marked. Add or remove any. Not sure what to do? See [practical actions by setting](https://commonshade.asia/practical/) and [cooling options by place](https://commonshade.asia/cooling-options/). In depth, guides by setting: [Factories](https://commonshade.asia/factory-heat/) · [Markets and street vending](https://commonshade.asia/market-heat/) · [Cotton, from field to gin](https://commonshade.asia/cotton-and-heat/) · [Construction sites](https://commonshade.asia/construction-heat/) · [Brick kilns](https://commonshade.asia/kiln-heat/).
 
 3 Agree who leads, who pays, when it happens and how you will know
 
@@ -66,7 +66,7 @@ WHO/Europe’s 2026 guidance sets out eight elements that working heat-health ac
 
 A Common Shade supplementary planning check. It is not part of WHO’s guidance, and WHO has not reviewed it.
 
-Four questions about whether the people the plan protects can actually use what it offers. Answer for the group and setting, never for a named person: nothing here asks about anyone’s health or pregnancy, and your answers stay in this browser and in your saved plan. Unanswered questions are listed, not blocked, and they print with the plan. A planning aid, not legal or clinical certification. What each idea means: [the shared provisions](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+Four questions about whether the people the plan protects can actually use what it offers. Answer for the group and setting, never for a named person: nothing here asks about anyone’s health or pregnancy, and your answers stay in this browser and in your saved plan. Unanswered questions are listed, not blocked, and they print with the plan. A planning aid, not legal or clinical certification. What each idea means: [the shared provisions](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 - Can people use the proposed protection without losing earnings, employment or access to work?
 - Can the intended users reach and use the cooling or support provided?
@@ -82,17 +82,17 @@ A plan holds up when it names the shared arrangement it depends on. Check that y
 - **The next agreement.** The one decision or agreement needed next, and who has to say yes.
 - **How to check it works for different people.** One observable check, read for people in different circumstances: a porter paid per load, a carer, an older person who cannot walk far.
 
-[See it worked through for one market ](https://beattheheat.asia/shared-heat/)
+[See it worked through for one market ](https://commonshade.asia/shared-heat/)
 
-**Open heat opportunities on this topic:** [WRI Ross Center Prize for Cities, 2027–2028 cycle](https://beattheheat.asia/opportunities/opp-wri-prize-for-cities-2027/) (WRI Ross Center for Sustainable Cities (World Resources Institute); 13 January 2027, 23:59 ET · 17 days left); [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/) (Green Climate Fund; 31 March 2027). [Heat Opportunities](https://beattheheat.asia/opportunities/?theme=municipal)
+**Open heat opportunities on this topic:** [WRI Ross Center Prize for Cities, 2027–2028 cycle](https://commonshade.asia/opportunities/opp-wri-prize-for-cities-2027/) (WRI Ross Center for Sustainable Cities (World Resources Institute); 13 January 2027, 23:59 ET · 16 days left); [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://commonshade.asia/opportunities/opp-gcf-readiness-2027/) (Green Climate Fund; 31 March 2027). [Heat Opportunities](https://commonshade.asia/opportunities/?theme=municipal)
 
-**Local practices documented for this topic.** [Lime or alum coating of roofs and floors, and lime plaster](https://beattheheat.asia/living-knowledge/lime-coating/); [Public water points: pots, taps and reservoirs](https://beattheheat.asia/living-knowledge/public-water/); [Village information groups that pass on heat alerts](https://beattheheat.asia/living-knowledge/village-alert-group/); [Chalivendrams: summer drinking-water booths kept by social organisations](https://beattheheat.asia/living-knowledge/chalivendram/); [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/). Each with its evidence and limits. [Living Knowledge](https://beattheheat.asia/living-knowledge/)
+**Local practices documented for this topic.** [Lime or alum coating of roofs and floors, and lime plaster](https://commonshade.asia/living-knowledge/lime-coating/); [Public water points: pots, taps and reservoirs](https://commonshade.asia/living-knowledge/public-water/); [Village information groups that pass on heat alerts](https://commonshade.asia/living-knowledge/village-alert-group/); [Chalivendrams: summer drinking-water booths kept by social organisations](https://commonshade.asia/living-knowledge/chalivendram/); [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://commonshade.asia/living-knowledge/plan-light-roofs/). Each with its evidence and limits. [Living Knowledge](https://commonshade.asia/living-knowledge/)
 
-**Find tools for this decision.** Before you name triggers and payers, compare the warning services, assessments and guidance that could inform them, with what each cannot tell you. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?decision=check_warnings,prioritise_places,plan_response)
+**Find tools for this decision.** Before you name triggers and payers, compare the warning services, assessments and guidance that could inform them, with what each cannot tell you. [Heat Tool Finder](https://commonshade.asia/heat-tools/?decision=check_warnings,prioritise_places,plan_response)
 
 **What to check here** Prepare a field visit before money is committed: three answers, a first check, a printable sheet and a record of what changed.
 
-[What to check on the ground](https://beattheheat.asia/plan/field-check/)
+[What to check on the ground](https://commonshade.asia/plan/field-check/)
 
 ---
-Human edition: https://beattheheat.asia/plan/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/plan/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

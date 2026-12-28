@@ -1,17 +1,17 @@
 Title: Heat training for 2266 frontline health workers was studied by testing… · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-train-cccp/
+Address: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-train-cccp/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Heat training for 2266 frontline health workers was studied by testing what they knew before and after it.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Evidence statement
 
 # Heat training for 2266 frontline health workers was studied by testing what they knew before and after it.
 
-[Heat awareness and training](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000123/) was studied in [Building heat resilience through district-wide training of frontline health workers in India: a pre-post evaluation of the climate care champions programme in Ananthapuramu district](https://europepmc.org/article/PMC/PMC13331097) (BMJ Public Health, 2026).
+[Heat awareness and training](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000123/) was studied in [Building heat resilience through district-wide training of frontline health workers in India: a pre-post evaluation of the climate care champions programme in Ananthapuramu district](https://europepmc.org/article/PMC/PMC13331097) (BMJ Public Health, 2026).
 
 **Subject**: CS-C-000123
 
@@ -43,15 +43,15 @@ The ID and URI stay the same in every edition. A change to the statement's words
 
 **URI**: https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-train-cccp
 
-**This page**: [https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-train-cccp/](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-train-cccp/)
+**This page**: [https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-train-cccp/](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-train-cccp/)
 
 ## How to cite this statement
 
-Common Shade (2026). Evidence statement c64-train-cccp. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-train-cccp/
+Common Shade (2026). Evidence statement c64-train-cccp. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-train-cccp/
 
 ## If something here is wrong
 
-Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://beattheheat.asia/corrections/).
+Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://commonshade.asia/corrections/).
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-train-cccp/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-train-cccp/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

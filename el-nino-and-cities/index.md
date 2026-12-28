@@ -1,5 +1,5 @@
 Title: El Niño and India's smaller cities: preparing for summer 2027
-Address: https://beattheheat.asia/el-nino-and-cities/
+Address: https://commonshade.asia/el-nino-and-cities/
 Updated: 2026-12-15
 Licence: CC BY 4.0
 
@@ -34,7 +34,7 @@ A child at the midday meal, a vendor at a stall, a patient in a clinic queue, a 
 - [Clinics and health-centre queuesPatients and caregivers waiting outside to be seen.The decision and the check](#setting-clinics)
 - [Public waiting and transit spacesPassengers at bus stands and people in ration-shop queues.The decision and the check](#setting-transit)
 
-These are choices, not a checklist. Pick the one where your town can remove the most avoidable exposure before the first hot spell. [The worksheet to print](https://beattheheat.asia/print/el-nino-worksheet/) has all four, and room for your own.
+These are choices, not a checklist. Pick the one where your town can remove the most avoidable exposure before the first hot spell. [The worksheet to print](https://commonshade.asia/print/el-nino-worksheet/) has all four, and room for your own.
 
 Source for this section (1)
 
@@ -90,7 +90,7 @@ Sources for this section (3)
 - [India Meteorological Department: Extended range forecast and observed features, 1 October 2026](https://mausam.imd.gov.in/Forecast/marquee_data/extended_1790851278.pdf)
 - [Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
 
-How El Niño works, region by region: [El Niño and heat in Asia](https://beattheheat.asia/el-nino/). The same bulletin is on the [El Niño watch](https://beattheheat.asia/signals/#el-nino-watch).
+How El Niño works, region by region: [El Niño and heat in Asia](https://commonshade.asia/el-nino/). The same bulletin is on the [El Niño watch](https://commonshade.asia/signals/#el-nino-watch).
 
 ### What a seasonal signal can and cannot tell a city
 
@@ -136,7 +136,7 @@ Four protections decide much of the harm in a hot season. For each, the same nin
 
 **How to check it is usable**: Is there water at the site at 2 p.m.? Did anyone lose a day's pay for resting? Count breaks actually taken and complaints received, not posters put up.
 
-On Common Shade: [Heat-safe work](https://beattheheat.asia/actions/#heatrules) · [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/)
+On Common Shade: [Heat-safe work](https://commonshade.asia/actions/#heatrules) · [Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/)
 
 Sources for this section (1)
 
@@ -164,7 +164,7 @@ Sources for this section (1)
 
 **What the evidence says:** Mahila Housing Trust's 2024 study in an Ahmedabad informal settlement attributes almost 75% of women's heat-related productivity losses to unpaid labour, including care for others made ill by heat. NIUA notes that informal settlements face higher exposure to heat, flooding and water scarcity.
 
-On Common Shade: [Cooling options](https://beattheheat.asia/cooling-options/) · [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing)
+On Common Shade: [Cooling options](https://commonshade.asia/cooling-options/) · [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing)
 
 Sources for this section (2)
 
@@ -193,7 +193,7 @@ Sources for this section (2)
 
 **What the evidence says:** NCDC's advisory for summer 2026 asked state health departments to report heatstroke cases and deaths daily from 1 March 2026 and to consider public cooling and drinking water facilities. NCDC's guidance on heat and pregnancy notes higher risks for pregnant women and the fetus, and lists checks such as temperature, blood pressure, hydration and fetal heart rate, with timely referral.
 
-On Common Shade: [Heat-safe pregnancy and newborn care](https://beattheheat.asia/actions/#maternalheat) · [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
+On Common Shade: [Heat-safe pregnancy and newborn care](https://commonshade.asia/actions/#maternalheat) · [Heat-ready health services](https://commonshade.asia/actions/#readyclinics)
 
 Sources for this section (3)
 
@@ -225,7 +225,7 @@ Before a school offers respite to the publicBefore a school offers respite to th
 
 **What the evidence says:** The Ministry of Education has issued guidelines on precautions schools take against heat waves (as published on Vikaspedia).
 
-On Common Shade: [Worked example: a school at lunchtime](#school) · [Keep children in school](https://beattheheat.asia/actions/#keepinschool)
+On Common Shade: [Worked example: a school at lunchtime](#school) · [Keep children in school](https://commonshade.asia/actions/#keepinschool)
 
 Sources for this section (3)
 
@@ -233,7 +233,7 @@ Sources for this section (3)
 - [National Disaster Management Authority, India (in the GHHIN library): Guidelines for Cooling Centers](https://heathealth.info/wp-content/uploads/NDMA-Cooling-centre-guidelines.pdf)
 - [Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
 
-Roles are prompts to confirm with whoever holds the mandate locally; the answers that are not cited are Common Shade's planning guidance, not national rules. Choose tools for each horizon in the [Heat Tool Finder's El Niño route](https://beattheheat.asia/heat-tools/#el-nino).
+Roles are prompts to confirm with whoever holds the mandate locally; the answers that are not cited are Common Shade's planning guidance, not national rules. Choose tools for each horizon in the [Heat Tool Finder's El Niño route](https://commonshade.asia/heat-tools/#el-nino).
 
 Your city
 
@@ -253,7 +253,7 @@ For cooling spaces, [NDMA's guidelines for cooling centres](https://heathealth.i
 
 None of these rows needs a new vulnerability assessment before the first meeting. Start with what the municipal body, the clinic and the local organisation already know, and write down what is missing.
 
-Worked through for three cities in Maharashtra's dry interior, each with what its own record shows and the questions to settle before the hot season: [Akola](https://beattheheat.asia/cities/akola/#el-nino), [Nanded](https://beattheheat.asia/cities/nanded/#el-nino), [Jalgaon](https://beattheheat.asia/cities/jalgaon/#el-nino).
+Worked through for three cities in Maharashtra's dry interior, each with what its own record shows and the questions to settle before the hot season: [Akola](https://commonshade.asia/cities/akola/#el-nino), [Nanded](https://commonshade.asia/cities/nanded/#el-nino), [Jalgaon](https://commonshade.asia/cities/jalgaon/#el-nino).
 
 - [Before summer: for municipalitiesthe practical action cards for this season
 
@@ -265,7 +265,7 @@ Each row keeps apart what the evidence shows, where it stops, and what your own 
 Six risks: the evidence and its limit, how it becomes harm, what to check locally
 RiskThe evidence, and its limitHow it becomes harmWhat to check locally
 Extreme heatIndia-wide patternMost above-normal Indian heatwave years (1961-2013) followed El Niño events. An ENSO probability does not give your city's chance of a heatwave.Hours outdoors without shade: a long queue, an unshaded stall, a worksite with no rest.Last summer's municipal orders, clinic attendance in hot spells, the IMD district warnings issued for your district.Water scarcityObserved, nationalIndia's 2026 monsoon was 87% of normal. A national total does not establish water in your system.A supply cut, a pump without power or a late tanker leaves a water point dry at peak hours.Your utility's supply schedule and the reservoir or groundwater information for your own source.Intense rainfallCentral India, 1950-2015Widespread extreme rain events over central India tripled as total rain declined. A regional trend, not an El Niño prediction for India.Very heavy rain within hours, often with wind, tearing covers and closing routes.Which sites lost access in past downpours; how covers are fixed.Urban floodingDepends on the cityRain becomes flooding through drains, terrain, land use and building over water paths; isolated fixes leave the system exposed (NIUA).A blocked drain, a low-lying site or a single access lane under water.Waterlogging complaints and the drain-cleaning schedule around each priority site.Public healthA pathway, not a probabilityA long outdoor wait or interrupted water raises the risk of heat illness. NCDC's advisory for summer 2026 asked states for public cooling and drinking water facilities.Unshaded clinic queues, delayed treatment, no water at the wait.Where heat illness reports clustered last summer; which clinics have outdoor queues.LivelihoodsA pathway, not a probabilityLost trading hours, fewer customers, spoiled goods. Informal settlements face disproportionately higher exposure to heat, flooding and water scarcity (NIUA).Leaving a stall to cool down means losing sales or a place in the queue.Vendors' and workers' own account of which hours they lose, through their association or a local organisation.
-Sources for this section (6)Rohini, Rajeevan and Srivastava (open access, PMC): On the Variability and Increasing Trends of Heat Waves over India (Scientific Reports, 2016)](https://beattheheat.asia/practical-actions/#summer)
+Sources for this section (6)Rohini, Rajeevan and Srivastava (open access, PMC): On the Variability and Increasing Trends of Heat Waves over India (Scientific Reports, 2016)](https://commonshade.asia/practical-actions/#summer)
 - [India Meteorological Department: Extended range forecast and observed features, 1 October 2026](https://mausam.imd.gov.in/Forecast/marquee_data/extended_1790851278.pdf)
 - [Roxy and others (open access): A threefold rise in widespread extreme rain events over central India (Nature Communications, 2017)](https://doi.org/10.1038/s41467-017-00744-9)
 - [National Institute of Urban Affairs, Climate Centre for Cities: Climate Change Adaptation Actions in Indian Cities: Learning Note 2](https://niua.in/publication-details/Climate_Change_Adaptation_Actions_in_Indian_Cities)
@@ -293,9 +293,9 @@ Warnings
 ## Your warning route
 
 This guide sets no warning thresholds of its own. Find who issues your warning and who acts on it:
-IMD district warnings](https://beattheheat.asia/loops/#energywater)The official warning for your district, issued by the India Meteorological Department.
+IMD district warnings](https://commonshade.asia/loops/#energywater)The official warning for your district, issued by the India Meteorological Department.
 - **[Your regional or state meteorological centre](https://mausam.imd.gov.in/event/evolution.php)**IMD works through Regional Meteorological Centres, assisted by Meteorological Centres at the state level that disseminate advisories and warnings for their region.
-- **[Your state or district disaster authority](https://beattheheat.asia/resources/heat-action-plans/india/)**The state and district heat action plans say which department acts at each alert level. Find yours in the India heat action plan archive.
+- **[Your state or district disaster authority](https://commonshade.asia/resources/heat-action-plans/india/)**The state and district heat action plans say which department acts at each alert level. Find yours in the India heat action plan archive.
 - **The municipal officer or service operator named locally**The person who extends water hours, moves a queue indoors or moves a school assembly into the shade. If no one is named for your chosen service, name them before the season.
 
 For health departments, NCDC's advisory for summer 2026 asked states to start daily heat illness reporting from 1 March 2026 and to set local early warning thresholds. [NCDC's advisory for summer 2026](https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf).
@@ -341,7 +341,7 @@ How a municipal team turns that observation into something it can deliver:
 
 The meal queue is one exposure. Where a classroom is the main problem, there are alternatives: move the hottest lessons to a cooler room that is free at that time, shade the sun-facing windows, or treat a suitable roof. Match the choice to the building, the hours the room is used and the permissions available.
 
-[Cool the hottest classrooms first](https://beattheheat.asia/practical-actions/#schools-classroofs) · [Shaded play space](https://beattheheat.asia/practical-actions/#schools-play)
+[Cool the hottest classrooms first](https://commonshade.asia/practical-actions/#schools-classroofs) · [Shaded play space](https://commonshade.asia/practical-actions/#schools-play)
 
 - Give people a real design decision
 
@@ -359,7 +359,7 @@ Ask which schools are open, on which dates and at what hours during the hot week
 
 Something within the school's own authority: hold the morning assembly in the shaded area instead of the open yard, and check that the drinking-water point works before pupils arrive. Changes to school hours or closures follow the education department and the state or district heat action plan. A shorter school day also moves care to families and can cost a parent paid work, so changes are easier to carry when agreed with families early.
 
-[Find your state's and district's heat action plan](https://beattheheat.asia/resources/heat-action-plans/india/) · [Water, and time to drink it](https://beattheheat.asia/practical-actions/#schools-water) · [Heat-ready timetables](https://beattheheat.asia/practical-actions/#schools-timetable)
+[Find your state's and district's heat action plan](https://commonshade.asia/resources/heat-action-plans/india/) · [Water, and time to drink it](https://commonshade.asia/practical-actions/#schools-water) · [Heat-ready timetables](https://commonshade.asia/practical-actions/#schools-timetable)
 
 - Check the result
 
@@ -380,9 +380,9 @@ Three more settings
 Each setting has its own decision, its own operator and its own way to tell whether people benefited.
 The decision, who runs it, and what to check
 SettingThe decisionWho runs itWhat to check
-Markets and vending streetsVendors mark which occupied stalls lose shade during peak trading hours. Agree who can authorise shade and who can order a water refill.The market committee or municipal body authorises; a named officer orders refills; the vendors' association reports problems.Are vendors shaded while they trade? Is drinking water there when they need it?The full market example](https://beattheheat.asia/practical-actions/#schools) · [Shade over market stalls](https://beattheheat.asia/practical-actions/#market-canopy) |
-Clinics and health-centre queues | Move waiting into accessible shade or a cooler area, and change how patients are called so they keep their place in the queue. Patients, caregivers and clinic staff decide it together. Patients and disability groups walk the route from the gate and say whether the shaded line is reachable with a wheelchair or a walking stick; their answer can move the queue indoors or change where the seating goes. | The clinic in-charge, often under the health department rather than the municipality. | How much of the wait is still spent in direct sun? Can someone using a wheelchair or a walking aid use the same arrangement?[Shade and water for people waiting outside](https://beattheheat.asia/practical-actions/#clinics-waiting) |
-Public waiting and transit spaces | At a bus stand, put shade and seating where passengers can see and reach the arriving bus. At a ration shop, protect the queue while people keep their place. | Whoever controls the site: for a bus stand, often the transport authority or the depot; for a ration shop, the shop's licence holder with the supplies department. Confirm it locally. | Is the actual waiting line shaded at peak hours? Can people use the shelter without missing their bus or their turn?[Cool waiting points](https://beattheheat.asia/practical-actions/#neighbourhoods-stops) · [Bus stops and queues: cooling options](https://beattheheat.asia/cooling-options/#waiting) |
+Markets and vending streetsVendors mark which occupied stalls lose shade during peak trading hours. Agree who can authorise shade and who can order a water refill.The market committee or municipal body authorises; a named officer orders refills; the vendors' association reports problems.Are vendors shaded while they trade? Is drinking water there when they need it?The full market example](https://commonshade.asia/practical-actions/#schools) · [Shade over market stalls](https://commonshade.asia/practical-actions/#market-canopy) |
+Clinics and health-centre queues | Move waiting into accessible shade or a cooler area, and change how patients are called so they keep their place in the queue. Patients, caregivers and clinic staff decide it together. Patients and disability groups walk the route from the gate and say whether the shaded line is reachable with a wheelchair or a walking stick; their answer can move the queue indoors or change where the seating goes. | The clinic in-charge, often under the health department rather than the municipality. | How much of the wait is still spent in direct sun? Can someone using a wheelchair or a walking aid use the same arrangement?[Shade and water for people waiting outside](https://commonshade.asia/practical-actions/#clinics-waiting) |
+Public waiting and transit spaces | At a bus stand, put shade and seating where passengers can see and reach the arriving bus. At a ration shop, protect the queue while people keep their place. | Whoever controls the site: for a bus stand, often the transport authority or the depot; for a ration shop, the shop's licence holder with the supplies department. Confirm it locally. | Is the actual waiting line shaded at peak hours? Can people use the shelter without missing their bus or their turn?[Cool waiting points](https://commonshade.asia/practical-actions/#neighbourhoods-stops) · [Bus stops and queues: cooling options](https://commonshade.asia/cooling-options/#waiting) |
 
 ### Worked example: a market at 2 p.m.
 
@@ -430,7 +430,7 @@ Pair each output with an observable result (after NIUA's Table 2, Learning Note 
 Output: Shade installedObservable result: Occupied vendor stalls shaded at 2 p.m.Output: Water point installedObservable result: Drinking water available during peak trading hoursOutput: Cooling space openedObservable result: People using it at peak hours, with staff on dutyOutput: Meal served from the shaded verandaObservable result: Minutes pupils wait in direct sun at lunch, on comparable daysOutput: Classroom roof treatedObservable result: Lower temperature in occupied rooms at similar times and in comparable weatherOutput: Clinic waiting moved into shadeObservable result: Share of the wait still spent in direct sunOutput: Bus-stand shelter installedObservable result: Waiting line shaded at the peak hour, with the arriving bus in view
 Give users a simple way to report a failure (a number on the post, the association's contact) and ask the operator to record when it was fixed. The log shows whether protection held, not only whether it was built.
 Exposure is uneven: NIUA's Learning Note 1 notes that informal settlements face disproportionately higher exposure to heat, flooding and water scarcity, and that smaller cities often work with constrained resources (pp. 33, 35). Count who the service reaches in those places.
-Sources for this section (2)National Institute of Urban Affairs, Climate Centre for Cities: Climate Change Adaptation Actions in Indian Cities: Learning Note 2](https://beattheheat.asia/practical-actions/#market-canopy)
+Sources for this section (2)National Institute of Urban Affairs, Climate Centre for Cities: Climate Change Adaptation Actions in Indian Cities: Learning Note 2](https://commonshade.asia/practical-actions/#market-canopy)
 - [National Institute of Urban Affairs, Climate Centre for Cities: Cities and Climate Fundamentals Primer: Learning Note 1](https://niua.in/publication-details/Cities_and_Climate_Fundamentals_Primer)
 
 - [Paying for heat protectionwho pays, how money arrives, and whether it lasts
@@ -443,7 +443,7 @@ One sheet for each setting, filled in together at one meeting with what you alre
 Tick one setting: Schools, Markets and vending streets, Clinics and health-centre queues, Public waiting and transit spaces, or write in your own.
 A filled-in example (illustrative)SettingSchoolsSiteA ward primary school: the midday meal queueWho is exposed, and whenPupils queuing in the open courtyard, 12:30 to 1:15, on school daysProposed changeServe from the shaded veranda; keep the ramp clear; meal staff agree the layoutAuthorises itHeadteacher with the School Management Committee; the building owner for any fixtureRuns itMeal staff; a teacher checks the drinking-water point each morningReady byBefore the first hot week of termOne result to checkMinutes pupils wait in direct sun at lunch, on comparable days, before and after
 Choose the settingWhich setting, the site, who is exposed and at what hours, the change you propose, and what you already know.Agree who runs itWho authorises it, who runs it day to day, who pays to install and to run it, who can order a same-day repair or refill, and the date it is ready by, with the reason.Three pause pointsTicks before opening, when an official warning is issued, and during and after: shade, water, power cuts, access and failures fixed.Check and agreeOne observable result before and after, what the local organisation changed, who agreed, and when you check again.
-Open the worksheet to print (A4)](https://beattheheat.asia/paying-for-protection/)
+Open the worksheet to print (A4)](https://commonshade.asia/paying-for-protection/)
 
 Hints and the example are illustrative; write your own answers. Bring this sheet to the next check. The worksheet prints on one A4 sheet. The whole guide also prints, for reading before the meeting.
 
@@ -471,7 +471,7 @@ A published plan shows a planning decision, an installed facility shows installa
 
 **The decision: what triggers a step-up.** The state disaster management authority set yellow, orange and red alert temperatures for each of its 75 districts, from percentiles of each district's own temperature record, so an alert reflects local conditions. Its 2024 heat plan sets out the method, first drafted for Agra.
 
-A large city, with outcome evidence **Ahmedabad.** A 2018 evaluation estimated about 1,190 deaths a year avoided after Ahmedabad's heat action plan was fully implemented (95% confidence interval 162 to 2,218): an association, not proof of cause. The scale differs; the practice a smaller city can adapt is a named plan in which a warning sets agreed actions moving across departments. [Heat action plans, with Ahmedabad's](https://beattheheat.asia/actions/#hap).
+A large city, with outcome evidence **Ahmedabad.** A 2018 evaluation estimated about 1,190 deaths a year avoided after Ahmedabad's heat action plan was fully implemented (95% confidence interval 162 to 2,218): an association, not proof of cause. The scale differs; the practice a smaller city can adapt is a named plan in which a warning sets agreed actions moving across departments. [Heat action plans, with Ahmedabad's](https://commonshade.asia/actions/#hap).
 
 Sources for this section (6)
 
@@ -484,9 +484,9 @@ Sources for this section (6)
 
 The method travels; the warnings do not. Outside India, use your own country's weather service and disaster authority.
 
-See something to correct? [Tell us](https://beattheheat.asia/join/#join-form); corrections are listed on [Corrections](https://beattheheat.asia/corrections/).
+See something to correct? [Tell us](https://commonshade.asia/join/#join-form); corrections are listed on [Corrections](https://commonshade.asia/corrections/).
 
-Measures [Same afternoon, different work](https://beattheheat.asia/wet-bulb-wall/#same-afternoon): the same weather read for light and heavy work, in shade and sun, and seven measures of heat side by side.
+Measures [Same afternoon, different work](https://commonshade.asia/wet-bulb-wall/#same-afternoon): the same weather read for light and heavy work, in shade and sun, and seven measures of heat side by side.
 
 ---
-Human edition: https://beattheheat.asia/el-nino-and-cities/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/el-nino-and-cities/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

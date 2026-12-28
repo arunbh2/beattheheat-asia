@@ -1,6 +1,6 @@
 Title: Extreme heat in Mumbai: plans, cycles and who is at work | Common Shade
-Address: https://beattheheat.asia/cities/mumbai/
-Updated: 2026-12-27
+Address: https://commonshade.asia/cities/mumbai/
+Updated: 2026-12-28
 Licence: CC BY 4.0
 
 > A coastal megacity where the nights are heating faster than the days. Heat plan: parts in place, no full plan found.
@@ -13,9 +13,9 @@ City dossier · Maharashtra, India
 
 A coastal megacity where the nights are heating faster than the days. The evidence read here ties 3 vicious cycles to Mumbai: the sleepless-nights loop, the energy-poverty trap, the invisible-deaths loop.
 
-[Explore options for Mumbai](https://beattheheat.asia/solutions/?city=mumbai)[Open on interactive map](https://beattheheat.asia/story/#city-mumbai)[Atlas view](https://beattheheat.asia/atlas/#city-mumbai)[City deep dive](https://beattheheat.asia/cities/mumbai/who-is-doing-what/)
+[Explore options for Mumbai](https://commonshade.asia/solutions/?city=mumbai)[Open on interactive map](https://commonshade.asia/story/#city-mumbai)[Atlas view](https://commonshade.asia/atlas/#city-mumbai)[City deep dive](https://commonshade.asia/cities/mumbai/who-is-doing-what/)
 
-**Heat type:** Mostly humid coastal heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+**Heat type:** Mostly humid coastal heat. [Dry heat and humid heat, explained](https://commonshade.asia/glossary/#dryhumid).
 
 **Watch: Heat in Mumbai, in 25 seconds** · 0:19 · narrated, with captions
 
@@ -35,7 +35,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-mumbai). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://commonshade.asia/story/#city-mumbai). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 On this page
 
@@ -120,11 +120,11 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ### Broad actions that could help
 
-Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://commonshade.asia/cooling-options/#measured).
 
-**This hot season:** [Free care for heat illness](https://beattheheat.asia/actions/#freecare) · [Cool nights and support](https://beattheheat.asia/actions/#coolnights) · [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres) (watch for side effects)
+**This hot season:** [Free care for heat illness](https://commonshade.asia/actions/#freecare) · [Cool nights and support](https://commonshade.asia/actions/#coolnights) · [Cooling centres and check-ins](https://commonshade.asia/actions/#coolingcentres) (watch for side effects)
 
-**Over the next few years:** [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool) (watch for side effects) · [Count every heat death](https://beattheheat.asia/actions/#countdeaths)
+**Over the next few years:** [Affordable cooling for the poorest](https://commonshade.asia/actions/#affordablecool) (watch for side effects) · [Count every heat death](https://commonshade.asia/actions/#countdeaths)
 
 ## Options linked to the evidence for Mumbai
 
@@ -132,37 +132,37 @@ Broad planning actions that break the vicious cycles tied to this city, grouped 
 
 What needs checking here These options relate to the issue described here. Local suitability still needs checking.
 
-### [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
+### [The sleepless-nights loop](https://commonshade.asia/loops/#sleep)
 
 Mumbai gained 15 very warm nights a summer over the last decade. Source: [ceew.in](https://www.ceew.in/sites/default/files/ceew-how-extreme-heat-is-impacting-india-final-web-file.pdf)
 
-- [Night flushing / night-purge ventilation](https://beattheheat.asia/solutions/#passive_night_flushing)
-- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
-- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+- [Night flushing / night-purge ventilation](https://commonshade.asia/solutions/#passive_night_flushing)
+- [Solar-reflective roof coatings](https://commonshade.asia/solutions/#passive_cool_roof_coating)
+- [Efficient BLDC ceiling fans](https://commonshade.asia/solutions/#active_bldc_ceiling_fan)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=mumbai&loop=sleep)
+[Explore 4 options](https://commonshade.asia/solutions/?city=mumbai&loop=sleep)
 
-### [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
+### [The energy-poverty trap](https://commonshade.asia/loops/#energypoverty)
 
 Tin-roofed informal settlements trap heat for people who can’t afford to cool.
 
-- [Prevent heat-period electricity/water disconnection for inability to pay](https://beattheheat.asia/solutions/#nonphysical_utility_heat_protection)
-- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
-- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+- [Prevent heat-period electricity/water disconnection for inability to pay](https://commonshade.asia/solutions/#nonphysical_utility_heat_protection)
+- [Solar-reflective roof coatings](https://commonshade.asia/solutions/#passive_cool_roof_coating)
+- [Efficient BLDC ceiling fans](https://commonshade.asia/solutions/#active_bldc_ceiling_fan)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=mumbai&loop=energypoverty)
+[Explore 4 options](https://commonshade.asia/solutions/?city=mumbai&loop=energypoverty)
 
-### [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
+### [The invisible-deaths loop](https://commonshade.asia/loops/#invisible)
 
 Death certificates usually record the immediate cause, so heat as the trigger goes unrecorded. Source: [downtoearth.org.in](https://www.downtoearth.org.in/climate-change/lost-in-the-heat-the-critical-miscalculation-in-indias-heatwave-mortality-data)
 
-- [Timely heat-illness and death surveillance](https://beattheheat.asia/solutions/#nonphysical_heat_illness_surveillance)
-- [All-cause and excess-mortality analysis for heat attribution](https://beattheheat.asia/solutions/#nonphysical_excess_mortality)
-- [Heat-death investigation and consistent certification](https://beattheheat.asia/solutions/#nonphysical_heat_death_certification)
+- [Timely heat-illness and death surveillance](https://commonshade.asia/solutions/#nonphysical_heat_illness_surveillance)
+- [All-cause and excess-mortality analysis for heat attribution](https://commonshade.asia/solutions/#nonphysical_excess_mortality)
+- [Heat-death investigation and consistent certification](https://commonshade.asia/solutions/#nonphysical_heat_death_certification)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=mumbai&loop=invisible)
+[Explore 4 options](https://commonshade.asia/solutions/?city=mumbai&loop=invisible)
 
-[See all 10 options linked to Mumbai](https://beattheheat.asia/solutions/?city=mumbai) · [Start a plan for Mumbai](https://beattheheat.asia/plan/#review-solutions?city=mumbai) · [Browse all solutions](https://beattheheat.asia/solutions/)
+[See all 10 options linked to Mumbai](https://commonshade.asia/solutions/?city=mumbai) · [Start a plan for Mumbai](https://commonshade.asia/plan/#review-solutions?city=mumbai) · [Browse all solutions](https://commonshade.asia/solutions/)
 
 ## Heat and El Niño in the news: Mumbai
 
@@ -170,7 +170,7 @@ Headlines that name Mumbai and speak of heat or El Niño, in English or the city
 
 Not found yet: no headline in the last two weeks names Mumbai and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
-List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+List last changed 2026-12-06. Checked every six hours. [All heat news](https://commonshade.asia/news/).
 
 How headlines are found
 
@@ -183,12 +183,12 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 ### Modelled figures
 
 - Rain in the last 30 days0 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days26.4 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- Highest vapour pressure deficit, last 7 days3.76 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Reference evapotranspiration, last 7 days27.2 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days3.54 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
 - Soil moisture in the top metre0.231 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
 - River flow at the nearest model river cell0 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 26 December 2026; soil moisture for 26 December 2026 (it is published a few days behind); river flow for 27 December 2026.
+Weather to 27 December 2026; soil moisture for 27 December 2026 (it is published a few days behind); river flow for 28 December 2026.
 
 What these figures are not
 
@@ -200,9 +200,9 @@ Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river b
 
 ### Local reports
 
-No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://beattheheat.asia/join/).
+No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://commonshade.asia/join/).
 
-Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://beattheheat.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/).
+Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://commonshade.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/).
 
 ## What open maps show, and miss, in Mumbai
 
@@ -238,50 +238,50 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/)
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
-[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/#osm-places).
 
 ## Can the water point keep working through summer?
 
 Before choosing a water point, find out who will refill it and whether vendors can reach it during the busiest hour.
 
-[Plan a market visit](https://beattheheat.asia/cities/land-water-and-heat/?city=mumbai#market-water)
+[Plan a market visit](https://commonshade.asia/cities/land-water-and-heat/?city=mumbai#market-water)
 
 ## Vicious cycles the evidence ties to Mumbai
 
-### [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
+### [The sleepless-nights loop](https://commonshade.asia/loops/#sleep)
 
-- Sleepless hot nights [Cool nights and support](https://beattheheat.asia/actions/#coolnights) (between Sleepless hot nights and Mental health suffers)
+- Sleepless hot nights [Cool nights and support](https://commonshade.asia/actions/#coolnights) (between Sleepless hot nights and Mental health suffers)
 
 Mumbai gained 15 very warm nights a summer over the last decade. Source: [ceew.in](https://www.ceew.in/sites/default/files/ceew-how-extreme-heat-is-impacting-india-final-web-file.pdf)
 
-Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still. [Follow it on the map](https://beattheheat.asia/story/#loop-sleep).
+Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still. [Follow it on the map](https://commonshade.asia/story/#loop-sleep).
 
-### [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
+### [The energy-poverty trap](https://commonshade.asia/loops/#energypoverty)
 
-- Can’t afford to keep cool [Free care for heat illness](https://beattheheat.asia/actions/#freecare) (between Heatstroke and heat exhaustion and Medical costs and debt)
+- Can’t afford to keep cool [Free care for heat illness](https://commonshade.asia/actions/#freecare) (between Heatstroke and heat exhaustion and Medical costs and debt)
 
 Tin-roofed informal settlements trap heat for people who can’t afford to cool.
 
-People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach. [Follow it on the map](https://beattheheat.asia/story/#loop-energypoverty).
+People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach. [Follow it on the map](https://commonshade.asia/story/#loop-energypoverty).
 
-### [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
+### [The invisible-deaths loop](https://commonshade.asia/loops/#invisible)
 
-- Heat deaths [Count every heat death](https://beattheheat.asia/actions/#countdeaths) (between Heat deaths and Heat deaths under-recorded)
+- Heat deaths [Count every heat death](https://commonshade.asia/actions/#countdeaths) (between Heat deaths and Heat deaths under-recorded)
 
 Death certificates usually record the immediate cause, so heat as the trigger goes unrecorded. Source: [downtoearth.org.in](https://www.downtoearth.org.in/climate-change/lost-in-the-heat-the-critical-miscalculation-in-indias-heatwave-mortality-data)
 
-Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted. [Follow it on the map](https://beattheheat.asia/story/#loop-invisible).
+Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted. [Follow it on the map](https://commonshade.asia/story/#loop-invisible).
 
 ## Who heat hits hardest here
 
-- [People in informal settlements](https://beattheheat.asia/who-is-at-risk/#settlements)
-- [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
+- [People in informal settlements](https://commonshade.asia/who-is-at-risk/#settlements)
+- [Workers in heat-exposed jobs](https://commonshade.asia/who-is-at-risk/#workers)
 
 ## A worked plan to learn from
 
-[Thane’s ward-by-ward heat action plan](https://beattheheat.asia/worked-plans/#thane) (Thane, India, 2024 onwards)
+[Thane’s ward-by-ward heat action plan](https://commonshade.asia/worked-plans/#thane) (Thane, India, 2024 onwards)
 
-City deep dive [Mumbai: who is doing what about heat?](https://beattheheat.asia/cities/mumbai/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+City deep dive [Mumbai: who is doing what about heat?](https://commonshade.asia/cities/mumbai/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
 
 ## Already at work here
 
@@ -296,7 +296,7 @@ Listing does not imply partnership, affiliation or endorsement.
 
 ## The national picture
 
-Plans and law, warnings, rules for heat at work, cooling, money and other cities in India: [the India country snapshot](https://beattheheat.asia/countries/india/).
+Plans and law, warnings, rules for heat at work, cooling, money and other cities in India: [the India country snapshot](https://commonshade.asia/countries/india/).
 
 ## What to check locally
 
@@ -315,96 +315,96 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=mumbai)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=mumbai)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
-No checked record for this place yet; the records describe what has been found, not the place.Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+No checked record for this place yet; the records describe what has been found, not the place.Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://commonshade.asia/heat-economy/work-it-through/)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
 72 businesses work in India
 
-- [Airveda - weather stations](https://beattheheat.asia/heat-economy/businesses/airveda/) Start-up
-- [Ambee](https://beattheheat.asia/heat-economy/businesses/ambee/) Start-up
-- [Ambiator](https://beattheheat.asia/heat-economy/businesses/ambiator/) Small or medium business
-- [Asian Paints - SmartCare roof line](https://beattheheat.asia/heat-economy/businesses/asianpaints/) Established company
-- [Atomberg Technologies - fans](https://beattheheat.asia/heat-economy/businesses/atomberg/) Established company
-- [Aurassure](https://beattheheat.asia/heat-economy/businesses/aurassure/) Start-up
-- [Bajaj Allianz - weather-based crop insurance](https://beattheheat.asia/heat-economy/businesses/bajaj-allianz-weather/) Established company
-- [Bajaj Electricals](https://beattheheat.asia/heat-economy/businesses/bajaj/) Established company
-- [Berger Paints India - Roof Kool & Seal](https://beattheheat.asia/heat-economy/businesses/berger/) Established company
-- [Blue Star](https://beattheheat.asia/heat-economy/businesses/bluestar/) Established company
-- [Blue Star - water coolers](https://beattheheat.asia/heat-economy/businesses/blue-star-water/) Established company
-- [Carrier - India commercial HVAC](https://beattheheat.asia/heat-economy/businesses/carrier/) Established company
-- [ColdStar Logistics](https://beattheheat.asia/heat-economy/businesses/coldstar/) Small or medium business
-- [CoolAnt / Ant Studio](https://beattheheat.asia/heat-economy/businesses/coolant/) Small or medium business
-- [CoolCrop Technologies](https://beattheheat.asia/heat-economy/businesses/coolcrop/) Small or medium business
-- [Crompton Greaves Consumer Electricals](https://beattheheat.asia/heat-economy/businesses/crompton/) Established company
-- [Crystal Group - cold chain](https://beattheheat.asia/heat-economy/businesses/onkar-crystal/) Established company
-- [Daikin - India AC business](https://beattheheat.asia/heat-economy/businesses/daikin/) Established company
-- [Desiccant Rotors International - evaporative cooling](https://beattheheat.asia/heat-economy/businesses/dri/) Established company
-- [Devidayal Solar Solutions](https://beattheheat.asia/heat-economy/businesses/devidayal/) Small or medium business
-- [Dulas](https://beattheheat.asia/heat-economy/businesses/dulas/) Small or medium business
-- [Ecozen - Ecofrost](https://beattheheat.asia/heat-economy/businesses/ecozen/) Start-up
-- [Elanpro](https://beattheheat.asia/heat-economy/businesses/elanpro/) Small or medium business
-- [Environmental Design Solutions](https://beattheheat.asia/heat-economy/businesses/environmental-design/) Small or medium business
-- [Everest Industries - cool roofing](https://beattheheat.asia/heat-economy/businesses/everest-roofing/) Established company
-- [Godrej Enterprises - commercial appliances](https://beattheheat.asia/heat-economy/businesses/godrej/) Established company
-- [GreenJams](https://beattheheat.asia/heat-economy/businesses/greenjams/) Small or medium business
-- [Greentech Knowledge Solutions](https://beattheheat.asia/heat-economy/businesses/greentech-knowledge/) Small or medium business
-- [Haier - India cooling business](https://beattheheat.asia/heat-economy/businesses/haier/) Established company
-- [Havells India - fans/cooling](https://beattheheat.asia/heat-economy/businesses/havells/) Established company
-- [Hindware - air coolers](https://beattheheat.asia/heat-economy/businesses/hindware-coolers/) Established company
-- [IBISA](https://beattheheat.asia/heat-economy/businesses/ibisa/) Small or medium business
-- [ICICI Lombard - Heat Index Cover](https://beattheheat.asia/heat-economy/businesses/icici/) Established company
-- [Indigo Paints - Leakproof Emulsion](https://beattheheat.asia/heat-economy/businesses/indigo-paints/) Established company
-- [Inficold](https://beattheheat.asia/heat-economy/businesses/inficold/) Start-up
-- [Kaer](https://beattheheat.asia/heat-economy/businesses/kaer/) Small or medium business
-- [Kansai Nerolac - Perma No Heat](https://beattheheat.asia/heat-economy/businesses/kansai-nerolac/) Established company
-- [Kenstar - air coolers](https://beattheheat.asia/heat-economy/businesses/kenstar/) Established company
-- [Kirloskar Chillers](https://beattheheat.asia/heat-economy/businesses/kirloskar-chillers/) Established company
-- [Kirloskar Pneumatic - refrigeration and air conditioning](https://beattheheat.asia/heat-economy/businesses/kirloskar-pneumatic/) Established company
-- [LG Electronics - India AC business](https://beattheheat.asia/heat-economy/businesses/lg/) Established company
-- [Mahila Housing Trust - cool roofs](https://beattheheat.asia/heat-economy/businesses/mahila-housing-trust/) Non-profit organisation
-- [Mahyco](https://beattheheat.asia/heat-economy/businesses/mahyco/) Established company
-- [Mitsubishi Electric - India AC business](https://beattheheat.asia/heat-economy/businesses/mitsubishi/) Established company
-- [New Leaf Dynamic Technologies](https://beattheheat.asia/heat-economy/businesses/newleaf/) Small or medium business
-- [Nippon Paint - India cool-roof line](https://beattheheat.asia/heat-economy/businesses/nippon/) Established company
-- [Oizom - weather monitoring](https://beattheheat.asia/heat-economy/businesses/oizom/) Start-up
-- [Onida - air conditioning](https://beattheheat.asia/heat-economy/businesses/onida/) Established company
-- [Orient Electric](https://beattheheat.asia/heat-economy/businesses/orient/) Established company
-- [Panasonic - India AC business](https://beattheheat.asia/heat-economy/businesses/panasonic/) Established company
-- [Pidilite Industries - Dr. Fixit Roofseal](https://beattheheat.asia/heat-economy/businesses/pidilite/) Established company
-- [Pluss Advanced Technologies](https://beattheheat.asia/heat-economy/businesses/pluss/) Small or medium business
-- [Promethean Power Systems](https://beattheheat.asia/heat-economy/businesses/promethean/) Small or medium business
-- [Ram Coolers](https://beattheheat.asia/heat-economy/businesses/ram-coolers/) Small or medium business
-- [Rockwell Industries](https://beattheheat.asia/heat-economy/businesses/rockwell/) Small or medium business
-- [Rukart](https://beattheheat.asia/heat-economy/businesses/rukart/) Social enterprise
-- [Saint-Gobain - India thermal-comfort materials](https://beattheheat.asia/heat-economy/businesses/saintgobain/) Established company
-- [SankalpTaru](https://beattheheat.asia/heat-economy/businesses/sankalptaru/) Non-profit organisation
-- [SayTrees](https://beattheheat.asia/heat-economy/businesses/saytrees/) Non-profit organisation
-- [Smart Joules](https://beattheheat.asia/heat-economy/businesses/smartjoules/) Small or medium business
-- [Stellapps - cold chain management](https://beattheheat.asia/heat-economy/businesses/stellapps/) Start-up
-- [Swiss Re - India extreme-heat cover](https://beattheheat.asia/heat-economy/businesses/swissre/) Established company
-- [Symphony](https://beattheheat.asia/heat-economy/businesses/symphony/) Established company
-- [Tan90 Thermal Solutions](https://beattheheat.asia/heat-economy/businesses/tan90/) Start-up
-- [Tata BlueScope Steel - roofing](https://beattheheat.asia/heat-economy/businesses/tata-steel-colors/) Established company
-- [TESSOL (Thermal Energy Service Solutions)](https://beattheheat.asia/heat-economy/businesses/tessol/) Small or medium business
-- [Trane - India commercial HVAC](https://beattheheat.asia/heat-economy/businesses/trane/) Established company
-- [Usha International](https://beattheheat.asia/heat-economy/businesses/usha/) Established company
-- [V-Guard Industries](https://beattheheat.asia/heat-economy/businesses/vguard/) Established company
-- [Versa Drives - Superfan](https://beattheheat.asia/heat-economy/businesses/superfan/) Established company
-- [Voltas](https://beattheheat.asia/heat-economy/businesses/voltas/) Established company
-- [Western Refrigeration](https://beattheheat.asia/heat-economy/businesses/western-refrigeration/) Small or medium business
+- [Airveda - weather stations](https://commonshade.asia/heat-economy/businesses/airveda/) Start-up
+- [Ambee](https://commonshade.asia/heat-economy/businesses/ambee/) Start-up
+- [Ambiator](https://commonshade.asia/heat-economy/businesses/ambiator/) Small or medium business
+- [Asian Paints - SmartCare roof line](https://commonshade.asia/heat-economy/businesses/asianpaints/) Established company
+- [Atomberg Technologies - fans](https://commonshade.asia/heat-economy/businesses/atomberg/) Established company
+- [Aurassure](https://commonshade.asia/heat-economy/businesses/aurassure/) Start-up
+- [Bajaj Allianz - weather-based crop insurance](https://commonshade.asia/heat-economy/businesses/bajaj-allianz-weather/) Established company
+- [Bajaj Electricals](https://commonshade.asia/heat-economy/businesses/bajaj/) Established company
+- [Berger Paints India - Roof Kool & Seal](https://commonshade.asia/heat-economy/businesses/berger/) Established company
+- [Blue Star](https://commonshade.asia/heat-economy/businesses/bluestar/) Established company
+- [Blue Star - water coolers](https://commonshade.asia/heat-economy/businesses/blue-star-water/) Established company
+- [Carrier - India commercial HVAC](https://commonshade.asia/heat-economy/businesses/carrier/) Established company
+- [ColdStar Logistics](https://commonshade.asia/heat-economy/businesses/coldstar/) Small or medium business
+- [CoolAnt / Ant Studio](https://commonshade.asia/heat-economy/businesses/coolant/) Small or medium business
+- [CoolCrop Technologies](https://commonshade.asia/heat-economy/businesses/coolcrop/) Small or medium business
+- [Crompton Greaves Consumer Electricals](https://commonshade.asia/heat-economy/businesses/crompton/) Established company
+- [Crystal Group - cold chain](https://commonshade.asia/heat-economy/businesses/onkar-crystal/) Established company
+- [Daikin - India AC business](https://commonshade.asia/heat-economy/businesses/daikin/) Established company
+- [Desiccant Rotors International - evaporative cooling](https://commonshade.asia/heat-economy/businesses/dri/) Established company
+- [Devidayal Solar Solutions](https://commonshade.asia/heat-economy/businesses/devidayal/) Small or medium business
+- [Dulas](https://commonshade.asia/heat-economy/businesses/dulas/) Small or medium business
+- [Ecozen - Ecofrost](https://commonshade.asia/heat-economy/businesses/ecozen/) Start-up
+- [Elanpro](https://commonshade.asia/heat-economy/businesses/elanpro/) Small or medium business
+- [Environmental Design Solutions](https://commonshade.asia/heat-economy/businesses/environmental-design/) Small or medium business
+- [Everest Industries - cool roofing](https://commonshade.asia/heat-economy/businesses/everest-roofing/) Established company
+- [Godrej Enterprises - commercial appliances](https://commonshade.asia/heat-economy/businesses/godrej/) Established company
+- [GreenJams](https://commonshade.asia/heat-economy/businesses/greenjams/) Small or medium business
+- [Greentech Knowledge Solutions](https://commonshade.asia/heat-economy/businesses/greentech-knowledge/) Small or medium business
+- [Haier - India cooling business](https://commonshade.asia/heat-economy/businesses/haier/) Established company
+- [Havells India - fans/cooling](https://commonshade.asia/heat-economy/businesses/havells/) Established company
+- [Hindware - air coolers](https://commonshade.asia/heat-economy/businesses/hindware-coolers/) Established company
+- [IBISA](https://commonshade.asia/heat-economy/businesses/ibisa/) Small or medium business
+- [ICICI Lombard - Heat Index Cover](https://commonshade.asia/heat-economy/businesses/icici/) Established company
+- [Indigo Paints - Leakproof Emulsion](https://commonshade.asia/heat-economy/businesses/indigo-paints/) Established company
+- [Inficold](https://commonshade.asia/heat-economy/businesses/inficold/) Start-up
+- [Kaer](https://commonshade.asia/heat-economy/businesses/kaer/) Small or medium business
+- [Kansai Nerolac - Perma No Heat](https://commonshade.asia/heat-economy/businesses/kansai-nerolac/) Established company
+- [Kenstar - air coolers](https://commonshade.asia/heat-economy/businesses/kenstar/) Established company
+- [Kirloskar Chillers](https://commonshade.asia/heat-economy/businesses/kirloskar-chillers/) Established company
+- [Kirloskar Pneumatic - refrigeration and air conditioning](https://commonshade.asia/heat-economy/businesses/kirloskar-pneumatic/) Established company
+- [LG Electronics - India AC business](https://commonshade.asia/heat-economy/businesses/lg/) Established company
+- [Mahila Housing Trust - cool roofs](https://commonshade.asia/heat-economy/businesses/mahila-housing-trust/) Non-profit organisation
+- [Mahyco](https://commonshade.asia/heat-economy/businesses/mahyco/) Established company
+- [Mitsubishi Electric - India AC business](https://commonshade.asia/heat-economy/businesses/mitsubishi/) Established company
+- [New Leaf Dynamic Technologies](https://commonshade.asia/heat-economy/businesses/newleaf/) Small or medium business
+- [Nippon Paint - India cool-roof line](https://commonshade.asia/heat-economy/businesses/nippon/) Established company
+- [Oizom - weather monitoring](https://commonshade.asia/heat-economy/businesses/oizom/) Start-up
+- [Onida - air conditioning](https://commonshade.asia/heat-economy/businesses/onida/) Established company
+- [Orient Electric](https://commonshade.asia/heat-economy/businesses/orient/) Established company
+- [Panasonic - India AC business](https://commonshade.asia/heat-economy/businesses/panasonic/) Established company
+- [Pidilite Industries - Dr. Fixit Roofseal](https://commonshade.asia/heat-economy/businesses/pidilite/) Established company
+- [Pluss Advanced Technologies](https://commonshade.asia/heat-economy/businesses/pluss/) Small or medium business
+- [Promethean Power Systems](https://commonshade.asia/heat-economy/businesses/promethean/) Small or medium business
+- [Ram Coolers](https://commonshade.asia/heat-economy/businesses/ram-coolers/) Small or medium business
+- [Rockwell Industries](https://commonshade.asia/heat-economy/businesses/rockwell/) Small or medium business
+- [Rukart](https://commonshade.asia/heat-economy/businesses/rukart/) Social enterprise
+- [Saint-Gobain - India thermal-comfort materials](https://commonshade.asia/heat-economy/businesses/saintgobain/) Established company
+- [SankalpTaru](https://commonshade.asia/heat-economy/businesses/sankalptaru/) Non-profit organisation
+- [SayTrees](https://commonshade.asia/heat-economy/businesses/saytrees/) Non-profit organisation
+- [Smart Joules](https://commonshade.asia/heat-economy/businesses/smartjoules/) Small or medium business
+- [Stellapps - cold chain management](https://commonshade.asia/heat-economy/businesses/stellapps/) Start-up
+- [Swiss Re - India extreme-heat cover](https://commonshade.asia/heat-economy/businesses/swissre/) Established company
+- [Symphony](https://commonshade.asia/heat-economy/businesses/symphony/) Established company
+- [Tan90 Thermal Solutions](https://commonshade.asia/heat-economy/businesses/tan90/) Start-up
+- [Tata BlueScope Steel - roofing](https://commonshade.asia/heat-economy/businesses/tata-steel-colors/) Established company
+- [TESSOL (Thermal Energy Service Solutions)](https://commonshade.asia/heat-economy/businesses/tessol/) Small or medium business
+- [Trane - India commercial HVAC](https://commonshade.asia/heat-economy/businesses/trane/) Established company
+- [Usha International](https://commonshade.asia/heat-economy/businesses/usha/) Established company
+- [V-Guard Industries](https://commonshade.asia/heat-economy/businesses/vguard/) Established company
+- [Versa Drives - Superfan](https://commonshade.asia/heat-economy/businesses/superfan/) Established company
+- [Voltas](https://commonshade.asia/heat-economy/businesses/voltas/) Established company
+- [Western Refrigeration](https://commonshade.asia/heat-economy/businesses/western-refrigeration/) Small or medium business
 
-No record names this city; these are listed for India as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=in) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+No record names this city; these are listed for India as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://commonshade.asia/heat-economy/businesses/?country=in) · [What the market has not built yet](https://commonshade.asia/heat-economy/businesses/#not-built)
 
 ## Read on the newest pages
 
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 1 of the 14 newest pages name Mumbai.
 
-- [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
+- [Public finance and procurement](https://commonshade.asia/fund/public-finance/)
 - India (Mumbai), Municipal climate budget, 2026-27: An estimated ₹20,730.04 crore of the city's capital expenditure is identified as climate-aligned, and urban heat is named among the city's five key climate risks. Source: [mcgm.gov.in](https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/English_CB%20FY%202026-27.pdf)
 
 ## Company giving rules in India
@@ -418,41 +418,41 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** In India, heat protection is eligible through several Schedule VII items rather than one. A State Disaster Management Authority, which often leads the heat action plan, can be a CSR partner.
 
-[Prepare a CSR proposal for heat in India](https://beattheheat.asia/understand/csr/?c=in#prepare) · [Read India's rules](https://beattheheat.asia/understand/csr/#c-in) (9 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in India](https://commonshade.asia/understand/csr/?c=in#prepare) · [Read India's rules](https://commonshade.asia/understand/csr/#c-in) (9 more lines on the page). Not legal, tax or financial advice.
 
-**Find tools for this decision.** Official warnings, heat risk and cooler places in India: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=IN)
+**Find tools for this decision.** Official warnings, heat risk and cooler places in India: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://commonshade.asia/heat-tools/?country=IN)
 
-**Who is already working here.** Organisations whose listed heat work is in India, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=IN)
+**Who is already working here.** Organisations whose listed heat work is in India, by the part each plays. [The heat network](https://commonshade.asia/heat-network/?country=IN)
 
 ## What is moving here
 
 Developments in India tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
-- [About 61% of India's mapped health facilities sent in heat illness data in 2026](https://beattheheat.asia/signals/#sig-india-heat-illness-reporting-2026) Finding · latest development 22 December 2026
-- [Scientists plan to map Hyderabad's hottest localities in summer 2027](https://beattheheat.asia/signals/#sig-hyderabad-heat-mapping-2027) Announced, reported · latest development 9 December 2026
-- [A study finds India's humid heat rising faster than dry heat](https://beattheheat.asia/signals/#sig-india-humid-heat-study-2026) Finding · latest development 8 December 2026
-- [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
+- [About 61% of India's mapped health facilities sent in heat illness data in 2026](https://commonshade.asia/signals/#sig-india-heat-illness-reporting-2026) Finding · latest development 22 December 2026
+- [Scientists plan to map Hyderabad's hottest localities in summer 2027](https://commonshade.asia/signals/#sig-hyderabad-heat-mapping-2027) Announced, reported · latest development 9 December 2026
+- [A study finds India's humid heat rising faster than dry heat](https://commonshade.asia/signals/#sig-india-humid-heat-study-2026) Finding · latest development 8 December 2026
+- [A heat-tolerant hybrid rice line in IRRI's trials](https://commonshade.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
 
-[All 28 for India on Signals](https://beattheheat.asia/signals/?place=india) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 28 for India on Signals](https://commonshade.asia/signals/?place=india) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
 Gaps in the sources read so far for Mumbai. Each describes the record, not the city.
 
 - **What a checked study says heat costs here.** No checked estimate found yet for this city.
-- **Heat action plans on file.** The [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) has no verified document for Mumbai itself yet. It holds 2 state-level plans for Maharashtra, which cover the city: [see the Maharashtra plans](https://beattheheat.asia/resources/heat-action-plans/india/?state=Maharashtra&level=state).
+- **Heat action plans on file.** The [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/) has no verified document for Mumbai itself yet. It holds 2 state-level plans for Maharashtra, which cover the city: [see the Maharashtra plans](https://commonshade.asia/resources/heat-action-plans/india/?state=Maharashtra&level=state).
 
-Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+Who is at risk across the region: [who is at risk](https://commonshade.asia/who-is-at-risk/) · the [heat network](https://commonshade.asia/heat-network/).
 
-[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+[Know a verified local study, plan, or dataset? Share it](https://commonshade.asia/join/)
 
 Does this page feel right for Mumbai?
 
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+If something is missing or not quite right, [please tell us](https://commonshade.asia/corrections/). People who know a place help keep it accurate.
 
 ## Sources & data credits
 
@@ -486,7 +486,7 @@ Show every source and credit
 - [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com
 - [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf) ca2013.com
 
-Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://commonshade.asia/sources/) · [How to cite this page](https://commonshade.asia/cite/)
 
 ---
-Human edition: https://beattheheat.asia/cities/mumbai/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/mumbai/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

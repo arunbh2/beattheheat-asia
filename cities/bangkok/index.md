@@ -1,6 +1,6 @@
 Title: Extreme heat in Bangkok: plans, cycles and who is at work | Common Shade
-Address: https://beattheheat.asia/cities/bangkok/
-Updated: 2026-12-27
+Address: https://commonshade.asia/cities/bangkok/
+Updated: 2026-12-28
 Licence: CC BY 4.0
 
 > A tropical megacity where heat costs lives, livelihoods and a share of the city’s economy. Heat plan: heat plan in force.
@@ -13,9 +13,9 @@ City dossier · Thailand
 
 A tropical megacity where heat costs lives, livelihoods and a share of the city’s economy. The evidence read here ties 4 vicious cycles to Bangkok: the poverty–heat trap, the reactive-spending loop, the sleepless-nights loop, the green-displacement loop.
 
-[Explore options for Bangkok](https://beattheheat.asia/solutions/?city=bangkok)[Open on interactive map](https://beattheheat.asia/story/#city-bangkok)[Atlas view](https://beattheheat.asia/atlas/#city-bangkok)[City deep dive](https://beattheheat.asia/cities/bangkok/who-is-doing-what/)
+[Explore options for Bangkok](https://commonshade.asia/solutions/?city=bangkok)[Open on interactive map](https://commonshade.asia/story/#city-bangkok)[Atlas view](https://commonshade.asia/atlas/#city-bangkok)[City deep dive](https://commonshade.asia/cities/bangkok/who-is-doing-what/)
 
-**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://commonshade.asia/glossary/#dryhumid).
 
 **Watch: Heat in Bangkok, in 25 seconds** · 0:21 · narrated, with captions
 
@@ -35,7 +35,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-bangkok). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://commonshade.asia/story/#city-bangkok). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 On this page
 
@@ -120,11 +120,11 @@ Heat deaths, about 593 a year, cost up to 0.7% of the city’s economy: more tha
 
 ### Broad actions that could help
 
-Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://commonshade.asia/cooling-options/#measured).
 
-**This hot season:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects) · [Cool nights and support](https://beattheheat.asia/actions/#coolnights)
+**This hot season:** [Heat-safe work](https://commonshade.asia/actions/#heatrules) (watch for side effects) · [Cool nights and support](https://commonshade.asia/actions/#coolnights)
 
-**Over the next few years:** [Green without pushing people out](https://beattheheat.asia/actions/#fairgreen) · [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection) · [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget) · [Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
+**Over the next few years:** [Green without pushing people out](https://commonshade.asia/actions/#fairgreen) · [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://commonshade.asia/actions/#socialprotection) · [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget) · [Anticipatory action](https://commonshade.asia/actions/#anticipatory)
 
 ## Options linked to the evidence for Bangkok
 
@@ -132,47 +132,47 @@ Broad planning actions that break the vicious cycles tied to this city, grouped 
 
 What needs checking here These options relate to the issue described here. Local suitability still needs checking.
 
-### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+### [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 
 Nearly 80% of informal workers surveyed cut their hours in the heat; 75% of home-based workers lost a day’s work a month to heat illness. Source: [wiego.org](https://www.wiego.org/wp-content/uploads/2025/10/WIEGO-Policy-Brief-33-Climate-Change-and-Heat-Stress.pdf)
 
-- [Paid rest, shade and drinking-water protocols](https://beattheheat.asia/solutions/#nonphysical_paid_recovery)
-- [Reschedule work and reduce peak-heat task exposure](https://beattheheat.asia/solutions/#nonphysical_workhour_changes)
-- [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
+- [Paid rest, shade and drinking-water protocols](https://commonshade.asia/solutions/#nonphysical_paid_recovery)
+- [Reschedule work and reduce peak-heat task exposure](https://commonshade.asia/solutions/#nonphysical_workhour_changes)
+- [Parametric heat insurance for income shocks](https://commonshade.asia/solutions/#nonphysical_parametric_heat_insurance)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=bangkok&loop=poverty)
+[Explore 4 options](https://commonshade.asia/solutions/?city=bangkok&loop=poverty)
 
-### [The reactive-spending loop](https://beattheheat.asia/loops/#reactive)
+### [The reactive-spending loop](https://commonshade.asia/loops/#reactive)
 
 Heat deaths, about 593 a year, cost up to 0.7% of the city’s economy: more than its 2020 public health budget. Source: [openknowledge.worldbank.org](https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full)
 
-- [Dedicated and traceable heat operating budgets](https://beattheheat.asia/solutions/#nonphysical_dedicated_heat_budgets)
-- [Pre-agreed heat anticipatory action and forecast finance](https://beattheheat.asia/solutions/#nonphysical_forecast_based_finance)
-- [Heat action plans with a seasonal responsibility matrix](https://beattheheat.asia/solutions/#nonphysical_heat_action_plan)
+- [Dedicated and traceable heat operating budgets](https://commonshade.asia/solutions/#nonphysical_dedicated_heat_budgets)
+- [Pre-agreed heat anticipatory action and forecast finance](https://commonshade.asia/solutions/#nonphysical_forecast_based_finance)
+- [Heat action plans with a seasonal responsibility matrix](https://commonshade.asia/solutions/#nonphysical_heat_action_plan)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=bangkok&loop=reactive)
+[Explore 4 options](https://commonshade.asia/solutions/?city=bangkok&loop=reactive)
 
-### [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
+### [The sleepless-nights loop](https://commonshade.asia/loops/#sleep)
 
 One of the tropical cities whose nights stay hot.
 
-- [Night flushing / night-purge ventilation](https://beattheheat.asia/solutions/#passive_night_flushing)
-- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
-- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+- [Night flushing / night-purge ventilation](https://commonshade.asia/solutions/#passive_night_flushing)
+- [Solar-reflective roof coatings](https://commonshade.asia/solutions/#passive_cool_roof_coating)
+- [Efficient BLDC ceiling fans](https://commonshade.asia/solutions/#active_bldc_ceiling_fan)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=bangkok&loop=sleep)
+[Explore 4 options](https://commonshade.asia/solutions/?city=bangkok&loop=sleep)
 
-### [The green-displacement loop](https://beattheheat.asia/loops/#greendisplace)
+### [The green-displacement loop](https://commonshade.asia/loops/#greendisplace)
 
 Fieldwork is tracing how green urban renewal affects the city’s lower-income residents. Source: [onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/doi/10.1111/deve.70013)
 
-- [Women-led co-design and worker governance](https://beattheheat.asia/solutions/#nonphysical_women_led_codesign)
-- [Heat-vulnerability mapping linked to beneficiary targeting](https://beattheheat.asia/solutions/#nonphysical_vulnerability_targeting)
-- [Community maintenance arrangements backed by public/service support](https://beattheheat.asia/solutions/#nonphysical_community_maintenance)
+- [Women-led co-design and worker governance](https://commonshade.asia/solutions/#nonphysical_women_led_codesign)
+- [Heat-vulnerability mapping linked to beneficiary targeting](https://commonshade.asia/solutions/#nonphysical_vulnerability_targeting)
+- [Community maintenance arrangements backed by public/service support](https://commonshade.asia/solutions/#nonphysical_community_maintenance)
 
-[Explore 3 options](https://beattheheat.asia/solutions/?city=bangkok&loop=greendisplace)
+[Explore 3 options](https://commonshade.asia/solutions/?city=bangkok&loop=greendisplace)
 
-[See all 15 options linked to Bangkok](https://beattheheat.asia/solutions/?city=bangkok) · [Start a plan for Bangkok](https://beattheheat.asia/plan/#review-solutions?city=bangkok) · [Browse all solutions](https://beattheheat.asia/solutions/)
+[See all 15 options linked to Bangkok](https://commonshade.asia/solutions/?city=bangkok) · [Start a plan for Bangkok](https://commonshade.asia/plan/#review-solutions?city=bangkok) · [Browse all solutions](https://commonshade.asia/solutions/)
 
 ## Heat and El Niño in the news: Bangkok
 
@@ -180,7 +180,7 @@ Headlines that name Bangkok and speak of heat or El Niño, in English or the cit
 
 Not found yet: no headline in the last two weeks names Bangkok and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
-List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+List last changed 2026-12-06. Checked every six hours. [All heat news](https://commonshade.asia/news/).
 
 How headlines are found
 
@@ -192,13 +192,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- Rain in the last 30 days44.7 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days30 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Rain in the last 30 days44.4 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days29.9 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - Highest vapour pressure deficit, last 7 days3.42 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.323 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- Soil moisture in the top metre0.321 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
 - River flow at the nearest model river cell0 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 26 December 2026; soil moisture for 26 December 2026 (it is published a few days behind); river flow for 27 December 2026.
+Weather to 27 December 2026; soil moisture for 27 December 2026 (it is published a few days behind); river flow for 28 December 2026.
 
 What these figures are not
 
@@ -210,9 +210,9 @@ Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river b
 
 ### Local reports
 
-No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://beattheheat.asia/join/).
+No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://commonshade.asia/join/).
 
-Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://beattheheat.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/).
+Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://commonshade.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/).
 
 ## What open maps show, and miss, in Bangkok
 
@@ -248,7 +248,7 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/)
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
-[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/#osm-places).
 
 ## Inside the city: districts side by side
 
@@ -256,7 +256,7 @@ Where many people, and many older people, live with little park space, much buil
 
 Show the 50 districts
 
-The table needs JavaScript. The figures are in the data file: [Bangkok districts (JSON)](https://beattheheat.asia/data/city-districts/bangkok.json).
+The table needs JavaScript. The figures are in the data file: [Bangkok districts (JSON)](https://commonshade.asia/data/city-districts/bangkok.json).
 
 - Residents are modelled estimates from WorldPop, not counts, and can differ widely from registration figures, partly because many people live in a city without being registered there. The model's spread of people within the city may overstate some districts and understate others, including the dense old centre. Please read each figure as a rough order of size.
 - The age mix is modelled from wider-area statistics, so differences between districts may be smoother or sharper than in reality. Shares are rounded to whole numbers.
@@ -270,50 +270,50 @@ Sources: [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/ge
 
 ## Vicious cycles the evidence ties to Bangkok
 
-### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+### [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 
-- Informal workers can’t stop work [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
+- Informal workers can’t stop work [Heat-safe work](https://commonshade.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
 
 Nearly 80% of informal workers surveyed cut their hours in the heat; 75% of home-based workers lost a day’s work a month to heat illness. Source: [wiego.org](https://www.wiego.org/wp-content/uploads/2025/10/WIEGO-Policy-Brief-33-Climate-Change-and-Heat-Stress.pdf)
 
-People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable. [Follow it on the map](https://beattheheat.asia/story/#loop-poverty).
+People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable. [Follow it on the map](https://commonshade.asia/story/#loop-poverty).
 
-### [The reactive-spending loop](https://beattheheat.asia/loops/#reactive)
+### [The reactive-spending loop](https://commonshade.asia/loops/#reactive)
 
-- Public budgets strained [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget) (between Public budgets strained and Heat protection underfunded)
+- Public budgets strained [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget) (between Public budgets strained and Heat protection underfunded)
 
 Heat deaths, about 593 a year, cost up to 0.7% of the city’s economy: more than its 2020 public health budget. Source: [openknowledge.worldbank.org](https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full)
 
-Stretched budgets skimp on prevention. Emergencies multiply, and costly emergency response stretches budgets further. [Follow it on the map](https://beattheheat.asia/story/#loop-reactive).
+Stretched budgets skimp on prevention. Emergencies multiply, and costly emergency response stretches budgets further. [Follow it on the map](https://commonshade.asia/story/#loop-reactive).
 
-### [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
+### [The sleepless-nights loop](https://commonshade.asia/loops/#sleep)
 
-- Sleepless hot nights [Cool nights and support](https://beattheheat.asia/actions/#coolnights) (between Sleepless hot nights and Mental health suffers)
+- Sleepless hot nights [Cool nights and support](https://commonshade.asia/actions/#coolnights) (between Sleepless hot nights and Mental health suffers)
 
 One of the tropical cities whose nights stay hot.
 
-Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still. [Follow it on the map](https://beattheheat.asia/story/#loop-sleep).
+Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still. [Follow it on the map](https://commonshade.asia/story/#loop-sleep).
 
-### [The green-displacement loop](https://beattheheat.asia/loops/#greendisplace)
+### [The green-displacement loop](https://commonshade.asia/loops/#greendisplace)
 
-- Deepening inequality [Green without pushing people out](https://beattheheat.asia/actions/#fairgreen) (between Green space follows wealth and Greening pushes people out)
+- Deepening inequality [Green without pushing people out](https://commonshade.asia/actions/#fairgreen) (between Green space follows wealth and Greening pushes people out)
 
 Fieldwork is tracing how green urban renewal affects the city’s lower-income residents. Source: [onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/doi/10.1111/deve.70013)
 
-Green space follows wealth. When greening reaches poorer districts without protection, rents rise, residents are pushed into hotter housing, and the gap grows. [Follow it on the map](https://beattheheat.asia/story/#loop-greendisplace).
+Green space follows wealth. When greening reaches poorer districts without protection, rents rise, residents are pushed into hotter housing, and the gap grows. [Follow it on the map](https://commonshade.asia/story/#loop-greendisplace).
 
 ## Recently updated here
 
 - Support for the Southeast Asia Heat Health Hub’s next stage (added in the October 2026 update)
 
-Every change is checked before it appears. [What changed this month](https://beattheheat.asia/whats-new/) · [Corrections](https://beattheheat.asia/corrections/)
+Every change is checked before it appears. [What changed this month](https://commonshade.asia/whats-new/) · [Corrections](https://commonshade.asia/corrections/)
 
 ## Who heat hits hardest here
 
-- [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
-- [People in informal settlements](https://beattheheat.asia/who-is-at-risk/#settlements)
+- [Workers in heat-exposed jobs](https://commonshade.asia/who-is-at-risk/#workers)
+- [People in informal settlements](https://commonshade.asia/who-is-at-risk/#settlements)
 
-City deep dive [Bangkok: who is doing what about heat?](https://beattheheat.asia/cities/bangkok/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+City deep dive [Bangkok: who is doing what about heat?](https://commonshade.asia/cities/bangkok/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
 
 ## Already at work here
 
@@ -327,7 +327,7 @@ Listing does not imply partnership, affiliation or endorsement.
 
 ## The national picture
 
-Plans and law, warnings, rules for heat at work, cooling, money and other cities in Thailand: [the Thailand country snapshot](https://beattheheat.asia/countries/thailand/).
+Plans and law, warnings, rules for heat at work, cooling, money and other cities in Thailand: [the Thailand country snapshot](https://commonshade.asia/countries/thailand/).
 
 ## What to check locally
 
@@ -347,42 +347,42 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=bangkok)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=bangkok)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
 Records by part of the economy: Energy (1), Public budgets (4)
 
-- [In consultations for Bangkok's financing strategy, participants said some childcare centres could not install air conditioning because of concerns about electricity costs.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-childcare-power)
-- [A 2026 financing strategy with UNDP costs the plan at about THB 146 million to set up and THB 10.8 million a year to run. These are indicative costs, not a budget shortfall: the plan is mainly paid for from existing city budgets.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-plan-cost)
-- [The city reported that it generally receives enough money to build, but running costs are not always covered, which limits continuity and scaling.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-running-gap)
-- [Most of the plan's projects are public goods with little potential to earn revenue, so the strategy matches each to the financing that fits it, which for most means public budgets.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-public-goods)
-- [In consultations for Bangkok's financing strategy, participants said residents who use local services but are not registered in Bangkok mean some project budgets have to stretch to cover them.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-unregistered)
+- [In consultations for Bangkok's financing strategy, participants said some childcare centres could not install air conditioning because of concerns about electricity costs.](https://commonshade.asia/heat-economy/where-costs-land/#f-bkk-childcare-power)
+- [A 2026 financing strategy with UNDP costs the plan at about THB 146 million to set up and THB 10.8 million a year to run. These are indicative costs, not a budget shortfall: the plan is mainly paid for from existing city budgets.](https://commonshade.asia/heat-economy/where-costs-land/#f-bkk-plan-cost)
+- [The city reported that it generally receives enough money to build, but running costs are not always covered, which limits continuity and scaling.](https://commonshade.asia/heat-economy/where-costs-land/#f-bkk-running-gap)
+- [Most of the plan's projects are public goods with little potential to earn revenue, so the strategy matches each to the financing that fits it, which for most means public budgets.](https://commonshade.asia/heat-economy/where-costs-land/#f-bkk-public-goods)
+- [In consultations for Bangkok's financing strategy, participants said residents who use local services but are not registered in Bangkok mean some project budgets have to stretch to cover them.](https://commonshade.asia/heat-economy/where-costs-land/#f-bkk-unregistered)
 
-Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://commonshade.asia/heat-economy/work-it-through/)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
 8 businesses work in Thailand
 
-- [A-Gas](https://beattheheat.asia/heat-economy/businesses/a-gas/) Established company
-- [Haier Thailand - air conditioning](https://beattheheat.asia/heat-economy/businesses/haier-th/) Established company
-- [Hatari](https://beattheheat.asia/heat-economy/businesses/hatari/) Established company
-- [Igloo - weather index insurance](https://beattheheat.asia/heat-economy/businesses/igloo/) Start-up
-- [Masterkool](https://beattheheat.asia/heat-economy/businesses/masterkool/) Small or medium business
-- [Saijo Denki](https://beattheheat.asia/heat-economy/businesses/saijo-denki/) Established company
-- [SCGJWD - cold chain](https://beattheheat.asia/heat-economy/businesses/scgjwd/) Established company
-- [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/) Established company
+- [A-Gas](https://commonshade.asia/heat-economy/businesses/a-gas/) Established company
+- [Haier Thailand - air conditioning](https://commonshade.asia/heat-economy/businesses/haier-th/) Established company
+- [Hatari](https://commonshade.asia/heat-economy/businesses/hatari/) Established company
+- [Igloo - weather index insurance](https://commonshade.asia/heat-economy/businesses/igloo/) Start-up
+- [Masterkool](https://commonshade.asia/heat-economy/businesses/masterkool/) Small or medium business
+- [Saijo Denki](https://commonshade.asia/heat-economy/businesses/saijo-denki/) Established company
+- [SCGJWD - cold chain](https://commonshade.asia/heat-economy/businesses/scgjwd/) Established company
+- [V-KOOL window films](https://commonshade.asia/heat-economy/businesses/v-kool/) Established company
 
-No record names this city; these are listed for Thailand as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=th) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+No record names this city; these are listed for Thailand as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://commonshade.asia/heat-economy/businesses/?country=th) · [What the market has not built yet](https://commonshade.asia/heat-economy/businesses/#not-built)
 
-**Where the food comes from.** Much of a city's food is grown, cooled and carried from beyond its boundary, so heat in farming districts and the markets and vendors between can reach households here through prices and supply. [From seed to plate: heat across the food system](https://beattheheat.asia/understand/food-and-agriculture/) · [From a hot field to a city's prices](https://beattheheat.asia/understand/food-and-agriculture/#prices) · [The household squeeze, on the map](https://beattheheat.asia/story/#route-squeeze4)
+**Where the food comes from.** Much of a city's food is grown, cooled and carried from beyond its boundary, so heat in farming districts and the markets and vendors between can reach households here through prices and supply. [From seed to plate: heat across the food system](https://commonshade.asia/understand/food-and-agriculture/) · [From a hot field to a city's prices](https://commonshade.asia/understand/food-and-agriculture/#prices) · [The household squeeze, on the map](https://commonshade.asia/story/#route-squeeze4)
 
 ## Read on the newest pages
 
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 1 of the 14 newest pages name Bangkok.
 
-- [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- [The cooling trap](https://commonshade.asia/understand/cooling-trap/)
 - Nighttime temperatures in some dense Bangkok neighbourhoods reach up to 6°C higher than in outlying green rural areas, the World Bank finds. Source: [documents1.worldbank.org](https://documents1.worldbank.org/curated/en/099032525024532810/pdf/P181082-9cc5dd2a-bc60-49ed-a145-c3a8621dc1f4.pdf)
 
 ## Company giving rules in Thailand
@@ -396,22 +396,22 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** In Thailand, the rules read here shape what companies report, and a certification rewards social responsibility in industry; spending is voluntary.
 
-[Prepare a CSR proposal for heat in Thailand](https://beattheheat.asia/understand/csr/?c=th#prepare) · [Read Thailand's rules](https://beattheheat.asia/understand/csr/#c-th) (5 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Thailand](https://commonshade.asia/understand/csr/?c=th#prepare) · [Read Thailand's rules](https://commonshade.asia/understand/csr/#c-th) (5 more lines on the page). Not legal, tax or financial advice.
 
-**Find tools for this decision.** Official warnings, heat risk and cooler places in Thailand: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=TH)
+**Find tools for this decision.** Official warnings, heat risk and cooler places in Thailand: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://commonshade.asia/heat-tools/?country=TH)
 
-**Who is already working here.** Organisations whose listed heat work is in Thailand, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=TH)
+**Who is already working here.** Organisations whose listed heat work is in Thailand, by the part each plays. [The heat network](https://commonshade.asia/heat-network/?country=TH)
 
 ## What is moving here
 
 Developments in Thailand tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
-- [HERA and SEADRIF announce an Extreme Heat Insurance Accelerator for Southeast Asia](https://beattheheat.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026) Announced, original checked · latest development 8 October 2026
-- [Support for the Southeast Asia Heat Health Hub's next stage](https://beattheheat.asia/signals/#sig-sea-heat-health-hub-2026) Funded, original checked · latest development 8 October 2026
-- [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/signals/#sig-global-heat-forum-2026) Gathering · latest development 6 October 2026
-- [Thailand combines its two energy-saving labels into one](https://beattheheat.asia/signals/#sig-thailand-label-no5-merged-2026) Adopted, original checked · latest development 16 January 2026
+- [HERA and SEADRIF announce an Extreme Heat Insurance Accelerator for Southeast Asia](https://commonshade.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026) Announced, original checked · latest development 8 October 2026
+- [Support for the Southeast Asia Heat Health Hub's next stage](https://commonshade.asia/signals/#sig-sea-heat-health-hub-2026) Funded, original checked · latest development 8 October 2026
+- [The first Global Heat Forum, in Bangkok](https://commonshade.asia/signals/#sig-global-heat-forum-2026) Gathering · latest development 6 October 2026
+- [Thailand combines its two energy-saving labels into one](https://commonshade.asia/signals/#sig-thailand-label-no5-merged-2026) Adopted, original checked · latest development 16 January 2026
 
-[All 6 for Thailand on Signals](https://beattheheat.asia/signals/?place=thailand) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 6 for Thailand on Signals](https://commonshade.asia/signals/?place=thailand) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## What the evidence connects
 
@@ -419,25 +419,25 @@ Developments in Thailand tracked on Signals, newest first, with the furthest ste
 
 **What it does not show.** A news report of what the city said. Open from 10 a.m. to 3 p.m.; it gives no count of visitors.
 
-2024. Source: [Bangkok opens over 250 cooling centres as extreme heat grips Thai capital](https://www.eco-business.com/news/bangkok-opens-over-250-cooling-centres-as-extreme-heat-grips-thai-capital/), Eco-Business, 2024; opening paragraphs. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-bkk-centres/).
+2024. Source: [Bangkok opens over 250 cooling centres as extreme heat grips Thai capital](https://www.eco-business.com/news/bangkok-opens-over-250-cooling-centres-as-extreme-heat-grips-thai-capital/), Eco-Business, 2024; opening paragraphs. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-impl-bkk-centres/).
 
-Is a centre open at the hours people need it? [Cooling spaces people can reach, day and night](https://beattheheat.asia/community-cooling-spaces/)
+Is a centre open at the hours people need it? [Cooling spaces people can reach, day and night](https://commonshade.asia/community-cooling-spaces/)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
 No gaps are listed for Bangkok in the sections above.
 
-Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+Who is at risk across the region: [who is at risk](https://commonshade.asia/who-is-at-risk/) · the [heat network](https://commonshade.asia/heat-network/).
 
-[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+[Know a verified local study, plan, or dataset? Share it](https://commonshade.asia/join/)
 
 Does this page feel right for Bangkok?
 
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+If something is missing or not quite right, [please tell us](https://commonshade.asia/corrections/). People who know a place help keep it accurate.
 
 ## Sources & data credits
 
@@ -476,7 +476,7 @@ Show every source and credit
 - [Tilleke &amp; Gibbins, 2021](https://www.tilleke.com/insights/thailands-sec-unifies-annual-report-listed-companies/35/) tilleke.com
 - [Bangkok opens over 250 cooling centres as extreme heat grips Thai capital](https://www.eco-business.com/news/bangkok-opens-over-250-cooling-centres-as-extreme-heat-grips-thai-capital/) eco-business.com
 
-Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://commonshade.asia/sources/) · [How to cite this page](https://commonshade.asia/cite/)
 
 ---
-Human edition: https://beattheheat.asia/cities/bangkok/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/bangkok/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

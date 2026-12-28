@@ -1,5 +1,5 @@
 Title: Paying when heat strikes
-Address: https://beattheheat.asia/paying-when-heat-strikes/
+Address: https://commonshade.asia/paying-when-heat-strikes/
 Updated: 2026-12-21
 Licence: CC BY 4.0
 
@@ -9,9 +9,9 @@ Which layer could carry heat?
 
 Insurance, pools, credit, forecast funds and social protection for heat: what exists, whether it paid, and when.
 
-**Then:** [See the layers country by country](https://beattheheat.asia/paying-when-heat-strikes/#countries)
+**Then:** [See the layers country by country](https://commonshade.asia/paying-when-heat-strikes/#countries)
 
-[Last stop: How could you take part?](https://beattheheat.asia/join/)
+[Last stop: How could you take part?](https://commonshade.asia/join/)
 
 Fund and build
 
@@ -27,13 +27,13 @@ Which layer could carry heat?
 
 Counts are of what we documented, not of everything that exists. Money is never added up across kinds.
 
-The [protection-gap loop](https://beattheheat.asia/loops/#protection)
+The [protection-gap loop](https://commonshade.asia/loops/#protection)
 
 A small business owner seeking insurance
 
 After several bad years, insurers no longer cover heat losses for businesses like hers. When a heatwave hits, she turns to public relief, which strains the budget meant for protection.
 
-The [reactive-spending loop](https://beattheheat.asia/loops/#reactive)
+The [reactive-spending loop](https://commonshade.asia/loops/#reactive)
 
 A municipal budget officer
 
@@ -4226,7 +4226,7 @@ They fit any seller, and none of them needs a formula.
 - **A way to object.** Who hears a member who thinks the trigger was missed, and how long does it take?
 - **Next year.** Who pays the premium in the second year, and what happens if nobody does?
 
-[Open a blank sheet to print](https://beattheheat.asia/print/heat-check-follow-the-payment/) · [The women workers' cover, year by year](https://beattheheat.asia/paying-when-heat-strikes/insurance/#sewa-policy-years)
+[Open a blank sheet to print](https://commonshade.asia/print/heat-check-follow-the-payment/) · [The women workers' cover, year by year](https://commonshade.asia/paying-when-heat-strikes/insurance/#sewa-policy-years)
 
 Kept apart, on purpose
 
@@ -4423,9 +4423,9 @@ Beyond wages
 
 Much of what this research found pays people for lost income, or pays governments after a declared event. Heat also lands on things no payout reaches directly: a clinic that loses its cooling, a pump that stops in a power cut, an older woman alone in a room that will not cool. In what we reviewed, we found little risk finance designed for those. Inferred: that protection mostly sits in public budgets, utility planning, building rules and health services, the lower layers of the canopy above.
 
-- [A city under strain: power, water and clinics](https://beattheheat.asia/a-city-under-strain/)
-- [A night in the heat: care at home](https://beattheheat.asia/a-night-in-the-heat/)
-- [Who holds it up](https://beattheheat.asia/who-holds-it/)
+- [A city under strain: power, water and clinics](https://commonshade.asia/a-city-under-strain/)
+- [A night in the heat: care at home](https://commonshade.asia/a-night-in-the-heat/)
+- [Who holds it up](https://commonshade.asia/who-holds-it/)
 
 Before, during and after
 
@@ -4448,7 +4448,7 @@ Nepal heatwave simplified Early Action Protocol (MDRNP020) | Forecast-based acti
 
 A risk carrier is the organisation that pays when a claim falls due; a fund, a budget or a welfare board is not insurance. An approval is not a release, an allocation is not a payment, and an activation is not an outcome.
 
-Download the rows: [CSV](https://beattheheat.asia/data/static/who-carries-heat-risk.csv) · [JSON](https://beattheheat.asia/data/static/who-carries-heat-risk.json) (with the sources and what each row does not show).
+Download the rows: [CSV](https://commonshade.asia/data/static/who-carries-heat-risk.csv) · [JSON](https://commonshade.asia/data/static/who-carries-heat-risk.json) (with the sources and what each row does not show).
 
 ### Red Cross Red Crescent heat operations, country by country
 
@@ -4669,7 +4669,7 @@ The rules, in brief · IRDAI
 
 **Protection for buyers** Product governance and clear design requirements; heat-specific disclosure, complaint and data procedures require policy review.
 
-[The India country snapshot](https://beattheheat.asia/countries/india/) · plans, warnings, work rules and money beyond risk finance.
+[The India country snapshot](https://commonshade.asia/countries/india/) · plans, warnings, work rules and money beyond risk finance.
 
 ### Philippines
 
@@ -4839,7 +4839,7 @@ The rules, in brief · Insurance Commission
 
 [Source](https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2016_64.pdf) [archived copy](https://web.archive.org/web/20240715101308/https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2016_64.pdf)
 
-[The Philippines country snapshot](https://beattheheat.asia/countries/philippines/) · plans, warnings, work rules and money beyond risk finance.
+[The Philippines country snapshot](https://commonshade.asia/countries/philippines/) · plans, warnings, work rules and money beyond risk finance.
 
 ### Bangladesh
 
@@ -4901,7 +4901,7 @@ The rules, in brief · IDRA; Bangladesh Bank for bank distribution
 
 [Source](https://www.bb.org.bd/mediaroom/circulars/brpd/dec202023brpd18e.pdf) [archived copy](https://web.archive.org/web/20231227084537/https://www.bb.org.bd/mediaroom/circulars/brpd/dec202023brpd18e.pdf)
 
-[The Bangladesh country snapshot](https://beattheheat.asia/countries/bangladesh/) · plans, warnings, work rules and money beyond risk finance.
+[The Bangladesh country snapshot](https://commonshade.asia/countries/bangladesh/) · plans, warnings, work rules and money beyond risk finance.
 
 ### Lao PDR
 
@@ -4983,7 +4983,7 @@ Held by Government of Nepal / Ministry of Finance
 
 [Source](https://www.worldbank.org/en/news/press-release/2024/10/07/world-bank-approves-150-million-to-strengthen-nepal-s-disaster-response-and-resilience) [archived copy](https://web.archive.org/web/20260909230252/https://www.worldbank.org/en/news/press-release/2024/10/07/world-bank-approves-150-million-to-strengthen-nepal-s-disaster-response-and-resilience)
 
-[The Nepal country snapshot](https://beattheheat.asia/countries/nepal/) · plans, warnings, work rules and money beyond risk finance.
+[The Nepal country snapshot](https://commonshade.asia/countries/nepal/) · plans, warnings, work rules and money beyond risk finance.
 
 ### Pakistan
 
@@ -5062,7 +5062,7 @@ Held by Government / National Insurance Trust Fund / NDRSC
 
 [Source](https://insuresilience-solutions-fund.org/wp-content/uploads/2025/02/2023_Sri-Lanka-Report.pdf) [archived copy](https://web.archive.org/web/20260608013917/https://insuresilience-solutions-fund.org/wp-content/uploads/2025/02/2023_Sri-Lanka-Report.pdf)
 
-[The Sri Lanka country snapshot](https://beattheheat.asia/countries/sri-lanka/) · plans, warnings, work rules and money beyond risk finance.
+[The Sri Lanka country snapshot](https://commonshade.asia/countries/sri-lanka/) · plans, warnings, work rules and money beyond risk finance.
 
 ### Thailand
 
@@ -5102,7 +5102,7 @@ The rules, in brief · OIC
 
 [Source](https://cit.oic.or.th/insurance-regulartory-sandbox)
 
-[The Thailand country snapshot](https://beattheheat.asia/countries/thailand/) · plans, warnings, work rules and money beyond risk finance.
+[The Thailand country snapshot](https://commonshade.asia/countries/thailand/) · plans, warnings, work rules and money beyond risk finance.
 
 ### Viet Nam
 
@@ -5190,7 +5190,7 @@ The rules, in brief · OJK
 
 [Source](https://ojk.go.id/id/regulasi/Pages/POJK-8-Tahun-2024-Produk-Asuransi-dan-Saluran-Pemasaran-Produk-Asuransi.aspx) [archived copy](https://web.archive.org/web/20260308125652/https://www.ojk.go.id/id/regulasi/Pages/POJK-8-Tahun-2024-Produk-Asuransi-dan-Saluran-Pemasaran-Produk-Asuransi.aspx)
 
-[The Indonesia country snapshot](https://beattheheat.asia/countries/indonesia/) · plans, warnings, work rules and money beyond risk finance.
+[The Indonesia country snapshot](https://commonshade.asia/countries/indonesia/) · plans, warnings, work rules and money beyond risk finance.
 
 ### Myanmar
 
@@ -5232,7 +5232,7 @@ Many hands
 
 ## Who takes part
 
-179 organisations appear in the research. Listing is not endorsement, partnership or ranking. [Who holds it up](https://beattheheat.asia/who-holds-it/) shows who could permit, pay for, deliver and check each action.
+179 organisations appear in the research. Listing is not endorsement, partnership or ranking. [Who holds it up](https://commonshade.asia/who-holds-it/) shows who could permit, pay for, deliver and check each action.
 
 68
 
@@ -5712,7 +5712,7 @@ This is a targeted, source-linked landscape map checked on 31 October 2026, not 
 
 What we could not verify, and left out (135)
 
-Things that were reported, claimed or likely, but that we could not confirm from a source we could open. They are not on this page as facts. If you can help confirm one, [please tell us](https://beattheheat.asia/corrections/).
+Things that were reported, claimed or likely, but that we could not confirm from a source we could open. They are not on this page as facts. If you can help confirm one, [please tell us](https://commonshade.asia/corrections/).
 
 - **Sovereign parametric heat insurance and heat catastrophe-bond deals**No executed heat-specific contract, premium, trigger schedule or payment verified; category retained only as concept/direct-model comparison.
 - **Generic business interruption or cattle mortality policies as confirmed heat cover**Heat-specific operative wording and claim record not verified; do not assume heat or milk-yield loss is covered.
@@ -5856,25 +5856,25 @@ Open to everyone
 
 Everything on this page, free under CC BY 4.0. Money stays in its kind, the three triggers stay apart, and every source carries the result of our link check.
 
-- [Everything, as one fileheat-risk-finance.json](https://beattheheat.asia/paying-when-heat-strikes/data/heat-risk-finance.json)
-- [Every scheme, with whether it paidschemes.csv](https://beattheheat.asia/paying-when-heat-strikes/data/schemes.csv)
-- [The kinds of instrumentinstruments.csv](https://beattheheat.asia/paying-when-heat-strikes/data/instruments.csv)
-- [Country by countrycountry-layers.csv](https://beattheheat.asia/paying-when-heat-strikes/data/country-layers.csv)
-- [Who takes partactors.csv](https://beattheheat.asia/paying-when-heat-strikes/data/actors.csv)
-- [Ways to measure heat for a triggertriggers.csv](https://beattheheat.asia/paying-when-heat-strikes/data/triggers.csv)
-- [Every source, with its link checksources.csv](https://beattheheat.asia/paying-when-heat-strikes/data/sources.csv)
+- [Everything, as one fileheat-risk-finance.json](https://commonshade.asia/paying-when-heat-strikes/data/heat-risk-finance.json)
+- [Every scheme, with whether it paidschemes.csv](https://commonshade.asia/paying-when-heat-strikes/data/schemes.csv)
+- [The kinds of instrumentinstruments.csv](https://commonshade.asia/paying-when-heat-strikes/data/instruments.csv)
+- [Country by countrycountry-layers.csv](https://commonshade.asia/paying-when-heat-strikes/data/country-layers.csv)
+- [Who takes partactors.csv](https://commonshade.asia/paying-when-heat-strikes/data/actors.csv)
+- [Ways to measure heat for a triggertriggers.csv](https://commonshade.asia/paying-when-heat-strikes/data/triggers.csv)
+- [Every source, with its link checksources.csv](https://commonshade.asia/paying-when-heat-strikes/data/sources.csv)
 
-The documents read on the three lenses on money, each with its kind and check: [public finance](https://beattheheat.asia/data/static/public-finance-sources.json) · [banks, regulators and private capital](https://beattheheat.asia/data/static/finance-and-banking-sources.json). Read them on [Public finance and procurement](https://beattheheat.asia/fund/public-finance/), [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/) and [Private capital and markets](https://beattheheat.asia/fund/private-capital/).
+The documents read on the three lenses on money, each with its kind and check: [public finance](https://commonshade.asia/data/static/public-finance-sources.json) · [banks, regulators and private capital](https://commonshade.asia/data/static/finance-and-banking-sources.json). Read them on [Public finance and procurement](https://commonshade.asia/fund/public-finance/), [Banks, microfinance and regulators](https://commonshade.asia/fund/banks-regulators/) and [Private capital and markets](https://commonshade.asia/fund/private-capital/).
 
-Common Shade. *Paying when heat strikes: heat risk finance in South and Southeast Asia.* beattheheat.asia/paying-when-heat-strikes/. Checked 31 October 2026. CC BY 4.0.
+Common Shade. *Paying when heat strikes: heat risk finance in South and Southeast Asia.* commonshade.asia/paying-when-heat-strikes/. Checked 31 October 2026. CC BY 4.0.
 
 Listing is not endorsement and is not financial, insurance or investment advice. Figures are as reported by their sources on the date checked; amounts are in the currency reported, with a US dollar figure only where the source gave one.
 
-Something here wrong, out of date or unfair? We would be grateful to [hear it](https://beattheheat.asia/corrections/), and we will correct it in the open.
+Something here wrong, out of date or unfair? We would be grateful to [hear it](https://commonshade.asia/corrections/), and we will correct it in the open.
 
-[Paying for protection](https://beattheheat.asia/finance/) · [Follow the money](https://beattheheat.asia/heat-economy/flows/) · [The protection-gap loop](https://beattheheat.asia/loops/#protection) · [The reactive-spending loop](https://beattheheat.asia/loops/#reactive) · [Countries](https://beattheheat.asia/countries/)
+[Paying for protection](https://commonshade.asia/finance/) · [Follow the money](https://commonshade.asia/heat-economy/flows/) · [The protection-gap loop](https://commonshade.asia/loops/#protection) · [The reactive-spending loop](https://commonshade.asia/loops/#reactive) · [Countries](https://commonshade.asia/countries/)
 
-**Find tools for this decision.** Assessing hazard, future heat or financial protection for a proposal? Compare screening tools and climate data, with what each cannot show. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?decision=prioritise_places,understand_future_heat,assess_finance)
+**Find tools for this decision.** Assessing hazard, future heat or financial protection for a proposal? Compare screening tools and climate data, with what each cannot show. [Heat Tool Finder](https://commonshade.asia/heat-tools/?decision=prioritise_places,understand_future_heat,assess_finance)
 
 ---
-Human edition: https://beattheheat.asia/paying-when-heat-strikes/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/paying-when-heat-strikes/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

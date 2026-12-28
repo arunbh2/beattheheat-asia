@@ -1,5 +1,5 @@
 # Common Shade: what automated readers may do here.
-# Human-readable version: https://beattheheat.asia/for-ai/ · structured: https://beattheheat.asia/for-ai.json
+# Human-readable version: https://commonshade.asia/for-ai/ · structured: https://commonshade.asia/for-ai.json
 
 User-agent: *
 Allow: /
@@ -10,7 +10,7 @@ Training: allowed
 Search: allowed
 Answers: allowed
 Actions: none offered (read-only; nothing to buy, submit or sign)
-Guides: https://beattheheat.asia/llms.txt
-OpenAPI: https://beattheheat.asia/openapi.json
-Catalog: https://beattheheat.asia/.well-known/ard.json
-Corrections: https://beattheheat.asia/corrections/
+Guides: https://commonshade.asia/llms.txt
+OpenAPI: https://commonshade.asia/openapi.json
+Catalog: https://commonshade.asia/.well-known/ard.json
+Corrections: https://commonshade.asia/corrections/

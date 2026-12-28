@@ -1,11 +1,11 @@
 Title: Exposure setting · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000029/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000029/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Exposure setting: The kind of place where people meet heat. A setting is a type of place, never a named location.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Places where people meet heat
 
@@ -43,14 +43,14 @@ Narrower
 
 A more specific idea inside this term. Use it to move down.
 
-- [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/)
-- [Health facility](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/)
-- [Kitchen and cooking space](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000031/)
-- [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/)
-- [Service waiting area](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/)
-- [Street and open public space](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000035/)
-- [Transit stop and waiting area](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000042/)
-- [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/)
+- [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/)
+- [Health facility](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000041/)
+- [Kitchen and cooking space](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000031/)
+- [School and childcare](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000040/)
+- [Service waiting area](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000239/)
+- [Street and open public space](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000035/)
+- [Transit stop and waiting area](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000042/)
+- [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/)
 
 ## Where the term comes from
 
@@ -60,7 +60,7 @@ A more specific idea inside this term. Use it to move down.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [Practical actions in this setting](https://beattheheat.asia/practical-actions/)
+- [Practical actions in this setting](https://commonshade.asia/practical-actions/)
 
 ## What this edition does not answer yet
 
@@ -79,7 +79,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -89,7 +89,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000029/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000029/), identifier CS-C-000029
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000029&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000029 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000029&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000029 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000029/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000029/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

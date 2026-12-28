@@ -1,11 +1,11 @@
 Title: Wet bulb globe temperature (WBGT) · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000023/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000023/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Wet bulb globe temperature (WBGT): A workplace heat stress index that combines humidity, air temperature, sun and wind, set out in an international standard.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 How heat is measured
 
@@ -25,15 +25,15 @@ Records classified with this term by a recorded decision: 5 in all. A classifica
 
 ### Other records (5)
 
-- [WBGT (wet-bulb globe temperature)](https://beattheheat.asia/glossary/#wbgt)
+- [WBGT (wet-bulb globe temperature)](https://commonshade.asia/glossary/#wbgt)
 The record's own id field reads "wbgt", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [CHIRTS-ERA5 daily temperature and heat data](https://beattheheat.asia/heat-tools/chirts_era5/)
+- [CHIRTS-ERA5 daily temperature and heat data](https://commonshade.asia/heat-tools/chirts_era5/)
 The record's own heat_metrics field reads "wbgt", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Singapore Heat Stress Advisory](https://beattheheat.asia/heat-tools/sg/)
+- [Singapore Heat Stress Advisory](https://commonshade.asia/heat-tools/sg/)
 The record's own heat_metrics field reads "wbgt", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [ThinkHazard!: extreme heat](https://beattheheat.asia/heat-tools/thinkhazard/)
+- [ThinkHazard!: extreme heat](https://commonshade.asia/heat-tools/thinkhazard/)
 The record's own heat_metrics field reads "wbgt", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [ClimateCHIP WorkHeat](https://beattheheat.asia/heat-tools/workheat/)
+- [ClimateCHIP WorkHeat](https://commonshade.asia/heat-tools/workheat/)
 The record's own heat_metrics field reads "wbgt", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
@@ -44,13 +44,13 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Heat stress index](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000021/)
+- [Heat stress index](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000021/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Wet-bulb temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000022/)
+- [Wet-bulb temperature](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000022/)
 
 Narrower
 
@@ -67,7 +67,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/#wbgt)
+- [The glossary entry](https://commonshade.asia/glossary/#wbgt)
 
 ## What this edition does not answer yet
 
@@ -86,7 +86,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -96,7 +96,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000023/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000023/), identifier CS-C-000023
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000023&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000023 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000023&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000023 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000023/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000023/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

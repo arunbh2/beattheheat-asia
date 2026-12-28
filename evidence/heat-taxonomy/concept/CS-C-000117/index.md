@@ -1,11 +1,11 @@
 Title: Air conditioning and mechanical cooling · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000117/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Air conditioning and mechanical cooling: Compressor-based cooling that removes heat from indoor air.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -25,44 +25,44 @@ Records classified with this term by a recorded decision: 39 in all. A classific
 
 ### Solutions (1)
 
-- [Efficient variable-speed/inverter room air conditioner](https://beattheheat.asia/solutions/active_efficient_inverter_room_ac/)
+- [Efficient variable-speed/inverter room air conditioner](https://commonshade.asia/solutions/active_efficient_inverter_room_ac/)
 The record's own family field reads "vapour_compression_cooling", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ### Businesses (37)
 
-- [Acson Malaysia](https://beattheheat.asia/heat-economy/businesses/acson-my/)
+- [Acson Malaysia](https://commonshade.asia/heat-economy/businesses/acson-my/)
 The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Blue Frontier](https://beattheheat.asia/heat-economy/businesses/bluefrontier/)
+- [Blue Frontier](https://commonshade.asia/heat-economy/businesses/bluefrontier/)
 The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Blue Star](https://beattheheat.asia/heat-economy/businesses/bluestar/)
+- [Blue Star](https://commonshade.asia/heat-economy/businesses/bluestar/)
 The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Carrier - India commercial HVAC](https://beattheheat.asia/heat-economy/businesses/carrier/)
+- [Carrier - India commercial HVAC](https://commonshade.asia/heat-economy/businesses/carrier/)
 The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Carrier Philippines - air conditioning](https://beattheheat.asia/heat-economy/businesses/carrier-ph/)
+- [Carrier Philippines - air conditioning](https://commonshade.asia/heat-economy/businesses/carrier-ph/)
 The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Daikin - India AC business](https://beattheheat.asia/heat-economy/businesses/daikin/)
+- [Daikin - India AC business](https://commonshade.asia/heat-economy/businesses/daikin/)
 The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Daikin Air Conditioning (Vietnam)](https://beattheheat.asia/heat-economy/businesses/daikin-vn/)
+- [Daikin Air Conditioning (Vietnam)](https://commonshade.asia/heat-economy/businesses/daikin-vn/)
 The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Dawlance - Pakistan air conditioning](https://beattheheat.asia/heat-economy/businesses/dawlance/)
+- [Dawlance - Pakistan air conditioning](https://commonshade.asia/heat-economy/businesses/dawlance/)
 The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Funiki - air conditioning](https://beattheheat.asia/heat-economy/businesses/funiki/)
+- [Funiki - air conditioning](https://commonshade.asia/heat-economy/businesses/funiki/)
 The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Gradient - window heat pump](https://beattheheat.asia/heat-economy/businesses/gradient/)
+- [Gradient - window heat pump](https://commonshade.asia/heat-economy/businesses/gradient/)
 The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Gree Electric Appliances](https://beattheheat.asia/heat-economy/businesses/gree/)
+- [Gree Electric Appliances](https://commonshade.asia/heat-economy/businesses/gree/)
 The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Gree Indonesia](https://beattheheat.asia/heat-economy/businesses/gree-id/)
+- [Gree Indonesia](https://commonshade.asia/heat-economy/businesses/gree-id/)
 The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 25 more in this group.
 
 ### Other records (1)
 
-- [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac)
+- [Efficient air conditioners within reach](https://commonshade.asia/actions/#efficientac)
 The record's own id field reads "efficientac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
-Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
+Every record is listed in the [record index](https://commonshade.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -72,14 +72,14 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Cooling equipment](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000115/)
+- [Cooling equipment](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000115/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Cooling demand feedback](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000093/)
-- [Lower air temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000101/)
+- [Cooling demand feedback](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000093/)
+- [Lower air temperature](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000101/)
 
 Narrower
 
@@ -95,7 +95,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The action and its break points](https://beattheheat.asia/actions/#efficientac)
+- [The action and its break points](https://commonshade.asia/actions/#efficientac)
 
 ## What this edition does not answer yet
 
@@ -114,7 +114,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -124,7 +124,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/), identifier CS-C-000117
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000117&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000117 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000117&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000117 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000117/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

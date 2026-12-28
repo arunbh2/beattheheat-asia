@@ -1,5 +1,5 @@
 Title: Cooling Singapore Digital Urban Climate Twin: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/cooling_singapore_duct/
+Address: https://commonshade.asia/heat-tools/cooling_singapore_duct/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ Cooling Singapore. A digital twin of Singapore's urban climate, for testing how 
 **Important limit:** Built for Singapore; using it elsewhere would need new data and new models.
 
 [View source / access information](https://fass.nus.edu.sg/srn/2024/01/08/cooling-singapore-2-0-digital-urban-climate-twin/)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=cooling_singapore_duct#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=cooling_singapore_duct#compare)
 
 ## What decision it helps with
 
@@ -91,7 +91,7 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [Cooling options](https://beattheheat.asia/cooling-options/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Cooling options](https://commonshade.asia/cooling-options/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/cooling_singapore_duct/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/cooling_singapore_duct/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

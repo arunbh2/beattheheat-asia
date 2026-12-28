@@ -1,11 +1,11 @@
 Title: Implementation status · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000208/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000208/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Implementation status: How far an action has gone, as the sources show at a date. Status is separate from how strong the evidence is that it works.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 How far along it is
 
@@ -43,17 +43,17 @@ Narrower
 
 A more specific idea inside this term. Use it to move down.
 
-- [Adopted](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000212/)
-- [Announced](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000210/)
-- [Concept](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000209/)
-- [Designed](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000211/)
-- [Discontinued](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000218/)
-- [Institutionalised](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000216/)
-- [Operational](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000214/)
-- [Paused](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000217/)
-- [Pilot](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000213/)
-- [Scaled up](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000215/)
-- [Status not documented](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000219/)
+- [Adopted](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000212/)
+- [Announced](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000210/)
+- [Concept](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000209/)
+- [Designed](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000211/)
+- [Discontinued](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000218/)
+- [Institutionalised](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000216/)
+- [Operational](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000214/)
+- [Paused](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000217/)
+- [Pilot](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000213/)
+- [Scaled up](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000215/)
+- [Status not documented](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000219/)
 
 ## Where the term comes from
 
@@ -63,7 +63,7 @@ A more specific idea inside this term. Use it to move down.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [How Signals follows commitments step by step](https://beattheheat.asia/signals/)
+- [How Signals follows commitments step by step](https://commonshade.asia/signals/)
 
 ## What this edition does not answer yet
 
@@ -82,7 +82,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -92,7 +92,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000208/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000208/), identifier CS-C-000208
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000208&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000208 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000208&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000208 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000208/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000208/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

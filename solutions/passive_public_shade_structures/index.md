@@ -1,11 +1,11 @@
 Title: Public shade structures, sails and market/queue canopies
-Address: https://beattheheat.asia/solutions/passive_public_shade_structures/
+Address: https://commonshade.asia/solutions/passive_public_shade_structures/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > An overhead or lateral opaque cover blocks direct solar radiation; material, height and sun angle determine how much of the occupied space remains shaded.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Passive cooling
+[Solutions library](https://commonshade.asia/solutions/) · Passive cooling
 
 # Public shade structures, sails and market/queue canopies
 
@@ -105,15 +105,15 @@ Transfer mechanism rather than a numerical cooling promise. Check solar geometry
 
 **Uncertain:** Local price, wind design, lifespan and population health effect are not established.
 
-On the map, it can help break: [The heat credit squeeze](https://beattheheat.asia/story/#loop-squeeze)
+On the map, it can help break: [The heat credit squeeze](https://commonshade.asia/story/#loop-squeeze)
 
-Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+Related practical actions: [Outdoor and hot workplaces](https://commonshade.asia/practical/#practical-work) · [Schools and childcare](https://commonshade.asia/practical/#practical-schools) · [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_public_shade_structures)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=passive_public_shade_structures)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## What the evidence connects
 
@@ -123,19 +123,19 @@ Compared with the unshaded condition, the reduction in mean radiant temperature 
 
 **What it does not show.** One place, two seasons, 2 m by 2 m trial canopies on a parking lot (the record's own limitation), not a working market; not a general result.
 
-Two seasons of the field trial, as the study reports. Source: [A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate](https://www.mdpi.com/2071-1050/14/8/4653), Sustainability (MDPI), 2022; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-m01/).
+Two seasons of the field trial, as the study reports. Source: [A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate](https://www.mdpi.com/2071-1050/14/8/4653), Sustainability (MDPI), 2022; abstract. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/ev4a-m01/).
 
-Who would keep the shade clean, repaired and paid for? [See who keeps protections running, and where no one is named](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
+Who would keep the shade clean, repaired and paid for? [See who keeps protections running, and where no one is named](https://commonshade.asia/heat-economy/who-keeps-it-running/)
 
 ## Where to go next
 
-- Can vendors stay at their stalls?[Read the market guide, zone by zone](https://beattheheat.asia/market-heat/)
-- Where does the shade fall during trading hours?[Walk the market with the field worksheet](https://beattheheat.asia/market-heat/worksheet/)
-- Who will pay for upkeep next summer?[Work through an illustrative market case](https://beattheheat.asia/fund/heat-finance-lab/cases/market/)
+- Can vendors stay at their stalls?[Read the market guide, zone by zone](https://commonshade.asia/market-heat/)
+- Where does the shade fall during trading hours?[Walk the market with the field worksheet](https://commonshade.asia/market-heat/worksheet/)
+- Who will pay for upkeep next summer?[Work through an illustrative market case](https://commonshade.asia/fund/heat-finance-lab/cases/market/)
 
-Terms used for this record in the Heat Taxonomy: [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible); [Shade structure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [School and childcare](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible); [Shade structure](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000112/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 The measured results above come from trial canopies and paired street sites, as each source describes. They report air or radiant temperature, not health, income or results in another city's market. A question about upkeep does not say who is responsible.
 
 ---
-Human edition: https://beattheheat.asia/solutions/passive_public_shade_structures/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/passive_public_shade_structures/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

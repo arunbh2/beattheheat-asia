@@ -1,5 +1,5 @@
 Title: Heat at brick kilns
-Address: https://beattheheat.asia/kiln-heat/
+Address: https://commonshade.asia/kiln-heat/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -344,7 +344,7 @@ Protection without lost earnings
 
 A rest rule that cuts the family's count, a midday stop that pushes work into the night, or removing children from the kiln with no school or care for them is not protection.
 
-More on who heat reaches, and why: [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/) · [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/) · [Intersections](https://beattheheat.asia/intersections/) · [Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/).
+More on who heat reaches, and why: [Heat, health and the ability to act](https://commonshade.asia/heat-health-and-equity/) · [Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/) · [Intersections](https://commonshade.asia/intersections/) · [Who heat hits hardest](https://commonshade.asia/who-is-at-risk/).
 
 Sources for this section (5)
 
@@ -422,11 +422,11 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** Workers slowed their pace and lengthened their work cycle in the heat. [Global Health Action, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3914028/)
 - Workers slowing down in heat is documented; no evaluation of a kiln changing its hours and pay was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Hours worked in the hottest part of the day; family earnings per week; reported symptoms.
 
-**Cycles it touches**: [The poverty–heat trap](https://beattheheat.asia/loops/#poverty) · [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
+**Cycles it touches**: [The poverty–heat trap](https://commonshade.asia/loops/#poverty) · [The sleepless-nights loop](https://commonshade.asia/loops/#sleep)
 
 **Pairs with**: [Shaded rest points near the moulding and drying grounds](#rec-shade-rest-kiln) · [Safe, cool drinking water close to every task](#rec-water-kiln)
 
@@ -464,11 +464,11 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** The same study describes a typical lack of basic facilities at kilns, such as clean drinking water and sanitation. [International Journal of Biometeorology, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5854725/)
 - The lack of water is documented and water is being tested in a registered trial; results were not found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Minutes to water from each task; how much workers drink; water testing.
 
-**Cycles it touches**: [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+**Cycles it touches**: [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic)
 
 **Pairs with**: [Toilets women can use safely](#rec-toilets-kiln) · [Shaded rest points near the moulding and drying grounds](#rec-shade-rest-kiln)
 
@@ -502,11 +502,11 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** A study of Indian women workers, brick workers among them, linked poor or missing toilets at work to genitourinary problems, alongside heat strain and dehydration. [Global Health Action, 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025522/)
 - The harm of poor toilets is documented; no evaluation of toilets at kilns was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Toilets per family; whether women say they drink less; cleaning records.
 
-**Cycles it touches**: [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+**Cycles it touches**: [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic)
 
 **Pairs with**: [Safe, cool drinking water close to every task](#rec-water-kiln) · [Cooler huts for the season](#rec-huts-cooler)
 
@@ -540,11 +540,11 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** In three brickfields of West Bengal, women workers rested for 10 to 15 minutes in the shade of trees, and some worked until they were fully exhausted. [Global Health Action, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3914028/)
 - Workers resting in tree shade is documented and shaded rest is being tested in a registered trial; results were not found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Shade within reach of each work area; breaks taken in shade.
 
-**Cycles it touches**: [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+**Cycles it touches**: [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 
 **Pairs with**: [Moulding and carrying moved to cooler hours, with the count protected](#rec-cool-hours) · [Safe, cool drinking water close to every task](#rec-water-kiln)
 
@@ -581,7 +581,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Turn length on top; rest between turns; burns and heat symptoms.
 
@@ -618,7 +618,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Loads carried on the head per day; carriers' work kept.
 
@@ -655,11 +655,11 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Trained people per kiln; transport plan in place; what happened after each case.
 
-**Cycles it touches**: [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible) · [The medical-debt trap](https://beattheheat.asia/loops/#debt)
+**Cycles it touches**: [The invisible-deaths loop](https://commonshade.asia/loops/#invisible) · [The medical-debt trap](https://commonshade.asia/loops/#debt)
 
 **Pairs with**: [Health visits to kilns in the hot season](#rec-health-camps) · [Safe, cool drinking water close to every task](#rec-water-kiln)
 
@@ -696,11 +696,11 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Kilns visited in the hot season; families linked to services.
 
-**Cycles it touches**: [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible) · [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+**Cycles it touches**: [The invisible-deaths loop](https://commonshade.asia/loops/#invisible) · [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic)
 
 **Pairs with**: [A heat illness plan with a way to the clinic](#rec-first-aid-kiln) · [School and care for children during the season](#rec-school-kiln)
 
@@ -733,11 +733,11 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Hut temperature at midnight and 04:00; reported sleep.
 
-**Cycles it touches**: [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep) · [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
+**Cycles it touches**: [The sleepless-nights loop](https://commonshade.asia/loops/#sleep) · [The energy-poverty trap](https://commonshade.asia/loops/#energypoverty)
 
 **Pairs with**: [Moulding and carrying moved to cooler hours, with the count protected](#rec-cool-hours) · [A shaded crèche for infants and young children](#rec-creche-kiln)
 
@@ -771,11 +771,11 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** In the same study, men went back to rest while women workers managed their children and cooked. [Global Health Action, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3914028/)
 - Women's care work at kilns is documented; no evaluation of a kiln crèche in heat was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Children in the crèche on hot days; temperature in the room.
 
-**Cycles it touches**: [The lost-schooling loop](https://beattheheat.asia/loops/#school)
+**Cycles it touches**: [The lost-schooling loop](https://commonshade.asia/loops/#school)
 
 **Pairs with**: [School and care for children during the season](#rec-school-kiln) · [Cooler huts for the season](#rec-huts-cooler)
 
@@ -809,11 +809,11 @@ How it works, when it fits, and its evidence
 - **Survey of workers and families.** A national survey of Nepal's brick kilns estimated 34,593 children aged five to 17 living at kilns. [International Labour Organization, UNICEF and Central Bureau of Statistics, Nepal, 2020](https://www.ilo.org/kathmandu/info/public/pr/WCMS_767696/lang--en/index.htm)
 - How many children live at kilns is counted; no evaluation of schooling at kilns in heat was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Children in school during the season; children working on hot days.
 
-**Cycles it touches**: [The lost-schooling loop](https://beattheheat.asia/loops/#school) · [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+**Cycles it touches**: [The lost-schooling loop](https://commonshade.asia/loops/#school) · [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 
 **Pairs with**: [A shaded crèche for infants and young children](#rec-creche-kiln) · [Health visits to kilns in the hot season](#rec-health-camps)
 
@@ -885,7 +885,7 @@ Walk the kiln together
 
 Walk the kiln in the hottest hours, around 11:00 to 15:00, with moulders, carriers, firemen and women from the families, and someone who can make decisions for the kiln. Note what people face, what stands in the way of a fix, and three steps to agree before the hottest weeks.
 
-[Open the worksheet to print](https://beattheheat.asia/kiln-heat/worksheet/)
+[Open the worksheet to print](https://commonshade.asia/kiln-heat/worksheet/)
 
 What is not known
 
@@ -897,7 +897,7 @@ What is not known
 - Little is known about how advances and piece rates shape whether people can rest in heat.
 - Little is known about heat among children, older relatives and persons with disabilities living at kilns.
 
-Where studies stand cycle by cycle: [the evidence map](https://beattheheat.asia/evidence-map/).
+Where studies stand cycle by cycle: [the evidence map](https://commonshade.asia/evidence-map/).
 
 ### The evidence behind this page
 
@@ -912,23 +912,23 @@ Source | Kind | Geography | Statements |
 [International Labour Organization, UNICEF and Central Bureau of Statistics, Nepal: Joint press release of the CBS, ILO and UNICEF on the brick kilns survey in Nepal (2020)](https://www.ilo.org/kathmandu/info/public/pr/WCMS_767696/lang--en/index.htm) | survey | Nepal | 1 |
 [International Journal of Community Medicine and Public Health: Heat-related illness among fire clay brick workers in Andhra Pradesh (2024)](https://www.ijcmph.com/index.php/ijcmph/article/download/14286/8581/70406) | study | India | 1 |
 
-Found something we missed, or tried one of these measures at a kiln? [Tell us through the join form](https://beattheheat.asia/join/).
+Found something we missed, or tried one of these measures at a kiln? [Tell us through the join form](https://commonshade.asia/join/).
 
 ## Related on Common Shade
 
-- [Workplace heat law in Asiawhat rules say about heat at work, country by country](https://beattheheat.asia/act/workplace-heat-law/)
+- [Workplace heat law in Asiawhat rules say about heat at work, country by country](https://commonshade.asia/act/workplace-heat-law/)
 
-- [Heat on construction sitesthe same approach for building sites](https://beattheheat.asia/construction-heat/)
+- [Heat on construction sitesthe same approach for building sites](https://commonshade.asia/construction-heat/)
 
-- [Heat inside factoriesthe same approach for indoor work](https://beattheheat.asia/factory-heat/)
+- [Heat inside factoriesthe same approach for indoor work](https://commonshade.asia/factory-heat/)
 
-- [Heat from field to factoryanother seasonal, family-based chain of work](https://beattheheat.asia/cotton-and-heat/)
+- [Heat from field to factoryanother seasonal, family-based chain of work](https://commonshade.asia/cotton-and-heat/)
 
-- [Intersectionssame heat, different lives: a note and a game](https://beattheheat.asia/intersections/)
+- [Intersectionssame heat, different lives: a note and a game](https://commonshade.asia/intersections/)
 
-- [Who could help a household through a hot seasonincome protection when heat stops work](https://beattheheat.asia/social-protection/)
+- [Who could help a household through a hot seasonincome protection when heat stops work](https://commonshade.asia/social-protection/)
 
-- [Plan a responsethe planning workbook](https://beattheheat.asia/plan/)
+- [Plan a responsethe planning workbook](https://commonshade.asia/plan/)
 
 ---
-Human edition: https://beattheheat.asia/kiln-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/kiln-heat/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

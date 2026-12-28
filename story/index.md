@@ -1,6 +1,6 @@
 Title: Extreme heat is a wicked problem: the story in five acts | Common Shade
-Address: https://beattheheat.asia/story/
-Updated: 2026-12-27
+Address: https://commonshade.asia/story/
+Updated: 2026-12-28
 Licence: CC BY 4.0
 
 > A free, sourced map of extreme heat in South and Southeast Asia: how harm ripples through daily life, the cycles that worsen it, and where they can be broken.
@@ -28,7 +28,7 @@ A free, sourced journey through how extreme heat harms health, income and homes 
 
 Five short acts, about fifteen minutes. Free, no sign up, and what you choose stays in your browser.
 
-An AI agent or assistant reading for someone? [Here is a page written for you](https://beattheheat.asia/for-ai/)
+An AI agent or assistant reading for someone? [Here is a page written for you](https://commonshade.asia/for-ai/)
 
 - - [Find a short path for your role](#start)
 - [Go straight to the systems map](#map-stage)
@@ -120,19 +120,19 @@ Heat reaches people through their work, through their homes and bodies, and thro
 
 ### A night in the heat
 
-An older woman alone, a pregnant woman or a family with a baby, through a hot night and a clinic visit.Begin](https://beattheheat.asia/a-night-in-the-heat/)
+An older woman alone, a pregnant woman or a family with a baby, through a hot night and a clinic visit.Begin](https://commonshade.asia/a-night-in-the-heat/)
 
 - [City systems
 
 ### A city under strain
 
-Power, water, clinics and trees through a five-day heatwave: choose what is in place, and see what holds.Begin](https://beattheheat.asia/a-city-under-strain/)
+Power, water, clinics and trees through a five-day heatwave: choose what is in place, and see what holds.Begin](https://commonshade.asia/a-city-under-strain/)
 
 - [Work and income
 
 ### A week in the heat
 
-Follow one worker’s money through a heatwave week, build protection, then try to break it.Begin](https://beattheheat.asia/a-week-in-the-heat/)
+Follow one worker’s money through a heatwave week, build protection, then try to break it.Begin](https://commonshade.asia/a-week-in-the-heat/)
 
 Who heat hits hardest
 
@@ -155,16 +155,16 @@ Connected by the heatOn a hot afternoon at a market, whether a porter can rest d
 
 Heat ties these lives together through the places, work, institutions and services they share. Common Shade calls such groups communities of fate: people whose wellbeing becomes connected through shared conditions, even when their exposure, money, rights and say in decisions are far from equal. The connection can run beyond one street, along a commuting route, a labour contract, a supply chain or a public service.
 
-Building resilience, in this sense, means giving people a greater say in those shared conditions and making protection dependable: something a household can count on, not a project that ends with its funding. [Follow one market through a hot season ](https://beattheheat.asia/shared-heat/)
+Building resilience, in this sense, means giving people a greater say in those shared conditions and making protection dependable: something a household can count on, not a project that ends with its funding. [Follow one market through a hot season ](https://commonshade.asia/shared-heat/)
 
-- [Intersections: a game about who protection reaches, and why](https://beattheheat.asia/intersections/)
-- [Who heat hits hardest, as one page](https://beattheheat.asia/who-is-at-risk/)
+- [Intersections: a game about who protection reaches, and why](https://commonshade.asia/intersections/)
+- [Who heat hits hardest, as one page](https://commonshade.asia/who-is-at-risk/)
 
 Also on the map: intimate partner violence rose about 4.5% with each 1 °C of yearly warmth across India, Nepal and Pakistan ([Zhu et al., JAMA Psychiatry, 2023](https://bell-lab.yale.edu/publications/association-ambient-temperature-prevalence-intimate-partner-violence-among-partnered)), and 466 million children now live where extremely hot days are at least twice as common as in the 1960s ([UNICEF, 2024](https://www.unicef.org/press-releases/almost-half-billion-children-live-areas-experiencing-least-twice-many-extremely-hot)).
 
 **Stopping here?** Every hot day is many harms at once, and they land hardest on people with the least room to stop.
 
-[Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/) [Continue to Act 2](#act-2) [Link to Act 1](#act-1)
+[Who heat hits hardest](https://commonshade.asia/who-is-at-risk/) [Continue to Act 2](#act-2) [Link to Act 1](#act-1)
 
 Act 2See how it connects
 
@@ -281,7 +281,7 @@ Cut the right one, in the right institution, and whole loops stop.
 
 **Stopping here?** Harms connect into cycles, and those cycles land differently in every place.
 
-[Read the cycles as text](https://beattheheat.asia/loops/) [Continue to Act 3](#act-3) [Link to Act 2](#act-2)
+[Read the cycles as text](https://commonshade.asia/loops/) [Continue to Act 3](#act-3) [Link to Act 2](#act-2)
 
 Act 3Where it lands
 
@@ -293,18 +293,18 @@ The same heat lands differently in every city. Choose yours, see its heat today 
 - [Known about a place](#city)Plans, cycles and who is hit hardest, city by city.
 - [Learned from the past](#heatwaves)Ten heatwaves, and what changed after them.
 
-[The Atlas of Asia’s heatHeatwaves since 1998 and the plans that followed, year by year.](https://beattheheat.asia/atlas/)
+[The Atlas of Asia’s heatHeatwaves since 1998 and the plans that followed, year by year.](https://commonshade.asia/atlas/)
 [Your cityChoose a city to see what heat is doing there](#city)
-[Country snapshotsPlans, rules, cooling and money, country by country.](https://beattheheat.asia/countries/)
+[Country snapshotsPlans, rules, cooling and money, country by country.](https://commonshade.asia/countries/)
 
 Heat right now
 
 ## It is happening
 today, in 25 Asian cities.
 
-Want to see what this week’s forecast would switch on? Set your alert levels in step 4 of [Plan a response](https://beattheheat.asia/plan/#plan-step-4) and pick a city.
+Want to see what this week’s forecast would switch on? Set your alert levels in step 4 of [Plan a response](https://commonshade.asia/plan/#plan-step-4) and pick a city.
 
-[Heat in the news, and new research Headlines from South and Southeast Asia over the last two weeks, and new papers with an Asian setting, refreshed automatically.](https://beattheheat.asia/news/)
+[Heat in the news, and new research Headlines from South and Southeast Asia over the last two weeks, and new papers with an Asian setting, refreshed automatically.](https://commonshade.asia/news/)
 
 Your city
 
@@ -327,7 +327,7 @@ Humid heat, all year round.
 
 **What to ask there**: Where do people wait or work through the hottest hours, at bus stops, clinic queues and market stalls, and is there shade and somewhere to sit?
 
-[Read the Colombo page](https://beattheheat.asia/cities/colombo/)
+[Read the Colombo page](https://commonshade.asia/cities/colombo/)
 
 Heatwaves that shaped Asia
 
@@ -355,13 +355,13 @@ What changed here, 22 December 2026
 
 This site used to give one figure for the deaths avoided each year after Ahmedabad's plan: 1,190. The study's own range runs from 162 to 2,218, and it did not rule out other causes. The figure now travels with its range.
 
-[Read the correction](https://beattheheat.asia/corrections/) [Hess and others, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
+[Read the correction](https://commonshade.asia/corrections/) [Hess and others, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
 
-[Print the one-pager: lessons from Asia’s heatwaves](https://beattheheat.asia/print/heatwaves/)
+[Print the one-pager: lessons from Asia’s heatwaves](https://commonshade.asia/print/heatwaves/)
 
 **Stopping here?** Heat lands differently in every place, and places are learning from each other.
 
-[Open the Atlas](https://beattheheat.asia/atlas/) [Continue to Act 4](#act-4) [Link to Act 3](#act-3)
+[Open the Atlas](https://commonshade.asia/atlas/) [Continue to Act 4](#act-4) [Link to Act 3](#act-3)
 
 Act 4What helps
 
@@ -375,9 +375,9 @@ Take that back to the street. Someone would have to notice it at three in the af
 
 [Image: The same bus shelter at three in the afternoon. Its shadow falls to the right while five people wait in the sun on the left.]The street from the opening. An illustrative scene, not a survey of a real stop.
 
-[Build protectionChoose a place, add three actions, and watch the cycles they could help interrupt turn green.](https://beattheheat.asia/build/)
-[Who holds it upWho could permit, pay for, deliver and check each action.](https://beattheheat.asia/who-holds-it/)
-[What works, and how sure we are131 solutions, each with its evidence, cost and limits.](https://beattheheat.asia/solutions/)
+[Build protectionChoose a place, add three actions, and watch the cycles they could help interrupt turn green.](https://commonshade.asia/build/)
+[Who holds it upWho could permit, pay for, deliver and check each action.](https://commonshade.asia/who-holds-it/)
+[What works, and how sure we are131 solutions, each with its evidence, cost and limits.](https://commonshade.asia/solutions/)
 
 Why action stalls
 
@@ -408,7 +408,7 @@ All seven conditions
 - The people at risk aren’t in the room
 - Good solutions stay small
 
-Check your own plan against them in step 4 of [Plan a response](https://beattheheat.asia/plan/#plan-step-4).
+Check your own plan against them in step 4 of [Plan a response](https://commonshade.asia/plan/#plan-step-4).
 
 Who can act
 
@@ -426,7 +426,7 @@ and what keeps it working.
 
 Pick a setting or start from a question: workplaces, homes, schools, clinics, markets and the decisions a city makes before summer. Each card answers what to do, who it protects, who acts, what it takes to run, the evidence and what could stop it.
 
-[Open practical actions ](https://beattheheat.asia/practical/)
+[Open practical actions ](https://commonshade.asia/practical/)
 
 Three responses, and what each depends on
 
@@ -463,7 +463,7 @@ In a two-year trial in Burkina Faso, cool roofs lowered indoor temperatures by 1
 - Tenants are protected from rent rises
 - Someone pays to recoat
 
-[Explore protection in a placeLook around an illustrative market. Discover possibilities for shade, water, rest and livelihood protection, and what helps them work.Explore a market ](https://beattheheat.asia/practical/#market)
+[Explore protection in a placeLook around an illustrative market. Discover possibilities for shade, water, rest and livelihood protection, and what helps them work.Explore a market ](https://commonshade.asia/practical/#market)
 
 Cooling options
 
@@ -472,7 +472,7 @@ where people are.
 
 Choose a place. Each shows what to build or change, what keeps it working, a rough cost and the trap to avoid. Every claim links to its source, and where the evidence is thin, the card says so.
 
-Deciding who acts and what it takes to run? [Start with the practical actions](https://beattheheat.asia/practical/), then come back here for options, costs and traps.
+Deciding who acts and what it takes to run? [Start with the practical actions](https://commonshade.asia/practical/), then come back here for options, costs and traps.
 
 [Image: A tin-roofed home cut open. Sun strikes the roof, heat comes down from the ceiling onto an older person fanning themself on a bed and another person cooking on the floor. Four numbers mark the outdoor air, the roof, the radiant heat and the indoor air.]
 
@@ -514,11 +514,11 @@ One maintenance ledger
 
 An invented market used for teaching in the Heat Finance Lab. The figures are illustrative, in Indian rupees, and describe no real place.
 
-[Work through this market](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=market)
+[Work through this market](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=market)
 
-[Open paying for protection What needs paying for and when the money is needed, three kinds of trigger, basis risk, the path from trigger to protection, whether it survives the next season, and what has been tried across Asia.](https://beattheheat.asia/finance/)
+[Open paying for protection What needs paying for and when the money is needed, three kinds of trigger, basis risk, the path from trigger to protection, whether it survives the next season, and what has been tried across Asia.](https://commonshade.asia/finance/)
 
-[Paying when heat strikes Insurance, pools, credit, forecast-based funds and social protection for heat, layer by layer: what exists, whether it paid, and when.](https://beattheheat.asia/paying-when-heat-strikes/)
+[Paying when heat strikes Insurance, pools, credit, forecast-based funds and social protection for heat, layer by layer: what exists, whether it paid, and when.](https://commonshade.asia/paying-when-heat-strikes/)
 
 Plan a response
 
@@ -541,13 +541,13 @@ For a workshop or a team meeting. Six steps take you from who you are protecting
 
 **What you leave with:** one plan to print, copy or save as a file, saying who is protected, who acts, who pays and what will be checked.
 
-[Open your plan](https://beattheheat.asia/plan/)
-Or start from a worked example: [Ahmedabad](https://beattheheat.asia/plan/?example=ahmedabad), [Thane](https://beattheheat.asia/plan/?example=thane), [Tamil Nadu](https://beattheheat.asia/plan/?example=tamilnadu), [Singapore](https://beattheheat.asia/plan/?example=singapore), [Dhaka](https://beattheheat.asia/plan/?example=dhaka).
+[Open your plan](https://commonshade.asia/plan/)
+Or start from a worked example: [Ahmedabad](https://commonshade.asia/plan/?example=ahmedabad), [Thane](https://commonshade.asia/plan/?example=thane), [Tamil Nadu](https://commonshade.asia/plan/?example=tamilnadu), [Singapore](https://commonshade.asia/plan/?example=singapore), [Dhaka](https://commonshade.asia/plan/?example=dhaka).
 
 [For NGOs and volunteer groups
 Make it work together: who has to say yes?
 A step-by-step simulation for coordinating protection in one place. Meet the people, find who decides what, build what needs to happen together, then run a hot week and see what reaches them.
-Open the simulation](https://beattheheat.asia/together/)
+Open the simulation](https://commonshade.asia/together/)
 
 [Image: A clinic. A health worker at the door calls a name. Two people sit on a bench under a tree to one side; one stands in the sun near the wall.]Illustrative scene.
 
@@ -557,7 +557,7 @@ A question to take into the field
 
 Stand where people wait at the busiest hour. Listen for the next name. Count who is in the sun: a count of people, not of minutes.
 
-[Open the waiting check](https://beattheheat.asia/plan/field-check/#waiting-in-the-sun)
+[Open the waiting check](https://commonshade.asia/plan/field-check/#waiting-in-the-sun)
 
 Start here
 
@@ -565,11 +565,11 @@ Start here
 
 Answer two questions and the site will suggest a short path, with how long each stop takes and what you will leave with.
 
-[How to use this site →](https://beattheheat.asia/guide/) · [Print the workshop guide ↗](https://beattheheat.asia/print/workshop-guide/) · [Community version ↗](https://beattheheat.asia/print/community-workshop-guide/)
+[How to use this site →](https://commonshade.asia/guide/) · [Print the workshop guide ↗](https://commonshade.asia/print/workshop-guide/) · [Community version ↗](https://commonshade.asia/print/community-workshop-guide/)
 
 **Stopping here?** Protection lasts when someone permits it, pays for it, delivers it and checks it.
 
-[Build protection for one place](https://beattheheat.asia/build/) [Continue to Act 5](#act-5) [Link to Act 4](#act-4)
+[Build protection for one place](https://commonshade.asia/build/) [Continue to Act 5](#act-5) [Link to Act 4](#act-4)
 
 Act 5Together
 
@@ -577,9 +577,9 @@ Act 5Together
 
 Where money has not yet reached, what nobody has measured yet, and the ways people are already joining in.
 
-[Follow the moneyWhere funding for protection comes from, where it reaches, and the cycles it has not yet reached.](https://beattheheat.asia/heat-economy/flows/)
-[Questions nobody has answered yetA learning agenda, sized so that one well-designed study could move each question.](https://beattheheat.asia/evidence-map/#questions)
-[Come as you areListen, share what you know, or build something together, at your own pace.](https://beattheheat.asia/join/)
+[Follow the moneyWhere funding for protection comes from, where it reaches, and the cycles it has not yet reached.](https://commonshade.asia/heat-economy/flows/)
+[Questions nobody has answered yetA learning agenda, sized so that one well-designed study could move each question.](https://commonshade.asia/evidence-map/#questions)
+[Come as you areListen, share what you know, or build something together, at your own pace.](https://commonshade.asia/join/)
 
 The heat network
 
@@ -596,9 +596,9 @@ How many organisations on this list work on a lever that acts on each loop. A lo
 
 Browse all 389 organisations
 
-[Download the whole list as a spreadsheet (CSV)](https://beattheheat.asia/heat-network/heat-network.csv): name, side, group, what each does, the levers it works on and a link. For mapping who needs protection, who provides it and who connects them.
+[Download the whole list as a spreadsheet (CSV)](https://commonshade.asia/heat-network/heat-network.csv): name, side, group, what each does, the levers it works on and a link. For mapping who needs protection, who provides it and who connects them.
 
-[The heat economyBusinesses, funding and ideas that protect people from heat, and questions to ask before you buy, fund or start something.](https://beattheheat.asia/heat-economy/)
+[The heat economyBusinesses, funding and ideas that protect people from heat, and questions to ask before you buy, fund or start something.](https://commonshade.asia/heat-economy/)
 
 **Go deeper.** Libraries worth bookmarking. Almost every lever on the map also links to practical guides.
 
@@ -619,11 +619,11 @@ or know who is?
 
 Come as you are. Bring what you know.
 
-[Help build Common Shade](https://beattheheat.asia/join/)
+[Help build Common Shade](https://commonshade.asia/join/)
 
 **Stopping here?** This is being built together, and there is room for whatever you bring.
 
-[Come as you are](https://beattheheat.asia/join/) [Link to Act 5](#act-5)
+[Come as you are](https://commonshade.asia/join/) [Link to Act 5](#act-5)
 
 EpilogueHeld up together
 
@@ -639,17 +639,17 @@ Same corner, same hour. The screen is a drawing, not a result. Wind, the width o
 
 Where would you stand at three in the afternoon to see whether it worked?
 
-[Take the field sheet](https://beattheheat.asia/plan/field-check/)
+[Take the field sheet](https://commonshade.asia/plan/field-check/)
 
 This month
 
-[Read the State of the field](https://beattheheat.asia/whats-new/): where money moved, what the evidence added, and which questions grew in importance.
+[Read the State of the field](https://commonshade.asia/whats-new/): where money moved, what the evidence added, and which questions grew in importance.
 
-[New evidence: the Lancet Countdown 2026, read for heat in Asia ](https://beattheheat.asia/lancet-countdown-2026/)
+[New evidence: the Lancet Countdown 2026, read for heat in Asia ](https://commonshade.asia/lancet-countdown-2026/)
 
 [The UN calls for urgent action on extreme heat ](https://wmo.int/media/news/un-secretary-general-issues-call-action-extreme-heat-0)
 
-[How this map works](#method) · [Plain-language glossary](#glossary) · [Corrections](https://beattheheat.asia/corrections/) · [Back to the beginning](#top)
+[How this map works](#method) · [Plain-language glossary](#glossary) · [Corrections](https://commonshade.asia/corrections/) · [Back to the beginning](#top)
 
 How this map works
 
@@ -699,4 +699,4 @@ Every link.
 The same map as a list, one system at a time. Every consequence and what it leads to.
 
 ---
-Human edition: https://beattheheat.asia/story/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/story/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,11 +1,11 @@
 Title: Heat-trapping housing · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000066/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000066/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Heat-trapping housing: Housing whose materials, roof, crowding or lack of ventilation keep it hot.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 What makes heat harder to bear
 
@@ -31,14 +31,14 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Driver of heat vulnerability](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000058/)
+- [Driver of heat vulnerability](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000058/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Indoor overheating](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000009/)
-- [Informal or self-built housing](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000228/)
+- [Indoor overheating](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000009/)
+- [Informal or self-built housing](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000228/)
 
 Narrower
 
@@ -54,9 +54,9 @@ None recorded.
 
 This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
 
-- [The health and equity definitions](https://beattheheat.asia/heat-health-and-equity/)
-- [What lets people use a local practice](https://beattheheat.asia/living-knowledge/conditions/)
-- [The glossary entry](https://beattheheat.asia/glossary/)
+- [The health and equity definitions](https://commonshade.asia/heat-health-and-equity/)
+- [What lets people use a local practice](https://commonshade.asia/living-knowledge/conditions/)
+- [The glossary entry](https://commonshade.asia/glossary/)
 
 ## What this edition does not answer yet
 
@@ -75,7 +75,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -85,7 +85,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000066/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000066/), identifier CS-C-000066
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000066&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000066 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000066&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000066 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000066/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000066/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,5 +1,5 @@
 Title: Who could help a household through a hot season
-Address: https://beattheheat.asia/social-protection/
+Address: https://commonshade.asia/social-protection/
 Updated: 2026-12-12
 Licence: CC BY 4.0
 
@@ -13,7 +13,7 @@ Heat cuts the hours people can safely work and brings costs for care. Public sch
 
 **This is not an eligibility check.** Rules change often and differ by place, so each scheme shows the date its status applies to; check with the scheme before relying on it. Households appear here only in aggregate.
 
-**Policy brief:** [Heat-ready social security](https://beattheheat.asia/briefs/heat-ready-social-security/). Five ways social security could cushion lost work and costs in the heat, with examples from Asia and elsewhere, the traps to avoid and options step by step.
+**Policy brief:** [Heat-ready social security](https://commonshade.asia/briefs/heat-ready-social-security/). Five ways social security could cushion lost work and costs in the heat, with examples from Asia and elsewhere, the traps to avoid and options step by step.
 
 ## Find support
 
@@ -1310,7 +1310,7 @@ Sources: [Government Public Relations Department, 2026: Launch of Nationwide Dis
 
 ## Why heat reaches household budgets
 
-Heat cuts the hours people can safely work, and illness brings costs and lost days. On the map these are [Lost work hours and wages](https://beattheheat.asia/story/#lost), [Medical costs and debt](https://beattheheat.asia/story/#debt) and [Heatstroke and heat exhaustion](https://beattheheat.asia/story/#heatstroke). Public schemes can cushion part of that shock. What the studies show:
+Heat cuts the hours people can safely work, and illness brings costs and lost days. On the map these are [Lost work hours and wages](https://commonshade.asia/story/#lost), [Medical costs and debt](https://commonshade.asia/story/#debt) and [Heatstroke and heat exhaustion](https://commonshade.asia/story/#heatstroke). Public schemes can cushion part of that shock. What the studies show:
 
 - **Bangladesh:** UNCERTAIN, self-reported: the simulation delivered a BDT 2,400 top-up. It demonstrates a tested delivery route, not a measured reduction in heat illness or lost income. unclear Limit: No independent causal heat-outcome assessment; report date and citation year differ.Sources: [Red Cross Red Crescent Climate Centre and implementing partners, 2026: When social protection anticipates risk: Lessons from a shock responsive social protection simulation in Rajshahi city, Bangladesh ](https://www.anticipation-hub.org/Documents/Reports/0_RCCC_SRSP_simulation_Rajshahi_Advocacy_brief_V3.pdf)
 
@@ -1546,7 +1546,7 @@ Volunteers help assess eligibility and deliver heat-related cash, warnings and s
 
 **What independent studies found**No independent study found in the sources checked.
 
-[In the heat network](https://beattheheat.asia/heat-network/)
+[In the heat network](https://commonshade.asia/heat-network/)
 
 Sources: [Red Cross Red Crescent Climate Centre and implementing partners, 2026: When social protection anticipates risk: Lessons from a shock responsive social protection simulation in Rajshahi city, Bangladesh ](https://www.anticipation-hub.org/Documents/Reports/0_RCCC_SRSP_simulation_Rajshahi_Advocacy_brief_V3.pdf) · [Bangladesh Red Crescent Society, 2024: Nationwide Heatwave Early Actions/Response: Operations Update-01; 27 April, 2024 ](https://bdrcs.org/wp-content/uploads/2024/04/Heatwave-Early-Actions-2024-_27.4.24-_Operation-Update-01.pdf)
 
@@ -1600,7 +1600,7 @@ Provides organising and enrolment routes for informal women workers in the heat-
 
 **What independent studies found**External page specifies a planned encouragement study; no results. Insuring Against Extreme Heat: A Randomised Evaluation, cycle 2025; design.
 
-[In the heat network](https://beattheheat.asia/heat-network/)
+[In the heat network](https://commonshade.asia/heat-network/)
 
 Sources: [Abdul Latif Jameel Poverty Action Lab, 2025: Insuring Against Extreme Heat: A Randomised Evaluation ](https://www.povertyactionlab.org/initiative-project/insuring-against-extreme-heat-randomised-evaluation)
 
@@ -1716,7 +1716,7 @@ The heatwave protocol assigns volunteer support and cash-delivery tasks. Four pr
 
 **What independent studies found**No independent study found in the sources checked.
 
-[In the heat network](https://beattheheat.asia/heat-network/)
+[In the heat network](https://commonshade.asia/heat-network/)
 
 Sources: [International Federation of Red Cross and Red Crescent Societies / Nepal Red Cross Society, 2025: Simplified Early Action Protocol: Nepal | Urban Heatwave ](https://go-api.ifrc.org/api/downloadfile/93851/sEAP2025NP02_MDRNP020)
 
@@ -1738,7 +1738,7 @@ Publishes a local-government allowance-access guidance catalogue. Nepal
 
 **What independent studies found**No independent study found in the sources checked.
 
-[In the heat network](https://beattheheat.asia/heat-network/)
+[In the heat network](https://commonshade.asia/heat-network/)
 
 Sources: [Save the Children, 2026: Ensuring access to social security allowances in Nepal: Guidance for local governments on developing and implementing a standard operating procedure ](https://resourcecentre.savethechildren.net/document/ensuring-access-to-social-security-allowances-in-nepal-guidance-for-local-governments-on-developing-and-implementing-a-standard-operating-procedure)
 
@@ -1792,7 +1792,7 @@ Own service pages describe free WICA and medical casework, with administrative a
 
 **What independent studies found**No independent study found in the sources checked.
 
-[In the heat network](https://beattheheat.asia/heat-network/)
+[In the heat network](https://commonshade.asia/heat-network/)
 
 Sources: [HealthServe: Need help or advice EN ](https://help.healthserve.org.sg/need-help-or-advice/) · [HealthServe: Casework & Social Services ](https://healthserve.org.sg/casework-social-services/)
 
@@ -1804,7 +1804,7 @@ Reports casework, social support and multilingual contact routes for migrant wor
 
 **What independent studies found**No independent study found in the sources checked.
 
-[In the heat network](https://beattheheat.asia/heat-network/)
+[In the heat network](https://commonshade.asia/heat-network/)
 
 Sources: [Transient Workers Count Too, 2026: Helping workers in need ](https://twc2.org.sg/helping-workers-in-need/)
 
@@ -1838,7 +1838,7 @@ Own network report describes enrolling informal workers in a heat insurance pilo
 
 **What independent studies found**No independent study found in the sources checked.
 
-[In the heat network](https://beattheheat.asia/heat-network/)
+[In the heat network](https://commonshade.asia/heat-network/)
 
 Sources: [HomeNet International, 2026: HomeNet Thailand Runs a Pilot Extreme Heat Insurance Project for Informal Economy Workers ](https://www.homenetinternational.org/homenet-thailand-runs-a-pilot-extreme-heat-insurance-project-for-informal-economy-workers/)
 
@@ -2223,11 +2223,11 @@ A study that could answer it: Compare declaration, claim and payment dates for c
 - **What we set aside.** 101 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 - **What is still open.** Questions remain for every step of access nobody has measured.
 
-See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-social-protection/link-check.json) · [what was set aside, and why](https://beattheheat.asia/research/2026-11/social-protection/dropped-after-check.json). This page's place in the commons is on [Watch Common Shade grow](https://beattheheat.asia/growing/#g-social-protection).
+See for yourself: [the check results](https://commonshade.asia/data/inbox/2026-11-social-protection/link-check.json) · [what was set aside, and why](https://commonshade.asia/research/2026-11/social-protection/dropped-after-check.json). This page's place in the commons is on [Watch Common Shade grow](https://commonshade.asia/growing/#g-social-protection).
 
 ## Sources
 
-Every source was opened and checked for the terms and numbers quoted here before use. 84 sources; all are also on [Sources and references](https://beattheheat.asia/sources/). Something wrong or out of date? [Tell us, and we will correct it](https://beattheheat.asia/corrections/).
+Every source was opened and checked for the terms and numbers quoted here before use. 84 sources; all are also on [Sources and references](https://commonshade.asia/sources/). Something wrong or out of date? [Tell us, and we will correct it](https://commonshade.asia/corrections/).
 
 - [Finance Division, Ministry of Finance, 2026: Social Security Budget Report FY2026-27 ](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/5/4d4de077-26a7-4f8f-aad1-7b3f48043897.pdf)
 - [International Labour Organization: Implementation of a pilot Employment Injury Scheme (EIS) in Bangladesh ](https://www.ilo.org/projects-and-partnerships/projects/implementation-pilot-employment-injury-scheme-eis-bangladesh)
@@ -2315,4 +2315,4 @@ Every source was opened and checked for the terms and numbers quoted here before
 - [Prudence Foundation / HERA, 2026: How Extreme Heat is Reshaping Women's Lives in Thailand ](https://www.prudentialplc.com/en/sustainability-social-impact/prudence-foundation/news-and-publications/How-Extreme-Heat-is-Reshaping-Womens-Lives-in-Thailand/)
 
 ---
-Human edition: https://beattheheat.asia/social-protection/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/social-protection/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

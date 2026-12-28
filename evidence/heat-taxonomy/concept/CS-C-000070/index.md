@@ -1,11 +1,11 @@
 Title: Heat consequence · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000070/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000070/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Heat consequence: A harm or loss that heat brings to people, services or livelihoods.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 What heat costs people
 
@@ -43,19 +43,19 @@ Narrower
 
 A more specific idea inside this term. Use it to move down.
 
-- [Added care work](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000078/)
-- [Crop loss](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000079/)
-- [Heat-related death](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000072/)
-- [Heat-related debt](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000082/)
-- [Heat-related illness](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000071/)
-- [Learning disruption](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000077/)
-- [Livestock and fishery loss](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000080/)
-- [Lost earnings](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000076/)
-- [Mental health effects](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000073/)
-- [Reduced work capacity](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000075/)
-- [Service interruption](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000081/)
-- [Sleep disruption](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000074/)
-- [Social isolation in heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000083/)
+- [Added care work](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000078/)
+- [Crop loss](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000079/)
+- [Heat-related death](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000072/)
+- [Heat-related debt](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000082/)
+- [Heat-related illness](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000071/)
+- [Learning disruption](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000077/)
+- [Livestock and fishery loss](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000080/)
+- [Lost earnings](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000076/)
+- [Mental health effects](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000073/)
+- [Reduced work capacity](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000075/)
+- [Service interruption](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000081/)
+- [Sleep disruption](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000074/)
+- [Social isolation in heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000083/)
 
 ## Where the term comes from
 
@@ -65,9 +65,9 @@ A more specific idea inside this term. Use it to move down.
 
 This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/)
-- [The vicious cycle on the map](https://beattheheat.asia/loops/)
-- [The action and its break points](https://beattheheat.asia/actions/)
+- [The glossary entry](https://commonshade.asia/glossary/)
+- [The vicious cycle on the map](https://commonshade.asia/loops/)
+- [The action and its break points](https://commonshade.asia/actions/)
 
 ## What this edition does not answer yet
 
@@ -86,7 +86,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -96,7 +96,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000070/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000070/), identifier CS-C-000070
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000070&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000070 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000070&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000070 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000070/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000070/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

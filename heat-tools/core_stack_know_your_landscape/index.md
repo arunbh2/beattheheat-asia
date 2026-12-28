@@ -1,5 +1,5 @@
 Title: Know Your Landscape: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/core_stack_know_your_landscape/
+Address: https://commonshade.asia/heat-tools/core_stack_know_your_landscape/
 Updated: 2026-10-01
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ CoRE Stack. Landscape context for parts of India: land use, seasonal ponds, wate
 **Important limit:** Shows an area, not a site: it does not say which source fills a tap, whether water is safe, or whether a place feels cooler.
 
 [View source / access information](https://www.explorer.core-stack.org/)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=core_stack_know_your_landscape#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=core_stack_know_your_landscape#compare)
 
 ## What decision it helps with
 
@@ -91,7 +91,7 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [Where will the water and shade come from?](https://beattheheat.asia/cities/land-water-and-heat/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Where will the water and shade come from?](https://commonshade.asia/cities/land-water-and-heat/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/core_stack_know_your_landscape/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/core_stack_know_your_landscape/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

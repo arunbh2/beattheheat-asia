@@ -1,11 +1,11 @@
 Title: Heat stress index · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000021/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000021/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Heat stress index: A combined measure of how hot conditions are for the body, joining temperature with humidity, sun, wind or work.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 How heat is measured
 
@@ -31,7 +31,7 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Heat measure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000013/)
+- [Heat measure](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000013/)
 
 Related
 
@@ -43,10 +43,10 @@ Narrower
 
 A more specific idea inside this term. Use it to move down.
 
-- [Heat index](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000025/)
-- [Universal Thermal Climate Index (UTCI)](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000024/)
-- [Wet bulb globe temperature (WBGT)](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000023/)
-- [Wet-bulb temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000022/)
+- [Heat index](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000025/)
+- [Universal Thermal Climate Index (UTCI)](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000024/)
+- [Wet bulb globe temperature (WBGT)](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000023/)
+- [Wet-bulb temperature](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000022/)
 
 ## Where the term comes from
 
@@ -56,7 +56,7 @@ A more specific idea inside this term. Use it to move down.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/#heatstress)
+- [The glossary entry](https://commonshade.asia/glossary/#heatstress)
 
 ## What this edition does not answer yet
 
@@ -75,7 +75,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -85,7 +85,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000021/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000021/), identifier CS-C-000021
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000021&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000021 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000021&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000021 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000021/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000021/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

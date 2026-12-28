@@ -1,11 +1,11 @@
 Title: Maharashtra: how the hot season has changed
-Address: https://beattheheat.asia/atlas/india/maharashtra/
+Address: https://commonshade.asia/atlas/india/maharashtra/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Maharashtra, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 
-Understand · [India, district by district](https://beattheheat.asia/atlas/india/)
+Understand · [India, district by district](https://commonshade.asia/atlas/india/)
 
 # Maharashtra: how the hot season has changed
 
@@ -33,7 +33,7 @@ Held back here
 
 Nights above 26 °C. Not shown here: the record and the observations disagree by more than the test allows.
 
-[Download the districts as CSV](https://beattheheat.asia/atlas/india/maharashtra/districts.csv) · [Print this state on two pages](https://beattheheat.asia/print/atlas-india-maharashtra/)
+[Download the districts as CSV](https://commonshade.asia/atlas/india/maharashtra/districts.csv) · [Print this state on two pages](https://commonshade.asia/print/atlas-india-maharashtra/)
 
 ## District by district
 
@@ -529,7 +529,7 @@ Yavatmal | 45.4 °C | 44.9 °C | 0.0 °C (not clear) | **+1.5 °C**
 
 ## Sub-districts: projected change
 
-The projections' finer grid can tell Maharashtra's sub-districts apart, so their projected changes have a page of their own. Observed figures stay at district level. [Open the sub-district map and tables](https://beattheheat.asia/atlas/india/maharashtra/sub-districts/)
+The projections' finer grid can tell Maharashtra's sub-districts apart, so their projected changes have a page of their own. Observed figures stay at district level. [Open the sub-district map and tables](https://commonshade.asia/atlas/india/maharashtra/sub-districts/)
 
 ## The check against India's own record
 
@@ -651,17 +651,17 @@ Meeting both lines is not a measure of risk, need or any government's work, and 
 
 ## Heat action plans in the archive
 
-- [Maharashtra State Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-MH-STATE-MH-2024) State-wide · state · 2024 · [documented health and equity provisions](https://beattheheat.asia/resources/heat-action-plans/india/#review-IN-MH-STATE-MH-2024)
-- [Maharashtra: State Action Plan on Climate Change and Human Health](https://beattheheat.asia/resources/heat-action-plans/india/#IN-MH-STATE-MH-HEALTH-2022-27) State-wide · state · 2022-27
-- [Jalgaon Climate Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-MH-CITY-JALGAON-CAP) Jalgaon · city · undated
-- [District Action Plan on Climate Change and Human Health](https://beattheheat.asia/resources/heat-action-plans/india/#IN-MH-DISTRICT-LATUR-HEALTH-2026-27) Latur · district · 2026-27
-- [Nashik District Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-MH-DISTRICT-NASHIK-2026) Nashik · district · 2026
-- [Heat Wave Action Plan for Palghar](https://beattheheat.asia/resources/heat-action-plans/india/#IN-MH-DISTRICT-PALGHAR-2026) Palghar · district · 2026
-- [Heat Action Plan: Pimpri-Chinchwad Municipal Corporation](https://beattheheat.asia/resources/heat-action-plans/india/#IN-MH-CITY-PIMPRI-CHINCHWAD-2024) Pimpri-Chinchwad · city · 2024
-- [Heat Action Plan for Thane City](https://beattheheat.asia/resources/heat-action-plans/india/#IN-MH-CITY-THANE-2024) Thane · city · 2024
-- [Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-MH-DISTRICT-WARDHA-2026) Wardha · district · 2026
+- [Maharashtra State Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-MH-STATE-MH-2024) State-wide · state · 2024 · [documented health and equity provisions](https://commonshade.asia/resources/heat-action-plans/india/#review-IN-MH-STATE-MH-2024)
+- [Maharashtra: State Action Plan on Climate Change and Human Health](https://commonshade.asia/resources/heat-action-plans/india/#IN-MH-STATE-MH-HEALTH-2022-27) State-wide · state · 2022-27
+- [Jalgaon Climate Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-MH-CITY-JALGAON-CAP) Jalgaon · city · undated
+- [District Action Plan on Climate Change and Human Health](https://commonshade.asia/resources/heat-action-plans/india/#IN-MH-DISTRICT-LATUR-HEALTH-2026-27) Latur · district · 2026-27
+- [Nashik District Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-MH-DISTRICT-NASHIK-2026) Nashik · district · 2026
+- [Heat Wave Action Plan for Palghar](https://commonshade.asia/resources/heat-action-plans/india/#IN-MH-DISTRICT-PALGHAR-2026) Palghar · district · 2026
+- [Heat Action Plan: Pimpri-Chinchwad Municipal Corporation](https://commonshade.asia/resources/heat-action-plans/india/#IN-MH-CITY-PIMPRI-CHINCHWAD-2024) Pimpri-Chinchwad · city · 2024
+- [Heat Action Plan for Thane City](https://commonshade.asia/resources/heat-action-plans/india/#IN-MH-CITY-THANE-2024) Thane · city · 2024
+- [Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-MH-DISTRICT-WARDHA-2026) Wardha · district · 2026
 
-From the [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
+From the [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
 
 ## What to check locally
 
@@ -679,7 +679,7 @@ From the [India heat action plan archive](https://beattheheat.asia/resources/hea
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=state-maharashtra)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=state-maharashtra)
 
 ## How the figures were made
 
@@ -726,7 +726,7 @@ Boundaries are indicative. They are drawn to place the figures, not to settle an
 
 ## Where to go next
 
-- What do public records say about one taluka?[Look up a place in Maharashtra](https://beattheheat.asia/when-the-rains-fail/maharashtra/)
+- What do public records say about one taluka?[Look up a place in Maharashtra](https://commonshade.asia/when-the-rains-fail/maharashtra/)
 
 ---
-Human edition: https://beattheheat.asia/atlas/india/maharashtra/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/atlas/india/maharashtra/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

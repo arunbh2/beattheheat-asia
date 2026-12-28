@@ -1,5 +1,5 @@
 Title: W09 What capital fits? · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w09/
+Address: https://commonshade.asia/fund/heat-finance-lab/weeks/w09/
 Updated: 2026-12-16
 Licence: CC BY 4.0
 
@@ -13,7 +13,7 @@ Compare a public budget or grant, commercial funding and a mixed option on the s
 
 Educational pilot. No independent professional review has taken place yet. Educational material, not financial, tax or legal advice. Illustrative figures are not prices, benchmarks or lender terms. Real decisions need local review.
 
-In person · 90 minutes of instruction and 210 of application · Practice case: [Solar-powered agricultural cold storage](https://beattheheat.asia/fund/heat-finance-lab/cases/storage/) · Gate 3
+In person · 90 minutes of instruction and 210 of application · Practice case: [Solar-powered agricultural cold storage](https://commonshade.asia/fund/heat-finance-lab/cases/storage/) · Gate 3
 
 ## Understand it
 
@@ -41,13 +41,13 @@ A guarantee pays only if a borrower defaults, up to its cover. It funds nothing 
 
 **Predict first:** Predict how much is uncovered if the guarantee is counted correctly.
 
-**Then run it:** Open the capital studio on the storage workspace. [Open the cold storage case](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=storage)
+**Then run it:** Open the capital studio on the storage workspace. [Open the cold storage case](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=storage)
 
 **Reverse one assumption:** Remove one layer and watch the uncovered amount.
 
 ## Apply it elsewhere
 
-Compare capital for a clean project. [Open a clean project](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
+Compare capital for a clean project. [Open a clean project](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
 
 What changes:
 
@@ -107,4 +107,4 @@ Independent work: Compare three options on the same uses | application | 90 | Ca
 One-to-one review and transfer: Gate 3 feedback, then the agriculture transfer task | application | 60 | Gate 3 feedback and transfer note | C, L |
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/weeks/w09/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/weeks/w09/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

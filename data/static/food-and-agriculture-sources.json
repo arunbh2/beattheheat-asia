@@ -2,7 +2,7 @@
  "_meta": {
   "name": "Common Shade: Extreme heat in the food system: seeds, livestock, cold chains and food prices in South and Southeast Asia, documents read",
   "licence": "CC BY 4.0 for this index; each document remains with its issuing institution",
-  "source": "https://beattheheat.asia/sources/#system-lenses",
+  "source": "https://commonshade.asia/sources/#system-lenses",
   "check": "checked = the document opened and its own words were found by Common Shade's source check; not confirmed = it could not be checked automatically. A summary of each document is not included: a page line appears only where the document's own words were found.",
   "tiers": {
    "1": "Official document: a ministry, regulator or standards body, a national research institute, a central bank, a UN technical agency, or a company's audited report",
@@ -21,7 +21,7 @@
    "date": "2022-05",
    "kind": "Official",
    "tier": 1,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://www.cimmyt.org/blogs/wheat-versus-heat/",
    "check": "checked"
   },
@@ -34,7 +34,7 @@
    "date": "2022-05",
    "kind": "Official",
    "tier": 1,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://www.icar-crida.res.in/assets/img/Technicalblletins/Heat%20wave%202022%20-%20Causes%20Impacts%20and%20way%20forward%20for%20Indian%20Agriculture.pdf",
    "check": "checked"
   },
@@ -47,7 +47,7 @@
    "date": "2022-06",
    "kind": "Independent",
    "tier": 3,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://jvas.in/article/effect-of-seasonal-variation-in-temperature-humidity-index-on-milk-production-and-its-composition-in-murrah-buffaloes/",
    "check": "checked"
   },
@@ -60,7 +60,7 @@
    "date": "2022-05",
    "kind": "Official",
    "tier": 1,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=India%20-%20Extreme%20Temperatures%20Scorch%20Indian%20Wheat%20Production_New%20Delhi_India_IN2022-0045",
    "check": "checked"
   },
@@ -73,7 +73,7 @@
    "date": "2022-11",
    "kind": "Multilateral or industry",
    "tier": 2,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf",
    "check": "checked"
   },
@@ -86,7 +86,7 @@
    "date": "",
    "kind": "Independent",
    "tier": 3,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://api.crossref.org/works/10.3126/jdse.v9i01.70609",
    "check": "checked"
   },
@@ -99,7 +99,7 @@
    "date": "2024-10",
    "kind": "Multilateral or industry",
    "tier": 2,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://www.adb.org/sites/default/files/publication/1008086/asia-pacific-climate-report-2024.pdf",
    "check": "checked"
   },
@@ -112,7 +112,7 @@
    "date": "2024-12",
    "kind": "Independent",
    "tier": 3,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1440671/full",
    "check": "checked"
   },
@@ -125,7 +125,7 @@
    "date": "2024-03",
    "kind": "Independent",
    "tier": 3,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://icrier.org/pdf/Policy_Brief_20.pdf",
    "check": "checked"
   },
@@ -138,7 +138,7 @@
    "date": "2024-11",
    "kind": "Independent",
    "tier": 3,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://www.extensionjournal.com/article/view/712/7-6-36",
    "check": "checked"
   },
@@ -151,7 +151,7 @@
    "date": "2024-07",
    "kind": "Multilateral or industry",
    "tier": 2,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://www.ifpri.org/blog/after-a-year-indias-rice-export-restrictions-continue-to-fuel-high-prices/",
    "check": "checked"
   },
@@ -164,7 +164,7 @@
    "date": "2024-06",
    "kind": "Official",
    "tier": 1,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://www.irri.org/news-and-events/news/heat-tolerant-rice-varieties-promises-increased-yields-bangladesh",
    "check": "not confirmed"
   },
@@ -177,7 +177,7 @@
    "date": "2024-08",
    "kind": "Multilateral or industry",
    "tier": 2,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://www.mrcmekong.org/wp-content/uploads/2024/08/Fisheries-research-and-development-in-the-Mekong-region.pdf",
    "check": "checked"
   },
@@ -190,7 +190,7 @@
    "date": "2024-12",
    "kind": "Independent",
    "tier": 3,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://nepjol.info/index.php/jdse/article/view/70609",
    "check": "not confirmed"
   },
@@ -203,7 +203,7 @@
    "date": "2024-10",
    "kind": "Official",
    "tier": 1,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=153270&ModuleId=3&reg=3&lang=1",
    "check": "checked"
   },
@@ -216,7 +216,7 @@
    "date": "2024-03",
    "kind": "Independent",
    "tier": 3,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://www.researchgate.net/publication/379152784_Global_warming_and_heat_extremes_to_enhance_inflationary_pressures",
    "check": "not confirmed"
   },
@@ -229,7 +229,7 @@
    "date": "2024-05",
    "kind": "Multilateral or industry",
    "tier": 2,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://documents1.worldbank.org/curated/en/099053124150533090/pdf/P174321194a3b10131a1ee1c550a837e664.pdf",
    "check": "checked"
   },
@@ -242,7 +242,7 @@
    "date": "2025-11",
    "kind": "Multilateral or industry",
    "tier": 2,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://www.cgap.org/research/publication/confronting-climate-and-health-nexus-lessons-self-employed-womens-association",
    "check": "checked"
   },
@@ -255,7 +255,7 @@
    "date": "2025-01",
    "kind": "Multilateral or industry",
    "tier": 2,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://www.cgiar.org/news-events/news/seeds-of-change-farmer-responses-to-varietal-replacement-and-crop-diversification-in-odisha-india",
    "check": "checked"
   },
@@ -268,7 +268,7 @@
    "date": "2025-07",
    "kind": "Multilateral or industry",
    "tier": 2,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://snrd-asia.org/wp-content/uploads/2025/07/Affordable-Access-to-Solar-Powered-Cold-Storages.pdf",
    "check": "checked"
   },
@@ -281,7 +281,7 @@
    "date": "2025-11",
    "kind": "Official",
    "tier": 1,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://iiwbr.org.in/wp-content/uploads/2025/11/Crop-advisoryEnglish-nov2025.pdf",
    "check": "not confirmed"
   },
@@ -294,7 +294,7 @@
    "date": "2025-10",
    "kind": "Official",
    "tier": 1,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://ndri.res.in/sites/default/files/NDRI%20AR-2025.pdf",
    "check": "checked"
   },
@@ -307,7 +307,7 @@
    "date": "2025-02",
    "kind": "Official",
    "tier": 1,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://icrisat.org/assets/Flyers/Thematic-Flyers/Crop-Improvement.pdf",
    "check": "checked"
   },
@@ -320,7 +320,7 @@
    "date": "2025-06",
    "kind": "Independent",
    "tier": 3,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://www.luvas.edu.in/haryana-veterinarian/download/june-2025/4.pdf",
    "check": "checked"
   },
@@ -333,7 +333,7 @@
    "date": "2025-09",
    "kind": "Official",
    "tier": 1,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://nccd.gov.in/uploads/ET_in_cold_chain_sector_in_India_v8_3bfe3b8148.pdf",
    "check": "checked"
   },
@@ -346,7 +346,7 @@
    "date": "2025-05",
    "kind": "Official",
    "tier": 1,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23390",
    "check": "checked"
   },
@@ -359,7 +359,7 @@
    "date": "2026-06",
    "kind": "Independent",
    "tier": 3,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://cetex.org/wp-content/uploads/2026/06/Climate-related-drivers-food-inflation-India.pdf",
    "check": "checked"
   },
@@ -372,7 +372,7 @@
    "date": "2026-10",
    "kind": "Official",
    "tier": 1,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://www.fao.org/newsroom/story/when-el-nino-brings-drought-every-minute-counts/en",
    "check": "checked"
   },
@@ -385,7 +385,7 @@
    "date": "2026-05",
    "kind": "Official",
    "tier": 1,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf",
    "check": "checked"
   },
@@ -398,7 +398,7 @@
    "date": "2026-07",
    "kind": "Multilateral or industry",
    "tier": 2,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://www.iied.org/extreme-heat-costing-indian-workers-billions-lost-wages",
    "check": "checked"
   },
@@ -411,7 +411,7 @@
    "date": "",
    "kind": "Independent",
    "tier": 3,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://www.iied.org/sites/default/files/pdfs/2026-07/22750iied.pdf",
    "check": "checked"
   },
@@ -424,7 +424,7 @@
    "date": "2026-12",
    "kind": "Official",
    "tier": 1,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://www.irri.org/news-and-events/news/irri-develops-promising-heat-tolerant-rice-hybrids-el-nino-raises-production",
    "check": "checked"
   },
@@ -437,7 +437,7 @@
    "date": "2026-07",
    "kind": "Official",
    "tier": 1,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps",
    "check": "checked"
   },
@@ -450,7 +450,7 @@
    "date": "2026-04",
    "kind": "Multilateral or industry",
    "tier": 2,
-   "page": "https://beattheheat.asia/understand/food-and-agriculture/",
+   "page": "https://commonshade.asia/understand/food-and-agriculture/",
    "url": "https://coolcoalition.org/download/file/394b93ab-35d8-4603-a4c8-d7cc461aa870%3Ffilename%3DUNEP-Project%20Brief-29042026%20%282%29.pdf",
    "check": "checked"
   }

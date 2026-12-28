@@ -54,4 +54,4 @@ Allow: /
 User-agent: Meta-ExternalAgent
 Allow: /
 
-Sitemap: https://beattheheat.asia/sitemap.xml
+Sitemap: https://commonshade.asia/sitemap.xml

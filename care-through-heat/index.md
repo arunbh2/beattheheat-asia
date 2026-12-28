@@ -1,5 +1,5 @@
 Title: Care that continues through heat
-Address: https://beattheheat.asia/care-through-heat/
+Address: https://commonshade.asia/care-through-heat/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -120,22 +120,22 @@ Each line says what kind of evidence it is. Guidance recommends; a study observe
 - **At work:** confidential adjustments, such as lighter duties or extra rest, without dismissal or loss of income.
 - **What to monitor:** the shared indicators above, rather than new measures for each project.
 
-- [Heat-safe pregnancy and newborn care](https://beattheheat.asia/actions/#maternalheat) Heat advice and checks in antenatal care, lighter work and rest for pregnant workers, cool labour wards and newborn units, and visits to new mothers in a heatwave.
-- [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics) Cooling, backup power, surge plans and trained frontline workers keep clinics working through heatwaves.
+- [Heat-safe pregnancy and newborn care](https://commonshade.asia/actions/#maternalheat) Heat advice and checks in antenatal care, lighter work and rest for pregnant workers, cool labour wards and newborn units, and visits to new mothers in a heatwave.
+- [Heat-ready health services](https://commonshade.asia/actions/#readyclinics) Cooling, backup power, surge plans and trained frontline workers keep clinics working through heatwaves.
 
 ## Schools and childcare
 
 Classrooms under hot roofs, water and toilets, shade in the yard, the journey, school meals and the staff who work there all shape heat at school. Closing protects children from a hot building but moves care home and can cost meals and learning; staying open needs cooling, water and adjusted hours that work. Building improvements, adjusted schedules and continuity arrangements can be compared; none is right everywhere.
 
-- [Keep children in school](https://beattheheat.asia/actions/#keepinschool) Cash transfers, school meals and heat-ready classrooms and timetables keep children learning through hot seasons.
-- [Safe water and rehydration for young children](https://beattheheat.asia/actions/#childwater) Safe drinking water, handwashing and oral rehydration salts in place before the hot months, carried to families by clinics and community health workers.
+- [Keep children in school](https://commonshade.asia/actions/#keepinschool) Cash transfers, school meals and heat-ready classrooms and timetables keep children learning through hot seasons.
+- [Safe water and rehydration for young children](https://commonshade.asia/actions/#childwater) Safe drinking water, handwashing and oral rehydration salts in place before the hot months, carried to families by clinics and community health workers.
 
 ## Ageing, disability and depending on services
 
 Accessible cooling, transport and assisted mobility, reliable power for devices, information in formats people can use, and supported care decide whether protection reaches older persons and persons with disabilities. They are also the people best placed to say what works: plans that involve them from the start are more likely to fit.
 
-- [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres) Public cooling spaces, water points and check-ins on older people living alone can offer relief in a heatwave. How much they protect health depends on who can reach them, how long people stay, and how hot it is once they leave.**Watch for:** A 2025 review found no study that measured health outcomes for people using cooling centres; in simulated heatwaves, the benefits were short-lived. That is not evidence of no benefit.
-- [Free care for heat illness](https://beattheheat.asia/actions/#freecare) Covering emergency treatment for heat illness stops one bad day from becoming years of debt.
+- [Cooling centres and check-ins](https://commonshade.asia/actions/#coolingcentres) Public cooling spaces, water points and check-ins on older people living alone can offer relief in a heatwave. How much they protect health depends on who can reach them, how long people stay, and how hot it is once they leave.**Watch for:** A 2025 review found no study that measured health outcomes for people using cooling centres; in simulated heatwaves, the benefits were short-lived. That is not evidence of no benefit.
+- [Free care for heat illness](https://commonshade.asia/actions/#freecare) Covering emergency treatment for heat illness stops one bad day from becoming years of debt.
 
 ### Disability: what the evidence says
 
@@ -146,7 +146,7 @@ Accessible cooling, transport and assisted mobility, reliable power for devices,
 
 Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
 
-In depth: [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/), eight pathways where heat meets barriers, how far the evidence travels and who can change each barrier, with a printable accessibility check for cooling places and warnings.
+In depth: [Disability and extreme heat](https://commonshade.asia/heat-and-disability/), eight pathways where heat meets barriers, how far the evidence travels and who can change each barrier, with a printable accessibility check for cooling places and warnings.
 
 ### What we know, and what we do not
 
@@ -169,39 +169,39 @@ In depth: [Disability and extreme heat](https://beattheheat.asia/heat-and-disabi
 
 Not the same thing: a cooler room and better health; a service being open and people being able to use it; a warning sent and protective action taken; a committee seat and a say in decisions; reported symptoms and a diagnosis; an association and a cause.
 
-Related: [Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/) · [Intersections](https://beattheheat.asia/intersections/) · [Who could help a household through a hot season](https://beattheheat.asia/social-protection/)
+Related: [Who heat hits hardest](https://commonshade.asia/who-is-at-risk/) · [Intersections](https://commonshade.asia/intersections/) · [Who could help a household through a hot season](https://commonshade.asia/social-protection/)
 
 ## What the evidence connects
 
-About [Heat awareness and training](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000123/)
+About [Heat awareness and training](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000123/)
 
 ### Home visits on heat by community health workers were studied in a randomised trial in Karachi. There was no significant difference in all-cause mortality.
 
 **What it does not show.** One city; fewer hospital visits were found and deaths did not differ significantly. This says where the measure was studied; it is not a statement that the measure works.
 
-One trial, as the study reports. Source: [Impact of community education on heat-related health outcomes and heat literacy among low-income communities in Karachi, Pakistan: a randomised controlled trial](https://europepmc.org/article/PMC/PMC8804631), BMJ Global Health, 2026; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-educ-karachi/).
+One trial, as the study reports. Source: [Impact of community education on heat-related health outcomes and heat literacy among low-income communities in Karachi, Pakistan: a randomised controlled trial](https://europepmc.org/article/PMC/PMC8804631), BMJ Global Health, 2026; abstract. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-educ-karachi/).
 
-What has been tried in community heat education? [Community heat education in the solutions library](https://beattheheat.asia/solutions/nonphysical_community_heat_education/)
+What has been tried in community heat education? [Community heat education in the solutions library](https://commonshade.asia/solutions/nonphysical_community_heat_education/)
 
-About [Heat awareness and training](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000123/)
+About [Heat awareness and training](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000123/)
 
 ### Heat training for 2266 frontline health workers was studied by testing what they knew before and after it.
 
 **What it does not show.** It measured what workers knew, not illness prevented or care given; no comparison group. This says where the measure was studied; it is not a statement that the measure works.
 
-Training between 17 and 28 February 2025. Source: [Building heat resilience through district-wide training of frontline health workers in India: a pre-post evaluation of the climate care champions programme in Ananthapuramu district](https://europepmc.org/article/PMC/PMC13331097), BMJ Public Health, 2026; results. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-train-cccp/).
+Training between 17 and 28 February 2025. Source: [Building heat resilience through district-wide training of frontline health workers in India: a pre-post evaluation of the climate care champions programme in Ananthapuramu district](https://europepmc.org/article/PMC/PMC13331097), BMJ Public Health, 2026; results. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-train-cccp/).
 
-Once staff know what to do, do they have the time, water and beds to do it? [Follow a warning from alert to action](https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when)
+Once staff know what to do, do they have the time, water and beds to do it? [Follow a warning from alert to action](https://commonshade.asia/plan/investment/warnings/#who-does-what-by-when)
 
-About [Heat awareness and training](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000123/)
+About [Heat awareness and training](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000123/)
 
 ### Training for emergency staff in four hospitals in Karachi was studied by comparing how heat patients were diagnosed and managed before and after it.
 
 **What it does not show.** The authors say causation is difficult to prove; it measured practice in four hospitals. This says where the measure was studied; it is not a statement that the measure works.
 
-May to July 2017 compared with May to July 2018. Source: [Improvement in the diagnosis and practices of emergency healthcare providers for heat emergencies after HEAT (heat emergency awareness & treatment) an educational intervention: a multicenter quasi-experimental study](https://europepmc.org/article/PMC/PMC9890699), BMC Emergency Medicine, 2023; abstract and limitations. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-train-ed-karachi/).
+May to July 2017 compared with May to July 2018. Source: [Improvement in the diagnosis and practices of emergency healthcare providers for heat emergencies after HEAT (heat emergency awareness & treatment) an educational intervention: a multicenter quasi-experimental study](https://europepmc.org/article/PMC/PMC9890699), BMC Emergency Medicine, 2023; abstract and limitations. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-train-ed-karachi/).
 
-How does heat harm health, and what helps? [How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/)
+How does heat harm health, and what helps? [How heat harms health, read for action](https://commonshade.asia/heat-health-risks/)
 
 ---
-Human edition: https://beattheheat.asia/care-through-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/care-through-heat/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

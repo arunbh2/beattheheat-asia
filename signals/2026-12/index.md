@@ -1,5 +1,5 @@
 Title: December 2026 heat briefing
-Address: https://beattheheat.asia/signals/2026-12/
+Address: https://commonshade.asia/signals/2026-12/
 Updated: 2026-10-01
 Licence: CC BY 4.0
 
@@ -25,7 +25,7 @@ The rule covers work done mainly in the open without permanent shade. No inspect
 
 Common Shade's questionWhat would show that workers can take the break without losing pay?
 
-[The record, step by step](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026--d-rule--m-effective)
+[The record, step by step](https://commonshade.asia/signals/#sig-singapore-mandatory-heat-measures-2026--d-rule--m-effective)
 
 ### Also this month
 
@@ -57,7 +57,7 @@ Philippines
 
 **Sources** [The Chronicle (Philippines)](https://thechronicle.com.ph/deped-government-agencies-issue-unified-guidelines-on-class-suspension-and-resumption/) report, [GMA News Online](https://www.gmanetwork.com/news/topstories/nation/1011791/explainer-when-are-classes-suspended-under-the-new-eo/story/) report
 
-[The record](https://beattheheat.asia/signals/#sig-philippines-class-suspension-heat-2026)
+[The record](https://commonshade.asia/signals/#sig-philippines-class-suspension-heat-2026)
 
 Bangladesh and Indonesia
 
@@ -73,7 +73,7 @@ Bangladesh and Indonesia
 
 **Sources** [Sangbad](https://sangbad.net/news/24480) report, [BugisPos](https://bugispos.com/dkp-makassar-hadiri-workshop-heat-health-bahas-prioritas-intervensi-hingga-peta-jalan-perda/) report, [ANTARA News Makassar](https://makassar.antaranews.com/berita/646937/makassar-dipilih-who-sebagai-contoh-implementasi-mitigasi-panas-ekstrem) report
 
-[The record: Bangladesh](https://beattheheat.asia/signals/#sig-dhaka-south-heat-plan-2026) [The record: Indonesia](https://beattheheat.asia/signals/#sig-makassar-heat-health-plan-2026)
+[The record: Bangladesh](https://commonshade.asia/signals/#sig-dhaka-south-heat-plan-2026) [The record: Indonesia](https://commonshade.asia/signals/#sig-makassar-heat-health-plan-2026)
 
 India
 
@@ -89,7 +89,7 @@ India
 
 **Sources** [Daijiworld](https://daijiworld.com/news/newsDisplay?newsID=1339921) report, [Medgate Today](https://medgatetoday.com/heat-illness-data-india-2026) report
 
-[The record](https://beattheheat.asia/signals/#sig-india-heat-illness-reporting-2026)
+[The record](https://commonshade.asia/signals/#sig-india-heat-illness-reporting-2026)
 
 Sri Lanka
 
@@ -105,7 +105,7 @@ Sri Lanka
 
 **Source** [Centre for a Smart Future](https://www.csf-asia.org/wp-content/uploads/2026/12/Research-Brief_Working-in-a-warming-city.pdf) original
 
-[The record](https://beattheheat.asia/signals/#sig-colombo-outdoor-workers-heat-2026)
+[The record](https://commonshade.asia/signals/#sig-colombo-outdoor-workers-heat-2026)
 
 Cambodia and Pakistan
 
@@ -121,7 +121,7 @@ Cambodia and Pakistan
 
 **Sources** [Asian Development Bank](https://www.adb.org/news/adb-approves-52-2-million-loan-expand-quality-health-care-cambodia) original, [Asian Development Bank](https://www.adb.org/news/adb-kashf-foundation-sign-deal-strengthen-women-financial-inclusion-and-resilience-pakistan) original
 
-[The record: Cambodia](https://beattheheat.asia/signals/#sig-adb-cambodia-hospitals-heat-2026) [The record: Pakistan](https://beattheheat.asia/signals/#sig-adb-kashf-climate-insurance-2026)
+[The record: Cambodia](https://commonshade.asia/signals/#sig-adb-cambodia-hospitals-heat-2026) [The record: Pakistan](https://commonshade.asia/signals/#sig-adb-kashf-climate-insurance-2026)
 
 ## What connects them
 
@@ -135,7 +135,7 @@ Three places, one question about work. Singapore now requires employers to provi
 
 **Singapore**Takes effect Original source
 
-### [Singapore's mandatory heat stress measures for outdoor work take effect](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026--d-rule--m-effective)
+### [Singapore's mandatory heat stress measures for outdoor work take effect](https://commonshade.asia/signals/#sig-singapore-mandatory-heat-measures-2026--d-rule--m-effective)
 
 Employers provide cool water, training and emergency cooling at outdoor work.
 
@@ -145,7 +145,7 @@ Employers provide cool water, training and emergency cooling at outdoor work.
 
 **Cambodia**Funding announced Original source
 
-### [ADB approves a loan for Cambodian hospitals designed for floods and extreme heat](https://beattheheat.asia/signals/#sig-adb-cambodia-hospitals-heat-2026--d-hospitals--m-approved)
+### [ADB approves a loan for Cambodian hospitals designed for floods and extreme heat](https://commonshade.asia/signals/#sig-adb-cambodia-hospitals-heat-2026--d-hospitals--m-approved)
 
 Hospital designs name passive cooling and backup power; nothing is built yet.
 
@@ -155,7 +155,7 @@ Hospital designs name passive cooling and backup power; nothing is built yet.
 
 **Bangladesh**Announced News reports
 
-### [Dhaka South starts work on a heat action plan](https://beattheheat.asia/signals/#sig-dhaka-south-heat-plan-2026--d-hap--m-start)
+### [Dhaka South starts work on a heat action plan](https://commonshade.asia/signals/#sig-dhaka-south-heat-plan-2026--d-hap--m-start)
 
 Drafting has begun; residents and workers can still shape it.
 
@@ -165,7 +165,7 @@ Drafting has begun; residents and workers can still shape it.
 
 **Bangladesh**Finding Original source
 
-### [Garment workers in Bangladesh describe heat at work, on the way and at home](https://beattheheat.asia/signals/#sig-eti-bangladesh-garment-heat-2026)
+### [Garment workers in Bangladesh describe heat at work, on the way and at home](https://commonshade.asia/signals/#sig-eti-bangladesh-garment-heat-2026)
 
 46% of the 910 workers surveyed in 11 factories said extreme heat affects work or daily life.
 
@@ -175,7 +175,7 @@ Drafting has begun; residents and workers can still shape it.
 
 **Asia and the Pacific**Finding Original source
 
-### [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://beattheheat.asia/signals/#sig-ilo-el-nino-jobs-asia-2026)
+### [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://commonshade.asia/signals/#sig-ilo-el-nino-jobs-asia-2026)
 
 It estimates exposure to risk, not jobs lost.
 
@@ -185,7 +185,7 @@ It estimates exposure to risk, not jobs lost.
 
 **Philippines**Adopted News reports
 
-### [The Philippines sets a heat index of 42 °C for suspending in-person classes](https://beattheheat.asia/signals/#sig-philippines-class-suspension-heat-2026--d-circular--m-issued)
+### [The Philippines sets a heat index of 42 °C for suspending in-person classes](https://commonshade.asia/signals/#sig-philippines-class-suspension-heat-2026--d-circular--m-issued)
 
 Schools and families get one number to plan around.
 
@@ -195,7 +195,7 @@ Schools and families get one number to plan around.
 
 **India**Finding Original source
 
-### [A study finds India's humid heat rising faster than dry heat](https://beattheheat.asia/signals/#sig-india-humid-heat-study-2026)
+### [A study finds India's humid heat rising faster than dry heat](https://commonshade.asia/signals/#sig-india-humid-heat-study-2026)
 
 Heat plans built for dry summers may miss humid days in the monsoon.
 
@@ -205,7 +205,7 @@ Heat plans built for dry summers may miss humid days in the monsoon.
 
 **Global**Finding Original source
 
-### [November 2026 was the first month more than 2 °C above pre-industrial levels, Copernicus reports](https://beattheheat.asia/signals/#sig-copernicus-november-2026)
+### [November 2026 was the first month more than 2 °C above pre-industrial levels, Copernicus reports](https://commonshade.asia/signals/#sig-copernicus-november-2026)
 
 One month above 2 °C; the Paris limits describe long-term averages.
 
@@ -215,7 +215,7 @@ One month above 2 °C; the Paris limits describe long-term averages.
 
 **India**Announced News reports
 
-### [Scientists plan to map Hyderabad's hottest localities in summer 2027](https://beattheheat.asia/signals/#sig-hyderabad-heat-mapping-2027--d-survey--m-planned)
+### [Scientists plan to map Hyderabad's hottest localities in summer 2027](https://commonshade.asia/signals/#sig-hyderabad-heat-mapping-2027--d-survey--m-planned)
 
 A survey is planned for summer 2027; no dates are given.
 
@@ -225,7 +225,7 @@ A survey is planned for summer 2027; no dates are given.
 
 **Indonesia**Announced News reports
 
-### [Makassar works out how a heat-health plan could become city regulation](https://beattheheat.asia/signals/#sig-makassar-heat-health-plan-2026--d-hhap--m-workshop)
+### [Makassar works out how a heat-health plan could become city regulation](https://commonshade.asia/signals/#sig-makassar-heat-health-plan-2026--d-hhap--m-workshop)
 
 Priorities chosen; the plan is in preparation, not adopted.
 
@@ -235,7 +235,7 @@ Priorities chosen; the plan is in preparation, not adopted.
 
 **Sri Lanka**Finding Original source
 
-### [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://beattheheat.asia/signals/#sig-colombo-outdoor-workers-heat-2026)
+### [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://commonshade.asia/signals/#sig-colombo-outdoor-workers-heat-2026)
 
 Many of those interviewed buy their own hats, jackets and creams.
 
@@ -245,7 +245,7 @@ Many of those interviewed buy their own hats, jackets and creams.
 
 **Viet Nam**Adopted News reports
 
-### [Ho Chi Minh City tells its agencies to prepare water and power for El Niño](https://beattheheat.asia/signals/#sig-hcmc-el-nino-directive-2026--d-directive--m-issued)
+### [Ho Chi Minh City tells its agencies to prepare water and power for El Niño](https://commonshade.asia/signals/#sig-hcmc-el-nino-directive-2026--d-directive--m-issued)
 
 Homes, schools, hospitals and care homes come first for water.
 
@@ -255,7 +255,7 @@ Homes, schools, hospitals and care homes come first for water.
 
 **Pakistan**Finding Original source
 
-### [In Pakistan, heatwaves followed by extreme rain have become about twice as frequent, a study finds](https://beattheheat.asia/signals/#sig-pakistan-heat-rain-study-2026)
+### [In Pakistan, heatwaves followed by extreme rain have become about twice as frequent, a study finds](https://commonshade.asia/signals/#sig-pakistan-heat-rain-study-2026)
 
 Heat and flood plans may need the same people within days of each other.
 
@@ -265,7 +265,7 @@ Heat and flood plans may need the same people within days of each other.
 
 **Pakistan**Funding committed Original source
 
-### [ADB and Kashf Foundation sign a loan package that includes a pilot of weather insurance for women borrowers](https://beattheheat.asia/signals/#sig-adb-kashf-climate-insurance-2026--d-package--m-signed)
+### [ADB and Kashf Foundation sign a loan package that includes a pilot of weather insurance for women borrowers](https://commonshade.asia/signals/#sig-adb-kashf-climate-insurance-2026--d-package--m-signed)
 
 A pilot would ease loan repayments after extreme weather; its heat trigger is not given.
 
@@ -275,7 +275,7 @@ A pilot would ease loan repayments after extreme weather; its heat trigger is no
 
 **Indonesia**Announced News reports
 
-### [Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard](https://beattheheat.asia/signals/#sig-indonesia-heat-warning-dashboard-2026--d-dashboard--m-launched)
+### [Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard](https://commonshade.asia/signals/#sig-indonesia-heat-warning-dashboard-2026--d-dashboard--m-launched)
 
 Warnings and early steps sit in one place; no use in a hot spell was found.
 
@@ -285,7 +285,7 @@ Warnings and early steps sit in one place; no use in a hot spell was found.
 
 **India**Finding News reports
 
-### [About 61% of India's mapped health facilities sent in heat illness data in 2026](https://beattheheat.asia/signals/#sig-india-heat-illness-reporting-2026)
+### [About 61% of India's mapped health facilities sent in heat illness data in 2026](https://commonshade.asia/signals/#sig-india-heat-illness-reporting-2026)
 
 28,537 of 46,659 mapped facilities sent data for March to July 2026.
 
@@ -294,22 +294,22 @@ Warnings and early steps sit in one place; no use in a hot spell was found.
 The same dates as a compact table
 
 Date | Place | Step | Development | Evidence |
-1 December | Singapore | Takes effect | [Singapore's mandatory heat stress measures for outdoor work take effect](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026--d-rule--m-effective) | Original source |
-2 December | Cambodia | Funding announced | [ADB approves a loan for Cambodian hospitals designed for floods and extreme heat](https://beattheheat.asia/signals/#sig-adb-cambodia-hospitals-heat-2026--d-hospitals--m-approved) | Original source |
-2 December | Bangladesh | Announced | [Dhaka South starts work on a heat action plan](https://beattheheat.asia/signals/#sig-dhaka-south-heat-plan-2026--d-hap--m-start) | News reports |
-2 December | Bangladesh | Finding | [Garment workers in Bangladesh describe heat at work, on the way and at home](https://beattheheat.asia/signals/#sig-eti-bangladesh-garment-heat-2026) | Original source |
-4 December | Asia and the Pacific | Finding | [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://beattheheat.asia/signals/#sig-ilo-el-nino-jobs-asia-2026) | Original source |
-4 December | Philippines | Adopted | [The Philippines sets a heat index of 42 °C for suspending in-person classes](https://beattheheat.asia/signals/#sig-philippines-class-suspension-heat-2026--d-circular--m-issued) | News reports |
-8 December | India | Finding | [A study finds India's humid heat rising faster than dry heat](https://beattheheat.asia/signals/#sig-india-humid-heat-study-2026) | Original source |
-9 December | Global | Finding | [November 2026 was the first month more than 2 °C above pre-industrial levels, Copernicus reports](https://beattheheat.asia/signals/#sig-copernicus-november-2026) | Original source |
-9 December | India | Announced | [Scientists plan to map Hyderabad's hottest localities in summer 2027](https://beattheheat.asia/signals/#sig-hyderabad-heat-mapping-2027--d-survey--m-planned) | News reports |
-14 December | Indonesia | Announced | [Makassar works out how a heat-health plan could become city regulation](https://beattheheat.asia/signals/#sig-makassar-heat-health-plan-2026--d-hhap--m-workshop) | News reports |
-15 December | Sri Lanka | Finding | [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://beattheheat.asia/signals/#sig-colombo-outdoor-workers-heat-2026) | Original source |
-15 December | Viet Nam | Adopted | [Ho Chi Minh City tells its agencies to prepare water and power for El Niño](https://beattheheat.asia/signals/#sig-hcmc-el-nino-directive-2026--d-directive--m-issued) | News reports |
-16 December | Pakistan | Finding | [In Pakistan, heatwaves followed by extreme rain have become about twice as frequent, a study finds](https://beattheheat.asia/signals/#sig-pakistan-heat-rain-study-2026) | Original source |
-17 December | Pakistan | Funding committed | [ADB and Kashf Foundation sign a loan package that includes a pilot of weather insurance for women borrowers](https://beattheheat.asia/signals/#sig-adb-kashf-climate-insurance-2026--d-package--m-signed) | Original source |
-19 December | Indonesia | Announced | [Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard](https://beattheheat.asia/signals/#sig-indonesia-heat-warning-dashboard-2026--d-dashboard--m-launched) | News reports |
-22 December | India | Finding | [About 61% of India's mapped health facilities sent in heat illness data in 2026](https://beattheheat.asia/signals/#sig-india-heat-illness-reporting-2026) | News reports |
+1 December | Singapore | Takes effect | [Singapore's mandatory heat stress measures for outdoor work take effect](https://commonshade.asia/signals/#sig-singapore-mandatory-heat-measures-2026--d-rule--m-effective) | Original source |
+2 December | Cambodia | Funding announced | [ADB approves a loan for Cambodian hospitals designed for floods and extreme heat](https://commonshade.asia/signals/#sig-adb-cambodia-hospitals-heat-2026--d-hospitals--m-approved) | Original source |
+2 December | Bangladesh | Announced | [Dhaka South starts work on a heat action plan](https://commonshade.asia/signals/#sig-dhaka-south-heat-plan-2026--d-hap--m-start) | News reports |
+2 December | Bangladesh | Finding | [Garment workers in Bangladesh describe heat at work, on the way and at home](https://commonshade.asia/signals/#sig-eti-bangladesh-garment-heat-2026) | Original source |
+4 December | Asia and the Pacific | Finding | [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://commonshade.asia/signals/#sig-ilo-el-nino-jobs-asia-2026) | Original source |
+4 December | Philippines | Adopted | [The Philippines sets a heat index of 42 °C for suspending in-person classes](https://commonshade.asia/signals/#sig-philippines-class-suspension-heat-2026--d-circular--m-issued) | News reports |
+8 December | India | Finding | [A study finds India's humid heat rising faster than dry heat](https://commonshade.asia/signals/#sig-india-humid-heat-study-2026) | Original source |
+9 December | Global | Finding | [November 2026 was the first month more than 2 °C above pre-industrial levels, Copernicus reports](https://commonshade.asia/signals/#sig-copernicus-november-2026) | Original source |
+9 December | India | Announced | [Scientists plan to map Hyderabad's hottest localities in summer 2027](https://commonshade.asia/signals/#sig-hyderabad-heat-mapping-2027--d-survey--m-planned) | News reports |
+14 December | Indonesia | Announced | [Makassar works out how a heat-health plan could become city regulation](https://commonshade.asia/signals/#sig-makassar-heat-health-plan-2026--d-hhap--m-workshop) | News reports |
+15 December | Sri Lanka | Finding | [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://commonshade.asia/signals/#sig-colombo-outdoor-workers-heat-2026) | Original source |
+15 December | Viet Nam | Adopted | [Ho Chi Minh City tells its agencies to prepare water and power for El Niño](https://commonshade.asia/signals/#sig-hcmc-el-nino-directive-2026--d-directive--m-issued) | News reports |
+16 December | Pakistan | Finding | [In Pakistan, heatwaves followed by extreme rain have become about twice as frequent, a study finds](https://commonshade.asia/signals/#sig-pakistan-heat-rain-study-2026) | Original source |
+17 December | Pakistan | Funding committed | [ADB and Kashf Foundation sign a loan package that includes a pilot of weather insurance for women borrowers](https://commonshade.asia/signals/#sig-adb-kashf-climate-insurance-2026--d-package--m-signed) | Original source |
+19 December | Indonesia | Announced | [Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard](https://commonshade.asia/signals/#sig-indonesia-heat-warning-dashboard-2026--d-dashboard--m-launched) | News reports |
+22 December | India | Finding | [About 61% of India's mapped health facilities sent in heat illness data in 2026](https://commonshade.asia/signals/#sig-india-heat-illness-reporting-2026) | News reports |
 
 ## What we still cannot confirm
 
@@ -325,17 +325,17 @@ Date | Place | Step | Development | Evidence |
 
 - 14 January 2027**Next monthly El Niño discussion**. NOAA Climate Prediction Center, published online.
 
-Compare its odds for March to May with your plans for water and power. [The record](https://beattheheat.asia/signals/#sig-el-nino-2026-2027)
+Compare its odds for March to May with your plans for water and power. [The record](https://commonshade.asia/signals/#sig-el-nino-2026-2027)
 
 - 14 January 2027**Consolidated global temperature figures for 2026**. World Meteorological Organization, published online.
 
-Use the figure for the year in briefings; it says nothing about one city. [The record](https://beattheheat.asia/signals/#sig-copernicus-november-2026)
+Use the figure for the year in briefings; it says nothing about one city. [The record](https://commonshade.asia/signals/#sig-copernicus-november-2026)
 
 - 14 January 2027**Global Climate Highlights 2026**. Copernicus Climate Change Service, published online.
 
-Look for the regional maps before quoting a global average. [The record](https://beattheheat.asia/signals/#sig-copernicus-november-2026)
+Look for the regional maps before quoting a global average. [The record](https://commonshade.asia/signals/#sig-copernicus-november-2026)
 
-[Add these dates to a calendar](https://beattheheat.asia/signals/2026-12/ahead.ics)
+[Add these dates to a calendar](https://commonshade.asia/signals/2026-12/ahead.ics)
 
 ### Questions Common Shade is asking
 
@@ -350,7 +350,7 @@ These are open questions, not announced events. No source has promised an answer
 
 The month is still open. It is closed only after a last search for late publications and corrections. It covers developments by the date they happened in the place that issued them. It is a selection of what passed a source check, not a census of the region.
 
-[Download as text](https://beattheheat.asia/signals/2026-12/briefing.md) [Calendar](https://beattheheat.asia/signals/2026-12/ahead.ics) [Signals today](https://beattheheat.asia/signals/)
+[Download as text](https://commonshade.asia/signals/2026-12/briefing.md) [Calendar](https://commonshade.asia/signals/2026-12/ahead.ics) [Signals today](https://commonshade.asia/signals/)
 
 ---
-Human edition: https://beattheheat.asia/signals/2026-12/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/signals/2026-12/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

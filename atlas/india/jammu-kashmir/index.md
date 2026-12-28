@@ -1,11 +1,11 @@
 Title: Jammu & Kashmir: how the hot season has changed
-Address: https://beattheheat.asia/atlas/india/jammu-kashmir/
+Address: https://commonshade.asia/atlas/india/jammu-kashmir/
 Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Jammu & Kashmir, as a whole: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 
-Understand · [India, district by district](https://beattheheat.asia/atlas/india/)
+Understand · [India, district by district](https://commonshade.asia/atlas/india/)
 
 # Jammu & Kashmir: how the hot season has changed
 
@@ -33,7 +33,7 @@ Held back here
 
 Nights above 26 °C; The hottest day of the year. Not shown here: the record and the observations disagree by more than the test allows.
 
-[Download the districts as CSV](https://beattheheat.asia/atlas/india/jammu-kashmir/districts.csv) · [Print this state on two pages](https://beattheheat.asia/print/atlas-india-jammu-kashmir/)
+[Download the districts as CSV](https://commonshade.asia/atlas/india/jammu-kashmir/districts.csv) · [Print this state on two pages](https://commonshade.asia/print/atlas-india-jammu-kashmir/)
 
 ## District by district
 
@@ -414,17 +414,17 @@ Meeting both lines is not a measure of risk, need or any government's work, and 
 
 ## Heat action plans in the archive
 
-- [Jammu and Kashmir: State Action Plan on Climate Change and Human Health](https://beattheheat.asia/resources/heat-action-plans/india/#IN-JK-STATE-JK-HEALTH-2022-27) State-wide · state · 2022-27
-- [Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-JK-DISTRICT-DODA-2024-25) Doda · district · 2024-25
-- [District Kathua Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-JK-DISTRICT-KATHUA-2024) Kathua · district · 2024
-- [Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-JK-DISTRICT-PULWAMA-2024-25) Pulwama · district · 2024-25
-- [Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-JK-DISTRICT-RAJOURI-2024-2025) Rajouri · district · 2024-2025
-- [Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-JK-DISTRICT-SAMBA-2024) Samba · district · 2024
-- [Srinagar Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-JK-DISTRICT-SRINAGAR-2025-2026) Srinagar · district · 2025-2026
-- [Srinagar Heat Wave Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-JK-DISTRICT-SRINAGAR-2024-2025) Srinagar · district · 2024-2025
-- [Heat Wave Action Plan: District Udhampur](https://beattheheat.asia/resources/heat-action-plans/india/#IN-JK-DISTRICT-UDHAMPUR-2026-2027) Udhampur · district · 2026-2027
+- [Jammu and Kashmir: State Action Plan on Climate Change and Human Health](https://commonshade.asia/resources/heat-action-plans/india/#IN-JK-STATE-JK-HEALTH-2022-27) State-wide · state · 2022-27
+- [Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-JK-DISTRICT-DODA-2024-25) Doda · district · 2024-25
+- [District Kathua Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-JK-DISTRICT-KATHUA-2024) Kathua · district · 2024
+- [Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-JK-DISTRICT-PULWAMA-2024-25) Pulwama · district · 2024-25
+- [Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-JK-DISTRICT-RAJOURI-2024-2025) Rajouri · district · 2024-2025
+- [Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-JK-DISTRICT-SAMBA-2024) Samba · district · 2024
+- [Srinagar Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-JK-DISTRICT-SRINAGAR-2025-2026) Srinagar · district · 2025-2026
+- [Srinagar Heat Wave Action Plan](https://commonshade.asia/resources/heat-action-plans/india/#IN-JK-DISTRICT-SRINAGAR-2024-2025) Srinagar · district · 2024-2025
+- [Heat Wave Action Plan: District Udhampur](https://commonshade.asia/resources/heat-action-plans/india/#IN-JK-DISTRICT-UDHAMPUR-2026-2027) Udhampur · district · 2026-2027
 
-From the [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
+From the [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
 
 ## What to check locally
 
@@ -442,7 +442,7 @@ From the [India heat action plan archive](https://beattheheat.asia/resources/hea
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=state-jammu-kashmir)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=state-jammu-kashmir)
 
 ## How the figures were made
 
@@ -488,4 +488,4 @@ Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ
 Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Each line is a counting line with its source, not a medical limit or a safety threshold.
 
 ---
-Human edition: https://beattheheat.asia/atlas/india/jammu-kashmir/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/atlas/india/jammu-kashmir/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

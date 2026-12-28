@@ -1,5 +1,5 @@
 Title: Review the investment note
-Address: https://beattheheat.asia/plan/investment/note/
+Address: https://commonshade.asia/plan/investment/note/
 Updated: 2026-12-14
 Licence: CC BY 4.0
 
@@ -23,7 +23,7 @@ Saving keeps this assessment in this browser on this device, and nowhere else. A
 
 ## Nothing to put in a note yet
 
-A note is built from an assessment you have started in this browser. With no answers there is no note, only the blank worksheets: [A](https://beattheheat.asia/plan/investment/gender/), [B](https://beattheheat.asia/plan/investment/sectors/), [C](https://beattheheat.asia/plan/investment/compare/), [D](https://beattheheat.asia/plan/investment/warnings/), [E](https://beattheheat.asia/plan/investment/indicators/).
+A note is built from an assessment you have started in this browser. With no answers there is no note, only the blank worksheets: [A](https://commonshade.asia/plan/investment/gender/), [B](https://commonshade.asia/plan/investment/sectors/), [C](https://commonshade.asia/plan/investment/compare/), [D](https://commonshade.asia/plan/investment/warnings/), [E](https://commonshade.asia/plan/investment/indicators/).
 
 Why
 
@@ -41,11 +41,11 @@ Accepted actions can be added to Plan a response. You see exactly what would cha
 
 ## Funding case
 
-[Review the funding case](https://beattheheat.asia/plan/investment/review/) Optional. Trace the proposed spending to the protection people could use. Record what still needs checking and who will take it forward.
+[Review the funding case](https://commonshade.asia/plan/investment/review/) Optional. Trace the proposed spending to the protection people could use. Record what still needs checking and who will take it forward.
 
 No funding case yet. It appears here, on one page with its annexes, once the optional review is started.
 
-[How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
+[How this assessment works](https://commonshade.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
 
 ---
-Human edition: https://beattheheat.asia/plan/investment/note/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/plan/investment/note/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

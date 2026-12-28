@@ -1,5 +1,5 @@
 Title: How heat harms health, read for action: the two-page sheet | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/heat-health-risks/
+Address: https://commonshade.asia/print/heat-health-risks/
 Updated: 2026-12-26
 Licence: CC BY 4.0
 
@@ -58,13 +58,13 @@ The first lines of the page, each with its source number. The page holds the res
 - The Lancet, 2021. [doi.org/10.1016/S0140-6736(21)01208-3](https://doi.org/10.1016/S0140-6736(21)01208-3)
 - The Lancet, 2021. [thelancet.com/journals/lancet/article/PIIS0140-6736(21)01208-3/fulltext](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(21)01208-3/fulltext)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/heat-health-risks
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/heat-health-risks
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/heat-health-risks
+commonshade.asia/heat-health-risks
 
 ---
-Human edition: https://beattheheat.asia/print/heat-health-risks/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/heat-health-risks/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

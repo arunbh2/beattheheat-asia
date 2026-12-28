@@ -1,11 +1,11 @@
 Title: Heat awareness and training · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000123/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000123/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Heat awareness and training: Teaching people to recognise heat illness and act.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -31,7 +31,7 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Information and warning](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000121/)
+- [Information and warning](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000121/)
 
 Related
 
@@ -54,7 +54,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/#firstaid)
+- [The glossary entry](https://commonshade.asia/glossary/#firstaid)
 
 ## What this edition does not answer yet
 
@@ -73,7 +73,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -83,7 +83,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000123/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000123/), identifier CS-C-000123
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000123&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000123 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000123&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000123 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000123/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000123/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,11 +1,11 @@
 Title: Trees around homes and shared spaces: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/trees-shade/
+Address: https://commonshade.asia/living-knowledge/trees-shade/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > In Dalkhola, West Bengal, trees were the primary way people coped with heat, though many noted trees being lost; in Jodhpur district, almost all households had large trees in their setbacks. At Angkor, temples with less tree cover were 1 to 5 °C warmer at night than the surroundi
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Trees around homes and shared spaces
 
@@ -25,7 +25,7 @@ Participants in West Bengal preferred nature-based solutions over infrastructure
 
 **Heat type**: Dry heat, Humid heat
 
-**Family**: [Shade in shared spaces](https://beattheheat.asia/living-knowledge/family/shared-shade/)
+**Family**: [Shade in shared spaces](https://commonshade.asia/living-knowledge/family/shared-shade/)
 
 **Knowledge category**: Local adaptation. Reported and observed in Rajasthan and West Bengal; trees as protection from heat are not classified as Indigenous here.
 
@@ -103,29 +103,29 @@ The sources for this practice do not describe who can or cannot use it, such as 
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Back urban greening and shade with long-term maintenance budgets.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Back urban greening and shade with long-term maintenance budgets.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Map shade and water where people work and wait; plant and maintain trees with residents.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Map shade and water where people work and wait; plant and maintain trees with residents.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Design streets for shade and breeze.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Design streets for shade and breeze.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Provide shaded rest places for outdoor workers.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Provide shaded rest places for outdoor workers.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Point people to cool public places in heatwaves.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Point people to cool public places in heatwaves.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Shade playgrounds and routes to school.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Shade playgrounds and routes to school.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Shaded streets and covered walkways](https://beattheheat.asia/living-knowledge/street-shade/)
+- Analogue [Shaded streets and covered walkways](https://commonshade.asia/living-knowledge/street-shade/)
 **What matches:** Both put people and surfaces in shade; shade mainly cuts radiant heat from sun and hot surfaces.
 
 **What differs:** Trees in Rajasthan and West Bengal are described by residents; Singapore's street shade was measured on one hot afternoon. Trees need water and years to grow; built shade needs construction and upkeep. The Angkor measurements describe sites, not people.
@@ -134,7 +134,7 @@ Each link says what matches, what differs, and what to test before learning from
 
 Common Shade's comparison of the two records' own fields and sources.
 
-- Analogue [Trees shading tin-roofed homes in coastal Chakaria](https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/)
+- Analogue [Trees shading tin-roofed homes in coastal Chakaria](https://commonshade.asia/living-knowledge/homestead-shade-chakaria/)
 **What matches:** Both keep sun off homes and outdoor resting places with trees that households or villages already have.
 
 **What differs:** Chakaria's homes are tin-roofed and coastal, and indoor heat was measured lower with shade; the earlier record rests on reports and observation in Rajasthan, West Bengal and Cambodia. In humid coastal Bangladesh, shade also raised indoor humidity; the drier places in the earlier record do not report this.
@@ -143,7 +143,7 @@ Common Shade's comparison of the two records' own fields and sources.
 
 Common Shade's comparison of the two records' own fields and sources.
 
-- Analogue [Tree shade, airflow and water for mothers and newborns in coastal Kilifi](https://beattheheat.asia/living-knowledge/kilifi-mothers-shade/)
+- Analogue [Tree shade, airflow and water for mothers and newborns in coastal Kilifi](https://commonshade.asia/living-knowledge/kilifi-mothers-shade/)
 **What matches:** Both rest on shade from trees near the home as one of the few cooling options households have.
 
 **What differs:** In coastal Kilifi, the source follows pregnant and postpartum women and newborns; the Asian record concerns trees and shade more generally. Kilifi's sources name scarce trees, short water and malaria risk when people move outdoors at night.
@@ -152,7 +152,7 @@ Common Shade's comparison of the two records' own fields and sources.
 
 Common Shade's comparison of the two records' own fields and sources.
 
-- Analogue [Moving from shade to shade through the day: pregnancy in the hot season in rural Burkina Faso](https://beattheheat.asia/living-knowledge/delga-shadow-to-shadow/)
+- Analogue [Moving from shade to shade through the day: pregnancy in the hot season in rural Burkina Faso](https://commonshade.asia/living-knowledge/delga-shadow-to-shadow/)
 **What matches:** Both rest on shade from trees near the home during the hottest hours.
 
 **What differs:** In rural Burkina Faso, a pregnant woman describes following the shade through the day, with very little electricity to fall back on; in Dalkhola and Jodhpur district the sources describe trees as a main way of coping, and note trees being lost. Neither source measures people's heat exposure in the shade.
@@ -167,8 +167,8 @@ Common Shade's comparison of the two records' own fields and sources.
 
 ## Related on Common Shade
 
-- [Schoolyard greening, depaving and shade as a coordinated retrofit](https://beattheheat.asia/solutions/#passive_schoolyard_greening) (solutions library: performance evidence)
-- [Blue-green river corridors and naturalised drainage landscapes](https://beattheheat.asia/solutions/#passive_bluegreen_corridors) (solutions library: performance evidence)
+- [Schoolyard greening, depaving and shade as a coordinated retrofit](https://commonshade.asia/solutions/#passive_schoolyard_greening) (solutions library: performance evidence)
+- [Blue-green river corridors and naturalised drainage landscapes](https://commonshade.asia/solutions/#passive_bluegreen_corridors) (solutions library: performance evidence)
 
 ## Sources
 
@@ -189,18 +189,18 @@ Regional report (summary page). East Asia and Pacific. Access: Web page (summary
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- Where can people cool down nearby?[Read about community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)
-- What else is documented for heat in India?[Read the India heat snapshot](https://beattheheat.asia/countries/india/)
+- Where can people cool down nearby?[Read about community cooling spaces](https://commonshade.asia/community-cooling-spaces/)
+- What else is documented for heat in India?[Read the India heat snapshot](https://commonshade.asia/countries/india/)
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes); [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes); [Dry heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/trees-shade/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/trees-shade/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

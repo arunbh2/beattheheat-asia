@@ -1,11 +1,11 @@
 Title: Chhattisgarh: how the hot season has changed
-Address: https://beattheheat.asia/atlas/india/chhattisgarh/
+Address: https://commonshade.asia/atlas/india/chhattisgarh/
 Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Chhattisgarh, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 
-Understand · [India, district by district](https://beattheheat.asia/atlas/india/)
+Understand · [India, district by district](https://commonshade.asia/atlas/india/)
 
 # Chhattisgarh: how the hot season has changed
 
@@ -33,7 +33,7 @@ Held back here
 
 Nights above 30 °C. Not shown here: the record and the observations disagree by more than the test allows.
 
-[Download the districts as CSV](https://beattheheat.asia/atlas/india/chhattisgarh/districts.csv) · [Print this state on two pages](https://beattheheat.asia/print/atlas-india-chhattisgarh/)
+[Download the districts as CSV](https://commonshade.asia/atlas/india/chhattisgarh/districts.csv) · [Print this state on two pages](https://commonshade.asia/print/atlas-india-chhattisgarh/)
 
 ## District by district
 
@@ -425,7 +425,7 @@ Uttar Bastar Kanker | 43.7 °C | 43.0 °C | -1.0 °C (not clear) | **+1.2 °C**
 
 ## Sub-districts: projected change
 
-The projections' finer grid can tell Chhattisgarh's sub-districts apart, so their projected changes have a page of their own. Observed figures stay at district level. [Open the sub-district map and tables](https://beattheheat.asia/atlas/india/chhattisgarh/sub-districts/)
+The projections' finer grid can tell Chhattisgarh's sub-districts apart, so their projected changes have a page of their own. Observed figures stay at district level. [Open the sub-district map and tables](https://commonshade.asia/atlas/india/chhattisgarh/sub-districts/)
 
 ## The check against India's own record
 
@@ -526,9 +526,9 @@ Meeting both lines is not a measure of risk, need or any government's work, and 
 
 ## Heat action plans in the archive
 
-- [Chhattisgarh: State Action Plan on Climate Change and Human Health](https://beattheheat.asia/resources/heat-action-plans/india/#IN-CG-STATE-CG-HEALTH-2022-27) State-wide · state · 2022-27
+- [Chhattisgarh: State Action Plan on Climate Change and Human Health](https://commonshade.asia/resources/heat-action-plans/india/#IN-CG-STATE-CG-HEALTH-2022-27) State-wide · state · 2022-27
 
-From the [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
+From the [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
 
 ## What to check locally
 
@@ -546,7 +546,7 @@ From the [India heat action plan archive](https://beattheheat.asia/resources/hea
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=state-chhattisgarh)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=state-chhattisgarh)
 
 ## How the figures were made
 
@@ -592,4 +592,4 @@ Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ
 Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Each line is a counting line with its source, not a medical limit or a safety threshold.
 
 ---
-Human edition: https://beattheheat.asia/atlas/india/chhattisgarh/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/atlas/india/chhattisgarh/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

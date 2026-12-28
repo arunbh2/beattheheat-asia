@@ -1,11 +1,11 @@
 Title: Fan · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000116/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Fan: A device that moves air.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -25,43 +25,43 @@ Records classified with this term by a recorded decision: 25 in all. A classific
 
 ### Solutions (3)
 
-- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/active_bldc_ceiling_fan/)
+- [Efficient BLDC ceiling fans](https://commonshade.asia/solutions/active_bldc_ceiling_fan/)
 The record's own family field reads "Fans and fan-assisted cooling", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Efficient DC table/pedestal fans, including solar-home-system operation](https://beattheheat.asia/solutions/active_dc_table_pedestal_fan/)
+- [Efficient DC table/pedestal fans, including solar-home-system operation](https://commonshade.asia/solutions/active_dc_table_pedestal_fan/)
 The record's own family field reads "Fans and fan-assisted cooling", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Coordinated fans and higher-setpoint air conditioning](https://beattheheat.asia/solutions/active_fan_assisted_ac_control/)
+- [Coordinated fans and higher-setpoint air conditioning](https://commonshade.asia/solutions/active_fan_assisted_ac_control/)
 The record's own family field reads "Fans and fan-assisted cooling", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ### Businesses (22)
 
-- [Abans - fans, air coolers and air conditioning](https://beattheheat.asia/heat-economy/businesses/abans/)
+- [Abans - fans, air coolers and air conditioning](https://commonshade.asia/heat-economy/businesses/abans/)
 The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Arashi - fans](https://beattheheat.asia/heat-economy/businesses/arashi/)
+- [Arashi - fans](https://commonshade.asia/heat-economy/businesses/arashi/)
 The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Atomberg Technologies - fans](https://beattheheat.asia/heat-economy/businesses/atomberg/)
+- [Atomberg Technologies - fans](https://commonshade.asia/heat-economy/businesses/atomberg/)
 The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Bajaj Electricals](https://beattheheat.asia/heat-economy/businesses/bajaj/)
+- [Bajaj Electricals](https://commonshade.asia/heat-economy/businesses/bajaj/)
 The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Big Ass Fans](https://beattheheat.asia/heat-economy/businesses/big-ass-fans/)
+- [Big Ass Fans](https://commonshade.asia/heat-economy/businesses/big-ass-fans/)
 The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Climax Fans](https://beattheheat.asia/heat-economy/businesses/climax-fans/)
+- [Climax Fans](https://commonshade.asia/heat-economy/businesses/climax-fans/)
 The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Crompton Greaves Consumer Electricals](https://beattheheat.asia/heat-economy/businesses/crompton/)
+- [Crompton Greaves Consumer Electricals](https://commonshade.asia/heat-economy/businesses/crompton/)
 The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Dien Quang - fans](https://beattheheat.asia/heat-economy/businesses/dien-quang/)
+- [Dien Quang - fans](https://commonshade.asia/heat-economy/businesses/dien-quang/)
 The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Fanco - ceiling fans](https://beattheheat.asia/heat-economy/businesses/fanco-sg/)
+- [Fanco - ceiling fans](https://commonshade.asia/heat-economy/businesses/fanco-sg/)
 The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Hatari](https://beattheheat.asia/heat-economy/businesses/hatari/)
+- [Hatari](https://commonshade.asia/heat-economy/businesses/hatari/)
 The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Havells India - fans/cooling](https://beattheheat.asia/heat-economy/businesses/havells/)
+- [Havells India - fans/cooling](https://commonshade.asia/heat-economy/businesses/havells/)
 The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [KDK Malaysia - fans](https://beattheheat.asia/heat-economy/businesses/kdk-my/)
+- [KDK Malaysia - fans](https://commonshade.asia/heat-economy/businesses/kdk-my/)
 The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 10 more in this group.
 
-Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
+Every record is listed in the [record index](https://commonshade.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -71,13 +71,13 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Cooling equipment](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000115/)
+- [Cooling equipment](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000115/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Increase air movement](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000099/)
+- [Increase air movement](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000099/)
 
 Narrower
 
@@ -93,7 +93,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The solutions library](https://beattheheat.asia/solutions/)
+- [The solutions library](https://commonshade.asia/solutions/)
 
 ## What this edition does not answer yet
 
@@ -112,7 +112,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -122,7 +122,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/), identifier CS-C-000116
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000116&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000116 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000116&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000116 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000116/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

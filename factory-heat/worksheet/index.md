@@ -1,11 +1,11 @@
 Title: Factory heat: worker-management assessment and action worksheet
-Address: https://beattheheat.asia/factory-heat/worksheet/
+Address: https://commonshade.asia/factory-heat/worksheet/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A printable worksheet for worker representatives and managers to walk a factory floor together, record heat sources and worker reports, check whether people can use protection, and agree actions and checks.
 
-[← Back to Heat inside factories](https://beattheheat.asia/factory-heat/#worksheet) ·
+[← Back to Heat inside factories](https://commonshade.asia/factory-heat/#worksheet) ·
 
 # Factory heat: worker-management assessment and action worksheet
 
@@ -59,11 +59,11 @@ Measure | Heat source or barrier it addresses | Owner | Upfront and running cost
 
 Next check on (date): ____________ · Agreed by (worker side): ____________ · (management): ____________
 
-This worksheet helps people look together. It is not a safety assessment, and it does not replace qualified assessment or the rules that apply where you work. Source: beattheheat.asia/factory-heat/
+This worksheet helps people look together. It is not a safety assessment, and it does not replace qualified assessment or the rules that apply where you work. Source: commonshade.asia/factory-heat/
 
 ## Where to go next
 
-- Planning a visit before money is committed?[Prepare a short field visit](https://beattheheat.asia/plan/field-check/)
+- Planning a visit before money is committed?[Prepare a short field visit](https://commonshade.asia/plan/field-check/)
 
 ---
-Human edition: https://beattheheat.asia/factory-heat/worksheet/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/factory-heat/worksheet/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

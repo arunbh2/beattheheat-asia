@@ -1,6 +1,6 @@
 # Contributing
 
-Corrections and suggestions are welcome from anyone, and need no knowledge of code: use the [corrections](https://beattheheat.asia/corrections/) or [join](https://beattheheat.asia/join/) page.
+Corrections and suggestions are welcome from anyone, and need no knowledge of code: use the [corrections](https://commonshade.asia/corrections/) or [join](https://commonshade.asia/join/) page.
 
 ## Changing the site
 

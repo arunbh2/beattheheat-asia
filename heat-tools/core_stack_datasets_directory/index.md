@@ -1,5 +1,5 @@
 Title: CoRE Stack datasets directory: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/core_stack_datasets_directory/
+Address: https://commonshade.asia/heat-tools/core_stack_datasets_directory/
 Updated: 2026-10-01
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ CoRE Stack. Landscape context for India: a technical map that loads CoRE Stack's
 **Important limit:** The reservoir layer shows where a reservoir is, not how full it is or whom it serves.
 
 [View source / access information](https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=core_stack_datasets_directory#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=core_stack_datasets_directory#compare)
 
 ## What decision it helps with
 
@@ -90,7 +90,7 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [Where will the water and shade come from?](https://beattheheat.asia/cities/land-water-and-heat/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Where will the water and shade come from?](https://commonshade.asia/cities/land-water-and-heat/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/core_stack_datasets_directory/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/core_stack_datasets_directory/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

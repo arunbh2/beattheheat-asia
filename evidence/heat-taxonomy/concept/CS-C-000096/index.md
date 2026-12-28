@@ -1,11 +1,11 @@
 Title: Protection mechanism · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000096/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000096/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Protection mechanism: How an action could reduce harm from heat. A mechanism explains the route; it is not evidence that an action works in a given place.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Ways to reduce harm
 
@@ -43,17 +43,17 @@ Narrower
 
 A more specific idea inside this term. Use it to move down.
 
-- [Enable early action](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000104/)
-- [Increase air movement](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000099/)
-- [Keep services running](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000105/)
-- [Limit heat transfer](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000098/)
-- [Lower air temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000101/)
-- [Reduce internal heat gains](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000100/)
-- [Reduce solar exposure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000097/)
-- [Shorten exposure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000103/)
-- [Stabilise income](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000106/)
-- [Support body recovery](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000102/)
-- [Transfer residual risk](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000107/)
+- [Enable early action](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000104/)
+- [Increase air movement](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000099/)
+- [Keep services running](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000105/)
+- [Limit heat transfer](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000098/)
+- [Lower air temperature](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000101/)
+- [Reduce internal heat gains](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000100/)
+- [Reduce solar exposure](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000097/)
+- [Shorten exposure](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000103/)
+- [Stabilise income](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000106/)
+- [Support body recovery](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000102/)
+- [Transfer residual risk](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000107/)
 
 ## Where the term comes from
 
@@ -63,7 +63,7 @@ A more specific idea inside this term. Use it to move down.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [Planning a response](https://beattheheat.asia/plan/)
+- [Planning a response](https://commonshade.asia/plan/)
 
 ## What this edition does not answer yet
 
@@ -82,7 +82,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -92,7 +92,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000096/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000096/), identifier CS-C-000096
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000096&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000096 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000096&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000096 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000096/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000096/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

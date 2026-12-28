@@ -1,11 +1,11 @@
 Title: Research Topic: Extreme Heat in Sports and Active Living: Prevention, Management, and Clinical Advances in Heat Stroke and Heat-Related Illness (Frontiers in Sports and Active Living)
-Address: https://beattheheat.asia/opportunities/opp-frontiers-heat-sports-2027/
+Address: https://commonshade.asia/opportunities/opp-frontiers-heat-sports-2027/
 Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Partnership or support call at Frontiers in Sports and Active Living. Open to research from anywhere.. Deadline: 22 July 2027 (cut-off time not published). Heat-related illness is the subject of the collection; it is about sport and physical activity and is not a clinical recommendation.
 
-[Heat Opportunities](https://beattheheat.asia/opportunities/) · Unpaid contributions
+[Heat Opportunities](https://commonshade.asia/opportunities/) · Unpaid contributions
 
 # Research Topic: Extreme Heat in Sports and Active Living: Prevention, Management, and Clinical Advances in Heat Stroke and Heat-Related Illness
 
@@ -39,9 +39,9 @@ Unpaid contributions Open Verified Verified open
 
 [View official listing](https://www.frontiersin.org/research-topics/86087/extreme-heat-in-sports-and-active-living-prevention-management-and-clinical-advances-in-heat-stroke-and-heat-related-illness)
 
-[Add to funding review](https://beattheheat.asia/plan/#review-funding?ids=opp-frontiers-heat-sports-2027)
+[Add to funding review](https://commonshade.asia/plan/#review-funding?ids=opp-frontiers-heat-sports-2027)
 
-[Share on WhatsApp](https://wa.me/?text=Research%20Topic%3A%20Extreme%20Heat%20in%20Sports%20and%20Active%20Living%3A%20Prevention%2C%20Management%2C%20and%20Clinical%20Advances%20in%20Heat%20Stroke%20and%20Heat-Related%20Illness%2C%20Frontiers%20in%20Sports%20and%20Active%20Living%0ALocation%3A%20Open%20to%20research%20from%20anywhere.%0ADeadline%3A%2022%20July%202027%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-frontiers-heat-sports-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=Research%20Topic%3A%20Extreme%20Heat%20in%20Sports%20and%20Active%20Living%3A%20Prevention%2C%20Management%2C%20and%20Clinical%20Advances%20in%20Heat%20Stroke%20and%20Heat-Related%20Illness%2C%20Frontiers%20in%20Sports%20and%20Active%20Living%0ALocation%3A%20Open%20to%20research%20from%20anywhere.%0ADeadline%3A%2022%20July%202027%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fopp-frontiers-heat-sports-2027%2F)
 
 Adds this listing to the funding questions in your plan, as something to review. It does not apply, contact the provider or claim any money. Nothing changes until you confirm on the plan page. Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
@@ -53,10 +53,10 @@ Choose an answer above to see what the published terms say about it.
 
 ## Related on Common Shade
 
-- [Heat, health and equity](https://beattheheat.asia/heat-health-and-equity/)
-- [Care through heat](https://beattheheat.asia/care-through-heat/)
+- [Heat, health and equity](https://commonshade.asia/heat-health-and-equity/)
+- [Care through heat](https://commonshade.asia/care-through-heat/)
 
-[All listings for organisations](https://beattheheat.asia/opportunities/?view=funding) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/)
+[All listings for organisations](https://commonshade.asia/opportunities/?view=funding) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://commonshade.asia/corrections/)
 
 ---
-Human edition: https://beattheheat.asia/opportunities/opp-frontiers-heat-sports-2027/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/opportunities/opp-frontiers-heat-sports-2027/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

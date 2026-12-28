@@ -1,11 +1,11 @@
 Title: Coverage and research gaps: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/coverage/
+Address: https://commonshade.asia/living-knowledge/coverage/
 Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Which countries and domains were searched, what was found, where the evidence is thin, and which questions an evaluation could answer.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Coverage and research gaps
 
@@ -81,25 +81,25 @@ A condition one source names, from one place, is listed here as a lead for the n
 
 The study measured homes whose occupants cannot afford fans or air conditioning; shade was one of the few things that lowered indoor heat there.
 
-People in slums and informal settlements · [Trees shading tin-roofed homes in coastal Chakaria](https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/) · Practice documented in Bangladesh. From claim: The study focused on people who cannot afford indoor heat mitigation in the form of fans or air conditioning.
+People in slums and informal settlements · [Trees shading tin-roofed homes in coastal Chakaria](https://commonshade.asia/living-knowledge/homestead-shade-chakaria/) · Practice documented in Bangladesh. From claim: The study focused on people who cannot afford indoor heat mitigation in the form of fans or air conditioning.
 
 - One source; not yet seen elsewhere**Separate spaces where women can take part**
 
 The trial plans separate sessions for women and men, a condition for women to take part in this setting.
 
-Women and girls · [Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari](https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/) · Practice documented in Pakistan. From claim: Sessions are planned to be conducted separately for men and women.
+Women and girls · [Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari](https://commonshade.asia/living-knowledge/sindh-vernacular-retrofit/) · Practice documented in Pakistan. From claim: Sessions are planned to be conducted separately for men and women.
 
 - One source; not yet seen elsewhere**Safety when working at night**
 
 Working at night to avoid the heat brought its own risks to safety, especially for women.
 
-Women and girls · [Working at night on farms in Tak, among migrants from Myanmar](https://beattheheat.asia/living-knowledge/tak-night-work/) · Practice documented in Thailand. From claim: The authors note that night work brought its own risks to safety, especially for women.
+Women and girls · [Working at night on farms in Tak, among migrants from Myanmar](https://commonshade.asia/living-knowledge/tak-night-work/) · Practice documented in Thailand. From claim: The authors note that night work brought its own risks to safety, especially for women.
 
 - One source; not yet seen elsewhere**Legal status to change work or seek support**
 
 Legal insecurity limited workers' ability to move, find other work or seek support.
 
-Informal and outdoor workers · [Working at night on farms in Tak, among migrants from Myanmar](https://beattheheat.asia/living-knowledge/tak-night-work/) · Practice documented in Thailand. From claim: The authors describe legal precarity as limiting participants' ability to move, seek other work or get support.
+Informal and outdoor workers · [Working at night on farms in Tak, among migrants from Myanmar](https://commonshade.asia/living-knowledge/tak-night-work/) · Practice documented in Thailand. From claim: The authors describe legal precarity as limiting participants' ability to move, seek other work or get support.
 
 ## Leads for the next edition
 
@@ -130,4 +130,4 @@ Informal and outdoor workers · [Working at night on farms in Tak, among migrant
 2 draft records are held back until every claim passes the source check.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/coverage/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/coverage/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

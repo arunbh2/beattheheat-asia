@@ -1,5 +1,5 @@
 Title: Rest without losing income
-Address: https://beattheheat.asia/rest-without-losing-income/
+Address: https://commonshade.asia/rest-without-losing-income/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -105,14 +105,14 @@ Source: [C40 Cities, How cities can support workers in extreme heat (2026)](http
 
 Source: [International Labour Organization, Addressing the impacts of extreme heat through social protection (2026)](https://www.ilo.org/resource/article/addressing-impacts-extreme-heat-through-social-protection)
 
-[Open a blank sheet to print](https://beattheheat.asia/print/heat-check-paid-break/) · [What the law says where you work](https://beattheheat.asia/act/workplace-heat-law/)
+[Open a blank sheet to print](https://commonshade.asia/print/heat-check-paid-break/) · [What the law says where you work](https://commonshade.asia/act/workplace-heat-law/)
 
 ## Arrangements that make rest possible
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Paid rest, adjusted targets and schedules negotiated with workers, with shade, water and sanitation.**Watch for:** Protections work only when workers can use them. In Hong Kong, some outdoor cleaners given cooling vests were stopped from wearing them because the vests covered a company logo; in Cambodia, researchers found workers whose unions had bargained over heat exposure better protected, as Oxfam America reports.
-- [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) Income support or cash when heat stops work; forecast-triggered help arrives before the heat.**Watch for:** A payout trigger set too high can pay nothing: the first year of a heat insurance scheme for informal women workers in India paid nothing for that reason, until the threshold was redesigned.
-- [Social protection floors](https://beattheheat.asia/actions/#socialprotection) Basic income security that keeps households above the line between one hot season and the next.
-- [Anticipatory action](https://beattheheat.asia/actions/#anticipatory) Release money and act on the forecast, before the heatwave peaks, instead of paying for the emergency afterwards.
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Paid rest, adjusted targets and schedules negotiated with workers, with shade, water and sanitation.**Watch for:** Protections work only when workers can use them. In Hong Kong, some outdoor cleaners given cooling vests were stopped from wearing them because the vests covered a company logo; in Cambodia, researchers found workers whose unions had bargained over heat exposure better protected, as Oxfam America reports.
+- [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash) Income support or cash when heat stops work; forecast-triggered help arrives before the heat.**Watch for:** A payout trigger set too high can pay nothing: the first year of a heat insurance scheme for informal women workers in India paid nothing for that reason, until the threshold was redesigned.
+- [Social protection floors](https://commonshade.asia/actions/#socialprotection) Basic income security that keeps households above the line between one hot season and the next.
+- [Anticipatory action](https://commonshade.asia/actions/#anticipatory) Release money and act on the forecast, before the heatwave peaks, instead of paying for the emergency afterwards.
 
 Read carefully
 
@@ -120,7 +120,7 @@ Read carefully
 - Proposed payment schemes are not entitlements until they exist in law or contract.
 - Employers and, in supply chains, buyers carry responsibilities that community solidarity does not replace.
 
-Solutions that include earnings protection: [Solutions library, filtered](https://beattheheat.asia/solutions/?eq=v-earnings&eqs=any#passive). Confidential reporting: [filtered](https://beattheheat.asia/solutions/?eq=v-reporting&eqs=any#passive).
+Solutions that include earnings protection: [Solutions library, filtered](https://commonshade.asia/solutions/?eq=v-earnings&eqs=any#passive). Confidential reporting: [filtered](https://commonshade.asia/solutions/?eq=v-reporting&eqs=any#passive).
 
 ## Water, toilets and dignity
 
@@ -146,7 +146,7 @@ Walking, waiting at stops, queues and crowded transport, often with children or 
 
 ## Agricultural work and the cotton value chain
 
-From growing and harvesting to sorting, loading, ginning and processing, tasks are shared out unevenly, and so is control over pay. Taking part in the work is not the same as owning or controlling the income from it. [Heat from field to factory](https://beattheheat.asia/cotton-and-heat/) follows cotton task by task, and [Heat inside factories](https://beattheheat.asia/factory-heat/) picks up the story indoors.
+From growing and harvesting to sorting, loading, ginning and processing, tasks are shared out unevenly, and so is control over pay. Taking part in the work is not the same as owning or controlling the income from it. [Heat from field to factory](https://commonshade.asia/cotton-and-heat/) follows cotton task by task, and [Heat inside factories](https://commonshade.asia/factory-heat/) picks up the story indoors.
 
 ### What we know, and what we do not
 
@@ -170,4 +170,4 @@ From growing and harvesting to sorting, loading, ginning and processing, tasks a
 Not the same thing: a cooler room and better health; a service being open and people being able to use it; a warning sent and protective action taken; a committee seat and a say in decisions; reported symptoms and a diagnosis; an association and a cause.
 
 ---
-Human edition: https://beattheheat.asia/rest-without-losing-income/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/rest-without-losing-income/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

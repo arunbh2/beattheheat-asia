@@ -1,11 +1,11 @@
 Title: Rajasthani garments and head coverings (as described in the Churu plan): Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/rajasthani-garments/
+Address: https://commonshade.asia/living-knowledge/rajasthani-garments/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > The Churu plan names turbans, odhnis, angarkhas and lehengas as garments that allow airflow while shielding from the sun, and says layered clothing protects by insulating against hot air. These are the plan's descriptions; no measurement is cited.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Rajasthani garments and head coverings (as described in the Churu plan)
 
@@ -27,7 +27,7 @@ The plan lists angarkha and lehariya turbans for men and odhnis and lehengas for
 
 **Heat type**: Dry heat
 
-**Family**: [Light, loose and covering clothing](https://beattheheat.asia/living-knowledge/family/light-clothing/)
+**Family**: [Light, loose and covering clothing](https://commonshade.asia/living-knowledge/family/light-clothing/)
 
 **Knowledge category**: Traditional or inherited practice. Named garments described by the Churu plan as traditional; the plan does not cite a study of them.
 
@@ -98,23 +98,23 @@ The sources for this practice do not describe who can or cannot use it, such as 
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Allow lighter work clothing and uniforms in the hot season where safety permits.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Allow lighter work clothing and uniforms in the hot season where safety permits.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Supply suitable clothing to outdoor municipal workers, as the Churu plan proposes.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Supply suitable clothing to outdoor municipal workers, as the Churu plan proposes.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Not usually relevant.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Not usually relevant.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Let workers choose lighter clothing; supply breathable uniforms; never as a substitute for rest, shade and water.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Let workers choose lighter clothing; supply breathable uniforms; never as a substitute for rest, shade and water.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Repeat WHO's clothing advice in a way that respects local dress.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Repeat WHO's clothing advice in a way that respects local dress.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Relax uniform rules in hot months.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Relax uniform rules in hot months.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Questions an evaluation could answer
 
@@ -131,17 +131,17 @@ City heat action plan. Churu, Rajasthan, India. Access: Full text (PDF, 54 pages
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- What else is documented for heat in India?[Read the India heat snapshot](https://beattheheat.asia/countries/india/)
+- What else is documented for heat in India?[Read the India heat snapshot](https://commonshade.asia/countries/india/)
 
-Terms used for this record in the Heat Taxonomy: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/rajasthani-garments/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/rajasthani-garments/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

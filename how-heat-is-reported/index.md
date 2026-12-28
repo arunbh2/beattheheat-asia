@@ -1,5 +1,5 @@
 Title: How extreme heat is reported in South and Southeast Asia
-Address: https://beattheheat.asia/how-heat-is-reported/
+Address: https://commonshade.asia/how-heat-is-reported/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -11,9 +11,9 @@ How reporting across languages follows protection, with each reviewed article’
 
 **Read first:** [How the strongest examples follow protection](#learn)
 
-**Then:** [See this fortnight’s headlines](https://beattheheat.asia/news/)
+**Then:** [See this fortnight’s headlines](https://commonshade.asia/news/)
 
-[Next stop: What does the evidence say?](https://beattheheat.asia/lancet-countdown-2026/)
+[Next stop: What does the evidence say?](https://commonshade.asia/lancet-countdown-2026/)
 
 Heat in the news · a reading of the coverage
 
@@ -106,7 +106,7 @@ This is not an unreported subject. Economic commentary links heat to growth, con
 
 Every record from both collections, once each: 101 unique records from 103 publication records, because 2 stories are in both. Newest first. Filters use only what each source records; anything else reads “not recorded” or “not assessed”.
 
-Downloads: [all 101 records (CSV)](https://beattheheat.asia/how-heat-is-reported/records.csv) · [the same as JSON](https://beattheheat.asia/how-heat-is-reported/records.json) · [the curated collection as first published (CSV)](https://beattheheat.asia/how-heat-is-reported/extreme-heat-journalism-2018-2026.csv). Every article is also in [Sources and references ](https://beattheheat.asia/sources/#media)
+Downloads: [all 101 records (CSV)](https://commonshade.asia/how-heat-is-reported/records.csv) · [the same as JSON](https://commonshade.asia/how-heat-is-reported/records.json) · [the curated collection as first published (CSV)](https://commonshade.asia/how-heat-is-reported/extreme-heat-journalism-2018-2026.csv). Every article is also in [Sources and references ](https://commonshade.asia/sources/#media)
 
 Links last checked automatically on 21 December 2026: 68 opened, 33 could not be checked automatically (publishers that limit automated visits, need a subscription or did not answer in time), and 0 did not open. Opened means the page answered; its content was not re-read.
 
@@ -2291,7 +2291,7 @@ A worker too hot to work loses income, so may work longer or in worse conditions
 
 On the map
 
-[The poverty–heat trap](https://beattheheat.asia/loops/#poverty), and the solutions that can break it
+[The poverty–heat trap](https://commonshade.asia/loops/#poverty), and the solutions that can break it
 
 ### Heat hits markets, not only workers’ bodies
 
@@ -2299,7 +2299,7 @@ Street vendors can lose working hours and customers at the same time, and take o
 
 On the map
 
-[The heat credit squeeze](https://beattheheat.asia/loops/#squeeze), and the solutions that can break it
+[The heat credit squeeze](https://commonshade.asia/loops/#squeeze), and the solutions that can break it
 
 ### Protection has a shared-benefit, single-payer problem
 
@@ -2307,7 +2307,7 @@ A cooler workplace helps workers, the factory, its buyers, insurers and the publ
 
 On the map
 
-[The protection-gap loop](https://beattheheat.asia/loops/#protection), and the solutions that can break it
+[The protection-gap loop](https://commonshade.asia/loops/#protection), and the solutions that can break it
 
 ### Questions worth investigating
 
@@ -2321,11 +2321,11 @@ Five questions, and where this site answers them
 
 Every link between a harm and a response on Common Shade is a question someone can check: each claim carries its source and how strong the evidence is. A reporter following delivery riders, for example, can trace heat to pay per delivery, platform rules, rest spaces, city responsibilities and household budgets.
 
-- **What is happening?** The heat, where it falls and who is exposed. [The map ](https://beattheheat.asia/story/#explore)
-- **What does it change?** Health, work, income, homes and public services. [A day in a heatwave ](https://beattheheat.asia/story/#day)
-- **Why does it persist?** The cycles that feed it, and the gaps between institutions. [Breaking the cycles ](https://beattheheat.asia/story/#loops)
-- **What works?** Responses, their evidence, cost, limits and side effects. [Solutions library ](https://beattheheat.asia/solutions/)
-- **Who makes protection happen?** Who acts, who pays and who keeps it working. [The heat economy ](https://beattheheat.asia/heat-economy/)
+- **What is happening?** The heat, where it falls and who is exposed. [The map ](https://commonshade.asia/story/#explore)
+- **What does it change?** Health, work, income, homes and public services. [A day in a heatwave ](https://commonshade.asia/story/#day)
+- **Why does it persist?** The cycles that feed it, and the gaps between institutions. [Breaking the cycles ](https://commonshade.asia/story/#loops)
+- **What works?** Responses, their evidence, cost, limits and side effects. [Solutions library ](https://commonshade.asia/solutions/)
+- **Who makes protection happen?** Who acts, who pays and who keeps it working. [The heat economy ](https://commonshade.asia/heat-economy/)
 
 ## How this page was made
 
@@ -2335,9 +2335,9 @@ Every link between a harm and a response on Common Shade is a question someone c
 
 **Counting**: 103 publication records (71 in the collection, 32 in the pilot) make 101 unique records: 2 stories appear in both, matched by their address. A check for near-identical headlines found no other copy of the same story; syndicated copies are noted on their record. Counts on this page say whether they count the collection, the pilot or unique records.
 
-**Translation**: 18 of 32 pilot headlines are in a national language. Each has a working English translation that the publisher has not authorised and a speaker of the language has not yet reviewed. Original titles are shown first, in their own script and direction. [The translations to review (CSV)](https://beattheheat.asia/research/2026-11/media-rebuild/translation-review.csv). If you read one of these languages, you can [offer a review through the join form](https://beattheheat.asia/join/#join-form) (a Microsoft Forms page; see [Privacy](https://beattheheat.asia/privacy/)). A reviewed translation is credited in aggregate, as “reviewed by one speaker of the language”, with no names published.
+**Translation**: 18 of 32 pilot headlines are in a national language. Each has a working English translation that the publisher has not authorised and a speaker of the language has not yet reviewed. Original titles are shown first, in their own script and direction. [The translations to review (CSV)](https://commonshade.asia/research/2026-11/media-rebuild/translation-review.csv). If you read one of these languages, you can [offer a review through the join form](https://commonshade.asia/join/#join-form) (a Microsoft Forms page; see [Privacy](https://commonshade.asia/privacy/)). A reviewed translation is credited in aggregate, as “reviewed by one speaker of the language”, with no names published.
 
-**Second coding**: The pilot was coded once, without a second coding, so its codes stay provisional. [A protocol for a human second coder](https://beattheheat.asia/research/2026-10/media/pilot/second-coding-protocol.md) is proposed, not scheduled.
+**Second coding**: The pilot was coded once, without a second coding, so its codes stay provisional. [A protocol for a human second coder](https://commonshade.asia/research/2026-10/media/pilot/second-coding-protocol.md) is proposed, not scheduled.
 
 Coding definitions
 
@@ -2355,7 +2355,7 @@ Coding definitions
 
 **Reporting trail states**: Described in the reviewed material; Explicitly reported as unknown; Not found in the reviewed material; Not assessed. These describe what the review found in the article, not what happened in the world. "Not found" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution did not act. "Not assessed" means the review did not look.
 
-The pilot's full codebook is not in the repository. The definitions above are taken from the codes and the evidence notes each record carries. [Working definitions, as applied in the pilot records](https://beattheheat.asia/research/2026-10/media/pilot/working-definitions-as-applied.md): written after coding from the codes and evidence notes, not the original codebook.
+The pilot's full codebook is not in the repository. The definitions above are taken from the codes and the evidence notes each record carries. [Working definitions, as applied in the pilot records](https://commonshade.asia/research/2026-10/media/pilot/working-definitions-as-applied.md): written after coding from the codes and evidence notes, not the original codebook.
 
 About this reading, and what it is not
 
@@ -2364,4 +2364,4 @@ This is an editorial reading, not a claim that nobody has reported how protectio
 A link check on 30 October 2026 opened the collection’s links: some publishers block automated checks or ask for payment, and every article was kept. Articles and headlines belong to their publishers and authors; this page links to them and quotes only short passages from the review’s own notes.
 
 ---
-Human edition: https://beattheheat.asia/how-heat-is-reported/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/how-heat-is-reported/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

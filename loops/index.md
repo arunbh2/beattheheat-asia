@@ -1,5 +1,5 @@
 Title: Vicious cycles of extreme heat, and where they can be broken | Common Shade
-Address: https://beattheheat.asia/loops/
+Address: https://commonshade.asia/loops/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -9,7 +9,7 @@ Licence: CC BY 4.0
 
 22 vicious cycles in which extreme heat feeds itself, traps people or overwhelms institutions, with where each one plays out in Asia, the evidence, and the actions that could break it.
 
-[Open the cycles on the interactive map](https://beattheheat.asia/story/#loops)
+[Open the cycles on the interactive map](https://commonshade.asia/story/#loops)
 
 ## Loops that feed the heat itself
 
@@ -29,16 +29,16 @@ The cycle: Extreme heat → Energy → Cooling demand peaks → Emissions from c
 
 **Where it plays out:** Fast-growing cities across South and Southeast Asia, where air-conditioner ownership is rising quickly.
 
-**Where it breaks:** [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)
+**Where it breaks:** [Clean, efficient cooling](https://commonshade.asia/actions/#cleancool)
 
-**Solutions to try:** [Minimum energy performance standards for cooling appliances](https://beattheheat.asia/solutions/#system_minimum_energy_performance_standards) (cuts the electricity each air conditioner needs, so the same cooling adds less warming); [Transition to purpose-designed low-GWP room AC](https://beattheheat.asia/solutions/#system_low_gwp_room_ac_transition) (moves to refrigerants that warm the planet far less when they leak); [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating) (keeps buildings cooler without power, so less cooling is needed at all); [National cooling action plans and cross-sector implementation roadmaps](https://beattheheat.asia/solutions/#system_national_cooling_action_plans) (plans the country’s cooling demand as a whole, so efficiency and clean power keep pace with growth). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-global).
+**Solutions to try:** [Minimum energy performance standards for cooling appliances](https://commonshade.asia/solutions/#system_minimum_energy_performance_standards) (cuts the electricity each air conditioner needs, so the same cooling adds less warming); [Transition to purpose-designed low-GWP room AC](https://commonshade.asia/solutions/#system_low_gwp_room_ac_transition) (moves to refrigerants that warm the planet far less when they leak); [Solar-reflective roof coatings](https://commonshade.asia/solutions/#passive_cool_roof_coating) (keeps buildings cooler without power, so less cooling is needed at all); [National cooling action plans and cross-sector implementation roadmaps](https://commonshade.asia/solutions/#system_national_cooling_action_plans) (plans the country’s cooling demand as a whole, so efficiency and clean power keep pace with growth). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-global).
 
 - Southeast Asia’s air conditioners could rise from 40 million in 2017 to 300 million in 2040, half of them in Indonesia. Without more efficient units, cooling could drive as much as 30% of the region’s peak electricity demand. [International Energy Agency, 2019](https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia)
 Agency report, with projections · Southeast Asia · Region-wide energy model. Limit: A projection to 2040 under stated policies, not a forecast; it changes with efficiency rules.
 - The world’s stock of air conditioners is set to grow from 1.6 billion to 5.6 billion by 2050, and the energy they use to triple, unless efficiency improves. [International Energy Agency, 2018](https://www.iea.org/reports/the-future-of-cooling)
 Agency report, with projections · Global · Global energy model. Limit: A projection to 2050 that assumes current trends; better efficiency changes it.
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-global) · [Watch the film (0:45)](https://beattheheat.asia/media/loops/global.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-global) · [Watch the film (0:45)](https://commonshade.asia/media/loops/global.mp4)
 
 ### The dry-soil loop
 
@@ -54,14 +54,14 @@ What this cycle costs is not yet measured.
 
 **Where it plays out:** Rain-fed farmland on the Indian subcontinent and in mainland Southeast Asia during the hot, dry pre-monsoon months.
 
-**Where it breaks:** [Deep emission cuts](https://beattheheat.asia/actions/#emissions), [Keep water in the soil](https://beattheheat.asia/actions/#soilwater)
+**Where it breaks:** [Deep emission cuts](https://commonshade.asia/actions/#emissions), [Keep water in the soil](https://commonshade.asia/actions/#soilwater)
 
-**Solutions to try:** [Organic residue mulch for cooler crop root zones](https://beattheheat.asia/solutions/#passive_organic_soil_mulch) (keeps moisture in the soil, so it can keep cooling itself); [Shade-tree agroforestry for crops](https://beattheheat.asia/solutions/#passive_crop_agroforestry) (shades the ground and holds water in the land); [Permeable pavements retaining rainfall for evaporative surface cooling](https://beattheheat.asia/solutions/#passive_permeable_pavements) (in towns, lets rain soak in instead of running off, so the ground stays moist longer). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-soil).
+**Solutions to try:** [Organic residue mulch for cooler crop root zones](https://commonshade.asia/solutions/#passive_organic_soil_mulch) (keeps moisture in the soil, so it can keep cooling itself); [Shade-tree agroforestry for crops](https://commonshade.asia/solutions/#passive_crop_agroforestry) (shades the ground and holds water in the land); [Permeable pavements retaining rainfall for evaporative surface cooling](https://commonshade.asia/solutions/#passive_permeable_pavements) (in towns, lets rain soak in instead of running off, so the ground stays moist longer). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-soil).
 
 - Reviews the evidence that dry soils amplify hot temperatures: with less water to evaporate, more of the sun’s energy goes into heating the air. [Seneviratne et al., Earth-Science Reviews, 2010](https://doi.org/10.1016/j.earscirev.2010.02.004)
 Peer-reviewed review · Global · Review of many studies. Limit: Explains a general mechanism; how strong it is varies by region and season.
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-soil) · [Watch the film (0:46)](https://beattheheat.asia/media/loops/soil.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-soil) · [Watch the film (0:46)](https://commonshade.asia/media/loops/soil.mp4)
 
 ### The melting-ice loop
 
@@ -79,16 +79,16 @@ The cycle: Extreme heat → Nature and ecosystems → Glacier and snow melt → 
 
 **Where it plays out:** The Hindu Kush Himalaya, whose snow and ice feed rivers such as the Indus, Ganges and Brahmaputra.
 
-**Where it breaks:** [Deep emission cuts](https://beattheheat.asia/actions/#emissions), [Cut black carbon](https://beattheheat.asia/actions/#blackcarbon)
+**Where it breaks:** [Deep emission cuts](https://commonshade.asia/actions/#emissions), [Cut black carbon](https://commonshade.asia/actions/#blackcarbon)
 
-**Solutions to try:** Only cutting the warming slows this loop. These cut cooling’s own share of it; nothing local stops the melting. [Minimum energy performance standards for cooling appliances](https://beattheheat.asia/solutions/#system_minimum_energy_performance_standards) (cuts the electricity, and so the emissions, each air conditioner needs); [Transition to purpose-designed low-GWP room AC](https://beattheheat.asia/solutions/#system_low_gwp_room_ac_transition) (moves to refrigerants that warm the planet far less); [National cooling action plans and cross-sector implementation roadmaps](https://beattheheat.asia/solutions/#system_national_cooling_action_plans) (plans cooling growth so it adds as little warming as possible). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-ice).
+**Solutions to try:** Only cutting the warming slows this loop. These cut cooling’s own share of it; nothing local stops the melting. [Minimum energy performance standards for cooling appliances](https://commonshade.asia/solutions/#system_minimum_energy_performance_standards) (cuts the electricity, and so the emissions, each air conditioner needs); [Transition to purpose-designed low-GWP room AC](https://commonshade.asia/solutions/#system_low_gwp_room_ac_transition) (moves to refrigerants that warm the planet far less); [National cooling action plans and cross-sector implementation roadmaps](https://commonshade.asia/solutions/#system_national_cooling_action_plans) (plans cooling growth so it adds as little warming as possible). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-ice).
 
 - Puncak Jaya’s glaciers, the last in Southeast Asia, have lost more than 99% of their area since 1850 and about 65% since 2018. About 0.165 km² remained in 2024, and they will very likely be gone around 2030. [Ibel, Mölg and Sommer, The Cryosphere, 2025](https://tc.copernicus.org/articles/19/6629/2025/)
 Peer-reviewed study · Puncak Jaya, Indonesia · One glacier field, satellite and field data. Limit: One site; the 2030 date is the authors’ estimate.
 - Glaciers lost ice 65% faster in the 2010s than in the decade before. At 1.5–2 °C of warming, glaciers across the region lose 30–50% of their volume by 2100. [ICIMOD, 2023](https://lib.icimod.org/record/36322)
 Agency assessment · Hindu Kush Himalaya · Region-wide synthesis. Limit: Volume losses are projections that depend on how much warming happens.
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-ice) · [Watch the film (0:48)](https://beattheheat.asia/media/loops/ice.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-ice) · [Watch the film (0:48)](https://commonshade.asia/media/loops/ice.mp4)
 
 ### The wildfire loop
 
@@ -106,16 +106,16 @@ The cycle: Extreme heat → Nature and ecosystems → Wildfires → back to the 
 
 **Where it plays out:** The dry-season burning belt of northern Thailand, Myanmar and Laos, and Indonesia’s peatlands.
 
-**Where it breaks:** [Deep emission cuts](https://beattheheat.asia/actions/#emissions), [Fire-smart landscapes](https://beattheheat.asia/actions/#firesmart)
+**Where it breaks:** [Deep emission cuts](https://commonshade.asia/actions/#emissions), [Fire-smart landscapes](https://commonshade.asia/actions/#firesmart)
 
-**Solutions to try:** Breaking this loop needs forest and fire management, which this library does not yet cover. These protect people while it turns. [Locally calibrated impact-based heat-warning triggers](https://beattheheat.asia/solutions/#nonphysical_impact_based_warning) (warns people early, based on what the heat will do locally, not just the temperature); [Pre-agreed heat anticipatory action and forecast finance](https://beattheheat.asia/solutions/#nonphysical_forecast_based_finance) (releases agreed money before the worst days, rather than after); [Pooled pre-arranged finance for heat action](https://beattheheat.asia/solutions/#nonphysical_pooled_risk_finance) (shares the cost of bad years across places, so one disaster does not empty a budget). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-fire).
+**Solutions to try:** Breaking this loop needs forest and fire management, which this library does not yet cover. These protect people while it turns. [Locally calibrated impact-based heat-warning triggers](https://commonshade.asia/solutions/#nonphysical_impact_based_warning) (warns people early, based on what the heat will do locally, not just the temperature); [Pre-agreed heat anticipatory action and forecast finance](https://commonshade.asia/solutions/#nonphysical_forecast_based_finance) (releases agreed money before the worst days, rather than after); [Pooled pre-arranged finance for heat action](https://commonshade.asia/solutions/#nonphysical_pooled_risk_finance) (shares the cost of bad years across places, so one disaster does not empty a budget). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-fire).
 
 - Indonesia’s forest and peatland fires of June to October 2015 cost the country an estimated US$16.1 billion. [World Bank, 2016](https://documents1.worldbank.org/curated/en/776101467990969768/pdf/103668-BRI-Cost-of-Fires-Knowledge-Note-PUBLIC-ADD-NEW-SERIES-Indonesia-Sustainable-Landscapes-Knowledge-Note.pdf)
 Agency report, economic estimate · Indonesia · National, one fire season (2015). Limit: One exceptional year, in an El Niño; costs in other years differ.
 - Climate change and land-use change are making wildfires worse. Extreme fires are projected to rise by up to 14% by 2030 and 50% by the end of the century. [UNEP and GRID-Arendal, 2022](https://www.unep.org/resources/report/spreading-wildfire-rising-threat-extraordinary-landscape-fires)
 Agency report, with projections · Global · Global assessment. Limit: Global projections; not broken down for Asian countries.
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-fire) · [Watch the film (0:47)](https://beattheheat.asia/media/loops/fire.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-fire) · [Watch the film (0:47)](https://commonshade.asia/media/loops/fire.mp4)
 
 ## Loops that break the systems we rely on
 
@@ -133,11 +133,11 @@ The cycle: Cooling demand peaks → Cheap, inefficient air conditioners → Urba
 
 **Where it plays out:** Dense, high-rise city cores such as Hong Kong, Bangkok and Metro Manila.
 
-**Where it breaks:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Green, cool cities](https://beattheheat.asia/actions/#greencity), [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac)
+**Where it breaks:** [Cool by design](https://commonshade.asia/actions/#coolbydesign), [Green, cool cities](https://commonshade.asia/actions/#greencity), [Efficient air conditioners within reach](https://commonshade.asia/actions/#efficientac)
 
-**Read the lens:** [The cooling trap: markets, refrigerants and passive cooling](https://beattheheat.asia/understand/cooling-trap/)
+**Read the lens:** [The cooling trap: markets, refrigerants and passive cooling](https://commonshade.asia/understand/cooling-trap/)
 
-**Solutions to try:** [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating) (keeps rooms cooler without power, so less air conditioning runs); [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees) (shades and cools the street the air conditioners heat); [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan) (gives comfort for a fraction of the power and waste heat of air conditioning); [Coordinated fans and higher-setpoint air conditioning](https://beattheheat.asia/solutions/#active_fan_assisted_ac_control) (lets air conditioning run at a higher setting with a fan, cutting its load). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-cooling).
+**Solutions to try:** [Solar-reflective roof coatings](https://commonshade.asia/solutions/#passive_cool_roof_coating) (keeps rooms cooler without power, so less air conditioning runs); [Street trees and retained mature canopy](https://commonshade.asia/solutions/#passive_street_trees) (shades and cools the street the air conditioners heat); [Efficient BLDC ceiling fans](https://commonshade.asia/solutions/#active_bldc_ceiling_fan) (gives comfort for a fraction of the power and waste heat of air conditioning); [Coordinated fans and higher-setpoint air conditioning](https://commonshade.asia/solutions/#active_fan_assisted_ac_control) (lets air conditioning run at a higher setting with a fan, cutting its load). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-cooling).
 
 - In a Phoenix heatwave, waste heat from air conditioners raised night-time air temperatures by more than 1 °C in parts of the city. [Salamanca et al., Journal of Geophysical Research, 2014 (summary by Arizona State University)](https://news.asu.edu/content/excess-heat-air-conditioners-causes-higher-nighttime-temperatures)
 Peer-reviewed modelling study · Phoenix, United States · One city, simulated heatwave. Limit: A desert city outside Asia; the size of the effect in humid Asian cities is not measured here.
@@ -153,7 +153,7 @@ Market study · Six Southeast Asian markets · National sales data, 2021. Limit:
 - Without policy intervention, demand driven by air conditioners could reach 120 GW by 2030. [India Energy and Climate Center, UC Berkeley, 2026](https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/)
 Modelling study · India · National projection to 2030. Limit: A projection that depends on its assumptions about sales and standards.
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-cooling) · [Watch the film (0:41)](https://beattheheat.asia/media/loops/cooling.mp4) The film shows the cycle's core: air conditioning heats the street, and a hotter city needs more of it.
+[Follow it on the map](https://commonshade.asia/story/#loop-cooling) · [Watch the film (0:41)](https://commonshade.asia/media/loops/cooling.mp4) The film shows the cycle's core: air conditioning heats the street, and a hotter city needs more of it.
 
 ### The energy–water loop
 
@@ -171,9 +171,9 @@ The cycle: Power cuts and grid stress → Water shortages → Power plants cut o
 
 **Where it plays out:** Coal-fired power plants along water-stressed rivers in India.
 
-**Where it breaks:** [Power that doesn’t need water](https://beattheheat.asia/actions/#drypower), [Backup power for water](https://beattheheat.asia/actions/#pumpbackup)
+**Where it breaks:** [Power that doesn’t need water](https://commonshade.asia/actions/#drypower), [Backup power for water](https://commonshade.asia/actions/#pumpbackup)
 
-**Solutions to try:** [Solar/hybrid pumping with water storage for resilient water service](https://beattheheat.asia/solutions/#system_water_power_resilience) (keeps water pumping on solar or stored power when the grid fails); [Heatwave grid-readiness planning and emergency resource coordination](https://beattheheat.asia/solutions/#system_heatwave_grid_readiness) (prepares the grid and its water supply before the heat season); [Demand response and scheduled flexible loads to relieve heat-period peaks](https://beattheheat.asia/solutions/#system_demand_flexibility) (moves flexible loads off the peak, so the grid is less likely to fail); [Minimum energy performance standards for cooling appliances](https://beattheheat.asia/solutions/#system_minimum_energy_performance_standards) (lowers the peak itself, by making every air conditioner use less). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-energywater).
+**Solutions to try:** [Solar/hybrid pumping with water storage for resilient water service](https://commonshade.asia/solutions/#system_water_power_resilience) (keeps water pumping on solar or stored power when the grid fails); [Heatwave grid-readiness planning and emergency resource coordination](https://commonshade.asia/solutions/#system_heatwave_grid_readiness) (prepares the grid and its water supply before the heat season); [Demand response and scheduled flexible loads to relieve heat-period peaks](https://commonshade.asia/solutions/#system_demand_flexibility) (moves flexible loads off the peak, so the grid is less likely to fail); [Minimum energy performance standards for cooling appliances](https://commonshade.asia/solutions/#system_minimum_energy_performance_standards) (lowers the peak itself, by making every air conditioner use less). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-energywater).
 
 - Heatwaves in May and June 2023 pushed up demand while hydropower reservoirs ran low, and rolling blackouts hit northern Vietnam. The World Bank’s early estimate put the cost at about US$1.4 billion, roughly 0.3% of GDP. [World Bank estimate, reported by AFP via The Manila Times, 2023](https://manilatimes.net/2023/08/12/business/foreign-business/power-crisis-cost-vietnam-14b-wb/1904920/amp)
 News report of a World Bank early estimate · Northern Vietnam · National, one season (2023). Limit: An early estimate reported in the press; drought and demand both played a part.
@@ -187,9 +187,9 @@ Research institute analysis · India · 20 largest thermal utilities, 2013–201
 - **A shared arrangement that could help:** Agreed priority supply for water pumping and health facilities, with storage at shared sites.
 - **Where the cost could land:** Households that buy diesel, tankers or bottled water to cope.
 
-Our reading, an illustration of the connections; the evidence for the cycle is above. [Follow one market through a hot season](https://beattheheat.asia/shared-heat/).
+Our reading, an illustration of the connections; the evidence for the cycle is above. [Follow one market through a hot season](https://commonshade.asia/shared-heat/).
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-energywater) · [Watch the film (0:46)](https://beattheheat.asia/media/loops/energywater.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-energywater) · [Watch the film (0:46)](https://commonshade.asia/media/loops/energywater.mp4)
 
 ### The groundwater loop
 
@@ -207,9 +207,9 @@ The cycle: Water shortages → Irrigation demand soars → Groundwater over-pump
 
 **Where it plays out:** Punjab and Haryana in northwest India, where groundwater tables have been falling for decades.
 
-**Where it breaks:** [Smart irrigation and groundwater rules](https://beattheheat.asia/actions/#irrigate)
+**Where it breaks:** [Smart irrigation and groundwater rules](https://commonshade.asia/actions/#irrigate)
 
-**Solutions to try:** [Organic residue mulch for cooler crop root zones](https://beattheheat.asia/solutions/#passive_organic_soil_mulch) (keeps water in the root zone, so fields need less pumping); [Shade-net structures for crop microclimate protection](https://beattheheat.asia/solutions/#passive_crop_shade_nets) (cuts the heat and water stress on crops); [Shade-tree agroforestry for crops](https://beattheheat.asia/solutions/#passive_crop_agroforestry) (shades crops and soil, so less water is lost). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-pumping).
+**Solutions to try:** [Organic residue mulch for cooler crop root zones](https://commonshade.asia/solutions/#passive_organic_soil_mulch) (keeps water in the root zone, so fields need less pumping); [Shade-net structures for crop microclimate protection](https://commonshade.asia/solutions/#passive_crop_shade_nets) (cuts the heat and water stress on crops); [Shade-tree agroforestry for crops](https://commonshade.asia/solutions/#passive_crop_agroforestry) (shades crops and soil, so less water is lost). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-pumping).
 
 - Groundwater pumping has sped up the sinking of the Mekong delta, to more than 2.5 cm a year in some areas. [Minderhoud et al., Environmental Research Communications, 2020](https://iopscience.iop.org/article/10.1088/2515-7620/ab5e21)
 Peer-reviewed modelling study · Mekong delta, Vietnam · Delta-wide model. Limit: Sinking rates vary across the delta; the top rate is not everywhere.
@@ -217,7 +217,7 @@ Peer-reviewed modelling study · Mekong delta, Vietnam · Delta-wide model. Limi
 Peer-reviewed study, satellite data · Rajasthan, Punjab and Haryana, India · Three states, 2002–2008. Limit: An older period; it measures water lost, not the heat link itself.
 **Our reading:** The heat link is ours: hotter, drier seasons raise the pull on groundwater that this study measures.
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-pumping) · [Watch the film (0:49)](https://beattheheat.asia/media/loops/pumping.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-pumping) · [Watch the film (0:49)](https://commonshade.asia/media/loops/pumping.mp4)
 
 ### The dying-green loop
 
@@ -233,9 +233,9 @@ The cycle: City trees and parks die → Urban heat islands → back to the start
 
 **Where it plays out:** Hot, fast-growing cities such as New Delhi and Singapore, where every urban tree species studied is at risk from rising heat.
 
-**Where it breaks:** [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen)
+**Where it breaks:** [Keep city trees alive](https://commonshade.asia/actions/#keepgreen)
 
-**Solutions to try:** [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees) (protects mature canopy and plants trees that can survive the heat); [Community maintenance arrangements backed by public/service support](https://beattheheat.asia/solutions/#nonphysical_community_maintenance) (pays for watering and care through the dry season, when young trees die); [Blue-green river corridors and naturalised drainage landscapes](https://beattheheat.asia/solutions/#passive_bluegreen_corridors) (keeps water in the city’s landscape, so trees are not left dry); [Permeable pavements retaining rainfall for evaporative surface cooling](https://beattheheat.asia/solutions/#passive_permeable_pavements) (lets rain reach tree roots instead of draining away). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-deadgreen).
+**Solutions to try:** [Street trees and retained mature canopy](https://commonshade.asia/solutions/#passive_street_trees) (protects mature canopy and plants trees that can survive the heat); [Community maintenance arrangements backed by public/service support](https://commonshade.asia/solutions/#nonphysical_community_maintenance) (pays for watering and care through the dry season, when young trees die); [Blue-green river corridors and naturalised drainage landscapes](https://commonshade.asia/solutions/#passive_bluegreen_corridors) (keeps water in the city’s landscape, so trees are not left dry); [Permeable pavements retaining rainfall for evaporative surface cooling](https://commonshade.asia/solutions/#passive_permeable_pavements) (lets rain reach tree roots instead of draining away). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-deadgreen).
 
 - Of 3,129 tree and shrub species in 164 cities, 56% already face temperatures beyond those in their natural range, rising to about 76% by 2050 under a mid-range warming scenario. Risk is highest in low-latitude cities such as New Delhi and Singapore. [Esperon-Rodriguez et al., Nature Climate Change, 2022](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf)
 Peer-reviewed study · 164 cities in 78 countries · 3,129 species. Limit: Compares climate to each species’ natural range; trees can survive outside it with care.
@@ -245,7 +245,7 @@ Book chapter, peer-reviewed · Berlin, Jakarta, Melbourne and Santiago · Four c
 - Tree shade sharply lowers the radiant heat people feel by day, which is the cooling lost when trees die. [Middel et al., Bulletin of the American Meteorological Society](https://par.nsf.gov/biblio/10230332-grades-shade)
 Peer-reviewed study · Tempe, United States · Street-level measurements. Limit: A desert city; humid cities gain less from shade alone, though shade still cuts radiant heat.
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-deadgreen) · [Watch the film (0:53)](https://beattheheat.asia/media/loops/deadgreen.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-deadgreen) · [Watch the film (0:53)](https://commonshade.asia/media/loops/deadgreen.mp4)
 
 ### The overwhelmed-clinic loop
 
@@ -261,18 +261,18 @@ The cycle: Heatstroke and heat exhaustion → Health systems overwhelmed → bac
 
 **Where it plays out:** District and city hospitals during South Asia’s pre-monsoon heatwaves.
 
-**Where it breaks:** [Heat action plans](https://beattheheat.asia/actions/#hap), [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
+**Where it breaks:** [Heat action plans](https://commonshade.asia/actions/#hap), [Heat-ready health services](https://commonshade.asia/actions/#readyclinics)
 
-**Money arranged before heat:** 13 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
+**Money arranged before heat:** 13 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
 
-**Solutions to try:** [Heat-ready clinic protocols and staff capability](https://beattheheat.asia/solutions/#nonphysical_clinic_readiness) (prepares staff and protocols to treat heat illness early, before it turns severe); [Heat surge staffing, triage and referral coordination](https://beattheheat.asia/solutions/#nonphysical_surge_referral) (adds staff, triage and referral for heat surges); [Resilient power for health-facility cooling and cold-chain loads](https://beattheheat.asia/solutions/#system_health_critical_power) (keeps the clinic cool and its medicines safe when the power fails); [Locally calibrated impact-based heat-warning triggers](https://beattheheat.asia/solutions/#nonphysical_impact_based_warning) (warns ahead, so fewer people reach the clinic already severely ill). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-clinic).
+**Solutions to try:** [Heat-ready clinic protocols and staff capability](https://commonshade.asia/solutions/#nonphysical_clinic_readiness) (prepares staff and protocols to treat heat illness early, before it turns severe); [Heat surge staffing, triage and referral coordination](https://commonshade.asia/solutions/#nonphysical_surge_referral) (adds staff, triage and referral for heat surges); [Resilient power for health-facility cooling and cold-chain loads](https://commonshade.asia/solutions/#system_health_critical_power) (keeps the clinic cool and its medicines safe when the power fails); [Locally calibrated impact-based heat-warning triggers](https://commonshade.asia/solutions/#nonphysical_impact_based_warning) (warns ahead, so fewer people reach the clinic already severely ill). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-clinic).
 
 - Heat-related deaths among people over 65 reached a record 167% above the 1990s level in 2023. [Lancet Countdown, The Lancet, 2024](https://doi.org/10.1016/S0140-6736(24)01822-1)
 Peer-reviewed global assessment · Global · Global indicators. Limit: A global figure; it does not give Asia’s share.
 - After Ahmedabad’s heat action plan prepared hospitals and warned the public, a before-and-after study estimated 1,190 fewer deaths a year (95% range 162 to 2,218). [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
 Peer-reviewed evaluation · Ahmedabad, India · One city, before and after the plan. Limit: A pilot evaluation; other changes over the same years could explain part of the drop.
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-clinic) · [Watch the film (0:45)](https://beattheheat.asia/media/loops/clinic.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-clinic) · [Watch the film (0:45)](https://commonshade.asia/media/loops/clinic.mp4)
 
 ## Loops that trap people
 
@@ -292,11 +292,11 @@ The cycle: Informal workers can’t stop work → Heatstroke and heat exhaustion
 
 **Where it plays out:** Construction sites, brick kilns, farms and street markets across South and Southeast Asia.
 
-**Where it breaks:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules), [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash), [Social protection floors](https://beattheheat.asia/actions/#socialprotection)
+**Where it breaks:** [Heat-safe work](https://commonshade.asia/actions/#heatrules), [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash), [Social protection floors](https://commonshade.asia/actions/#socialprotection)
 
-**Money arranged before heat:** 24 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
+**Money arranged before heat:** 24 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
 
-**Solutions to try:** [Paid rest, shade and drinking-water protocols](https://beattheheat.asia/solutions/#nonphysical_paid_recovery) (gives paid rest, shade and water, so stopping does not cost a day’s income); [Reschedule work and reduce peak-heat task exposure](https://beattheheat.asia/solutions/#nonphysical_workhour_changes) (moves heavy work away from the hottest hours); [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance) (pays out when heat crosses a set level, replacing lost income); [Scale up existing social protection for heat risk](https://beattheheat.asia/solutions/#nonphysical_shock_responsive_social_protection) (tops up existing payments in a heatwave, so families are not forced to work through it). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-poverty).
+**Solutions to try:** [Paid rest, shade and drinking-water protocols](https://commonshade.asia/solutions/#nonphysical_paid_recovery) (gives paid rest, shade and water, so stopping does not cost a day’s income); [Reschedule work and reduce peak-heat task exposure](https://commonshade.asia/solutions/#nonphysical_workhour_changes) (moves heavy work away from the hottest hours); [Parametric heat insurance for income shocks](https://commonshade.asia/solutions/#nonphysical_parametric_heat_insurance) (pays out when heat crosses a set level, replacing lost income); [Scale up existing social protection for heat risk](https://commonshade.asia/solutions/#nonphysical_shock_responsive_social_protection) (tops up existing payments in a heatwave, so families are not forced to work through it). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-poverty).
 
 - In a survey of informal workers in Bangkok, nearly 80% had cut their hours because of heat, and 75% of home-based workers lost at least one day of work a month to their own or a family member’s heat illness. [WIEGO and HomeNet Thailand, 2025](https://www.wiego.org/wp-content/uploads/2025/10/WIEGO-Policy-Brief-33-Climate-Change-and-Heat-Stress.pdf)
 Survey · Bangkok, Thailand · Informal workers in one city. Limit: Self-reported, from workers in one city.
@@ -319,9 +319,9 @@ Agency report · Bangladesh · National survey and model. Limit: Combines survey
 - **A shared arrangement that could help:** Paid rest written into contracts and purchasing terms, so the cost is shared along the chain.
 - **Where the cost could land:** The worker, in lost earnings, when a break has no pay protection.
 
-Our reading, an illustration of the connections; the evidence for the cycle is above. [Follow one market through a hot season](https://beattheheat.asia/shared-heat/).
+Our reading, an illustration of the connections; the evidence for the cycle is above. [Follow one market through a hot season](https://commonshade.asia/shared-heat/).
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-poverty) · [Watch the film (0:50)](https://beattheheat.asia/media/loops/poverty.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-poverty) · [Watch the film (0:50)](https://commonshade.asia/media/loops/poverty.mp4)
 
 ### The medical-debt trap
 
@@ -339,11 +339,11 @@ The cycle: Heatstroke and heat exhaustion → Medical costs and debt → Informa
 
 **Where it plays out:** Households without health insurance, where most medical costs are paid out of pocket.
 
-**Where it breaks:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules), [Free care for heat illness](https://beattheheat.asia/actions/#freecare)
+**Where it breaks:** [Heat-safe work](https://commonshade.asia/actions/#heatrules), [Free care for heat illness](https://commonshade.asia/actions/#freecare)
 
-**Money arranged before heat:** 9 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
+**Money arranged before heat:** 9 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
 
-**Solutions to try:** [Reduce financial barriers to heat-related care](https://beattheheat.asia/solutions/#nonphysical_financial_access_to_care) (removes the cost of heat-related care, so treatment does not create debt); [Heat-triggered cash outside an insurance contract](https://beattheheat.asia/solutions/#nonphysical_noninsurance_cash) (pays cash when heat strikes, so families need not borrow); [Scale up existing social protection for heat risk](https://beattheheat.asia/solutions/#nonphysical_shock_responsive_social_protection) (uses existing social payments to reach families quickly in a heatwave); [Community-health-worker heat education and referral](https://beattheheat.asia/solutions/#nonphysical_community_heat_education) (helps people spot heat illness early, before treatment becomes expensive). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-debt).
+**Solutions to try:** [Reduce financial barriers to heat-related care](https://commonshade.asia/solutions/#nonphysical_financial_access_to_care) (removes the cost of heat-related care, so treatment does not create debt); [Heat-triggered cash outside an insurance contract](https://commonshade.asia/solutions/#nonphysical_noninsurance_cash) (pays cash when heat strikes, so families need not borrow); [Scale up existing social protection for heat risk](https://commonshade.asia/solutions/#nonphysical_shock_responsive_social_protection) (uses existing social payments to reach families quickly in a heatwave); [Community-health-worker heat education and referral](https://commonshade.asia/solutions/#nonphysical_community_heat_education) (helps people spot heat illness early, before treatment becomes expensive). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-debt).
 
 - Cambodia’s average microloan was over US$5,800 in 2024, more than four times the country’s median annual income per person. [Human Rights Watch, 2025](https://www.hrw.org/report/2025/09/24/debt-traps/predatory-microfinance-loans-and-exploitation-of-cambodias-indigenous)
 Human rights investigation · Cambodia · National loan data with interviews. Limit: Shows how heavy debt is; it does not measure the part heat plays.
@@ -353,7 +353,7 @@ Peer-reviewed study · India · National household survey, 2011–12. Limit: Old
 - In a survey of more than 2,000 residents of five cities, heat harmed health, cut incomes and working hours, and pushed some households towards high-interest loans. Women and persons with disabilities faced the hardest trade-offs between health, work and care. [American Red Cross, Red Cross Red Crescent Climate Centre, Nepal Red Cross Society and Bangladesh Red Crescent Society, 2026](https://www.climatecentre.org/publications/17312/the-lived-experiences-of-vulnerable-populations-in-the-context-of-extreme-heat-a-comprehensive-narrative-report-based-on-survey-data-from-five-cities-in-nepal-and-bangladesh/)
 Survey · Five cities in Nepal and Bangladesh · More than 2,000 residents. Limit: Reported experiences; it does not measure how often loans followed heat.
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-debt) · [Watch the film (0:43)](https://beattheheat.asia/media/loops/debt.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-debt) · [Watch the film (0:43)](https://commonshade.asia/media/loops/debt.mp4)
 
 ### The energy-poverty trap
 
@@ -369,18 +369,18 @@ The cycle: Can’t afford to keep cool → Heatstroke and heat exhaustion → Me
 
 **Where it plays out:** Tin-roofed informal settlements in cities such as Dhaka, Karachi and Mumbai.
 
-**Where it breaks:** [Free care for heat illness](https://beattheheat.asia/actions/#freecare), [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool)
+**Where it breaks:** [Free care for heat illness](https://commonshade.asia/actions/#freecare), [Affordable cooling for the poorest](https://commonshade.asia/actions/#affordablecool)
 
-**Money arranged before heat:** 2 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
+**Money arranged before heat:** 2 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
 
-**Read the lens:** [Who can afford to run cooling: the cooling lens](https://beattheheat.asia/understand/cooling-trap/#markets)
+**Read the lens:** [Who can afford to run cooling: the cooling lens](https://commonshade.asia/understand/cooling-trap/#markets)
 
-**Solutions to try:** [Prevent heat-period electricity/water disconnection for inability to pay](https://beattheheat.asia/solutions/#nonphysical_utility_heat_protection) (stops electricity and water being cut off in a heatwave because a bill is unpaid); [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating) (cools the home without power, at low cost); [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan) (gives cooling for a fraction of the running cost); [On-bill financing and tariff-based cost recovery for efficient cooling](https://beattheheat.asia/solutions/#system_on_bill_finance) (spreads the cost of efficient cooling across bills, so poorer households can afford it). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-energypoverty).
+**Solutions to try:** [Prevent heat-period electricity/water disconnection for inability to pay](https://commonshade.asia/solutions/#nonphysical_utility_heat_protection) (stops electricity and water being cut off in a heatwave because a bill is unpaid); [Solar-reflective roof coatings](https://commonshade.asia/solutions/#passive_cool_roof_coating) (cools the home without power, at low cost); [Efficient BLDC ceiling fans](https://commonshade.asia/solutions/#active_bldc_ceiling_fan) (gives cooling for a fraction of the running cost); [On-bill financing and tariff-based cost recovery for efficient cooling](https://commonshade.asia/solutions/#system_on_bill_finance) (spreads the cost of efficient cooling across bills, so poorer households can afford it). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-energypoverty).
 
 - 1.12 billion of the rural and urban poor are at high risk because they lack access to cooling. [Sustainable Energy for All, 2023](https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-global-access-to-cooling-gaps-2023)
 Agency report · Global, with country estimates · Global model. Limit: Risk of lacking cooling, estimated from income, power and heat data, not a direct survey.
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-energypoverty) · [Watch the film (0:40)](https://beattheheat.asia/media/loops/energypoverty.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-energypoverty) · [Watch the film (0:40)](https://commonshade.asia/media/loops/energypoverty.mp4)
 
 ### The displacement loop
 
@@ -398,16 +398,16 @@ The cycle: Forced migration → Homes that trap heat → Heatstroke and heat exh
 
 **Where it plays out:** Migrant settlements on the edges of fast-growing cities such as Dhaka.
 
-**Where it breaks:** [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash), [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing)
+**Where it breaks:** [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash), [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing)
 
-**Solutions to try:** [Independent over-roof shade, including ventilated PV shade](https://beattheheat.asia/solutions/#passive_independent_roof_shade) (shades the hot tin roofs common in the housing people move into); [Public air-conditioned cooling centre or shared refuge](https://beattheheat.asia/solutions/#active_public_cooling_centre) (gives a cool place to go when home is too hot); [Multilingual heat information and routes for migrant workers](https://beattheheat.asia/solutions/#nonphysical_multilingual_migrant_access) (reaches newcomers in their own language, with routes to help); [Heat-vulnerability mapping linked to beneficiary targeting](https://beattheheat.asia/solutions/#nonphysical_vulnerability_targeting) (maps who is most exposed, so help reaches new arrivals). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-displacement).
+**Solutions to try:** [Independent over-roof shade, including ventilated PV shade](https://commonshade.asia/solutions/#passive_independent_roof_shade) (shades the hot tin roofs common in the housing people move into); [Public air-conditioned cooling centre or shared refuge](https://commonshade.asia/solutions/#active_public_cooling_centre) (gives a cool place to go when home is too hot); [Multilingual heat information and routes for migrant workers](https://commonshade.asia/solutions/#nonphysical_multilingual_migrant_access) (reaches newcomers in their own language, with routes to help); [Heat-vulnerability mapping linked to beneficiary targeting](https://commonshade.asia/solutions/#nonphysical_vulnerability_targeting) (maps who is most exposed, so help reaches new arrivals). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-displacement).
 
 - Without action, as many as 49 million people in East Asia and the Pacific could become internal climate migrants by 2050. [World Bank, 2021](https://www.worldbank.org/en/news/press-release/2021/09/13/climate-change-could-force-216-million-people-to-migrate-within-their-own-countries-by-2050)
 Agency report, with projections · East Asia and the Pacific · Regional model. Limit: A worst-case scenario to 2050; covers all climate drivers, not heat alone.
 - Without action, climate change could force up to 216 million people to move within their own countries by 2050, including about 40 million in South Asia. [World Bank, 2021](https://openknowledge.worldbank.org/handle/10986/36248)
 Agency report, with projections · Six world regions · Global model. Limit: A worst-case scenario to 2050; covers all climate drivers, not heat alone.
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-displacement) · [Watch the film (0:46)](https://beattheheat.asia/media/loops/displacement.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-displacement) · [Watch the film (0:46)](https://commonshade.asia/media/loops/displacement.mp4)
 
 ### The lost-schooling loop
 
@@ -425,9 +425,9 @@ The cycle: Children pulled out of school → Lower skills and earnings → Deepe
 
 **Where it plays out:** School systems that closed classrooms during the 2024 heatwaves, including in the Philippines and Bangladesh.
 
-**Where it breaks:** [Keep children in school](https://beattheheat.asia/actions/#keepinschool)
+**Where it breaks:** [Keep children in school](https://commonshade.asia/actions/#keepinschool)
 
-**Solutions to try:** [School heat operating plans, water access and escalation](https://beattheheat.asia/solutions/#nonphysical_school_heat_operations) (keeps schools open safely, with water, plans and clear steps to escalate); [Closure decisions with offline learning continuity](https://beattheheat.asia/solutions/#nonphysical_learning_continuity) (keeps children learning when schools have to close); [Schoolyard greening, depaving and shade as a coordinated retrofit](https://beattheheat.asia/solutions/#passive_schoolyard_greening) (shades and cools school grounds); [Heat-responsive school timetables and activity changes](https://beattheheat.asia/solutions/#nonphysical_school_timetables) (moves the school day and activities away from peak heat). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-school).
+**Solutions to try:** [School heat operating plans, water access and escalation](https://commonshade.asia/solutions/#nonphysical_school_heat_operations) (keeps schools open safely, with water, plans and clear steps to escalate); [Closure decisions with offline learning continuity](https://commonshade.asia/solutions/#nonphysical_learning_continuity) (keeps children learning when schools have to close); [Schoolyard greening, depaving and shade as a coordinated retrofit](https://commonshade.asia/solutions/#passive_schoolyard_greening) (shades and cools school grounds); [Heat-responsive school timetables and activity changes](https://commonshade.asia/solutions/#nonphysical_school_timetables) (moves the school day and activities away from peak heat). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-school).
 
 - Without air conditioning, each 1 °F hotter school year cuts that year’s learning by about 1%, and the losses fall hardest on disadvantaged students. [Park, Goodman, Hurwitz and Smith, American Economic Journal: Economic Policy, 2020](https://www.aeaweb.org/doi/10.1257/pol.20180612)
 Peer-reviewed study · United States · 10 million students. Limit: US schools and tests; the size of the effect in Asian classrooms is not known.
@@ -446,9 +446,9 @@ News report · Bangladesh and Cambodia · National, April 2024. Limit: News figu
 - **A shared arrangement that could help:** Cooler classrooms, and heat-day timetables agreed with families, so hours change without dropping care.
 - **Where the cost could land:** Unpaid carers, and children who lose learning time.
 
-Our reading, an illustration of the connections; the evidence for the cycle is above. [Follow one market through a hot season](https://beattheheat.asia/shared-heat/).
+Our reading, an illustration of the connections; the evidence for the cycle is above. [Follow one market through a hot season](https://commonshade.asia/shared-heat/).
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-school) · [Watch the film (0:45)](https://beattheheat.asia/media/loops/school.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-school) · [Watch the film (0:45)](https://commonshade.asia/media/loops/school.mp4)
 
 ### The sleepless-nights loop
 
@@ -466,9 +466,9 @@ The cycle: Sleepless hot nights → Mental health suffers → back to the start.
 
 **Where it plays out:** Tropical cities whose nights stay hot, such as Bangkok, Chennai and Ho Chi Minh City.
 
-**Where it breaks:** [Cool nights and support](https://beattheheat.asia/actions/#coolnights)
+**Where it breaks:** [Cool nights and support](https://commonshade.asia/actions/#coolnights)
 
-**Solutions to try:** [Night flushing / night-purge ventilation](https://beattheheat.asia/solutions/#passive_night_flushing) (lets cool night air flush out the day’s heat); [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating) (stops the roof soaking up heat that it gives off at night); [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan) (gives cheap air movement through the night); [Night-time and round-the-clock outreach with heat escalation](https://beattheheat.asia/solutions/#nonphysical_night_outreach) (checks on people at risk after dark, when hot nights do harm). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-sleep).
+**Solutions to try:** [Night flushing / night-purge ventilation](https://commonshade.asia/solutions/#passive_night_flushing) (lets cool night air flush out the day’s heat); [Solar-reflective roof coatings](https://commonshade.asia/solutions/#passive_cool_roof_coating) (stops the roof soaking up heat that it gives off at night); [Efficient BLDC ceiling fans](https://commonshade.asia/solutions/#active_bldc_ceiling_fan) (gives cheap air movement through the night); [Night-time and round-the-clock outreach with heat escalation](https://commonshade.asia/solutions/#nonphysical_night_outreach) (checks on people at risk after dark, when hot nights do harm). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-sleep).
 
 - Singapore averaged 76 warm nights a year (above 26.3 °C) over the last 40 years; by the end of the century such nights could occur on most nights of the year. [National Environment Agency, Singapore, 2024](https://www.nea.gov.sg/media/news/news/index/latest-climate-projections-for-singapore-show-intensifying-urban-heat-and-more-wet-dry-extremes)
 Government climate study · Singapore · National, with projections. Limit: End-of-century figures depend on the emissions scenario.
@@ -488,9 +488,9 @@ Government strategy · Tamil Nadu, India · State-wide. Limit: State-level avera
 - **A shared arrangement that could help:** Roof and repair standards for rented homes, reliable night supply, and shaded, ventilated streets.
 - **Where the cost could land:** Tenants, if the cost of a cooler roof is added to the rent.
 
-Our reading, an illustration of the connections; the evidence for the cycle is above. [Follow one market through a hot season](https://beattheheat.asia/shared-heat/).
+Our reading, an illustration of the connections; the evidence for the cycle is above. [Follow one market through a hot season](https://commonshade.asia/shared-heat/).
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-sleep) · [Watch the film (0:45)](https://beattheheat.asia/media/loops/sleep.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-sleep) · [Watch the film (0:45)](https://commonshade.asia/media/loops/sleep.mp4)
 
 ### The green-displacement loop
 
@@ -506,9 +506,9 @@ The cycle: Deepening inequality → Green space follows wealth → Greening push
 
 **Where it plays out:** Riverbanks, canals and old inner-city sites turned into parks, as studied in Bangkok and Seoul.
 
-**Where it breaks:** [Green without pushing people out](https://beattheheat.asia/actions/#fairgreen)
+**Where it breaks:** [Green without pushing people out](https://commonshade.asia/actions/#fairgreen)
 
-**Solutions to try:** Greening helps only if residents can stay. Protection for tenants is not yet in this library, so pair these with it. [Women-led co-design and worker governance](https://beattheheat.asia/solutions/#nonphysical_women_led_codesign) (lets residents shape where greening goes and who it serves); [Heat-vulnerability mapping linked to beneficiary targeting](https://beattheheat.asia/solutions/#nonphysical_vulnerability_targeting) (puts shade where heat risk is highest, not where land values are); [Community maintenance arrangements backed by public/service support](https://beattheheat.asia/solutions/#nonphysical_community_maintenance) (keeps greening in residents’ hands, with public support). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-greendisplace).
+**Solutions to try:** Greening helps only if residents can stay. Protection for tenants is not yet in this library, so pair these with it. [Women-led co-design and worker governance](https://commonshade.asia/solutions/#nonphysical_women_led_codesign) (lets residents shape where greening goes and who it serves); [Heat-vulnerability mapping linked to beneficiary targeting](https://commonshade.asia/solutions/#nonphysical_vulnerability_targeting) (puts shade where heat risk is highest, not where land values are); [Community maintenance arrangements backed by public/service support](https://commonshade.asia/solutions/#nonphysical_community_maintenance) (keeps greening in residents’ hands, with public support). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-greendisplace).
 
 - Across 28 cities in 9 countries, greening in the 1990s and 2000s was strongly linked to gentrification between 2000 and 2016 in 17 of them. [Anguelovski et al., Nature Communications, 2022](https://doi.org/10.1038/s41467-022-31572-1)
 Peer-reviewed study · 28 cities in Europe and North America · 28 cities, 2000–2016. Limit: No Asian cities in the sample.
@@ -520,7 +520,7 @@ Peer-reviewed field study · Bangkok, Thailand · One city, fieldwork. Limit: Qu
 - Nature-based solutions can deepen injustice when benefits flow to some and costs, including displacement, fall on others; procedural, distributional and recognition justice all need attention. [Chapter 3 in Nature-Based Solutions for Cities, 2023](https://doi.org/10.4337/9781800376762)
 Book chapter, peer-reviewed · Global · Review. Limit: A framework for justice, not a measure of harm.
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-greendisplace) · [Watch the film (0:49)](https://beattheheat.asia/media/loops/greendisplace.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-greendisplace) · [Watch the film (0:49)](https://commonshade.asia/media/loops/greendisplace.mp4)
 
 ### The heat credit squeeze
 
@@ -536,13 +536,13 @@ The cycle: Small businesses close → Loan repayments slip → Borrowing costs r
 
 **Where it plays out:** Market towns and city high streets in heat-exposed districts, and lenders whose loans are collected door to door, as in microfinance across northern and central India.
 
-**Where it breaks:** [Heat-smart lending](https://beattheheat.asia/actions/#heatlending)
+**Where it breaks:** [Heat-smart lending](https://commonshade.asia/actions/#heatlending)
 
-**Money arranged before heat:** 2 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
+**Money arranged before heat:** 2 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
 
-**Read the lens:** [From a hot field to a city's prices](https://beattheheat.asia/understand/food-and-agriculture/#prices)
+**Read the lens:** [From a hot field to a city's prices](https://commonshade.asia/understand/food-and-agriculture/#prices)
 
-**Solutions to try:** [Heat-relevant housing and cooling credit with technical appraisal](https://beattheheat.asia/solutions/#nonphysical_heat_smart_lending) (offers credit for cooling and heat-proofing, with a check that it will work); [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/#passive_public_shade_structures) (shades markets and queues, so customers keep coming); [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance) (pays out when heat crosses a set level, so repayments are not missed); [A fallback funding layer when an index misses real harm](https://beattheheat.asia/solutions/#nonphysical_basis_risk_fallback) (covers the harm an index misses, so a missed payout does not become default). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-squeeze).
+**Solutions to try:** [Heat-relevant housing and cooling credit with technical appraisal](https://commonshade.asia/solutions/#nonphysical_heat_smart_lending) (offers credit for cooling and heat-proofing, with a check that it will work); [Public shade structures, sails and market/queue canopies](https://commonshade.asia/solutions/#passive_public_shade_structures) (shades markets and queues, so customers keep coming); [Parametric heat insurance for income shocks](https://commonshade.asia/solutions/#nonphysical_parametric_heat_insurance) (pays out when heat crosses a set level, so repayments are not missed); [A fallback funding layer when an index misses real harm](https://commonshade.asia/solutions/#nonphysical_basis_risk_fallback) (covers the harm an index misses, so a missed payout does not become default). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-squeeze).
 
 - Across 2.7 million firms in 23 advanced economies, heat cut the productivity of small firms while medium and large firms showed no loss, and the largest grew revenue about 0.6 points faster than small firms after hot years. Losses lasted up to two years. Restaurants and hotels were hit hard, partly through lower demand. [OECD Economics Department, Working Paper No. 1828, 2024](https://doi.org/10.1787/19d94638-en)
 Working paper · 23 advanced economies · 2.7 million firms. Limit: Rich economies; small informal firms in Asia are not covered.
@@ -558,7 +558,7 @@ Survey · Delhi, India · 721 street vendors. Limit: Self-reported, from one cit
 - Car dealers said heat cut showroom footfall by about 15% in June 2024, leaving them with 62–67 days of unsold stock against a recommended three weeks. A sign of where to look; the link to their loans is not yet measured. [Federation of Automobile Dealers Associations, reported by Orissa Post, 2024](https://www.orissapost.com/passenger-vehicle-retail-sales-dip-7-in-june-as-heatwave-curtails-showroom-visits/amp/)
 News report of industry data · India · National car retail, one month. Limit: Dealers’ own account; the link to their loans is not measured.
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-squeeze) · [Watch the film (0:53)](https://beattheheat.asia/media/loops/squeeze.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-squeeze) · [Watch the film (0:53)](https://commonshade.asia/media/loops/squeeze.mp4)
 
 ### The farm-debt loop
 
@@ -574,13 +574,13 @@ The cycle: Failing harvests → Farmers fall into debt → back to the start. Ev
 
 **Where it plays out:** Rain-fed farming districts of India, Pakistan and Bangladesh, where a failed season often means borrowing from moneylenders.
 
-**Where it breaks:** [Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit), [Heat-tolerant seed that farmers can get and want](https://beattheheat.asia/actions/#heatseed)
+**Where it breaks:** [Crop insurance and fair credit](https://commonshade.asia/actions/#farmcredit), [Heat-tolerant seed that farmers can get and want](https://commonshade.asia/actions/#heatseed)
 
-**Money arranged before heat:** 2 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
+**Money arranged before heat:** 2 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
 
-**Read the lens:** [From seed to plate: heat across the food system](https://beattheheat.asia/understand/food-and-agriculture/)
+**Read the lens:** [From seed to plate: heat across the food system](https://commonshade.asia/understand/food-and-agriculture/)
 
-**Solutions to try:** [Shade-net structures for crop microclimate protection](https://beattheheat.asia/solutions/#passive_crop_shade_nets) (protects crops from heat damage); [Organic residue mulch for cooler crop root zones](https://beattheheat.asia/solutions/#passive_organic_soil_mulch) (keeps crop roots cooler and moist); [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance) (pays out after a heat-hit season, so farmers need not borrow for seed); [Pre-agreed heat anticipatory action and forecast finance](https://beattheheat.asia/solutions/#nonphysical_forecast_based_finance) (releases money before the damage, while it can still protect the harvest). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-farmdebt).
+**Solutions to try:** [Shade-net structures for crop microclimate protection](https://commonshade.asia/solutions/#passive_crop_shade_nets) (protects crops from heat damage); [Organic residue mulch for cooler crop root zones](https://commonshade.asia/solutions/#passive_organic_soil_mulch) (keeps crop roots cooler and moist); [Parametric heat insurance for income shocks](https://commonshade.asia/solutions/#nonphysical_parametric_heat_insurance) (pays out after a heat-hit season, so farmers need not borrow for seed); [Pre-agreed heat anticipatory action and forecast finance](https://commonshade.asia/solutions/#nonphysical_forecast_based_finance) (releases money before the damage, while it can still protect the harvest). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-farmdebt).
 
 - Heat raises suicide rates in India only during the growing season, when it also cuts crop yields, pointing to farm income losses. The findings have been debated. [Carleton, PNAS, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5565417/)
 Peer-reviewed study · India · National, 1967–2013. Limit: An association that has been debated; it does not prove debt is the cause.
@@ -595,7 +595,7 @@ Technical bulletin · Bathinda and Faridkot, Punjab, India · District field obs
 - Late-sown wheat was likely most affected in 2022 even though many varieties carry heat tolerance. [CIMMYT, 2022](https://www.cimmyt.org/blogs/wheat-versus-heat/)
 Research institute note · North-Western Plains, India · Regional reading of the 2022 season. Limit: An expert reading of one season, not a measured trial.
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-farmdebt) · [Watch the film (0:47)](https://beattheheat.asia/media/loops/farmdebt.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-farmdebt) · [Watch the film (0:47)](https://commonshade.asia/media/loops/farmdebt.mp4)
 
 ### The storage gap
 
@@ -607,16 +607,16 @@ The cycle: Farmers fall into debt → Harvests sold in distress → back to the 
 
 **Where it plays out:** India's wheat markets, where national survey data from 2012–13 and 2018–19 record sales below the minimum support price.
 
-**Where it breaks:** [Shared cold rooms and storage at the farm gate](https://beattheheat.asia/actions/#farmgatecold)
+**Where it breaks:** [Shared cold rooms and storage at the farm gate](https://commonshade.asia/actions/#farmgatecold)
 
-**Read the lens:** [Cold chains and storage: the food lens](https://beattheheat.asia/understand/food-and-agriculture/#cold)
+**Read the lens:** [Cold chains and storage: the food lens](https://commonshade.asia/understand/food-and-agriculture/#cold)
 
-**Solutions to try:** [Shared solar-powered food cold rooms](https://beattheheat.asia/solutions/#active_solar_community_cold_room) (lets growers store produce and wait for a better price); [Brick-and-wet-sand zero-energy produce chamber](https://beattheheat.asia/solutions/#passive_brick_evaporative_chamber) (keeps produce fresh for days without power, so it need not be sold the same day); [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance) (pays out after a heat-hit season, so fewer growers borrow from moneylenders). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-coldgap).
+**Solutions to try:** [Shared solar-powered food cold rooms](https://commonshade.asia/solutions/#active_solar_community_cold_room) (lets growers store produce and wait for a better price); [Brick-and-wet-sand zero-energy produce chamber](https://commonshade.asia/solutions/#passive_brick_evaporative_chamber) (keeps produce fresh for days without power, so it need not be sold the same day); [Parametric heat insurance for income shocks](https://commonshade.asia/solutions/#nonphysical_parametric_heat_insurance) (pays out after a heat-hit season, so fewer growers borrow from moneylenders). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-coldgap).
 
 - Farmers indebted to moneylenders and other informal lenders were 2.6 percentage points less likely to sell at or above the support price, and distress sales went with significantly lower household incomes; the authors point to storage and short-term credit as ways out. [Indian Journal of Agricultural Economics, 2025](https://www.isaeindia.com/view-pdf/469)
 Peer-reviewed study · India · National sample survey data, 2012–13 and 2018–19. Limit: An association in survey data for wheat only; it does not show that debt causes the low price.
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-coldgap)
+[Follow it on the map](https://commonshade.asia/story/#loop-coldgap)
 
 ## Loops inside institutions
 
@@ -634,9 +634,9 @@ The cycle: Heat deaths → Heat deaths under-recorded → Heat protection underf
 
 **Where it plays out:** Much of Asia, where death certificates rarely record heat as a cause.
 
-**Where it breaks:** [Count every heat death](https://beattheheat.asia/actions/#countdeaths), [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres)
+**Where it breaks:** [Count every heat death](https://commonshade.asia/actions/#countdeaths), [Cooling centres and check-ins](https://commonshade.asia/actions/#coolingcentres)
 
-**Solutions to try:** [Timely heat-illness and death surveillance](https://beattheheat.asia/solutions/#nonphysical_heat_illness_surveillance) (counts heat illness and deaths as they happen); [All-cause and excess-mortality analysis for heat attribution](https://beattheheat.asia/solutions/#nonphysical_excess_mortality) (measures the full toll by comparing deaths with a normal year); [Heat-death investigation and consistent certification](https://beattheheat.asia/solutions/#nonphysical_heat_death_certification) (records heat as a cause of death consistently); [Dedicated and traceable heat operating budgets](https://beattheheat.asia/solutions/#nonphysical_dedicated_heat_budgets) (turns the counted toll into money set aside for protection). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-invisible).
+**Solutions to try:** [Timely heat-illness and death surveillance](https://commonshade.asia/solutions/#nonphysical_heat_illness_surveillance) (counts heat illness and deaths as they happen); [All-cause and excess-mortality analysis for heat attribution](https://commonshade.asia/solutions/#nonphysical_excess_mortality) (measures the full toll by comparing deaths with a normal year); [Heat-death investigation and consistent certification](https://commonshade.asia/solutions/#nonphysical_heat_death_certification) (records heat as a cause of death consistently); [Dedicated and traceable heat operating budgets](https://commonshade.asia/solutions/#nonphysical_dedicated_heat_budgets) (turns the counted toll into money set aside for protection). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-invisible).
 
 - Suspected heatstroke cases rose from 4,481 in 2022 to 48,385 by 28 July 2024, while confirmed heatstroke deaths rose only from 33 to 185. [Ministry of Health and Family Welfare, reply in India’s Rajya Sabha, 6 August 2024](https://rsdebate.nic.in/bitstream/123456789/750681/1/PQ_265_06082024_U1693_p358_p362.pdf)
 Government data · India · National surveillance. Limit: Counts what gets reported; reporting improves over time, so part of the rise is better counting.
@@ -649,7 +649,7 @@ Government data, reported by the press · India · More than 51,000 reporting un
 - Monitors at 24 indoor and outdoor workplaces in Singapore found workers could face more heat stress than nearby national weather stations reported. [NUS Project HeatSafe, 2024](https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)
 University research release · Singapore · 24 workplaces. Limit: One city; site conditions vary.
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-invisible) · [Watch the film (0:46)](https://beattheheat.asia/media/loops/invisible.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-invisible) · [Watch the film (0:46)](https://commonshade.asia/media/loops/invisible.mp4)
 
 ### The reactive-spending loop
 
@@ -667,11 +667,11 @@ The cycle: Public budgets strained → Heat protection underfunded → Emergency
 
 **Where it plays out:** Disaster budgets designed for floods and cyclones rather than heat.
 
-**Where it breaks:** [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget), [Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
+**Where it breaks:** [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget), [Anticipatory action](https://commonshade.asia/actions/#anticipatory)
 
-**Money arranged before heat:** 27 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
+**Money arranged before heat:** 27 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
 
-**Solutions to try:** [Dedicated and traceable heat operating budgets](https://beattheheat.asia/solutions/#nonphysical_dedicated_heat_budgets) (sets aside and tracks money for prevention); [Pre-agreed heat anticipatory action and forecast finance](https://beattheheat.asia/solutions/#nonphysical_forecast_based_finance) (agrees in advance what money is released, and when); [Heat action plans with a seasonal responsibility matrix](https://beattheheat.asia/solutions/#nonphysical_heat_action_plan) (assigns who does what before each heat season); [Recognise heat in disaster-funding rules and eligibility](https://beattheheat.asia/solutions/#nonphysical_disaster_law_fund_access) (lets disaster funds be spent on heat). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-reactive).
+**Solutions to try:** [Dedicated and traceable heat operating budgets](https://commonshade.asia/solutions/#nonphysical_dedicated_heat_budgets) (sets aside and tracks money for prevention); [Pre-agreed heat anticipatory action and forecast finance](https://commonshade.asia/solutions/#nonphysical_forecast_based_finance) (agrees in advance what money is released, and when); [Heat action plans with a seasonal responsibility matrix](https://commonshade.asia/solutions/#nonphysical_heat_action_plan) (assigns who does what before each heat season); [Recognise heat in disaster-funding rules and eligibility](https://commonshade.asia/solutions/#nonphysical_disaster_law_fund_access) (lets disaster funds be spent on heat). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-reactive).
 
 - About 593 deaths a year in Bangkok in 2016–18 were attributable to heat. Valued at 0.1–0.7% of the city’s economy, the upper estimate exceeds the city’s 2020 public health budget. [Park and Rubinyi, World Bank working paper, 2026](https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full)
 Working paper · Bangkok, Thailand · One city, 2016–2018. Limit: An estimate from a statistical model; the value depends on how a life is priced.
@@ -691,9 +691,9 @@ Government statement, reported by the press · India · National. Limit: A rule 
 - **A shared arrangement that could help:** Budgets agreed before the season that release on a forecast or an alert.
 - **Where the cost could land:** Households that borrow or sell what they own to get through.
 
-Our reading, an illustration of the connections; the evidence for the cycle is above. [Follow one market through a hot season](https://beattheheat.asia/shared-heat/).
+Our reading, an illustration of the connections; the evidence for the cycle is above. [Follow one market through a hot season](https://commonshade.asia/shared-heat/).
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-reactive) · [Watch the film (0:44)](https://beattheheat.asia/media/loops/reactive.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-reactive) · [Watch the film (0:44)](https://commonshade.asia/media/loops/reactive.mp4)
 
 ### The protection-gap loop
 
@@ -709,11 +709,11 @@ The cycle: Insurance losses and retreat → Public budgets strained → Heat pro
 
 **Where it plays out:** Fast-growing Asian economies where few households or small businesses carry insurance.
 
-**Where it breaks:** [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget), [Shared risk pools](https://beattheheat.asia/actions/#riskpools)
+**Where it breaks:** [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget), [Shared risk pools](https://commonshade.asia/actions/#riskpools)
 
-**Money arranged before heat:** 27 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
+**Money arranged before heat:** 27 kinds of insurance, pooled funds, credit and forecast-based finance name this cycle. [Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/) asks of each whether it paid, and when.
 
-**Solutions to try:** [Pooled pre-arranged finance for heat action](https://beattheheat.asia/solutions/#nonphysical_pooled_risk_finance) (shares heat risk across places, so no single budget carries it alone); [Targeted premium support and renewal finance](https://beattheheat.asia/solutions/#nonphysical_premium_support) (helps those most at risk keep their cover); [A fallback funding layer when an index misses real harm](https://beattheheat.asia/solutions/#nonphysical_basis_risk_fallback) (backs up index cover when it misses real harm); [Recognise heat in disaster-funding rules and eligibility](https://beattheheat.asia/solutions/#nonphysical_disaster_law_fund_access) (opens public disaster funds to heat losses). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://beattheheat.asia/heat-economy/opportunities/#loop-protection).
+**Solutions to try:** [Pooled pre-arranged finance for heat action](https://commonshade.asia/solutions/#nonphysical_pooled_risk_finance) (shares heat risk across places, so no single budget carries it alone); [Targeted premium support and renewal finance](https://commonshade.asia/solutions/#nonphysical_premium_support) (helps those most at risk keep their cover); [A fallback funding layer when an index misses real harm](https://commonshade.asia/solutions/#nonphysical_basis_risk_fallback) (backs up index cover when it misses real harm); [Recognise heat in disaster-funding rules and eligibility](https://commonshade.asia/solutions/#nonphysical_disaster_law_fund_access) (opens public disaster funds to heat losses). A suggested match, not a measured effect on the cycle. [Business ideas for this cycle](https://commonshade.asia/heat-economy/opportunities/#loop-protection).
 
 - Only about 8% of Asia’s US$65 billion in natural catastrophe losses in 2025 was insured. The rest fell on households, businesses and governments. [Swiss Re Institute sigma, reported by Global Reinsurance](https://www.globalreinsurance.com/home/swiss-re-sigma-protection-gap-laid-bare-as-asian-cat-losses-hit-65bn/1458440.article)
 Industry research, reported by the press · Asia · Region-wide, 2025. Limit: Covers all natural catastrophes, not heat alone; heat losses are rarely insured at all.
@@ -721,7 +721,7 @@ Industry research, reported by the press · Asia · Region-wide, 2025. Limit: Co
 Industry research report · Asia · Region-wide review. Limit: A qualitative assessment; it does not measure the whole cycle in any one place.
 **Our reading:** We read it as the cycle on the map: repeated heat losses squeeze incomes, cover becomes harder to afford, and more of the loss falls on households and public budgets.
 
-[Follow it on the map](https://beattheheat.asia/story/#loop-protection) · [Watch the film (0:52)](https://beattheheat.asia/media/loops/protection.mp4)
+[Follow it on the map](https://commonshade.asia/story/#loop-protection) · [Watch the film (0:52)](https://commonshade.asia/media/loops/protection.mp4)
 
 ## Routes, not cycles
 
@@ -738,7 +738,7 @@ A route across systems
 - **Stopping work becomes impossible.** With food costing more, there is even less room to rest during the heat.
 - **And some don’t survive.** Working through the hottest hours, without rest, water or shade, can kill. From a dry field to a death that may never be counted as heat.
 
-[Follow it on the map](https://beattheheat.asia/story/#route-field)
+[Follow it on the map](https://commonshade.asia/story/#route-field)
 
 ### The household squeeze
 
@@ -750,7 +750,7 @@ A route, not a cycle
 - **Wages stop.** Days too hot or too sick to work are days without pay.
 - **Four pressures, one household.** Four pressures arrive in the same hot weeks; a household that can absorb one may not absorb four. That is why protection that reaches the household, not just one of its costs, matters.
 
-[Follow it on the map](https://beattheheat.asia/story/#route-squeeze4)
+[Follow it on the map](https://commonshade.asia/story/#route-squeeze4)
 
 ### From a shop counter to a night-time peak
 
@@ -760,7 +760,7 @@ A route, not a cycle
 - **The evening peak.** Millions of units switch on as people come home, keeping demand high after the sun has gone.
 - **When the grid gives way.** Where the grid cannot keep up, fans stop at home and clinics lose their cooling.
 
-[Follow it on the map](https://beattheheat.asia/story/#route-nightpeak)
+[Follow it on the map](https://commonshade.asia/story/#route-nightpeak)
 
 ---
-Human edition: https://beattheheat.asia/loops/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/loops/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

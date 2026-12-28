@@ -1,5 +1,5 @@
 Title: How heat became visible
-Address: https://beattheheat.asia/how-heat-became-visible/
+Address: https://commonshade.asia/how-heat-became-visible/
 Updated: 2026-11-30
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ When science, health, labour, finance and the UN began to notice extreme heat, a
 - Absence from this timeline is not evidence of inaction. Country coverage is uneven.
 - Research cut-off: 3 November 2026. [What this page could not verify](#limits).
 
-[The story](#story) · [Turning points](#turning) · [Timeline](#timeline) · [IPCC reports](#ipcc) · [Heatwaves that shaped Asia](https://beattheheat.asia/heatwaves/)
+[The story](#story) · [Turning points](#turning) · [Timeline](#timeline) · [IPCC reports](#ipcc) · [Heatwaves that shaped Asia](https://commonshade.asia/heatwaves/)
 
 ## The story in eras
 
@@ -362,9 +362,9 @@ Sources (1)
 
 - May 1998Heatwave in Asia
 
-### [The heatwave that taught Odisha to plan](https://beattheheat.asia/heatwaves/#odisha1998)
+### [The heatwave that taught Odisha to plan](https://commonshade.asia/heatwaves/#odisha1998)
 
-Odisha, India. From [Heatwaves that shaped Asia](https://beattheheat.asia/heatwaves/), where its sources are.
+Odisha, India. From [Heatwaves that shaped Asia](https://commonshade.asia/heatwaves/), where its sources are.
 
 - 2001Known
 
@@ -398,9 +398,9 @@ Sources (2)
 
 - May–June 2003Heatwave in Asia
 
-### [Three weeks that killed more than 1,300](https://beattheheat.asia/heatwaves/#ap2003)
+### [Three weeks that killed more than 1,300](https://commonshade.asia/heatwaves/#ap2003)
 
-Andhra Pradesh, India. From [Heatwaves that shaped Asia](https://beattheheat.asia/heatwaves/), where its sources are.
+Andhra Pradesh, India. From [Heatwaves that shaped Asia](https://commonshade.asia/heatwaves/), where its sources are.
 
 - 2007Known
 
@@ -453,7 +453,7 @@ Following a deadly May heatwave, Ahmedabad Municipal Corporation and partners be
 
 **Why it mattered:** A South Asian city linked a local health emergency to municipal heat governance.
 
-[See this heatwave: The heatwave behind South Asia’s first city heat plan](https://beattheheat.asia/heatwaves/#ahmedabad2010)Next on this timeline in South and Southeast Asia: [Ahmedabad launches its heat action plan](#ahmedabadplan-2013) (April 2013)
+[See this heatwave: The heatwave behind South Asia’s first city heat plan](https://commonshade.asia/heatwaves/#ahmedabad2010)Next on this timeline in South and Southeast Asia: [Ahmedabad launches its heat action plan](#ahmedabadplan-2013) (April 2013)
 
 Heatwaves · Plans and rules · City · South and Southeast Asia
 
@@ -582,7 +582,7 @@ A severe heatwave affected India during the 2015 hot season. WMO's retrospective
 
 **Why it mattered:** South Asian heat deaths became a visible reason to connect forecasts, health agencies and disaster management.
 
-[See this heatwave: South Asia’s deadliest recent heatwave](https://beattheheat.asia/heatwaves/#southasia2015)Next on this timeline in South and Southeast Asia: [India circulates national heat-action planning guidance](#indiaguidance-2016) (2016)
+[See this heatwave: South Asia’s deadliest recent heatwave](https://commonshade.asia/heatwaves/#southasia2015)Next on this timeline in South and Southeast Asia: [India circulates national heat-action planning guidance](#indiaguidance-2016) (2016)
 
 Heatwaves · Plans and rules · National · South and Southeast Asia
 
@@ -626,7 +626,7 @@ The June heatwave exposed gaps in inter-agency coordination and clarity of respo
 
 **Why it mattered:** Heat entered city disaster planning through an identified institutional gap.
 
-[See this heatwave: South Asia’s deadliest recent heatwave](https://beattheheat.asia/heatwaves/#southasia2015)Next on this timeline in South and Southeast Asia: [India circulates national heat-action planning guidance](#indiaguidance-2016) (2016)
+[See this heatwave: South Asia’s deadliest recent heatwave](https://commonshade.asia/heatwaves/#southasia2015)Next on this timeline in South and Southeast Asia: [India circulates national heat-action planning guidance](#indiaguidance-2016) (2016)
 
 Heatwaves · Plans and rules · City · South and Southeast Asia
 
@@ -678,9 +678,9 @@ Sources (1)
 
 - April 2016Heatwave in Asia
 
-### [El Niño and warming break Southeast Asia’s records](https://beattheheat.asia/heatwaves/#sea2016)
+### [El Niño and warming break Southeast Asia’s records](https://commonshade.asia/heatwaves/#sea2016)
 
-Thailand and mainland Southeast Asia. From [Heatwaves that shaped Asia](https://beattheheat.asia/heatwaves/), where its sources are.
+Thailand and mainland Southeast Asia. From [Heatwaves that shaped Asia](https://commonshade.asia/heatwaves/), where its sources are.
 
 - 2017Uncertain
 
@@ -915,7 +915,7 @@ WMO communicated a rapid study finding that the 2022 regional heat event was abo
 
 **Why it mattered:** South Asian heat entered an international attribution conversation during the event's immediate aftermath.
 
-[See this heatwave: The spring that came months too hot](https://beattheheat.asia/heatwaves/#southasia2022)Next on this timeline in South and Southeast Asia: [Income-protection insurance for women is announced](#insuranceannounce-2023) (6 February 2023)
+[See this heatwave: The spring that came months too hot](https://commonshade.asia/heatwaves/#southasia2022)Next on this timeline in South and Southeast Asia: [Income-protection insurance for women is announced](#insuranceannounce-2023) (6 February 2023)
 
 Science · Heatwaves · Regional · South and Southeast Asia
 
@@ -968,9 +968,9 @@ Sources (2)
 
 - April 2023Heatwave in Asia
 
-### [Humid heat that was near impossible without climate change](https://beattheheat.asia/heatwaves/#asia2023)
+### [Humid heat that was near impossible without climate change](https://commonshade.asia/heatwaves/#asia2023)
 
-Bangladesh, India, Laos and Thailand. From [Heatwaves that shaped Asia](https://beattheheat.asia/heatwaves/), where its sources are.
+Bangladesh, India, Laos and Thailand. From [Heatwaves that shaped Asia](https://commonshade.asia/heatwaves/), where its sources are.
 
 - May 2023IndiaKnown
 
@@ -1058,15 +1058,15 @@ Sources (1)
 
 - April 2024Heatwave in Asia
 
-### [Asia’s hottest April: schools shut from Dhaka to Manila](https://beattheheat.asia/heatwaves/#asia2024)
+### [Asia’s hottest April: schools shut from Dhaka to Manila](https://commonshade.asia/heatwaves/#asia2024)
 
-South and Southeast Asia. From [Heatwaves that shaped Asia](https://beattheheat.asia/heatwaves/), where its sources are.
+South and Southeast Asia. From [Heatwaves that shaped Asia](https://commonshade.asia/heatwaves/), where its sources are.
 
 - May–June 2024Heatwave in Asia
 
-### [Weeks of record heat in the north](https://beattheheat.asia/heatwaves/#india2024)
+### [Weeks of record heat in the north](https://commonshade.asia/heatwaves/#india2024)
 
-Northern India. From [Heatwaves that shaped Asia](https://beattheheat.asia/heatwaves/), where its sources are.
+Northern India. From [Heatwaves that shaped Asia](https://commonshade.asia/heatwaves/), where its sources are.
 
 - 5 May 2024BangladeshKnown
 
@@ -1242,9 +1242,9 @@ Sources (1)
 
 - April 2026Heatwave in Asia
 
-### [A pre-monsoon heatwave made three times more likely](https://beattheheat.asia/heatwaves/#southasia2026)
+### [A pre-monsoon heatwave made three times more likely](https://commonshade.asia/heatwaves/#southasia2026)
 
-India and Pakistan. From [Heatwaves that shaped Asia](https://beattheheat.asia/heatwaves/), where its sources are.
+India and Pakistan. From [Heatwaves that shaped Asia](https://commonshade.asia/heatwaves/), where its sources are.
 
 - 7 April 2026New Delhi and South AsiaKnown
 
@@ -1531,9 +1531,9 @@ Sources (1)
 - **Complete WMO State of the Climate chronology.** The 2026 Asian release was read. The earliest global or regional report to give heat a headline role was not established.
 - **AR7 beyond the verified review notice.** The Cities report review is a process event. Its draft findings were not treated as approved evidence. Other AR7 material through the cut-off was not fully audited. No future report or COP outcome is included as completed.
 
-Know a record that belongs here, or see something to correct? We would be glad to [hear about it](https://beattheheat.asia/join/#join-form), and corrections are listed on [Corrections](https://beattheheat.asia/corrections/).
+Know a record that belongs here, or see something to correct? We would be glad to [hear about it](https://commonshade.asia/join/#join-form), and corrections are listed on [Corrections](https://commonshade.asia/corrections/).
 
-[Heatwaves that shaped Asia](https://beattheheat.asia/heatwaves/) · [Atlas of Asia’s heat](https://beattheheat.asia/atlas/) · [Every source on this site](https://beattheheat.asia/sources/)
+[Heatwaves that shaped Asia](https://commonshade.asia/heatwaves/) · [Atlas of Asia’s heat](https://commonshade.asia/atlas/) · [Every source on this site](https://commonshade.asia/sources/)
 
 ---
-Human edition: https://beattheheat.asia/how-heat-became-visible/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/how-heat-became-visible/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

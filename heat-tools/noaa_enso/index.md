@@ -1,5 +1,5 @@
 Title: NOAA ENSO Diagnostic Discussion and probabilities: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/noaa_enso/
+Address: https://commonshade.asia/heat-tools/noaa_enso/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ NOAA Climate Prediction Center. The official US monthly ENSO status, with phase 
 **Important limit:** Describes the Pacific, not any town's heat, rain or water supply.
 
 [View source / access information](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=noaa_enso#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=noaa_enso#compare)
 
 ## What decision it helps with
 
@@ -93,15 +93,15 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## Illustrative workflows it appears in
 
-- [I need to prepare for El Niño-related seasonal risk](https://beattheheat.asia/heat-tools/#path-enso-season)
+- [I need to prepare for El Niño-related seasonal risk](https://commonshade.asia/heat-tools/#path-enso-season)
 
 ## What to do next
 
-Carry what you learn into [El Niño and heat in Asia](https://beattheheat.asia/el-nino/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [El Niño and heat in Asia](https://commonshade.asia/el-nino/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Heat early warning service](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Heat early warning service](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000122/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/noaa_enso/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/noaa_enso/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

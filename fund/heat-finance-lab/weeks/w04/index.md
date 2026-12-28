@@ -1,5 +1,5 @@
 Title: W04 What does it cost to keep working? · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w04/
+Address: https://commonshade.asia/fund/heat-finance-lab/weeks/w04/
 Updated: 2026-12-16
 Licence: CC BY 4.0
 
@@ -13,7 +13,7 @@ Build a cost book with quantities, unit rates, timing, replacement and running c
 
 Educational pilot. No independent professional review has taken place yet. Educational material, not financial, tax or legal advice. Illustrative figures are not prices, benchmarks or lender terms. Real decisions need local review.
 
-Online finance lab · 90 minutes of instruction and 210 of application · Practice case: [Heat-resilient municipal markets](https://beattheheat.asia/fund/heat-finance-lab/cases/market/)
+Online finance lab · 90 minutes of instruction and 210 of application · Practice case: [Heat-resilient municipal markets](https://commonshade.asia/fund/heat-finance-lab/cases/market/)
 
 ## Understand it
 
@@ -41,13 +41,13 @@ Unpaid time is still a cost to the people who give it. Price it, or redesign so 
 
 **Predict first:** Predict the annual gap once stewards are paid.
 
-**Then run it:** Switch stewardship to paid on the market workspace. [Open the market case](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=market)
+**Then run it:** Switch stewardship to paid on the market workspace. [Open the market case](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=market)
 
 **Reverse one assumption:** Reverse: what budget line would close the gap?
 
 ## Apply it elsewhere
 
-Start a cost book for a clean project. [Open a clean project](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
+Start a cost book for a clean project. [Open a clean project](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
 
 What changes:
 
@@ -107,4 +107,4 @@ Independent modelling: Sources, price dates and replacement | application | 90 |
 Transfer exercise: Renewable energy transfer task | application | 60 | Transfer note | L, R |
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/weeks/w04/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/weeks/w04/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt
