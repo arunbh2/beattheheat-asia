@@ -7,7 +7,7 @@ How Common Shade counts visits, what it never counts, and how to read the number
 | File | What it holds |
 |---|---|
 | `data/site/analytics.json` | the one list: every event, the pages where only the visit counts, the campaign words, the on and off switch |
-| `data/core/SITE_ANALYTICS.json` | the names of the two GoatCounter accounts: `goatcounter` (`beattheheat`, every count since the site began, so it keeps its name) and `goatcounter_growth` (empty until the second one exists) |
+| `data/core/SITE_ANALYTICS.json` | the names of the two GoatCounter accounts: `goatcounter` (`beattheheat`, every count since the site began, so it keeps its name) and `goatcounter_growth` (`commonshade`, which counts from the release that named it) |
 | `tools/visits-core.js` | the script itself: what may leave the browser, and when |
 | `tools/build-visits.js` | writes `/visits.js` from the three above |
 | `tools/build-nav.js` | puts `/visits.js` on every page it gives a menu to, once, with the page's address in `data-visit-page` and that page's own actions in `data-visit-acts` |
@@ -25,7 +25,9 @@ A new page is counted because it gets the menu; nobody adds anything. A page wit
 
 One script cleans what may be said once, then sends the same few fields to each account the page belongs to. So no page loads a second script, no account hears of the same thing twice, a page outside the seven sends one request, and one of the seven sends two. Both follow every rule on this page. The accounts know nothing of each other; never add their totals together.
 
-**Naming the growth record.** Create a second site in GoatCounter (a second site under the same login is [completely separate](https://www.goatcounter.com/help/domains)), put its name (the part before `.goatcounter.com`) in `goatcounter_growth`, build, check, release. Until then only the seven pages are counted, `/privacy/` says so, and `check-visits.js` prints a note. The build stops if both names are the same. After release, write the first full UTC day in `expanded_coverage_from`.
+**Naming the growth record.** `commonshade` is a second site in GoatCounter under the same login, and [completely separate](https://www.goatcounter.com/help/domains) from the first. Its name (the part before `.goatcounter.com`) is in `goatcounter_growth`. If that is ever emptied, only the seven pages are counted, `/privacy/` says so, and `check-visits.js` prints a note. The build stops if both names are the same. After release, write the first full UTC day in `expanded_coverage_from`.
+
+**GoatCounter's own snippet stays off the pages.** The `count.js` tag its dashboard offers would count every visit a second time and pass on addresses these rules leave out.
 
 **Its settings.** Your site: `commonshade.asia`. Data retention: 0 days, which keeps everything. Public view and visitor counters: off.
 

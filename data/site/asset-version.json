@@ -1,6 +1,6 @@
 {
  "note": "Written by tools/asset-version.js after every build: the site's cache version (?v=N) and a fingerprint of each stylesheet and script pages load with it, the number blanked out. N rises by one only when one of these files changes. Never edit by hand.",
- "version": 397,
+ "version": 398,
  "files": {
   "/a-city-under-strain/cy.js": "d3e5fe37f78e1b91",
   "/a-livable-future/wb-heat.css": "20779dc77f4796cd",
@@ -33,7 +33,7 @@
   "/construction-heat/construction.css": "a810a80291f6ea7e",
   "/cotton-and-heat/cotton.css": "d6dbfbe1ce2c63f8",
   "/cotton-and-heat/cotton.js": "677b33b1075d9071",
-  "/data.js": "02fd4ef97ef161e0",
+  "/data.js": "104e6bcf852f1688",
   "/data/city-districts/bangkok.json": "a9d3b29fc8ce1324",
   "/data/city-districts/delhi.json": "950181867a8fbb28",
   "/data/city-districts/hochiminh.json": "c65a4118a0c58bcc",
@@ -171,7 +171,7 @@
   "/urban-heat-risk/uhr-core.js": "fb71f631bf889d2e",
   "/urban-heat-risk/uhr.css": "3148268b41ddbef3",
   "/urban-heat-risk/uhr.js": "5c1d2ca26a0e2bfd",
-  "/visits.js": "fc8fa41b4bc4fead",
+  "/visits.js": "d9dc6ec3a6a36334",
   "/wet-bulb-wall/wbw.css": "1ab0ddb116089d92",
   "/wet-bulb-wall/wbw.js": "b1fc059488ccf9fe",
   "/wet-bulb-wall/weather-adapter.js": "b6ac4d428d71a5f1",

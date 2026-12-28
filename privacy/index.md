@@ -53,7 +53,7 @@ Nothing else is sent anywhere by the site's pages. There is no advertising, no s
 
 ## What is counted, and what is not
 
-Common Shade counts visits on seven of its pages (the homepage, the story, the plan, the finance page, the practical steps, a week in the heat and Together), to learn which are of use. The counting is done by one small script of the site's own, and [GoatCounter](https://www.goatcounter.com/help/privacy) keeps the numbers.
+Common Shade counts visits on all its pages, to learn which pages and tools are of use. The counting is done by one small script of the site's own, and [GoatCounter](https://www.goatcounter.com/help/privacy) keeps the numbers, in two separate records: a first one that has always covered seven of the pages, and a newer one that covers them all. Both are told the same few things, under the same rules, and neither is linked to the other.
 
 **When a page opens**: The page's own address and title, the width of the screen, and the name of the site you came from, such as a search engine, never the page there or the words you searched for. If the link you followed carries one of the site's own campaign labels, such as whatsapp or newsletter, that label is counted too. Anything else in the address is left out.
 
