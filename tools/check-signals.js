@@ -93,7 +93,7 @@ const page = main + (more ? JSON.parse(more).cards.map(c => c.html).join("") : "
 ok(all, "signals/all/index.html is built: every record for readers without JavaScript");
 for (const s of R.signals) ok(all.includes(`id="${s.id}"`), `all records page: ${s.id} is listed`);
 ok(!more || /data-more="\/signals\/cards\.json\?v=\d+"/.test(main), "page: points the script at cards.json with a cache version");
-ok(/id="moved"/.test(main) && main.indexOf('id="moved"') < main.indexOf('id="records"'), "page: what moved comes before the records");
+ok(/<h1[^>]*>Signals<\/h1>/.test(main) && main.indexOf('id="sg-find"') < main.indexOf('id="sg-list"') && main.indexOf('id="sg-list"') < main.indexOf('id="moved"'), "page: the permanent title, then the search, the records and what moved");
 // what is moving here: every country page carries the block (records, or a plain "not tracked yet")
 for (const c of fs.readdirSync(path.join(ROOT, "countries"), { withFileTypes: true }).filter(e => e.isDirectory()).map(e => e.name))
   ok(/<!--sg-ctx-->[\s\S]*What is moving here[\s\S]*<!--\/sg-ctx-->/.test(read(`countries/${c}/index.html`)), `countries/${c}: shows What is moving here`);

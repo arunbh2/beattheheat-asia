@@ -80,7 +80,7 @@ function view(E, D, esc, opt = {}) {
       ${sinceList.length ? `<h3 class="sg-h3" id="since">${e(W.since)}</h3><p class="sg-small">${e(W.sinceNote)}</p><ul class="sge-ul">${sinceList.join("")}</ul>` : ""}
       <p class="sge-take"><button type="button" data-sge-print hidden>Print this briefing</button> <a href="${url(E)}briefing.md" download="common-shade-heat-briefing-${E.id}.md">Download as text</a> <a href="${url(E)}ahead.ics" type="text/calendar">Calendar</a> <a href="/signals/">Signals today</a></p>
       ${(opt.others || []).length ? `<p class="sg-small">Other months: ${opt.others.map(o => `<a href="${url(o)}">${e(ED.monthName(o.id))}</a>`).join(", ")}</p>` : ""}`);
-  return { header, opening, chron, more, about, status: S };
+  return { header, opening, chron, more, about, status: S, ahead: aheadBox };
 }
 // the permanent page
 function pageBody(E, D, esc, opt) {

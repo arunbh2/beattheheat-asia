@@ -102,7 +102,7 @@ ok(["passive", "low", "high"].every(t => SOL.includes(`data-tier="${t}"`)) && SO
 ok(SOL.includes('href="/understand/cooling-trap/#tiers"'), "each tier label links the three tiers on the cooling trap", BUILD);
 const SG = JSON.parse(read("data/site/signals.json")).signals, topical = SG.filter(s => (s.topics || []).length);
 ok(topical.every(s => (s.topics || []).every(t => t in require("./signals-text.js").TOPICS)), "every Signals topic is one the filter knows", "add it to TOPICS in tools/signals-text.js");
-ok(topical.filter(s => s.topics.includes("food")).length > 0 && /<select name="topic">[\s\S]*?value="food"/.test(read("signals/index.html")), "Signals has a Topic filter with Food and agriculture", BUILD);
+ok(topical.filter(s => s.topics.includes("food")).length > 0 && /<select name="topic"[^>]*>[\s\S]*?value="food"/.test(read("signals/index.html")), "Signals has a Topic filter with Food and agriculture", BUILD);
 ok(/"topic"/.test(read("signals/signals.js")), "the Signals script filters by topic", "add topic to FIELDS in signals/signals.js");
 ok(topical.filter(s => s.read).every(s => s.sources.every(x => staged.some(y => y.url === x.url) ? G.passed(staged.find(y => y.url === x.url).id) : true)), "every new Signals record cites a source that passed the check", "drop the record or wait for its source to pass");
 const LA = JSON.parse(read("data/site/learning.json")).questions;

@@ -1,0 +1,70 @@
+/* Signals home: opening, search, views and the panel beside the records. Loaded on /signals/ only, after signals.css. */
+/* the permanent opening: what Signals is, when it was reviewed, then the search and its views */
+.sx-open { padding: 12px 0 16px; }
+.sx-open .pg-h1 { margin: 0 0 12px; }
+.sx-open .pg-lede { max-width: 54rem; margin: 0 0 10px; font-size: var(--fs-18); line-height: 1.5; }
+.sx-rev { max-width: 100ch; margin: 0; font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
+.sx-open a, .sx-rail a, .sx-panel a { color: var(--ink); text-decoration-color: var(--orange); text-underline-offset: 3px; }
+.sx-year { padding-top: 0; border-top: 0; }
+.sx-year .sg-find { margin: 0 0 4px; padding: 0; border: 0; border-radius: 0; background: none; gap: 6px; }
+.sx-year .sg-f input[type="text"] { font: inherit; font-weight: 400; min-height: 44px; padding: 6px 10px; border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: var(--white); color: var(--ink); width: 100%; box-sizing: border-box; }
+.sx-year .sg-f--q input[type="search"] { min-height: 52px; padding-inline: 16px; border-color: var(--ink); font-size: var(--fs-18); }
+.sx-year .sg-fields--main { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.sx-year .sg-more-f > summary { min-height: 40px; font-size: var(--fs-14); }
+.sx-views { margin: 4px 0 0; border-bottom: 1px solid var(--line-strong); }
+.sx-views ul { display: flex; flex-wrap: wrap; gap: 0 20px; margin: 0; padding: 0; list-style: none; }
+.sx-views a { font-size: var(--fs-14); display: inline-flex; align-items: center; gap: 4px; min-height: 44px; margin-bottom: -1px; border-bottom: 3px solid transparent; color: var(--grey-700); font-weight: 600; line-height: 1.4; text-decoration: none; }
+.sx-views a:hover { color: var(--ink); border-bottom-color: var(--line-strong); }
+.sx-views a[aria-current] { color: var(--ink); border-bottom-color: var(--ink); }
+.sx-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 16px; }
+.sx-year .sg-status { font-size: var(--fs-14); }
+.sx-layout { display: flex; gap: 16px; }
+.sx-layout button { min-height: 40px; padding: 0 2px; border: 0; border-bottom: 2px solid transparent; background: none; color: var(--grey-700); font: inherit; font-size: var(--fs-14); font-weight: 600; cursor: pointer; }
+.sx-layout button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+.sx-off { margin: 0; padding: 10px 14px; border: 1px solid var(--line-strong); background: var(--sand-50); font-size: var(--fs-14); line-height: 1.5; }
+.sx-off[hidden], .sx-panel[hidden], .sx-rail [hidden], .sx-when [hidden] { display: none; }
+.sx-panel { padding: 16px 20px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--white); line-height: 1.55; }
+.sx-panel > * { max-width: 68ch; margin: 0 0 12px; }
+.sx-panel > :last-child { margin-bottom: 0; }
+.sx-panel h3 { font-family: var(--font-body); font-size: var(--fs-16); font-weight: 700; line-height: 1.4; text-transform: none; }
+.sx-panel ul:not(.sx-steps) { padding-left: 18px; }
+.sx-steps { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 0; padding: 0; list-style: none; }
+.sx-when { padding: 0; list-style: none; }
+.sx-when li { display: grid; gap: 0 16px; padding: 10px 0; border-top: 1px solid var(--line); }
+.sx-when time { font-weight: 700; }
+.sx-year .sg-morelink { margin: 24px 0 0; }
+.sx-more { display: inline-flex; align-items: center; min-height: 48px; margin: 0 16px 0 0; padding: 4px 20px; border-radius: 999px; background: var(--ink); color: var(--canvas); font-weight: 700; text-decoration: none; }
+.sx-year .sg-tools { display: flex; gap: 0 20px; }
+.sx-year .sg-tools[hidden] { display: none; }
+.sx-year .sg-tools button { min-height: 40px; padding: 0; border: 0; border-radius: 0; background: none; text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 3px; }
+.sx-year .sg-save[aria-pressed="true"]::before { content: "\2713  "; }
+
+/* beside the records on a wide screen, after them on a narrow one */
+.sx-rail { margin-top: 40px; }
+.sx-rail > section { padding: 16px 0 12px; border-top: 1px solid var(--line-strong); }
+.sx-rail h2, .sx-rail .sge-ahead .sge-k { margin: 0 0 4px; font-family: var(--font-body); font-size: var(--fs-16); font-weight: 700; line-height: 1.4; letter-spacing: 0; text-transform: none; color: var(--ink); }
+.sx-rail p { margin: 0 0 8px; font-size: var(--fs-14); line-height: 1.5; }
+.sx-rail .sx-steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); font-size: var(--fs-14); }
+.sx-rail .sx-go { display: flex; flex-wrap: wrap; gap: 0 16px; margin: 4px 0 0; font-weight: 600; }
+.sx-rail .sx-go a, .sx-rail .sge-more a { display: inline-flex; align-items: center; min-height: 40px; }
+.sx-rail .sge-ahead { margin: 0; border-radius: 0; background: none; border-inline: 0; border-bottom: 0; }
+.sx-rail .sge-ahead ul { display: block; margin: 0; padding: 0; list-style: none; }
+.sx-rail .sge-ahead li { padding: 6px 0; font-size: var(--fs-14); line-height: 1.5; }
+.sg-moved { padding-top: 32px; }
+
+@media (min-width: 720px) {
+  .sx-when li { grid-template-columns: 9rem minmax(0, 1fr); }
+  .sx-year .sg-fields--main { grid-template-columns: minmax(0, 1fr) 12rem 12rem; }
+  .sx-year .sg-fields--main .sg-f--q { grid-column: auto; }
+  .sx-year .sg-fields--main select { min-height: 52px; }
+}
+@media (min-width: 1100px) {
+  .sx-open { padding: 16px 0 20px; }
+  .sx-grid { display: grid; grid-template-columns: minmax(0, 1fr) 19rem; column-gap: 72px; align-items: start; }
+  .sx-rail { margin-top: 0; }
+  .sg-list { max-width: none; }
+}
+@media (max-width: 719px) {
+  .sx-views ul { flex-wrap: nowrap; gap: 20px; overflow-x: auto; scrollbar-width: none; }
+  .sx-views li { flex: none; }
+}

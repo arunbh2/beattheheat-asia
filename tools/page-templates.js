@@ -32,7 +32,7 @@ const ROUTES = {
   "/fund/public-finance/": { template: "editorial", variant: "lens", status: "migrated", builder: "tools/build-fund-lenses.js", first: "main h1" },
   "/fund/banks-regulators/": { template: "editorial", variant: "lens", status: "migrated", builder: "tools/build-fund-lenses.js", first: "main h1" },
   "/fund/private-capital/": { template: "editorial", variant: "lens", status: "migrated", builder: "tools/build-fund-lenses.js", first: "main h1" },
-  "/signals/": { template: "dashboard", variant: "feed", status: "migrated", builder: "tools/build-signals.js", first: "#edition" },
+  "/signals/": { template: "dashboard", variant: "feed", status: "migrated", builder: "tools/build-signals.js", first: "#records" },
   "/evidence-map/": { template: "dashboard", variant: "evidence", status: "migrated", builder: "tools/build-pages.js", first: "#evm-filter" },
   "/sources/": { template: "database", variant: "sources", status: "migrated", builder: "tools/build-sources.js", first: "#refs-search", ref: true },
   "/resources/heat-action-plans/india/": { template: "database", variant: "archive", status: "migrated", builder: "tools/build-hap-archive.js", first: "[data-hap-q]" },

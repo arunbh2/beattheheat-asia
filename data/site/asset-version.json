@@ -1,6 +1,6 @@
 {
  "note": "Written by tools/asset-version.js after every build: the site's cache version (?v=N) and a fingerprint of each stylesheet and script pages load with it, the number blanked out. N rises by one only when one of these files changes. Never edit by hand.",
- "version": 398,
+ "version": 399,
  "files": {
   "/a-city-under-strain/cy.js": "d3e5fe37f78e1b91",
   "/a-livable-future/wb-heat.css": "20779dc77f4796cd",
@@ -148,9 +148,11 @@
   "/share.js": "496d1c43b846229d",
   "/shared-heat/shared.css": "4755744729f325d1",
   "/signals/cards.json": "f9f7d3ac15270991",
+  "/signals/edition.css": "1d88d7c868717eba",
   "/signals/edition.js": "5f328a8f4d2888d8",
-  "/signals/signals.css": "80dfeaaa62d940e7",
-  "/signals/signals.js": "399a8fb5793b0483",
+  "/signals/home.css": "645a302466f3a101",
+  "/signals/signals.css": "748910055b548c23",
+  "/signals/signals.js": "2604f39e5861314f",
   "/social-protection/sp.css": "c7edffd0396594a4",
   "/social-protection/sp.js": "8676b49d276ec8af",
   "/solutions/library-core.js": "e780775238947996",

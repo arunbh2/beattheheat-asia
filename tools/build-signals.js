@@ -174,12 +174,13 @@ module.exports = function signals({ page, write, esc, hero }) {
   // tell December twice; the dates ahead stay in view.
   const movedHtml = `<section class="sg-moved" id="moved" aria-labelledby="moved-h"><div class="container">
     <h2 class="sg-h2" id="moved-h">What moved in the last ${F.WINDOW} days</h2>
-    <p class="sg-small">${e(T.MOVED_NOTE(F.WINDOW))} The window moves every day; the monthly briefing above does not.</p>
+    <p class="sg-small">${e(T.MOVED_NOTE(F.WINDOW))} The window moves every day.</p>
     ${MV.past.length ? `<details class="sg-mvfold"><summary>${MV.past.length} dated step${MV.past.length === 1 ? "" : "s"}, newest ${e(SM.date(MV.past[0].date))}</summary><ol class="sg-mv">${MV.past.map(mvItem).join("")}</ol></details>` : `<p>${e(T.MOVED_NONE(F.WINDOW))}</p>`}
     ${MV.ahead.length || enNext ? `<h3 class="sg-h3">Coming up</h3><ol class="sg-mv sg-mv--ahead">${MV.ahead.map(m => mvItem(Object.assign({}, m, { what: m.what + " (scheduled)" }))).concat(enNext ? [`<li><time datetime="${e(enNext.next)}">${e(SM.date(enNext.next))}</time><span class="sg-mv__what">Next bulletin</span><a href="#el-nino-watch">${e(enNext.issuer)}, ${e(enNext.bulletin)}</a></li>`] : []).sort((a, b) => a.match(/datetime="([^"]+)/)[1].localeCompare(b.match(/datetime="([^"]+)/)[1])).join("")}</ol><p class="sg-small">${e(T.AHEAD_NOTE)}</p>` : `<p class="sg-small">No scheduled step in the next ${F.AHEAD} days is in the records.</p>`}
     <nav class="sg-jump" aria-label="Watches and method"><span class="sg-lab">Followed over time</span><a href="#el-nino-watch">El Niño watch</a>${watches.map(g => `<a href="#${e(g.id)}">${e(g.label)}${g.synthesis ? " (closed)" : ""}</a>`).join("")}<a href="#where">Where commitments stand</a><a href="#sg-method">How records are kept</a></nav>
   </div></section>`;
-  const opt = (v, l) => `<option value="${e(v)}">${e(l)}</option>`;
+  const opt = (v, l, n) => `<option value="${e(v)}">${e(l)}${n === undefined ? "" : ` (${n})`}</option>`;
+  const nOf = (f, v) => D.signals.filter(s => [].concat(s[f] || []).includes(v)).length, P = T.PAGE;
   const placesUsed = [...new Set([...D.signals.flatMap(s => s.places || []), ...Object.keys(require("./signals-harvest.js").PLACES)])].sort((a, b) => a === "region" ? -1 : b === "region" ? 1 : (PLACE[a] || a).localeCompare(PLACE[b] || b)).filter((p, i, a) => a.indexOf(p) === i);
   const leversUsed = [...new Set(D.signals.flatMap(s => s.levers || []))].sort((a, b) => (ctx.levers[a] || a).localeCompare(ctx.levers[b] || b));
   const topicsUsed = Object.keys(T.TOPICS).filter(t => D.signals.some(s => (s.topics || []).includes(t)));
@@ -214,38 +215,57 @@ module.exports = function signals({ page, write, esc, hero }) {
   const ED = require("./signals-edition.js"), EV = require("./signals-edition-view.js"), editions = ED.all(), edition = ED.current(editions);
   for (const x of editions) { const bad = ED.validate(x, D, ctx.CHECKS); if (bad.length) throw new Error(`signals edition ${x.id}: ${bad.join("; ")}`); }
   const mon = m => ED.monthName(m).split(" ")[0], ev = edition && EV.view(edition, D, esc, { home: true, today });
-  const opening = ev ? `${ev.header([["#edition", `${mon(edition.id)} highlights`], ["#dates", `${mon(edition.id)} in dates`], ["#ahead", `${edition.ahead.month.split(" ")[0]} watch`], ["#moved", `Last ${F.WINDOW} days`], ["#records", "All records"]])}
-  ${ev.opening}
-  ${ev.chron}` : hero("News and evidence", T.TITLE, e(T.LEDE));
+  // the permanent opening: what Signals is, when it was last reviewed, and the search. The month's briefing keeps its own page.
+  const reviewed = sorted.map(s => (s.review || {}).reviewed || "").sort().pop(), srcChecked = sorted.flatMap(s => (s.sources || []).map(x => { const c = SM.sourceCheck(x.url, ctx.CHECKS); return (c.content[0] || c.link[0] || {}).checked; })).filter(Boolean).sort().pop();
+  const years = [...new Set(sorted.map(s => SM.latest(s, today).slice(0, 4)))].sort().reverse(), nLatest = y => sorted.filter(s => SM.latest(s, today).startsWith(y)).length;
+  const opening = `<header class="sx-open"><div class="container"><h1 class="pg-h1">${e(T.TITLE)}</h1><p class="pg-lede">${e(P.desc)}</p>
+    <p class="sx-rev">Last reviewed ${time2(reviewed)}. Sources last checked ${time2(srcChecked)}. ${sorted.length} records. ${e(P.sel)} <a href="#sg-method">How records are kept</a></p></div></header>`;
+  // dated decisions: scheduled steps in the records, then the dates issuers have announced for the month ahead
+  const sched = sorted.flatMap(s => SM.upcoming(s, today).filter(u => u.kind === "milestone").map(u => ({ date: u.date, what: u.what, h: s.title, at: `#${s.id}`, by: s.where })));
+  const issuers = (edition ? edition.ahead.dates : []).filter(x => x.date > today).map(x => ({ date: x.date, what: x.what, h: x.issuer, at: `#${x.record}`, use: x.use }));
+  const upPanel = `${sched.length ? "" : `<p>${e(P.none)}</p>`}${sched.length ? `<ol class="sx-when">${sched.map(u => `<li data-on="${e(u.date)}">${time2(u.date)}<span>${e(u.what)}: <a href="${e(u.at)}">${e(u.h)}</a>, ${e(u.by)}</span></li>`).join("")}</ol><p class="sg-small">${e(T.AHEAD_NOTE)}</p>` : ""}
+      ${issuers.length ? `<h3>${e(P.issuers)}</h3><ol class="sx-when">${issuers.map(u => `<li data-on="${e(u.date)}">${time2(u.date)}<span><a href="${e(u.at)}">${e(u.what)}</a>, ${e(u.h)}. ${e(u.use)}</span></li>`).join("")}</ol>` : ""}
+      ${edition && edition.ahead.questions.length ? `<h3>${e(P.open)}</h3><ul>${edition.ahead.questions.map(q => `<li>${e(q)}</li>`).join("")}</ul>` : ""}<p class="sx-own" data-own></p>`;
+  const line = [...SM.RUNGS].map(r => `<li><b>${B[r].n}</b> ${e(SM.RUNG_LABEL[r].toLowerCase())}</li>`).join("");
+  const nCommit = sorted.filter(s => s.kind === "commitment").length;
+  const panels = `<div class="sx-panel" data-panel="commitments" hidden><p>${nCommit} commitments hold ${O.deliverables} separate deliverables. A record shows the furthest step that has evidence. <a href="#where">What each step means, and how the counting works</a></p></div>
+      <div class="sx-panel" data-panel="findings" hidden><p>${e(P.findings)}</p></div>
+      <div class="sx-panel" data-panel="upcoming" hidden>${upPanel}</div>
+      <div class="sx-panel" data-panel="saved" hidden><p>${e(P.saved)} <button type="button" data-act="clear-saved" class="sg-link">Forget saved records</button></p></div>`;
+  const sofLatest = require("./sof-model.js").published()[0];
+  const rail = `<aside class="sx-rail" aria-label="Also on Signals">
+      <section aria-labelledby="sx-r1"><h2 id="sx-r1">Where commitments stand</h2><p>Furthest step with evidence, for ${O.deliverables} deliverables.</p><ul class="sx-steps">${line}</ul><p class="sx-go"><a href="?view=commitments" data-view="commitments">Commitments and delivery</a></p></section>
+      ${ev ? ev.ahead : ""}
+      <section aria-labelledby="sx-r3" data-saved-rail hidden><h2 id="sx-r3">Saved records</h2><p data-saved-n></p><p class="sx-go"><a href="?view=saved" data-view="saved">Open saved records</a></p></section>
+      ${edition ? `<section id="edition" aria-labelledby="sx-r4"><h2 id="sx-r4">${e(edition.title)}</h2><p>${e(edition.lead ? edition.lead.h : edition.deck)}</p><p class="sx-go" id="dates"><a href="${EV.url(edition)}">Read the briefing</a> <a href="${EV.url(edition)}#dates">${e(mon(edition.id))} in dates</a></p></section>` : ""}
+      ${sofLatest ? `<section aria-labelledby="sx-r5"><h2 id="sx-r5">State of the field</h2><p>${e(sofLatest.argument.headline)}</p><p class="sx-go"><a href="/whats-new/">Read the ${e(ED.monthName(sofLatest.id))} assessment</a></p></section>` : ""}
+    </aside>`;
   const tight = h => h.replace(/>\s*\n\s*(?=<\/?(?:section|div|p|h\d|ul|ol|li|dl|dt|dd|article|details|summary|form|label|option|nav|header|table|tr|time datetime)\b)/g, ">");   // line breaks between blocks are for people reading this file
   const body = `${opening}
-  ${movedHtml}
-  <section class="sg-year" id="records" aria-labelledby="records-h"><div class="container">
-    <h2 class="sg-h2" id="records-h">Every record, newest first</h2>
-    <p class="sg-small">${e(T.LEDE)}</p>
-    <form class="sg-find" id="sg-find" hidden role="search" aria-label="Find signals" onsubmit="return false">
-      <label class="sg-f sg-f--q"><span>Search the records</span><input type="search" name="q" autocomplete="off" placeholder="A place, an institution, a word"></label>
+  <section class="sg-year sx-year" id="records" aria-labelledby="records-h"><div class="container sx-grid"><div class="sx-main">
+    <h2 class="visually-hidden" id="records-h">Records</h2>
+    <form class="sg-find" id="sg-find" role="search" aria-label="Find signals" onsubmit="return false">
       <div class="sg-fields sg-fields--main">
-        <label class="sg-f"><span>Place</span><select name="place">${opt("", "Any place")}${placesUsed.map(p => opt(p, PLACE[p] || p)).join("")}</select></label>
-        <label class="sg-f"><span>Action it touches</span><select name="lever">${opt("", "Any action")}${leversUsed.map(l => opt(l, ctx.levers[l] || l)).join("")}</select></label>
-        <label class="sg-f"><span>Kind of record</span><select name="kind">${opt("", "Any kind")}${D.kinds.map(k => opt(k.id, k.label)).join("")}</select></label>
+        <label class="sg-f sg-f--q"><span>Search the records</span><input type="search" name="q" autocomplete="off" placeholder="A place, an institution, a word"></label>
+        <label class="sg-f"><span>Place</span><select name="place">${opt("", "Any place")}${placesUsed.map(p => opt(p, PLACE[p] || p, nOf("places", p))).join("")}</select></label>
+        <label class="sg-f"><span>Latest development</span><select name="period">${P.period.map(([v, l]) => opt(v, l)).join("")}${years.map(y => opt(y, `In ${y}`, nLatest(y))).join("")}</select></label>
       </div>
       <details class="sg-more-f"><summary>More filters <span class="sg-nf"></span></summary><div class="sg-fields">
-        ${topicsUsed.length ? `<label class="sg-f"><span>Topic</span><select name="topic">${opt("", "Any topic")}${topicsUsed.map(t => opt(t, T.TOPICS[t])).join("")}</select></label>` : ""}
-        ${popsUsed.length ? `<label class="sg-f"><span>People named in the record</span><select name="pop">${opt("", "Anyone")}${popsUsed.map(p => opt(p, ctx.people[p] || p)).join("")}</select></label>` : ""}
+        <label class="sg-f"><span>Kind of record</span><select name="kind">${opt("", "Any kind")}${D.kinds.map(k => opt(k.id, k.label, nOf("kind", k.id))).join("")}</select></label>
+        <label class="sg-f"><span>Institution</span><input type="text" name="org" autocomplete="off" list="sg-orgs" placeholder="A ministry, a bank, a union"><datalist id="sg-orgs"></datalist></label>
+        <label class="sg-f"><span>Action it touches</span><select name="lever">${opt("", "Any action")}${leversUsed.map(l => opt(l, ctx.levers[l] || l, nOf("levers", l))).join("")}</select></label>
+        ${topicsUsed.length ? `<label class="sg-f"><span>Topic</span><select name="topic" aria-describedby="sg-topic-n">${opt("", "Any topic")}${topicsUsed.map(t => opt(t, T.TOPICS[t], nOf("topics", t))).join("")}</select></label>` : ""}
+        ${popsUsed.length ? `<label class="sg-f"><span>People named in the record</span><select name="pop">${opt("", "Anyone")}${popsUsed.map(p => opt(p, ctx.people[p] || p, nOf("populations", p))).join("")}</select></label>` : ""}
         <label class="sg-f"><span>Step with evidence</span><select name="rung">${opt("", "Any step")}${SM.RUNGS.map(r => opt(r, SM.RUNG_LABEL[r])).join("")}</select></label>
         <label class="sg-f"><span>Evidence</span><select name="state">${opt("", "Any")}${["confirmed", "reported", "unverified"].map(s => opt(s, SM.STATE[s].label)).join("")}</select></label>
-        <label class="sg-f sg-f--c"><input type="checkbox" name="recent" value="1"> <span>A development in the last 90 days</span></label>
-        <label class="sg-f sg-f--c"><input type="checkbox" name="due" value="1"> <span>Due for review within 30 days</span></label>
-      </div></details>
-      <div class="sg-views" role="group" aria-label="View"><button type="button" data-view="recent" aria-pressed="true">Newest</button><button type="button" data-view="commitments" aria-pressed="false">Commitments</button><button type="button" data-view="upcoming" aria-pressed="false">Coming up</button><button type="button" data-view="saved" aria-pressed="false">Saved</button></div>
-      <div class="sg-views sg-layout" role="group" aria-label="Show records as"><button type="button" data-layout="cards" aria-pressed="true">Cards</button><button type="button" data-layout="table" aria-pressed="false">Compact table</button></div>
+        <label class="sg-f sg-f--c"><input type="checkbox" name="due" value="1"> <span>Due for our review within 30 days</span></label>
+      </div><p class="sg-small" id="sg-topic-n">${e(P.topicNote(sorted.filter(s => (s.topics || []).length).length, sorted.length))}</p></details>
+      <nav class="sx-views" aria-label="Views of the records"><ul>${P.views.map(([v, l]) => `<li><a href="${v === "recent" ? "/signals/" : `?view=${v}`}" data-view="${v}"${v === "recent" ? ' aria-current="true"' : ""}>${e(l)}${v === "saved" ? " <span data-saved-c></span>" : ""}</a></li>`).join("")}</ul></nav>
       <div class="sg-chips" id="sg-chips" role="group" aria-label="Filters on" hidden></div>
-      <p class="sg-status" role="status" aria-live="polite" tabindex="-1"></p>
-      <p class="sg-small sg-scope">Search and filters apply to these records only, not to the briefing above.</p>
-      <details class="sg-more-f sg-use"><summary>Share, print or download this view</summary>
-        <div class="sg-actions"><button type="button" data-act="share">Copy link</button><button type="button" data-act="whatsapp">Copy for WhatsApp</button><button type="button" data-act="print">Print</button><button type="button" data-act="download">Text file</button><button type="button" data-act="csv">CSV</button><button type="button" data-act="json">JSON</button></div>
-        <p class="sg-small sg-saved-note">${e(T.SAVED_NOTE)} <button type="button" data-act="clear-saved" class="sg-link">Forget saved records</button></p></details>
+      <p class="sx-off" id="sx-off" role="alert" hidden></p>
+      <div class="sx-bar"><p class="sg-status" role="status" aria-live="polite" tabindex="-1"></p>
+        <div class="sx-layout" role="group" aria-label="Show records as"><button type="button" data-layout="cards" aria-pressed="true">List</button><button type="button" data-layout="table" aria-pressed="false">Table</button></div></div>
+      ${panels}
     </form>
     <div class="sg-list" id="sg-list" data-total="${sorted.length}" data-more="${rest.length ? "/signals/cards.json?v=" + T.V : ""}">${shownFirst.map(c => c.html).join("")}</div>
     ${rest.length ? `<p class="sg-morelink" id="sg-morelink">${e(T.SHOWING(shownFirst.length, sorted.length))} <a href="/signals/all/">${e(T.SEE_ALL(sorted.length))}</a></p>
@@ -253,11 +273,14 @@ module.exports = function signals({ page, write, esc, hero }) {
     <div class="fo-tablewrap" id="sg-table" role="region" aria-label="Records shown, as a table" tabindex="0" hidden></div>
     <div class="cs-note cs-note--watch sg-fail" id="sg-fail" hidden><span class="cs-note__label">Not everything loaded</span><p>The older records did not load, so this view is incomplete. It does not mean nothing matches.</p><p><button type="button" class="sg-link" data-retry>Try again</button> or <a href="/signals/all/">read every record on one page</a>.</p></div>
     <p class="sg-empty" id="sg-empty" hidden>${e(T.EMPTY)} <button type="button" data-act="reset" class="sg-link">Clear filters</button></p>
+    <details class="sg-more-f sg-use" id="sg-use" hidden><summary>Share, print or download this view</summary>
+      <div class="sg-actions"><button type="button" data-act="share">Copy link</button><button type="button" data-act="whatsapp">Copy for WhatsApp</button><button type="button" data-act="print">Print</button><button type="button" data-act="download">Text file</button><button type="button" data-act="csv">CSV</button><button type="button" data-act="json">JSON</button></div></details>
     <dl class="sg-reuse"><div><dt>Follow, without an account</dt><dd><a href="/signals/feed.xml" type="application/atom+xml">Feed of records (Atom)</a> <a href="/signals/calendar.ics" type="text/calendar">Calendar of scheduled dates (${CAL.n})</a></dd></div>
       <div><dt>Every record as data</dt><dd><a href="/signals/records.csv" download>Spreadsheet (CSV)</a> <a href="/signals/records.json">Rows (JSON)</a> <a href="/data/site/signals.json">Full records with sources (JSON)</a></dd></div>
       <div><dt>Read or print</dt><dd><a href="/signals/all/">Every record on one page</a> <a href="?layout=table#records">Compact table</a> <a href="/signals/index.md">Plain text</a></dd></div>
       ${editions.length ? `<div><dt>Monthly briefings</dt><dd>${editions.slice().reverse().map(x => `<a href="${EV.url(x)}">${e(ED.monthName(x.id))}</a>`).join(" ")} <a href="/whats-new/">State of the field</a></dd></div>` : ""}</dl>
-  </div></section>
+  </div>${rail}</div></section>
+  ${movedHtml}
   <section class="sg-glance" id="where" aria-labelledby="sg-glance-h"><div class="container">
     <p class="eyebrow eyebrow--break">Where the commitments stand</p>
     <h2 class="sg-h2" id="sg-glance-h">From promise to proof, deliverable by deliverable</h2>
@@ -288,12 +311,14 @@ module.exports = function signals({ page, write, esc, hero }) {
   <script src="/signals/signals.js?v=${T.V}" defer></script>`;
   const css = `\n  <link rel="stylesheet" href="/signals/signals.css?v=${V}">`;
   const feedLink = `\n  <link rel="alternate" type="application/atom+xml" title="Common Shade: Signals" href="/signals/feed.xml">`;
-  write("signals", page("signals", "Signals: which way heat policy is moving", T.LEDE, tight(body), `\n  <link rel="stylesheet" href="/el-nino/watch.css?v=${V}">${css}${feedLink}`));
+  write("signals", page("signals", "Signals: what is changing in the response to extreme heat", P.desc, tight(body), `\n  <link rel="stylesheet" href="/el-nino/watch.css?v=${V}">${css}
+  <link rel="stylesheet" href="/signals/home.css?v=${V}">
+  <noscript><style>#sg-find{display:none}</style></noscript>${feedLink}`));
   // each month's permanent page, its text and the calendar of the dates its issuers announced
   for (const x of editions) {
     const st = ED.status(x, today);
     write(`signals/${x.id}`, page(`signals/${x.id}`, x.title, `${x.short} ${st.label}, with sources, dates and what is not yet confirmed.`, `${EV.pageBody(x, D, esc, { today, since: ED.since(x, D, ctx.CHECKS, today), others: editions.filter(o => o !== x) })}
-  <script src="/signals/edition.js?v=${T.V}" defer></script>`, css + feedLink));
+  <script src="/signals/edition.js?v=${T.V}" defer></script>`, css + `\n  <link rel="stylesheet" href="/signals/edition.css?v=${V}">` + feedLink));
     fs.writeFileSync(path.join(ROOT, "signals", x.id, "briefing.md"), EV.markdown(x, D, today));
     fs.writeFileSync(path.join(ROOT, "signals", x.id, "ahead.ics"), F.aheadIcs(x, EV.url(x)));
   }
