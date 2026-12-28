@@ -1,5 +1,5 @@
 Title: Heat in markets and street vending
-Address: https://beattheheat.asia/market-heat/
+Address: https://commonshade.asia/market-heat/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -342,7 +342,7 @@ Protection without eviction or lost turns
 
 Beautification that clears informal stalls, shade that blocks fire lanes or footfall, or a cooling centre that leaves a vendor to abandon goods or a porter to lose a paid load is not protection.
 
-More on who heat reaches, and why: [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/) · [Intersections](https://beattheheat.asia/intersections/) · [Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/).
+More on who heat reaches, and why: [Heat, health and the ability to act](https://commonshade.asia/heat-health-and-equity/) · [Intersections](https://commonshade.asia/intersections/) · [Who heat hits hardest](https://commonshade.asia/who-is-at-risk/).
 
 Sources for this section (3)
 
@@ -420,11 +420,11 @@ How it works, when it fits, and its evidence
 - **Field report from markets.** In Nagpur in May 2026, temporary green nets over busy junctions kept collapsing in strong winds; commuters and officials asked for durable structures and a long-term heat action plan instead of seasonal fixes. [The Hitavada, 2026](https://www.thehitavada.com//Encyc/2026/5/11/green-nets-at-city-squares-relief-measure-or-another-half-planned-half-planned-civic-experiment.html)
 - Shade lowers measured temperatures; no evaluation of market shade on vendors' health or earnings was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Mean radiant temperature under stalls around 13:00; canopies still standing after pre-monsoon storms; vendors on the same pitches a year later.
 
-**Cycles it touches**: [The heat credit squeeze](https://beattheheat.asia/loops/#squeeze) · [The green-displacement loop](https://beattheheat.asia/loops/#greendisplace) · [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+**Cycles it touches**: [The heat credit squeeze](https://commonshade.asia/loops/#squeeze) · [The green-displacement loop](https://commonshade.asia/loops/#greendisplace) · [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 
 **Pairs with**: [Trees for long-term shade at the market's edges](#rec-street-trees) · [Free drinking-water point within a short walk of every row](#rec-water-point)
 
@@ -458,11 +458,11 @@ How it works, when it fits, and its evidence
 - **Measured temperature, not health or earnings.** In a small trial in a university car park in Pathum Thani, Thailand, artificial canopy materials of the kind used over market stalls lowered air temperature by 1.6-2.3 °C, and dense tree clusters by up to 2.3-3 °C. It measured air temperature, not a working market or anyone's health. [Sustainability (MDPI), 2022](https://www.mdpi.com/2071-1050/14/8/4653)
 - Measured cooling under tree clusters comes from one small trial, not a working market.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Shade cover over waiting and rest areas through the day; tree survival after three years.
 
-**Cycles it touches**: [The green-displacement loop](https://beattheheat.asia/loops/#greendisplace)
+**Cycles it touches**: [The green-displacement loop](https://commonshade.asia/loops/#greendisplace)
 
 **Pairs with**: [Vendor-co-designed, storm-proof shared shade with pitch protection](#rec-vendor-shade) · [A shaded place to sit and recover](#rec-shaded-rest)
 
@@ -521,7 +521,7 @@ How it works, when it fits, and its evidence
 
 **Measure before and after**: Days and hours the block is open, clean and watered during trading; how much vendors drink; reported genitourinary and heat symptoms.
 
-**Cycles it touches**: [The poverty–heat trap](https://beattheheat.asia/loops/#poverty) · [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+**Cycles it touches**: [The poverty–heat trap](https://commonshade.asia/loops/#poverty) · [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic)
 
 **Pairs with**: [Free drinking-water point within a short walk of every row](#rec-water-point) · [Stall-minding buddy rosters and protected porter queue turns](#rec-stall-buddy)
 
@@ -554,11 +554,11 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No evaluation of market water points on vendors' heat illness was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Minutes walk from the furthest stall; days the point was dry; how much vendors drink on hot days.
 
-**Cycles it touches**: [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+**Cycles it touches**: [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 
 **Pairs with**: [Free, clean, women-safe market toilets with water and menstrual hygiene](#rec-market-toilets) · [Stall-minding buddy rosters and protected porter queue turns](#rec-stall-buddy)
 
@@ -617,7 +617,7 @@ How it works, when it fits, and its evidence
 
 **Measure before and after**: Breaks taken per shift by solo vendors; missed porter turns; self-reported heat symptoms.
 
-**Cycles it touches**: [The poverty–heat trap](https://beattheheat.asia/loops/#poverty) · [The heat credit squeeze](https://beattheheat.asia/loops/#squeeze)
+**Cycles it touches**: [The poverty–heat trap](https://commonshade.asia/loops/#poverty) · [The heat credit squeeze](https://commonshade.asia/loops/#squeeze)
 
 **Pairs with**: [Free drinking-water point within a short walk of every row](#rec-water-point) · [Free, clean, women-safe market toilets with water and menstrual hygiene](#rec-market-toilets) · [A shaded place to sit and recover](#rec-shaded-rest)
 
@@ -650,11 +650,11 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No evaluation of market rest points was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Use of the rest point on hot afternoons; breaks taken by porters.
 
-**Cycles it touches**: [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+**Cycles it touches**: [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 
 **Pairs with**: [Stall-minding buddy rosters and protected porter queue turns](#rec-stall-buddy) · [Free drinking-water point within a short walk of every row](#rec-water-point)
 
@@ -692,11 +692,11 @@ How it works, when it fits, and its evidence
 - **Field report from markets.** A 2024 report by Greenpeace India and the National Hawkers Federation recorded the experiences of over 700 street vendors through one of India's worst heat waves, and the toll it took on their livelihoods. [Greenpeace India and National Hawkers Federation, 2024](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/)
 - The survey shows the loss, not a remedy; no evaluation of combined cooling and cash packages on vendors' incomes was found in the sources checked. An ice-price agreement for fish traders in Sri Lanka (2023) is described elsewhere on the site but is not cited here, because its original notice is no longer online to check.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Share of stock spoiled before closing; ice cost as a share of daily sales; missed loan repayments in hot months.
 
-**Cycles it touches**: [The heat credit squeeze](https://beattheheat.asia/loops/#squeeze) · [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+**Cycles it touches**: [The heat credit squeeze](https://commonshade.asia/loops/#squeeze) · [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 
 **Pairs with**: [Vendor-co-designed, storm-proof shared shade with pitch protection](#rec-vendor-shade)
 
@@ -734,11 +734,11 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** Heatwaves disrupted schooling for an estimated 171 million students in 2024; South Asia was the most affected region. [UNICEF, 2025](https://www.unicef.org/reports/learning-interrupted-global-snapshot-2024)
 - School heat closures are documented at scale; market-linked crèches have not been evaluated in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Children attending on alert days; parents' trading hours kept; children's heat-symptom visits.
 
-**Cycles it touches**: [The lost-schooling loop](https://beattheheat.asia/loops/#school) · [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+**Cycles it touches**: [The lost-schooling loop](https://commonshade.asia/loops/#school) · [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 
 **Pairs with**: [A shaded place to sit and recover](#rec-shaded-rest)
 
@@ -776,11 +776,11 @@ How it works, when it fits, and its evidence
 - **Field report from markets.** In Delhi in 2025, the India Meteorological Department, worker organisations and Greenpeace India set up colour-coded heat boards at vending carts and sent bilingual audio and text alerts on WhatsApp to worker leaders, who passed them on. [Greenpeace India, 2025](https://www.greenpeace.org/india/en/story/18953/beyond-the-forecast-inside-indias-first-community-led-early-warning-system-for-extreme-weather-for-informal-workers/)
 - Described as set up in Delhi; its effect on health or behaviour has not been evaluated in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Share of vendors on the row who know the day's alert level; time to fix a reported broken water point or toilet.
 
-**Cycles it touches**: [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible) · [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+**Cycles it touches**: [The invisible-deaths loop](https://commonshade.asia/loops/#invisible) · [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic)
 
 **Pairs with**: [Free drinking-water point within a short walk of every row](#rec-water-point) · [Free, clean, women-safe market toilets with water and menstrual hygiene](#rec-market-toilets)
 
@@ -813,11 +813,11 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** Common Shade's reading of the displacement risk; no evaluation of pitch protection in heat projects was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Vendors on the same pitches a year after the works; women vendors on the committee.
 
-**Cycles it touches**: [The green-displacement loop](https://beattheheat.asia/loops/#greendisplace)
+**Cycles it touches**: [The green-displacement loop](https://commonshade.asia/loops/#greendisplace)
 
 **Pairs with**: [Vendor-co-designed, storm-proof shared shade with pitch protection](#rec-vendor-shade) · [Trees for long-term shade at the market's edges](#rec-street-trees)
 
@@ -889,7 +889,7 @@ Walk the market together
 
 Walk the market in the hottest trading hours, around 12:00 to 15:00, with women vendors, porters and market staff. Note what people face, what stands in the way of a fix, and three steps to agree before the next hot spell.
 
-[Open the worksheet to print](https://beattheheat.asia/market-heat/worksheet/)
+[Open the worksheet to print](https://commonshade.asia/market-heat/worksheet/)
 
 What is not known
 
@@ -901,7 +901,7 @@ What is not known
 - Heat alerts for vendors are documented as set up; their effect on what vendors do, or on illness, is not yet measured.
 - Little is known about heat among vendors with hearing disabilities or other disabilities, migrant vendors and transgender vendors in particular.
 
-Where studies stand cycle by cycle: [the evidence map](https://beattheheat.asia/evidence-map/).
+Where studies stand cycle by cycle: [the evidence map](https://commonshade.asia/evidence-map/).
 
 ### The evidence behind this page
 
@@ -920,31 +920,31 @@ Source | Kind | Geography | Statements |
 [The Hitavada: Green nets at city squares: relief measure or another half-planned civic experiment? (2026)](https://www.thehitavada.com//Encyc/2026/5/11/green-nets-at-city-squares-relief-measure-or-another-half-planned-half-planned-civic-experiment.html) | news report | India | 1 |
 [Canadian Centre for Occupational Health and Safety: Hot environments: control measures (2024)](https://www.ccohs.ca/oshanswers/phys_agents/heat_control.html) | guidance | Canada | 1 |
 
-Found something we missed, or tried one of these measures in a market? [Tell us through the join form](https://beattheheat.asia/join/).
+Found something we missed, or tried one of these measures in a market? [Tell us through the join form](https://commonshade.asia/join/).
 
 ## Related on Common Shade
 
-- [Practical actions in markets and neighbourhoodsthe heat-resilient market sketch and its cards](https://beattheheat.asia/practical-actions/#market)
+- [Practical actions in markets and neighbourhoodsthe heat-resilient market sketch and its cards](https://commonshade.asia/practical-actions/#market)
 
-- [Heat inside factoriesthe same approach for indoor work](https://beattheheat.asia/factory-heat/)
+- [Heat inside factoriesthe same approach for indoor work](https://commonshade.asia/factory-heat/)
 
-- [Who shares the heatone market followed through a hot season](https://beattheheat.asia/shared-heat/)
+- [Who shares the heatone market followed through a hot season](https://commonshade.asia/shared-heat/)
 
-- [Intersectionssame heat, different lives: a note and a game](https://beattheheat.asia/intersections/)
+- [Intersectionssame heat, different lives: a note and a game](https://commonshade.asia/intersections/)
 
-- [Who heat hits hardestthe barriers behind unequal heat](https://beattheheat.asia/who-is-at-risk/)
+- [Who heat hits hardestthe barriers behind unequal heat](https://commonshade.asia/who-is-at-risk/)
 
-- [Who could help a household through a hot seasonincome protection when heat stops work](https://beattheheat.asia/social-protection/)
+- [Who could help a household through a hot seasonincome protection when heat stops work](https://commonshade.asia/social-protection/)
 
-- [Plan a responsethe planning workbook](https://beattheheat.asia/plan/)
+- [Plan a responsethe planning workbook](https://commonshade.asia/plan/)
 
 A teaching case
 
-Heat-resilient municipal markets: Who will pay to keep it working next summer? [Practise financing this intervention in the Heat Finance Lab](https://beattheheat.asia/fund/heat-finance-lab/cases/market/)
+Heat-resilient municipal markets: Who will pay to keep it working next summer? [Practise financing this intervention in the Heat Finance Lab](https://commonshade.asia/fund/heat-finance-lab/cases/market/)
 
 ## What the evidence connects
 
-About [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/)
+About [Public shade structures, sails and market/queue canopies](https://commonshade.asia/solutions/passive_public_shade_structures/)
 
 ### The record's evidence rests on one field trial in Pathum Thani, Thailand, comparing trial shade structures built to imitate street market shelters with tree canopies.
 
@@ -952,14 +952,14 @@ Compared with the unshaded condition, the reduction in mean radiant temperature 
 
 **What it does not show.** One place, two seasons, 2 m by 2 m trial canopies on a parking lot (the record's own limitation), not a working market; not a general result.
 
-Two seasons of the field trial, as the study reports. Source: [A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate](https://www.mdpi.com/2071-1050/14/8/4653), Sustainability (MDPI), 2022; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-m01/).
+Two seasons of the field trial, as the study reports. Source: [A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate](https://www.mdpi.com/2071-1050/14/8/4653), Sustainability (MDPI), 2022; abstract. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/ev4a-m01/).
 
-How long do people wait in direct sun here, and can they step into shade? [Time the wait on the ground](https://beattheheat.asia/plan/field-check/#waiting-in-the-sun)
+How long do people wait in direct sun here, and can they step into shade? [Time the wait on the ground](https://commonshade.asia/plan/field-check/#waiting-in-the-sun)
 
 ## Where to go next
 
-- Can vendors stay at their stalls?[Compare ways to shade a stall](https://beattheheat.asia/solutions/passive_public_shade_structures/)
-- Can the water point keep working through summer?[Plan a visit to a market water point](https://beattheheat.asia/cities/land-water-and-heat/#market-water)
+- Can vendors stay at their stalls?[Compare ways to shade a stall](https://commonshade.asia/solutions/passive_public_shade_structures/)
+- Can the water point keep working through summer?[Plan a visit to a market water point](https://commonshade.asia/cities/land-water-and-heat/#market-water)
 
 ---
-Human edition: https://beattheheat.asia/market-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/market-heat/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,5 +1,5 @@
 Title: Heat in the news, and new research | Common Shade
-Address: https://beattheheat.asia/news/
+Address: https://commonshade.asia/news/
 Updated: 2026-12-26
 Licence: CC BY 4.0
 
@@ -14,9 +14,9 @@ Headlines about extreme heat in South and Southeast Asia from the last two weeks
 
 **Watch: Reading a heat headline** · 0:33 · narrated, captions in the picture
 
-[The big report this month: the Lancet Countdown 2026 on health and climate change, read for heat in Asia, with what each reader can do](https://beattheheat.asia/lancet-countdown-2026/)
+[The big report this month: the Lancet Countdown 2026 on health and climate change, read for heat in Asia, with what each reader can do](https://commonshade.asia/lancet-countdown-2026/)
 
-How the region’s media covers heat, and what it leaves less visible: [How heat is reported](https://beattheheat.asia/how-heat-is-reported/), with a bibliography of 71 articles. Every headline and paper shown here is kept, with its link, in [Sources and references](https://beattheheat.asia/sources/#news), after it leaves this page.
+How the region’s media covers heat, and what it leaves less visible: [How heat is reported](https://commonshade.asia/how-heat-is-reported/), with a bibliography of 71 articles. Every headline and paper shown here is kept, with its link, in [Sources and references](https://commonshade.asia/sources/#news), after it leaves this page.
 
 ## In the news
 
@@ -32,7 +32,7 @@ The documents dated 2025 or later that Common Shade's newest pages read directly
 
 **Understand** 27 documents
 
-Read on: [Where will the water and shade come from?](https://beattheheat.asia/cities/land-water-and-heat/) · [When the rains fail](https://beattheheat.asia/when-the-rains-fail/) · [Maharashtra: what can we establish about a place?](https://beattheheat.asia/when-the-rains-fail/maharashtra/) · [How a household makes a living](https://beattheheat.asia/when-the-rains-fail/making-a-living/)
+Read on: [Where will the water and shade come from?](https://commonshade.asia/cities/land-water-and-heat/) · [When the rains fail](https://commonshade.asia/when-the-rains-fail/) · [Maharashtra: what can we establish about a place?](https://commonshade.asia/when-the-rains-fail/maharashtra/) · [How a household makes a living](https://commonshade.asia/when-the-rains-fail/making-a-living/)
 
 - [Akola: water once in 10 days as Katepurna dam storage falls (title in Hindi)](https://navbharatlive.com/maharashtra/akola/akola-water-supply-gap-10-days-katepurna-dam-low-water-storage-mgb06) News or commentary · Navbharat Live · 2026
 - [CoRE Stack datasets directory (Earth Engine app)](https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app) Report or briefing · CoRE Stack · 2026
@@ -64,7 +64,7 @@ Read on: [Where will the water and shade come from?](https://beattheheat.asia/ci
 
 **Act** 36 documents
 
-Read on: [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/) · [What is changing for you?](https://beattheheat.asia/what-is-changing/) · [What can we agree today?](https://beattheheat.asia/when-the-rains-fail/cluster-plan/) · [Can the money reach the right people in time?](https://beattheheat.asia/when-the-rains-fail/money-in-time/) · [Who is still going without?](https://beattheheat.asia/when-the-rains-fail/recovery/) · [Who can act?](https://beattheheat.asia/when-the-rains-fail/who-can-act/)
+Read on: [Will it work here?](https://commonshade.asia/plan/will-it-work-here/) · [What is changing for you?](https://commonshade.asia/what-is-changing/) · [What can we agree today?](https://commonshade.asia/when-the-rains-fail/cluster-plan/) · [Can the money reach the right people in time?](https://commonshade.asia/when-the-rains-fail/money-in-time/) · [Who is still going without?](https://commonshade.asia/when-the-rains-fail/recovery/) · [Who can act?](https://commonshade.asia/when-the-rains-fail/who-can-act/)
 
 - [1990 Suwa Seriya](https://www.1990.lk/) Report or briefing · 1990 Suwa Seriya Foundation, Sri Lanka · 2026
 - [Aaple Sarkar grievance redressal portal](https://grievances.maharashtra.gov.in/en) Report or briefing · Government of Maharashtra · 2026
@@ -103,7 +103,7 @@ Read on: [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/) 
 - [Threshold effects of extreme heat on schooling and child labor in rural Bangladesh](https://cgspace.cgiar.org/server/api/core/items/6a2cb051-0fca-4a3c-ad1f-105612d893ec) Report or briefing · CGIAR · 2025
 - [Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Bill, 2025, as introduced (Bill No. 197 of 2025)](https://prsindia.org/files/bills_acts/bills_parliament/2025/Viksit_Bharat%E2%80%93Guarantee_for_Rozgar_and_Ajeevika_Mission_(Gramin)_VB%E2%80%93G_RAM_G_Bill,2025.pdf) Law, regulation or standard · Parliament of India, copy held by PRS Legislative Research · 2025
 
-A document listed here was read for a page; being listed is not an endorsement, and not every claim in it was checked. [Signals](https://beattheheat.asia/signals/) · [Every source](https://beattheheat.asia/sources/)
+A document listed here was read for a page; being listed is not an endorsement, and not every claim in it was checked. [Signals](https://commonshade.asia/signals/) · [Every source](https://commonshade.asia/sources/)
 
 ---
-Human edition: https://beattheheat.asia/news/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/news/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

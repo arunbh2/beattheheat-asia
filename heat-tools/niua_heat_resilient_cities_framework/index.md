@@ -1,5 +1,5 @@
 Title: Heat Resilient Cities Framework (NIUA Climate Centre for Cities): Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/niua_heat_resilient_cities_framework/
+Address: https://commonshade.asia/heat-tools/niua_heat_resilient_cities_framework/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ National Institute of Urban Affairs. A framework for Indian cities planning thei
 **Important limit:** Only the provider's page naming the framework was checked; the document was not read.
 
 [View source / access information](https://niua.in/c-cube)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=niua_heat_resilient_cities_framework#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=niua_heat_resilient_cities_framework#compare)
 
 ## What decision it helps with
 
@@ -90,7 +90,7 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/niua_heat_resilient_cities_framework/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/niua_heat_resilient_cities_framework/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

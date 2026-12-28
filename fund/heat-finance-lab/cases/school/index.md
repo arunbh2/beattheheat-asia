@@ -1,5 +1,5 @@
 Title: Passive cooling in government schools · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/cases/school/
+Address: https://commonshade.asia/fund/heat-finance-lab/cases/school/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -15,7 +15,7 @@ Educational pilot. No independent professional review has taken place yet. Educa
 
 Illustrative practice · Fictional setting. Every figure is an invented exercise.
 
-[Open this case in the workspace](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=school) [Download its files](https://beattheheat.asia/fund/heat-finance-lab/downloads/#school)
+[Open this case in the workspace](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=school) [Download its files](https://commonshade.asia/fund/heat-finance-lab/downloads/#school)
 
 ## The case in brief
 
@@ -191,7 +191,7 @@ Move the case to a primary health clinic's waiting room. Patients replace pupils
 
 ## Where to go next
 
-- Which measures work together in a school?[See measures that work together, schools first](https://beattheheat.asia/solutions/together/)
+- Which measures work together in a school?[See measures that work together, schools first](https://commonshade.asia/solutions/together/)
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/cases/school/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/cases/school/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

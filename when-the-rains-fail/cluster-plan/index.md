@@ -1,11 +1,11 @@
 Title: What can we agree today?
-Address: https://beattheheat.asia/when-the-rains-fail/cluster-plan/
+Address: https://commonshade.asia/when-the-rains-fail/cluster-plan/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Take one village problem from what people saw to one next step: what is known, what waits, who has to agree and what to ask for. With a meeting guide and blank papers.
 
-[Act](https://beattheheat.asia/act/) · [When the rains fail](https://beattheheat.asia/when-the-rains-fail/)
+[Act](https://commonshade.asia/act/) · [When the rains fail](https://commonshade.asia/when-the-rains-fail/)
 
 # What can we agree today?
 
@@ -15,7 +15,7 @@ You need one phone, one person to read aloud, and paper. Pick one problem. It’
 
 The village, its people, amounts and dates are made up. Nothing here approves spending, and nothing you choose is kept or sent.
 
-[Print the two-page meeting guide](https://beattheheat.asia/print/cluster-meeting-guide/)
+[Print the two-page meeting guide](https://commonshade.asia/print/cluster-meeting-guide/)
 
 ## Which problem is closest to yours?
 
@@ -86,7 +86,7 @@ The repair itself | Not known | Not known | No price until someone finds the cau
 
 **Where the money stands**: The visit has no price yet, and neither does a repair. Upkeep of ₹15,000 a year still has nobody to pay it.
 
-[Which office to ask, and what paper](https://beattheheat.asia/when-the-rains-fail/who-can-act/#tank)
+[Which office to ask, and what paper](https://commonshade.asia/when-the-rains-fail/who-can-act/#tank)
 
 The animal feed will run out before more comes
 
@@ -131,7 +131,7 @@ Store repairs, transport, spoiled feed | 1 June 2027 | ₹9,000 | Not found yet.
 
 **The store, day by day**: Empty for 24 days, from 11 May to 3 June 2027. 24 quintals are missing on those days.
 
-[Which office to ask, and what paper](https://beattheheat.asia/when-the-rains-fail/who-can-act/#fodder)
+[Which office to ask, and what paper](https://commonshade.asia/when-the-rains-fail/who-can-act/#fodder)
 
 There’s a good order and no money to start
 
@@ -187,7 +187,7 @@ The women decided how to use it | Nobody has agreed how |
 
 Early money can shorten the wait. It can’t settle who does the work or who decides.
 
-[Which office to ask, and what paper](https://beattheheat.asia/when-the-rains-fail/who-can-act/#food)
+[Which office to ask, and what paper](https://commonshade.asia/when-the-rains-fail/who-can-act/#food)
 
 A free pump is on offer, and the well is low
 
@@ -227,7 +227,7 @@ Mending what leaks | Who pays |
 
 None of these is free. Ask who would do the work.
 
-[Which office to ask, and what paper](https://beattheheat.asia/when-the-rains-fail/who-can-act/#solar)
+[Which office to ask, and what paper](https://commonshade.asia/when-the-rains-fail/who-can-act/#solar)
 
 ## One problem, followed all the way
 
@@ -277,7 +277,7 @@ Seven parts, in the order they usually come up. You can stop after any of them. 
 - Busy and lean months
 - Who speaks to which office
 
-[What can be known about a place](https://beattheheat.asia/when-the-rains-fail/maharashtra/)[A year of work, month by month](https://beattheheat.asia/when-the-rains-fail/making-a-living/)
+[What can be known about a place](https://commonshade.asia/when-the-rains-fail/maharashtra/)[A year of work, month by month](https://commonshade.asia/when-the-rains-fail/making-a-living/)
 
 2. Finding out who is affected
 
@@ -307,7 +307,7 @@ Lists of names stay with the organisation, locked, never on a wall or on this si
 
 - National watershed guidelines ask for a baseline split by group, so a project can see what reached landless people, small farmers, women, and Scheduled Caste and Scheduled Tribe members. [Source and limit](#ev-baseline)
 
-[Who isn’t in the room? A one-page review](https://beattheheat.asia/print/community-inclusion-review/)
+[Who isn’t in the room? A one-page review](https://commonshade.asia/print/community-inclusion-review/)
 
 3. What the village has
 
@@ -339,7 +339,7 @@ If the organisation takes photos or map points, it asks first, says what they’
 
 - The Gram Panchayat keeps a register of the assets, and the fund goes through a social audit. [Source and limit](#ev-register)
 
-[Public maps of land and water, and what they can’t show](https://beattheheat.asia/cities/land-water-and-heat/)
+[Public maps of land and water, and what they can’t show](https://commonshade.asia/cities/land-water-and-heat/)
 
 4. Choosing, and saying no
 
@@ -369,7 +369,7 @@ If the organisation takes photos or map points, it asks first, says what they’
 - Under these guidelines the plan shows its work year by year and goes to the Gram Sabha before it is sent for approval. [Source and limit](#ev-sabha)
 - The same guidelines say a village plan has to set its own signs of success, and that these have to be measurable. [Source and limit](#ev-local)
 
-[What has to be true first](https://beattheheat.asia/plan/will-it-work-here/)[Agenda for a meeting with an office](https://beattheheat.asia/print/who-can-act-meeting/)
+[What has to be true first](https://commonshade.asia/plan/will-it-work-here/)[Agenda for a meeting with an office](https://commonshade.asia/print/who-can-act-meeting/)
 
 5. Writing it down
 
@@ -427,7 +427,7 @@ Every draft says “draft”. An office may ask for its own form.
 - Bill number, and who saw the goods
 - Difference from the plan, and why
 
-[Which office, and what paper](https://beattheheat.asia/when-the-rains-fail/who-can-act/)[Register of who pays for which part](https://beattheheat.asia/print/funding-register/)[What a late payment does to a family](https://beattheheat.asia/when-the-rains-fail/money-in-time/)
+[Which office, and what paper](https://commonshade.asia/when-the-rains-fail/who-can-act/)[Register of who pays for which part](https://commonshade.asia/print/funding-register/)[What a late payment does to a family](https://commonshade.asia/when-the-rains-fail/money-in-time/)
 
 7. After the project leaves
 
@@ -460,7 +460,7 @@ Complaints about abuse, threats or pressure never go in this log or a public mee
 - In 48 selected Gram Panchayats, 480 social audits of the rural jobs programme were due over five years. An official audit counted 25. [Source and limit](#ev-few)
 - Repeated social audits were good at finding problems, and they didn’t stop new ones. The authors point to what happens after a finding. [Source and limit](#ev-follow)
 
-[Who is still going without?](https://beattheheat.asia/when-the-rains-fail/recovery/)
+[Who is still going without?](https://commonshade.asia/when-the-rains-fail/recovery/)
 
 ## What stops a plan, and what it says then
 
@@ -482,29 +482,29 @@ Start with paper. The files are for whoever writes it up later.
 
 ### To print
 
-[What can we agree today? A guide for one meeting](https://beattheheat.asia/print/cluster-meeting-guide/)[Who does what, and when](https://beattheheat.asia/print/cluster-who-does-what/)[What it costs, and how far the money has got](https://beattheheat.asia/print/cluster-costs-and-money/)
+[What can we agree today? A guide for one meeting](https://commonshade.asia/print/cluster-meeting-guide/)[Who does what, and when](https://commonshade.asia/print/cluster-who-does-what/)[What it costs, and how far the money has got](https://commonshade.asia/print/cluster-costs-and-money/)
 
 ### To fill in on a computer
 
 Empty boxes. Your answers stay on your own device.
 
-- [All the blank files in one ZIP](https://beattheheat.asia/when-the-rains-fail/cluster-plan/downloads/blank-pack.zip)
-- [Short concept note (Word)](https://beattheheat.asia/when-the-rains-fail/cluster-plan/downloads/concept-note-blank.docx)
-- [Detailed draft (Word)](https://beattheheat.asia/when-the-rains-fail/cluster-plan/downloads/detailed-draft-blank.docx)
-- [Costs, money, roles and calendar (Excel)](https://beattheheat.asia/when-the-rains-fail/cluster-plan/downloads/costs-and-roles-blank.xlsx)
-- [Counts, measures and repairs (Excel)](https://beattheheat.asia/when-the-rains-fail/cluster-plan/downloads/follow-up-blank.xlsx)
+- [All the blank files in one ZIP](https://commonshade.asia/when-the-rains-fail/cluster-plan/downloads/blank-pack.zip)
+- [Short concept note (Word)](https://commonshade.asia/when-the-rains-fail/cluster-plan/downloads/concept-note-blank.docx)
+- [Detailed draft (Word)](https://commonshade.asia/when-the-rains-fail/cluster-plan/downloads/detailed-draft-blank.docx)
+- [Costs, money, roles and calendar (Excel)](https://commonshade.asia/when-the-rains-fail/cluster-plan/downloads/costs-and-roles-blank.xlsx)
+- [Counts, measures and repairs (Excel)](https://commonshade.asia/when-the-rains-fail/cluster-plan/downloads/follow-up-blank.xlsx)
 
 ### The made-up example, filled in
 
 Marked as made up on every page. Don’t send it to an office.
 
-- [The whole made-up example in one ZIP](https://beattheheat.asia/when-the-rains-fail/cluster-plan/downloads/made-up-pack.zip)
-- [Short concept note (Word)](https://beattheheat.asia/when-the-rains-fail/cluster-plan/downloads/made-up-concept-note.docx)
-- [Detailed draft (Word)](https://beattheheat.asia/when-the-rains-fail/cluster-plan/downloads/made-up-detailed-draft.docx)
-- [Costs, money, roles and calendar (Excel)](https://beattheheat.asia/when-the-rains-fail/cluster-plan/downloads/made-up-costs-and-roles.xlsx)
-- [The later review (Excel)](https://beattheheat.asia/when-the-rains-fail/cluster-plan/downloads/made-up-follow-up.xlsx)
+- [The whole made-up example in one ZIP](https://commonshade.asia/when-the-rains-fail/cluster-plan/downloads/made-up-pack.zip)
+- [Short concept note (Word)](https://commonshade.asia/when-the-rains-fail/cluster-plan/downloads/made-up-concept-note.docx)
+- [Detailed draft (Word)](https://commonshade.asia/when-the-rains-fail/cluster-plan/downloads/made-up-detailed-draft.docx)
+- [Costs, money, roles and calendar (Excel)](https://commonshade.asia/when-the-rains-fail/cluster-plan/downloads/made-up-costs-and-roles.xlsx)
+- [The later review (Excel)](https://commonshade.asia/when-the-rains-fail/cluster-plan/downloads/made-up-follow-up.xlsx)
 
-[Something was built? Ask who is still going without](https://beattheheat.asia/when-the-rains-fail/recovery/)
+[Something was built? Ask who is still going without](https://commonshade.asia/when-the-rains-fail/recovery/)
 
 ## What this page can’t do
 
@@ -533,7 +533,7 @@ Read the 10 findings
 
 ## Where to go next
 
-- Ready to go and look?[Prepare a short field visit](https://beattheheat.asia/plan/field-check/)
+- Ready to go and look?[Prepare a short field visit](https://commonshade.asia/plan/field-check/)
 
 ---
-Human edition: https://beattheheat.asia/when-the-rains-fail/cluster-plan/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/when-the-rains-fail/cluster-plan/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

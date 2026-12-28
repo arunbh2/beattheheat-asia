@@ -1,11 +1,11 @@
 Title: Humid heat · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Humid heat: Heat combined with high humidity, which limits how well sweat can cool the body.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of heat
 
@@ -25,34 +25,34 @@ Records classified with this term by a recorded decision: 53 in all. A classific
 
 ### Local practices (53)
 
-- [Air wells in terraced houses](https://beattheheat.asia/living-knowledge/air-well-terrace/)
+- [Air wells in terraced houses](https://commonshade.asia/living-knowledge/air-well-terrace/)
 The record's own heat_type field reads "humid", which the lookup maps to Humid heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Openings, eaves and stilts of the bahay kubo](https://beattheheat.asia/living-knowledge/bahay-kubo-strategies/)
+- [Openings, eaves and stilts of the bahay kubo](https://commonshade.asia/living-knowledge/bahay-kubo-strategies/)
 The record's own heat_type field reads "humid", which the lookup maps to Humid heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://beattheheat.asia/living-knowledge/brickfield-rest/)
+- [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://commonshade.asia/living-knowledge/brickfield-rest/)
 The record's own heat_type field reads "humid", which the lookup maps to Humid heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Traditional Bugis raised houses in South Sulawesi](https://beattheheat.asia/living-knowledge/bugis-raised-houses/)
+- [Traditional Bugis raised houses in South Sulawesi](https://commonshade.asia/living-knowledge/bugis-raised-houses/)
 The record's own heat_type field reads "humid", which the lookup maps to Humid heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Hearing about heat through official channels, social media and local authorities in central Viet Nam](https://beattheheat.asia/living-knowledge/central-vn-heat-info/)
+- [Hearing about heat through official channels, social media and local authorities in central Viet Nam](https://commonshade.asia/living-knowledge/central-vn-heat-info/)
 The record's own heat_type field reads "humid", which the lookup maps to Humid heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Light wells and open windows in Colombo's low-income high-rises, closed for privacy](https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/)
+- [Light wells and open windows in Colombo's low-income high-rises, closed for privacy](https://commonshade.asia/living-knowledge/colombo-lightwells-privacy/)
 The record's own heat_type field reads "humid", which the lookup maps to Humid heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://beattheheat.asia/living-knowledge/cool-roof-views-africa/)
+- [White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://commonshade.asia/living-knowledge/cool-roof-views-africa/)
 The record's own heat_type field reads "humid", which the lookup maps to Humid heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Double-height mud houses](https://beattheheat.asia/living-knowledge/double-height-mud-house/)
+- [Double-height mud houses](https://commonshade.asia/living-knowledge/double-height-mud-house/)
 The record's own heat_type field reads "humid", which the lookup maps to Humid heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/)
+- [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://commonshade.asia/living-knowledge/gambia-farm-shade/)
 The record's own heat_type field reads "humid", which the lookup maps to Humid heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drin](https://beattheheat.asia/living-knowledge/garment-line-water/)
+- [Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drin](https://commonshade.asia/living-knowledge/garment-line-water/)
 The record's own heat_type field reads "humid", which the lookup maps to Humid heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [River-breeze alleys and old houses in Hoi An](https://beattheheat.asia/living-knowledge/hoian-alleys-houses/)
+- [River-breeze alleys and old houses in Hoi An](https://commonshade.asia/living-knowledge/hoian-alleys-houses/)
 The record's own heat_type field reads "humid", which the lookup maps to Humid heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Feeding infants in hot weather: water supplements and exclusive breastfeeding](https://beattheheat.asia/living-knowledge/infant-feeding-heat/)
+- [Feeding infants in hot weather: water supplements and exclusive breastfeeding](https://commonshade.asia/living-knowledge/infant-feeding-heat/)
 The record's own heat_type field reads "humid", which the lookup maps to Humid heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 41 more in this group.
 
-Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
+Every record is listed in the [record index](https://commonshade.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -62,15 +62,15 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Ambient extreme heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000001/)
+- [Ambient extreme heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000001/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/)
-- [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/)
-- [Wet-bulb temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000022/)
+- [Dry heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/)
+- [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/)
+- [Wet-bulb temperature](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000022/)
 
 Narrower
 
@@ -87,7 +87,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/#dryhumid)
+- [The glossary entry](https://commonshade.asia/glossary/#dryhumid)
 
 ## What this edition does not answer yet
 
@@ -106,7 +106,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -116,7 +116,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/), identifier CS-C-000004
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000004&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000004 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000004&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000004 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

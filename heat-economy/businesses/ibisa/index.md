@@ -1,5 +1,5 @@
 Title: IBISA: heat insurance
-Address: https://beattheheat.asia/heat-economy/businesses/ibisa/
+Address: https://commonshade.asia/heat-economy/businesses/ibisa/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -11,7 +11,7 @@ The heat economy · Heat insurance
 
 Parametric insurance design/platform services, including Ushma Kavach for heat-related dairy risk.
 
-**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
+**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://commonshade.asia/join/).
 
 Each listing says what the business offers in its own words, who buys and uses it, who pays, and the questions to ask. Nothing here is tested by Common Shade, and being listed is not a recommendation.
 
@@ -55,7 +55,7 @@ Not found in the sources read.
 
 #### Can help break
 
-[The farm-debt loop](https://beattheheat.asia/story/#loop-farmdebt) · [The protection-gap loop](https://beattheheat.asia/story/#loop-protection)
+[The farm-debt loop](https://commonshade.asia/story/#loop-farmdebt) · [The protection-gap loop](https://commonshade.asia/story/#loop-protection)
 
 #### Website
 
@@ -96,13 +96,13 @@ The questions are Common Shade's suggestions, drawn from the evidence above.
 
 ## Connected on Common Shade
 
-[India: country snapshot](https://beattheheat.asia/countries/india/) · [Other businesses: Heat insurance](https://beattheheat.asia/heat-economy/businesses/#g-heat-insurance) · [IBISA in the heat network](https://beattheheat.asia/heat-network/#ibisa) · [Ideas for businesses and services](https://beattheheat.asia/heat-economy/opportunities/) · [Funding and support](https://beattheheat.asia/heat-economy/money/)
+[India: country snapshot](https://commonshade.asia/countries/india/) · [Other businesses: Heat insurance](https://commonshade.asia/heat-economy/businesses/#g-heat-insurance) · [IBISA in the heat network](https://commonshade.asia/heat-network/#ibisa) · [Ideas for businesses and services](https://commonshade.asia/heat-economy/opportunities/) · [Funding and support](https://commonshade.asia/heat-economy/money/)
 
-[← All businesses](https://beattheheat.asia/heat-economy/businesses/#ibisa)
+[← All businesses](https://commonshade.asia/heat-economy/businesses/#ibisa)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/heat-economy/businesses/ibisa/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-economy/businesses/ibisa/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

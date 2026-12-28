@@ -5,7 +5,7 @@
 - Reporting period: 1 to 15 November 2026
 - Evidence cut-off: 15 November 2026
 - Published: 16 November 2026
-- Stable link: https://beattheheat.asia/whats-new/2026-11/
+- Stable link: https://commonshade.asia/whats-new/2026-11/
 
 ## The argument
 
@@ -132,7 +132,7 @@ Revisiting the October 2026 question (How do heat-health pilots in Southeast Asi
 
 Signals now tracks each commitment deliverable by deliverable, with what the evidence confirms. Every city page has heat today and heat over time, with a check that withdrew Bangkok's daytime trends after a change at the station. A policy brief sets out how social security could cushion lost work in the heat.
 
-The full record of changes: https://beattheheat.asia/growing/
+The full record of changes: https://commonshade.asia/growing/
 
 ## Sources
 
@@ -147,4 +147,4 @@ The full record of changes: https://beattheheat.asia/growing/
 - 16 November 2026, published: First published.
 
 ---
-Common Shade, CC BY 4.0. Written from checked records; Common Shade's reading is labelled as interpretation. Corrections: https://beattheheat.asia/corrections/
+Common Shade, CC BY 4.0. Written from checked records; Common Shade's reading is labelled as interpretation. Corrections: https://commonshade.asia/corrections/

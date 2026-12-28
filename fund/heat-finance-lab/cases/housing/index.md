@@ -1,5 +1,5 @@
 Title: Affordable cooling for low-income housing · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/cases/housing/
+Address: https://commonshade.asia/fund/heat-finance-lab/cases/housing/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -15,7 +15,7 @@ Educational pilot. No independent professional review has taken place yet. Educa
 
 Illustrative practice · Fictional setting. Every figure is an invented exercise.
 
-[Open this case in the workspace](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=housing) [Download its files](https://beattheheat.asia/fund/heat-finance-lab/downloads/#housing)
+[Open this case in the workspace](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=housing) [Download its files](https://commonshade.asia/fund/heat-finance-lab/downloads/#housing)
 
 ## The case in brief
 
@@ -192,7 +192,7 @@ Move the case to rooftop solar on a rented commercial block. Shopkeepers replace
 
 ## Where to go next
 
-- How do passive cooling and air conditioning compare for homes?[Read the cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- How do passive cooling and air conditioning compare for homes?[Read the cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/cases/housing/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/cases/housing/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

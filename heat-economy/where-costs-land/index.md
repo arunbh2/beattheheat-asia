@@ -1,5 +1,5 @@
 Title: Where heat's costs land
-Address: https://beattheheat.asia/heat-economy/where-costs-land/
+Address: https://commonshade.asia/heat-economy/where-costs-land/
 Updated: 2026-12-05
 Licence: CC BY 4.0
 
@@ -1459,9 +1459,9 @@ Grouped by who ends up carrying the cost, as Common Shade reads each record.
 - Protections whose running costs no one is named to pay.
 - Tools for a worker organisation, a city, an employer and a funder to work through their own figures.
 
-[Download the records (CSV)](https://beattheheat.asia/heat-economy/data/costs-land.csv) · [JSON, with the role ledger](https://beattheheat.asia/heat-economy/data/costs-land.json)
+[Download the records (CSV)](https://commonshade.asia/heat-economy/data/costs-land.csv) · [JSON, with the role ledger](https://commonshade.asia/heat-economy/data/costs-land.json)
 
-Each record cites a claim whose quoted words were found in its source; a record whose evidence has not been found in its source is held back. 1 record is held back. Related: [paying for heat protection](https://beattheheat.asia/paying-for-protection/), [rest without losing income](https://beattheheat.asia/rest-without-losing-income/), [who could help a household through a hot season](https://beattheheat.asia/social-protection/), [what lets people use a practice](https://beattheheat.asia/living-knowledge/conditions/).
+Each record cites a claim whose quoted words were found in its source; a record whose evidence has not been found in its source is held back. 1 record is held back. Related: [paying for heat protection](https://commonshade.asia/paying-for-protection/), [rest without losing income](https://commonshade.asia/rest-without-losing-income/), [who could help a household through a hot season](https://commonshade.asia/social-protection/), [what lets people use a practice](https://commonshade.asia/living-knowledge/conditions/).
 
 ---
-Human edition: https://beattheheat.asia/heat-economy/where-costs-land/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-economy/where-costs-land/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

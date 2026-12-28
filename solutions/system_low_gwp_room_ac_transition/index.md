@@ -1,11 +1,11 @@
 Title: Transition to purpose-designed low-GWP room AC
-Address: https://beattheheat.asia/solutions/system_low_gwp_room_ac_transition/
+Address: https://commonshade.asia/solutions/system_low_gwp_room_ac_transition/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Selecting purpose-designed low-GWP refrigerant equipment reduces the climate consequence of refrigerant leakage relative to high-GWP alternatives.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Active cooling
+[Solutions library](https://commonshade.asia/solutions/) · Active cooling
 
 # Transition to purpose-designed low-GWP room AC
 
@@ -122,19 +122,19 @@ Recheck hourly climate, building load, ventilation, occupancy, water/power suppl
 
 **Uncertain:** Long-term thermal/health impacts, installed lifecycle cost and access for the poorest require place-specific evidence.
 
-On the map, it can help break: [The global cooling loop](https://beattheheat.asia/story/#loop-global) · [The melting-ice loop](https://beattheheat.asia/story/#loop-ice)
+On the map, it can help break: [The global cooling loop](https://commonshade.asia/story/#loop-global) · [The melting-ice loop](https://commonshade.asia/story/#loop-ice)
 
-Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+Related practical actions: [Homes](https://commonshade.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://commonshade.asia/practical/#practical-work) · [Schools and childcare](https://commonshade.asia/practical/#practical-schools) · [Health facilities](https://commonshade.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=system_low_gwp_room_ac_transition)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=system_low_gwp_room_ac_transition)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible); [Health facility](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [School and childcare](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible); [Health facility](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000041/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/system_low_gwp_room_ac_transition/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/system_low_gwp_room_ac_transition/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

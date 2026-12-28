@@ -1,5 +1,5 @@
 Title: Cooling options by place, and what keeps them working | Common Shade
-Address: https://beattheheat.asia/cooling-options/
+Address: https://commonshade.asia/cooling-options/
 Updated: 2026-12-20
 Licence: CC BY 4.0
 
@@ -11,15 +11,15 @@ Cooling for workplaces and rest points, with what keeps it working.
 
 **Read first:** [Work](#work)
 
-**Then:** [Compare solutions](https://beattheheat.asia/solutions/)
+**Then:** [Compare solutions](https://commonshade.asia/solutions/)
 
-[Next stop: Who offers it?](https://beattheheat.asia/heat-economy/businesses/)
+[Next stop: Who offers it?](https://commonshade.asia/heat-economy/businesses/)
 
 # Cooling options by place, and what keeps them working
 
 What to build or change where people are: homes, outdoor work, schools, markets, waiting areas, heat with waterlogging and greening where water is short. With what keeps each option working, rough costs and the traps to avoid.
 
-[Open the interactive cooling options](https://beattheheat.asia/story/#cooling)
+[Open the interactive cooling options](https://commonshade.asia/story/#cooling)
 Costs are rough planning ranges for early budgeting, not quotes. They are Indian prices, from a practitioner’s planning workbook, shown in US dollars at about ₹95 to US$1 (mid-2026) with the rupee range alongside. India has some of the lowest building prices in Asia, so expect most Southeast Asian cities to pay more: see the regional prices below. Where a public figure exists, it is linked. Where no range is solid enough to share, the card says so: get local quotes.
 
 ## Homes
@@ -233,7 +233,7 @@ A heat warning gives one number: the air temperature in the shade. A family unde
 
 Indoors is not always hotter at midday: in an experiment in The Gambia, metal-roofed houses were about 1.4 °C cooler than the outdoor shade by day, but warmer at night. The danger is nights that do not cool. [Malaria Journal, 2021: roof colour and indoor temperature in rural Gambia](https://malariajournal.biomedcentral.com/articles/10.1186/s12936-021-03951-4)
 
-**For heat plans:** Heat warnings measure the street. Heat plans can protect the room too: count indoor and night-time heat, warn for hot nights, and pay for cooler roofs where people sleep. [Watch the film (1:25)](https://beattheheat.asia/media/films/four-heats-in-a-home.mp4)
+**For heat plans:** Heat warnings measure the street. Heat plans can protect the room too: count indoor and night-time heat, warn for hot nights, and pay for cooler roofs where people sleep. [Watch the film (1:25)](https://commonshade.asia/media/films/four-heats-in-a-home.mp4)
 
 ## What cooling costs elsewhere in the region
 
@@ -280,11 +280,11 @@ Cool roofs in low-income homes | Ahmedabad | 16 slum households, 4 to 10 October
 
 Programmes and calls in the funding dataset whose published remit touches this topic. A programme is not an open call; each record says how it can be reached.
 
-- [The Liveability Challenge 2027: Cool Earth](https://beattheheat.asia/opportunities/opp-liveability-cool-earth-2027/) Open · Prize or challenge
-- [ClimaFii Alliance, third cohort (India)](https://beattheheat.asia/opportunities/opp-climafii-india-cohort3-2027/) Open · Accelerator or support programme
-- [10th Global District Energy Climate Awards 2027](https://beattheheat.asia/opportunities/opp-gdeca-2027/) Open · Prize or challenge
+- [The Liveability Challenge 2027: Cool Earth](https://commonshade.asia/opportunities/opp-liveability-cool-earth-2027/) Open · Prize or challenge
+- [ClimaFii Alliance, third cohort (India)](https://commonshade.asia/opportunities/opp-climafii-india-cohort3-2027/) Open · Accelerator or support programme
+- [10th Global District Energy Climate Awards 2027](https://commonshade.asia/opportunities/opp-gdeca-2027/) Open · Prize or challenge
 
-[Open calls on this topic](https://beattheheat.asia/opportunities/?view=funding&theme=cooling) · [The funding landscape](https://beattheheat.asia/heat-economy/money/#landscape) · [Jobs and consultancies](https://beattheheat.asia/opportunities/?view=jobs)
+[Open calls on this topic](https://commonshade.asia/opportunities/?view=funding&theme=cooling) · [The funding landscape](https://commonshade.asia/heat-economy/money/#landscape) · [Jobs and consultancies](https://commonshade.asia/opportunities/?view=jobs)
 
 ---
-Human edition: https://beattheheat.asia/cooling-options/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cooling-options/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

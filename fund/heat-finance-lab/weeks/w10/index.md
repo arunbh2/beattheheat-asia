@@ -1,5 +1,5 @@
 Title: W10 What does catalytic capital unlock? · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w10/
+Address: https://commonshade.asia/fund/heat-finance-lab/weeks/w10/
 Updated: 2026-12-16
 Licence: CC BY 4.0
 
@@ -13,7 +13,7 @@ Name a specific barrier and test whether a subsidy is needed, how much and for h
 
 Educational pilot. No independent professional review has taken place yet. Educational material, not financial, tax or legal advice. Illustrative figures are not prices, benchmarks or lender terms. Real decisions need local review.
 
-Online · 90 minutes of instruction and 210 of application · Practice case: [Affordable cooling for low-income housing](https://beattheheat.asia/fund/heat-finance-lab/cases/housing/)
+Online · 90 minutes of instruction and 210 of application · Practice case: [Affordable cooling for low-income housing](https://commonshade.asia/fund/heat-finance-lab/cases/housing/)
 
 ## Understand it
 
@@ -41,13 +41,13 @@ A ratio shows money arrived together; it does not show the support made the diff
 
 **Predict first:** Predict the owner's NPV with a fee, and how many households are worse off.
 
-**Then run it:** Switch the fee on in the housing workspace and read every ledger. [Open the housing case](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=housing)
+**Then run it:** Switch the fee on in the housing workspace and read every ledger. [Open the housing case](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=housing)
 
 **Reverse one assumption:** Find the fee that brings the owner to zero, and read the tenants' ledger at that fee.
 
 ## Apply it elsewhere
 
-Write an additionality note for a clean project. [Open a clean project](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
+Write an additionality note for a clean project. [Open a clean project](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
 
 What changes:
 
@@ -107,4 +107,4 @@ Independent work: Compare support options | application | 90 | Additionality not
 Transfer exercise: Resilient housing transfer task | application | 60 | Transfer note | L, R |
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/weeks/w10/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/weeks/w10/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,11 +1,11 @@
 Title: Maharashtra: what can we establish about a place?
-Address: https://beattheheat.asia/when-the-rains-fail/maharashtra/
+Address: https://commonshade.asia/when-the-rains-fail/maharashtra/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > What public records say about drought orders and Scheduled Areas in the talukas of eleven districts, and what still has to be asked there.
 
-[When the rains fail](https://beattheheat.asia/when-the-rains-fail/)
+[When the rains fail](https://commonshade.asia/when-the-rains-fail/)
 
 # Maharashtra: what can we establish about a place?
 
@@ -298,13 +298,13 @@ Korchi isn’t named in the orders we read, so its status is not verified for th
 - Ask to see it working, or for a date when it last did.
 - Ask when it last stopped, for how long, and what people did.
 
-[Print the place enquiry](https://beattheheat.asia/print/place-enquiry/) · [Land, water and heat: prepare a field brief](https://beattheheat.asia/cities/land-water-and-heat/)
+[Print the place enquiry](https://commonshade.asia/print/place-enquiry/) · [Land, water and heat: prepare a field brief](https://commonshade.asia/cities/land-water-and-heat/)
 
 ## Take the table with you
 
 The download holds the order, its date and the Scheduled Area column, with a list of what each column means. The government’s village and taluka codes sit behind a check we didn’t pass, so that column reads “not recorded”.
 
-[Download the table (CSV)](https://beattheheat.asia/when-the-rains-fail/maharashtra/places.csv)
+[Download the table (CSV)](https://commonshade.asia/when-the-rains-fail/maharashtra/places.csv)
 
 Column | What it means |
 place_id | Our own id for the row. It isn’t a government code. |
@@ -346,7 +346,7 @@ An order counts for six months from its date and then moves to “over six month
 
 ## Where to go next
 
-- How is heat changing in these districts?[Open Maharashtra, district by district](https://beattheheat.asia/atlas/india/maharashtra/)
+- How is heat changing in these districts?[Open Maharashtra, district by district](https://commonshade.asia/atlas/india/maharashtra/)
 
 ---
-Human edition: https://beattheheat.asia/when-the-rains-fail/maharashtra/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/when-the-rains-fail/maharashtra/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

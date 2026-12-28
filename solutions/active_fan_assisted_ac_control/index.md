@@ -1,11 +1,11 @@
 Title: Coordinated fans and higher-setpoint air conditioning
-Address: https://beattheheat.asia/solutions/active_fan_assisted_ac_control/
+Address: https://commonshade.asia/solutions/active_fan_assisted_ac_control/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Fans provide local air movement while AC removes heat and moisture; coordinated operation can reduce compressor demand when users remain adequately…
 
-[Solutions library](https://beattheheat.asia/solutions/) · Active cooling
+[Solutions library](https://commonshade.asia/solutions/) · Active cooling
 
 # Coordinated fans and higher-setpoint air conditioning
 
@@ -73,7 +73,7 @@ Possible owner, employer, public-building operator or subsidy programme; no comm
 
 Check whether women, older people, people with disabilities and tenants can control airflow and access a cooler space. Do not substitute comfort for physiological protection or use a fan to justify higher workloads. Account for noise, guards and repair access.
 
-**Cooling tier: Low-energy active.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
+**Cooling tier: Low-energy active.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://commonshade.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -133,19 +133,19 @@ Hot-climate building and laboratory findings would ideally be matched to climate
 
 **Uncertain:** Standalone safety, local affordability and performance in severe heat for each intended user.
 
-On the map, it can help break: [The cooling trap](https://beattheheat.asia/story/#loop-cooling)
+On the map, it can help break: [The cooling trap](https://commonshade.asia/story/#loop-cooling)
 
-Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
+Related practical actions: [Homes](https://commonshade.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://commonshade.asia/practical/#practical-work) · [Schools and childcare](https://commonshade.asia/practical/#practical-schools) · [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=active_fan_assisted_ac_control)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=active_fan_assisted_ac_control)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible); [Fan](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [School and childcare](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible); [Fan](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000116/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/active_fan_assisted_ac_control/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/active_fan_assisted_ac_control/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

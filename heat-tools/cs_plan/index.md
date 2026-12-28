@@ -1,5 +1,5 @@
 Title: Common Shade: Plan a response: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/cs_plan/
+Address: https://commonshade.asia/heat-tools/cs_plan/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -17,8 +17,8 @@ This is one of Common Shade's own pages, listed as a next step. It is not an ind
 
 **Important limit:** Named roles are proposals until agreed; completion does not establish funding or readiness.
 
-[Open Plan a response](https://beattheheat.asia/plan/)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=cs_plan#compare)
+[Open Plan a response](https://commonshade.asia/plan/)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=cs_plan#compare)
 
 ## What decision it helps with
 
@@ -82,7 +82,7 @@ Air temperature, surface temperature, heat index, WBGT and UTCI measure differen
 
 ## Sources, and what was actually reviewed
 
-- [Plan a response](https://beattheheat.asia/plan/) Common Shade · Public description reviewed · accessed 2026-11-10
+- [Plan a response](https://commonshade.asia/plan/) Common Shade · Public description reviewed · accessed 2026-11-10
 Public description or selected documentation only; no complete scientific validation or live tool execution.
 
 Provider description plus editorial categorisation; not independent certification. Reviewed on 2026-11-10; next review due 2026-12-10.
@@ -91,14 +91,14 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## Illustrative workflows it appears in
 
-- [An Indian city preparing its heat plan](https://beattheheat.asia/heat-tools/#path-india-city)
-- [A team considering shade for a market](https://beattheheat.asia/heat-tools/#path-cooler-market)
-- [A funder assessing a heat proposal](https://beattheheat.asia/heat-tools/#path-funding-diligence)
-- [I need to prepare for El Niño-related seasonal risk](https://beattheheat.asia/heat-tools/#path-enso-season)
+- [An Indian city preparing its heat plan](https://commonshade.asia/heat-tools/#path-india-city)
+- [A team considering shade for a market](https://commonshade.asia/heat-tools/#path-cooler-market)
+- [A funder assessing a heat proposal](https://commonshade.asia/heat-tools/#path-funding-diligence)
+- [I need to prepare for El Niño-related seasonal risk](https://commonshade.asia/heat-tools/#path-enso-season)
 
 ## What to do next
 
-Carry what you learn into [Plan a response](https://beattheheat.asia/plan/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Plan a response](https://commonshade.asia/plan/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/cs_plan/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/cs_plan/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

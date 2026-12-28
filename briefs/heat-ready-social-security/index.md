@@ -1,5 +1,5 @@
 Title: Heat-ready social security
-Address: https://beattheheat.asia/briefs/heat-ready-social-security/
+Address: https://commonshade.asia/briefs/heat-ready-social-security/
 Updated: 2026-11-30
 Licence: CC BY 4.0
 
@@ -11,7 +11,7 @@ Policy brief · November 2026
 
 When it is too hot to work, a day off can mean a day without income. What social security systems in Asia and elsewhere already do to cushion that choice, the traps to avoid, and options a government could take up, step by step.
 
-Common Shade · beattheheat.asia · Free to use under CC BY 4.0 · Part of [Who could help a household through a hot season](https://beattheheat.asia/social-protection/) ·
+Common Shade · commonshade.asia · Free to use under CC BY 4.0 · Part of [Who could help a household through a hot season](https://commonshade.asia/social-protection/) ·
 
 ## In brief
 
@@ -154,7 +154,7 @@ In two to five years | Tag heat spending in medium-term budgets; weight energy s
 
 ## What is not here yet
 
-The policy note and the session it draws on cited more figures than this brief shows. Several could not be traced to a public source that our checker could open, or the page did not hold the number: among them the results of a 2026 cash pilot in Thailand, South Korea's 2026 season results, workplace accident rates in the heat, heating and cooling support in the United States, and returns on prevention spending. Field stories told at the session are held back until they are published. They can be added when a source is found; the list is in the [claims ledger](https://beattheheat.asia/research/2026-11/csd9-heat/ledger.md).
+The policy note and the session it draws on cited more figures than this brief shows. Several could not be traced to a public source that our checker could open, or the page did not hold the number: among them the results of a 2026 cash pilot in Thailand, South Korea's 2026 season results, workplace accident rates in the heat, heating and cooling support in the United States, and returns on prevention spending. Field stories told at the session are held back until they are published. They can be added when a source is found; the list is in the [claims ledger](https://commonshade.asia/research/2026-11/csd9-heat/ledger.md).
 
 ## How this brief was made
 
@@ -162,7 +162,7 @@ The brief grew from Common Shade's policy note on social security and heat, and 
 
 ## How to cite
 
-Common Shade. *Heat-ready social security: protecting income when it is too hot to work.* Policy brief, November 2026. beattheheat.asia/briefs/heat-ready-social-security/
+Common Shade. *Heat-ready social security: protecting income when it is too hot to work.* Policy brief, November 2026. commonshade.asia/briefs/heat-ready-social-security/
 
 ## Sources
 
@@ -204,4 +204,4 @@ Common Shade. *Heat-ready social security: protecting income when it is too hot 
 - Asia [Daily Tribune, 2026: DOLE sets compensation rules for heat-related illnesses](https://tribune.net.ph/2026/10/24/dole-sets-compensation-rules-for-heat-related-illnesses)
 
 ---
-Human edition: https://beattheheat.asia/briefs/heat-ready-social-security/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/briefs/heat-ready-social-security/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

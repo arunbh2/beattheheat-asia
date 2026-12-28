@@ -1,5 +1,5 @@
 Title: Common Shade: Where will the water and shade come from?: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/cs_land_water_guide/
+Address: https://commonshade.asia/heat-tools/cs_land_water_guide/
 Updated: 2026-10-01
 Licence: CC BY 4.0
 
@@ -17,8 +17,8 @@ This is one of Common Shade's own pages, listed as a next step. It is not an ind
 
 **Important limit:** Says what to ask, not what the answer is. It holds no water supply figures for a site.
 
-[Open Where will the water and shade come from?](https://beattheheat.asia/cities/land-water-and-heat/)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=cs_land_water_guide#compare)
+[Open Where will the water and shade come from?](https://commonshade.asia/cities/land-water-and-heat/)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=cs_land_water_guide#compare)
 
 ## What decision it helps with
 
@@ -83,7 +83,7 @@ Air temperature, surface temperature, heat index, WBGT and UTCI measure differen
 
 ## Sources, and what was actually reviewed
 
-- [Where will the water and shade come from?](https://beattheheat.asia/cities/land-water-and-heat/) Common Shade · Public description reviewed · accessed 2026-12-23
+- [Where will the water and shade come from?](https://commonshade.asia/cities/land-water-and-heat/) Common Shade · Public description reviewed · accessed 2026-12-23
 Common Shade's own page.
 
 Editorial categorisation of a Common Shade page. Reviewed on 2026-12-23; next review due 2027-03-23.
@@ -92,7 +92,7 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [Where will the water and shade come from?](https://beattheheat.asia/cities/land-water-and-heat/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Where will the water and shade come from?](https://commonshade.asia/cities/land-water-and-heat/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/cs_land_water_guide/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/cs_land_water_guide/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

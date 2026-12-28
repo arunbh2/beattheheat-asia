@@ -1,11 +1,11 @@
 Title: Private capital and extreme heat: what investors price, and what they cannot yet see
-Address: https://beattheheat.asia/fund/private-capital/
+Address: https://commonshade.asia/fund/private-capital/
 Updated: 2026-12-14
 Licence: CC BY 4.0
 
 > How asset owners, infrastructure and venture investors, development finance and reinsurers see extreme heat in South and Southeast Asia, line by line in their own checked words, with Common Shade's reading of what markets do not yet see, labelled proposals and every document with its check.
 
-[Fund Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
+[Fund Institutional and system lenses](https://commonshade.asia/understand/#lenses)
 
 # Private capital and extreme heat: what investors price, and what they cannot yet see
 
@@ -19,7 +19,7 @@ In short
 
 What do investors price when it comes to extreme heat, and what do they miss? Asset owners, infrastructure and venture investors, development finance and reinsurers, in their own checked words, with a tool showing where heat enters an investment. Nothing here is financial advice.
 
-[Open in WhatsApp](https://wa.me/?text=What%20do%20investors%20price%20when%20it%20comes%20to%20extreme%20heat%2C%20and%20what%20do%20they%20miss%3F%20Asset%20owners%2C%20infrastructure%20and%20venture%20investors%2C%20development%20finance%20and%20reinsurers%2C%20in%20their%20own%20checked%20words%2C%20with%20a%20tool%20showing%20where%20heat%20enters%20an%20investment.%20Nothing%20here%20is%20financial%20advice.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Ffund%2Fprivate-capital%2F)[Print a two-page sheet](https://beattheheat.asia/print/private-capital/)
+[Open in WhatsApp](https://wa.me/?text=What%20do%20investors%20price%20when%20it%20comes%20to%20extreme%20heat%2C%20and%20what%20do%20they%20miss%3F%20Asset%20owners%2C%20infrastructure%20and%20venture%20investors%2C%20development%20finance%20and%20reinsurers%2C%20in%20their%20own%20checked%20words%2C%20with%20a%20tool%20showing%20where%20heat%20enters%20an%20investment.%20Nothing%20here%20is%20financial%20advice.%0A%0Ahttps%3A%2F%2Fcommonshade.asia%2Ffund%2Fprivate-capital%2F)[Print a two-page sheet](https://commonshade.asia/print/private-capital/)
 
 On this page
 
@@ -79,10 +79,10 @@ Planned capacity and proven business models are not the same thing; the document
 
 Common Shade's reading, not the documents'
 
-- Capital moves where heat threatens a contract: a building's power bill, a cold store's spoiled stock, a factory's lost output. Losses that fall in homes and informal work, a worker's lost day or a clinic visit, produce no cash flow to finance against. [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/) · [Businesses offering protection from heat](https://beattheheat.asia/heat-economy/businesses/)
-- Even where cooling pays for itself within a few years, smaller suppliers may lack long-term local-currency loans, and the buyers who would gain from cooler factories are rarely the ones asked to pay. [Market heat](https://beattheheat.asia/market-heat/) · [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
-- Cooling bought without passive design and clean power can push heat and peak demand onto the streets and homes around it. What protects one building is not always what protects a neighbourhood. [Solutions library](https://beattheheat.asia/solutions/) · [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/)
-- Concessional and public money often takes the first risk so private money can follow. Where it does, who benefits, and who keeps the protection running, is worth asking each time. [Heat Opportunities](https://beattheheat.asia/opportunities/) · [Money for heat resilience](https://beattheheat.asia/heat-economy/money/)
+- Capital moves where heat threatens a contract: a building's power bill, a cold store's spoiled stock, a factory's lost output. Losses that fall in homes and informal work, a worker's lost day or a clinic visit, produce no cash flow to finance against. [Where heat's costs land](https://commonshade.asia/heat-economy/where-costs-land/) · [Businesses offering protection from heat](https://commonshade.asia/heat-economy/businesses/)
+- Even where cooling pays for itself within a few years, smaller suppliers may lack long-term local-currency loans, and the buyers who would gain from cooler factories are rarely the ones asked to pay. [Market heat](https://commonshade.asia/market-heat/) · [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/)
+- Cooling bought without passive design and clean power can push heat and peak demand onto the streets and homes around it. What protects one building is not always what protects a neighbourhood. [Solutions library](https://commonshade.asia/solutions/) · [Cooling India, read for action](https://commonshade.asia/cooling-investment-india/)
+- Concessional and public money often takes the first risk so private money can follow. Where it does, who benefits, and who keeps the protection running, is worth asking each time. [Heat Opportunities](https://commonshade.asia/opportunities/) · [Money for heat resilience](https://commonshade.asia/heat-economy/money/)
 
 ## Proposals, not findings
 
@@ -133,27 +133,27 @@ Every country's figures are listed below; with JavaScript on, choose one.
 - **Access to electricity:** 100% (2024) World Bank. A connection, not hours of supply or enough power to run cooling.
 - **Urban population:** 62.8% (2025) World Bank. Each country defines urban in its own way.
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/) · [Country snapshots](https://commonshade.asia/countries/)
 
 ## Moving now
 
 Developments Common Shade follows on Signals under Corporate ESG and reporting and Cooling, newest step first, each with how far its evidence reaches.
 
-- [The EU narrows its corporate due diligence directive](https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026) Adopted, reported · latest development February 2026
-- [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
-- [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
+- [The EU narrows its corporate due diligence directive](https://commonshade.asia/signals/#sig-eu-omnibus-csddd-2026) Adopted, reported · latest development February 2026
+- [Indonesia's bank climate risk assessment](https://commonshade.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
+- [Singapore extends most climate reporting timelines](https://commonshade.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
 
-- [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
-- [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
-- [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
+- [EESL's efficient fans and air conditioners](https://commonshade.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
+- [Green public procurement for room air conditioners in ASEAN](https://commonshade.asia/signals/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
+- [Haryana's first cold-chain development policy](https://commonshade.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
 
-[Corporate ESG and reporting on Signals](https://beattheheat.asia/signals/?topic=esg) · [Cooling on Signals](https://beattheheat.asia/signals/?topic=cooling)
+[Corporate ESG and reporting on Signals](https://commonshade.asia/signals/?topic=esg) · [Cooling on Signals](https://commonshade.asia/signals/?topic=cooling)
 
 ## Open questions
 
 What the documents read here do not yet measure. Each question is also on the learning agenda, dated, with what could answer it.
 
-- When cooling is financed for one building or site, what happens to heat and evening power demand in the streets and homes around it? What there is: Project records count cooling delivered on site; effects beyond the site are not measured in the documents read. · [On the learning agenda](https://beattheheat.asia/evidence-map/#q-cooling-spillover)
+- When cooling is financed for one building or site, what happens to heat and evening power demand in the streets and homes around it? What there is: Project records count cooling delivered on site; effects beyond the site are not measured in the documents read. · [On the learning agenda](https://commonshade.asia/evidence-map/#q-cooling-spillover)
 
 ## Limits
 
@@ -162,11 +162,11 @@ What the documents read here do not yet measure. Each question is also on the le
 - Figures stay in their source's frame and currency: an allocation is not spending, a target is not an outcome, a fund's size is not money reaching people, and none is added to another or converted.
 - Places, institutions, funds and companies are not compared or ranked, and no document is a measure of a country's preparedness.
 
-The other lenses on money: [Public finance and procurement](https://beattheheat.asia/fund/public-finance/) · [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/) · Read beside this: [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) · [Heat Opportunities](https://beattheheat.asia/opportunities/) · [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/) · [Institutional and system lenses](https://beattheheat.asia/understand/#lenses) · [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
+The other lenses on money: [Public finance and procurement](https://commonshade.asia/fund/public-finance/) · [Banks, microfinance and regulators](https://commonshade.asia/fund/banks-regulators/) · Read beside this: [Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/) · [Heat Opportunities](https://commonshade.asia/opportunities/) · [Heat as an economic risk, read for action](https://commonshade.asia/heat-economic-risk/) · [Institutional and system lenses](https://commonshade.asia/understand/#lenses) · [Corporate ESG and supply chains](https://commonshade.asia/understand/corporate-esg/)
 
 ## The documents, checked one by one
 
-Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 11 of 11 are checked so far; the list is also [open data](https://beattheheat.asia/data/static/finance-and-banking-sources.json).
+Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 11 of 11 are checked so far; the list is also [open data](https://commonshade.asia/data/static/finance-and-banking-sources.json).
 
 - [Will India get too hot to work?](https://www.mckinsey.com/capabilities/sustainability/our-insights/will-india-get-too-hot-to-work) McKinsey Global Institute (MGI) · 2020 · Independent · Opened and checked
 - [Integrating Climate Adaptation into Physical Risk Models](https://www.gic.com.sg/thinkspace/sustainability/integrating-climate-adaptation-into-physical-risk-models/) GIC & S&P Global Sustainable1 · 2024 · Independent · Opened and checked
@@ -181,4 +181,4 @@ Every document behind this page, with its kind. A document is linked once it ope
 - [Six Seasons, Four Summers: Extreme Heat and Garment Factory Adaptation in Bangladesh](https://www.ilr.cornell.edu/sites/default/files-d8/2026-09/gli-six-seasons-four-summers-executive-summary-sep-2026.pdf) Cornell Global Labor Institute (GLI) & Schroders · 2026 · Independent · Opened and checked
 
 ---
-Human edition: https://beattheheat.asia/fund/private-capital/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/private-capital/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

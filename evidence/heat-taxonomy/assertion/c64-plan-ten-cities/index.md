@@ -1,17 +1,17 @@
 Title: Ten urban heat action plans in India were studied for how heat risk is… · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-plan-ten-cities/
+Address: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-plan-ten-cities/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Ten urban heat action plans in India were studied for how heat risk is governed.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Evidence statement
 
 # Ten urban heat action plans in India were studied for how heat risk is governed.
 
-[Heat action plan](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/) was studied in [How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten urban Heat Action Plans](https://doi.org/10.1371/journal.pclm.0000484) (Singh, C., and others; ESCAP, Asia-Pacific Disaster Report 2025, bibliography, 2024).
+[Heat action plan](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000131/) was studied in [How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten urban Heat Action Plans](https://doi.org/10.1371/journal.pclm.0000484) (Singh, C., and others; ESCAP, Asia-Pacific Disaster Report 2025, bibliography, 2024).
 
 **Subject**: CS-C-000131
 
@@ -43,15 +43,15 @@ The ID and URI stay the same in every edition. A change to the statement's words
 
 **URI**: https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-plan-ten-cities
 
-**This page**: [https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-plan-ten-cities/](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-plan-ten-cities/)
+**This page**: [https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-plan-ten-cities/](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-plan-ten-cities/)
 
 ## How to cite this statement
 
-Common Shade (2026). Evidence statement c64-plan-ten-cities. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-plan-ten-cities/
+Common Shade (2026). Evidence statement c64-plan-ten-cities. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-plan-ten-cities/
 
 ## If something here is wrong
 
-Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://beattheheat.asia/corrections/).
+Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://commonshade.asia/corrections/).
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-plan-ten-cities/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-plan-ten-cities/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

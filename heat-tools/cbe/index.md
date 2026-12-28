@@ -1,5 +1,5 @@
 Title: CBE Thermal Comfort Tool: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/cbe/
+Address: https://commonshade.asia/heat-tools/cbe/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ Public documentation reviewed
 **Important limit:** Comfort predictions are not medical safety limits. Check each model's population and applicability assumptions.
 
 [View source / access information](https://comfort.cbe.berkeley.edu/)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=cbe#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=cbe#compare)
 
 ## What decision it helps with
 
@@ -89,7 +89,7 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [Build protection](https://beattheheat.asia/build/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Build protection](https://commonshade.asia/build/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/cbe/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/cbe/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

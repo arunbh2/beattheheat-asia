@@ -8,7 +8,7 @@
    Loaded by the small loader in tools/site-nav.js on the first press of a share button. */
 (function (root) {
   "use strict";
-  var SITE = "https://beattheheat.asia";
+  var SITE = "https://commonshade.asia";
 
   /* ---------- core: pure functions, shared with tools/check-share.js ---------- */
   // the link to share: always the production address of this page (never localhost or a preview host), with only the

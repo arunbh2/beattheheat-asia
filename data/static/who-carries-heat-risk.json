@@ -4,7 +4,7 @@
   "publisher": "Common Shade",
   "licence": "CC BY 4.0 (Common Shade's own fields; quoted figures belong to their sources)",
   "as_of": "17 December 2026",
-  "url": "https://beattheheat.asia/paying-when-heat-strikes/#who-carries-heat-risk",
+  "url": "https://commonshade.asia/paying-when-heat-strikes/#who-carries-heat-risk",
   "maintenance": "Maintenance: rows come from tools/urban-heat-risk-text.js and lines from research/2026-12/urban-heat-risk/claims.js; a row is included only while found() confirms every line it rests on (batch 2026-12-urban-heat-risk). To update, read the new document, add or change the line with its terms, stage, run verify-sources.yml and rebuild. Never total the money column. The worked examples of the three tools are synthetic and are not included.",
   "kinds": {
    "observation": "Observation (measured or sensed)",

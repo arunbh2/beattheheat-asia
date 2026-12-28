@@ -1,5 +1,5 @@
 Title: W02 Where does value go? · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w02/
+Address: https://commonshade.asia/fund/heat-finance-lab/weeks/w02/
 Updated: 2026-12-16
 Licence: CC BY 4.0
 
@@ -13,7 +13,7 @@ Map who uses, owns, operates, pays and decides, and trace one benefit to the per
 
 Educational pilot. No independent professional review has taken place yet. Educational material, not financial, tax or legal advice. Illustrative figures are not prices, benchmarks or lender terms. Real decisions need local review.
 
-Online · 90 minutes of instruction and 210 of application · Practice case: [Heat-resilient municipal markets](https://beattheheat.asia/fund/heat-finance-lab/cases/market/)
+Online · 90 minutes of instruction and 210 of application · Practice case: [Heat-resilient municipal markets](https://commonshade.asia/fund/heat-finance-lab/cases/market/)
 
 ## Understand it
 
@@ -40,13 +40,13 @@ It is real value, but it stays with vendors. Without a signed obligation to pay,
 
 **Predict first:** Predict: if vendors paid a charge equal to the gap, how much would each pay a month?
 
-**Then run it:** Switch stewardship to paid on the market workspace and read the gap. [Open the market case](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=market)
+**Then run it:** Switch stewardship to paid on the market workspace and read the gap. [Open the market case](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=market)
 
 **Reverse one assumption:** Reverse: suppose only 80% of stalls pay. What changes?
 
 ## Apply it elsewhere
 
-Map value for a clean project in another sector. [Open a clean project](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
+Map value for a clean project in another sector. [Open a clean project](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
 
 What changes:
 
@@ -91,4 +91,4 @@ Independent work: Decision rights, vetoes and grievance routes | application | 9
 Field check: Ask two people in the place who decides | application | 60 | Notes | L |
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/weeks/w02/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/weeks/w02/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

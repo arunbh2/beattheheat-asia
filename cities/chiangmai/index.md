@@ -1,5 +1,5 @@
 Title: Extreme heat in Chiang Mai: plans, cycles and who is at work | Common Shade
-Address: https://beattheheat.asia/cities/chiangmai/
+Address: https://commonshade.asia/cities/chiangmai/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -13,9 +13,9 @@ City dossier · Thailand
 
 A northern Thai city where the hottest weeks of the year arrive with the haze season. The evidence read here ties one vicious cycle to Chiang Mai: the wildfire loop.
 
-[Explore options for Chiang Mai](https://beattheheat.asia/solutions/?city=chiangmai)[Open on interactive map](https://beattheheat.asia/story/#city-chiangmai)[Atlas view](https://beattheheat.asia/atlas/#city-chiangmai)
+[Explore options for Chiang Mai](https://commonshade.asia/solutions/?city=chiangmai)[Open on interactive map](https://commonshade.asia/story/#city-chiangmai)[Atlas view](https://commonshade.asia/atlas/#city-chiangmai)
 
-**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://commonshade.asia/glossary/#dryhumid).
 
 ## Heat today and the next three days
 
@@ -33,7 +33,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-chiangmai). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://commonshade.asia/story/#city-chiangmai). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 On this page
 
@@ -118,11 +118,11 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ### Broad actions that could help
 
-Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://commonshade.asia/cooling-options/#measured).
 
-**Over the next few years:** [Fire-smart landscapes](https://beattheheat.asia/actions/#firesmart)
+**Over the next few years:** [Fire-smart landscapes](https://commonshade.asia/actions/#firesmart)
 
-**Over a decade:** [Deep emission cuts](https://beattheheat.asia/actions/#emissions)
+**Over a decade:** [Deep emission cuts](https://commonshade.asia/actions/#emissions)
 
 ## Options linked to the evidence for Chiang Mai
 
@@ -130,17 +130,17 @@ Broad planning actions that break the vicious cycles tied to this city, grouped 
 
 What needs checking here These options relate to the issue described here. Local suitability still needs checking.
 
-### [The wildfire loop](https://beattheheat.asia/loops/#fire)
+### [The wildfire loop](https://commonshade.asia/loops/#fire)
 
 In April 2026 Chiang Mai moved towards a disaster declaration after four days of soaring PM2.5; health advice in the hottest weeks covers both heat and haze. Source: [thestar.com.my](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/01/chiang-mai-set-for-disaster-declaration-after-four-days-of-soaring-pm25-levels)
 
-- [Locally calibrated impact-based heat-warning triggers](https://beattheheat.asia/solutions/#nonphysical_impact_based_warning)
-- [Pre-agreed heat anticipatory action and forecast finance](https://beattheheat.asia/solutions/#nonphysical_forecast_based_finance)
-- [Pooled pre-arranged finance for heat action](https://beattheheat.asia/solutions/#nonphysical_pooled_risk_finance)
+- [Locally calibrated impact-based heat-warning triggers](https://commonshade.asia/solutions/#nonphysical_impact_based_warning)
+- [Pre-agreed heat anticipatory action and forecast finance](https://commonshade.asia/solutions/#nonphysical_forecast_based_finance)
+- [Pooled pre-arranged finance for heat action](https://commonshade.asia/solutions/#nonphysical_pooled_risk_finance)
 
-[Explore 3 options](https://beattheheat.asia/solutions/?city=chiangmai&loop=fire)
+[Explore 3 options](https://commonshade.asia/solutions/?city=chiangmai&loop=fire)
 
-[See all 3 options linked to Chiang Mai](https://beattheheat.asia/solutions/?city=chiangmai) · [Start a plan for Chiang Mai](https://beattheheat.asia/plan/#review-solutions?city=chiangmai) · [Browse all solutions](https://beattheheat.asia/solutions/)
+[See all 3 options linked to Chiang Mai](https://commonshade.asia/solutions/?city=chiangmai) · [Start a plan for Chiang Mai](https://commonshade.asia/plan/#review-solutions?city=chiangmai) · [Browse all solutions](https://commonshade.asia/solutions/)
 
 ## Heat and El Niño in the news: Chiang Mai
 
@@ -148,7 +148,7 @@ Headlines that name Chiang Mai and speak of heat or El Niño, in English or the 
 
 Not found yet: no headline in the last two weeks names Chiang Mai and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
-List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+List last changed 2026-12-06. Checked every six hours. [All heat news](https://commonshade.asia/news/).
 
 How headlines are found
 
@@ -178,9 +178,9 @@ Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river b
 
 ### Local reports
 
-No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://beattheheat.asia/join/).
+No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://commonshade.asia/join/).
 
-Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://beattheheat.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/).
+Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://commonshade.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/).
 
 ## What open maps show, and miss, in Chiang Mai
 
@@ -216,32 +216,32 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/)
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
-[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/#osm-places).
 
 ## Vicious cycles the evidence ties to Chiang Mai
 
-### [The wildfire loop](https://beattheheat.asia/loops/#fire)
+### [The wildfire loop](https://commonshade.asia/loops/#fire)
 
-- Extreme heat [Deep emission cuts](https://beattheheat.asia/actions/#emissions) (between Extreme heat and Nature and ecosystems)
+- Extreme heat [Deep emission cuts](https://commonshade.asia/actions/#emissions) (between Extreme heat and Nature and ecosystems)
 
 In April 2026 Chiang Mai moved towards a disaster declaration after four days of soaring PM2.5; health advice in the hottest weeks covers both heat and haze. Source: [thestar.com.my](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/01/chiang-mai-set-for-disaster-declaration-after-four-days-of-soaring-pm25-levels)
 
-Heat dries forests into fuel. Fires release carbon and strip away the trees that cool the land. [Follow it on the map](https://beattheheat.asia/story/#loop-fire).
+Heat dries forests into fuel. Fires release carbon and strip away the trees that cool the land. [Follow it on the map](https://commonshade.asia/story/#loop-fire).
 
 ## Recently updated here
 
 - Support for the Southeast Asia Heat Health Hub’s next stage (added in the October 2026 update)
 
-Every change is checked before it appears. [What changed this month](https://beattheheat.asia/whats-new/) · [Corrections](https://beattheheat.asia/corrections/)
+Every change is checked before it appears. [What changed this month](https://commonshade.asia/whats-new/) · [Corrections](https://commonshade.asia/corrections/)
 
 ## Who heat hits hardest here
 
-- [Older people](https://beattheheat.asia/who-is-at-risk/#older)
-- [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
+- [Older people](https://commonshade.asia/who-is-at-risk/#older)
+- [Workers in heat-exposed jobs](https://commonshade.asia/who-is-at-risk/#workers)
 
 ## The national picture
 
-Plans and law, warnings, rules for heat at work, cooling, money and other cities in Thailand: [the Thailand country snapshot](https://beattheheat.asia/countries/thailand/).
+Plans and law, warnings, rules for heat at work, cooling, money and other cities in Thailand: [the Thailand country snapshot](https://commonshade.asia/countries/thailand/).
 
 ## What to check locally
 
@@ -261,22 +261,22 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=chiangmai)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=chiangmai)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
 8 businesses work in Thailand
 
-- [A-Gas](https://beattheheat.asia/heat-economy/businesses/a-gas/) Established company
-- [Haier Thailand - air conditioning](https://beattheheat.asia/heat-economy/businesses/haier-th/) Established company
-- [Hatari](https://beattheheat.asia/heat-economy/businesses/hatari/) Established company
-- [Igloo - weather index insurance](https://beattheheat.asia/heat-economy/businesses/igloo/) Start-up
-- [Masterkool](https://beattheheat.asia/heat-economy/businesses/masterkool/) Small or medium business
-- [Saijo Denki](https://beattheheat.asia/heat-economy/businesses/saijo-denki/) Established company
-- [SCGJWD - cold chain](https://beattheheat.asia/heat-economy/businesses/scgjwd/) Established company
-- [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/) Established company
+- [A-Gas](https://commonshade.asia/heat-economy/businesses/a-gas/) Established company
+- [Haier Thailand - air conditioning](https://commonshade.asia/heat-economy/businesses/haier-th/) Established company
+- [Hatari](https://commonshade.asia/heat-economy/businesses/hatari/) Established company
+- [Igloo - weather index insurance](https://commonshade.asia/heat-economy/businesses/igloo/) Start-up
+- [Masterkool](https://commonshade.asia/heat-economy/businesses/masterkool/) Small or medium business
+- [Saijo Denki](https://commonshade.asia/heat-economy/businesses/saijo-denki/) Established company
+- [SCGJWD - cold chain](https://commonshade.asia/heat-economy/businesses/scgjwd/) Established company
+- [V-KOOL window films](https://commonshade.asia/heat-economy/businesses/v-kool/) Established company
 
-No record names this city; these are listed for Thailand as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=th) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+No record names this city; these are listed for Thailand as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://commonshade.asia/heat-economy/businesses/?country=th) · [What the market has not built yet](https://commonshade.asia/heat-economy/businesses/#not-built)
 
 ## Read on the newest pages
 
@@ -293,26 +293,26 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** In Thailand, the rules read here shape what companies report, and a certification rewards social responsibility in industry; spending is voluntary.
 
-[Prepare a CSR proposal for heat in Thailand](https://beattheheat.asia/understand/csr/?c=th#prepare) · [Read Thailand's rules](https://beattheheat.asia/understand/csr/#c-th) (5 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Thailand](https://commonshade.asia/understand/csr/?c=th#prepare) · [Read Thailand's rules](https://commonshade.asia/understand/csr/#c-th) (5 more lines on the page). Not legal, tax or financial advice.
 
-**Find tools for this decision.** Official warnings, heat risk and cooler places in Thailand: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=TH)
+**Find tools for this decision.** Official warnings, heat risk and cooler places in Thailand: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://commonshade.asia/heat-tools/?country=TH)
 
-**Who is already working here.** Organisations whose listed heat work is in Thailand, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=TH)
+**Who is already working here.** Organisations whose listed heat work is in Thailand, by the part each plays. [The heat network](https://commonshade.asia/heat-network/?country=TH)
 
 ## What is moving here
 
 Developments in Thailand tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
-- [HERA and SEADRIF announce an Extreme Heat Insurance Accelerator for Southeast Asia](https://beattheheat.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026) Announced, original checked · latest development 8 October 2026
-- [Support for the Southeast Asia Heat Health Hub's next stage](https://beattheheat.asia/signals/#sig-sea-heat-health-hub-2026) Funded, original checked · latest development 8 October 2026
-- [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/signals/#sig-global-heat-forum-2026) Gathering · latest development 6 October 2026
-- [Thailand combines its two energy-saving labels into one](https://beattheheat.asia/signals/#sig-thailand-label-no5-merged-2026) Adopted, original checked · latest development 16 January 2026
+- [HERA and SEADRIF announce an Extreme Heat Insurance Accelerator for Southeast Asia](https://commonshade.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026) Announced, original checked · latest development 8 October 2026
+- [Support for the Southeast Asia Heat Health Hub's next stage](https://commonshade.asia/signals/#sig-sea-heat-health-hub-2026) Funded, original checked · latest development 8 October 2026
+- [The first Global Heat Forum, in Bangkok](https://commonshade.asia/signals/#sig-global-heat-forum-2026) Gathering · latest development 6 October 2026
+- [Thailand combines its two energy-saving labels into one](https://commonshade.asia/signals/#sig-thailand-label-no5-merged-2026) Adopted, original checked · latest development 16 January 2026
 
-[All 6 for Thailand on Signals](https://beattheheat.asia/signals/?place=thailand) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 6 for Thailand on Signals](https://commonshade.asia/signals/?place=thailand) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -321,13 +321,13 @@ Gaps in the sources read so far for Chiang Mai. Each describes the record, not t
 - **What a checked study says heat costs here.** No checked estimate found yet for this city.
 - **Already at work here.** Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city.
 
-Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+Who is at risk across the region: [who is at risk](https://commonshade.asia/who-is-at-risk/) · the [heat network](https://commonshade.asia/heat-network/).
 
-[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+[Know a verified local study, plan, or dataset? Share it](https://commonshade.asia/join/)
 
 Does this page feel right for Chiang Mai?
 
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+If something is missing or not quite right, [please tell us](https://commonshade.asia/corrections/). People who know a place help keep it accurate.
 
 ## Sources & data credits
 
@@ -351,7 +351,7 @@ Show every source and credit
 - [Securities and Exchange Commission, Thailand, 2022](https://www.sec.or.th/TH/Documents/OneReport/OneReport-ESG.pdf) sec.or.th
 - [Tilleke &amp; Gibbins, 2021](https://www.tilleke.com/insights/thailands-sec-unifies-annual-report-listed-companies/35/) tilleke.com
 
-Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://commonshade.asia/sources/) · [How to cite this page](https://commonshade.asia/cite/)
 
 ---
-Human edition: https://beattheheat.asia/cities/chiangmai/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/chiangmai/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

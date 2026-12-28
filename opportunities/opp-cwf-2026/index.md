@@ -1,11 +1,11 @@
 Title: Commonwealth Foundation open grants call 2026 to 2027 (Commonwealth Foundation)
-Address: https://beattheheat.asia/opportunities/opp-cwf-2026/
+Address: https://commonshade.asia/opportunities/opp-cwf-2026/
 Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Grant or funding call at Commonwealth Foundation. Eligible Commonwealth member countries (see the Foundation's eligible countries list); a project is implemented at least in the applicant's country of registration.. Deadline: 26 October 2026, 13:00 GMT. Civil society work on heat could fit the clima
 
-[Heat Opportunities](https://beattheheat.asia/opportunities/) · Grants and research calls
+[Heat Opportunities](https://commonshade.asia/opportunities/) · Grants and research calls
 
 # Commonwealth Foundation open grants call 2026 to 2027
 
@@ -37,13 +37,13 @@ Not openThe published deadline has passed. This listing is kept in the archive f
 
 **Documents cited**: [Commonwealth Foundation: Open grants call](https://commonwealthfoundation.com/grants/annual/)
 
-**Programme**: [Commonwealth Foundation grants](https://beattheheat.asia/heat-economy/money/#fund-prog-cwf) in the funding landscape
+**Programme**: [Commonwealth Foundation grants](https://commonshade.asia/heat-economy/money/#fund-prog-cwf) in the funding landscape
 
 [View the official listing (closed)](https://commonwealthfoundation.com/grants/annual/)
 
-[Add to funding review](https://beattheheat.asia/plan/#review-funding?ids=opp-cwf-2026)
+[Add to funding review](https://commonshade.asia/plan/#review-funding?ids=opp-cwf-2026)
 
-[Share on WhatsApp](https://wa.me/?text=Commonwealth%20Foundation%20open%20grants%20call%202026%20to%202027%2C%20Commonwealth%20Foundation%0ALocation%3A%20Eligible%20Commonwealth%20member%20countries%20(see%20the%20Foundation's%20eligible%20countries%20list)%3B%20a%20project%20is%20implemented%20at%20least%20in%20the%20applicant's%20country%20of%20registration.%0ADeadline%3A%2026%20October%202026%2C%2013%3A00%20GMT%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-cwf-2026%2F)
+[Share on WhatsApp](https://wa.me/?text=Commonwealth%20Foundation%20open%20grants%20call%202026%20to%202027%2C%20Commonwealth%20Foundation%0ALocation%3A%20Eligible%20Commonwealth%20member%20countries%20(see%20the%20Foundation's%20eligible%20countries%20list)%3B%20a%20project%20is%20implemented%20at%20least%20in%20the%20applicant's%20country%20of%20registration.%0ADeadline%3A%2026%20October%202026%2C%2013%3A00%20GMT%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fopp-cwf-2026%2F)
 
 Adds this listing to the funding questions in your plan, as something to review. It does not apply, contact the provider or claim any money. Nothing changes until you confirm on the plan page. Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
@@ -55,11 +55,11 @@ Choose an answer above to see what the published terms say about it.
 
 ## Related on Common Shade
 
-- [Social protection](https://beattheheat.asia/social-protection/)
-- [Factory heat](https://beattheheat.asia/factory-heat/)
-- [Heat, health and equity](https://beattheheat.asia/heat-health-and-equity/)
+- [Social protection](https://commonshade.asia/social-protection/)
+- [Factory heat](https://commonshade.asia/factory-heat/)
+- [Heat, health and equity](https://commonshade.asia/heat-health-and-equity/)
 
-[All listings for organisations](https://beattheheat.asia/opportunities/?view=funding) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/)
+[All listings for organisations](https://commonshade.asia/opportunities/?view=funding) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://commonshade.asia/corrections/)
 
 ---
-Human edition: https://beattheheat.asia/opportunities/opp-cwf-2026/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/opportunities/opp-cwf-2026/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

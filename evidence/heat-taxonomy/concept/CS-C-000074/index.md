@@ -1,11 +1,11 @@
 Title: Sleep disruption · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000074/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000074/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Sleep disruption: Lost or poor sleep because nights and rooms stay hot.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 What heat costs people
 
@@ -25,7 +25,7 @@ Records classified with this term by a recorded decision: 1 in all. A classifica
 
 ### Other records (1)
 
-- [Sleep in the heat](https://beattheheat.asia/glossary/#sleepheat)
+- [Sleep in the heat](https://commonshade.asia/glossary/#sleepheat)
 The record's own id field reads "sleepheat", which the lookup maps to Sleep disruption. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
@@ -36,13 +36,13 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Heat consequence](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000070/)
+- [Heat consequence](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000070/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Hot night](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000003/)
+- [Hot night](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000003/)
 
 Narrower
 
@@ -59,8 +59,8 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The vicious cycle on the map](https://beattheheat.asia/loops/#sleep)
-- [The glossary entry](https://beattheheat.asia/glossary/#sleepheat)
+- [The vicious cycle on the map](https://commonshade.asia/loops/#sleep)
+- [The glossary entry](https://commonshade.asia/glossary/#sleepheat)
 
 ## What this edition does not answer yet
 
@@ -79,7 +79,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -89,7 +89,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000074/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000074/), identifier CS-C-000074
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000074&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000074 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000074&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000074 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000074/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000074/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

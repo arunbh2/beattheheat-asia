@@ -1,11 +1,11 @@
 Title: Reflective cool pavements with pedestrian radiation screening
-Address: https://beattheheat.asia/solutions/passive_reflective_pavements/
+Address: https://commonshade.asia/solutions/passive_reflective_pavements/
 Updated: 2026-12-15
 Licence: CC BY 4.0
 
 > Higher solar reflectance reduces absorbed energy and surface heat storage, but sends additional shortwave radiation towards surrounding people and buildings.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Passive cooling
+[Solutions library](https://commonshade.asia/solutions/) · Passive cooling
 
 # Reflective cool pavements with pedestrian radiation screening
 
@@ -99,13 +99,13 @@ Transfer mechanism rather than a numerical cooling promise. Check solar geometry
 
 **Uncertain:** Transfer to humid informal markets, health outcomes and lowest lifecycle cost are not established.
 
-Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+Related practical actions: [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_reflective_pavements)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=passive_reflective_pavements)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ---
-Human edition: https://beattheheat.asia/solutions/passive_reflective_pavements/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/passive_reflective_pavements/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

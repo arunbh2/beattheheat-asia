@@ -1,5 +1,5 @@
 Title: Extreme heat in Dhaka: plans, cycles and who is at work | Common Shade
-Address: https://beattheheat.asia/cities/dhaka/
+Address: https://commonshade.asia/cities/dhaka/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -13,9 +13,9 @@ City dossier · Bangladesh
 
 One of the world’s densest cities, where heat costs workdays and fills tin-roofed homes. The evidence read here ties 4 vicious cycles to Dhaka: the poverty–heat trap, the energy-poverty trap, the displacement loop, the lost-schooling loop.
 
-[Explore options for Dhaka](https://beattheheat.asia/solutions/?city=dhaka)[Open on interactive map](https://beattheheat.asia/story/#city-dhaka)[Atlas view](https://beattheheat.asia/atlas/#city-dhaka)[City deep dive](https://beattheheat.asia/cities/dhaka/who-is-doing-what/)
+[Explore options for Dhaka](https://commonshade.asia/solutions/?city=dhaka)[Open on interactive map](https://commonshade.asia/story/#city-dhaka)[Atlas view](https://commonshade.asia/atlas/#city-dhaka)[City deep dive](https://commonshade.asia/cities/dhaka/who-is-doing-what/)
 
-**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://commonshade.asia/glossary/#dryhumid).
 
 **Watch: Heat in Dhaka, in 25 seconds** · 0:21 · narrated, with captions
 
@@ -35,7 +35,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-dhaka). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://commonshade.asia/story/#city-dhaka). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 On this page
 
@@ -49,13 +49,13 @@ Sources: [Arsht-Rock Resilience Center, 2023](https://onebillionresilient.org/20
 
 ### Broad actions that could help
 
-Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://commonshade.asia/cooling-options/#measured).
 
-**This hot season:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects) · [Free care for heat illness](https://beattheheat.asia/actions/#freecare) · [Keep children in school](https://beattheheat.asia/actions/#keepinschool)
+**This hot season:** [Heat-safe work](https://commonshade.asia/actions/#heatrules) (watch for side effects) · [Free care for heat illness](https://commonshade.asia/actions/#freecare) · [Keep children in school](https://commonshade.asia/actions/#keepinschool)
 
-**Over the next few years:** [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection) · [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool) (watch for side effects)
+**Over the next few years:** [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://commonshade.asia/actions/#socialprotection) · [Affordable cooling for the poorest](https://commonshade.asia/actions/#affordablecool) (watch for side effects)
 
-**Over a decade:** [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing) (watch for side effects)
+**Over a decade:** [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing) (watch for side effects)
 
 ## Options linked to the evidence for Dhaka
 
@@ -63,47 +63,47 @@ Broad planning actions that break the vicious cycles tied to this city, grouped 
 
 What needs checking here These options relate to the issue described here. Local suitability still needs checking.
 
-### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+### [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 
 Heat-related illness cost Bangladesh 250 million workdays in 2024, worth up to US$1.78 billion. Source: [worldbank.org](https://www.worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank)
 
-- [Paid rest, shade and drinking-water protocols](https://beattheheat.asia/solutions/#nonphysical_paid_recovery)
-- [Reschedule work and reduce peak-heat task exposure](https://beattheheat.asia/solutions/#nonphysical_workhour_changes)
-- [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
+- [Paid rest, shade and drinking-water protocols](https://commonshade.asia/solutions/#nonphysical_paid_recovery)
+- [Reschedule work and reduce peak-heat task exposure](https://commonshade.asia/solutions/#nonphysical_workhour_changes)
+- [Parametric heat insurance for income shocks](https://commonshade.asia/solutions/#nonphysical_parametric_heat_insurance)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=dhaka&loop=poverty)
+[Explore 4 options](https://commonshade.asia/solutions/?city=dhaka&loop=poverty)
 
-### [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
+### [The energy-poverty trap](https://commonshade.asia/loops/#energypoverty)
 
 Tin-roofed informal settlements trap heat for people who can’t afford to cool.
 
-- [Prevent heat-period electricity/water disconnection for inability to pay](https://beattheheat.asia/solutions/#nonphysical_utility_heat_protection)
-- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
-- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+- [Prevent heat-period electricity/water disconnection for inability to pay](https://commonshade.asia/solutions/#nonphysical_utility_heat_protection)
+- [Solar-reflective roof coatings](https://commonshade.asia/solutions/#passive_cool_roof_coating)
+- [Efficient BLDC ceiling fans](https://commonshade.asia/solutions/#active_bldc_ceiling_fan)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=dhaka&loop=energypoverty)
+[Explore 4 options](https://commonshade.asia/solutions/?city=dhaka&loop=energypoverty)
 
-### [The displacement loop](https://beattheheat.asia/loops/#displacement)
+### [The displacement loop](https://commonshade.asia/loops/#displacement)
 
 Migrants land in settlements on the edges of the city, often in heat-trapping housing.
 
-- [Independent over-roof shade, including ventilated PV shade](https://beattheheat.asia/solutions/#passive_independent_roof_shade)
-- [Public air-conditioned cooling centre or shared refuge](https://beattheheat.asia/solutions/#active_public_cooling_centre)
-- [Multilingual heat information and routes for migrant workers](https://beattheheat.asia/solutions/#nonphysical_multilingual_migrant_access)
+- [Independent over-roof shade, including ventilated PV shade](https://commonshade.asia/solutions/#passive_independent_roof_shade)
+- [Public air-conditioned cooling centre or shared refuge](https://commonshade.asia/solutions/#active_public_cooling_centre)
+- [Multilingual heat information and routes for migrant workers](https://commonshade.asia/solutions/#nonphysical_multilingual_migrant_access)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=dhaka&loop=displacement)
+[Explore 4 options](https://commonshade.asia/solutions/?city=dhaka&loop=displacement)
 
-### [The lost-schooling loop](https://beattheheat.asia/loops/#school)
+### [The lost-schooling loop](https://commonshade.asia/loops/#school)
 
 Bangladesh closed schools for about 33 million children in its April 2024 heatwave. Source: [nbcnews.com](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485)
 
-- [School heat operating plans, water access and escalation](https://beattheheat.asia/solutions/#nonphysical_school_heat_operations)
-- [Closure decisions with offline learning continuity](https://beattheheat.asia/solutions/#nonphysical_learning_continuity)
-- [Schoolyard greening, depaving and shade as a coordinated retrofit](https://beattheheat.asia/solutions/#passive_schoolyard_greening)
+- [School heat operating plans, water access and escalation](https://commonshade.asia/solutions/#nonphysical_school_heat_operations)
+- [Closure decisions with offline learning continuity](https://commonshade.asia/solutions/#nonphysical_learning_continuity)
+- [Schoolyard greening, depaving and shade as a coordinated retrofit](https://commonshade.asia/solutions/#passive_schoolyard_greening)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=dhaka&loop=school)
+[Explore 4 options](https://commonshade.asia/solutions/?city=dhaka&loop=school)
 
-[See all 16 options linked to Dhaka](https://beattheheat.asia/solutions/?city=dhaka) · [Start a plan for Dhaka](https://beattheheat.asia/plan/#review-solutions?city=dhaka) · [Browse all solutions](https://beattheheat.asia/solutions/)
+[See all 16 options linked to Dhaka](https://commonshade.asia/solutions/?city=dhaka) · [Start a plan for Dhaka](https://commonshade.asia/plan/#review-solutions?city=dhaka) · [Browse all solutions](https://commonshade.asia/solutions/)
 
 ## Heat and El Niño in the news: Dhaka
 
@@ -111,7 +111,7 @@ Headlines that name Dhaka and speak of heat or El Niño, in English or the city'
 
 Not found yet: no headline in the last two weeks names Dhaka and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
-List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+List last changed 2026-12-06. Checked every six hours. [All heat news](https://commonshade.asia/news/).
 
 How headlines are found
 
@@ -141,9 +141,9 @@ Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river b
 
 ### Local reports
 
-No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://beattheheat.asia/join/).
+No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://commonshade.asia/join/).
 
-Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://beattheheat.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/).
+Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://commonshade.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/).
 
 ## What open maps show, and miss, in Dhaka
 
@@ -179,58 +179,58 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/)
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
-[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/#osm-places).
 
 ## Vicious cycles the evidence ties to Dhaka
 
-### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+### [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 
-- Informal workers can’t stop work [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
+- Informal workers can’t stop work [Heat-safe work](https://commonshade.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
 
 Heat-related illness cost Bangladesh 250 million workdays in 2024, worth up to US$1.78 billion. Source: [worldbank.org](https://www.worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank)
 
-People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable. [Follow it on the map](https://beattheheat.asia/story/#loop-poverty).
+People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable. [Follow it on the map](https://commonshade.asia/story/#loop-poverty).
 
-### [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
+### [The energy-poverty trap](https://commonshade.asia/loops/#energypoverty)
 
-- Can’t afford to keep cool [Free care for heat illness](https://beattheheat.asia/actions/#freecare) (between Heatstroke and heat exhaustion and Medical costs and debt)
+- Can’t afford to keep cool [Free care for heat illness](https://commonshade.asia/actions/#freecare) (between Heatstroke and heat exhaustion and Medical costs and debt)
 
 Tin-roofed informal settlements trap heat for people who can’t afford to cool.
 
-People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach. [Follow it on the map](https://beattheheat.asia/story/#loop-energypoverty).
+People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach. [Follow it on the map](https://commonshade.asia/story/#loop-energypoverty).
 
-### [The displacement loop](https://beattheheat.asia/loops/#displacement)
+### [The displacement loop](https://commonshade.asia/loops/#displacement)
 
-- Forced migration [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (between Heatstroke and heat exhaustion and Lost work hours and wages)
+- Forced migration [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash) (between Heatstroke and heat exhaustion and Lost work hours and wages)
 
 Migrants land in settlements on the edges of the city, often in heat-trapping housing.
 
-People forced to move often land in heat-trapping housing, fall ill, lose income, fall further behind, and are forced to move again. [Follow it on the map](https://beattheheat.asia/story/#loop-displacement).
+People forced to move often land in heat-trapping housing, fall ill, lose income, fall further behind, and are forced to move again. [Follow it on the map](https://commonshade.asia/story/#loop-displacement).
 
-### [The lost-schooling loop](https://beattheheat.asia/loops/#school)
+### [The lost-schooling loop](https://commonshade.asia/loops/#school)
 
-- Children pulled out of school [Keep children in school](https://beattheheat.asia/actions/#keepinschool) (between Deepening inequality and Children pulled out of school)
+- Children pulled out of school [Keep children in school](https://commonshade.asia/actions/#keepinschool) (between Deepening inequality and Children pulled out of school)
 
 Bangladesh closed schools for about 33 million children in its April 2024 heatwave. Source: [nbcnews.com](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485)
 
-Children pulled out of school earn less as adults, and poorer families pull more children out of school. [Follow it on the map](https://beattheheat.asia/story/#loop-school).
+Children pulled out of school earn less as adults, and poorer families pull more children out of school. [Follow it on the map](https://commonshade.asia/story/#loop-school).
 
 ## Recently updated here
 
 - Bangladesh’s first urban heatwave action plan, for Narayanganj (added in the October 2026 update)
 
-Every change is checked before it appears. [What changed this month](https://beattheheat.asia/whats-new/) · [Corrections](https://beattheheat.asia/corrections/)
+Every change is checked before it appears. [What changed this month](https://commonshade.asia/whats-new/) · [Corrections](https://commonshade.asia/corrections/)
 
 ## Who heat hits hardest here
 
-- [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
-- [People in informal settlements](https://beattheheat.asia/who-is-at-risk/#settlements)
+- [Workers in heat-exposed jobs](https://commonshade.asia/who-is-at-risk/#workers)
+- [People in informal settlements](https://commonshade.asia/who-is-at-risk/#settlements)
 
 ## A worked plan to learn from
 
-[Dhaka acts before the heat peaks](https://beattheheat.asia/worked-plans/#dhaka) (Dhaka, Bangladesh, 2023 onwards)
+[Dhaka acts before the heat peaks](https://commonshade.asia/worked-plans/#dhaka) (Dhaka, Bangladesh, 2023 onwards)
 
-City deep dive [Dhaka: who is doing what about heat?](https://beattheheat.asia/cities/dhaka/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+City deep dive [Dhaka: who is doing what about heat?](https://commonshade.asia/cities/dhaka/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
 
 ## Already at work here
 
@@ -250,7 +250,7 @@ Listing does not imply partnership, affiliation or endorsement.
 
 ## The national picture
 
-Plans and law, warnings, rules for heat at work, cooling, money and other cities in Bangladesh: [the Bangladesh country snapshot](https://beattheheat.asia/countries/bangladesh/).
+Plans and law, warnings, rules for heat at work, cooling, money and other cities in Bangladesh: [the Bangladesh country snapshot](https://commonshade.asia/countries/bangladesh/).
 
 ## What to check locally
 
@@ -269,36 +269,36 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=dhaka)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=dhaka)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
 Records by part of the economy: Work and earnings (1)
 
-- [In a qualitative study at two garment factories in Dhaka in 2022, workers and health professionals attributed headaches, dizziness, fatigue and nausea to heat, and quota pressures restricted workers' use of drinking water.](https://beattheheat.asia/heat-economy/where-costs-land/#f-dhaka-quota-water)
+- [In a qualitative study at two garment factories in Dhaka in 2022, workers and health professionals attributed headaches, dizziness, fatigue and nausea to heat, and quota pressures restricted workers' use of drinking water.](https://commonshade.asia/heat-economy/where-costs-land/#f-dhaka-quota-water)
 
-Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://commonshade.asia/heat-economy/work-it-through/)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
 6 businesses work in Bangladesh
 
-- [Marcel - air coolers and air conditioning](https://beattheheat.asia/heat-economy/businesses/marcel-bd/) Established company
-- [Minister Hi-Tech Park - fans and air conditioning](https://beattheheat.asia/heat-economy/businesses/minister-bd/) Established company
-- [Promethean Power Systems](https://beattheheat.asia/heat-economy/businesses/promethean/) Small or medium business
-- [Transcom Digital - air conditioners](https://beattheheat.asia/heat-economy/businesses/transcom-digital/) Established company
-- [Vision Electronics (RFL) - cooling appliances](https://beattheheat.asia/heat-economy/businesses/vision-rfl/) Established company
-- [Walton - Bangladesh air conditioning](https://beattheheat.asia/heat-economy/businesses/walton/) Established company
+- [Marcel - air coolers and air conditioning](https://commonshade.asia/heat-economy/businesses/marcel-bd/) Established company
+- [Minister Hi-Tech Park - fans and air conditioning](https://commonshade.asia/heat-economy/businesses/minister-bd/) Established company
+- [Promethean Power Systems](https://commonshade.asia/heat-economy/businesses/promethean/) Small or medium business
+- [Transcom Digital - air conditioners](https://commonshade.asia/heat-economy/businesses/transcom-digital/) Established company
+- [Vision Electronics (RFL) - cooling appliances](https://commonshade.asia/heat-economy/businesses/vision-rfl/) Established company
+- [Walton - Bangladesh air conditioning](https://commonshade.asia/heat-economy/businesses/walton/) Established company
 
-No record names this city; these are listed for Bangladesh as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=bd) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+No record names this city; these are listed for Bangladesh as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://commonshade.asia/heat-economy/businesses/?country=bd) · [What the market has not built yet](https://commonshade.asia/heat-economy/businesses/#not-built)
 
-**Where the food comes from.** Much of a city's food is grown, cooled and carried from beyond its boundary, so heat in farming districts and the markets and vendors between can reach households here through prices and supply. [From seed to plate: heat across the food system](https://beattheheat.asia/understand/food-and-agriculture/) · [From a hot field to a city's prices](https://beattheheat.asia/understand/food-and-agriculture/#prices) · [The household squeeze, on the map](https://beattheheat.asia/story/#route-squeeze4)
+**Where the food comes from.** Much of a city's food is grown, cooled and carried from beyond its boundary, so heat in farming districts and the markets and vendors between can reach households here through prices and supply. [From seed to plate: heat across the food system](https://commonshade.asia/understand/food-and-agriculture/) · [From a hot field to a city's prices](https://commonshade.asia/understand/food-and-agriculture/#prices) · [The household squeeze, on the map](https://commonshade.asia/story/#route-squeeze4)
 
 ## Read on the newest pages
 
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 1 of the 14 newest pages name Dhaka.
 
-- [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
+- [A Livable Future, read for action](https://commonshade.asia/a-livable-future/)
 - Dhaka North appointed a Chief Heat Officer, a step the report sets beside Ahmedabad's. Source: [documents.worldbank.org](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
 
 ## Company giving rules in Bangladesh
@@ -312,22 +312,22 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** Bangladesh's CSR rule is written for banks and financial institutions. For other companies, the rules read here ask for reporting rather than spending.
 
-[Prepare a CSR proposal for heat in Bangladesh](https://beattheheat.asia/understand/csr/?c=bd#prepare) · [Read Bangladesh's rules](https://beattheheat.asia/understand/csr/#c-bd) (3 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Bangladesh](https://commonshade.asia/understand/csr/?c=bd#prepare) · [Read Bangladesh's rules](https://commonshade.asia/understand/csr/#c-bd) (3 more lines on the page). Not legal, tax or financial advice.
 
-**Find tools for this decision.** Official warnings, heat risk and cooler places in Bangladesh: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=BD)
+**Find tools for this decision.** Official warnings, heat risk and cooler places in Bangladesh: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://commonshade.asia/heat-tools/?country=BD)
 
-**Who is already working here.** Organisations whose listed heat work is in Bangladesh, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=BD)
+**Who is already working here.** Organisations whose listed heat work is in Bangladesh, by the part each plays. [The heat network](https://commonshade.asia/heat-network/?country=BD)
 
 ## What is moving here
 
 Developments in Bangladesh tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
-- [Dhaka South starts work on a heat action plan](https://beattheheat.asia/signals/#sig-dhaka-south-heat-plan-2026) Announced, reported · latest development 2 December 2026
-- [Garment workers in Bangladesh describe heat at work, on the way and at home](https://beattheheat.asia/signals/#sig-eti-bangladesh-garment-heat-2026) Finding · latest development 2 December 2026
-- [The International Accord pilots heat stress assessments at garment factories](https://beattheheat.asia/signals/#sig-accord-heat-stress-pilot-2026) Delivered, original checked · latest development 18 November 2026
-- [Bangladesh adopts its Health National Adaptation Plan](https://beattheheat.asia/signals/#sig-bangladesh-hnap-2026) Adopted, original checked · latest development 31 March 2026
+- [Dhaka South starts work on a heat action plan](https://commonshade.asia/signals/#sig-dhaka-south-heat-plan-2026) Announced, reported · latest development 2 December 2026
+- [Garment workers in Bangladesh describe heat at work, on the way and at home](https://commonshade.asia/signals/#sig-eti-bangladesh-garment-heat-2026) Finding · latest development 2 December 2026
+- [The International Accord pilots heat stress assessments at garment factories](https://commonshade.asia/signals/#sig-accord-heat-stress-pilot-2026) Delivered, original checked · latest development 18 November 2026
+- [Bangladesh adopts its Health National Adaptation Plan](https://commonshade.asia/signals/#sig-bangladesh-hnap-2026) Adopted, original checked · latest development 31 March 2026
 
-[All 8 for Bangladesh on Signals](https://beattheheat.asia/signals/?place=bangladesh) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 8 for Bangladesh on Signals](https://commonshade.asia/signals/?place=bangladesh) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## What the evidence connects
 
@@ -335,21 +335,21 @@ Developments in Bangladesh tracked on Signals, newest first, with the furthest s
 
 **What it does not show.** A record of one activation of a pre-established protocol. It does not establish what was delivered, that people received it, any protective action taken, a measured outcome, the original financing institution, or that the Society runs a standing heat forecasting or warning service.
 
-21 April 2024 (the trigger date in the activation notice). Source: [Bangladesh: Heatwave Early Action Protocol activation (EAP2023BD05, MDRBD032), 21 April 2024](https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa), IFRC and Bangladesh Red Crescent Society, 2024; activation notice: header table (EAP №, Operation №, Trigger date) and the activation overview. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-b02/).
+21 April 2024 (the trigger date in the activation notice). Source: [Bangladesh: Heatwave Early Action Protocol activation (EAP2023BD05, MDRBD032), 21 April 2024](https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa), IFRC and Bangladesh Red Crescent Society, 2024; activation notice: header table (EAP №, Operation №, Trigger date) and the activation overview. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/ev4a-b02/).
 
-After a warning, who does what, and by when? [Follow a warning from alert to action](https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when)
+After a warning, who does what, and by when? [Follow a warning from alert to action](https://commonshade.asia/plan/investment/warnings/#who-does-what-by-when)
 
 ### The International Federation of Red Cross and Red Crescent Societies set a budget of 499,930 Swiss francs, from its emergency fund, for early action on heat in Dhaka.
 
 **What it does not show.** The budget at activation. It does not show what was spent, who received cash, or what changed for them.
 
-April 2024. Source: [The Bangladesh Red Crescent Society activates its Early Action Protocol for Heatwaves in Dhaka](https://anticipation-hub.org/news/the-bangladesh-red-crescent-society-activates-its-early-action-protocol-for-heatwaves-in-dhaka), Anticipation Hub, 2024; second and third sentences. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-fin-dha-eap/).
+April 2024. Source: [The Bangladesh Red Crescent Society activates its Early Action Protocol for Heatwaves in Dhaka](https://anticipation-hub.org/news/the-bangladesh-red-crescent-society-activates-its-early-action-protocol-for-heatwaves-in-dhaka), Anticipation Hub, 2024; second and third sentences. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-fin-dha-eap/).
 
-Did the money arrive in time to be used? [Follow the payment](https://beattheheat.asia/paying-when-heat-strikes/#follow-the-payment)
+Did the money arrive in time to be used? [Follow the payment](https://commonshade.asia/paying-when-heat-strikes/#follow-the-payment)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -358,13 +358,13 @@ Gaps in the sources read so far for Dhaka. Each describes the record, not the ci
 - **What a checked study says heat costs here.** No checked estimate found yet for this city.
 - **Heat over time.** No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
 
-Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+Who is at risk across the region: [who is at risk](https://commonshade.asia/who-is-at-risk/) · the [heat network](https://commonshade.asia/heat-network/).
 
-[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+[Know a verified local study, plan, or dataset? Share it](https://commonshade.asia/join/)
 
 Does this page feel right for Dhaka?
 
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+If something is missing or not quite right, [please tell us](https://commonshade.asia/corrections/). People who know a place help keep it accurate.
 
 ## Sources & data credits
 
@@ -400,7 +400,7 @@ Show every source and credit
 - [Bangladesh: Heatwave Early Action Protocol activation (EAP2023BD05, MDRBD032), 21 April 2024](https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa) go-api.ifrc.org
 - [The Bangladesh Red Crescent Society activates its Early Action Protocol for Heatwaves in Dhaka](https://anticipation-hub.org/news/the-bangladesh-red-crescent-society-activates-its-early-action-protocol-for-heatwaves-in-dhaka) anticipation-hub.org
 
-Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://commonshade.asia/sources/) · [How to cite this page](https://commonshade.asia/cite/)
 
 ---
-Human edition: https://beattheheat.asia/cities/dhaka/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/dhaka/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

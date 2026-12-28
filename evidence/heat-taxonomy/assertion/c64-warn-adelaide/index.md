@@ -1,17 +1,17 @@
 Title: Adelaide's heat warning system was studied by comparing a heatwave… · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-warn-adelaide/
+Address: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-warn-adelaide/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Adelaide's heat warning system was studied by comparing a heatwave before it, in 2009, with one after it, in 2014. Deaths were not reduced.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Evidence statement
 
 # Adelaide's heat warning system was studied by comparing a heatwave before it, in 2009, with one after it, in 2014. Deaths were not reduced.
 
-[Heat early warning service](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/) was studied in [Evaluation of a heat warning system in Adelaide, South Australia, using case-series analysis](https://europepmc.org/article/PMC/PMC4964181) (BMJ Open, 2016).
+[Heat early warning service](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000122/) was studied in [Evaluation of a heat warning system in Adelaide, South Australia, using case-series analysis](https://europepmc.org/article/PMC/PMC4964181) (BMJ Open, 2016).
 
 **Subject**: CS-C-000122
 
@@ -43,15 +43,15 @@ The ID and URI stay the same in every edition. A change to the statement's words
 
 **URI**: https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-warn-adelaide
 
-**This page**: [https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-warn-adelaide/](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-warn-adelaide/)
+**This page**: [https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-warn-adelaide/](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-warn-adelaide/)
 
 ## How to cite this statement
 
-Common Shade (2026). Evidence statement c64-warn-adelaide. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-warn-adelaide/
+Common Shade (2026). Evidence statement c64-warn-adelaide. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-warn-adelaide/
 
 ## If something here is wrong
 
-Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://beattheheat.asia/corrections/).
+Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://commonshade.asia/corrections/).
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-warn-adelaide/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-warn-adelaide/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

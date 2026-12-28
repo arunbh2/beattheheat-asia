@@ -1,5 +1,5 @@
 Title: Extreme heat in Phnom Penh: plans, cycles and who is at work | Common Shade
-Address: https://beattheheat.asia/cities/phnompenh/
+Address: https://commonshade.asia/cities/phnompenh/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -13,9 +13,9 @@ City dossier · Cambodia
 
 A fast-growing capital of garment factories and metal roofs, where the hot season peaks before the rains. The evidence read here ties 3 vicious cycles to Phnom Penh: the cooling trap, the poverty–heat trap, the lost-schooling loop.
 
-[Explore options for Phnom Penh](https://beattheheat.asia/solutions/?city=phnompenh)[Open on interactive map](https://beattheheat.asia/story/#city-phnompenh)[Atlas view](https://beattheheat.asia/atlas/#city-phnompenh)
+[Explore options for Phnom Penh](https://commonshade.asia/solutions/?city=phnompenh)[Open on interactive map](https://commonshade.asia/story/#city-phnompenh)[Atlas view](https://commonshade.asia/atlas/#city-phnompenh)
 
-**Heat type:** Humid heat, hottest from March to May. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+**Heat type:** Humid heat, hottest from March to May. [Dry heat and humid heat, explained](https://commonshade.asia/glossary/#dryhumid).
 
 **Watch: Heat in Phnom Penh, in 25 seconds** · 0:20 · narrated, with captions
 
@@ -35,7 +35,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-phnompenh). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://commonshade.asia/story/#city-phnompenh). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 On this page
 
@@ -49,13 +49,13 @@ Sources: [National Committee for Sub-National Democratic Development](https://li
 
 ### Broad actions that could help
 
-Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://commonshade.asia/cooling-options/#measured).
 
-**This hot season:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects) · [Keep children in school](https://beattheheat.asia/actions/#keepinschool)
+**This hot season:** [Heat-safe work](https://commonshade.asia/actions/#heatrules) (watch for side effects) · [Keep children in school](https://commonshade.asia/actions/#keepinschool)
 
-**Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection) · [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac) (watch for side effects)
+**Over the next few years:** [Green, cool cities](https://commonshade.asia/actions/#greencity) · [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://commonshade.asia/actions/#socialprotection) · [Efficient air conditioners within reach](https://commonshade.asia/actions/#efficientac) (watch for side effects)
 
-**Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (watch for side effects)
+**Over a decade:** [Cool by design](https://commonshade.asia/actions/#coolbydesign) (watch for side effects)
 
 ## Options linked to the evidence for Phnom Penh
 
@@ -63,37 +63,37 @@ Broad planning actions that break the vicious cycles tied to this city, grouped 
 
 What needs checking here These options relate to the issue described here. Local suitability still needs checking.
 
-### [The cooling trap](https://beattheheat.asia/loops/#cooling)
+### [The cooling trap](https://commonshade.asia/loops/#cooling)
 
 UN ESCAP projects that the urban heat island could add 2 °C to 7 °C on top of global warming in Phnom Penh. Source: [asianews.network](https://asianews.network/?p=241501)
 
-- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
-- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees)
-- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+- [Solar-reflective roof coatings](https://commonshade.asia/solutions/#passive_cool_roof_coating)
+- [Street trees and retained mature canopy](https://commonshade.asia/solutions/#passive_street_trees)
+- [Efficient BLDC ceiling fans](https://commonshade.asia/solutions/#active_bldc_ceiling_fan)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=phnompenh&loop=cooling)
+[Explore 4 options](https://commonshade.asia/solutions/?city=phnompenh&loop=cooling)
 
-### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+### [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 
 At three garment factories, workers reporting heat symptoms rose from 68% in the cooler months to 88% in the hot months. Source: [bmcpublichealth.biomedcentral.com](https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-025-22787-0)
 
-- [Paid rest, shade and drinking-water protocols](https://beattheheat.asia/solutions/#nonphysical_paid_recovery)
-- [Reschedule work and reduce peak-heat task exposure](https://beattheheat.asia/solutions/#nonphysical_workhour_changes)
-- [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
+- [Paid rest, shade and drinking-water protocols](https://commonshade.asia/solutions/#nonphysical_paid_recovery)
+- [Reschedule work and reduce peak-heat task exposure](https://commonshade.asia/solutions/#nonphysical_workhour_changes)
+- [Parametric heat insurance for income shocks](https://commonshade.asia/solutions/#nonphysical_parametric_heat_insurance)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=phnompenh&loop=poverty)
+[Explore 4 options](https://commonshade.asia/solutions/?city=phnompenh&loop=poverty)
 
-### [The lost-schooling loop](https://beattheheat.asia/loops/#school)
+### [The lost-schooling loop](https://commonshade.asia/loops/#school)
 
 In the April 2024 heatwave, Cambodia shortened public school days by two hours. Source: [nbcnews.com](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485)
 
-- [School heat operating plans, water access and escalation](https://beattheheat.asia/solutions/#nonphysical_school_heat_operations)
-- [Closure decisions with offline learning continuity](https://beattheheat.asia/solutions/#nonphysical_learning_continuity)
-- [Schoolyard greening, depaving and shade as a coordinated retrofit](https://beattheheat.asia/solutions/#passive_schoolyard_greening)
+- [School heat operating plans, water access and escalation](https://commonshade.asia/solutions/#nonphysical_school_heat_operations)
+- [Closure decisions with offline learning continuity](https://commonshade.asia/solutions/#nonphysical_learning_continuity)
+- [Schoolyard greening, depaving and shade as a coordinated retrofit](https://commonshade.asia/solutions/#passive_schoolyard_greening)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=phnompenh&loop=school)
+[Explore 4 options](https://commonshade.asia/solutions/?city=phnompenh&loop=school)
 
-[See all 12 options linked to Phnom Penh](https://beattheheat.asia/solutions/?city=phnompenh) · [Start a plan for Phnom Penh](https://beattheheat.asia/plan/#review-solutions?city=phnompenh) · [Browse all solutions](https://beattheheat.asia/solutions/)
+[See all 12 options linked to Phnom Penh](https://commonshade.asia/solutions/?city=phnompenh) · [Start a plan for Phnom Penh](https://commonshade.asia/plan/#review-solutions?city=phnompenh) · [Browse all solutions](https://commonshade.asia/solutions/)
 
 ## Heat and El Niño in the news: Phnom Penh
 
@@ -101,7 +101,7 @@ Headlines that name Phnom Penh and speak of heat or El Niño, in English or the 
 
 Not found yet: no headline in the last two weeks names Phnom Penh and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
-List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+List last changed 2026-12-06. Checked every six hours. [All heat news](https://commonshade.asia/news/).
 
 How headlines are found
 
@@ -131,9 +131,9 @@ Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river b
 
 ### Local reports
 
-No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://beattheheat.asia/join/).
+No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://commonshade.asia/join/).
 
-Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://beattheheat.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/).
+Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://commonshade.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/).
 
 ## What open maps show, and miss, in Phnom Penh
 
@@ -169,7 +169,7 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/)
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
-[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/#osm-places).
 
 ## Inside the city: districts side by side
 
@@ -177,7 +177,7 @@ Where many people, and many older people, live with little park space, much buil
 
 Show the 12 districts
 
-The table needs JavaScript. The figures are in the data file: [Phnom Penh districts (JSON)](https://beattheheat.asia/data/city-districts/phnompenh.json).
+The table needs JavaScript. The figures are in the data file: [Phnom Penh districts (JSON)](https://commonshade.asia/data/city-districts/phnompenh.json).
 
 - Residents are modelled estimates from WorldPop, not counts, and can differ widely from registration figures, partly because many people live in a city without being registered there. The model's spread of people within the city may overstate some districts and understate others, including the dense old centre. Please read each figure as a rough order of size.
 - The age mix is modelled from wider-area statistics, so differences between districts may be smoother or sharper than in reality. Shares are rounded to whole numbers.
@@ -191,34 +191,34 @@ Sources: [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/ge
 
 ## Vicious cycles the evidence ties to Phnom Penh
 
-### [The cooling trap](https://beattheheat.asia/loops/#cooling)
+### [The cooling trap](https://commonshade.asia/loops/#cooling)
 
-- Cooling demand peaks [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (between Cheap, inefficient air conditioners and Urban heat islands)
+- Cooling demand peaks [Cool by design](https://commonshade.asia/actions/#coolbydesign) (between Cheap, inefficient air conditioners and Urban heat islands)
 
 UN ESCAP projects that the urban heat island could add 2 °C to 7 °C on top of global warming in Phnom Penh. Source: [asianews.network](https://asianews.network/?p=241501)
 
-Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://beattheheat.asia/story/#loop-cooling).
+Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://commonshade.asia/story/#loop-cooling).
 
-### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+### [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 
-- Informal workers can’t stop work [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
+- Informal workers can’t stop work [Heat-safe work](https://commonshade.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
 
 At three garment factories, workers reporting heat symptoms rose from 68% in the cooler months to 88% in the hot months. Source: [bmcpublichealth.biomedcentral.com](https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-025-22787-0)
 
-People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable. [Follow it on the map](https://beattheheat.asia/story/#loop-poverty).
+People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable. [Follow it on the map](https://commonshade.asia/story/#loop-poverty).
 
-### [The lost-schooling loop](https://beattheheat.asia/loops/#school)
+### [The lost-schooling loop](https://commonshade.asia/loops/#school)
 
-- Children pulled out of school [Keep children in school](https://beattheheat.asia/actions/#keepinschool) (between Deepening inequality and Children pulled out of school)
+- Children pulled out of school [Keep children in school](https://commonshade.asia/actions/#keepinschool) (between Deepening inequality and Children pulled out of school)
 
 In the April 2024 heatwave, Cambodia shortened public school days by two hours. Source: [nbcnews.com](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485)
 
-Children pulled out of school earn less as adults, and poorer families pull more children out of school. [Follow it on the map](https://beattheheat.asia/story/#loop-school).
+Children pulled out of school earn less as adults, and poorer families pull more children out of school. [Follow it on the map](https://commonshade.asia/story/#loop-school).
 
 ## Who heat hits hardest here
 
-- [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
-- [People in informal settlements](https://beattheheat.asia/who-is-at-risk/#settlements)
+- [Workers in heat-exposed jobs](https://commonshade.asia/who-is-at-risk/#workers)
+- [People in informal settlements](https://commonshade.asia/who-is-at-risk/#settlements)
 
 ## Already at work here
 
@@ -245,33 +245,33 @@ Listing does not imply partnership, affiliation or endorsement.
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=phnompenh)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=phnompenh)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
-No business listed yet for Cambodia. Solar, water, cold storage and appliance businesses in Cambodia were searched; no page could be read automatically or described a heat use.No record names this city; these are listed for Cambodia as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=kh) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+No business listed yet for Cambodia. Solar, water, cold storage and appliance businesses in Cambodia were searched; no page could be read automatically or described a heat use.No record names this city; these are listed for Cambodia as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://commonshade.asia/heat-economy/businesses/?country=kh) · [What the market has not built yet](https://commonshade.asia/heat-economy/businesses/#not-built)
 
 ## Read on the newest pages
 
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. None of the 14 newest pages names Phnom Penh yet.
 
-**Find tools for this decision.** Official warnings, heat risk and cooler places in Cambodia: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=KH)
+**Find tools for this decision.** Official warnings, heat risk and cooler places in Cambodia: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://commonshade.asia/heat-tools/?country=KH)
 
-**Who is already working here.** Organisations whose listed heat work is in Cambodia, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=KH)
+**Who is already working here.** Organisations whose listed heat work is in Cambodia, by the part each plays. [The heat network](https://commonshade.asia/heat-network/?country=KH)
 
 ## What is moving here
 
 Developments in Cambodia tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
-- [ADB approves a loan for Cambodian hospitals designed for floods and extreme heat](https://beattheheat.asia/signals/#sig-adb-cambodia-hospitals-heat-2026) Funded, original checked · latest development 2 December 2026
-- [Planting advisories for Cambodia's farmers ahead of El Niño](https://beattheheat.asia/signals/#sig-fao-cambodia-drought-advisories-2026) Delivered, original checked · latest development 2026
-- [The Extreme Heat Risk Governance Framework is piloted in Cambodia, Barbados and Senegal](https://beattheheat.asia/signals/#sig-heat-governance-pilots-2026) Delivered, original checked · latest development 2026
+- [ADB approves a loan for Cambodian hospitals designed for floods and extreme heat](https://commonshade.asia/signals/#sig-adb-cambodia-hospitals-heat-2026) Funded, original checked · latest development 2 December 2026
+- [Planting advisories for Cambodia's farmers ahead of El Niño](https://commonshade.asia/signals/#sig-fao-cambodia-drought-advisories-2026) Delivered, original checked · latest development 2026
+- [The Extreme Heat Risk Governance Framework is piloted in Cambodia, Barbados and Senegal](https://commonshade.asia/signals/#sig-heat-governance-pilots-2026) Delivered, original checked · latest development 2026
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=cambodia) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[On Signals, with the evidence](https://commonshade.asia/signals/?place=cambodia) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -280,13 +280,13 @@ Gaps in the sources read so far for Phnom Penh. Each describes the record, not t
 - **What a checked study says heat costs here.** No checked estimate found yet for this city.
 - **Heat over time.** No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
 
-Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+Who is at risk across the region: [who is at risk](https://commonshade.asia/who-is-at-risk/) · the [heat network](https://commonshade.asia/heat-network/).
 
-[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+[Know a verified local study, plan, or dataset? Share it](https://commonshade.asia/join/)
 
 Does this page feel right for Phnom Penh?
 
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+If something is missing or not quite right, [please tell us](https://commonshade.asia/corrections/). People who know a place help keep it accurate.
 
 ## Sources & data credits
 
@@ -315,7 +315,7 @@ Show every source and credit
 - [How Extreme Heat is Impacting India: Assessing District-level Heat Risk](https://www.ceew.in/sites/default/files/ceew-madrehow-extreme-heat-is-impacting-india-final-web-file.pdf) ceew.in
 - [CHAITRA - City Heat Action Intelligence and Risk Atlas: scaling data-driven heat action planning](https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/09/IECC-CHAITRA-Report-SEP-26-web-FINAL.pdf) iecc.gspp.berkeley.edu
 
-Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://commonshade.asia/sources/) · [How to cite this page](https://commonshade.asia/cite/)
 
 ---
-Human edition: https://beattheheat.asia/cities/phnompenh/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/phnompenh/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,11 +1,11 @@
 Title: 'West open' houses that catch the sea breeze in Karachi: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/west-open-karachi/
+Address: https://commonshade.asia/living-knowledge/west-open-karachi/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > In Karachi, houses or flats facing west or with west-facing windows are locally called 'west open' and are sought after for the cooling breeze. A trial in the low-income area of Ibrahim Hyderi recorded which homes were west-facing, about half of them. The trial also dropped bathi
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # 'West open' houses that catch the sea breeze in Karachi
 
@@ -27,7 +27,7 @@ The trial's household survey recorded roof material, windows and whether a house
 
 **Heat type**: Humid heat
 
-**Family**: [Catching the cooling breeze](https://beattheheat.asia/living-knowledge/family/catching-breeze/)
+**Family**: [Catching the cooling breeze](https://commonshade.asia/living-knowledge/family/catching-breeze/)
 
 **Knowledge category**: Local adaptation. A local name and preference recorded by the study team; the source does not say how old the preference is.
 
@@ -73,7 +73,7 @@ Where: Methods, intervention development. Source: [BMJ Global Health: Impact of 
 
 ## Who can use it, as the sources show
 
-- People in slums and informal settlements The source names what lets this group use it [Condition: water, toilets and privacy](https://beattheheat.asia/living-knowledge/conditions/#sanitation)In this low-income area, scarce water and electricity ruled out bathing and air conditioning as advice, leaving low-energy measures like a breeze-facing home.
+- People in slums and informal settlements The source names what lets this group use it [Condition: water, toilets and privacy](https://commonshade.asia/living-knowledge/conditions/#sanitation)In this low-income area, scarce water and electricity ruled out bathing and air conditioning as advice, leaving low-energy measures like a breeze-facing home.
 
 From claim: Bathing and air conditioners were removed from the trial's advice because of electric and water scarcity in the community.
 
@@ -99,29 +99,29 @@ Each line comes from one of this record's checked claims. A group not listed her
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Ask in procurement for measured indoor temperatures and maintenance plans; involve residents in design.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Ask in procurement for measured indoor temperatures and maintenance plans; involve residents in design.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Keep and pass on local skills; get qualified structural, fire and moisture checks before retrofits.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Keep and pass on local skills; get qualified structural, fire and moisture checks before retrofits.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Not usually the decision-maker.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Not usually the decision-maker.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Ask about home heat at visits, especially for older and ill people.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Ask about home heat at visits, especially for older and ill people.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Openings in the Javanese joglo roof](https://beattheheat.asia/living-knowledge/joglo-roof-openings/)
+- Analogue [Openings in the Javanese joglo roof](https://commonshade.asia/living-knowledge/joglo-roof-openings/)
 **What matches:** Both use the form of a home to move air through it without power.
 
 **What differs:** The joglo result is a simulation of rising air leaving a tall roof; Karachi's 'west open' houses face the sea breeze and rest on residents' reports. Neither measured indoor temperature over a hot season in lived-in homes.
@@ -144,17 +144,17 @@ Cluster randomised controlled trial of a community health worker-led education p
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- How do passive cooling and air conditioning compare?[Read the cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- How do passive cooling and air conditioning compare?[Read the cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/west-open-karachi/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/west-open-karachi/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

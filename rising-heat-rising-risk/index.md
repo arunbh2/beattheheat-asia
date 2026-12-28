@@ -1,5 +1,5 @@
 Title: Rising heat across Asia and the Pacific, read for action
-Address: https://beattheheat.asia/rising-heat-rising-risk/
+Address: https://commonshade.asia/rising-heat-rising-risk/
 Updated: 2026-12-26
 Licence: CC BY 4.0
 
@@ -17,7 +17,7 @@ In short
 
 ESCAP's Asia-Pacific Disaster Report 2025, Rising Heat, Rising Risk, read for action: cities, health, work, power and warnings, a regional heat-resilience framework and how to pay for it, each figure in its own frame, every bibliography entry checked, and a meeting sheet for your role.
 
-[Open in WhatsApp](https://wa.me/?text=ESCAP's%20Asia-Pacific%20Disaster%20Report%202025%2C%20Rising%20Heat%2C%20Rising%20Risk%2C%20read%20for%20action%3A%20cities%2C%20health%2C%20work%2C%20power%20and%20warnings%2C%20a%20regional%20heat-resilience%20framework%20and%20how%20to%20pay%20for%20it%2C%20each%20figure%20in%20its%20own%20frame%2C%20every%20bibliography%20entry%20checked%2C%20and%20a%20meeting%20sheet%20for%20your%20role.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Frising-heat-rising-risk%2F)[Print a two-page sheet](https://beattheheat.asia/print/rising-heat-rising-risk/)
+[Open in WhatsApp](https://wa.me/?text=ESCAP's%20Asia-Pacific%20Disaster%20Report%202025%2C%20Rising%20Heat%2C%20Rising%20Risk%2C%20read%20for%20action%3A%20cities%2C%20health%2C%20work%2C%20power%20and%20warnings%2C%20a%20regional%20heat-resilience%20framework%20and%20how%20to%20pay%20for%20it%2C%20each%20figure%20in%20its%20own%20frame%2C%20every%20bibliography%20entry%20checked%2C%20and%20a%20meeting%20sheet%20for%20your%20role.%0A%0Ahttps%3A%2F%2Fcommonshade.asia%2Frising-heat-rising-risk%2F)[Print a two-page sheet](https://commonshade.asia/print/rising-heat-rising-risk/)
 
 ## Use this report in a meeting
 
@@ -81,11 +81,11 @@ Proposals, not programmes under way
 
 Common Shade's reading, not the report's
 
-- The report's equity-first social protection, paid rest, shade and water triggered by a heat index, is the question Common Shade follows from the worker's side: what lets a person stop work without losing the day's pay. [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/) · [Who could help a household through a hot season](https://beattheheat.asia/social-protection/)
-- Its anticipatory window, money released when a threshold is crossed, sits beside the parametric products and their limits read elsewhere on the site, where a payout is a contract term, not proof of protection. [Heat insurance and financial protection](https://beattheheat.asia/paying-when-heat-strikes/insurance/) · [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/)
-- The gaps it names inside cities (a 7°C spread across one city, parks some people cannot use) are what a city heat assessment and its own records can show neighbourhood by neighbourhood. [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/) · [Cities](https://beattheheat.asia/cities/)
-- Its standard clinical steps during heat alerts, and protocols for persons with disabilities and older persons, connect to what the evidence shows about barriers rather than bodies alone. [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/) · [How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/)
-- Its emphasis on heat action plans that link warnings to pre-agreed, financed actions can be read beside the archive of India's plans and the site's planning workbook. [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) · [Plan a response](https://beattheheat.asia/plan/)
+- The report's equity-first social protection, paid rest, shade and water triggered by a heat index, is the question Common Shade follows from the worker's side: what lets a person stop work without losing the day's pay. [Rest without losing income](https://commonshade.asia/rest-without-losing-income/) · [Who could help a household through a hot season](https://commonshade.asia/social-protection/)
+- Its anticipatory window, money released when a threshold is crossed, sits beside the parametric products and their limits read elsewhere on the site, where a payout is a contract term, not proof of protection. [Heat insurance and financial protection](https://commonshade.asia/paying-when-heat-strikes/insurance/) · [Heat as an economic risk, read for action](https://commonshade.asia/heat-economic-risk/)
+- The gaps it names inside cities (a 7°C spread across one city, parks some people cannot use) are what a city heat assessment and its own records can show neighbourhood by neighbourhood. [Assessing a city's heat risk](https://commonshade.asia/heat-risk-assessment/) · [Cities](https://commonshade.asia/cities/)
+- Its standard clinical steps during heat alerts, and protocols for persons with disabilities and older persons, connect to what the evidence shows about barriers rather than bodies alone. [Disability and extreme heat](https://commonshade.asia/heat-and-disability/) · [How heat harms health, read for action](https://commonshade.asia/heat-health-risks/)
+- Its emphasis on heat action plans that link warnings to pre-agreed, financed actions can be read beside the archive of India's plans and the site's planning workbook. [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/) · [Plan a response](https://commonshade.asia/plan/)
 
 ## In numbers, for your country
 
@@ -135,21 +135,21 @@ Every country's figures are listed below; with JavaScript on, choose one.
 - **Population aged 65 and over:** 16% (2025) World Bank. A national share of the population, not who is at risk in a city.
 - **Informal employment, share of all employment:** 63.2% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/) · [Country snapshots](https://commonshade.asia/countries/)
 
 ## Moving now
 
 Developments Common Shade follows on Signals under Labour and cities and Cooling, newest step first, each with how far its evidence reaches.
 
-- [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://beattheheat.asia/signals/#sig-colombo-outdoor-workers-heat-2026) Finding · latest development 15 December 2026
-- [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://beattheheat.asia/signals/#sig-ilo-el-nino-jobs-asia-2026) Finding · latest development 4 December 2026
-- [Garment workers in Bangladesh describe heat at work, on the way and at home](https://beattheheat.asia/signals/#sig-eti-bangladesh-garment-heat-2026) Finding · latest development 2 December 2026
+- [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://commonshade.asia/signals/#sig-colombo-outdoor-workers-heat-2026) Finding · latest development 15 December 2026
+- [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://commonshade.asia/signals/#sig-ilo-el-nino-jobs-asia-2026) Finding · latest development 4 December 2026
+- [Garment workers in Bangladesh describe heat at work, on the way and at home](https://commonshade.asia/signals/#sig-eti-bangladesh-garment-heat-2026) Finding · latest development 2 December 2026
 
-- [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
-- [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
-- [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
+- [EESL's efficient fans and air conditioners](https://commonshade.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
+- [Green public procurement for room air conditioners in ASEAN](https://commonshade.asia/signals/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
+- [Haryana's first cold-chain development policy](https://commonshade.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
 
-[Labour and cities on Signals](https://beattheheat.asia/signals/?topic=labour) · [Cooling on Signals](https://beattheheat.asia/signals/?topic=cooling)
+[Labour and cities on Signals](https://commonshade.asia/signals/?topic=labour) · [Cooling on Signals](https://commonshade.asia/signals/?topic=cooling)
 
 ## Limits
 
@@ -343,4 +343,4 @@ Opened and checked: 107 · Not yet confirmed: 55 · No link found: 11
 - [Community estimate of global glacier mass changes from 2000 to 2023](https://doi.org/10.1038/s41586-024-08545-z) 2025 · Opened and checked
 
 ---
-Human edition: https://beattheheat.asia/rising-heat-rising-risk/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/rising-heat-rising-risk/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

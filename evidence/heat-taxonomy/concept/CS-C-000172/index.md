@@ -1,11 +1,11 @@
 Title: Forecast trigger · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000172/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000172/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Forecast trigger: A trigger based on a forecast passing a threshold before the event.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Money and how it moves
 
@@ -31,14 +31,14 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Payment trigger](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000170/)
+- [Payment trigger](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000170/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Anticipatory action](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000136/)
-- [Pre-arranged anticipatory finance](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000162/)
+- [Anticipatory action](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000136/)
+- [Pre-arranged anticipatory finance](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000162/)
 
 Narrower
 
@@ -55,9 +55,9 @@ None recorded.
 
 This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/)
-- [How Signals follows commitments step by step](https://beattheheat.asia/signals/)
-- [The page this term comes from](https://beattheheat.asia/fund/heat-finance-lab/)
+- [The glossary entry](https://commonshade.asia/glossary/)
+- [How Signals follows commitments step by step](https://commonshade.asia/signals/)
+- [The page this term comes from](https://commonshade.asia/fund/heat-finance-lab/)
 
 ## What this edition does not answer yet
 
@@ -76,7 +76,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -86,7 +86,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000172/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000172/), identifier CS-C-000172
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000172&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000172 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000172&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000172 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000172/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000172/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

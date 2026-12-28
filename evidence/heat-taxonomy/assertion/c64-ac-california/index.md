@@ -1,17 +1,17 @@
 Title: Home air conditioning was studied against hospital stays on hot days in… · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-ac-california/
+Address: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-ac-california/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Home air conditioning was studied against hospital stays on hot days in 1,582 postcode areas of California.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Evidence statement
 
 # Home air conditioning was studied against hospital stays on hot days in 1,582 postcode areas of California.
 
-[Air conditioning and mechanical cooling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/) was studied in [The effects of residential air conditioning and social vulnerability on heat-related hospitalizations in California](https://europepmc.org/article/PMC/PMC12519414) (Environment International, 2025).
+[Air conditioning and mechanical cooling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000117/) was studied in [The effects of residential air conditioning and social vulnerability on heat-related hospitalizations in California](https://europepmc.org/article/PMC/PMC12519414) (Environment International, 2025).
 
 **Subject**: CS-C-000117
 
@@ -43,15 +43,15 @@ The ID and URI stay the same in every edition. A change to the statement's words
 
 **URI**: https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-ac-california
 
-**This page**: [https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-ac-california/](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-ac-california/)
+**This page**: [https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-ac-california/](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-ac-california/)
 
 ## How to cite this statement
 
-Common Shade (2026). Evidence statement c64-ac-california. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-ac-california/
+Common Shade (2026). Evidence statement c64-ac-california. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-ac-california/
 
 ## If something here is wrong
 
-Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://beattheheat.asia/corrections/).
+Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://commonshade.asia/corrections/).
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-ac-california/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-ac-california/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

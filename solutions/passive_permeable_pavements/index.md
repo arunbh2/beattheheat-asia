@@ -1,11 +1,11 @@
 Title: Permeable pavements retaining rainfall for evaporative surface cooling
-Address: https://beattheheat.asia/solutions/passive_permeable_pavements/
+Address: https://commonshade.asia/solutions/passive_permeable_pavements/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Pores admit water and can retain moisture that evaporates using heat; a dry porous surface does not automatically provide strong cooling.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Passive cooling
+[Solutions library](https://commonshade.asia/solutions/) · Passive cooling
 
 # Permeable pavements retaining rainfall for evaporative surface cooling
 
@@ -98,19 +98,19 @@ Transfer mechanism rather than a numerical cooling promise. Check solar geometry
 
 **Uncertain:** Second verified field place, item-level cost and human heat-exposure benefit remain gaps.
 
-On the map, it can help break: [The dry-soil loop](https://beattheheat.asia/story/#loop-soil) · [The dying-green loop](https://beattheheat.asia/story/#loop-deadgreen)
+On the map, it can help break: [The dry-soil loop](https://commonshade.asia/story/#loop-soil) · [The dying-green loop](https://commonshade.asia/story/#loop-deadgreen)
 
-Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+Related practical actions: [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods) · [Schools and childcare](https://commonshade.asia/practical/#practical-schools) · [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_permeable_pavements)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=passive_permeable_pavements)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [School and childcare](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/passive_permeable_pavements/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/passive_permeable_pavements/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

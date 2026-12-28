@@ -1,5 +1,5 @@
 Title: Delhi: who is doing what about heat?
-Address: https://beattheheat.asia/cities/delhi/who-is-doing-what/
+Address: https://commonshade.asia/cities/delhi/who-is-doing-what/
 Updated: 2026-12-09
 Licence: CC BY 4.0
 
@@ -25,7 +25,7 @@ A funderThe disaster fund cannot be used for heat in Delhi; analysts have propos
 
 A worker organisationThe ground study sets out why fixed relief misses people who move through the day. [A ground study of the heat action plan, with RTI requests](#del-audit)
 
-Also on Common Shade: [Delhi: heat today, heat over time and plans](https://beattheheat.asia/cities/delhi/) · [Organisations working on extreme heat](https://beattheheat.asia/heat-network/) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/) · [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/?q=Delhi) · [Signals](https://beattheheat.asia/signals/)
+Also on Common Shade: [Delhi: heat today, heat over time and plans](https://commonshade.asia/cities/delhi/) · [Organisations working on extreme heat](https://commonshade.asia/heat-network/) · [Heat Tool Finder](https://commonshade.asia/heat-tools/) · [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/?q=Delhi) · [Signals](https://commonshade.asia/signals/)
 
 ## Who is doing what
 
@@ -500,7 +500,7 @@ Not known
 
 - Whether any authority has used its ward analysis.
 
-[Website](https://www.cseindia.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Centre%20for%20Science%20and%20Environment)
+[Website](https://www.cseindia.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=Centre%20for%20Science%20and%20Environment)
 
 Sources: [Down To Earth (authors from CSE): No time (and money) to cool: Delhi's vulnerable seek priority relief from rising heat, 2025](https://www.downtoearth.org.in/climate-change/no-time-and-money-to-cool-delhis-vulnerable-seek-priority-relief-from-rising-heat)
 
@@ -518,7 +518,7 @@ Not known
 
 - The survey's sample size, not given in the report read.
 
-[Website](https://www.wiego.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=WIEGO%20(Women%20in%20Informal%20Employment%3A%20Globalizing%20and%20Organizing))
+[Website](https://www.wiego.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=WIEGO%20(Women%20in%20Informal%20Employment%3A%20Globalizing%20and%20Organizing))
 
 Sources: [Down To Earth: Heatwave cuts working hours for 90 per cent of Delhi street vendors, survey finds, 2026](https://www.downtoearth.org.in/governance/heatwave-cuts-working-hours-for-90-per-cent-of-delhi-street-vendors-survey-finds)
 
@@ -530,7 +530,7 @@ Surveyed over 700 Delhi street vendors with the National Hawkers Federation and 
 
 Activities: [Heatwave Havoc: street vendor survey](#del-gp-survey)
 
-[Website](https://www.greenpeace.org/india/en/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Greenpeace%20India)
+[Website](https://www.greenpeace.org/india/en/) · [In the heat network](https://commonshade.asia/heat-network/?q=Greenpeace%20India)
 
 Sources: [Greenpeace India: New report by Greenpeace India and National Hawkers Federation reveals harsh heatwave toll on street vendors, 2024](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/)
 
@@ -546,7 +546,7 @@ Not known
 
 - Its own website was not identified.
 
-[Website](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/) · [In the heat network](https://beattheheat.asia/heat-network/?q=National%20Hawkers%20Federation)
+[Website](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/) · [In the heat network](https://commonshade.asia/heat-network/?q=National%20Hawkers%20Federation)
 
 Sources: [Greenpeace India: New report by Greenpeace India and National Hawkers Federation reveals harsh heatwave toll on street vendors, 2024](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/)
 
@@ -564,7 +564,7 @@ Not known
 
 - What support SEWA provided in Delhi; the survey report does not say.
 
-[Website](https://www.sewa.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Self%20Employed%20Women's%20Association%20(SEWA))
+[Website](https://www.sewa.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=Self%20Employed%20Women's%20Association%20(SEWA))
 
 Sources: [Down To Earth: Heatwave cuts working hours for 90 per cent of Delhi street vendors, survey finds, 2026](https://www.downtoearth.org.in/governance/heatwave-cuts-working-hours-for-90-per-cent-of-delhi-street-vendors-survey-finds)
 
@@ -584,7 +584,7 @@ Not known
 
 - The study's dates, size and results.
 
-[Website](https://www.mahilahousingtrust.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Mahila%20Housing%20Trust)
+[Website](https://www.mahilahousingtrust.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=Mahila%20Housing%20Trust)
 
 Sources: [Mongabay India: When heat rises, incomes fall for the informal workforce, 2025](https://india.mongabay.com/2025/01/when-heat-rises-incomes-fall-for-the-informal-workforce/) ([archived copy](https://web.archive.org/web/20260607164821/https://india.mongabay.com/2025/01/when-heat-rises-incomes-fall-for-the-informal-workforce/))
 
@@ -602,7 +602,7 @@ Not known
 
 - The pilot's measured results.
 
-[Website](https://igsss.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Indo-Global%20Social%20Service%20Society%20(IGSSS))
+[Website](https://igsss.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=Indo-Global%20Social%20Service%20Society%20(IGSSS))
 
 Sources: [Mongabay India: When heat rises, incomes fall for the informal workforce, 2025](https://india.mongabay.com/2025/01/when-heat-rises-incomes-fall-for-the-informal-workforce/) ([archived copy](https://web.archive.org/web/20260607164821/https://india.mongabay.com/2025/01/when-heat-rises-incomes-fall-for-the-informal-workforce/))
 
@@ -610,9 +610,9 @@ Sources: [Mongabay India: When heat rises, incomes fall for the informal workfor
 
 Public bodies with responsibilities that touch heat in the city, under their current names. Older names are kept for older records.
 
-- **Government of Delhi and the Delhi Disaster Management Authority** (DDMA): Launched the Delhi Heat Action Plan 2025; the 2026 plan is implemented through the Delhi Disaster Management Authority, which names nodal officers at state, district and municipal level. [In the heat network](https://beattheheat.asia/heat-network/?q=Government%20of%20Delhi%20and%20the%20Delhi%20Disaster%20Management%20Authority)
-- **India Meteorological Department** (IMD): Developed the graded alert system with the Delhi government. [In the heat network](https://beattheheat.asia/heat-network/?q=India%20Meteorological%20Department)
-- **National Disaster Management Authority** (NDMA): Named as working with the Delhi government on the plan. [In the heat network](https://beattheheat.asia/heat-network/?q=National%20Disaster%20Management%20Authority)
+- **Government of Delhi and the Delhi Disaster Management Authority** (DDMA): Launched the Delhi Heat Action Plan 2025; the 2026 plan is implemented through the Delhi Disaster Management Authority, which names nodal officers at state, district and municipal level. [In the heat network](https://commonshade.asia/heat-network/?q=Government%20of%20Delhi%20and%20the%20Delhi%20Disaster%20Management%20Authority)
+- **India Meteorological Department** (IMD): Developed the graded alert system with the Delhi government. [In the heat network](https://commonshade.asia/heat-network/?q=India%20Meteorological%20Department)
+- **National Disaster Management Authority** (NDMA): Named as working with the Delhi government on the plan. [In the heat network](https://commonshade.asia/heat-network/?q=National%20Disaster%20Management%20Authority)
 - **Delhi Transport Corporation** (DTC): Asked by the plan to provide bus shelters with drinking water.
 
 Sources: [International Institute of Refrigeration: India: Delhi government unveils its Heat Action Plan (HAP) 2025, 2025](https://iifiir.org/en/news/india-delhi-government-unveils-its-heat-action-plan-hap-2025) · [WebIndia123 (news agency copy): Delhi Heat Action Plan 2026 implemented through DDMA, 2026](https://news.webindia123.com/news/Articles/India/20260424/4443179.html) · [Delhi Disaster Management Authority: Heat Action Plan Delhi 2025, 2025](https://ddma.delhi.gov.in/sites/default/files/ddma/generic_multiple_files/hap_delhi_21.4.25_3.pdf) · [ThePrint: What Delhi govt's 2025 Heat Action Plan promises and what it misses, 2025](https://theprint.in/environment/what-delhi-govts-2025-heat-action-plan-promises-what-it-misses/2601632) · [Newslaundry: Good measures, poor implementation, no legal teeth: Can Delhi's heat action plan face the heat?, 2025](https://www.newslaundry.com/2025/04/25/good-measures-poor-implementation-no-legal-teeth-can-delhis-heat-action-plan-face-the-heat)
@@ -638,11 +638,11 @@ Organisations and activities identified in public sources, first read on 28 Nove
 
 Sources were found by web search in English; local-language sources were not searched systematically. Where a source could not be read, nothing rests on it.
 
-The research matrix and the claims are published as files: [research matrix](https://beattheheat.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://beattheheat.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://beattheheat.asia/research/2026-11/city-ecosystems/confirmed.json).
+The research matrix and the claims are published as files: [research matrix](https://commonshade.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://commonshade.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://commonshade.asia/research/2026-11/city-ecosystems/confirmed.json).
 
 ### Correct or add to this profile
 
-Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://beattheheat.asia/corrections/) · [Join Common Shade](https://beattheheat.asia/join/)
+Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://commonshade.asia/corrections/) · [Join Common Shade](https://commonshade.asia/join/)
 
 ---
-Human edition: https://beattheheat.asia/cities/delhi/who-is-doing-what/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/delhi/who-is-doing-what/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

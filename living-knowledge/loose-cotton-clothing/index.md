@@ -1,11 +1,11 @@
 Title: Light, loose cotton clothing: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/loose-cotton-clothing/
+Address: https://commonshade.asia/living-knowledge/loose-cotton-clothing/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Wearing light-coloured, loose, breathable cotton clothes in the hot season, described in Rajasthan's Churu plan and reported by construction workers in Bangladesh. WHO and UNICEF give the same general advice.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Light, loose cotton clothing
 
@@ -27,7 +27,7 @@ The Churu plan describes loose, breathable cotton garments in light shades as a 
 
 **Heat type**: Dry heat, Humid heat
 
-**Family**: [Light, loose and covering clothing](https://beattheheat.asia/living-knowledge/family/light-clothing/)
+**Family**: [Light, loose and covering clothing](https://commonshade.asia/living-knowledge/family/light-clothing/)
 
 **Knowledge category**: Traditional or inherited practice. Described as a long-standing practice in Rajasthan by the Churu plan and reported as a current adaptation by workers in Bangladesh; also general public health advice.
 
@@ -105,29 +105,29 @@ The sources for this practice do not describe who can or cannot use it, such as 
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Allow lighter work clothing and uniforms in the hot season where safety permits.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Allow lighter work clothing and uniforms in the hot season where safety permits.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Supply suitable clothing to outdoor municipal workers, as the Churu plan proposes.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Supply suitable clothing to outdoor municipal workers, as the Churu plan proposes.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Not usually relevant.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Not usually relevant.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Let workers choose lighter clothing; supply breathable uniforms; never as a substitute for rest, shade and water.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Let workers choose lighter clothing; supply breathable uniforms; never as a substitute for rest, shade and water.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Repeat WHO's clothing advice in a way that respects local dress.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Repeat WHO's clothing advice in a way that respects local dress.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Relax uniform rules in hot months.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Relax uniform rules in hot months.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Contrast [Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds](https://beattheheat.asia/living-knowledge/kiln-clothing/)
+- Contrast [Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds](https://commonshade.asia/living-knowledge/kiln-clothing/)
 **What matches:** Both concern what workers wear in humid heat in South Asia, with covering for sun as a reason.
 
 **What differs:** At the kilns, women's usual clothing was estimated at higher insulation than men's and the authors conclude it adds heat; the earlier record describes light, loose cotton as a way of keeping cool. The kiln figures are estimates from standard clothing values; the earlier record rests on reports.
@@ -143,7 +143,7 @@ Common Shade's comparison of the two records' own fields and sources.
 
 ## Related on Common Shade
 
-- [Factory heat](https://beattheheat.asia/factory-heat/)
+- [Factory heat](https://commonshade.asia/factory-heat/)
 
 ## Sources
 
@@ -164,18 +164,18 @@ Official guidance for families. Asia-Pacific. Access: Web page. Licence: UNICEF 
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- What else is documented for heat in India?[Read the India heat snapshot](https://beattheheat.asia/countries/india/)
-- What else is documented for heat in Bangladesh?[Read the Bangladesh heat snapshot](https://beattheheat.asia/countries/bangladesh/)
+- What else is documented for heat in India?[Read the India heat snapshot](https://commonshade.asia/countries/india/)
+- What else is documented for heat in Bangladesh?[Read the Bangladesh heat snapshot](https://commonshade.asia/countries/bangladesh/)
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes); [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes); [Dry heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/loose-cotton-clothing/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/loose-cotton-clothing/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

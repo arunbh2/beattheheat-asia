@@ -1,5 +1,5 @@
 Title: El Niño and heat in Asia | Common Shade one-pager
-Address: https://beattheheat.asia/print/el-nino-briefing/
+Address: https://commonshade.asia/print/el-nino-briefing/
 Updated: 2026-12-11
 Licence: CC BY 4.0
 
@@ -67,13 +67,13 @@ Our readingThe odds favour El Niño persisting into the start of the hot season 
 - IMD: ENSO and IOD Bulletin, October 2026. [mausam.imd.gov.in/ClimateInformation/imdweb/CLIMATE_FCST/Bulletin/ENSO_IOD_Update_Bulletin.pdf](https://mausam.imd.gov.in/ClimateInformation/imdweb/CLIMATE_FCST/Bulletin/ENSO_IOD_Update_Bulletin.pdf)
 - WMO: Global Seasonal Climate Update for December 2026 to February 2027, 3 December 2026. [wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027](https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/el-nino
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/el-nino
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/el-nino
+commonshade.asia/el-nino
 
 ---
-Human edition: https://beattheheat.asia/print/el-nino-briefing/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/el-nino-briefing/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

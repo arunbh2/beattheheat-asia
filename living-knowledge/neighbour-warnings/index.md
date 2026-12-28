@@ -1,11 +1,11 @@
 Title: Hearing heat warnings through neighbours in Ahmedabad's slums: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/neighbour-warnings/
+Address: https://commonshade.asia/living-knowledge/neighbour-warnings/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > In a survey of 300 slum households in Ahmedabad in summer 2011, most households heard heat warnings, and more heard them from other people than from the media. Nearly all said they would call on neighbours in an emergency, and most had done so. Word of mouth carried the city's wa
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Hearing heat warnings through neighbours in Ahmedabad's slums
 
@@ -25,7 +25,7 @@ The survey measured how warnings reached households and how far households relie
 
 **Heat type**: Dry heat
 
-**Family**: [Local ways of passing on heat warnings](https://beattheheat.asia/living-knowledge/family/local-warning/)
+**Family**: [Local ways of passing on heat warnings](https://commonshade.asia/living-knowledge/family/local-warning/)
 
 **Knowledge category**: Local adaptation. Social ties recorded in a household survey of slum communities in Ahmedabad.
 
@@ -75,7 +75,7 @@ Where: Methods and appendix, social connectedness. Source: [International Journa
 
 ## Who can use it, as the sources show
 
-- People in slums and informal settlements The source shows this group using it [Condition: hearing about heat in time](https://beattheheat.asia/living-knowledge/conditions/#information)In Ahmedabad's slums, more households heard warnings from other people than from the media.
+- People in slums and informal settlements The source shows this group using it [Condition: hearing about heat in time](https://commonshade.asia/living-knowledge/conditions/#information)In Ahmedabad's slums, more households heard warnings from other people than from the media.
 
 From claim: Of households that heard heat warnings in 2011, 53.3% heard them through others and 46.7% through the media.
 
@@ -101,29 +101,29 @@ Each line comes from one of this record's checked claims. A group not listed her
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Back urban greening and shade with long-term maintenance budgets.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Back urban greening and shade with long-term maintenance budgets.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Map shade and water where people work and wait; plant and maintain trees with residents.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Map shade and water where people work and wait; plant and maintain trees with residents.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Design streets for shade and breeze.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Design streets for shade and breeze.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Provide shaded rest places for outdoor workers.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Provide shaded rest places for outdoor workers.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Point people to cool public places in heatwaves.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Point people to cool public places in heatwaves.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Shade playgrounds and routes to school.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Shade playgrounds and routes to school.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Village information groups that pass on heat alerts](https://beattheheat.asia/living-knowledge/village-alert-group/)
+- Analogue [Village information groups that pass on heat alerts](https://commonshade.asia/living-knowledge/village-alert-group/)
 **What matches:** Both carry an official heat warning the last step to households through local relationships.
 
 **What differs:** Word of mouth among neighbours in Ahmedabad's slums, measured in a survey; a village council's phone group in Jodhpur district, described in interviews. The phone group misses people without smartphones; word of mouth can miss isolated or newly arrived households.
@@ -132,7 +132,7 @@ Each link says what matches, what differs, and what to test before learning from
 
 Common Shade's comparison of the two records' own fields and sources.
 
-- Analogue [Hearing about heat through official channels, social media and local authorities in central Viet Nam](https://beattheheat.asia/living-knowledge/central-vn-heat-info/)
+- Analogue [Hearing about heat through official channels, social media and local authorities in central Viet Nam](https://commonshade.asia/living-knowledge/central-vn-heat-info/)
 **What matches:** Both describe how people hear about heat through more than one channel, official and informal.
 
 **What differs:** Central Viet Nam's respondents used official agencies, social media and local authorities, and many lacked access; in Ahmedabad's slums, more households heard warnings from other people than from the media. The Vietnamese study links several channels to lower costs of illness; the Ahmedabad study counts channels only.
@@ -155,18 +155,18 @@ Cross-sectional, randomised cluster sample household survey. Slum communities in
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- Where can people cool down nearby?[Read about community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)
-- What else is documented for heat in India?[Read the India heat snapshot](https://beattheheat.asia/countries/india/)
+- Where can people cool down nearby?[Read about community cooling spaces](https://commonshade.asia/community-cooling-spaces/)
+- What else is documented for heat in India?[Read the India heat snapshot](https://commonshade.asia/countries/india/)
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/neighbour-warnings/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/neighbour-warnings/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

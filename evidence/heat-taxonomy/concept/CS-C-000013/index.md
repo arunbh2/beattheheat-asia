@@ -1,11 +1,11 @@
 Title: Heat measure · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000013/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000013/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Heat measure: A quantity used to describe heat or how heat affects the body, with its own inputs, units and limits.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 How heat is measured
 
@@ -43,14 +43,14 @@ Narrower
 
 A more specific idea inside this term. Use it to move down.
 
-- [Air temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000014/)
-- [Departure from normal temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000017/)
-- [Exposure duration](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000028/)
-- [Heat stress index](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000021/)
-- [Indoor temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000026/)
-- [Land surface temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000018/)
-- [Mean radiant temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000019/)
-- [Relative humidity](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000020/)
+- [Air temperature](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000014/)
+- [Departure from normal temperature](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000017/)
+- [Exposure duration](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000028/)
+- [Heat stress index](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000021/)
+- [Indoor temperature](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000026/)
+- [Land surface temperature](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000018/)
+- [Mean radiant temperature](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000019/)
+- [Relative humidity](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000020/)
 
 ## Where the term comes from
 
@@ -60,7 +60,7 @@ A more specific idea inside this term. Use it to move down.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/#airtemp)
+- [The glossary entry](https://commonshade.asia/glossary/#airtemp)
 
 ## What this edition does not answer yet
 
@@ -79,7 +79,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -89,7 +89,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000013/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000013/), identifier CS-C-000013
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000013&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000013 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000013&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000013 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000013/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000013/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

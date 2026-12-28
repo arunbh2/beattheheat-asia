@@ -1,11 +1,11 @@
 Title: Free public drinking-water points at busy places during heatwaves
-Address: https://beattheheat.asia/solutions/sx_public_drinking_water_points/
+Address: https://commonshade.asia/solutions/sx_public_drinking_water_points/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > For the heat season, a water utility, city corporation or police service sets up free drinking-water points (tanks, mobile vans, kiosks or dispensers) at…
 
-[Solutions library](https://beattheheat.asia/solutions/) · Plans, work and money
+[Solutions library](https://commonshade.asia/solutions/) · Plans, work and money
 
 # Free public drinking-water points at busy places during heatwaves
 
@@ -72,7 +72,7 @@ Implementation is known from news reports of one city's heatwave and from plans;
 
 #### Nearest alternatives
 
-[Public air-conditioned cooling centre or shared refuge](https://beattheheat.asia/solutions/active_public_cooling_centre/) · [Paid rest, shade and drinking-water protocols](https://beattheheat.asia/solutions/nonphysical_paid_recovery/) · [Solar/hybrid pumping with water storage for resilient water service](https://beattheheat.asia/solutions/system_water_power_resilience/)
+[Public air-conditioned cooling centre or shared refuge](https://commonshade.asia/solutions/active_public_cooling_centre/) · [Paid rest, shade and drinking-water protocols](https://commonshade.asia/solutions/nonphysical_paid_recovery/) · [Solar/hybrid pumping with water storage for resilient water service](https://commonshade.asia/solutions/system_water_power_resilience/)
 
 Puts free drinking water in public places for everyone outdoors; the nearest records cool a building, set an employer's duty or keep the piped supply running.
 
@@ -93,17 +93,17 @@ Read from the record’s published wording. “Not assessed” is not a finding 
 
 Each line above rests on words the source check found in the source. Area of work: Drinking water and sanitation.
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_public_drinking_water_points)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=sx_public_drinking_water_points)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-- Who will refill it in the hottest week?[Plan a visit to a water point](https://beattheheat.asia/cities/land-water-and-heat/#market-water)
+- Who will refill it in the hottest week?[Plan a visit to a water point](https://commonshade.asia/cities/land-water-and-heat/#market-water)
 
-Terms used for this record in the Heat Taxonomy: [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/sx_public_drinking_water_points/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/sx_public_drinking_water_points/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

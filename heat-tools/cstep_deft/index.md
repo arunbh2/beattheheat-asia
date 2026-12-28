@@ -1,5 +1,5 @@
 Title: DEFT: Ecosystem-based Adaptation Feasibility Tool (Bengaluru): Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/cstep_deft/
+Address: https://commonshade.asia/heat-tools/cstep_deft/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ CSTEP, supported by IUCN (Global EbA Fund). A GIS-based decision-support tool in
 **Important limit:** In development: no live tool address was found.
 
 [View source / access information](https://cstep.in/projects/developing-an-ecosystem-based-adaptation-feasibility-tool-deft/)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=cstep_deft#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=cstep_deft#compare)
 
 ## What decision it helps with
 
@@ -91,7 +91,7 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [/cities/bengaluru/who-is-doing-what/](https://beattheheat.asia/cities/bengaluru/who-is-doing-what/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [/cities/bengaluru/who-is-doing-what/](https://commonshade.asia/cities/bengaluru/who-is-doing-what/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/cstep_deft/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/cstep_deft/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

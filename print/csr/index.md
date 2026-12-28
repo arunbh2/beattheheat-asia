@@ -1,5 +1,5 @@
 Title: Company giving and heat: the two-page sheet | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/csr/
+Address: https://commonshade.asia/print/csr/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -68,13 +68,13 @@ The first lines of the page, each with its source number. The page holds the res
 - Indonesia Investments, 2020. [indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311](https://www.indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311)
 - Ministry of Finance, Indonesia (JDIH), 2012. [jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm](https://jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/understand/csr
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/understand/csr
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/understand/csr
+commonshade.asia/understand/csr
 
 ---
-Human edition: https://beattheheat.asia/print/csr/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/csr/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,11 +1,11 @@
 Title: Accountable heat officer or cross-departmental coordinator
-Address: https://beattheheat.asia/solutions/nonphysical_heat_coordinator/
+Address: https://commonshade.asia/solutions/nonphysical_heat_coordinator/
 Updated: 2026-12-15
 Licence: CC BY 4.0
 
 > Give coordination a named institutional home and escalation route, with resources and accepted authority.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Plans, work and money
+[Solutions library](https://commonshade.asia/solutions/) · Plans, work and money
 
 # Accountable heat officer or cross-departmental coordinator
 
@@ -133,13 +133,13 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-Related practical actions: [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+Related practical actions: [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=nonphysical_heat_coordinator)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=nonphysical_heat_coordinator)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ---
-Human edition: https://beattheheat.asia/solutions/nonphysical_heat_coordinator/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/nonphysical_heat_coordinator/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

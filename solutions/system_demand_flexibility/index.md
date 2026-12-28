@@ -1,11 +1,11 @@
 Title: Demand response and scheduled flexible loads to relieve heat-period peaks
-Address: https://beattheheat.asia/solutions/system_demand_flexibility/
+Address: https://commonshade.asia/solutions/system_demand_flexibility/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Operators shift flexible electricity use away from constrained hours or reward reductions, preserving grid headroom.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Active cooling
+[Solutions library](https://commonshade.asia/solutions/) · Active cooling
 
 # Demand response and scheduled flexible loads to relieve heat-period peaks
 
@@ -122,19 +122,19 @@ Transfer mechanisms rather than copying equipment sizes, tariffs or reported out
 
 **Uncertain:** Independent event savings, rebound, marginal emissions, effects on vulnerable users and transfer costs require local verification.
 
-On the map, it can help break: [The energy–water loop](https://beattheheat.asia/story/#loop-energywater)
+On the map, it can help break: [The energy–water loop](https://commonshade.asia/story/#loop-energywater)
 
-Related practical actions: [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
+Related practical actions: [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer) · [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods) · [Health facilities](https://commonshade.asia/practical/#practical-clinics)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=system_demand_flexibility)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=system_demand_flexibility)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Health facility](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Health facility](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000041/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/system_demand_flexibility/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/system_demand_flexibility/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

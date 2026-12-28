@@ -1,5 +1,5 @@
 Title: World Bank Climate Change Knowledge Portal: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/cckp/
+Address: https://commonshade.asia/heat-tools/cckp/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ World Bank. Explore comparable historical climate and future scenarios.
 **Important limit:** Scenario output is not a seasonal forecast. Retain baseline, model, scenario, resolution and uncertainty.
 
 [View source / access information](https://climateknowledgeportal.worldbank.org/download-data)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=cckp#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=cckp#compare)
 
 ## What decision it helps with
 
@@ -89,15 +89,15 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## Illustrative workflows it appears in
 
-- [A funder assessing a heat proposal](https://beattheheat.asia/heat-tools/#path-funding-diligence)
+- [A funder assessing a heat proposal](https://commonshade.asia/heat-tools/#path-funding-diligence)
 
 ## What to do next
 
-Carry what you learn into [Build protection](https://beattheheat.asia/build/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Build protection](https://commonshade.asia/build/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Air temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000014/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Air temperature](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000014/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/cckp/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/cckp/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

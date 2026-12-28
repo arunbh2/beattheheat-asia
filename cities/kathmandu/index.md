@@ -1,5 +1,5 @@
 Title: Extreme heat in Kathmandu: plans, cycles and who is at work | Common Shade
-Address: https://beattheheat.asia/cities/kathmandu/
+Address: https://commonshade.asia/cities/kathmandu/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -13,9 +13,9 @@ City dossier · Nepal
 
 A valley city warming fast, below the Himalayan ice that feeds South Asia’s rivers. The evidence read here ties 2 vicious cycles to Kathmandu: the melting-ice loop, the medical-debt trap.
 
-[Explore options for Kathmandu](https://beattheheat.asia/solutions/?city=kathmandu)[Open on interactive map](https://beattheheat.asia/story/#city-kathmandu)[Atlas view](https://beattheheat.asia/atlas/#city-kathmandu)[City deep dive](https://beattheheat.asia/cities/kathmandu/who-is-doing-what/)
+[Explore options for Kathmandu](https://commonshade.asia/solutions/?city=kathmandu)[Open on interactive map](https://commonshade.asia/story/#city-kathmandu)[Atlas view](https://commonshade.asia/atlas/#city-kathmandu)[City deep dive](https://commonshade.asia/cities/kathmandu/who-is-doing-what/)
 
-**Heat type:** Milder heat at altitude, hottest before the monsoon. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+**Heat type:** Milder heat at altitude, hottest before the monsoon. [Dry heat and humid heat, explained](https://commonshade.asia/glossary/#dryhumid).
 
 **Watch: Heat in Kathmandu, in 25 seconds** · 0:21 · narrated, with captions
 
@@ -35,7 +35,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-kathmandu). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://commonshade.asia/story/#city-kathmandu). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 On this page
 
@@ -49,13 +49,13 @@ Sources: [Onlinekhabar, 2025](https://english.onlinekhabar.com/reassessing-nepal
 
 ### Broad actions that could help
 
-Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://commonshade.asia/cooling-options/#measured).
 
-**This hot season:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects) · [Free care for heat illness](https://beattheheat.asia/actions/#freecare)
+**This hot season:** [Heat-safe work](https://commonshade.asia/actions/#heatrules) (watch for side effects) · [Free care for heat illness](https://commonshade.asia/actions/#freecare)
 
-**Over the next few years:** [Cut black carbon](https://beattheheat.asia/actions/#blackcarbon)
+**Over the next few years:** [Cut black carbon](https://commonshade.asia/actions/#blackcarbon)
 
-**Over a decade:** [Deep emission cuts](https://beattheheat.asia/actions/#emissions)
+**Over a decade:** [Deep emission cuts](https://commonshade.asia/actions/#emissions)
 
 ## Options linked to the evidence for Kathmandu
 
@@ -63,27 +63,27 @@ Broad planning actions that break the vicious cycles tied to this city, grouped 
 
 What needs checking here These options relate to the issue described here. Local suitability still needs checking.
 
-### [The melting-ice loop](https://beattheheat.asia/loops/#ice)
+### [The melting-ice loop](https://commonshade.asia/loops/#ice)
 
 The Hindu Kush Himalaya’s glaciers lost ice 65% faster in the 2010s, and could lose 30–50% of their volume by 2100. Source: [lib.icimod.org](https://lib.icimod.org/record/36322)
 
-- [Minimum energy performance standards for cooling appliances](https://beattheheat.asia/solutions/#system_minimum_energy_performance_standards)
-- [Transition to purpose-designed low-GWP room AC](https://beattheheat.asia/solutions/#system_low_gwp_room_ac_transition)
-- [National cooling action plans and cross-sector implementation roadmaps](https://beattheheat.asia/solutions/#system_national_cooling_action_plans)
+- [Minimum energy performance standards for cooling appliances](https://commonshade.asia/solutions/#system_minimum_energy_performance_standards)
+- [Transition to purpose-designed low-GWP room AC](https://commonshade.asia/solutions/#system_low_gwp_room_ac_transition)
+- [National cooling action plans and cross-sector implementation roadmaps](https://commonshade.asia/solutions/#system_national_cooling_action_plans)
 
-[Explore 3 options](https://beattheheat.asia/solutions/?city=kathmandu&loop=ice)
+[Explore 3 options](https://commonshade.asia/solutions/?city=kathmandu&loop=ice)
 
-### [The medical-debt trap](https://beattheheat.asia/loops/#debt)
+### [The medical-debt trap](https://commonshade.asia/loops/#debt)
 
 In five cities in Nepal and Bangladesh, heat cut incomes and pushed some households towards high-interest loans. Source: [climatecentre.org](https://www.climatecentre.org/publications/17312/the-lived-experiences-of-vulnerable-populations-in-the-context-of-extreme-heat-a-comprehensive-narrative-report-based-on-survey-data-from-five-cities-in-nepal-and-bangladesh/)
 
-- [Reduce financial barriers to heat-related care](https://beattheheat.asia/solutions/#nonphysical_financial_access_to_care)
-- [Heat-triggered cash outside an insurance contract](https://beattheheat.asia/solutions/#nonphysical_noninsurance_cash)
-- [Scale up existing social protection for heat risk](https://beattheheat.asia/solutions/#nonphysical_shock_responsive_social_protection)
+- [Reduce financial barriers to heat-related care](https://commonshade.asia/solutions/#nonphysical_financial_access_to_care)
+- [Heat-triggered cash outside an insurance contract](https://commonshade.asia/solutions/#nonphysical_noninsurance_cash)
+- [Scale up existing social protection for heat risk](https://commonshade.asia/solutions/#nonphysical_shock_responsive_social_protection)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=kathmandu&loop=debt)
+[Explore 4 options](https://commonshade.asia/solutions/?city=kathmandu&loop=debt)
 
-[See all 7 options linked to Kathmandu](https://beattheheat.asia/solutions/?city=kathmandu) · [Start a plan for Kathmandu](https://beattheheat.asia/plan/#review-solutions?city=kathmandu) · [Browse all solutions](https://beattheheat.asia/solutions/)
+[See all 7 options linked to Kathmandu](https://commonshade.asia/solutions/?city=kathmandu) · [Start a plan for Kathmandu](https://commonshade.asia/plan/#review-solutions?city=kathmandu) · [Browse all solutions](https://commonshade.asia/solutions/)
 
 ## Heat and El Niño in the news: Kathmandu
 
@@ -91,7 +91,7 @@ Headlines that name Kathmandu and speak of heat or El Niño, in English or the c
 
 Not found yet: no headline in the last two weeks names Kathmandu and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
-List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+List last changed 2026-12-06. Checked every six hours. [All heat news](https://commonshade.asia/news/).
 
 How headlines are found
 
@@ -121,9 +121,9 @@ Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river b
 
 ### Local reports
 
-No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://beattheheat.asia/join/).
+No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://commonshade.asia/join/).
 
-Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://beattheheat.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/).
+Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://commonshade.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/).
 
 ## What open maps show, and miss, in Kathmandu
 
@@ -159,32 +159,32 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/)
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
-[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/#osm-places).
 
 ## Vicious cycles the evidence ties to Kathmandu
 
-### [The melting-ice loop](https://beattheheat.asia/loops/#ice)
+### [The melting-ice loop](https://commonshade.asia/loops/#ice)
 
-- Extreme heat [Deep emission cuts](https://beattheheat.asia/actions/#emissions) (between Extreme heat and Nature and ecosystems)
+- Extreme heat [Deep emission cuts](https://commonshade.asia/actions/#emissions) (between Extreme heat and Nature and ecosystems)
 
 The Hindu Kush Himalaya’s glaciers lost ice 65% faster in the 2010s, and could lose 30–50% of their volume by 2100. Source: [lib.icimod.org](https://lib.icimod.org/record/36322)
 
-Heat melts ice. Darker ground and water absorb more sunlight, and the melting speeds up. [Follow it on the map](https://beattheheat.asia/story/#loop-ice).
+Heat melts ice. Darker ground and water absorb more sunlight, and the melting speeds up. [Follow it on the map](https://commonshade.asia/story/#loop-ice).
 
-### [The medical-debt trap](https://beattheheat.asia/loops/#debt)
+### [The medical-debt trap](https://commonshade.asia/loops/#debt)
 
-- Heatstroke and heat exhaustion [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
+- Heatstroke and heat exhaustion [Heat-safe work](https://commonshade.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
 
 In five cities in Nepal and Bangladesh, heat cut incomes and pushed some households towards high-interest loans. Source: [climatecentre.org](https://www.climatecentre.org/publications/17312/the-lived-experiences-of-vulnerable-populations-in-the-context-of-extreme-heat-a-comprehensive-narrative-report-based-on-survey-data-from-five-cities-in-nepal-and-bangladesh/)
 
-Treatment costs push families into debt. Debt removes any option to rest, and working through the heat brings more illness. [Follow it on the map](https://beattheheat.asia/story/#loop-debt).
+Treatment costs push families into debt. Debt removes any option to rest, and working through the heat brings more illness. [Follow it on the map](https://commonshade.asia/story/#loop-debt).
 
 ## Who heat hits hardest here
 
-- [Women whose livelihoods are held back by unequal access](https://beattheheat.asia/who-is-at-risk/#women)
-- [Older people](https://beattheheat.asia/who-is-at-risk/#older)
+- [Women whose livelihoods are held back by unequal access](https://commonshade.asia/who-is-at-risk/#women)
+- [Older people](https://commonshade.asia/who-is-at-risk/#older)
 
-City deep dive [Kathmandu: who is doing what about heat?](https://beattheheat.asia/cities/kathmandu/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+City deep dive [Kathmandu: who is doing what about heat?](https://commonshade.asia/cities/kathmandu/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
 
 ## Already at work here
 
@@ -201,7 +201,7 @@ Listing does not imply partnership, affiliation or endorsement.
 
 ## The national picture
 
-Plans and law, warnings, rules for heat at work, cooling, money and other cities in Nepal: [the Nepal country snapshot](https://beattheheat.asia/countries/nepal/).
+Plans and law, warnings, rules for heat at work, cooling, money and other cities in Nepal: [the Nepal country snapshot](https://commonshade.asia/countries/nepal/).
 
 ## What to check locally
 
@@ -220,19 +220,19 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=kathmandu)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=kathmandu)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
-No checked record for this place yet; the records describe what has been found, not the place.Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+No checked record for this place yet; the records describe what has been found, not the place.Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://commonshade.asia/heat-economy/work-it-through/)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
 1 business works in Nepal
 
-- [Himstar - air conditioners](https://beattheheat.asia/heat-economy/businesses/himstar-np/) Established company
+- [Himstar - air conditioners](https://commonshade.asia/heat-economy/businesses/himstar-np/) Established company
 
-No record names this city; these are listed for Nepal as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=np) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+No record names this city; these are listed for Nepal as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://commonshade.asia/heat-economy/businesses/?country=np) · [What the market has not built yet](https://commonshade.asia/heat-economy/businesses/#not-built)
 
 ## Read on the newest pages
 
@@ -249,36 +249,36 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** Nepal's rules are a share of profit for industries and for banks. Whether CSR money is pooled by the government or spent by each company was an open question in 2026.
 
-[Prepare a CSR proposal for heat in Nepal](https://beattheheat.asia/understand/csr/?c=np#prepare) · [Read Nepal's rules](https://beattheheat.asia/understand/csr/#c-np) (8 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Nepal](https://commonshade.asia/understand/csr/?c=np#prepare) · [Read Nepal's rules](https://commonshade.asia/understand/csr/#c-np) (8 more lines on the page). Not legal, tax or financial advice.
 
-**Find tools for this decision.** Official warnings, heat risk and cooler places in Nepal: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=NP)
+**Find tools for this decision.** Official warnings, heat risk and cooler places in Nepal: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://commonshade.asia/heat-tools/?country=NP)
 
-**Who is already working here.** Organisations whose listed heat work is in Nepal, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=NP)
+**Who is already working here.** Organisations whose listed heat work is in Nepal, by the part each plays. [The heat network](https://commonshade.asia/heat-network/?country=NP)
 
 ## What is moving here
 
 Developments in Nepal tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
-- [Nepal's plan to pool CSR funds meets opposition](https://beattheheat.asia/signals/#sig-np-csr-centralise-2026) Announced, reported · latest development May 2026
-- [Nepal adopts a national action plan on extreme heat and drought](https://beattheheat.asia/signals/#sig-nepal-heat-drought-plan-2026) Adopted, reported · latest development 2026
+- [Nepal's plan to pool CSR funds meets opposition](https://commonshade.asia/signals/#sig-np-csr-centralise-2026) Announced, reported · latest development May 2026
+- [Nepal adopts a national action plan on extreme heat and drought](https://commonshade.asia/signals/#sig-nepal-heat-drought-plan-2026) Adopted, reported · latest development 2026
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=nepal) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[On Signals, with the evidence](https://commonshade.asia/signals/?place=nepal) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## What the evidence connects
 
-About [Nature-based measure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000109/)
+About [Nature-based measure](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000109/)
 
 ### Green spaces and water bodies were studied for their cooling effect in Kathmandu Valley.
 
 **What it does not show.** A satellite reads the surface of the ground and roofs, not the air people stand in; no health outcome or access was measured. This says where the measure was studied; it is not a statement that the measure works.
 
-Satellite data from 2003 to 2020. Source: [Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal](https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/), Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme), 2025; summary. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-nature-nepal/).
+Satellite data from 2003 to 2020. Source: [Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal](https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/), Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme), 2025; summary. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-nature-nepal/).
 
-Is there shade where people walk and wait? [Check it on the ground](https://beattheheat.asia/plan/field-check/)
+Is there shade where people walk and wait? [Check it on the ground](https://commonshade.asia/plan/field-check/)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -287,13 +287,13 @@ Gaps in the sources read so far for Kathmandu. Each describes the record, not th
 - **What a checked study says heat costs here.** No checked estimate found yet for this city.
 - **Heat over time.** No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
 
-Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+Who is at risk across the region: [who is at risk](https://commonshade.asia/who-is-at-risk/) · the [heat network](https://commonshade.asia/heat-network/).
 
-[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+[Know a verified local study, plan, or dataset? Share it](https://commonshade.asia/join/)
 
 Does this page feel right for Kathmandu?
 
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+If something is missing or not quite right, [please tell us](https://commonshade.asia/corrections/). People who know a place help keep it accurate.
 
 ## Sources & data credits
 
@@ -325,7 +325,7 @@ Show every source and credit
 - [Government of Nepal (copy held by the Ministry of Foreign Affairs, Thailand), 2020](https://image.mfa.go.th/mfa/0/5bdN9SBnCZ/File_PDF/Industrial_Enterprises_Act__2020.pdf) image.mfa.go.th
 - [Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal](https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/) cdri.world
 
-Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://commonshade.asia/sources/) · [How to cite this page](https://commonshade.asia/cite/)
 
 ---
-Human edition: https://beattheheat.asia/cities/kathmandu/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/kathmandu/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

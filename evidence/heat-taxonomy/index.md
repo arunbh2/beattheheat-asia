@@ -1,11 +1,11 @@
 Title: Heat Taxonomy - A shared language for heat
-Address: https://beattheheat.asia/evidence/heat-taxonomy/
+Address: https://commonshade.asia/evidence/heat-taxonomy/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Heat Taxonomy, a shared language for heat: Common Shade's working vocabulary of terms for heat, people, places, protection, money and results, with definitions, connections, four tools and open downloads.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 # Heat Taxonomy
 
@@ -17,10 +17,10 @@ All four may be describing the same intervention.
 
 The Heat Taxonomy brings these perspectives together, helping people working across disciplines, institutions and geographies describe, compare and connect their work on extreme heat.
 
-- [Explore the connectionsStart with a person, a place, a kind of heat, a way to protect people, an institution, a way to pay or an outcome, and move one connection at a time.](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
-- [Classify a projectDescribe a project in your own words or choose terms field by field. Suggestions show the words that triggered them, and nothing leaves this browser.](https://beattheheat.asia/evidence/heat-taxonomy/classify/)
-- [Check a heat investmentTen questions on whether an investment protects people from heat, as a checklist you fill in yourself. No tier, rating, advice or eligibility finding.](https://beattheheat.asia/evidence/heat-taxonomy/invest/)
-- [Name what you still need to knowWrite one evidence question about a population, a setting, a measure and an outcome, then print or save it with the evidence it needs and the next measurement.](https://beattheheat.asia/evidence/heat-taxonomy/gaps/)
+- [Explore the connectionsStart with a person, a place, a kind of heat, a way to protect people, an institution, a way to pay or an outcome, and move one connection at a time.](https://commonshade.asia/evidence/heat-taxonomy/explore/)
+- [Classify a projectDescribe a project in your own words or choose terms field by field. Suggestions show the words that triggered them, and nothing leaves this browser.](https://commonshade.asia/evidence/heat-taxonomy/classify/)
+- [Check a heat investmentTen questions on whether an investment protects people from heat, as a checklist you fill in yourself. No tier, rating, advice or eligibility finding.](https://commonshade.asia/evidence/heat-taxonomy/invest/)
+- [Name what you still need to knowWrite one evidence question about a population, a setting, a measure and an outcome, then print or save it with the evidence it needs and the next measurement.](https://commonshade.asia/evidence/heat-taxonomy/gaps/)
 
 ## Why we built it
 
@@ -61,11 +61,11 @@ Common Shade (2026). Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2
 
 CC BY 4.0 for Common Shade's original words (definitions, notes, examples and structure). Source titles, publishers and any words quoted from a source keep their owners' rights; they are cited here, not relicensed.
 
-[How records connect to terms](https://beattheheat.asia/evidence/heat-taxonomy/connections/): Which Common Shade records the heat taxonomy classifies, the four kinds of connection kept apart, the typed predicates and the open files behind them.
+[How records connect to terms](https://commonshade.asia/evidence/heat-taxonomy/connections/): Which Common Shade records the heat taxonomy classifies, the four kinds of connection kept apart, the typed predicates and the open files behind them.
 
-[Evidence statements](https://beattheheat.asia/evidence/heat-taxonomy/assertion/): Every evidence statement this edition publishes, each on its own permanent page with its sources, where and when it applies, its limitation and any notes on what was measured.
+[Evidence statements](https://commonshade.asia/evidence/heat-taxonomy/assertion/): Every evidence statement this edition publishes, each on its own permanent page with its sources, where and when it applies, its limitation and any notes on what was measured.
 
-[Downloads](https://beattheheat.asia/evidence/heat-taxonomy/downloads/): CSV, JSON, JSON-LD, SKOS Turtle, a spreadsheet, a README, a citation file, the version history and a SHA-256 manifest. [Corrections](https://beattheheat.asia/corrections/): Something wrong or missing? The corrections page says how to tell us, and every correction is listed there.
+[Downloads](https://commonshade.asia/evidence/heat-taxonomy/downloads/): CSV, JSON, JSON-LD, SKOS Turtle, a spreadsheet, a README, a citation file, the version history and a SHA-256 manifest. [Corrections](https://commonshade.asia/corrections/): Something wrong or missing? The corrections page says how to tell us, and every correction is listed there.
 
 ## How terms connect, in plain words
 
@@ -81,28 +81,28 @@ No match means the vocabulary has no term for those words yet. It is different f
 
 Each facet asks one question of a situation. Together they hold 235 terms.
 
-- [Kinds of heat](https://beattheheat.asia/evidence/heat-taxonomy/facet/T01/)
-- [How heat is measured](https://beattheheat.asia/evidence/heat-taxonomy/facet/T02/)
-- [Places where people meet heat](https://beattheheat.asia/evidence/heat-taxonomy/facet/T03/)
-- [People and circumstances](https://beattheheat.asia/evidence/heat-taxonomy/facet/T04/)
-- [What makes heat harder to bear](https://beattheheat.asia/evidence/heat-taxonomy/facet/T05/)
-- [What heat costs people](https://beattheheat.asia/evidence/heat-taxonomy/facet/T06/)
-- [Systems heat runs through](https://beattheheat.asia/evidence/heat-taxonomy/facet/T07/)
-- [Ways to reduce harm](https://beattheheat.asia/evidence/heat-taxonomy/facet/T08/)
-- [Kinds of action](https://beattheheat.asia/evidence/heat-taxonomy/facet/T09/)
-- [When action happens](https://beattheheat.asia/evidence/heat-taxonomy/facet/T10/)
-- [Who decides, pays and acts](https://beattheheat.asia/evidence/heat-taxonomy/facet/T11/)
-- [Money and how it moves](https://beattheheat.asia/evidence/heat-taxonomy/facet/T12/)
-- [How we know](https://beattheheat.asia/evidence/heat-taxonomy/facet/T13/)
-- [Results to look for](https://beattheheat.asia/evidence/heat-taxonomy/facet/T14/)
-- [How far along it is](https://beattheheat.asia/evidence/heat-taxonomy/facet/T15/)
-- [Place and conditions](https://beattheheat.asia/evidence/heat-taxonomy/facet/T16/)
+- [Kinds of heat](https://commonshade.asia/evidence/heat-taxonomy/facet/T01/)
+- [How heat is measured](https://commonshade.asia/evidence/heat-taxonomy/facet/T02/)
+- [Places where people meet heat](https://commonshade.asia/evidence/heat-taxonomy/facet/T03/)
+- [People and circumstances](https://commonshade.asia/evidence/heat-taxonomy/facet/T04/)
+- [What makes heat harder to bear](https://commonshade.asia/evidence/heat-taxonomy/facet/T05/)
+- [What heat costs people](https://commonshade.asia/evidence/heat-taxonomy/facet/T06/)
+- [Systems heat runs through](https://commonshade.asia/evidence/heat-taxonomy/facet/T07/)
+- [Ways to reduce harm](https://commonshade.asia/evidence/heat-taxonomy/facet/T08/)
+- [Kinds of action](https://commonshade.asia/evidence/heat-taxonomy/facet/T09/)
+- [When action happens](https://commonshade.asia/evidence/heat-taxonomy/facet/T10/)
+- [Who decides, pays and acts](https://commonshade.asia/evidence/heat-taxonomy/facet/T11/)
+- [Money and how it moves](https://commonshade.asia/evidence/heat-taxonomy/facet/T12/)
+- [How we know](https://commonshade.asia/evidence/heat-taxonomy/facet/T13/)
+- [Results to look for](https://commonshade.asia/evidence/heat-taxonomy/facet/T14/)
+- [How far along it is](https://commonshade.asia/evidence/heat-taxonomy/facet/T15/)
+- [Place and conditions](https://commonshade.asia/evidence/heat-taxonomy/facet/T16/)
 
-The Heat Taxonomy is a working resource. It will evolve as new evidence, practical experience and perspectives become available. We welcome corrections, suggestions and examples from practice. [Send a correction](https://beattheheat.asia/corrections/) or [share an example from practice](https://beattheheat.asia/join/).
+The Heat Taxonomy is a working resource. It will evolve as new evidence, practical experience and perspectives become available. We welcome corrections, suggestions and examples from practice. [Send a correction](https://commonshade.asia/corrections/) or [share an example from practice](https://commonshade.asia/join/).
 
 ## Where to go next
 
-- Prefer a short definition in plain words?[Open the glossary](https://beattheheat.asia/glossary/)
+- Prefer a short definition in plain words?[Open the glossary](https://commonshade.asia/glossary/)
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

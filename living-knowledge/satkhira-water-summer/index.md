@@ -1,11 +1,11 @@
 Title: Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/satkhira-water-summer/
+Address: https://commonshade.asia/living-knowledge/satkhira-water-summer/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > In coastal Satkhira, people described drinking at least five litres of water a day in summer to keep up field work, and losing pond bathing as ponds dry up. Saline groundwater leaves little fresh water, and the work of collecting it falls on women, who also face limited hygiene f
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads
 
@@ -25,7 +25,7 @@ Interviews with 25 women of reproductive age and 5 married men, checked against 
 
 **Heat type**: Coastal humid heat
 
-**Family**: [Keeping hydrated through hot days](https://beattheheat.asia/living-knowledge/family/keeping-hydrated/)
+**Family**: [Keeping hydrated through hot days](https://commonshade.asia/living-knowledge/family/keeping-hydrated/)
 
 **Knowledge category**: Local adaptation. Everyday ways of getting through summer described in interviews in a coastal upazila; no claim of tradition.
 
@@ -71,7 +71,7 @@ Where: Abstract; results, mental health. Source: [Frontiers in Public Health: Th
 
 ## Who can use it, as the sources show
 
-- Women and girls The source shows limits for this group [Condition: water, toilets and privacy](https://beattheheat.asia/living-knowledge/conditions/#sanitation) [Condition: who does the household work and care](https://beattheheat.asia/living-knowledge/conditions/#household)Women bear the burden of acquiring water, with limited hygiene facilities and maternal care, and collecting water weighs heavily on them.
+- Women and girls The source shows limits for this group [Condition: water, toilets and privacy](https://commonshade.asia/living-knowledge/conditions/#sanitation) [Condition: who does the household work and care](https://commonshade.asia/living-knowledge/conditions/#household)Women bear the burden of acquiring water, with limited hygiene facilities and maternal care, and collecting water weighs heavily on them.
 
 From claim: Women bear an added burden in acquiring water and keeping healthy, including limited hygiene facilities and maternal care, and collecting water and managing household tasks weigh heavily on them.
 
@@ -97,29 +97,29 @@ Each line comes from one of this record's checked claims. A group not listed her
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Fund safe public drinking water in the hot season.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Fund safe public drinking water in the hot season.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Site, fill and clean public water points; check water quality.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Site, fill and clean public water points; check water quality.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Design shaded, cleanable water points.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Design shaded, cleanable water points.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Provide cool, safe drinking water at work.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Provide cool, safe drinking water at work.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Advise on safe storage; cool water is not treatment for heat illness.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Advise on safe storage; cool water is not treatment for heat illness.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Keep safe drinking water within reach of every classroom.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Keep safe drinking water within reach of every classroom.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Cooling off in village ponds, south of Kolkata](https://beattheheat.asia/living-knowledge/village-ponds/)
+- Analogue [Cooling off in village ponds, south of Kolkata](https://commonshade.asia/living-knowledge/village-ponds/)
 **What matches:** Both rely on ponds for bathing to get through hot weather, and both sources show that not everyone can.
 
 **What differs:** In Satkhira, ponds dry up in summer and groundwater is saline; in the villages south of Kolkata, ponds were used, more by older men than older women. Satkhira's source is interviews about women's health; the Kolkata source is a survey of older residents.
@@ -143,17 +143,17 @@ Qualitative study: in-depth interviews and key-informant interviews with health 
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- What else is documented for heat in Bangladesh?[Read the Bangladesh heat snapshot](https://beattheheat.asia/countries/bangladesh/)
+- What else is documented for heat in Bangladesh?[Read the Bangladesh heat snapshot](https://commonshade.asia/countries/bangladesh/)
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes); [Coastal setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000223/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes); [Coastal setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000223/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/satkhira-water-summer/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/satkhira-water-summer/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -622,7 +622,7 @@
       "id": "cs_build",
       "title": "Build protection",
       "publisher": "Common Shade",
-      "url": "https://beattheheat.asia/build/",
+      "url": "https://commonshade.asia/build/",
       "review_depth": "source_page_reviewed",
       "accessed_on": "2026-11-10",
       "scope": "Public description or selected documentation only; no complete scientific validation or live tool execution."
@@ -631,7 +631,7 @@
       "id": "cs_plan",
       "title": "Plan a response",
       "publisher": "Common Shade",
-      "url": "https://beattheheat.asia/plan/",
+      "url": "https://commonshade.asia/plan/",
       "review_depth": "source_page_reviewed",
       "accessed_on": "2026-11-10",
       "scope": "Public description or selected documentation only; no complete scientific validation or live tool execution."
@@ -640,7 +640,7 @@
       "id": "cs_finance",
       "title": "Paying when heat strikes",
       "publisher": "Common Shade",
-      "url": "https://beattheheat.asia/paying-when-heat-strikes/",
+      "url": "https://commonshade.asia/paying-when-heat-strikes/",
       "review_depth": "source_page_reviewed",
       "accessed_on": "2026-11-10",
       "scope": "Public description or selected documentation only; no complete scientific validation or live tool execution."
@@ -649,7 +649,7 @@
       "id": "cs_intersections",
       "title": "Intersections",
       "publisher": "Common Shade",
-      "url": "https://beattheheat.asia/intersections/",
+      "url": "https://commonshade.asia/intersections/",
       "review_depth": "source_page_reviewed",
       "accessed_on": "2026-11-10",
       "scope": "Public description or selected documentation only; no complete scientific validation or live tool execution."
@@ -757,7 +757,7 @@
       "id": "cs_enso_worksheet",
       "title": "El Niño preparedness worksheet",
       "publisher": "Common Shade",
-      "url": "https://beattheheat.asia/print/el-nino-worksheet/",
+      "url": "https://commonshade.asia/print/el-nino-worksheet/",
       "review_depth": "source_page_reviewed",
       "accessed_on": "2026-11-26",
       "scope": "Common Shade's own page; not an external source."
@@ -811,7 +811,7 @@
       "id": "cs_land_water",
       "title": "Where will the water and shade come from?",
       "publisher": "Common Shade",
-      "url": "https://beattheheat.asia/cities/land-water-and-heat/",
+      "url": "https://commonshade.asia/cities/land-water-and-heat/",
       "review_depth": "source_page_reviewed",
       "accessed_on": "2026-12-23",
       "scope": "Common Shade's own page."
@@ -2603,7 +2603,7 @@
         "next_review_due": "2026-12-10"
       },
       "links": {
-        "primary_url": "https://beattheheat.asia/build/",
+        "primary_url": "https://commonshade.asia/build/",
         "common_shade_next_step": "/plan/"
       },
       "field_provenance": {
@@ -2699,7 +2699,7 @@
         "next_review_due": "2026-12-10"
       },
       "links": {
-        "primary_url": "https://beattheheat.asia/plan/",
+        "primary_url": "https://commonshade.asia/plan/",
         "common_shade_next_step": "/plan/"
       },
       "field_provenance": {
@@ -2800,7 +2800,7 @@
         "next_review_due": "2026-12-10"
       },
       "links": {
-        "primary_url": "https://beattheheat.asia/paying-when-heat-strikes/",
+        "primary_url": "https://commonshade.asia/paying-when-heat-strikes/",
         "common_shade_next_step": "/paying-when-heat-strikes/"
       },
       "field_provenance": {
@@ -2895,7 +2895,7 @@
         "next_review_due": "2026-12-10"
       },
       "links": {
-        "primary_url": "https://beattheheat.asia/intersections/",
+        "primary_url": "https://commonshade.asia/intersections/",
         "common_shade_next_step": "/intersections/"
       },
       "field_provenance": {
@@ -4004,7 +4004,7 @@
         "next_review_due": "2026-12-10"
       },
       "links": {
-        "primary_url": "https://beattheheat.asia/print/el-nino-worksheet/",
+        "primary_url": "https://commonshade.asia/print/el-nino-worksheet/",
         "common_shade_next_step": "/el-nino-and-cities/"
       },
       "field_provenance": {
@@ -4524,7 +4524,7 @@
       "src": [
         "cs_land_water"
       ],
-      "url": "https://beattheheat.asia/cities/land-water-and-heat/",
+      "url": "https://commonshade.asia/cities/land-water-and-heat/",
       "next": "/cities/land-water-and-heat/",
       "unknown": [],
       "access": {
@@ -4559,7 +4559,7 @@
         "next_review_due": "2027-03-23"
       },
       "links": {
-        "primary_url": "https://beattheheat.asia/cities/land-water-and-heat/",
+        "primary_url": "https://commonshade.asia/cities/land-water-and-heat/",
         "common_shade_next_step": "/cities/land-water-and-heat/"
       },
       "field_provenance": {

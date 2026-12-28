@@ -1,5 +1,5 @@
 Title: Funding and support for protection from heat
-Address: https://beattheheat.asia/heat-economy/money/
+Address: https://commonshade.asia/heat-economy/money/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -81,7 +81,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Check institutional eligibility](https://www.adaptation-fund.org/apply-funding/locally-led-adaptation/lla-single-country-grants/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-af-lla)
+[Check institutional eligibility](https://www.adaptation-fund.org/apply-funding/locally-led-adaptation/lla-single-country-grants/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-af-lla)
 
 **Source checked:** 5 December 2026 · [Adaptation Fund: LLA Single Country Grants](https://www.adaptation-fund.org/apply-funding/locally-led-adaptation/lla-single-country-grants/)
 
@@ -117,7 +117,7 @@ Grant
 
 #### Linked rounds in this collection
 
-- [IKI Medium Grants 2026](https://beattheheat.asia/opportunities/opp-iki-medium-2026/) · Closed
+- [IKI Medium Grants 2026](https://commonshade.asia/opportunities/opp-iki-medium-2026/) · Closed
 
 A round that closed does not close the programme.
 
@@ -147,7 +147,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Check institutional eligibility](https://www.international-climate-initiative.com/en/find-funding/medium-grants/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-iki-medium)
+[Check institutional eligibility](https://www.international-climate-initiative.com/en/find-funding/medium-grants/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-iki-medium)
 
 **Source checked:** 26 December 2026 · [International Climate Initiative (IKI): Medium Grants](https://www.international-climate-initiative.com/en/find-funding/medium-grants/)
 
@@ -211,7 +211,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.cjrfund.org/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-cjrf)
+[Monitor future calls](https://www.cjrfund.org/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-cjrf)
 
 **Source checked:** 26 December 2026 · [Climate Justice Resilience Fund: Climate Justice Resilience Fund](https://www.cjrfund.org/)
 
@@ -247,7 +247,7 @@ Grant
 
 #### Linked rounds in this collection
 
-- [Commonwealth Foundation open grants call 2026 to 2027](https://beattheheat.asia/opportunities/opp-cwf-2026/) · Closed
+- [Commonwealth Foundation open grants call 2026 to 2027](https://commonshade.asia/opportunities/opp-cwf-2026/) · Closed
 
 A round that closed does not close the programme.
 
@@ -277,7 +277,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://commonwealthfoundation.com/grants/annual/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-cwf)
+[Monitor future calls](https://commonwealthfoundation.com/grants/annual/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-cwf)
 
 **Source checked:** 5 December 2026 · [Commonwealth Foundation: Open grants call](https://commonwealthfoundation.com/grants/annual/)
 
@@ -341,7 +341,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-idrc-arch)
+[Monitor future calls](https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-idrc-arch)
 
 **Source checked:** 26 December 2026 · [International Development Research Centre (IDRC): Advancing Research on Climate and Health](https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health)
 
@@ -405,7 +405,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Check institutional eligibility](https://www.apn-gcr.org/opportunities/calls-for-proposals/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-apn)
+[Check institutional eligibility](https://www.apn-gcr.org/opportunities/calls-for-proposals/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-apn)
 
 **Source checked:** 26 December 2026 · [Asia-Pacific Network for Global Change Research: Calls for proposals](https://www.apn-gcr.org/opportunities/calls-for-proposals/)
 
@@ -469,7 +469,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Check institutional eligibility](https://idrc-crdi.ca/en/initiative/climate-adaptation-and-resilience-clare) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-idrc-clare)
+[Check institutional eligibility](https://idrc-crdi.ca/en/initiative/climate-adaptation-and-resilience-clare) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-idrc-clare)
 
 **Source checked:** 5 December 2026 · [International Development Research Centre (IDRC): Climate Adaptation and Resilience (CLARE)](https://idrc-crdi.ca/en/initiative/climate-adaptation-and-resilience-clare)
 
@@ -505,7 +505,7 @@ Grant
 
 #### Linked rounds in this collection
 
-- [Horizon Europe: integrating climate-related exposures into the human exposome (HORIZON-HLTH-2027-01-ENVHLTH-02)](https://beattheheat.asia/opportunities/opp-he-envhlth-02-2027/) · Upcoming
+- [Horizon Europe: integrating climate-related exposures into the human exposome (HORIZON-HLTH-2027-01-ENVHLTH-02)](https://commonshade.asia/opportunities/opp-he-envhlth-02-2027/) · Upcoming
 
 A round that closed does not close the programme.
 
@@ -535,7 +535,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Check institutional eligibility](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-ENVHLTH-02) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-horizon-health)
+[Check institutional eligibility](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-ENVHLTH-02) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-horizon-health)
 
 **Source checked:** 26 December 2026 · [European Commission (Funding and Tenders portal): HORIZON-HLTH-2027-01-ENVHLTH-02: Integrating climate-related exposures into the human exposome](https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/horizon-hlth-2027-01-envhlth-02.json)
 
@@ -599,7 +599,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.grandchallenges.ca/funding-opportunity-nexa/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-gcc-nexa)
+[Monitor future calls](https://www.grandchallenges.ca/funding-opportunity-nexa/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-gcc-nexa)
 
 **Source checked:** 5 December 2026 · [Grand Challenges Canada: Funding Opportunity: Nexa](https://www.grandchallenges.ca/funding-opportunity-nexa/)
 
@@ -639,7 +639,7 @@ Grant
 
 #### Linked rounds in this collection
 
-- [Nexa Lighthouse: Transition to Scale funding for climate and health innovation in Asia and the Pacific](https://beattheheat.asia/opportunities/opp-gcc-nexa-lighthouse-2026/) · Closed
+- [Nexa Lighthouse: Transition to Scale funding for climate and health innovation in Asia and the Pacific](https://commonshade.asia/opportunities/opp-gcc-nexa-lighthouse-2026/) · Closed
 
 A round that closed does not close the programme.
 
@@ -669,7 +669,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.grandchallenges.ca/portfolio/nexa-lighthouse/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-gcc-nexa-lighthouse)
+[Monitor future calls](https://www.grandchallenges.ca/portfolio/nexa-lighthouse/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-gcc-nexa-lighthouse)
 
 **Source checked:** 26 December 2026 · [Grand Challenges Canada: Funding Opportunity: Nexa Lighthouse](https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/) · [Grand Challenges Canada: Nexa Lighthouse](https://www.grandchallenges.ca/portfolio/nexa-lighthouse/)
 
@@ -713,8 +713,8 @@ Not documented in the sources read.
 
 #### On Signals
 
-- [A South Asia climate-health desk and a heat research consortium](https://beattheheat.asia/signals/#sig-south-asia-climate-health-desk-2026) Funded, reported
-- [98% of surveyed maternity and newborn clinicians say they have cared for a pregnant woman they believe heat harmed](https://beattheheat.asia/signals/#sig-clinicians-heat-pregnancy-2026) Finding
+- [A South Asia climate-health desk and a heat research consortium](https://commonshade.asia/signals/#sig-south-asia-climate-health-desk-2026) Funded, reported
+- [98% of surveyed maternity and newborn clinicians say they have cared for a pregnant woman they believe heat harmed](https://commonshade.asia/signals/#sig-clinicians-heat-pregnancy-2026) Finding
 
 Health and equity reach
 
@@ -738,7 +738,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Check institutional eligibility](https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-wellcome-cia)
+[Check institutional eligibility](https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-wellcome-cia)
 
 **Source checked:** 20 December 2026 · [Wellcome: Climate Impacts Awards](https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2)
 
@@ -802,7 +802,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.climateworks.org/programs/adaptation-and-resilience/fund/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-cw-arf)
+[Monitor future calls](https://www.climateworks.org/programs/adaptation-and-resilience/fund/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-cw-arf)
 
 **Source checked:** 5 December 2026 · [ClimateWorks Foundation: Adaptation and Resilience Fund](https://www.climateworks.org/programs/adaptation-and-resilience/fund/) · [ClimateWorks Foundation: Meet the grantees from our global call for extreme heat solutions](https://www.climateworks.org/blog/meet-the-grantees-from-our-global-call-for-extreme-heat-solutions/)
 
@@ -866,7 +866,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://gcgh.grandchallenges.org/challenge/accelerating-catalyzing-solutions-climate-changes-impact-health-agriculture-and-gender) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-gates-gc-climate)
+[Monitor future calls](https://gcgh.grandchallenges.org/challenge/accelerating-catalyzing-solutions-climate-changes-impact-health-agriculture-and-gender) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-gates-gc-climate)
 
 **Source checked:** 5 December 2026 · [Gates Foundation (Grand Challenges): Accelerating and catalyzing solutions to climate change's impact on health, agriculture and gender](https://gcgh.grandchallenges.org/challenge/accelerating-catalyzing-solutions-climate-changes-impact-health-agriculture-and-gender)
 
@@ -930,7 +930,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.toyotafound.or.jp/english/grant/international/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-toyota-intl)
+[Monitor future calls](https://www.toyotafound.or.jp/english/grant/international/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-toyota-intl)
 
 **Source checked:** 5 December 2026 · [Toyota Foundation: International Grant Program](https://www.toyotafound.or.jp/english/grant/international/)
 
@@ -994,7 +994,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.ifrc.org/happening-now/emergency-appeals/disaster-response-emergency-fund-dref) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-ifrc-dref)
+[Monitor future calls](https://www.ifrc.org/happening-now/emergency-appeals/disaster-response-emergency-fund-dref) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-ifrc-dref)
 
 **Source checked:** 5 December 2026 · [IFRC: Disaster Response Emergency Fund (DREF)](https://www.ifrc.org/happening-now/emergency-appeals/disaster-response-emergency-fund-dref)
 
@@ -1058,7 +1058,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.ifrc.org/sites/default/files/2026-10/GCRP2026_Status-Update-Report_Issue-2.pdf) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-zurich-gcrp)
+[Monitor future calls](https://www.ifrc.org/sites/default/files/2026-10/GCRP2026_Status-Update-Report_Issue-2.pdf) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-zurich-gcrp)
 
 **Source checked:** 5 December 2026 · [IFRC: Global Climate Resilience Platform: status update report, issue 2](https://www.ifrc.org/sites/default/files/2026-10/GCRP2026_Status-Update-Report_Issue-2.pdf)
 
@@ -1122,7 +1122,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.convergence.finance/accelerator/acs) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-acs)
+[Monitor future calls](https://www.convergence.finance/accelerator/acs) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-acs)
 
 **Source checked:** 5 December 2026 · [Convergence: Asia Climate Solutions Design Grant](https://www.convergence.finance/accelerator/acs)
 
@@ -1158,7 +1158,7 @@ Grant
 
 #### Linked rounds in this collection
 
-- [GRP Innovation Challenge 2026](https://beattheheat.asia/opportunities/opp-grp-2026/) · Closed
+- [GRP Innovation Challenge 2026](https://commonshade.asia/opportunities/opp-grp-2026/) · Closed
 
 A round that closed does not close the programme.
 
@@ -1188,7 +1188,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.globalresiliencepartnership.org/call-for-proposals-for-innovations-across-the-global-south-now-open/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-grp-challenge)
+[Monitor future calls](https://www.globalresiliencepartnership.org/call-for-proposals-for-innovations-across-the-global-south-now-open/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-grp-challenge)
 
 **Source checked:** 26 December 2026 · [Global Resilience Partnership: Call for proposals for innovations across the Global South now open](https://www.globalresiliencepartnership.org/call-for-proposals-for-innovations-across-the-global-south-now-open/)
 
@@ -1224,7 +1224,7 @@ Equity-free funding
 
 #### Linked rounds in this collection
 
-- [UNICEF Venture Fund: funding frontier climate tech for children's health](https://beattheheat.asia/opportunities/opp-unicef-climate-health-2026/) · Closed
+- [UNICEF Venture Fund: funding frontier climate tech for children's health](https://commonshade.asia/opportunities/opp-unicef-climate-health-2026/) · Closed
 
 A round that closed does not close the programme.
 
@@ -1254,7 +1254,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.unicef.org/innovation/call-for-application-climate-and-health-2026) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-unicef-venture)
+[Monitor future calls](https://www.unicef.org/innovation/call-for-application-climate-and-health-2026) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-unicef-venture)
 
 **Source checked:** 26 December 2026 · [UNICEF Venture Fund: Funding frontier climate tech for children's health](https://www.unicef.org/innovation/call-for-application-climate-and-health-2026)
 
@@ -1318,7 +1318,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Check institutional eligibility](https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-adb-crpp)
+[Check institutional eligibility](https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-adb-crpp)
 
 **Source checked:** 26 December 2026 · [Asian Development Bank: Community Resilience Partnership Program Trust Fund](https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund)
 
@@ -1382,7 +1382,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://sgp.undp.org/about-us-157/how-to-apply.html) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-gef-sgp)
+[Monitor future calls](https://sgp.undp.org/about-us-157/how-to-apply.html) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-gef-sgp)
 
 **Source checked:** 5 December 2026 · [GEF Small Grants Programme (UNDP): How to Apply](https://sgp.undp.org/about-us-157/how-to-apply.html)
 
@@ -1418,7 +1418,7 @@ Grant
 
 #### Linked rounds in this collection
 
-- [IKI Small Grants: eighth call](https://beattheheat.asia/opportunities/opp-iki-small-2026/) · Closed
+- [IKI Small Grants: eighth call](https://commonshade.asia/opportunities/opp-iki-small-2026/) · Closed
 
 A round that closed does not close the programme.
 
@@ -1448,7 +1448,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.international-climate-initiative.com/en/find-funding/small-grants/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-iki-small)
+[Monitor future calls](https://www.international-climate-initiative.com/en/find-funding/small-grants/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-iki-small)
 
 **Source checked:** 26 December 2026 · [International Climate Initiative (IKI): Small Grants](https://www.international-climate-initiative.com/en/find-funding/small-grants/)
 
@@ -1522,7 +1522,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 A target in a project document is not a result. This is technical assistance carried out through ADB's own operations, not an open call. Source: [ADB technical assistance report 59391-001](https://www.adb.org/sites/default/files/project-documents/59391/59391-001-tar-en.pdf).
 
-[Check institutional eligibility](https://www.adb.org/projects/59391-001/main) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-adb-heat-ta)
+[Check institutional eligibility](https://www.adb.org/projects/59391-001/main) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-adb-heat-ta)
 
 **Source checked:** 5 December 2026 · [Asian Development Bank: 59391-001: Investing in Resilience to Extreme Heat: Sector and Gender-Responsive Adaptation Solutions](https://www.adb.org/projects/59391-001/main)
 
@@ -1586,7 +1586,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Check institutional eligibility](https://www.greenclimate.fund/partners/accredited-entities) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-gcf-accredited)
+[Check institutional eligibility](https://www.greenclimate.fund/partners/accredited-entities) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-gcf-accredited)
 
 **Source checked:** 5 December 2026 · [Green Climate Fund: Accredited Entities](https://www.greenclimate.fund/partners/accredited-entities)
 
@@ -1622,7 +1622,7 @@ Grant
 
 #### Linked rounds in this collection
 
-- [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/) · Rolling
+- [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://commonshade.asia/opportunities/opp-gcf-readiness-2027/) · Rolling
 
 A round that closed does not close the programme.
 
@@ -1652,7 +1652,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Check institutional eligibility](https://www.greenclimate.fund/readiness) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-gcf-readiness)
+[Check institutional eligibility](https://www.greenclimate.fund/readiness) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-gcf-readiness)
 
 **Source checked:** 26 December 2026 · [Green Climate Fund: Readiness and Preparatory Support](https://www.greenclimate.fund/readiness)
 
@@ -1688,7 +1688,7 @@ Grant
 
 #### Linked rounds in this collection
 
-- [Global EbA Fund: small-size grants, eighth call](https://beattheheat.asia/opportunities/opp-global-eba-small-2026/) · Closed
+- [Global EbA Fund: small-size grants, eighth call](https://commonshade.asia/opportunities/opp-global-eba-small-2026/) · Closed
 
 A round that closed does not close the programme.
 
@@ -1718,7 +1718,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://iucn.org/news/202608/iucn-and-unep-offering-usd75-million-grants-ecosystem-based-adaptation-projects) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-global-eba)
+[Monitor future calls](https://iucn.org/news/202608/iucn-and-unep-offering-usd75-million-grants-ecosystem-based-adaptation-projects) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-global-eba)
 
 **Source checked:** 5 December 2026 · [IUCN: IUCN and UNEP offering USD 75 million in grants for ecosystem-based adaptation projects](https://iucn.org/news/202608/iucn-and-unep-offering-usd75-million-grants-ecosystem-based-adaptation-projects)
 
@@ -1782,7 +1782,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.cleancoolingcollaborative.org/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-ccc)
+[Monitor future calls](https://www.cleancoolingcollaborative.org/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-ccc)
 
 **Source checked:** 26 December 2026 · [Clean Cooling Collaborative (ClimateWorks Foundation): Clean Cooling Collaborative](https://www.cleancoolingcollaborative.org/)
 
@@ -1846,7 +1846,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.citygapfund.org/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-gapfund)
+[Monitor future calls](https://www.citygapfund.org/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-gapfund)
 
 **Source checked:** 26 December 2026 · [City Climate Finance Gap Fund: City Climate Finance Gap Fund](https://www.citygapfund.org/)
 
@@ -1854,8 +1854,8 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 Each programme shows its access route, who can receive money, what kind of money it is, and how its remit connects to heat. The connection is labelled by how direct it is.
 
-[Open calls and tenders9 verified open now, with the archive of earlier rounds](https://beattheheat.asia/opportunities/?view=funding)
-[Careers29 listings, 17 verified open](https://beattheheat.asia/opportunities/?view=jobs)
+[Open calls and tenders9 verified open now, with the archive of earlier rounds](https://commonshade.asia/opportunities/?view=funding)
+[Careers29 listings, 17 verified open](https://commonshade.asia/opportunities/?view=jobs)
 [What needs funding?Where this dataset has verified support, and where it has little](#needs)
 
 **Watch: Money for heat protection** · 0:31 · narrated, captions in the picture
@@ -1867,7 +1867,7 @@ The kinds of work heat protection needs, and how many records in this curated da
 - **Research and evidence**14 records[APN Collaborative Regional Research (CRRP) and Scientific Capacity Development (CAPaBLE)](#fund-prog-apn) · [Wellcome Climate Impacts Awards](#fund-prog-wellcome-cia) · [Climate Adaptation and Resilience (CLARE)](#fund-prog-idrc-clare) · [Advancing Research on Climate and Health](#fund-prog-idrc-arch) · [ADB technical assistance: Investing in Resilience to Extreme Heat (59391-001)](#fund-prog-adb-heat-ta) · [Grand Challenges: climate change's impact on health, agriculture and gender](#fund-prog-gates-gc-climate) and 8 more
 - **Community organising and participation**10 records[IKI Small Grants](#fund-prog-iki-small) · [GEF Small Grants Programme](#fund-prog-gef-sgp) · [Adaptation Fund locally led adaptation (single-country grants)](#fund-prog-af-lla) · [ClimateWorks Adaptation and Resilience Fund](#fund-prog-cw-arf) · [Climate Justice Resilience Fund grants](#fund-prog-cjrf) · [Community Resilience Partnership Program Trust Fund](#fund-prog-adb-crpp) and 4 more
 - **Pilots and demonstrations**20 records[Nexa Lighthouse (climate and health innovation, Asia and the Pacific)](#fund-prog-gcc-nexa-lighthouse) · [Nexa (climate and health, Africa, Latin America and the Caribbean)](#fund-prog-gcc-nexa) · [IKI Medium Grants](#fund-prog-iki-medium) · [IKI Small Grants](#fund-prog-iki-small) · [GEF Small Grants Programme](#fund-prog-gef-sgp) · [Adaptation Fund locally led adaptation (single-country grants)](#fund-prog-af-lla) and 14 more
-- **Infrastructure and equipment**5 records[GCF funding through accredited entities](#fund-prog-gcf-accredited) · [Community Resilience Partnership Program Trust Fund](#fund-prog-adb-crpp) · [City Climate Finance Gap Fund](#fund-prog-gapfund) · [APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP)](https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/) · [10th Global District Energy Climate Awards 2027](https://beattheheat.asia/opportunities/opp-gdeca-2027/)
+- **Infrastructure and equipment**5 records[GCF funding through accredited entities](#fund-prog-gcf-accredited) · [Community Resilience Partnership Program Trust Fund](#fund-prog-adb-crpp) · [City Climate Finance Gap Fund](#fund-prog-gapfund) · [APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP)](https://commonshade.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/) · [10th Global District Energy Climate Awards 2027](https://commonshade.asia/opportunities/opp-gdeca-2027/)
 - **Recurring delivery and maintenance**2 records · Little verified coverage so far[Adaptation Fund locally led adaptation (single-country grants)](#fund-prog-af-lla) · [IFRC Disaster Response Emergency Fund (DREF)](#fund-prog-ifrc-dref)
 - **Policy and institutional capacity**15 records[IKI Medium Grants](#fund-prog-iki-medium) · [APN Collaborative Regional Research (CRRP) and Scientific Capacity Development (CAPaBLE)](#fund-prog-apn) · [GCF Readiness and Preparatory Support](#fund-prog-gcf-readiness) · [GCF funding through accredited entities](#fund-prog-gcf-accredited) · [Climate Adaptation and Resilience (CLARE)](#fund-prog-idrc-clare) · [Clean Cooling Collaborative](#fund-prog-ccc) and 9 more
 - **Scaling and replication**10 records[Nexa Lighthouse (climate and health innovation, Asia and the Pacific)](#fund-prog-gcc-nexa-lighthouse) · [Nexa (climate and health, Africa, Latin America and the Caribbean)](#fund-prog-gcc-nexa) · [GCF funding through accredited entities](#fund-prog-gcf-accredited) · [Clean Cooling Collaborative](#fund-prog-ccc) · [GRP Innovation Challenge](#fund-prog-grp-challenge) · [Z Zurich Foundation partnership with the IFRC Global Climate Resilience Platform](#fund-prog-zurich-gcrp) and 4 more
@@ -1905,7 +1905,7 @@ Workplace heat protection | 4 | 10 |
 
 What remains unknown across these records: who actually benefits, how money is split between components, and evidence of reach. Each card's "Health and equity reach" panel says which of these it documents. Little funding identified, an undisclosed amount, funding not yet researched and an evidenced financing gap are different things; these records establish none of the last.
 
-**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
+**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://commonshade.asia/join/).
 
 ## Funding we traced
 
@@ -2088,7 +2088,7 @@ Asian Development Bank - ADB Ventures and challenge routesDevelopment bankPower 
 
 - [Smart Joules, 2021](#deal-smartjoules-a-2021): US$4.1 million (Announced)
 - [IBISA, 2024](#deal-ibisa-2024): US$3.0 million (Confirmed)
-- Disaster finance loans, grants and technical assistance; no blanket heat drawdown entitlement · [See it on the site](https://beattheheat.asia/paying-when-heat-strikes/#who)
+- Disaster finance loans, grants and technical assistance; no blanket heat drawdown entitlement · [See it on the site](https://commonshade.asia/paying-when-heat-strikes/#who)
 
 #### Usually provides
 
@@ -2108,7 +2108,7 @@ Asian Infrastructure Investment BankDevelopment bank
 
 #### Heat-related funding we found
 
-- Climate-focused policy-based finance supports reforms; distinct from automatic heat payout cover · [See it on the site](https://beattheheat.asia/paying-when-heat-strikes/#who)
+- Climate-focused policy-based finance supports reforms; distinct from automatic heat payout cover · [See it on the site](https://commonshade.asia/paying-when-heat-strikes/#who)
 
 #### Website
 
@@ -2222,7 +2222,7 @@ CERFHumanitarian or pooled fund
 
 #### Heat-related funding we found
 
-- Finances UN anticipatory frameworks; cited operational design is flood, not heat · [See it on the site](https://beattheheat.asia/paying-when-heat-strikes/#who)
+- Finances UN anticipatory frameworks; cited operational design is flood, not heat · [See it on the site](https://commonshade.asia/paying-when-heat-strikes/#who)
 
 #### Website
 
@@ -2547,7 +2547,7 @@ Howden FoundationFoundation
 
 #### Heat-related funding we found
 
-- Funded the additional cash layer in the India programme · [See it on the site](https://beattheheat.asia/paying-when-heat-strikes/#who)
+- Funded the additional cash layer in the India programme · [See it on the site](https://commonshade.asia/paying-when-heat-strikes/#who)
 
 #### Website
 
@@ -2559,7 +2559,7 @@ Humanity InsuredFoundation
 
 #### Heat-related funding we found
 
-- Supports MHT and HERA heat programmes; project-specific subsidy schedules unpublished here · [See it on the site](https://beattheheat.asia/paying-when-heat-strikes/#who)
+- Supports MHT and HERA heat programmes; project-specific subsidy schedules unpublished here · [See it on the site](https://commonshade.asia/paying-when-heat-strikes/#who)
 
 #### Website
 
@@ -2571,7 +2571,7 @@ IFRC-DREFHumanitarian or pooled fund
 
 #### Heat-related funding we found
 
-- Funds pre-approved EAP readiness and forecast activations · [See it on the site](https://beattheheat.asia/paying-when-heat-strikes/#who)
+- Funds pre-approved EAP readiness and forecast activations · [See it on the site](https://commonshade.asia/paying-when-heat-strikes/#who)
 
 #### Website
 
@@ -2804,7 +2804,7 @@ Philanthropy Asia AllianceFoundation
 
 #### Heat-related funding we found
 
-- Support for the Southeast Asia Heat Health Hub’s next stage (2026) · [Philanthropy Asia Alliance, via Eco-Business ](https://www.eco-business.com/press-releases/philanthropy-asia-alliance-supports-southeast-asia-heat-health-hub-to-scale-coordinated-action-on-extreme-heat/) · [See it on the site](https://beattheheat.asia/heat-economy/flows/)
+- Support for the Southeast Asia Heat Health Hub’s next stage (2026) · [Philanthropy Asia Alliance, via Eco-Business ](https://www.eco-business.com/press-releases/philanthropy-asia-alliance-supports-southeast-asia-heat-health-hub-to-scale-coordinated-action-on-extreme-heat/) · [See it on the site](https://commonshade.asia/heat-economy/flows/)
 
 Check the funder’s own website for what it funds now and how to apply.
 
@@ -2920,7 +2920,7 @@ Start Network / Start ReadyHumanitarian or pooled fund
 
 #### Heat-related funding we found
 
-- Pools pre-arranged NGO funds, including heat · [See it on the site](https://beattheheat.asia/paying-when-heat-strikes/#who)
+- Pools pre-arranged NGO funds, including heat · [See it on the site](https://commonshade.asia/paying-when-heat-strikes/#who)
 
 #### Website
 
@@ -3028,8 +3028,8 @@ The Rockefeller FoundationFoundation
 
 #### Heat-related funding we found
 
-- A South Asia climate–health desk and a heat research consortium (2026) · [World Meteorological Organization ](https://wmo.int/media/news/new-initiatives-launched-address-extreme-heat-south-asia) · [See it on the site](https://beattheheat.asia/heat-economy/flows/)
-- Announced support for the India heat pilot · [See it on the site](https://beattheheat.asia/paying-when-heat-strikes/#who)
+- A South Asia climate–health desk and a heat research consortium (2026) · [World Meteorological Organization ](https://wmo.int/media/news/new-initiatives-launched-address-extreme-heat-south-asia) · [See it on the site](https://commonshade.asia/heat-economy/flows/)
+- Announced support for the India heat pilot · [See it on the site](https://commonshade.asia/paying-when-heat-strikes/#who)
 
 Check the funder’s own website for what it funds now and how to apply.
 
@@ -3106,7 +3106,7 @@ WellcomeFoundation
 
 #### Heat-related funding we found
 
-- A South Asia climate–health desk and a heat research consortium (2026) · [World Meteorological Organization ](https://wmo.int/media/news/new-initiatives-launched-address-extreme-heat-south-asia) · [See it on the site](https://beattheheat.asia/heat-economy/flows/)
+- A South Asia climate–health desk and a heat research consortium (2026) · [World Meteorological Organization ](https://wmo.int/media/news/new-initiatives-launched-address-extreme-heat-south-asia) · [See it on the site](https://commonshade.asia/heat-economy/flows/)
 - The HEaT INFORM Pregnancy Study: University of Sydney, 2023, £2,050,809 awarded (work in India and Bangladesh) · [Grant record (Europe PMC grant register) ](https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227188%2FZ%2F23%2FZ%22&resultType=core&format=json)
 - Assessment of biological vulnerability and effects of extreme heat on maternal, fetal and newborn health: implications for policy and action: The Aga Khan University, Pakistan, 2023, £1,946,070 awarded (work in Pakistan) · [Grant record (Europe PMC grant register) ](https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227190%2FZ%2F23%2FZ%22&resultType=core&format=json)
 - Oppressive Heat: Heat Stress, Debt Bondage and British Overseas Investment in Cambodian Construction: Royal Holloway, University of London, 2023, £486,704 awarded (work in Cambodia) · [Grant record (Europe PMC grant register) ](https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:%22227968%2FZ%2F23%2FZ%22&resultType=core&format=json)
@@ -3148,7 +3148,7 @@ World BankDevelopment bank
 
 #### Heat-related funding we found
 
-- DRFI advisory and financing architecture; heat eligibility requires transaction documents · [See it on the site](https://beattheheat.asia/paying-when-heat-strikes/#who)
+- DRFI advisory and financing architecture; heat eligibility requires transaction documents · [See it on the site](https://commonshade.asia/paying-when-heat-strikes/#who)
 
 #### Website
 
@@ -3685,7 +3685,7 @@ Check the programme’s own page for current rules and deadlines.
 
 ## Every piece of funding we traced 52
 
-50 are listed here with their funders; 2 more, published in monthly updates, are in [Follow the money](https://beattheheat.asia/heat-economy/flows/).
+50 are listed here with their funders; 2 more, published in monthly updates, are in [Follow the money](https://commonshade.asia/heat-economy/flows/).
 
 Newest first. Amounts are converted to US dollars; the original currency is shown where different. “Not published” means the amount was not made public.
 
@@ -3847,4 +3847,4 @@ not published |
 Grant | Not clear | Cold storage for food and medicine | India | [Source ](https://efficiencyforaccess.org/publications/promethean-power-transforming-indias-rural-dairy-sector-through-smart-decentralised-cooling/) |
 
 ---
-Human edition: https://beattheheat.asia/heat-economy/money/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-economy/money/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

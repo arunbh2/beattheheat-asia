@@ -1,5 +1,5 @@
 Title: Mumbai: who is doing what about heat?
-Address: https://beattheheat.asia/cities/mumbai/who-is-doing-what/
+Address: https://commonshade.asia/cities/mumbai/who-is-doing-what/
 Updated: 2026-12-26
 Licence: CC BY 4.0
 
@@ -23,7 +23,7 @@ A city or ward teamThe heat pathway is the most specific document: hotspots, mat
 
 A health departmentCool rooms in hospitals were announced and a seasonal advisory is issued; what is missing is a plan that joins them. [Cool rooms for heat-stroke patients and heat advisories](#mum-health) · [Calls for a heat action plan](#mum-hap-call)
 
-Also on Common Shade: [Mumbai: heat today, heat over time and plans](https://beattheheat.asia/cities/mumbai/) · [Organisations working on extreme heat](https://beattheheat.asia/heat-network/) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/) · [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/?q=Mumbai) · [Signals](https://beattheheat.asia/signals/)
+Also on Common Shade: [Mumbai: heat today, heat over time and plans](https://commonshade.asia/cities/mumbai/) · [Organisations working on extreme heat](https://commonshade.asia/heat-network/) · [Heat Tool Finder](https://commonshade.asia/heat-tools/) · [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/?q=Mumbai) · [Signals](https://commonshade.asia/signals/)
 
 ## Who is doing what
 
@@ -343,7 +343,7 @@ Not known
 
 - Its current role in the cell.
 
-[Website](https://wri-india.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=WRI%20India)
+[Website](https://wri-india.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=WRI%20India)
 
 Sources: [The Migration Story: Big budgets and plans but Mumbai's climate preparedness misses the margins, 2025](https://themigrationstory.com/post/big-budgets-and-plans-but-mumbais-climate-preparedness-misses-the-margins/) · [Citizen Matters: Heat waves a real and present threat (Mumbai climate action), 2024](https://citizenmatters.in/mcap-climate-change-heat-mumbai/)
 
@@ -355,7 +355,7 @@ Supported the corporation's heat implementation pathway.
 
 Activities: [Implementation pathway to address heat](#mum-pathway)
 
-[Website](https://www.c40.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=C40%20Cities)
+[Website](https://www.c40.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=C40%20Cities)
 
 Sources: [Urban Design Research Institute (library): Mumbai Heat Risk: Summary](https://udri.org/library/mumbai-heat-risk-summary/)
 
@@ -369,7 +369,7 @@ Supported the corporation's heat implementation pathway.
 
 Activities: [Implementation pathway to address heat](#mum-pathway)
 
-[Website](https://tarutium.com/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Tarutium%20Global%20Consulting)
+[Website](https://tarutium.com/) · [In the heat network](https://commonshade.asia/heat-network/?q=Tarutium%20Global%20Consulting)
 
 Sources: [Urban Design Research Institute (library): Mumbai Heat Risk: Summary](https://udri.org/library/mumbai-heat-risk-summary/)
 
@@ -385,7 +385,7 @@ Not known
 
 - Where in Mumbai its designs have been used.
 
-[Website](https://www.cbalance.in/) · [In the heat network](https://beattheheat.asia/heat-network/?q=cBalance)
+[Website](https://www.cbalance.in/) · [In the heat network](https://commonshade.asia/heat-network/?q=cBalance)
 
 Sources: [Citizen Matters: Heat waves a real and present threat (Mumbai climate action), 2024](https://citizenmatters.in/mcap-climate-change-heat-mumbai/)
 
@@ -419,14 +419,14 @@ Not known
 
 - What the cooperation has delivered.
 
-[Website](https://coolcoalition.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=UNEP%20(Cool%20Coalition))
+[Website](https://coolcoalition.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=UNEP%20(Cool%20Coalition))
 
 ### Who has public authority to act
 
 Public bodies with responsibilities that touch heat in the city, under their current names. Older names are kept for older records.
 
-- **Brihanmumbai Municipal Corporation** (BMC, MCGM): Owns the Mumbai Climate Action Plan, the climate budget and the heat implementation pathway. [In the heat network](https://beattheheat.asia/heat-network/?q=Brihanmumbai%20Municipal%20Corporation)
-- **India Meteorological Department** (IMD): Issued a yellow heat alert for Mumbai in April 2026. [In the heat network](https://beattheheat.asia/heat-network/?q=India%20Meteorological%20Department)
+- **Brihanmumbai Municipal Corporation** (BMC, MCGM): Owns the Mumbai Climate Action Plan, the climate budget and the heat implementation pathway. [In the heat network](https://commonshade.asia/heat-network/?q=Brihanmumbai%20Municipal%20Corporation)
+- **India Meteorological Department** (IMD): Issued a yellow heat alert for Mumbai in April 2026. [In the heat network](https://commonshade.asia/heat-network/?q=India%20Meteorological%20Department)
 
 Sources: [The Migration Story: Big budgets and plans but Mumbai's climate preparedness misses the margins, 2025](https://themigrationstory.com/post/big-budgets-and-plans-but-mumbais-climate-preparedness-misses-the-margins/) · [Citizen Matters: Heat waves a real and present threat (Mumbai climate action), 2024](https://citizenmatters.in/mcap-climate-change-heat-mumbai/) · [Urban Design Research Institute (library): Mumbai Heat Risk: Summary](https://udri.org/library/mumbai-heat-risk-summary/) · [Free Press Journal: BMC to test cool roof paint on civic buildings to beat city's sweltering heat, 2026](https://www.freepressjournal.in/mumbai/mumbai-news-bmc-to-test-cool-roof-paint-on-civic-buildings-to-beat-citys-sweltering-heat-report) · [Knocksense: Mumbai hospitals and medical colleges prepare to tackle heat-stroke patients, 2024](https://www.knocksense.com/mumbai/mumbai-hospitals-medical-colleges-prepare-to-tackle-heat-stroke-patients-guidelines-released) · [ETV Bharat: Heatwave alert across Maharashtra; yellow alert for Mumbai, 2026](https://www.etvbharat.com/en/state/heatwave-alert-across-maharashtra-yellow-alert-for-mumbai-amid-rising-temperatures-health-risks-enn26041702959)
 
@@ -459,11 +459,11 @@ Organisations and activities identified in public sources, first read on 28 Nove
 
 Sources were found by web search in English; local-language sources were not searched systematically. Where a source could not be read, nothing rests on it.
 
-The research matrix and the claims are published as files: [research matrix](https://beattheheat.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://beattheheat.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://beattheheat.asia/research/2026-11/city-ecosystems/confirmed.json).
+The research matrix and the claims are published as files: [research matrix](https://commonshade.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://commonshade.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://commonshade.asia/research/2026-11/city-ecosystems/confirmed.json).
 
 ### Correct or add to this profile
 
-Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://beattheheat.asia/corrections/) · [Join Common Shade](https://beattheheat.asia/join/)
+Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://commonshade.asia/corrections/) · [Join Common Shade](https://commonshade.asia/join/)
 
 ---
-Human edition: https://beattheheat.asia/cities/mumbai/who-is-doing-what/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/mumbai/who-is-doing-what/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

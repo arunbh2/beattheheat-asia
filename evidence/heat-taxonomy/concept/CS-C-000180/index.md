@@ -1,11 +1,11 @@
 Title: Heat contribution of spending · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000180/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000180/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Heat contribution of spending: How spending relates to heat protection, read on its own axis apart from how strong the evidence is.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Money and how it moves
 
@@ -43,10 +43,10 @@ Narrower
 
 A more specific idea inside this term. Use it to move down.
 
-- [Ancillary benefit](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000183/)
-- [Direct protection](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000181/)
-- [Enabling capability](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000182/)
-- [Unclear contribution](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000184/)
+- [Ancillary benefit](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000183/)
+- [Direct protection](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000181/)
+- [Enabling capability](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000182/)
+- [Unclear contribution](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000184/)
 
 ## Where the term comes from
 
@@ -57,9 +57,9 @@ A more specific idea inside this term. Use it to move down.
 
 This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/)
-- [How Signals follows commitments step by step](https://beattheheat.asia/signals/)
-- [The page this term comes from](https://beattheheat.asia/fund/heat-finance-lab/)
+- [The glossary entry](https://commonshade.asia/glossary/)
+- [How Signals follows commitments step by step](https://commonshade.asia/signals/)
+- [The page this term comes from](https://commonshade.asia/fund/heat-finance-lab/)
 
 ## What this edition does not answer yet
 
@@ -78,7 +78,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -88,7 +88,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000180/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000180/), identifier CS-C-000180
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000180&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000180 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000180&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000180 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000180/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000180/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

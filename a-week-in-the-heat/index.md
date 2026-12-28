@@ -1,5 +1,5 @@
 Title: A week in the heat: a worker protection exercise | Common Shade
-Address: https://beattheheat.asia/a-week-in-the-heat/
+Address: https://commonshade.asia/a-week-in-the-heat/
 Updated: 2026-12-13
 Licence: CC BY 4.0
 
@@ -9,9 +9,9 @@ What does heat do to a working week?
 
 Follow one worker’s money and protection through a heatwave.
 
-**Then:** [See who is most exposed at work](https://beattheheat.asia/who-is-at-risk/#workers)
+**Then:** [See who is most exposed at work](https://commonshade.asia/who-is-at-risk/#workers)
 
-[Next stop: What protects people at work?](https://beattheheat.asia/practical-actions/)
+[Next stop: What protects people at work?](https://commonshade.asia/practical-actions/)
 
 A week in the heat
 
@@ -25,7 +25,7 @@ Choose one of ten countries and follow one worker’s money through a heatwave. 
 [Start the exercise ](#wk)
 Every worker is a composite, not a real person, and every fact links to its source. What you enter stays in this browser.
 
-The exercise needs JavaScript. You can read about every worker on the [text version](https://beattheheat.asia/practical-actions/#heatweek).
+The exercise needs JavaScript. You can read about every worker on the [text version](https://commonshade.asia/practical-actions/#heatweek).
 
 ---
-Human edition: https://beattheheat.asia/a-week-in-the-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/a-week-in-the-heat/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

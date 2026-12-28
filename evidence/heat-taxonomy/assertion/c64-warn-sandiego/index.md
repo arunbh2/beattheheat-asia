@@ -1,17 +1,17 @@
 Title: Heat alerts in San Diego County were studied against emergency visits… · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-warn-sandiego/
+Address: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-warn-sandiego/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Heat alerts in San Diego County were studied against emergency visits at one hospital group.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Evidence statement
 
 # Heat alerts in San Diego County were studied against emergency visits at one hospital group.
 
-[Heat early warning service](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/) was studied in [Heat alerts and emergency department utilization: evidence from San Diego County, California](https://europepmc.org/article/PMC/PMC13711694) (Environmental Health, 2026).
+[Heat early warning service](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000122/) was studied in [Heat alerts and emergency department utilization: evidence from San Diego County, California](https://europepmc.org/article/PMC/PMC13711694) (Environmental Health, 2026).
 
 **Subject**: CS-C-000122
 
@@ -43,15 +43,15 @@ The ID and URI stay the same in every edition. A change to the statement's words
 
 **URI**: https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-warn-sandiego
 
-**This page**: [https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-warn-sandiego/](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-warn-sandiego/)
+**This page**: [https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-warn-sandiego/](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-warn-sandiego/)
 
 ## How to cite this statement
 
-Common Shade (2026). Evidence statement c64-warn-sandiego. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-warn-sandiego/
+Common Shade (2026). Evidence statement c64-warn-sandiego. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-warn-sandiego/
 
 ## If something here is wrong
 
-Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://beattheheat.asia/corrections/).
+Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://commonshade.asia/corrections/).
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-warn-sandiego/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-warn-sandiego/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

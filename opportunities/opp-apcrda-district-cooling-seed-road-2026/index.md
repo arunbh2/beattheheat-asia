@@ -1,11 +1,11 @@
 Title: APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP) (Amaravati Capital Region Development Authority (APCRDA))
-Address: https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/
+Address: https://commonshade.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/
 Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Consulting RFP or tender at Amaravati Capital Region Development Authority (APCRDA). Amaravati, Andhra Pradesh, India.. Deadline: 15 December 2026 (cut-off time not published). District cooling supplies chilled water to cool buildings; the notice names cooling, not heat or health.
 
-[Heat Opportunities](https://beattheheat.asia/opportunities/) · Tenders and consulting contracts
+[Heat Opportunities](https://commonshade.asia/opportunities/) · Tenders and consulting contracts
 
 # APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP)
 
@@ -41,9 +41,9 @@ Not openThe deadline day has ended everywhere. This listing is kept in the archi
 
 [View the official listing (closed)](https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx)
 
-[Add to funding review](https://beattheheat.asia/plan/#review-funding?ids=opp-apcrda-district-cooling-seed-road-2026)
+[Add to funding review](https://commonshade.asia/plan/#review-funding?ids=opp-apcrda-district-cooling-seed-road-2026)
 
-[Share on WhatsApp](https://wa.me/?text=APCRDA%20tender%3A%20district%20cooling%20system%20for%20business%20entities%20along%20Seed%20Access%20Road%2C%20Amaravati%20(PPP)%2C%20Amaravati%20Capital%20Region%20Development%20Authority%20(APCRDA)%0ALocation%3A%20Amaravati%2C%20Andhra%20Pradesh%2C%20India.%0ADeadline%3A%2015%20December%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-apcrda-district-cooling-seed-road-2026%2F)
+[Share on WhatsApp](https://wa.me/?text=APCRDA%20tender%3A%20district%20cooling%20system%20for%20business%20entities%20along%20Seed%20Access%20Road%2C%20Amaravati%20(PPP)%2C%20Amaravati%20Capital%20Region%20Development%20Authority%20(APCRDA)%0ALocation%3A%20Amaravati%2C%20Andhra%20Pradesh%2C%20India.%0ADeadline%3A%2015%20December%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fopp-apcrda-district-cooling-seed-road-2026%2F)
 
 Adds this listing to the funding questions in your plan, as something to review. It does not apply, contact the provider or claim any money. Nothing changes until you confirm on the plan page. Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
@@ -55,10 +55,10 @@ Choose an answer above to see what the published terms say about it.
 
 ## Related on Common Shade
 
-- [India](https://beattheheat.asia/countries/india/)
-- [Plan a heat response](https://beattheheat.asia/plan/)
+- [India](https://commonshade.asia/countries/india/)
+- [Plan a heat response](https://commonshade.asia/plan/)
 
-[All listings for organisations](https://beattheheat.asia/opportunities/?view=funding) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/)
+[All listings for organisations](https://commonshade.asia/opportunities/?view=funding) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://commonshade.asia/corrections/)
 
 ---
-Human edition: https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

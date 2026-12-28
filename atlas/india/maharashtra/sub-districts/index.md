@@ -1,11 +1,11 @@
 Title: Maharashtra: sub-districts, projected change
-Address: https://beattheheat.asia/atlas/india/maharashtra/sub-districts/
+Address: https://commonshade.asia/atlas/india/maharashtra/sub-districts/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Maharashtra, sub-district by sub-district: projected change in hot days, warm nights and the hottest day by 2041-2060, the median of the models with their spread.
 
-Understand · [India, district by district](https://beattheheat.asia/atlas/india/) · [Maharashtra](https://beattheheat.asia/atlas/india/maharashtra/)
+Understand · [India, district by district](https://commonshade.asia/atlas/india/) · [Maharashtra](https://commonshade.asia/atlas/india/maharashtra/)
 
 # Maharashtra: sub-districts, projected change
 
@@ -4321,13 +4321,13 @@ Zari-Jamani | Yavatmal | **+1.5 °C**
 +0.8 to +2.2; 31 of 31 agree | **+1.2 °C**
 +0.7 to +1.9; 27 of 28 agree |
 
-[Back to Maharashtra, district by district](https://beattheheat.asia/atlas/india/maharashtra/) · [Method](https://beattheheat.asia/atlas/india/maharashtra/#method) · [Limits](https://beattheheat.asia/atlas/india/maharashtra/#limits)
+[Back to Maharashtra, district by district](https://commonshade.asia/atlas/india/maharashtra/) · [Method](https://commonshade.asia/atlas/india/maharashtra/#method) · [Limits](https://commonshade.asia/atlas/india/maharashtra/#limits)
 
 ## Where to go next
 
-- Using a sub-district figure in a decision?[Prepare a short field visit](https://beattheheat.asia/plan/field-check/)
+- Using a sub-district figure in a decision?[Prepare a short field visit](https://commonshade.asia/plan/field-check/)
 
 These figures are model projections for an area. They do not describe one village, building or street.
 
 ---
-Human edition: https://beattheheat.asia/atlas/india/maharashtra/sub-districts/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/atlas/india/maharashtra/sub-districts/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

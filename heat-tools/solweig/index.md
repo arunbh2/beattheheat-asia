@@ -1,5 +1,5 @@
 Title: UMEP / SOLWEIG: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/solweig/
+Address: https://commonshade.asia/heat-tools/solweig/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ Public documentation reviewed
 **Important limit:** Technical inputs and local validation are required; output is not measured air temperature or proven illness reduction.
 
 [View source / access information](https://umep-docs.readthedocs.io/en/latest/OtherManuals/SOLWEIG.html?highlight=2022)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=solweig#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=solweig#compare)
 
 ## What decision it helps with
 
@@ -89,15 +89,15 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## Illustrative workflows it appears in
 
-- [A team considering shade for a market](https://beattheheat.asia/heat-tools/#path-cooler-market)
+- [A team considering shade for a market](https://commonshade.asia/heat-tools/#path-cooler-market)
 
 ## What to do next
 
-Carry what you learn into [Build protection](https://beattheheat.asia/build/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Build protection](https://commonshade.asia/build/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Mean radiant temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000019/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Mean radiant temperature](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000019/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/solweig/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/solweig/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,5 +1,5 @@
 Title: Climate Shift Index: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/climate_shift_index/
+Address: https://commonshade.asia/heat-tools/climate_shift_index/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ Climate Central. A daily estimate of how much climate change made local temperat
 **Important limit:** Says how much more likely a temperature was, not how dangerous it was for people.
 
 [View source / access information](https://www.climatecentral.org/climate-shift-index)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=climate_shift_index#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=climate_shift_index#compare)
 
 ## What decision it helps with
 
@@ -91,11 +91,11 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [How heat became visible](https://beattheheat.asia/how-heat-became-visible/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [How heat became visible](https://commonshade.asia/how-heat-became-visible/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Air temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000014/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Air temperature](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000014/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/climate_shift_index/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/climate_shift_index/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

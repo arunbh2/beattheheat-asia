@@ -1,5 +1,5 @@
 Title: A city under strain
-Address: https://beattheheat.asia/a-city-under-strain/
+Address: https://commonshade.asia/a-city-under-strain/
 Updated: 2026-12-22
 Licence: CC BY 4.0
 
@@ -9,9 +9,9 @@ What happens to our power, water and clinics?
 
 Stress-test a city’s systems through a five-day heatwave, and see which protection helps most.
 
-**Then:** [See who holds each part up](https://beattheheat.asia/who-holds-it/)
+**Then:** [See who holds each part up](https://commonshade.asia/who-holds-it/)
 
-[Next stop: What can we do this season?](https://beattheheat.asia/practical/)
+[Next stop: What can we do this season?](https://commonshade.asia/practical/)
 
 City systems
 
@@ -63,7 +63,7 @@ Before the heatwave
 
 - **Roads and rails in the heat** · 0:31
 
-[The other two simulations](https://beattheheat.asia/live-through-a-heatwave/) · [The energy–water loop](https://beattheheat.asia/loops/#energywater) · [Cooling options](https://beattheheat.asia/cooling-options/) · [Who holds it up](https://beattheheat.asia/who-holds-it/) · [Cities](https://beattheheat.asia/cities/)
+[The other two simulations](https://commonshade.asia/live-through-a-heatwave/) · [The energy–water loop](https://commonshade.asia/loops/#energywater) · [Cooling options](https://commonshade.asia/cooling-options/) · [Who holds it up](https://commonshade.asia/who-holds-it/) · [Cities](https://commonshade.asia/cities/)
 
 ---
-Human edition: https://beattheheat.asia/a-city-under-strain/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/a-city-under-strain/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

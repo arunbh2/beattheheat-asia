@@ -1,5 +1,5 @@
 Title: Corrections
-Address: https://beattheheat.asia/corrections/
+Address: https://commonshade.asia/corrections/
 Updated: 2026-12-27
 Licence: CC BY 4.0
 
@@ -29,7 +29,7 @@ We look at the evidence together, and where we got it wrong, we say so plainly.
 
 The page changes, the change is listed below, and older figures are kept as superseded, so anyone can trace what changed and why.
 
-[Suggest a correction](https://beattheheat.asia/join/#join-form)
+[Suggest a correction](https://commonshade.asia/join/#join-form)
 
 If you hold the rights to something shown on the site and have a concern about how it is used, the same form reaches us: name the page and the material. We will look at it promptly and, where the concern holds, remove the material or correct its credit.
 
@@ -172,4 +172,4 @@ We are sorry. A plan approved in 2025 appeared on the Atlas as a 2026 step.
 We are sorry. The people closest to the heat know their places best, and the site is here to learn alongside them, not to direct them.
 
 ---
-Human edition: https://beattheheat.asia/corrections/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/corrections/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

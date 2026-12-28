@@ -1,6 +1,6 @@
 Title: Heat Opportunities
-Address: https://beattheheat.asia/opportunities/
-Updated: 2026-12-27
+Address: https://commonshade.asia/opportunities/
+Updated: 2026-12-28
 Licence: CC BY 4.0
 
 > Find work, research and funding opportunities to help protect people from extreme heat. 28 open with direct or related heat relevance, each checked against its official listing.
@@ -11,17 +11,17 @@ Opportunities
 
 Find work, research and funding opportunities to help protect people from extreme heat.
 
-Checked 193 of 389 network organisations in the latest review cycle (16 December 2026 to 22 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
+Checked 193 of 389 network organisations in the latest review cycle (16 December 2026 to 22 December 2026). [How complete is this?](https://commonshade.asia/opportunities/coverage/)
 
 FundingEligibilityGeographyDeadline
 
 Individual consultancyFor individualsDirect heat relevanceOpenVerified
 
-### [International Consultant (Urban Heat Course Content Development)](https://beattheheat.asia/opportunities/car-unoov-urban-heat-course-290680/)
+### [International Consultant (Urban Heat Course Content Development)](https://commonshade.asia/opportunities/car-unoov-urban-heat-course-290680/)
 
 United Nations Office at Vienna (UN-SPIDER Beijing Office)
 
-**Deadline**: 30 December 2026, 23:59 ET · 3 days leftAs published: “Closes 31 December 2026, 04:59 UTC (30 December, 23:59 in New York)”
+**Deadline**: 30 December 2026, 23:59 ET · 2 days leftAs published: “Closes 31 December 2026, 04:59 UTC (30 December, 23:59 in New York)”
 
 **Location**: Home-based, as the listing states. Remote
 
@@ -46,15 +46,15 @@ Eligibility and source details
 **Sources**: [United Nations Office at Vienna (UN Careers): International Consultant (Urban Heat Course Content Development)](https://careers.un.org/api/public/opening/jo/290680/en)
 
 [View official listing](https://careers.un.org/jobSearchDescription/290680?language=en)
-[Share on WhatsApp](https://wa.me/?text=International%20Consultant%20(Urban%20Heat%20Course%20Content%20Development)%2C%20United%20Nations%20Office%20at%20Vienna%20(UN-SPIDER%20Beijing%20Office)%0ALocation%3A%20Home-based%2C%20as%20the%20listing%20states.%0ADeadline%3A%2030%20December%202026%2C%2023%3A59%20ET%20%C2%B7%203%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-unoov-urban-heat-course-290680%2F)
+[Share on WhatsApp](https://wa.me/?text=International%20Consultant%20(Urban%20Heat%20Course%20Content%20Development)%2C%20United%20Nations%20Office%20at%20Vienna%20(UN-SPIDER%20Beijing%20Office)%0ALocation%3A%20Home-based%2C%20as%20the%20listing%20states.%0ADeadline%3A%2030%20December%202026%2C%2023%3A59%20ET%20%C2%B7%202%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-unoov-urban-heat-course-290680%2F)
 
 FellowshipFor individualsRelated to heat resilienceStatus unclearVerified
 
-### [HGHI-Salata Burke Climate and Health Research Fellowship, 2027 to 2028 cohort](https://beattheheat.asia/opportunities/car-hghi-burke-climate-2027/)
+### [HGHI-Salata Burke Climate and Health Research Fellowship, 2027 to 2028 cohort](https://commonshade.asia/opportunities/car-hghi-burke-climate-2027/)
 
 Harvard Global Health Institute
 
-**Deadline**: 3 January 2027, 23:59 ET · 7 days leftAs published: “January 3, 2027”
+**Deadline**: 3 January 2027, 23:59 ET · 6 days leftAs published: “January 3, 2027”
 
 **Location**: Harvard University; applicants need a Harvard faculty mentor whose department hosts the fellow.
 
@@ -77,15 +77,15 @@ Eligibility and source details
 **Sources**: [Harvard Global Health Institute: HGHI Burke Fellowship](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
 
 [View official listing](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
-[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%207%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%206%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
-### [2027-B13 Health risks from individual and synergistic heat and air pollution under climate change](https://beattheheat.asia/opportunities/car-centa-2027-b13-heat-air-pollution/)
+### [2027-B13 Health risks from individual and synergistic heat and air pollution under climate change](https://commonshade.asia/opportunities/car-centa-2027-b13-heat-air-pollution/)
 
 CENTA, University of Birmingham
 
-**Deadline**: 6 January 2027, 23:59 GMT · 10 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
+**Deadline**: 6 January 2027, 23:59 GMT · 9 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
 
 **Location**: CENTA, University of Birmingham, United Kingdom. On site
 
@@ -108,15 +108,15 @@ Eligibility and source details
 **Sources**: [CENTA (University of Birmingham): 2027-B13 Health risks from individual and synergistic heat and air pollution under climate change](https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/) · [CENTA: Apply](https://centa.ac.uk/apply/) · [CENTA: CENTA Studentship Information](https://centa.ac.uk/apply/centa-studentship-information/)
 
 [View official listing](https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/)
-[Share on WhatsApp](https://wa.me/?text=2027-B13%20Health%20risks%20from%20individual%20and%20synergistic%20heat%20and%20air%20pollution%20under%20climate%20change%2C%20CENTA%2C%20University%20of%20Birmingham%0ALocation%3A%20CENTA%2C%20University%20of%20Birmingham%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%2010%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-centa-2027-b13-heat-air-pollution%2F)
+[Share on WhatsApp](https://wa.me/?text=2027-B13%20Health%20risks%20from%20individual%20and%20synergistic%20heat%20and%20air%20pollution%20under%20climate%20change%2C%20CENTA%2C%20University%20of%20Birmingham%0ALocation%3A%20CENTA%2C%20University%20of%20Birmingham%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%209%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-centa-2027-b13-heat-air-pollution%2F)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
-### [2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat](https://beattheheat.asia/opportunities/car-centa-2027-l13-ac-heat/)
+### [2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat](https://commonshade.asia/opportunities/car-centa-2027-l13-ac-heat/)
 
 CENTA, University of Leicester
 
-**Deadline**: 6 January 2027, 23:59 GMT · 10 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
+**Deadline**: 6 January 2027, 23:59 GMT · 9 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
 
 **Location**: CENTA, University of Leicester, United Kingdom. On site
 
@@ -139,15 +139,15 @@ Eligibility and source details
 **Sources**: [CENTA (University of Leicester): 2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat](https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/) · [CENTA: Apply](https://centa.ac.uk/apply/) · [CENTA: CENTA Studentship Information](https://centa.ac.uk/apply/centa-studentship-information/)
 
 [View official listing](https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/)
-[Share on WhatsApp](https://wa.me/?text=2027-L13%20The%20role%20of%20air%20conditioning%20in%20both%20causing%2C%20and%20protecting%20against%2C%20extreme%20heat%2C%20CENTA%2C%20University%20of%20Leicester%0ALocation%3A%20CENTA%2C%20University%20of%20Leicester%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%2010%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-centa-2027-l13-ac-heat%2F)
+[Share on WhatsApp](https://wa.me/?text=2027-L13%20The%20role%20of%20air%20conditioning%20in%20both%20causing%2C%20and%20protecting%20against%2C%20extreme%20heat%2C%20CENTA%2C%20University%20of%20Leicester%0ALocation%3A%20CENTA%2C%20University%20of%20Leicester%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%209%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-centa-2027-l13-ac-heat%2F)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
-### [PhD: Uncertainty in urban heat risk in Tier II Indian cities (UNRISK)](https://beattheheat.asia/opportunities/car-unrisk-urban-heat-india-phd-2027/)
+### [PhD: Uncertainty in urban heat risk in Tier II Indian cities (UNRISK)](https://commonshade.asia/opportunities/car-unrisk-urban-heat-india-phd-2027/)
 
 UNRISK Centre for Doctoral Training (University College London project)
 
-**Deadline**: 13 January 2027, 13:00 GMT · 17 days leftAs published: “13:00 GMT on Wednesday 13 January 2027; late applications cannot be accepted”
+**Deadline**: 13 January 2027, 13:00 GMT · 16 days leftAs published: “13:00 GMT on Wednesday 13 January 2027; late applications cannot be accepted”
 
 **Location**: United Kingdom; the study area is Tier II cities in India. On site
 
@@ -170,11 +170,11 @@ Eligibility and source details
 **Sources**: [UNRISK Centre for Doctoral Training: Uncertainty in Urban Heat Risk: Thermal Exposure, Social Vulnerability and Adaptation in Tier II Indian cities](https://unrisk-cdt.ac.uk/projects/uncertainty-in-urban-heat-risk-thermal-exposure-social-vulnerability-and-adaptation-in-tier-ii-indian-cities/) · [UNRISK Centre for Doctoral Training: Application process](https://unrisk-cdt.ac.uk/application-process/) · [UNRISK Centre for Doctoral Training: Dates and how to apply](https://unrisk-cdt.ac.uk/apply-now/) · [UNRISK Centre for Doctoral Training: Understanding Uncertainty to Reduce Climate Risks](https://unrisk-cdt.ac.uk/)
 
 [Apply on the official site](https://unrisk-cdt.ac.uk/apply-now/)
-[Share on WhatsApp](https://wa.me/?text=PhD%3A%20Uncertainty%20in%20urban%20heat%20risk%20in%20Tier%20II%20Indian%20cities%20(UNRISK)%2C%20UNRISK%20Centre%20for%20Doctoral%20Training%20(University%20College%20London%20project)%0ALocation%3A%20United%20Kingdom%3B%20the%20study%20area%20is%20Tier%20II%20cities%20in%20India.%0ADeadline%3A%2013%20January%202027%2C%2013%3A00%20GMT%20%C2%B7%2017%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-unrisk-urban-heat-india-phd-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=PhD%3A%20Uncertainty%20in%20urban%20heat%20risk%20in%20Tier%20II%20Indian%20cities%20(UNRISK)%2C%20UNRISK%20Centre%20for%20Doctoral%20Training%20(University%20College%20London%20project)%0ALocation%3A%20United%20Kingdom%3B%20the%20study%20area%20is%20Tier%20II%20cities%20in%20India.%0ADeadline%3A%2013%20January%202027%2C%2013%3A00%20GMT%20%C2%B7%2016%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-unrisk-urban-heat-india-phd-2027%2F)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
-### [Unequal Climate Resilience: AI-Enabled Flood and Heat Risk Intelligence for Equitable Adaptation](https://beattheheat.asia/opportunities/car-lboro-unequal-climate-resilience-2027/)
+### [Unequal Climate Resilience: AI-Enabled Flood and Heat Risk Intelligence for Equitable Adaptation](https://commonshade.asia/opportunities/car-lboro-unequal-climate-resilience-2027/)
 
 Loughborough University
 
@@ -201,13 +201,13 @@ Eligibility and source details
 **Sources**: [Loughborough University: Unequal Climate Resilience: AI-Enabled Flood and Heat Risk Intelligence for Equitable Adaptation](https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/unequal-climate-resilience/)
 
 [View official listing](https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/unequal-climate-resilience/)
-[Share on WhatsApp](https://wa.me/?text=Unequal%20Climate%20Resilience%3A%20AI-Enabled%20Flood%20and%20Heat%20Risk%20Intelligence%20for%20Equitable%20Adaptation%2C%20Loughborough%20University%0ALocation%3A%20Loughborough%20University%2C%20United%20Kingdom%3B%20the%20study%20area%20is%20Oxfordshire.%20Where%20the%20work%20is%20done%20does%20not%20limit%20who%20can%20apply.%0ADeadline%3A%2013%20January%202027%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-lboro-unequal-climate-resilience-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=Unequal%20Climate%20Resilience%3A%20AI-Enabled%20Flood%20and%20Heat%20Risk%20Intelligence%20for%20Equitable%20Adaptation%2C%20Loughborough%20University%0ALocation%3A%20Loughborough%20University%2C%20United%20Kingdom%3B%20the%20study%20area%20is%20Oxfordshire.%20Where%20the%20work%20is%20done%20does%20not%20limit%20who%20can%20apply.%0ADeadline%3A%2013%20January%202027%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-lboro-unequal-climate-resilience-2027%2F)
 
 Opportunity
 
-### [WRI Ross Center Prize for Cities, 2027–2028 cycle](https://beattheheat.asia/opportunities/opp-wri-prize-for-cities-2027/)
+### [WRI Ross Center Prize for Cities, 2027–2028 cycle](https://commonshade.asia/opportunities/opp-wri-prize-for-cities-2027/)
 
-[WRI Ross Center for Sustainable Cities (World Resources Institute)](https://beattheheat.asia/heat-network/#org-wri) · Prize or challenge
+[WRI Ross Center for Sustainable Cities (World Resources Institute)](https://commonshade.asia/heat-network/#org-wri) · Prize or challenge
 
 Prizes and challenges Open Verified Verified open
 
@@ -227,17 +227,17 @@ Open to cities anywhere.
 
 Deadline
 
-13 January 2027, 23:59 ET · 17 days left
+13 January 2027, 23:59 ET · 16 days left
 
 Related to heat resilience Source checked 26 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-wri-prize-for-cities-2027/)
+[Review details](https://commonshade.asia/opportunities/opp-wri-prize-for-cities-2027/)
 
 Opportunity
 
-### [ClimaFii Alliance, third cohort (India)](https://beattheheat.asia/opportunities/opp-climafii-india-cohort3-2027/)
+### [ClimaFii Alliance, third cohort (India)](https://commonshade.asia/opportunities/opp-climafii-india-cohort3-2027/)
 
-[Upaya Social Ventures, India partner of the ClimaFii Alliance](https://beattheheat.asia/heat-network/#org-upaya) · Accelerator or support programme
+[Upaya Social Ventures, India partner of the ClimaFii Alliance](https://commonshade.asia/heat-network/#org-upaya) · Accelerator or support programme
 
 Loans and investment (repayable or equity, not grants) Open Verified Verified open
 
@@ -261,11 +261,11 @@ Deadline
 
 Related to heat resilience Source checked 26 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-climafii-india-cohort3-2027/)
+[Review details](https://commonshade.asia/opportunities/opp-climafii-india-cohort3-2027/)
 
 Opportunity
 
-### [ISHW 2027: International Symposium on Heat Waves, call for abstracts](https://beattheheat.asia/opportunities/opp-ishw-2027-abstracts/)
+### [ISHW 2027: International Symposium on Heat Waves, call for abstracts](https://commonshade.asia/opportunities/opp-ishw-2027-abstracts/)
 
 Istanbul Technical University · Call for contributions (unpaid)
 
@@ -291,15 +291,15 @@ Deadline
 
 Direct heat relevance Source checked 26 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-ishw-2027-abstracts/)
+[Review details](https://commonshade.asia/opportunities/opp-ishw-2027-abstracts/)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
-### [PhD studentship 2027/28: Heat, work and adaptation, the economics of a warming South Asia](https://beattheheat.asia/opportunities/car-york-che-heat-work-phd-2027/)
+### [PhD studentship 2027/28: Heat, work and adaptation, the economics of a warming South Asia](https://commonshade.asia/opportunities/car-york-che-heat-work-phd-2027/)
 
 University of York, Centre for Health Economics
 
-**Deadline**: 15 January 2027, 16:00 UTC · 19 days leftAs published: “No later than 15 January 2027 before 4pm (UTC)”
+**Deadline**: 15 January 2027, 16:00 UTC · 18 days leftAs published: “No later than 15 January 2027 before 4pm (UTC)”
 
 **Location**: University of York, United Kingdom; the topic is South Asia. Part-time and distance study are not offered. On site
 
@@ -324,11 +324,11 @@ Eligibility and source details
 **Sources**: [Centre for Health Economics, University of York: CHE PhD studentship opportunity 2027/28](https://www.york.ac.uk/che/news/news-2026/phd-studentship-advert-2027/)
 
 [View official listing](https://www.york.ac.uk/che/news/news-2026/phd-studentship-advert-2027/)
-[Share on WhatsApp](https://wa.me/?text=PhD%20studentship%202027%2F28%3A%20Heat%2C%20work%20and%20adaptation%2C%20the%20economics%20of%20a%20warming%20South%20Asia%2C%20University%20of%20York%2C%20Centre%20for%20Health%20Economics%0ALocation%3A%20University%20of%20York%2C%20United%20Kingdom%3B%20the%20topic%20is%20South%20Asia.%20Part-time%20and%20distance%20study%20are%20not%20offered.%0ADeadline%3A%2015%20January%202027%2C%2016%3A00%20UTC%20%C2%B7%2019%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-york-che-heat-work-phd-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=PhD%20studentship%202027%2F28%3A%20Heat%2C%20work%20and%20adaptation%2C%20the%20economics%20of%20a%20warming%20South%20Asia%2C%20University%20of%20York%2C%20Centre%20for%20Health%20Economics%0ALocation%3A%20University%20of%20York%2C%20United%20Kingdom%3B%20the%20topic%20is%20South%20Asia.%20Part-time%20and%20distance%20study%20are%20not%20offered.%0ADeadline%3A%2015%20January%202027%2C%2016%3A00%20UTC%20%C2%B7%2018%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-york-che-heat-work-phd-2027%2F)
 
 Opportunity
 
-### [Sanofi Foundation: Climate-Health Resilience for Youth Challenge](https://beattheheat.asia/opportunities/opp-solve-sanofi-youth-2027/)
+### [Sanofi Foundation: Climate-Health Resilience for Youth Challenge](https://commonshade.asia/opportunities/opp-solve-sanofi-youth-2027/)
 
 MIT Solve with the Sanofi Foundation · Prize or challenge
 
@@ -350,15 +350,15 @@ Solutions based in and led from India and/or Brazil; solutions based elsewhere q
 
 Deadline
 
-20 January 2027, 12:00 ET · 24 days left
+20 January 2027, 12:00 ET · 23 days left
 
 Direct heat relevance Source checked 26 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-solve-sanofi-youth-2027/)
+[Review details](https://commonshade.asia/opportunities/opp-solve-sanofi-youth-2027/)
 
 Opportunity
 
-### [10th Global District Energy Climate Awards 2027](https://beattheheat.asia/opportunities/opp-gdeca-2027/)
+### [10th Global District Energy Climate Awards 2027](https://commonshade.asia/opportunities/opp-gdeca-2027/)
 
 Global District Energy Climate Awards · Prize or challenge
 
@@ -380,17 +380,17 @@ Open to district energy systems anywhere; the ceremony is in Bangkok.
 
 Deadline
 
-22 January 2027, 23:59 CET · 26 days left
+22 January 2027, 23:59 CET · 25 days left
 
 Related to heat resilience Source checked 26 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-gdeca-2027/)
+[Review details](https://commonshade.asia/opportunities/opp-gdeca-2027/)
 
 Opportunity
 
-### [The Liveability Challenge 2027: Cool Earth](https://beattheheat.asia/opportunities/opp-liveability-cool-earth-2027/)
+### [The Liveability Challenge 2027: Cool Earth](https://commonshade.asia/opportunities/opp-liveability-cool-earth-2027/)
 
-[The Liveability Challenge (Temasek Foundation)](https://beattheheat.asia/heat-network/#org-temasektrust) · Prize or challenge
+[The Liveability Challenge (Temasek Foundation)](https://commonshade.asia/heat-network/#org-temasektrust) · Prize or challenge
 
 Prizes and challenges Open Verified Verified open
 
@@ -414,11 +414,11 @@ Deadline
 
 Direct heat relevance Source checked 26 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-liveability-cool-earth-2027/)
+[Review details](https://commonshade.asia/opportunities/opp-liveability-cool-earth-2027/)
 
 Opportunity
 
-### [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/)
+### [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://commonshade.asia/opportunities/opp-gcf-readiness-2027/)
 
 Green Climate Fund · Readiness support window
 
@@ -446,11 +446,11 @@ Deadline
 
 Related to heat resilience Source checked 26 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/)
+[Review details](https://commonshade.asia/opportunities/opp-gcf-readiness-2027/)
 
 Opportunity
 
-### [Research Topic: Extreme Heat in Sports and Active Living: Prevention, Management, and Clinical Advances in Heat Stroke and Heat-Related Illness](https://beattheheat.asia/opportunities/opp-frontiers-heat-sports-2027/)
+### [Research Topic: Extreme Heat in Sports and Active Living: Prevention, Management, and Clinical Advances in Heat Stroke and Heat-Related Illness](https://commonshade.asia/opportunities/opp-frontiers-heat-sports-2027/)
 
 Frontiers in Sports and Active Living · Call for contributions (unpaid)
 
@@ -476,11 +476,11 @@ Deadline
 
 Direct heat relevance Source checked 26 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-frontiers-heat-sports-2027/)
+[Review details](https://commonshade.asia/opportunities/opp-frontiers-heat-sports-2027/)
 
 JobFor individualsDirect heat relevanceOpenVerified
 
-### [Assistant Manager, Communications & Engagement (1-year contract)](https://beattheheat.asia/opportunities/car-nus-ghhinsea-comms-35102/)
+### [Assistant Manager, Communications & Engagement (1-year contract)](https://commonshade.asia/opportunities/car-nus-ghhinsea-comms-35102/)
 
 National University of Singapore
 
@@ -509,11 +509,11 @@ Eligibility and source details
 **Sources**: [National University of Singapore: Assistant Manager, Communications & Engagement (1-year contract)](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Manager%2C-Communications-&-Engagement-%281-year-contract%29-Kent/61938344/)
 
 [View official listing](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Manager%2C-Communications-&-Engagement-%281-year-contract%29-Kent/61938344/)
-[Share on WhatsApp](https://wa.me/?text=Assistant%20Manager%2C%20Communications%20%26%20Engagement%20(1-year%20contract)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nus-ghhinsea-comms-35102%2F)
+[Share on WhatsApp](https://wa.me/?text=Assistant%20Manager%2C%20Communications%20%26%20Engagement%20(1-year%20contract)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-nus-ghhinsea-comms-35102%2F)
 
 JobFor individualsDirect heat relevanceOpenVerified
 
-### [Assistant Professor, Yong Loo Lin School of Medicine](https://beattheheat.asia/opportunities/car-nus-ylls-assistant-professor/)
+### [Assistant Professor, Yong Loo Lin School of Medicine](https://commonshade.asia/opportunities/car-nus-ylls-assistant-professor/)
 
 National University of Singapore
 
@@ -540,13 +540,13 @@ Eligibility and source details
 **Sources**: [National University of Singapore: Assistant Professor, Yong Loo Lin School of Medicine](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Professor-NUS/59328944/)
 
 [View official listing](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Professor-NUS/59328944/)
-[Share on WhatsApp](https://wa.me/?text=Assistant%20Professor%2C%20Yong%20Loo%20Lin%20School%20of%20Medicine%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Kent%20Ridge%20Campus%2C%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nus-ylls-assistant-professor%2F)
+[Share on WhatsApp](https://wa.me/?text=Assistant%20Professor%2C%20Yong%20Loo%20Lin%20School%20of%20Medicine%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Kent%20Ridge%20Campus%2C%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-nus-ylls-assistant-professor%2F)
 
 JobFor individualsHeat-network organisationUntil filled (as stated)Verified
 
-### [Associate, India Program](https://beattheheat.asia/opportunities/car-clasp-associate-india/)
+### [Associate, India Program](https://commonshade.asia/opportunities/car-clasp-associate-india/)
 
-[CLASP](https://beattheheat.asia/heat-network/#org-clasp)
+[CLASP](https://commonshade.asia/heat-network/#org-clasp)
 
 **Deadline**: Until filled, as the source states
 
@@ -571,13 +571,13 @@ Eligibility and source details
 **Sources**: [CLASP: Associate, India Program](https://www.clasp.ngo/associate-india-program/)
 
 [View official listing](https://www.clasp.ngo/associate-india-program/)
-[Share on WhatsApp](https://wa.me/?text=Associate%2C%20India%20Program%2C%20CLASP%0ALocation%3A%20New%20Delhi%20office%2C%20with%20time%20at%20government%20and%20private%20sector%20partners'%20offices.%0ADeadline%3A%20Until%20filled%2C%20as%20the%20source%20states%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-clasp-associate-india%2F)
+[Share on WhatsApp](https://wa.me/?text=Associate%2C%20India%20Program%2C%20CLASP%0ALocation%3A%20New%20Delhi%20office%2C%20with%20time%20at%20government%20and%20private%20sector%20partners'%20offices.%0ADeadline%3A%20Until%20filled%2C%20as%20the%20source%20states%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-clasp-associate-india%2F)
 
 Opportunity
 
-### [Call for submissions: heat and health (PLOS Climate)](https://beattheheat.asia/opportunities/opp-plos-climate-heat-health-2026/)
+### [Call for submissions: heat and health (PLOS Climate)](https://commonshade.asia/opportunities/opp-plos-climate-heat-health-2026/)
 
-[PLOS Climate (call shared by the Global Heat Health Information Network)](https://beattheheat.asia/heat-network/#org-ghhin) · Call for contributions (unpaid)
+[PLOS Climate (call shared by the Global Heat Health Information Network)](https://commonshade.asia/heat-network/#org-ghhin) · Call for contributions (unpaid)
 
 Unpaid contributions Open Verified Verified open
 
@@ -601,13 +601,13 @@ No deadline published (not the same as rolling)
 
 Direct heat relevance Source checked 26 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-plos-climate-heat-health-2026/)
+[Review details](https://commonshade.asia/opportunities/opp-plos-climate-heat-health-2026/)
 
 Individual consultancyFor individualsRelated to heat resilienceStatus unclearSource unavailable
 
-### [Consultant Project Architect - BE for Health](https://beattheheat.asia/opportunities/car-selco-architect-be-health/)
+### [Consultant Project Architect - BE for Health](https://commonshade.asia/opportunities/car-selco-architect-be-health/)
 
-[SELCO Foundation](https://beattheheat.asia/heat-network/#org-selco)
+[SELCO Foundation](https://commonshade.asia/heat-network/#org-selco)
 
 **Deadline**: No deadline published (not the same as rolling)
 
@@ -636,11 +636,11 @@ Eligibility and source details
 **Sources**: [SELCO Foundation: Consultant Project Architect - BE for Health](https://selcofoundation.org/careers/consultant-project-architect-be-for-health/)
 
 [View official listing](https://selcofoundation.org/careers/consultant-project-architect-be-for-health/)
-[Share on WhatsApp](https://wa.me/?text=Consultant%20Project%20Architect%20-%20BE%20for%20Health%2C%20SELCO%20Foundation%0ALocation%3A%20Not%20stated%20on%20the%20listing%3B%20it%20asks%20for%20regular%20field%20travel%20to%20rural%20and%20semi-urban%20project%20sites%20across%20states%20in%20India.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-selco-architect-be-health%2F)
+[Share on WhatsApp](https://wa.me/?text=Consultant%20Project%20Architect%20-%20BE%20for%20Health%2C%20SELCO%20Foundation%0ALocation%3A%20Not%20stated%20on%20the%20listing%3B%20it%20asks%20for%20regular%20field%20travel%20to%20rural%20and%20semi-urban%20project%20sites%20across%20states%20in%20India.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-selco-architect-be-health%2F)
 
 Opportunity
 
-### [Horizon Europe: integrating climate-related exposures into the human exposome (HORIZON-HLTH-2027-01-ENVHLTH-02)](https://beattheheat.asia/opportunities/opp-he-envhlth-02-2027/)
+### [Horizon Europe: integrating climate-related exposures into the human exposome (HORIZON-HLTH-2027-01-ENVHLTH-02)](https://commonshade.asia/opportunities/opp-he-envhlth-02-2027/)
 
 European Commission · Grant call
 
@@ -668,11 +668,11 @@ No deadline published (not the same as rolling)
 
 Related to heat resilience Source checked 26 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-he-envhlth-02-2027/)
+[Review details](https://commonshade.asia/opportunities/opp-he-envhlth-02-2027/)
 
 Research positionFor individualsDirect heat relevanceOpenVerified
 
-### [Postdoctoral Fellow in Urban and Regional Climate Modeling](https://beattheheat.asia/opportunities/car-nus-urban-climate-postdoc/)
+### [Postdoctoral Fellow in Urban and Regional Climate Modeling](https://commonshade.asia/opportunities/car-nus-urban-climate-postdoc/)
 
 National University of Singapore
 
@@ -699,13 +699,13 @@ Eligibility and source details
 **Sources**: [National University of Singapore: Postdoctoral Fellow in Urban and Regional Climate Modeling](https://careers.nus.edu.sg/NUS/job/ARTS-&-SOC-SC-Postdoctoral-Fellow-in-Urban-and-Regional-Climate-Modeling-Kent/61477544/)
 
 [View official listing](https://careers.nus.edu.sg/NUS/job/ARTS-&-SOC-SC-Postdoctoral-Fellow-in-Urban-and-Regional-Climate-Modeling-Kent/61477544/)
-[Share on WhatsApp](https://wa.me/?text=Postdoctoral%20Fellow%20in%20Urban%20and%20Regional%20Climate%20Modeling%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Kent%20Ridge%20Campus%2C%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nus-urban-climate-postdoc%2F)
+[Share on WhatsApp](https://wa.me/?text=Postdoctoral%20Fellow%20in%20Urban%20and%20Regional%20Climate%20Modeling%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Kent%20Ridge%20Campus%2C%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-nus-urban-climate-postdoc%2F)
 
 JobFor individualsHeat-network organisationStatus unclearVerified
 
-### [Program Manager - Disaster & Climate Resilience](https://beattheheat.asia/opportunities/car-selco-pm-disaster-climate/)
+### [Program Manager - Disaster & Climate Resilience](https://commonshade.asia/opportunities/car-selco-pm-disaster-climate/)
 
-[SELCO Foundation](https://beattheheat.asia/heat-network/#org-selco)
+[SELCO Foundation](https://commonshade.asia/heat-network/#org-selco)
 
 **Deadline**: No deadline published (not the same as rolling)
 
@@ -730,11 +730,11 @@ Eligibility and source details
 **Sources**: [SELCO Foundation: Program Manager - Disaster & Climate Resilience](https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/)
 
 [View official listing](https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/)
-[Share on WhatsApp](https://wa.me/?text=Program%20Manager%20-%20Disaster%20%26%20Climate%20Resilience%2C%20SELCO%20Foundation%0ALocation%3A%20Bengaluru%20(SELCO%20Foundation%20headquarters)%2C%20with%20regular%20travel%20to%20project%20areas%20in%20the%20Northeast%2C%20Maharashtra%2C%20Karnataka%20and%20Odisha.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-selco-pm-disaster-climate%2F)
+[Share on WhatsApp](https://wa.me/?text=Program%20Manager%20-%20Disaster%20%26%20Climate%20Resilience%2C%20SELCO%20Foundation%0ALocation%3A%20Bengaluru%20(SELCO%20Foundation%20headquarters)%2C%20with%20regular%20travel%20to%20project%20areas%20in%20the%20Northeast%2C%20Maharashtra%2C%20Karnataka%20and%20Odisha.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-selco-pm-disaster-climate%2F)
 
 JobFor individualsDirect heat relevanceOpenVerified
 
-### [Programme Manager, Heat Resilience & Performance Centre (2-year contract)](https://beattheheat.asia/opportunities/car-nus-hrpc-programme-manager/)
+### [Programme Manager, Heat Resilience & Performance Centre (2-year contract)](https://commonshade.asia/opportunities/car-nus-hrpc-programme-manager/)
 
 National University of Singapore
 
@@ -761,11 +761,11 @@ Eligibility and source details
 **Sources**: [National University of Singapore: Programme Manager, Heat Resilience & Performance Centre (2-year contract)](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Programme-Manager%2C-Heat-Resilience-&-Performance-Centre-%282-year-contract%29-Kent/58818644/)
 
 [View official listing](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Programme-Manager%2C-Heat-Resilience-&-Performance-Centre-%282-year-contract%29-Kent/58818644/)
-[Share on WhatsApp](https://wa.me/?text=Programme%20Manager%2C%20Heat%20Resilience%20%26%20Performance%20Centre%20(2-year%20contract)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Kent%20Ridge%20Campus%2C%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nus-hrpc-programme-manager%2F)
+[Share on WhatsApp](https://wa.me/?text=Programme%20Manager%2C%20Heat%20Resilience%20%26%20Performance%20Centre%20(2-year%20contract)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Kent%20Ridge%20Campus%2C%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-nus-hrpc-programme-manager%2F)
 
 JobFor individualsDirect heat relevanceOpenVerified
 
-### [Project Officer, Policy & ASEAN Engagement (1-year contract)](https://beattheheat.asia/opportunities/car-nus-ghhinsea-po-35104/)
+### [Project Officer, Policy & ASEAN Engagement (1-year contract)](https://commonshade.asia/opportunities/car-nus-ghhinsea-po-35104/)
 
 National University of Singapore
 
@@ -794,11 +794,11 @@ Eligibility and source details
 **Sources**: [National University of Singapore: Project Officer, Policy & ASEAN Engagement (1-year contract)](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Project-Officer%2C-Policy-&-ASEAN-Engagement-%281-year-contract%29-Kent/61938444/)
 
 [View official listing](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Project-Officer%2C-Policy-&-ASEAN-Engagement-%281-year-contract%29-Kent/61938444/)
-[Share on WhatsApp](https://wa.me/?text=Project%20Officer%2C%20Policy%20%26%20ASEAN%20Engagement%20(1-year%20contract)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nus-ghhinsea-po-35104%2F)
+[Share on WhatsApp](https://wa.me/?text=Project%20Officer%2C%20Policy%20%26%20ASEAN%20Engagement%20(1-year%20contract)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-nus-ghhinsea-po-35104%2F)
 
 Research positionFor individualsDirect heat relevanceOpenVerified
 
-### [Research Assistant (Heat Resilience and Performance Centre)](https://beattheheat.asia/opportunities/car-nus-hrpc-ra-33856/)
+### [Research Assistant (Heat Resilience and Performance Centre)](https://commonshade.asia/opportunities/car-nus-hrpc-ra-33856/)
 
 National University of Singapore
 
@@ -827,11 +827,11 @@ Eligibility and source details
 **Sources**: [National University of Singapore: Research Assistant (Heat Resilience and Performance Centre)](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Heat-Resilience-and-Performance-Centre%29-Kent/58192044/)
 
 [View official listing](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Heat-Resilience-and-Performance-Centre%29-Kent/58192044/)
-[Share on WhatsApp](https://wa.me/?text=Research%20Assistant%20(Heat%20Resilience%20and%20Performance%20Centre)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nus-hrpc-ra-33856%2F)
+[Share on WhatsApp](https://wa.me/?text=Research%20Assistant%20(Heat%20Resilience%20and%20Performance%20Centre)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-nus-hrpc-ra-33856%2F)
 
 Research positionFor individualsDirect heat relevanceOpenVerified
 
-### [Research Assistant (Urban Microclimate Modeling and Graph Neural Networks)](https://beattheheat.asia/opportunities/car-nus-microclimate-ra-33562/)
+### [Research Assistant (Urban Microclimate Modeling and Graph Neural Networks)](https://commonshade.asia/opportunities/car-nus-microclimate-ra-33562/)
 
 National University of Singapore
 
@@ -860,11 +860,11 @@ Eligibility and source details
 **Sources**: [National University of Singapore: Research Assistant (Urban Microclimate Modeling and Graph Neural Networks)](https://careers.nus.edu.sg/job/Research-Assistant-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33562-en_GB/)
 
 [View official listing](https://careers.nus.edu.sg/job/Research-Assistant-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33562-en_GB/)
-[Share on WhatsApp](https://wa.me/?text=Research%20Assistant%20(Urban%20Microclimate%20Modeling%20and%20Graph%20Neural%20Networks)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Kent%20Ridge%20Campus%2C%20Singapore%3B%20field%20work%20in%20HDB%20precincts%20and%20test-bed%20sites.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nus-microclimate-ra-33562%2F)
+[Share on WhatsApp](https://wa.me/?text=Research%20Assistant%20(Urban%20Microclimate%20Modeling%20and%20Graph%20Neural%20Networks)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Kent%20Ridge%20Campus%2C%20Singapore%3B%20field%20work%20in%20HDB%20precincts%20and%20test-bed%20sites.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-nus-microclimate-ra-33562%2F)
 
 Research positionFor individualsDirect heat relevanceOpenVerified
 
-### [Research Engineer/Assistant (Environmental and Thermal Sensing)](https://beattheheat.asia/opportunities/car-nus-thermal-sensing-engineer/)
+### [Research Engineer/Assistant (Environmental and Thermal Sensing)](https://commonshade.asia/opportunities/car-nus-thermal-sensing-engineer/)
 
 National University of Singapore
 
@@ -891,11 +891,11 @@ Eligibility and source details
 **Sources**: [National University of Singapore: Research Engineer/Assistant (Environmental and Thermal Sensing)](https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-EngineerAssistant-%28Environmental-and-Thermal-Sensing%29-Kent/57408144/)
 
 [View official listing](https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-EngineerAssistant-%28Environmental-and-Thermal-Sensing%29-Kent/57408144/)
-[Share on WhatsApp](https://wa.me/?text=Research%20Engineer%2FAssistant%20(Environmental%20and%20Thermal%20Sensing)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Kent%20Ridge%20Campus%2C%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nus-thermal-sensing-engineer%2F)
+[Share on WhatsApp](https://wa.me/?text=Research%20Engineer%2FAssistant%20(Environmental%20and%20Thermal%20Sensing)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Kent%20Ridge%20Campus%2C%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-nus-thermal-sensing-engineer%2F)
 
 Research positionFor individualsDirect heat relevanceOpenVerified
 
-### [Research Fellow (Environmental, Energy and Thermal Simulation)](https://beattheheat.asia/opportunities/car-nus-coolnus-rf-35064/)
+### [Research Fellow (Environmental, Energy and Thermal Simulation)](https://commonshade.asia/opportunities/car-nus-coolnus-rf-35064/)
 
 National University of Singapore
 
@@ -924,11 +924,11 @@ Eligibility and source details
 **Sources**: [National University of Singapore: Research Fellow (Environmental, Energy and Thermal Simulation)](https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-Fellow-%28Environmental%2C-Energy-and-Thermal-Simulation%29-Kent/61760544/)
 
 [View official listing](https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-Fellow-%28Environmental%2C-Energy-and-Thermal-Simulation%29-Kent/61760544/)
-[Share on WhatsApp](https://wa.me/?text=Research%20Fellow%20(Environmental%2C%20Energy%20and%20Thermal%20Simulation)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nus-coolnus-rf-35064%2F)
+[Share on WhatsApp](https://wa.me/?text=Research%20Fellow%20(Environmental%2C%20Energy%20and%20Thermal%20Simulation)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-nus-coolnus-rf-35064%2F)
 
 Research positionFor individualsRelated to heat resilienceOpenVerified
 
-### [Research Fellow (Urban Microclimate Modeling and Graph Neural Networks)](https://beattheheat.asia/opportunities/car-nus-microclimate-rf/)
+### [Research Fellow (Urban Microclimate Modeling and Graph Neural Networks)](https://commonshade.asia/opportunities/car-nus-microclimate-rf/)
 
 National University of Singapore
 
@@ -955,7 +955,7 @@ Eligibility and source details
 **Sources**: [National University of Singapore: Research Fellow (Urban Microclimate Modeling and Graph Neural Networks)](https://careers.nus.edu.sg/job/Research-Fellow-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33563-en_GB)
 
 [View official listing](https://careers.nus.edu.sg/job/Research-Fellow-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33563-en_GB)
-[Share on WhatsApp](https://wa.me/?text=Research%20Fellow%20(Urban%20Microclimate%20Modeling%20and%20Graph%20Neural%20Networks)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nus-microclimate-rf%2F)
+[Share on WhatsApp](https://wa.me/?text=Research%20Fellow%20(Urban%20Microclimate%20Modeling%20and%20Graph%20Neural%20Networks)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-nus-microclimate-rf%2F)
 
 ## Ways in
 
@@ -963,7 +963,7 @@ Jobs, individual consultancies, fellowships and research posts for people; grant
 
 [Jobs and consultancies6 current · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[For organisations10 current · Grants, research calls, tenders, readiness support, challenges and unpaid calls for contributions, each with what kind of support it offers.](?view=funding)[Fellowships and research12 current · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
 
-Checked 193 of 389 network organisations in the latest review cycle (16 December 2026 to 22 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
+Checked 193 of 389 network organisations in the latest review cycle (16 December 2026 to 22 December 2026). [How complete is this?](https://commonshade.asia/opportunities/coverage/)
 
 ## Archive
 
@@ -971,9 +971,9 @@ Listings whose deadline has passed, or that the provider closed or withdrew. Kep
 
 JobFor individualsHeat-network organisationDeadline passedVerified
 
-### [Administrative Assistant](https://beattheheat.asia/opportunities/car-nrdcin-admin-assistant-2026/)
+### [Administrative Assistant](https://commonshade.asia/opportunities/car-nrdcin-admin-assistant-2026/)
 
-[NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india)
+[NRDC India](https://commonshade.asia/heat-network/#org-nrdc-india)
 
 **Deadline**: 26 December 2026 (cut-off time not published)As published: “Kindly send your application by December 26, 2026.”
 
@@ -1000,13 +1000,13 @@ Eligibility and source details
 **Sources**: [NRDC India: Administrative Assistant](https://www.nrdcindia.org/jobdetail/Administrative-assistant) · [NRDC India: Careers](https://www.nrdcindia.org/careers)
 
 [View the official listing (closed)](https://www.nrdcindia.org/jobdetail/Administrative-assistant)
-[Share on WhatsApp](https://wa.me/?text=Administrative%20Assistant%2C%20NRDC%20India%0ALocation%3A%20New%20Delhi%2C%20India%20(hybrid%3B%20about%2010%25%20travel).%0ADeadline%3A%2026%20December%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nrdcin-admin-assistant-2026%2F)
+[Share on WhatsApp](https://wa.me/?text=Administrative%20Assistant%2C%20NRDC%20India%0ALocation%3A%20New%20Delhi%2C%20India%20(hybrid%3B%20about%2010%25%20travel).%0ADeadline%3A%2026%20December%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-nrdcin-admin-assistant-2026%2F)
 
 Opportunity
 
-### [Open call: share traditional and cultural heat management practices (Southeast Asia)](https://beattheheat.asia/opportunities/opp-ghhinsea-heritage-practices-2026/)
+### [Open call: share traditional and cultural heat management practices (Southeast Asia)](https://commonshade.asia/opportunities/opp-ghhinsea-heritage-practices-2026/)
 
-[Global Heat Health Information Network (GHHIN) Southeast Asia Hub](https://beattheheat.asia/heat-network/#org-ghhinsea) · Call for contributions (unpaid)
+[Global Heat Health Information Network (GHHIN) Southeast Asia Hub](https://commonshade.asia/heat-network/#org-ghhinsea) · Call for contributions (unpaid)
 
 Unpaid contributions Deadline passed Verified
 
@@ -1030,11 +1030,11 @@ Deadline
 
 Direct heat relevance Source checked 19 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-ghhinsea-heritage-practices-2026/)
+[Review details](https://commonshade.asia/opportunities/opp-ghhinsea-heritage-practices-2026/)
 
 Opportunity
 
-### [APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP)](https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/)
+### [APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP)](https://commonshade.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/)
 
 Amaravati Capital Region Development Authority (APCRDA) · Tender
 
@@ -1060,13 +1060,13 @@ Deadline
 
 Related to heat resilience Source checked 5 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/)
+[Review details](https://commonshade.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/)
 
 Individual consultancyFor individualsDirect heat relevanceDeadline passedSource unavailable
 
-### [Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://beattheheat.asia/opportunities/car-nrdcin-cehsc-analyst-2026/)
+### [Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://commonshade.asia/opportunities/car-nrdcin-cehsc-analyst-2026/)
 
-[NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india)
+[NRDC India](https://commonshade.asia/heat-network/#org-nrdc-india)
 
 **Deadline**: 11 December 2026 (cut-off time not published)As published: “Kindly send your application by December 11, 2026.”
 
@@ -1097,13 +1097,13 @@ Eligibility and source details
 **Sources**: [NRDC India: Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC) · [NRDC India: Careers](https://www.nrdcindia.org/careers)
 
 [View the official listing (closed)](https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC)
-[Share on WhatsApp](https://wa.me/?text=Analyst%20(Consultant)%20-%20Centre%20of%20Excellence%20for%20Heat%20Resilience%20and%20Sustainable%20Cooling%20(CEHSC)%2C%20NRDC%20India%0ALocation%3A%20Nagpur%2C%20Maharashtra%2C%20India.%20The%20listing%20also%20asks%20for%20the%20ability%20to%20work%20based%20in%20Mumbai%20or%20Nagpur%2C%20prefers%20candidates%20based%20in%20Nagpur%20and%20in%20Maharashtra%2C%20and%20mentions%20about%2030%25%20travel.%0ADeadline%3A%2011%20December%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nrdcin-cehsc-analyst-2026%2F)
+[Share on WhatsApp](https://wa.me/?text=Analyst%20(Consultant)%20-%20Centre%20of%20Excellence%20for%20Heat%20Resilience%20and%20Sustainable%20Cooling%20(CEHSC)%2C%20NRDC%20India%0ALocation%3A%20Nagpur%2C%20Maharashtra%2C%20India.%20The%20listing%20also%20asks%20for%20the%20ability%20to%20work%20based%20in%20Mumbai%20or%20Nagpur%2C%20prefers%20candidates%20based%20in%20Nagpur%20and%20in%20Maharashtra%2C%20and%20mentions%20about%2030%25%20travel.%0ADeadline%3A%2011%20December%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-nrdcin-cehsc-analyst-2026%2F)
 
 Opportunity
 
-### [CEEW request for proposals: insurance broker for a heat insurance pilot in Delhi and Amravati](https://beattheheat.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/)
+### [CEEW request for proposals: insurance broker for a heat insurance pilot in Delhi and Amravati](https://commonshade.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/)
 
-[Council on Energy, Environment and Water (CEEW)](https://beattheheat.asia/heat-network/#org-ceew) · Request for proposals (firms)
+[Council on Energy, Environment and Water (CEEW)](https://commonshade.asia/heat-network/#org-ceew) · Request for proposals (firms)
 
 Tenders and consulting contracts Deadline passed Conflicting information
 
@@ -1127,13 +1127,13 @@ Deadline
 
 Direct heat relevance Source checked 9 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/)
+[Review details](https://commonshade.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/)
 
 Individual consultancyFor individualsDirect heat relevanceDeadline passedReview due
 
-### [Energy Efficiency Specialist: ASEAN Cooling Strategy (United for Efficiency)](https://beattheheat.asia/opportunities/car-unep-u4e-ee-specialist-288890/)
+### [Energy Efficiency Specialist: ASEAN Cooling Strategy (United for Efficiency)](https://commonshade.asia/opportunities/car-unep-u4e-ee-specialist-288890/)
 
-[UN Environment Programme](https://beattheheat.asia/heat-network/#org-unenvironmentprogramme)
+[UN Environment Programme](https://commonshade.asia/heat-network/#org-unenvironmentprogramme)
 
 **Deadline**: 11 December 2026, 23:59 ETAs published: “Closes 12 December 2026, 04:59 UTC (11 December, 23:59 in New York)”
 
@@ -1160,13 +1160,13 @@ Eligibility and source details
 **Sources**: [United Nations Careers (UNEP): Energy Efficiency Specialist, job opening data](https://careers.un.org/api/public/opening/jo/288890/en)
 
 [View the official listing (closed)](https://careers.un.org/jobSearchDescription/288890?language=en)
-[Share on WhatsApp](https://wa.me/?text=Energy%20Efficiency%20Specialist%3A%20ASEAN%20Cooling%20Strategy%20(United%20for%20Efficiency)%2C%20UN%20Environment%20Programme%0ALocation%3A%20Listed%20under%20the%20Paris%20duty%20station%2C%20with%20the%20work%20location%20given%20as%20remote.%0ADeadline%3A%2011%20December%202026%2C%2023%3A59%20ET%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-unep-u4e-ee-specialist-288890%2F)
+[Share on WhatsApp](https://wa.me/?text=Energy%20Efficiency%20Specialist%3A%20ASEAN%20Cooling%20Strategy%20(United%20for%20Efficiency)%2C%20UN%20Environment%20Programme%0ALocation%3A%20Listed%20under%20the%20Paris%20duty%20station%2C%20with%20the%20work%20location%20given%20as%20remote.%0ADeadline%3A%2011%20December%202026%2C%2023%3A59%20ET%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-unep-u4e-ee-specialist-288890%2F)
 
 Individual consultancyFor individualsDirect heat relevanceDeadline passedSource unavailable
 
-### [Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://beattheheat.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/)
+### [Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://commonshade.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/)
 
-[NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india)
+[NRDC India](https://commonshade.asia/heat-network/#org-nrdc-india)
 
 **Deadline**: 11 December 2026 (cut-off time not published)As published: “Kindly send your application by December 11, 2026.”
 
@@ -1197,11 +1197,11 @@ Eligibility and source details
 **Sources**: [NRDC India: Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC) · [NRDC India: Careers](https://www.nrdcindia.org/careers)
 
 [View the official listing (closed)](https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC)
-[Share on WhatsApp](https://wa.me/?text=Senior%20Analyst%20(Consultant)%20-%20Centre%20of%20Excellence%20for%20Heat%20Resilience%20and%20Sustainable%20Cooling%20(CEHSC)%2C%20NRDC%20India%0ALocation%3A%20Mumbai%2C%20Maharashtra%2C%20India.%20The%20listing%20also%20asks%20for%20the%20ability%20to%20work%20based%20in%20Mumbai%20or%20Nagpur%2C%20prefers%20candidates%20based%20in%20Maharashtra%20and%20in%20Mumbai%2C%20and%20mentions%20about%2020-30%25%20travel.%0ADeadline%3A%2011%20December%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nrdcin-cehsc-senior-analyst-2026%2F)
+[Share on WhatsApp](https://wa.me/?text=Senior%20Analyst%20(Consultant)%20-%20Centre%20of%20Excellence%20for%20Heat%20Resilience%20and%20Sustainable%20Cooling%20(CEHSC)%2C%20NRDC%20India%0ALocation%3A%20Mumbai%2C%20Maharashtra%2C%20India.%20The%20listing%20also%20asks%20for%20the%20ability%20to%20work%20based%20in%20Mumbai%20or%20Nagpur%2C%20prefers%20candidates%20based%20in%20Maharashtra%20and%20in%20Mumbai%2C%20and%20mentions%20about%2020-30%25%20travel.%0ADeadline%3A%2011%20December%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-nrdcin-cehsc-senior-analyst-2026%2F)
 
 Opportunity
 
-### [Nexa Lighthouse: Transition to Scale funding for climate and health innovation in Asia and the Pacific](https://beattheheat.asia/opportunities/opp-gcc-nexa-lighthouse-2026/)
+### [Nexa Lighthouse: Transition to Scale funding for climate and health innovation in Asia and the Pacific](https://commonshade.asia/opportunities/opp-gcc-nexa-lighthouse-2026/)
 
 Grand Challenges Canada · Grant call
 
@@ -1227,13 +1227,13 @@ Deadline
 
 Direct heat relevance Source checked 26 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-gcc-nexa-lighthouse-2026/)
+[Review details](https://commonshade.asia/opportunities/opp-gcc-nexa-lighthouse-2026/)
 
 JobFor individualsHeat-network organisationDeadline passedSource unavailable
 
-### [Director of Program](https://beattheheat.asia/opportunities/car-nrdcin-director-program-2026/)
+### [Director of Program](https://commonshade.asia/opportunities/car-nrdcin-director-program-2026/)
 
-[NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india)
+[NRDC India](https://commonshade.asia/heat-network/#org-nrdc-india)
 
 **Deadline**: 30 November 2026 (cut-off time not published)As published: “Kindly send your Application by November 30, 2026.”
 
@@ -1258,13 +1258,13 @@ Eligibility and source details
 **Sources**: [NRDC India: Director of Program](https://www.nrdcindia.org/jobdetail/Director-of-program) · [NRDC India: Careers](https://www.nrdcindia.org/careers)
 
 [View the official listing (closed)](https://www.nrdcindia.org/jobdetail/Director-of-program)
-[Share on WhatsApp](https://wa.me/?text=Director%20of%20Program%2C%20NRDC%20India%0ALocation%3A%20New%20Delhi%2C%20India%20(hybrid%3B%2030-40%25%20domestic%20and%20international%20travel).%0ADeadline%3A%2030%20November%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nrdcin-director-program-2026%2F)
+[Share on WhatsApp](https://wa.me/?text=Director%20of%20Program%2C%20NRDC%20India%0ALocation%3A%20New%20Delhi%2C%20India%20(hybrid%3B%2030-40%25%20domestic%20and%20international%20travel).%0ADeadline%3A%2030%20November%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-nrdcin-director-program-2026%2F)
 
 Individual consultancyFor individualsRelated to heat resilienceDeadline passedVerified
 
-### [Programme support and MEL expert: Sustainable Cooling and Cold Chain Solutions programme](https://beattheheat.asia/opportunities/car-unep-scccs-mel-287469/)
+### [Programme support and MEL expert: Sustainable Cooling and Cold Chain Solutions programme](https://commonshade.asia/opportunities/car-unep-scccs-mel-287469/)
 
-[UN Environment Programme](https://beattheheat.asia/heat-network/#org-unenvironmentprogramme)
+[UN Environment Programme](https://commonshade.asia/heat-network/#org-unenvironmentprogramme)
 
 **Deadline**: 22 November 2026, 23:59 ETAs published: “Closes 23 November 2026, 04:59 UTC (22 November, 23:59 in New York)”
 
@@ -1291,13 +1291,13 @@ Eligibility and source details
 **Sources**: [United Nations Careers (UNEP): Programme support and MEL expert, job opening data](https://careers.un.org/api/public/opening/jo/287469/en)
 
 [View the official listing (closed)](https://careers.un.org/jobSearchDescription/287469?language=en)
-[Share on WhatsApp](https://wa.me/?text=Programme%20support%20and%20MEL%20expert%3A%20Sustainable%20Cooling%20and%20Cold%20Chain%20Solutions%20programme%2C%20UN%20Environment%20Programme%0ALocation%3A%20Listed%20under%20the%20Paris%20duty%20station%3B%20the%20posting%20names%20ACES%2C%20the%20programme's%20first%20Regional%20Centre%20of%20Excellence%2C%20among%20delivery%20partners%2C%20and%20does%20not%20name%20a%20country%20in%20Asia.%0ADeadline%3A%2022%20November%202026%2C%2023%3A59%20ET%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-unep-scccs-mel-287469%2F)
+[Share on WhatsApp](https://wa.me/?text=Programme%20support%20and%20MEL%20expert%3A%20Sustainable%20Cooling%20and%20Cold%20Chain%20Solutions%20programme%2C%20UN%20Environment%20Programme%0ALocation%3A%20Listed%20under%20the%20Paris%20duty%20station%3B%20the%20posting%20names%20ACES%2C%20the%20programme's%20first%20Regional%20Centre%20of%20Excellence%2C%20among%20delivery%20partners%2C%20and%20does%20not%20name%20a%20country%20in%20Asia.%0ADeadline%3A%2022%20November%202026%2C%2023%3A59%20ET%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-unep-scccs-mel-287469%2F)
 
 JobFor individualsDirect heat relevanceDeadline passedSource unavailable
 
-### [Climate Resilience Associate (2 positions)](https://beattheheat.asia/opportunities/car-nrdcin-climate-resilience-assoc-2026/)
+### [Climate Resilience Associate (2 positions)](https://commonshade.asia/opportunities/car-nrdcin-climate-resilience-assoc-2026/)
 
-[NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india)
+[NRDC India](https://commonshade.asia/heat-network/#org-nrdc-india)
 
 **Deadline**: 20 November 2026 (cut-off time not published)As published: “Kindly send your application by November 20, 2026.”
 
@@ -1326,13 +1326,13 @@ Eligibility and source details
 **Sources**: [NRDC India: Climate Resilience Associate (2 positions)](https://www.nrdcindia.org/jobdetail/Climate-resilience-associate)
 
 [View the official listing (closed)](https://www.nrdcindia.org/jobdetail/Climate-resilience-associate)
-[Share on WhatsApp](https://wa.me/?text=Climate%20Resilience%20Associate%20(2%20positions)%2C%20NRDC%20India%0ALocation%3A%20New%20Delhi%2C%20India%3B%20about%2030%25%20travel.%0ADeadline%3A%2020%20November%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nrdcin-climate-resilience-assoc-2026%2F)
+[Share on WhatsApp](https://wa.me/?text=Climate%20Resilience%20Associate%20(2%20positions)%2C%20NRDC%20India%0ALocation%3A%20New%20Delhi%2C%20India%3B%20about%2030%25%20travel.%0ADeadline%3A%2020%20November%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-nrdcin-climate-resilience-assoc-2026%2F)
 
 Individual consultancyFor individualsDirect heat relevanceDeadline passedReview due
 
-### [Project Scientist II (Urban Heat Expert): urban heat assessments in 50 cities in India](https://beattheheat.asia/opportunities/car-unep-urban-heat-expert-287135/)
+### [Project Scientist II (Urban Heat Expert): urban heat assessments in 50 cities in India](https://commonshade.asia/opportunities/car-unep-urban-heat-expert-287135/)
 
-[UN Environment Programme](https://beattheheat.asia/heat-network/#org-unenvironmentprogramme)
+[UN Environment Programme](https://commonshade.asia/heat-network/#org-unenvironmentprogramme)
 
 **Deadline**: 15 November 2026, 23:59 ETAs published: “Closes 16 November 2026, 04:59 UTC (15 November, 23:59 in New York)”
 
@@ -1359,13 +1359,13 @@ Eligibility and source details
 **Sources**: [United Nations Careers (UNEP): Project Scientist II (Urban Heat Expert), job opening data](https://careers.un.org/api/public/opening/jo/287135/en)
 
 [View the official listing (closed)](https://careers.un.org/jobSearchDescription/287135?language=en)
-[Share on WhatsApp](https://wa.me/?text=Project%20Scientist%20II%20(Urban%20Heat%20Expert)%3A%20urban%20heat%20assessments%20in%2050%20cities%20in%20India%2C%20UN%20Environment%20Programme%0ALocation%3A%20Listed%20under%20the%20Paris%20duty%20station%3B%20the%20work%20covers%2050%20cities%20in%20India.%0ADeadline%3A%2015%20November%202026%2C%2023%3A59%20ET%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-unep-urban-heat-expert-287135%2F)
+[Share on WhatsApp](https://wa.me/?text=Project%20Scientist%20II%20(Urban%20Heat%20Expert)%3A%20urban%20heat%20assessments%20in%2050%20cities%20in%20India%2C%20UN%20Environment%20Programme%0ALocation%3A%20Listed%20under%20the%20Paris%20duty%20station%3B%20the%20work%20covers%2050%20cities%20in%20India.%0ADeadline%3A%2015%20November%202026%2C%2023%3A59%20ET%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-unep-urban-heat-expert-287135%2F)
 
 Opportunity
 
-### [ILO request for quotation: desk review and evidence mapping of occupational exposure to excessive heat in Thailand](https://beattheheat.asia/opportunities/opp-ilo-th-heat-review-2026/)
+### [ILO request for quotation: desk review and evidence mapping of occupational exposure to excessive heat in Thailand](https://commonshade.asia/opportunities/opp-ilo-th-heat-review-2026/)
 
-[International Labour Organization](https://beattheheat.asia/heat-network/#org-ilo) · Request for quotation
+[International Labour Organization](https://commonshade.asia/heat-network/#org-ilo) · Request for quotation
 
 Tenders and consulting contracts Deadline passed Verified
 
@@ -1389,11 +1389,11 @@ Deadline
 
 Direct heat relevance Source checked 26 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-ilo-th-heat-review-2026/)
+[Review details](https://commonshade.asia/opportunities/opp-ilo-th-heat-review-2026/)
 
 Opportunity
 
-### [Commonwealth Foundation open grants call 2026 to 2027](https://beattheheat.asia/opportunities/opp-cwf-2026/)
+### [Commonwealth Foundation open grants call 2026 to 2027](https://commonshade.asia/opportunities/opp-cwf-2026/)
 
 Commonwealth Foundation · Grant call
 
@@ -1419,13 +1419,13 @@ Deadline
 
 Heat-network organisation Source checked 5 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-cwf-2026/)
+[Review details](https://commonshade.asia/opportunities/opp-cwf-2026/)
 
 Opportunity
 
-### [Global EbA Fund: small-size grants, eighth call](https://beattheheat.asia/opportunities/opp-global-eba-small-2026/)
+### [Global EbA Fund: small-size grants, eighth call](https://commonshade.asia/opportunities/opp-global-eba-small-2026/)
 
-[IUCN](https://beattheheat.asia/heat-network/#org-iucn) · Grant call
+[IUCN](https://commonshade.asia/heat-network/#org-iucn) · Grant call
 
 Grants and research calls Deadline passed Review due
 
@@ -1449,13 +1449,13 @@ Deadline
 
 Heat-network organisation Source checked 5 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-global-eba-small-2026/)
+[Review details](https://commonshade.asia/opportunities/opp-global-eba-small-2026/)
 
 Individual consultancyFor individualsDirect heat relevanceDeadline passedReview due
 
-### [Consultant: health sector capacity on heat, air quality and health](https://beattheheat.asia/opportunities/car-who-heat-aq-consultant-2026/)
+### [Consultant: health sector capacity on heat, air quality and health](https://commonshade.asia/opportunities/car-who-heat-aq-consultant-2026/)
 
-[World Health Organization](https://beattheheat.asia/heat-network/#org-worldhealthorganization)
+[World Health Organization](https://commonshade.asia/heat-network/#org-worldhealthorganization)
 
 **Deadline**: 2 October 2026 (cut-off time not published)As published: “2 October 2026”
 
@@ -1480,13 +1480,13 @@ Eligibility and source details
 **Sources**: [World Health Organization: Call for consultant: health sector capacity on heat, air quality and health](https://www.who.int/news-room/articles-detail/call-for-consultant-health-sector-capacity-on-heat-air-quality-and-health)
 
 [View the official listing (closed)](https://www.who.int/news-room/articles-detail/call-for-consultant-health-sector-capacity-on-heat-air-quality-and-health)
-[Share on WhatsApp](https://wa.me/?text=Consultant%3A%20health%20sector%20capacity%20on%20heat%2C%20air%20quality%20and%20health%2C%20World%20Health%20Organization%0ALocation%3A%20As%20stated%20in%20the%20call.%0ADeadline%3A%202%20October%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-who-heat-aq-consultant-2026%2F)
+[Share on WhatsApp](https://wa.me/?text=Consultant%3A%20health%20sector%20capacity%20on%20heat%2C%20air%20quality%20and%20health%2C%20World%20Health%20Organization%0ALocation%3A%20As%20stated%20in%20the%20call.%0ADeadline%3A%202%20October%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-who-heat-aq-consultant-2026%2F)
 
 Opportunity
 
-### [UNDP request for proposals: heat stress, urban governance and gendered livelihood risks for women informal workers (Asia and the Pacific)](https://beattheheat.asia/opportunities/opp-undp-brc-women-heat-2026/)
+### [UNDP request for proposals: heat stress, urban governance and gendered livelihood risks for women informal workers (Asia and the Pacific)](https://commonshade.asia/opportunities/opp-undp-brc-women-heat-2026/)
 
-[UNDP](https://beattheheat.asia/heat-network/#org-undp) · Request for proposals (firms)
+[UNDP](https://commonshade.asia/heat-network/#org-undp) · Request for proposals (firms)
 
 Tenders and consulting contracts Deadline passed Review due
 
@@ -1510,13 +1510,13 @@ Deadline
 
 Direct heat relevance Source checked 5 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-undp-brc-women-heat-2026/)
+[Review details](https://commonshade.asia/opportunities/opp-undp-brc-women-heat-2026/)
 
 Opportunity
 
-### [C40 request for proposals: integrating heat actions into Mumbai's healthcare operations, with a cooling centre implementation guide](https://beattheheat.asia/opportunities/opp-c40-mumbai-heat-health-2026/)
+### [C40 request for proposals: integrating heat actions into Mumbai's healthcare operations, with a cooling centre implementation guide](https://commonshade.asia/opportunities/opp-c40-mumbai-heat-health-2026/)
 
-[C40 Cities](https://beattheheat.asia/heat-network/#org-c40) · Request for proposals (firms)
+[C40 Cities](https://commonshade.asia/heat-network/#org-c40) · Request for proposals (firms)
 
 Tenders and consulting contracts Deadline passed Review due
 
@@ -1540,13 +1540,13 @@ Deadline
 
 Direct heat relevance Source checked 5 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-c40-mumbai-heat-health-2026/)
+[Review details](https://commonshade.asia/opportunities/opp-c40-mumbai-heat-health-2026/)
 
 Opportunity
 
-### [UNDP India RFP-050-IND-2026: workplan for a 'heat-smart' city and a digital heat-resilience toolkit](https://beattheheat.asia/opportunities/opp-undp-ind-heatsmart-2026/)
+### [UNDP India RFP-050-IND-2026: workplan for a 'heat-smart' city and a digital heat-resilience toolkit](https://commonshade.asia/opportunities/opp-undp-ind-heatsmart-2026/)
 
-[UNDP](https://beattheheat.asia/heat-network/#org-undp) · Request for proposals (firms)
+[UNDP](https://commonshade.asia/heat-network/#org-undp) · Request for proposals (firms)
 
 Tenders and consulting contracts Deadline passed Review due
 
@@ -1570,13 +1570,13 @@ Deadline
 
 Direct heat relevance Source checked 5 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-undp-ind-heatsmart-2026/)
+[Review details](https://commonshade.asia/opportunities/opp-undp-ind-heatsmart-2026/)
 
 Opportunity
 
-### [GRP Innovation Challenge 2026](https://beattheheat.asia/opportunities/opp-grp-2026/)
+### [GRP Innovation Challenge 2026](https://commonshade.asia/opportunities/opp-grp-2026/)
 
-[Global Resilience Partnership](https://beattheheat.asia/heat-network/#org-globalresiliencepartners) · Prize or challenge
+[Global Resilience Partnership](https://commonshade.asia/heat-network/#org-globalresiliencepartners) · Prize or challenge
 
 Prizes and challenges Deadline passed Verified
 
@@ -1600,13 +1600,13 @@ Deadline
 
 Heat-network organisation Source checked 26 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-grp-2026/)
+[Review details](https://commonshade.asia/opportunities/opp-grp-2026/)
 
 Opportunity
 
-### [UNICEF Venture Fund: funding frontier climate tech for children's health](https://beattheheat.asia/opportunities/opp-unicef-climate-health-2026/)
+### [UNICEF Venture Fund: funding frontier climate tech for children's health](https://commonshade.asia/opportunities/opp-unicef-climate-health-2026/)
 
-[UNICEF Venture Fund](https://beattheheat.asia/heat-network/#org-unicef) · Grant call
+[UNICEF Venture Fund](https://commonshade.asia/heat-network/#org-unicef) · Grant call
 
 Grants and research calls Deadline passed Verified
 
@@ -1630,11 +1630,11 @@ Deadline
 
 Direct heat relevance Source checked 26 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-unicef-climate-health-2026/)
+[Review details](https://commonshade.asia/opportunities/opp-unicef-climate-health-2026/)
 
 Opportunity
 
-### [IKI Medium Grants 2026](https://beattheheat.asia/opportunities/opp-iki-medium-2026/)
+### [IKI Medium Grants 2026](https://commonshade.asia/opportunities/opp-iki-medium-2026/)
 
 International Climate Initiative (IKI) · Grant call
 
@@ -1663,11 +1663,11 @@ No deadline published (not the same as rolling)
 
 Heat-network organisation Source checked 26 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-iki-medium-2026/)
+[Review details](https://commonshade.asia/opportunities/opp-iki-medium-2026/)
 
 Opportunity
 
-### [IKI Small Grants: eighth call](https://beattheheat.asia/opportunities/opp-iki-small-2026/)
+### [IKI Small Grants: eighth call](https://commonshade.asia/opportunities/opp-iki-small-2026/)
 
 GIZ · Grant call
 
@@ -1693,7 +1693,7 @@ No deadline published (not the same as rolling)
 
 Heat-network organisation Source checked 26 December 2026
 
-[Review details](https://beattheheat.asia/opportunities/opp-iki-small-2026/)
+[Review details](https://commonshade.asia/opportunities/opp-iki-small-2026/)
 
 ## How to read these
 
@@ -1717,9 +1717,9 @@ Heat-network organisation Source checked 26 December 2026
 - A programme budget is not the amount one applicant can receive.
 - A university job, a funded PhD, a fellowship, an internship, an individual consultancy and a fee-charging course are different things and are labelled as such.
 
-Every record as a spreadsheet: [calls and tenders (CSV)](https://beattheheat.asia/heat-economy/data/funding-opportunities.csv) · [jobs, consultancies and fellowships (CSV)](https://beattheheat.asia/heat-economy/data/careers.csv).
+Every record as a spreadsheet: [calls and tenders (CSV)](https://commonshade.asia/heat-economy/data/funding-opportunities.csv) · [jobs, consultancies and fellowships (CSV)](https://commonshade.asia/heat-economy/data/careers.csv).
 
-Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply. Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/). Also on Common Shade: [the funding landscape](https://beattheheat.asia/heat-economy/money/) · [the heat network](https://beattheheat.asia/heat-network/).
+Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply. Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://commonshade.asia/corrections/). Also on Common Shade: [the funding landscape](https://commonshade.asia/heat-economy/money/) · [the heat network](https://commonshade.asia/heat-network/).
 
 ---
-Human edition: https://beattheheat.asia/opportunities/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/opportunities/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt
