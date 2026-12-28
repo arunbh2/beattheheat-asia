@@ -1,6 +1,6 @@
 # The monthly heat briefing on Signals
 
-`/signals/` opens with a briefing on one calendar month. Each month has a permanent page, `/signals/<YYYY-MM>/`, with its text (`briefing.md`) and a calendar of the dates its issuers have announced for the month after (`ahead.ics`). The rolling window ("What moved in the last 45 days") and the record library sit below it and move every day; the briefing does not.
+`/signals/` opens with its title, a search and the records. A panel beside them (below them on a phone) leads to the briefing on the latest calendar month. Each month has a permanent page, `/signals/<YYYY-MM>/`, with its text (`briefing.md`) and a calendar of the dates its issuers have announced for the month after (`ahead.ics`). The rolling window ("What moved in the last 45 days") and the record library are on the same page and move every day; the briefing does not.
 
 It is not State of the field (`/whats-new/`). That is a monthly essay built around one argument, with its own ledger. This is a short account of dated steps, read from the Signals records.
 
@@ -12,7 +12,7 @@ It is not State of the field (`/whats-new/`). That is a monthly essay built arou
 | Which steps belong to a month, the snapshot, the rules | `tools/signals-edition.js` |
 | How it reads (page, opening of Signals, text) | `tools/signals-edition-view.js` |
 | The pages themselves | `tools/build-signals.js` |
-| Styles for Signals only | `signals/signals.css` |
+| Styles: the records, the page `/signals/` itself, the monthly briefing pages | `signals/signals.css`, `signals/home.css`, `signals/edition.css` |
 | Checks | `tools/check-signals-edition.js`, `tools/check-signals.js` |
 
 ## Rules the build keeps
@@ -43,4 +43,4 @@ Copy the previous file to the new month, clear the words, set `period`, `covered
 
 ## Undoing it
 
-Remove `data/site/signals-editions/2026-12.json` and rebuild: Signals opens with its title and the rolling window as before, and the month's page is no longer written (delete the folder `signals/2026-12/`). No record changes.
+Remove `data/site/signals-editions/2026-12.json` and rebuild: the briefing panel leaves `/signals/`, and the month's page is no longer written (delete the folder `signals/2026-12/`). No record changes.

@@ -1,155 +1,15 @@
-Title: Signals: which way heat policy is moving
+Title: Signals: what is changing in the response to extreme heat
 Address: https://commonshade.asia/signals/
-Updated: 2026-12-26
+Updated: 2026-12-28
 Licence: CC BY 4.0
 
-> Which way heat policy, finance, research and practice are moving in South and Southeast Asia: what was announced, found or agreed, what the evidence confirms for each promise, and what would show the next step.
+> What is changing in the response to extreme heat across South and Southeast Asia: policy, finance, research and implementation. See what has been announced, what has happened and what remains unproven.
 
-Common Shade / Signals
+# Signals
 
-# December 2026 heat briefing
+What is changing in the response to extreme heat across South and Southeast Asia: policy, finance, research and implementation. See what has been announced, what has happened and what remains unproven.
 
-Singapore's heat rules for outdoor work took effect on 1 December. In Dhaka, Makassar and the Philippines, preparation for the 2027 hot season began. What a worker, a pupil or a patient will notice is still to be shown.
-
-**December so far** · 1 to 25 December 2026. Sources last checked 26 December 2026.
-
-1 December 2026 · Singapore
-
-## In Singapore, water within reach and heat training are now required at outdoor work
-
-Since 1 December, employers in Singapore are required to give outdoor workers cool drinking water near the work area, training on heat stress, and cold water or ice packs ready for an emergency. An hourly break of at least 10 minutes for heavy work applies once the heat stress reading (WBGT) reaches 32 °C.
-
-The rule covers work done mainly in the open without permanent shade. No inspection figures since 1 December were found, and the ministry's page does not say whether a break is paid.
-
-**Source** [Ministry of Manpower, Singapore](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work) original
-
-Common Shade's questionWhat would show that workers can take the break without losing pay?
-
-[The record, step by step](#sig-singapore-mandatory-heat-measures-2026--d-rule--m-effective) [Read the full briefing](https://commonshade.asia/signals/2026-12/) 5 minutes
-
-### January watch
-
-14 January 2027
-
-- [Next monthly El Niño discussion](#sig-el-nino-2026-2027) NOAA Climate Prediction Center, published online
-- [Consolidated global temperature figures for 2026](#sig-copernicus-november-2026) World Meteorological Organization, published online
-- [Global Climate Highlights 2026](#sig-copernicus-november-2026) Copernicus Climate Change Service, published online
-
-[Add these dates to a calendar](https://commonshade.asia/signals/2026-12/ahead.ics)
-
-### Also this month
-
-- [A heat index of 42 °C becomes a national reason to close classrooms](https://commonshade.asia/signals/2026-12/#classrooms) Philippines
-- [Dhaka South starts a heat plan, and Makassar looks for a way to write one into regulation](https://commonshade.asia/signals/2026-12/#city-plans) Bangladesh and Indonesia
-- [More of India's health facilities are reporting heat illness, and about four in ten are yet to appear](https://commonshade.asia/signals/2026-12/#reporting) India
-- [In Colombo, many people who work outside buy their own protection from heat](https://commonshade.asia/signals/2026-12/#own-pocket) Sri Lanka
-- [Two development bank loans name extreme heat in their design](https://commonshade.asia/signals/2026-12/#loans) Cambodia and Pakistan
-
-## December in dates
-
-16 dated steps on 16 initiatives, 1 to 25 December 2026. A step is listed on the day it happened, or on the day its report gives, never on the day it was added here.
-
-- 1 December
-
-**Singapore**Takes effect Original source
-
-### [Singapore's mandatory heat stress measures for outdoor work take effect](#sig-singapore-mandatory-heat-measures-2026--d-rule--m-effective)
-
-Employers provide cool water, training and emergency cooling at outdoor work.
-
-[Ministry of Manpower, Singapore](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework)
-
-- 2 December
-
-**Cambodia**Funding announced Original source
-
-### [ADB approves a loan for Cambodian hospitals designed for floods and extreme heat](#sig-adb-cambodia-hospitals-heat-2026--d-hospitals--m-approved)
-
-Hospital designs name passive cooling and backup power; nothing is built yet.
-
-[Asian Development Bank](https://www.adb.org/news/adb-approves-52-2-million-loan-expand-quality-health-care-cambodia)
-
-- 2 December
-
-**Bangladesh**Announced News reports
-
-### [Dhaka South starts work on a heat action plan](#sig-dhaka-south-heat-plan-2026--d-hap--m-start)
-
-Drafting has begun; residents and workers can still shape it.
-
-[Sangbad](https://sangbad.net/news/24480)
-
-- 2 December
-
-**Bangladesh**Finding Original source
-
-### [Garment workers in Bangladesh describe heat at work, on the way and at home](#sig-eti-bangladesh-garment-heat-2026)
-
-46% of the 910 workers surveyed in 11 factories said extreme heat affects work or daily life.
-
-[Ethical Trading Initiative](https://www.ethicaltrade.org/resources/blog/beyond-weather-how-heat-impacts-bangladeshs-garment-workers)
-
-- 4 December
-
-**Asia and the Pacific**Finding Original source
-
-### [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](#sig-ilo-el-nino-jobs-asia-2026)
-
-It estimates exposure to risk, not jobs lost.
-
-[International Labour Organization](https://www.ilo.org/resource/news/more-one-three-jobs-asia-pacific-highly-exposed-el-ni%C3%B1o-related-risks)
-
-- 4 December
-
-**Philippines**Adopted News reports
-
-### [The Philippines sets a heat index of 42 °C for suspending in-person classes](#sig-philippines-class-suspension-heat-2026--d-circular--m-issued)
-
-Schools and families get one number to plan around.
-
-[The Chronicle (Philippines)](https://thechronicle.com.ph/deped-government-agencies-issue-unified-guidelines-on-class-suspension-and-resumption/)
-
-[10 more steps, 8 December to 22 December](https://commonshade.asia/signals/2026-12/#dates)
-
-[The full December briefing](https://commonshade.asia/signals/2026-12/) [The last 45 days, whichever month they fall in](#moved)
-
-## What moved in the last 45 days
-
-Steps dated in the last 45 days, newest first: when each happened, not when Common Shade added it. Each links to its record, with the evidence behind it. The window moves every day; the monthly briefing above does not.
-
-21 dated steps, newest 22 December 2026
-
-- 22 December 2026New finding[About 61% of India's mapped health facilities sent in heat illness data in 2026](#sig-india-heat-illness-reporting-2026)
-- 19 December 2026Announced[A dashboard that joins extreme heat warnings to early action](#sig-indonesia-heat-warning-dashboard-2026--d-dashboard--m-launched)Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard
-- 17 December 2026Funding committed[A US$45 million package for microloans and weather insurance for women borrowers](#sig-adb-kashf-climate-insurance-2026--d-package--m-signed)ADB and Kashf Foundation sign a loan package that includes a pilot of weather insurance for women borrowers
-- 16 December 2026New finding[In Pakistan, heatwaves followed by extreme rain have become about twice as frequent, a study finds](#sig-pakistan-heat-rain-study-2026)
-- 15 December 2026Adopted[A directive on preparing water and power for El Niño](#sig-hcmc-el-nino-directive-2026--d-directive--m-issued)Ho Chi Minh City tells its agencies to prepare water and power for El Niño
-- 15 December 2026New finding[In Colombo, many street cleaners and platform riders pay for their own protection from heat](#sig-colombo-outdoor-workers-heat-2026)
-- 14 December 2026Announced[Makassar's Heat-Health Action Plan](#sig-makassar-heat-health-plan-2026--d-hhap--m-workshop)Makassar works out how a heat-health plan could become city regulation
-- 9 December 2026Announced[A citywide temperature survey of Hyderabad](#sig-hyderabad-heat-mapping-2027--d-survey--m-planned)Scientists plan to map Hyderabad's hottest localities in summer 2027
-- 9 December 2026New finding[November 2026 was the first month more than 2 °C above pre-industrial levels, Copernicus reports](#sig-copernicus-november-2026)
-- 8 December 2026New finding[A study finds India's humid heat rising faster than dry heat](#sig-india-humid-heat-study-2026)
-- 4 December 2026Adopted[A national rule for suspending and resuming classes, with a heat index threshold](#sig-philippines-class-suspension-heat-2026--d-circular--m-issued)The Philippines sets a heat index of 42 °C for suspending in-person classes
-- 4 December 2026New finding[ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](#sig-ilo-el-nino-jobs-asia-2026)
-- 2 December 2026New finding[Garment workers in Bangladesh describe heat at work, on the way and at home](#sig-eti-bangladesh-garment-heat-2026)
-- 2 December 2026Announced[A heat action plan for Dhaka South](#sig-dhaka-south-heat-plan-2026--d-hap--m-start)Dhaka South starts work on a heat action plan
-- 2 December 2026Funding announced[Referral and maternity hospitals with flood and heat features](#sig-adb-cambodia-hospitals-heat-2026--d-hospitals--m-approved)ADB approves a loan for Cambodian hospitals designed for floods and extreme heat
-- 1 December 2026Takes effect[Mandatory heat stress measures for outdoor work, including drinking water](#sig-singapore-mandatory-heat-measures-2026--d-rule--m-effective)Singapore's mandatory heat stress measures for outdoor work take effect
-- 22 November 2026Adopted[A rule letting the Adaptation Fund receive a share of carbon-market proceeds](#sig-cop31-adaptation-fund-2026--d-proceeds--m-adopted)COP31 lets the Adaptation Fund receive a share of carbon-market proceeds
-- 22 November 2026Adopted[A task force to refine the adaptation indicators](#sig-belem-adaptation-indicators-2025--d-taskforce--m-tf-adopted)59 Belém Adaptation Indicators to measure progress on adaptation
-- 18 November 2026Delivered[A pilot assessing heat stress risks at garment factories](#sig-accord-heat-stress-pilot-2026--d-pilot--m-pilot)The International Accord pilots heat stress assessments at garment factories
-- 16 November 2026Funding announced[More than US$20 million in new support for the Cool Coalition's work on the Global Cooling Pledge](#sig-cop31-cooling-ministerial-2026--d-support--m-pledged)Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial
-- 16 November 2026Announced[A country-led, voluntary roadmap on heat resilience and sustainable cooling](#sig-cop31-cooling-ministerial-2026--d-roadmap--m-backed)Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial
-
-### Coming up
-
-- 14 January 2027Next bulletin[NOAA Climate Prediction Center, ENSO Diagnostic Discussion](#el-nino-watch)
-
-A scheduled date is when a rule or plan is due to apply. Reaching it does not, by itself, show that it is applied.
-
-## Every record, newest first
-
-Which way heat policy, finance, research and practice are moving in South and Southeast Asia: what was announced, found or agreed, what the evidence confirms for each promise, and what would show the next step.
+Last reviewed 26 December 2026. Sources last checked 26 December 2026. 95 records. A selection that passed a source check, not a census of the region. [How records are kept](#sg-method)
 
 22 December 2026IndiaFinding
 
@@ -643,6 +503,76 @@ or [read every record on one page](https://commonshade.asia/signals/all/).
 **Read or print**: [Every record on one page](https://commonshade.asia/signals/all/) [Compact table](?layout=table#records) [Plain text](https://commonshade.asia/signals/index.md)
 
 **Monthly briefings**: [December 2026](https://commonshade.asia/signals/2026-12/) [State of the field](https://commonshade.asia/whats-new/)
+
+## Where commitments stand
+
+Furthest step with evidence, for 67 deliverables.
+
+- **19** announced
+- **31** adopted
+- **10** funded
+- **7** delivered
+- **0** evaluated
+
+[Commitments and delivery](?view=commitments)
+
+### January watch
+
+14 January 2027
+
+- [Next monthly El Niño discussion](#sig-el-nino-2026-2027) NOAA Climate Prediction Center, published online
+- [Consolidated global temperature figures for 2026](#sig-copernicus-november-2026) World Meteorological Organization, published online
+- [Global Climate Highlights 2026](#sig-copernicus-november-2026) Copernicus Climate Change Service, published online
+
+[Add these dates to a calendar](https://commonshade.asia/signals/2026-12/ahead.ics)
+
+[Open saved records](?view=saved)
+
+## December 2026 heat briefing
+
+In Singapore, water within reach and heat training are now required at outdoor work
+
+[Read the briefing](https://commonshade.asia/signals/2026-12/) [December in dates](https://commonshade.asia/signals/2026-12/#dates)
+
+## State of the field
+
+A heat rule for outdoor work is scheduled to take effect; whether rules reach workers is not yet visible
+
+[Read the November 2026 assessment](https://commonshade.asia/whats-new/)
+
+## What moved in the last 45 days
+
+Steps dated in the last 45 days, newest first: when each happened, not when Common Shade added it. Each links to its record, with the evidence behind it. The window moves every day.
+
+21 dated steps, newest 22 December 2026
+
+- 22 December 2026New finding[About 61% of India's mapped health facilities sent in heat illness data in 2026](#sig-india-heat-illness-reporting-2026)
+- 19 December 2026Announced[A dashboard that joins extreme heat warnings to early action](#sig-indonesia-heat-warning-dashboard-2026--d-dashboard--m-launched)Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard
+- 17 December 2026Funding committed[A US$45 million package for microloans and weather insurance for women borrowers](#sig-adb-kashf-climate-insurance-2026--d-package--m-signed)ADB and Kashf Foundation sign a loan package that includes a pilot of weather insurance for women borrowers
+- 16 December 2026New finding[In Pakistan, heatwaves followed by extreme rain have become about twice as frequent, a study finds](#sig-pakistan-heat-rain-study-2026)
+- 15 December 2026Adopted[A directive on preparing water and power for El Niño](#sig-hcmc-el-nino-directive-2026--d-directive--m-issued)Ho Chi Minh City tells its agencies to prepare water and power for El Niño
+- 15 December 2026New finding[In Colombo, many street cleaners and platform riders pay for their own protection from heat](#sig-colombo-outdoor-workers-heat-2026)
+- 14 December 2026Announced[Makassar's Heat-Health Action Plan](#sig-makassar-heat-health-plan-2026--d-hhap--m-workshop)Makassar works out how a heat-health plan could become city regulation
+- 9 December 2026Announced[A citywide temperature survey of Hyderabad](#sig-hyderabad-heat-mapping-2027--d-survey--m-planned)Scientists plan to map Hyderabad's hottest localities in summer 2027
+- 9 December 2026New finding[November 2026 was the first month more than 2 °C above pre-industrial levels, Copernicus reports](#sig-copernicus-november-2026)
+- 8 December 2026New finding[A study finds India's humid heat rising faster than dry heat](#sig-india-humid-heat-study-2026)
+- 4 December 2026Adopted[A national rule for suspending and resuming classes, with a heat index threshold](#sig-philippines-class-suspension-heat-2026--d-circular--m-issued)The Philippines sets a heat index of 42 °C for suspending in-person classes
+- 4 December 2026New finding[ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](#sig-ilo-el-nino-jobs-asia-2026)
+- 2 December 2026New finding[Garment workers in Bangladesh describe heat at work, on the way and at home](#sig-eti-bangladesh-garment-heat-2026)
+- 2 December 2026Announced[A heat action plan for Dhaka South](#sig-dhaka-south-heat-plan-2026--d-hap--m-start)Dhaka South starts work on a heat action plan
+- 2 December 2026Funding announced[Referral and maternity hospitals with flood and heat features](#sig-adb-cambodia-hospitals-heat-2026--d-hospitals--m-approved)ADB approves a loan for Cambodian hospitals designed for floods and extreme heat
+- 1 December 2026Takes effect[Mandatory heat stress measures for outdoor work, including drinking water](#sig-singapore-mandatory-heat-measures-2026--d-rule--m-effective)Singapore's mandatory heat stress measures for outdoor work take effect
+- 22 November 2026Adopted[A rule letting the Adaptation Fund receive a share of carbon-market proceeds](#sig-cop31-adaptation-fund-2026--d-proceeds--m-adopted)COP31 lets the Adaptation Fund receive a share of carbon-market proceeds
+- 22 November 2026Adopted[A task force to refine the adaptation indicators](#sig-belem-adaptation-indicators-2025--d-taskforce--m-tf-adopted)59 Belém Adaptation Indicators to measure progress on adaptation
+- 18 November 2026Delivered[A pilot assessing heat stress risks at garment factories](#sig-accord-heat-stress-pilot-2026--d-pilot--m-pilot)The International Accord pilots heat stress assessments at garment factories
+- 16 November 2026Funding announced[More than US$20 million in new support for the Cool Coalition's work on the Global Cooling Pledge](#sig-cop31-cooling-ministerial-2026--d-support--m-pledged)Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial
+- 16 November 2026Announced[A country-led, voluntary roadmap on heat resilience and sustainable cooling](#sig-cop31-cooling-ministerial-2026--d-roadmap--m-backed)Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial
+
+### Coming up
+
+- 14 January 2027Next bulletin[NOAA Climate Prediction Center, ENSO Diagnostic Discussion](#el-nino-watch)
+
+A scheduled date is when a rule or plan is due to apply. Reaching it does not, by itself, show that it is applied.
 
 Where the commitments stand
 

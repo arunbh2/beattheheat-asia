@@ -108,4 +108,17 @@ function record(s, C, today) {
 }
 // topics a record may carry (optional "topics" in signals.json), each a filter on the page and a lens page to read beside it
 const TOPICS = { food: "Food and agriculture", cooling: "Cooling", labour: "Labour and cities", esg: "Corporate ESG and reporting", csr: "Company giving (CSR) rules" };
-module.exports = { TOPICS, NEXT_STEP, MADE_BY, COV_H, COV_NOTE, COV_SEARCHED, COV_NOT_YET, COV_REGION, PROOF, PATH, OLDER, MOVED_NOTE, MOVED_NONE, AHEAD_NOTE, SHOWING, SEE_ALL, ALL_LEDE, TITLE, LEDE, NOTE, USES, DISTINCT, NO_SYNTHESIS, FOLD_HINT, WATCH_NOTE, SAVED_NOTE, EMPTY, METHOD, V, date, kindOf, load, checks, denominator, standing, md, record };
+// the permanent page (tools/build-signals.js): its description, its views, and what each view says about itself
+const PAGE = {
+  desc: "What is changing in the response to extreme heat across South and Southeast Asia: policy, finance, research and implementation. See what has been announced, what has happened and what remains unproven.",
+  views: [["recent", "Latest developments"], ["commitments", "Commitments and delivery"], ["findings", "Research and findings"], ["upcoming", "Upcoming decisions"], ["saved", "Saved records"], ["all", "All records"]],
+  sel: "A selection that passed a source check, not a census of the region.",
+  period: [["", "Any time"], ["30", "The last 30 days"], ["90", "The last 90 days"]],
+  topicNote: (n, t) => `${n} of ${t} records carry a topic. A search word reaches the rest.`,
+  findings: "What a study, a report or an official outlook found. A finding is not a commitment, so it has no steps to complete.",
+  saved: "Kept only in this browser. Nothing is sent anywhere, and clearing the browser's data removes them.",
+  none: "No record holds a scheduled step after today.",
+  issuers: "Dates the issuers have announced",
+  open: "Open questions, with no announced date"
+};
+module.exports = { PAGE, TOPICS, NEXT_STEP, MADE_BY, COV_H, COV_NOTE, COV_SEARCHED, COV_NOT_YET, COV_REGION, PROOF, PATH, OLDER, MOVED_NOTE, MOVED_NONE, AHEAD_NOTE, SHOWING, SEE_ALL, ALL_LEDE, TITLE, LEDE, NOTE, USES, DISTINCT, NO_SYNTHESIS, FOLD_HINT, WATCH_NOTE, SAVED_NOTE, EMPTY, METHOD, V, date, kindOf, load, checks, denominator, standing, md, record };

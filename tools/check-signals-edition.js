@@ -84,7 +84,7 @@ for (const x of all) {
 }
 if (cur) {
   const main = home.slice(home.indexOf("<main"), home.indexOf("</main>")), pos = id => main.indexOf(`id="${id}"`);
-  ok(pos("edition") > 0 && pos("edition") < pos("dates") && pos("dates") < pos("moved") && pos("moved") < pos("records") && pos("ahead") > 0, "Signals opens with the month, then its dates, the rolling window and the records");
+  ok(pos("records") > 0 && pos("records") < pos("edition") && pos("edition") < pos("dates") && pos("dates") < pos("moved") && pos("ahead") > 0, "Signals opens with the records, then the month, its dates and the rolling window");
   ok(main.includes(`href="/signals/${cur.id}/"`) && main.includes(esc(cur.lead.h)), "the opening leads to the month's permanent page");
   const ids = [...main.matchAll(/ id="([^"]+)"/g)].map(m => m[1]); ok(new Set(ids).size === ids.length, "Signals: no id used twice: " + ids.filter((x, i) => ids.indexOf(x) !== i).slice(0, 5));
   ok(llms.includes(cur.lead.h) && llms.includes(`/signals/${cur.id}/`), "llms-full.txt carries the month's finding and its address");
