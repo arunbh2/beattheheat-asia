@@ -7,7 +7,7 @@
   if (!H || !DATA) return;
   const R = DATA.records, IDS = R.map(r => r.id), BY = Object.fromEntries(R.map(r => [r.id, r])), SRC = Object.fromEntries(DATA.sources.map(s => [s.id, s]));
   const $ = s => document.querySelector(s), form = $("#ht-form"), results = $("#ht-results"), count = $("#ht-count"), chipsEl = $("#ht-chips"), bar = $("#ht-bar"), cmpSec = $("#compare"), cmp = $("#ht-compare");
-  const esc = H.esc, track = n => { if (window.HTTrack) window.HTTrack(n); };
+  const esc = H.esc, track = n => { try { if (window.goatcounter) window.goatcounter.count({ path: "heat-tools-" + n, title: n, event: true }); } catch (e) {} };
   let S = H.parseState(location.search, IDS);
   const E = n => form.elements[n];
   const FACETS = Object.keys(H.FACETS);
@@ -133,9 +133,10 @@
   window.addEventListener("popstate", () => { S = H.parseState(location.search, IDS); toForm(); draw(); });
 
   // ---- start ----
+  const opened = n => window.addEventListener("load", () => track(n));   // the counter loads after this script
   form.hidden = false;
   document.querySelectorAll(".ht-copy").forEach(b => { b.hidden = false; });
   toForm(); draw();
-  if (location.hash === "#compare" && S.compare.length >= 2) { setTimeout(() => { cmpSec.scrollIntoView(); $("#ht-cmp-h").focus({ preventScroll: true }); }, 50); track("comparison_open"); }
-  if (/^#path-/.test(location.hash)) track("pathway_open");
+  if (location.hash === "#compare" && S.compare.length >= 2) { setTimeout(() => { cmpSec.scrollIntoView(); $("#ht-cmp-h").focus({ preventScroll: true }); }, 50); opened("comparison_open"); }
+  if (/^#path-/.test(location.hash)) opened("pathway_open");
 })();

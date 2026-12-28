@@ -48,6 +48,7 @@ only report, never change dates or text. This brief does not authorise it, and n
 
 ## Analytics
 
-Through the site's existing cookieless GoatCounter only, as event names: `tool_profile_open`, `comparison_open`,
-`shortlist_export`, `pathway_open`, `source_click`, `plan_click`. No search text, place or shortlist content is sent.
-They are engagement proxies, not measured adoption or protection.
+Counted through `/visits.js` like every other page ([visit counting](../../docs/analytics.md)), under the names
+`heat-tools-comparison_open`, `heat-tools-shortlist_export`, `heat-tools-pathway_open`, `heat-tools-source_click`,
+`heat-tools-plan_click` and `heat-tools-filter`. A profile being opened is its page view. No search text, place or
+shortlist content is sent. They are engagement proxies, not measured adoption or protection.

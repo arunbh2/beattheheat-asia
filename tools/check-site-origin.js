@@ -49,6 +49,7 @@ const KEPT = [   // [what it is, which file, the text around the mention]
   ["tests of the earlier address", /^workers\/api\/test\//, null],
   ["the name it was first published under", /./, /(first published as|alternateName": ?"|also_known_as[^\n]{0,80}|"first_published_as[^\n]{0,60}|under the name )\W*$/i],
   ["the e-mail address", /./, /[a-z]@$/],
+  ["visit counting: a reader arriving from the earlier address came from this site, not another", /^visits\.js$/, /"own":\["$/],
   ["records of past work, research and checks", /^(research|briefs|docs|data\/(reconcile|evidence|inbox|funding|signals-candidates|site\/briefs|site\/growth\.json)|kg|PHASE-|\.github|\.claude|\.agents|data\/static\/aidmi|data\/kg)/, null],
   ["project notes for maintainers", /^(CLAUDE|AGENTS|README|CONTRIBUTING|SECURITY)\.md$/, null],
   ["the setting itself, and films already made", /^(data\/site\/origin\.json|tools\/|media\/)/, null],

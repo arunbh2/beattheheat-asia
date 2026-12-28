@@ -103,7 +103,7 @@ const KEY = "cs-field-check-v1", HK = "cs-heat-assessment-v1", SECRET = "zq-synt
     ok(await p.$("#fc-out h2") !== null, "the saved sheet opens again");
     ok(!p.url().includes(SECRET) && !reqs.some(r => r.includes(SECRET)), "no answer in the address or any request");
     // the site-wide heat ticker reads Open-Meteo and data.gov.sg (listed on /privacy/); the tool itself asks nothing else
-    const out = reqs.filter(r => !/^https?:\/\/(localhost|127\.0\.0\.1|api\.open-meteo\.com|api-open\.data\.gov\.sg|[a-z0-9-]+\.goatcounter\.com|gc\.zgo\.at)[/:]/.test(r) && !/^data:/.test(r));
+    const out = reqs.filter(r => !/^https?:\/\/(localhost|127\.0\.0\.1|api\.open-meteo\.com|api-open\.data\.gov\.sg)[/:]/.test(r) && !/^data:/.test(r));
     ok(!out.length, "beyond the site's listed services, only this site is asked" + (out.length ? ": " + out[0] : ""));
     // print
     await p.emulateMedia({ media: "print" });

@@ -678,7 +678,7 @@ This map focuses on how problems, institutions and actions connect. For ratings 
 
 ### Privacy
 
-Visits are counted with [GoatCounter](https://www.goatcounter.com/), which uses no cookies, collects no personal data and does not follow you across sites. It also counts which tools get used, such as films watched and plans printed. What you type into a plan stays in your own browser.
+Visits are counted with [GoatCounter](https://www.goatcounter.com/), with no cookies and nothing you type or choose. It also counts which tools get used, such as films watched and plans printed. What you type into a plan stays in your own browser. [Privacy and terms](https://commonshade.asia/privacy/#counting) lists what is counted.
 
 ### Checked and updated
 

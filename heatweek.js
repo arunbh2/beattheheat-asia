@@ -36,9 +36,6 @@
   }
 
   const box = document.getElementById("wk"); if (!box) return;
-  // count visits on this page as the map does, without cookies
-  const GC = typeof SITE_ANALYTICS !== "undefined" && /^[a-z0-9-]+$/.test(SITE_ANALYTICS.goatcounter || "") ? SITE_ANALYTICS.goatcounter : "";
-  if (GC) { const sc = document.createElement("script"); sc.async = true; sc.src = "https://gc.zgo.at/count.js"; sc.dataset.goatcounter = `https://${GC}.goatcounter.com/count`; document.head.appendChild(sc); }
   let S = { c: "in", p: "rekha", per: {} };
   try { const v = JSON.parse(localStorage.getItem(KEY) || "null"); if (v && v.per) S = v; } catch (e) {}
   // a link can choose the country (?c=bd) or the worker (?p=rahim)

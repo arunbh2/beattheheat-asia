@@ -18,9 +18,7 @@ module.exports = function heatTools({ page, write, esc, hero, V, D }) {
   const ageDays = d => Math.floor((Date.parse(TODAY) - Date.parse(d)) / 864e5);
   const NAVJ = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "nav.json"), "utf8"));
   const pageName = u => { for (const g of NAVJ.groups) for (const i of [g.lead, ...g.items]) if (i[0] === u) return i[1]; return NAVJ.names[u] || u; };
-  const GC = (fs.readFileSync(path.join(ROOT, "data.js"), "utf8").match(/goatcounter:\s*"([a-z0-9-]+)"/) || [, ""])[1];
   const ext = (u, t, ev) => `<a href="${esc(H.safeUrl(u))}" target="_blank" rel="noopener"${ev ? ` data-ev="${ev}"` : ""}>${t}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
-  const track = `<script src="/${SLUG}/track.js?v=${V}" data-gc="${esc(GC)}" defer></script>`;
   const css = `\n  <link rel="stylesheet" href="/${SLUG}/heat-tools.css?v=${V}">`;
   const ext0 = R.filter(r => r.origin !== "common_shade"), int0 = R.filter(r => r.origin === "common_shade");
   const FIELD = { decision_tags: "what it helps decide", user_roles: "who it suits", "geography.asia_applicability": "how it applies in Asia", limitations: "its limits",
@@ -116,7 +114,6 @@ module.exports = function heatTools({ page, write, esc, hero, V, D }) {
   <script>window.HT=${JSON.stringify({ records: R, sources: CAT.sources, stale: STALE }).replace(/</g, "\\u003c")};</script>
   <script src="/${SLUG}/finder-core.js?v=${V}" defer></script>
   <script src="/${SLUG}/finder.js?v=${V}" defer></script>
-  ${track}
 </div>`;
   write(SLUG, page(SLUG, "Heat Tool Finder: which heat tool fits your decision", "Find tools for heat warnings, risk assessment, cooling and protection planning in South and Southeast Asia. Compare what each needs, what it gives and where its limits matter.", body, css));
 
@@ -160,7 +157,6 @@ module.exports = function heatTools({ page, write, esc, hero, V, D }) {
     ${pathwaysOf(r.id).length ? `<section class="ht-sec"><h2 class="ht-h3">Illustrative workflows it appears in</h2><ul>${pathwaysOf(r.id).map(p => `<li><a href="/${SLUG}/#path-${esc(p.id)}">${esc(p.title)}</a></li>`).join("")}</ul></section>` : ""}
     <section class="ht-sec ht-next"><h2 class="ht-h3">What to do next</h2><p>Carry what you learn into <a href="${esc(next)}" data-ev="plan_click">${esc(nextName)}</a> on Common Shade, or go back to <a href="/${SLUG}/">the Heat Tool Finder</a> to compare it with others.</p></section>
   </div>
-  ${track.replace("defer>", `data-open="1" defer>`)}
 </div>`;
     const desc = `${r.name} (${r.provider}) helps you ${H.decisionLabel(r).toLowerCase()}. Important limit: ${r.limitations[0]}`.slice(0, 300);
     write(`${SLUG}/${r.id}`, page(`${SLUG}/${r.id}`, `${r.name}: Heat Tool Finder`, desc, body, css));

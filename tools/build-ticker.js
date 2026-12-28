@@ -84,5 +84,5 @@ const js = `/* Common Shade: live temperature ticker for every page. Generated b
     pause.setAttribute("aria-pressed", String(on)); pause.textContent = on ? "Play" : "Pause"; bar.classList.toggle("is-paused", on); });
 })();
 `;
-fs.writeFileSync(path.join(ROOT, "ticker.js"), js);
+fs.writeFileSync(path.join(ROOT, "ticker.js"), js.replace(/^\s+\/\/.*\n/gm, ""));   // the comments stay here: every page loads this file
 console.log("ticker.js:", cities.length, "cities");

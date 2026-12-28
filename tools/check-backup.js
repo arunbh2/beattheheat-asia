@@ -11,7 +11,7 @@ const fails = [], ok = (c, m) => { if (!c) fails.push(m); };
 const OUT = {
   "bth-live-v1": "weather kept for speed", "bth-research-v1": "papers kept for speed", "cs-wbw-cities-v2": "weather kept for speed", "cs-cityheat-": "weather kept for speed",
   "cs-live-line": "weather kept for speed", "bth-invite-v1": "a closed invitation", "cs-invite-seen": "a closed invitation, one tab", "cs-exit-rest": "a closed card, one tab", "cs-brief-rest": "a closed notice, one tab",
-  "cs-brief-seen": "a notice seen", "cs-visits": "visit dates", "cs-journey": "pages seen on this visit", "cs-path-done-": "a path's closing line", "cs-sof-role": "a reading choice", "cs-hk-motion": "a motion choice",
+  "cs-brief-seen": "a notice seen", "cs-visits": "visit dates", "skipgc": "a choice not to be counted, kept to this browser", "cs-journey": "pages seen on this visit", "cs-path-done-": "a path's closing line", "cs-sof-role": "a reading choice", "cs-hk-motion": "a motion choice",
   "bth-hero-paused": "a paused picture", "bth-map-full": "a hint seen", "cs-growing-last": "a visit date", "cs-growing-off": "a reading choice", "cs-heat-assembly-v": "a story being played",
   "cs-solution-shortlist-v1": "one tab only", "cs-funding-compare-v1": "one tab only", "cs-tx-workbench-v1": "a review page that is not published", "cs-tx-probe": "a test that storage works",
   "bth-dusk-paused": "a paused picture", "bth-water-paused": "a paused picture", "bth-roofs-paused": "a paused picture", "bth-office-paused": "a paused picture", "bth-field-paused": "a paused picture", "bth-day-paused": "a paused picture", "bth-closing-paused": "a paused picture"

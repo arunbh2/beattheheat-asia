@@ -1,6 +1,6 @@
 Title: Privacy and terms
 Address: https://commonshade.asia/privacy/
-Updated: 2026-12-27
+Updated: 2026-12-28
 Licence: CC BY 4.0
 
 > What Common Shade keeps, what it asks other services for, and the terms for reusing its text, data and films.
@@ -13,7 +13,7 @@ Common Shade is free to read, and it asks nothing of you. Here is what it keeps,
 
 ## What stays with you
 
-There are no accounts and no sign-up. What you choose on the site, such as a map view, a workbook draft or an answer to a pop-up, stays in your own browser (local storage or the address bar) and is never sent to us. Clearing your browser data removes it. The site sets no cookies of its own.
+There are no accounts and no sign-up. What you choose on the site, such as a map view, a workbook draft or an answer to a pop-up, stays in your own browser (local storage or the address bar). It is not sent to us, and it is not part of what is counted when a page is opened. Clearing your browser data removes it. The site sets no cookies of its own.
 
 A shortlist of solutions is kept for this browser tab only (session storage) and goes when the tab closes. When options move from the solutions library into a plan, the plan page reads the list of options from the site itself and sends nothing; the place, the options and any question or note you write stay in your browser until you save or share them yourself.
 
@@ -35,7 +35,7 @@ My Common Shade ([/my/](https://commonshade.asia/my/)) shows what you saved in t
 
 ## What the site asks other services for
 
-**Page counts**: A cookieless counter (GoatCounter) records that a page was opened and, in broad terms, the kind of screen and where the visit came from. On some pages it also counts presses on the site's own buttons and filters, each under a name the site gives it; on the homepage, it counts which of its doors are pressed (the map, a collection, a sector, a route, an hour of the day), so the page can be arranged around what readers use. It never records what you type, including in the search box. It uses no cookies, builds no profile and does not follow people between sites.
+**Page counts**: GoatCounter, a counter that uses no cookies, records that a page was opened. [What is counted](#counting) lists everything it is told.
 
 **Live temperature**: The live temperature strip, the homepage city view, each city page and the wet-bulb wall ask Open-Meteo, and for Singapore data.gov.sg, for the current weather and the next few days’ forecast of a city. Those services see the request, as any website does.
 
@@ -45,11 +45,25 @@ My Common Shade ([/my/](https://commonshade.asia/my/)) shows what you saved in t
 
 **Recent research**: Heat in the news asks Europe PMC, an open archive of research papers, for papers on heat in Asia from the last few months. The search is set by the page, so nothing you type is sent. Europe PMC sees the request, as any website does. The answer is kept in your browser for six hours, and if Europe PMC does not reply, the page shows a copy saved on the site.
 
-**Sharing a page**: The Share this page panel loads no WhatsApp, LinkedIn or other social-media code. Only when you press WhatsApp or Open LinkedIn does your browser open that service, with the page link (and, for WhatsApp, your message) for you to send yourself; nothing is posted for you. Copying uses your own clipboard. The message is not stored or sent to Common Shade; if the cookieless counter is on, it records only which share button was pressed and on which page.
+**Sharing a page**: The Share this page panel loads no WhatsApp, LinkedIn or other social-media code. Only when you press WhatsApp or Open LinkedIn does your browser open that service, with the page link (and, for WhatsApp, your message) for you to send yourself; nothing is posted for you. Copying uses your own clipboard. The message is not stored or sent to Common Shade; the counter records only which share button was pressed.
 
 **The join form**: The form on the Help build Common Shade page is a Microsoft Forms embed. Anything typed into it goes to Microsoft Forms under its own terms, and nowhere else. General updates go only to people who tick the box in the form that asks for them. The box that asks whether a page feels right for your place sends nothing itself: it copies your note to your clipboard and opens the same form for you to paste it in.
 
-Nothing else is sent anywhere. The site has no advertising, no social-media widgets and no tracking pixels.
+Nothing else is sent anywhere by the site's pages. There is no advertising, no social-media code and nothing that follows you to other sites.
+
+## What is counted, and what is not
+
+Common Shade counts visits on seven of its pages (the homepage, the story, the plan, the finance page, the practical steps, a week in the heat and Together), to learn which are of use. The counting is done by one small script of the site's own, and [GoatCounter](https://www.goatcounter.com/help/privacy) keeps the numbers.
+
+**When a page opens**: The page's own address and title, the width of the screen, and the name of the site you came from, such as a search engine, never the page there or the words you searched for. If the link you followed carries one of the site's own campaign labels, such as whatsapp or newsletter, that label is counted too. Anything else in the address is left out.
+
+**When you use a tool**: That it was used, under a name the site gives it: a filter was used, a plan was printed, a published file was opened (by the file's public name), a citation was copied. Each is counted once each time a page is opened. Which filter, city, person or answer you chose is not counted. On the homepage, the counter notes which kind of door was pressed, and in the story, which film or brief was opened.
+
+**What GoatCounter works out**: From the request itself, as any website can: the browser, the system and the country, and for a few large countries the region. It uses the request's IP address and browser for a few hours to avoid counting one visit twice. GoatCounter says it does not store IP addresses or the browser's full description, sets no cookie and shares nothing with third parties.
+
+**What is never counted**: What you type, search for, save or work out: search words, saved places and lists, plans, budgets and finance models, field answers, and anything about a household or a person. The pages where people think through their own situation (What is changing for you?, When the rains fail, Will it work here?, Assess a heat investment, the water and shade field brief) and My Common Shade count only that the page was opened, not what is pressed on them.
+
+**If you would rather not be counted**: A browser that sends Do Not Track or Global Privacy Control is not counted at all. You can also turn counting off in this browser here; the choice is kept in this browser only.
 
 ## Who the site is for
 

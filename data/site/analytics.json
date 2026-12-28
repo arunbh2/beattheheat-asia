@@ -1,0 +1,122 @@
+{
+ "note": "The one place visit counting is described. tools/build-visits.js writes /visits.js from this file, SITE_ANALYTICS (the names of the two GoatCounter accounts) and data/site/origin.json (the one address that is counted); tools/build-nav.js puts it on every page. docs/analytics.md explains it, and tools/check-visits.js keeps it. Set enabled to false and build to stop all counting.",
+ "enabled": true,
+ "honour_privacy_signals": true,
+ "accounts": {
+  "goatcounter": {"called": "the first record", "pages": ["/", "/story/", "/plan/", "/finance/", "/practical/", "/together/", "/a-week-in-the-heat/"], "events": "before", "means": "Kept as it was: the seven pages it has always counted and the events those pages already sent, so its history reads on without a jump"},
+  "goatcounter_growth": {"called": "the growth record", "pages": "all", "events": "all", "means": "Every page and every event below, from the day its name is filled in and released"}
+ },
+ "expanded_coverage_from": null,
+ "expanded_coverage_note": "The first full day (UTC) of the growth record, written in after release. The two records count different things and are never added together; only the seven pages both hold can be set side by side.",
+ "not_counted": ["/saved-work/"],
+ "page_only": ["/what-is-changing/", "/when-the-rains-fail/", "/plan/will-it-work-here/", "/plan/investment/", "/my/", "/cities/land-water-and-heat/"],
+ "campaign": {
+  "sources": {
+   "facebook": ["fb"], "instagram": ["ig"], "linkedin": [], "youtube": ["yt"], "whatsapp": ["wa"],
+   "newsletter": [], "email": [], "partner": [], "event": [], "outreach": [], "print": ["qr"]
+  },
+  "themes": ["launch", "signals", "state-of-the-field", "heat-season", "solutions", "finance", "cities", "countries", "taxonomy", "tools", "opportunities", "maps", "plan", "evidence", "films", "ai"],
+  "form": "a theme, or a theme and a month: launch or launch-2027-01"
+ },
+ "events": [
+  {"name": "home-*", "group": "Homepage", "means": "One of the homepage's own doors was pressed, named by the site (home-map, home-story, home-sector and so on)", "since": "before"},
+
+  {"name": "map-topic", "group": "Interactive Systems Map", "means": "A topic on the map was opened; which one is not recorded", "in": "/story/", "on": "click", "at": "#map-stage [data-id]"},
+  {"name": "map-filter", "group": "Interactive Systems Map", "means": "The map was narrowed to one part", "in": "/story/", "on": "click", "at": "#explore [data-filter]"},
+  {"name": "map-actions", "group": "Interactive Systems Map", "means": "A set of actions was switched on", "in": "/story/", "on": "click", "at": "#explore [data-pkg]"},
+  {"name": "map-path", "group": "Interactive Systems Map", "means": "The path between two topics was asked for", "in": "/story/", "on": "submit", "at": "#path-form"},
+  {"name": "map-whole", "group": "Interactive Systems Map", "means": "The whole map was shown", "since": "before"},
+  {"name": "map-city", "group": "Interactive Systems Map", "means": "A city's figures were opened from the story or the temperature strip", "since": "before", "folds": ["city-*", "ticker-*"]},
+  {"name": "map-tour", "group": "Interactive Systems Map", "means": "A step of the short tour was shown", "since": "before", "folds": ["five-*"]},
+  {"name": "brief-*", "group": "Interactive Systems Map", "means": "A printable brief on a published cycle or action was opened", "since": "before"},
+  {"name": "watch-*", "group": "Films", "means": "A film was started", "since": "before"},
+  {"name": "story-explorer", "group": "Interactive Systems Map", "means": "One of the story's explorers was used (heat strain, homes)", "since": "before", "folds": ["strain-*", "homeheat-*"]},
+  {"name": "story-section", "group": "Interactive Systems Map", "means": "A closed section of the story was opened", "since": "before", "folds": ["open-*"]},
+  {"name": "guide-path", "group": "Interactive Systems Map", "means": "The guided path was used", "since": "before", "folds": ["door-*", "way-*"]},
+
+  {"name": "city-save", "group": "City and country profiles", "means": "Save was pressed on a city page", "in": "/cities/", "on": "click", "at": "[data-my-type]"},
+  {"name": "city-detail", "group": "City and country profiles", "means": "A closed section was opened", "in": "/cities/", "on": "click", "at": "main summary"},
+  {"name": "city-to-solutions", "group": "City and country profiles", "means": "A solution was followed from a city page", "in": "/cities/", "on": "click", "at": "main a[href^='/solutions/']"},
+  {"name": "city-to-plan", "group": "City and country profiles", "means": "The plan was opened from a city page", "in": "/cities/", "on": "click", "at": "main a[href^='/plan/']"},
+  {"name": "country-detail", "group": "City and country profiles", "means": "A closed section was opened", "in": "/countries/", "on": "click", "at": "main summary"},
+  {"name": "country-to-plan", "group": "City and country profiles", "means": "The plan was opened from a country page", "in": "/countries/", "on": "click", "at": "main a[href^='/plan/']"},
+  {"name": "atlas-choose", "group": "City and country profiles", "means": "A measure or period was chosen on the district maps", "in": "/atlas/", "on": "change", "at": "main select"},
+
+  {"name": "solutions-filter", "group": "Solutions Library", "means": "A filter was used", "in": "/solutions/", "on": "change", "at": "main select"},
+  {"name": "solutions-type", "group": "Solutions Library", "means": "A type of solution was chosen", "in": "/solutions/", "on": "click", "at": ".sol-types [data-type]"},
+  {"name": "solutions-shortlist", "group": "Solutions Library", "means": "A solution was put on the shortlist or taken off", "in": "/solutions/", "on": "click", "at": ".sol-btn[data-id]"},
+  {"name": "solutions-save", "group": "Solutions Library", "means": "Save was pressed on a solution", "in": "/solutions/", "on": "click", "at": "[data-my-type]"},
+  {"name": "solutions-to-plan", "group": "Solutions Library", "means": "The plan was opened from a solution", "in": "/solutions/", "on": "click", "at": "main a[href^='/plan/']"},
+
+  {"name": "evidence-map-filter", "group": "Evidence Map", "means": "A filter was used", "in": "/evidence-map/", "on": "change", "at": "#evm-filter select, #evm-filter [type=checkbox]"},
+  {"name": "evidence-map-open", "group": "Evidence Map", "means": "The studies behind a cycle were opened", "in": "/evidence-map/", "on": "click", "at": "main summary"},
+  {"name": "evidence-map-save", "group": "Evidence Map", "means": "Save was pressed on a cycle", "in": "/evidence-map/", "on": "click", "at": "[data-my-type]"},
+  {"name": "evidence-map-file", "group": "Evidence Map", "means": "The studies shown were downloaded", "in": "/evidence-map/", "on": "click", "at": "[data-dl]"},
+
+  {"name": "taxonomy-search", "group": "Heat Taxonomy", "means": "A term was looked for; the words are not recorded", "in": "/evidence/heat-taxonomy/", "on": "change", "at": "[type=search]"},
+  {"name": "taxonomy-suggest", "group": "Heat Taxonomy", "means": "Terms were suggested for a project; its words are not recorded", "in": "/evidence/heat-taxonomy/classify/", "on": "click", "at": "#cs"},
+  {"name": "taxonomy-profile-file", "group": "Heat Taxonomy", "means": "A project's profile was downloaded or printed; its contents are not recorded", "in": "/evidence/heat-taxonomy/classify/", "on": "click", "at": "#dj, #dc, [onclick*=print]"},
+
+  {"name": "finance-lab-tab", "group": "Heat Finance Lab", "means": "Another view of a project was opened", "in": "/fund/heat-finance-lab/", "on": "click", "at": "[role=tab]"},
+  {"name": "finance-lab-keep", "group": "Heat Finance Lab", "means": "A project was kept on the reader's own device", "in": "/fund/heat-finance-lab/", "on": "click", "at": "[data-act=keep]"},
+  {"name": "finance-lab-file", "group": "Heat Finance Lab", "means": "A project file was made; no figure is recorded", "in": "/fund/heat-finance-lab/", "on": "click", "at": "[data-dl]"},
+
+  {"name": "plan-example-*", "group": "Planning and assessment tools", "means": "A worked example was loaded in Plan a response", "since": "before"},
+  {"name": "plan-edit", "group": "Planning and assessment tools", "means": "A part of the plan was worked on; what was chosen is not recorded", "since": "before", "folds": ["plan-continuity-*", "plan-mech-*", "plan-forecast-*", "plan-point-add", "plan-prefill"]},
+  {"name": "plan-add-action", "group": "Planning and assessment tools", "means": "An action was added to the plan from another page; which one is not recorded", "since": "before", "folds": ["practical-add-*", "cooling-add-*", "heatweek-add-*", "together-add-*", "plan-from-build"]},
+  {"name": "plan-print", "group": "Planning and assessment tools", "means": "The printable plan was opened", "since": "before"},
+  {"name": "plan-copy", "group": "Planning and assessment tools", "means": "The plan was copied as text", "since": "before"},
+  {"name": "plan-link", "group": "Planning and assessment tools", "means": "A link to start the plan was copied", "since": "before"},
+  {"name": "plan-save", "group": "Planning and assessment tools", "means": "The plan was saved to a file on the reader's device", "since": "before"},
+  {"name": "plan-brief-md", "group": "Planning and assessment tools", "means": "The shareable brief was downloaded", "since": "before"},
+  {"name": "plan-open", "group": "Planning and assessment tools", "means": "A saved plan was opened", "since": "before"},
+  {"name": "plan-map", "group": "Planning and assessment tools", "means": "The plan's actions were shown on the map", "since": "before"},
+  {"name": "plan-clear", "group": "Planning and assessment tools", "means": "The plan was started again", "since": "before"},
+  {"name": "national-plan-file", "group": "Planning and assessment tools", "means": "The national workbook was downloaded or printed; no entry is recorded", "in": "/plan/national/", "on": "click", "at": "#nhs-md, #nhs-csv, #nhs-json, #nhs-print"},
+  {"name": "field-check-print", "group": "Planning and assessment tools", "means": "A field sheet was printed; no answer is recorded", "in": "/plan/field-check/", "on": "click", "at": "#fc-print"},
+  {"name": "practical-setting", "group": "Planning and assessment tools", "means": "A setting was chosen on Practical actions", "since": "before", "folds": ["practical-*"]},
+  {"name": "heatweek-use", "group": "Planning and assessment tools", "means": "A week in the heat was used", "since": "before", "folds": ["heatweek-c-*", "heatweek-test-*", "heatweek-*"]},
+  {"name": "heatweek-print", "group": "Planning and assessment tools", "means": "A week in the heat was printed", "since": "before"},
+  {"name": "heatweek-share", "group": "Planning and assessment tools", "means": "A week in the heat was shared", "since": "before", "folds": ["heatweek-share-*"]},
+  {"name": "heatweek-plan", "group": "Planning and assessment tools", "means": "The plan was opened from A week in the heat", "since": "before"},
+  {"name": "together-use", "group": "Planning and assessment tools", "means": "Paying for protection together was used", "since": "before", "folds": ["together-*"]},
+  {"name": "together-print", "group": "Planning and assessment tools", "means": "Paying for protection together was printed", "since": "before"},
+  {"name": "heat-assembly-use", "group": "Planning and assessment tools", "means": "The heat assembly was played", "since": "before", "folds": ["heat-assembly-*"]},
+
+  {"name": "heat-tools-filter", "group": "Heat Tool Finder", "means": "A filter was used", "in": "/heat-tools/", "on": "change", "at": "#ht-form select, #ht-form [type=checkbox]"},
+  {"name": "heat-tools-comparison_open", "group": "Heat Tool Finder", "means": "A comparison was opened", "since": "before"},
+  {"name": "heat-tools-shortlist_export", "group": "Heat Tool Finder", "means": "A shortlist was downloaded, printed or its link copied; its contents are not recorded", "since": "before"},
+  {"name": "heat-tools-pathway_open", "group": "Heat Tool Finder", "means": "A worked route through the tools was opened", "since": "before"},
+  {"name": "heat-tools-source_click", "group": "Heat Tool Finder", "means": "A tool's own site was opened", "since": "before"},
+  {"name": "heat-tools-plan_click", "group": "Heat Tool Finder", "means": "The next step on Common Shade was opened", "since": "before"},
+
+  {"name": "opportunities-filter", "group": "Funding opportunities", "means": "A filter was used", "in": "/opportunities/", "on": "change", "at": ".fo-filters select, .fo-filters [type=checkbox]"},
+  {"name": "opportunities-detail", "group": "Funding opportunities", "means": "Eligibility and source details were opened", "in": "/opportunities/", "on": "click", "at": "main summary"},
+  {"name": "opportunities-save", "group": "Funding opportunities", "means": "Save was pressed on a listing or a search", "in": "/opportunities/", "on": "click", "at": "[data-save], [data-savesearch]"},
+  {"name": "opportunities-compare", "group": "Funding opportunities", "means": "Terms were compared", "in": "/opportunities/", "on": "click", "at": "[data-cmp]"},
+  {"name": "opportunities-link", "group": "Funding opportunities", "means": "A listing's or view's link was copied", "in": "/opportunities/", "on": "click", "at": "[data-copy], [data-copyview]"},
+  {"name": "funding-filter", "group": "Funding opportunities", "means": "A filter was used on the money landscape", "in": "/heat-economy/money/", "on": "change", "at": "select[data-lf]"},
+  {"name": "funding-detail", "group": "Funding opportunities", "means": "A programme's details were opened", "in": "/heat-economy/money/", "on": "click", "at": "#landscape summary"},
+  {"name": "funding-save", "group": "Funding opportunities", "means": "Save was pressed on a programme", "in": "/heat-economy/money/", "on": "click", "at": "[data-my-type]"},
+
+  {"name": "file-*", "group": "Research and dataset downloads", "means": "One of the site's own published files was opened, named by its public address (file-evidence/heat-taxonomy/downloads/concepts.csv)"},
+  {"name": "source-open", "group": "Research and dataset downloads", "means": "A link to an outside source was followed from a page's text; which one is not recorded"},
+  {"name": "signals-filter", "group": "Research and dataset downloads", "means": "A filter was used on Signals", "in": "/signals/", "on": "change", "at": "#sg-find select, #sg-find [type=checkbox]"},
+  {"name": "signals-save", "group": "Research and dataset downloads", "means": "Save was pressed on a Signals record", "in": "/signals/", "on": "click", "at": "[data-save]"},
+  {"name": "practices-filter", "group": "Research and dataset downloads", "means": "A filter was used on Living Knowledge", "in": "/living-knowledge/", "on": "change", "at": ".lk-filters select"},
+  {"name": "practices-compare", "group": "Research and dataset downloads", "means": "Practices were compared", "in": "/living-knowledge/", "on": "click", "at": "[data-compare]"},
+  {"name": "heat-network-filter", "group": "Research and dataset downloads", "means": "The network directory was narrowed or searched; the words are not recorded", "since": "before", "folds": ["heat-network-*"]},
+  {"name": "heat-network-save", "group": "Research and dataset downloads", "means": "Save was pressed on an organisation", "in": "/heat-network/", "on": "click", "at": "[data-my-type]"},
+
+  {"name": "cite-copy", "group": "Citation and sharing", "means": "The page's citation was copied", "on": "click", "at": "[data-csn-copy]"},
+  {"name": "share-whatsapp", "group": "Citation and sharing", "means": "WhatsApp was pressed in Share this page", "since": "before"},
+  {"name": "share-linkedin", "group": "Citation and sharing", "means": "Open LinkedIn was pressed", "since": "before"},
+  {"name": "share-copy-message", "group": "Citation and sharing", "means": "The message and link were copied", "since": "before"},
+  {"name": "share-copy-text", "group": "Citation and sharing", "means": "The message was copied for LinkedIn", "since": "before"},
+  {"name": "share-copy-link", "group": "Citation and sharing", "means": "The page's link was copied", "since": "before"},
+  {"name": "share-more", "group": "Citation and sharing", "means": "The device's own share list was opened", "since": "before"},
+
+  {"name": "ai-address-copy", "group": "AI connection instructions", "means": "The address for connecting an AI assistant was copied", "in": "/for-ai/", "on": "click", "at": "[data-fa-copy=fa-mcp-url]"},
+  {"name": "ai-message-copy", "group": "AI connection instructions", "means": "The ready message for an AI assistant was copied", "in": "/for-ai/", "on": "click", "at": "[data-fa-copy='']"}
+ ]
+}

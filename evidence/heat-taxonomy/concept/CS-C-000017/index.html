@@ -10,15 +10,11 @@
   <link rel="canonical" href="https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000017/">
   <link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
   <link rel="stylesheet" href="/fonts/fonts.css?v=1">
-  <link rel="stylesheet" href="/styles.css?v=389"><link rel="stylesheet" href="/evidence/heat-taxonomy/assets/taxonomy.css?v=389">
+  <link rel="stylesheet" href="/styles.css?v=397"><link rel="stylesheet" href="/evidence/heat-taxonomy/assets/taxonomy.css?v=397">
 <!--csn--><style id="csn-css">
-/* the header sizes its boxes the same on every page, including pages that do not load styles.css (city dossiers) */
 .csn,.csn *,.csn *::before,.csn *::after,.csn-sub,.csn-sub *{box-sizing:border-box}html:has(.csn){scroll-padding-top:calc(var(--csn-h,72px) + var(--tk-h,0px) + var(--pin-h,0px) + 16px)}
 .csn,.csn-sub,.csf,.csn-d,.csp{--ink:#16202B;--ink2:#39424D;--grey:#5E6570;--canvas:#FAF7F2;--sand:#F2E7D9;--spot:#F6EFE6;--line:#E6DFD4;--stroke:#7A7368;--orange:#F26430;--ember:#B8401A;--teal:#1D6E64;--green:#17703A;font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.4}
 .csn[tabindex="-1"]:focus{outline:none}
-/* the shared header (the owner's navigation brief, 13 December 2026): brand, four sections, then the map, Signals, Search and
-   Start here, the one filled control. 72px tall, 56px once scrolled; a full-width panel opens under it on wide screens and a
-   drawer below 1024px or when the row cannot fit (the fit steps are csn--f1 to f4, then the drawer, csn--d, with csn--m1 to m5) */
 .csn{position:sticky;top:var(--tk-h,0px);z-index:60;margin:0!important;padding:0!important;max-width:none!important;display:block!important;background:var(--canvas);border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
 .csn a,.csf a,.csn-d a,.csp a{color:var(--ink);margin:0}
 :where(.csn,.csn-d,.csf,.csp) button{font:inherit;color:inherit;cursor:pointer}
@@ -47,7 +43,6 @@
 .csn__bars{display:inline-grid;gap:3px}.csn__bars i{display:block;width:16px;height:2px;border-radius:2px;background:currentColor}
 .csn__nj{display:none}
 @media (hover:hover) and (pointer:fine){.csn__gb:not([aria-expanded="true"]):hover::after{height:1px;background:var(--ink)}.csn__map:hover span,.csn__signals:hover span:last-child,.csn__search:hover span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}.csn__start:hover{background:#E4572A}.csn__burger:hover{border-color:var(--ink)}}
-/* the panel: one full-width canvas sheet under the header's top row, its height kept within the screen, the page dimmed beneath */
 .csn__scrim{position:fixed;left:0;right:0;bottom:0;top:calc(var(--tk-h,0px) + var(--csn-bar,72px));z-index:-1;background:rgba(22,32,43,.12)}
 .csn__panel{position:absolute;left:0;right:0;top:var(--csn-bar,72px);background:var(--canvas);border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-height:calc(100vh - var(--csn-bar,72px) - var(--tk-h,0px));max-height:calc(100dvh - var(--csn-bar,72px) - var(--tk-h,0px));overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain}
 .csn__pin{max-width:1400px;margin:0 auto;padding:32px clamp(16px,3.5vw,40px) 28px;display:grid;grid-template-columns:minmax(0,28fr) minmax(0,46fr) minmax(0,26fr);grid-template-areas:"intro cols spot" "sit sit sit" "rail rail rail";gap:24px 32px;align-items:start}
@@ -93,7 +88,6 @@
 .csn__pathbar{max-width:1400px;margin:0 auto;padding:0 clamp(16px,3.5vw,40px) 10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:.875rem;color:var(--ink2)}
 .csn__pathbar b{color:var(--ink)}.csn__pathbar a{font-weight:700;text-decoration-line:underline;text-decoration-thickness:2px;text-decoration-color:var(--orange);text-underline-offset:3px}
 .csn__pathbar button{border:0;background:none;padding:0;color:var(--grey);text-decoration:underline;font-size:.84rem}
-/* the drawer: one modal sheet under the header row, search on top, four chapters, one open at a time */
 .csn__sheet{box-sizing:border-box;position:absolute;left:0;right:0;top:var(--csn-bar,60px);height:calc(100vh - var(--csn-bar,60px) - var(--tk-h,0px));height:calc(100dvh - var(--csn-bar,60px) - var(--tk-h,0px));overflow-y:auto;overscroll-behavior:contain;background:var(--canvas);border-top:1px solid var(--line);padding:0 max(16px,env(safe-area-inset-right,0px)) calc(32px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
 .csn__dtop{position:sticky;top:0;z-index:1;display:flex;align-items:flex-end;gap:10px;padding:12px 0;background:var(--canvas);border-bottom:1px solid var(--line)}
 .csn__dq{flex:1;min-width:0;margin:0}
@@ -163,7 +157,6 @@
 .csf a{color:#FAF7F2;text-decoration:none}.csf a:hover{text-decoration-line:underline;text-decoration-thickness:2px;text-decoration-color:var(--orange);text-underline-offset:3px}
 .csf h2{margin:0 0 10px!important;padding:0!important;border:0!important;font-family:inherit!important;font-size:.75rem!important;font-weight:700!important;letter-spacing:.08em;text-transform:uppercase;color:#C9C2B6!important}
 .csf h2 a{color:#C9C2B6}
-/* tap areas (interaction audit, November 2026): footer links grow their touch area without moving anything */
 .csf h2 a,.csf li a{display:block;position:relative}.csf h2 a::after,.csf li a::after{content:"";position:absolute;inset:-4px 0}
 .csf__up,.csf__ai a,.csf__extra a{position:relative}.csf__up::after,.csf__ai a::after,.csf__extra a::after{content:"";position:absolute;inset:-12px -4px}
 .csf ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
@@ -179,10 +172,6 @@
 .csf__cite{margin:16px 0 0;font-size:.82rem;color:#C9C2B6;line-height:1.5}.csf__cite b{color:#FAF7F2}
 .csf__copy{margin-left:6px;border:1px solid rgba(250,247,242,.35);background:none;color:#FAF7F2!important;border-radius:6px;padding:2px 8px;font-size:.78rem!important}
 .csf__text{margin:12px 0 0;font-size:.8rem;color:#C9C2B6}.csf__text a,.csf__cite a{text-decoration-line:underline;text-decoration-thickness:2px;text-decoration-color:var(--orange);text-underline-offset:3px}
-/* fitting the row to its space, in order, at 1024px and wider: tighter gaps, no "/" hint, Search as an icon, Signals left to the
-   Evidence panel; then the drawer. Below 1024px the drawer always (the same rules, before any script runs); then tighter
-   spacing, Search and the map move into the drawer, Menu shows its icon, and at very large text a second row. The brand,
-   Start here and Menu are never hidden. */
 .csn--f1 .csn__in{gap:8px 14px}.csn--f1 .csn__groups{gap:0}.csn--f1 .csn__gb{padding:0 8px}.csn--f1 .csn__gb::after{left:8px;right:8px}.csn--f1 .csn__tools{gap:4px 12px}
 .csn--f2 .csn__search kbd{display:none}
 .csn--f3 .csn__search{min-width:44px;justify-content:center}.csn--f3 .csn__search span{display:none}
@@ -204,13 +193,10 @@
 .csn.csn--m5 .csn__home{white-space:normal;max-width:100%}
 @media (max-width:560px){.csn-d{margin-top:4vh;max-height:88vh}.csn-d__h{font-size:1.6rem}.csp{margin:14px 12px 18px;padding:16px 18px}}
 .csf__cite [data-csn-cite]{overflow-wrap:anywhere}
-/* reflow at large text, on every page: a single long word (a title in the display face, a web address, a figure with its unit)
-   wraps only when it does not fit a line, so nothing changes at normal sizes */
 body{overflow-wrap:break-word}h1,h2,h3,h4,.pg-h1{overflow-wrap:anywhere}a,li,dd,figcaption,.chip{overflow-wrap:anywhere}select,input,textarea{max-width:100%}td,th,td a,th a{overflow-wrap:break-word}
 html{-webkit-tap-highlight-color:transparent}button,[role=button],summary,label{touch-action:manipulation}button,[role=button]{-webkit-user-select:none;user-select:none}
 @media (pointer:coarse){input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{font-size:16px!important}}
 @media (prefers-reduced-motion:reduce){.csn__panel,.csn__sheet,.csn-d[open]{animation:none}.csn__in,.csn__chev{transition:none}}
-/* the calm ending, the "changed since" note, the one-minute check, a composite person, where this happens */
 .cse{padding:clamp(40px,7vw,80px) clamp(16px,4vw,32px);background:linear-gradient(180deg,rgba(250,247,242,0),#F3EEE7 40%);text-align:center;font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;color:#16202B}
 .cse__in{max-width:640px;margin:0 auto}.cse__mark{width:96px;height:32px;color:#16202B;margin:0 auto 10px;display:block}
 .cse__k{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#3F4650;margin:14px 0 4px}
@@ -247,8 +233,6 @@ nav.tools .cs-sh{background:#fff;color:#16202B;border:2px solid #16202B}
 .cs-person svg{width:56px;height:56px;color:#16202B}
 .cs-person b{display:block;font-size:.95rem;margin-bottom:2px}.cs-person p{margin:0;line-height:1.55}.cs-person small{display:block;margin-top:6px;font-size:.78rem;color:#7A6F63}
 @media (prefers-reduced-motion:reduce){.csn__canopy,.cs-tip{transition:none}}
-/* motion (menu audit, November 2026): one ease-out curve; panels drop 4px, the phone menu 8px, dialogs settle from 98%;
-   exits are faster than entrances; presses answer at once; nothing bounces or loops; reduced motion turns it all off */
 .csn,.csn-d,.csf{--csn-ease:cubic-bezier(.23,1,.32,1)}
 @keyframes csn-drop{from{opacity:0;transform:translateY(-4px)}}
 @keyframes csn-sheet{from{opacity:0;transform:translateY(-8px)}}
@@ -281,13 +265,11 @@ nav.tools .cs-sh{background:#fff;color:#16202B;border:2px solid #16202B}
 .csn-d__all{position:relative;display:inline-block}.csn-d__all::after{content:"";position:absolute;inset:-12px -4px}
 @media (hover:hover) and (pointer:fine){.csn__more li a:hover{background:var(--canvas)}.csn__more>summary:hover{color:var(--ember)}}
 @media (prefers-reduced-motion:reduce){.csn__panel:not([hidden]),.csn__sheet:not([hidden]),.csn-d[open],.csn__more[open]>ul{animation:none}.csn__panel.is-out,.csn__sheet.is-out{animation:none}.csn__chev,.csn__gb,.csn__burger,.csn__start,.csn__search,.csn__signals,.csn__map,.csn__btn,.csn__chb,.csn__dx,.csn-d__x,.csn-d__card,.csf__social a,.csf__copy{transition:none}.csn__burger:active,.csn__start:active,.csn__btn:active,.csn__dx:active,.csn-d__x:active,.csn-d__card:active,.csf__social a:active,.csf__copy:active{transform:none}}
-/* "New" on the hub pages (tools/build-pages.js); the menu itself carries no badges */
 .csn__new{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:999px;border:1px solid var(--line);background:var(--sand-50,#FBF7F1);color:var(--ink);font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.4;vertical-align:2px}
 @media print{.csn,.csf,.csn-skip,.ticker,.csp,.csn-d,.cse,.csx,.invite,.csn-new,.cs-check,.cs-sh,.cs-sh-top,.cs-sh-home{display:none!important}}
-.ticker{--canvas:#FAF7F2;--orange:#F26430;--gutter:clamp(16px,3.5vw,40px);font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;line-height:1.4}/* live temperature ticker, above the header */
+.ticker{--canvas:#FAF7F2;--orange:#F26430;--gutter:clamp(16px,3.5vw,40px);font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;line-height:1.4}
 .ticker { position: sticky; top: 0; z-index: 61; display: flex; align-items: center; gap: 10px; height: 34px; padding: 0 10px 0 var(--gutter); background: #0E161F; color: var(--canvas); font-size: .8rem; overflow: hidden; }
 .ticker[hidden] { display: none; }
-/* the ticker stays on top while the page scrolls; everything that sits under the header moves down by its height while it shows */
 html:has(> body > .ticker:not([hidden])) { --tk-h: 34px; }
 .ticker__k { flex: none; min-height: 34px; display: inline-flex; align-items: center; gap: 6px; color: var(--canvas); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; font-size: var(--fs-12); text-decoration: none; }
 .ticker__dot { width: 8px; height: 8px; border-radius: 50%; background: #E0442B; box-shadow: 0 0 0 3px rgba(224,68,43,.25); }
@@ -296,8 +278,6 @@ html:has(> body > .ticker:not([hidden])) { --tk-h: 34px; }
 .ticker__track { display: flex; width: max-content; animation: ticker var(--ticker-dur, 60s) linear infinite; }
 .ticker__pause[hidden] { display: none; }
 .ticker__wait { margin: 0; padding-left: 4px; color: #C9CED6; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-/* pauses with its Pause button or keyboard focus. Not on hover: the band is where a desktop pointer rests after using the
-   browser's tabs or address bar, which kept it still; and on touch screens a tap leaves :hover stuck */
 .ticker.is-paused .ticker__track, .ticker:has(:focus-visible) .ticker__track { animation-play-state: paused; }
 .ticker__set { display: flex; list-style: none; margin: 0; padding: 0 28px 0 0; gap: 28px; }
 .ticker__set li { flex: none; }
@@ -312,16 +292,14 @@ html:has(> body > .ticker:not([hidden])) { --tk-h: 34px; }
 .ticker__pause:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
 @keyframes ticker { to { transform: translateX(-50%); } }
 @media (max-width: 640px) { .ticker__f { display: none; } .ticker__k { letter-spacing: .1em; } }
-/* with reduced motion the line still moves, at half speed (script.js), and its Pause button stops it. The site-wide
-   reduced-motion rule switches every animation off with !important, so the ticker needs its own, more specific exception */
 @media (prefers-reduced-motion: reduce) {
-  .ticker .ticker__track { animation: ticker var(--ticker-dur, 60s) linear infinite !important; }
-  .ticker.is-paused .ticker__track, .ticker:has(:focus-visible) .ticker__track { animation-play-state: paused !important; }
+.ticker .ticker__track { animation: ticker var(--ticker-dur, 60s) linear infinite !important; }
+.ticker.is-paused .ticker__track, .ticker:has(:focus-visible) .ticker__track { animation-play-state: paused !important; }
 }
 .ticker__lv { margin-left: 6px; padding: 1px 7px; border-radius: 999px; font-size: var(--fs-12); font-weight: 800; background: #F2C14E; color: var(--ink); }
-.ticker__lv--0 { color: #16202B; }   /* the ticker band re-maps --ink to a light colour; the lowest level keeps dark text on its yellow */
+.ticker__lv--0 { color: #16202B; }   
 .ticker__lv--1 { background: var(--orange); color: var(--ink); }
-.ticker__lv--2 { background: #D7263D; color: #fff; }</style><noscript><style>.csn__gb,.csn__burger,.csn__search,.csn__start,.csn__panel,.csn__sheet,.csn__scrim{display:none!important}.csn__gl{display:inline-flex!important;align-items:center;min-height:44px;padding:0 12px;font-weight:650}.csn__nj{display:inline-flex!important;align-items:center;min-height:44px;padding:0 10px;font-weight:650}.csn__nj--start{background:#F26430;color:#16202B;border-radius:999px;padding:0 16px;text-decoration:none}@media (max-width:1023.98px){.csn__in{flex-wrap:wrap}.csn__tools{flex-wrap:wrap;flex-shrink:1;min-width:0;justify-content:flex-end}.csn__nj{white-space:normal}.csn__main{display:block!important;flex:1 0 100%;order:3;height:auto}.csn__groups{display:flex!important;flex-wrap:wrap;height:auto}.csn__groups>li{height:auto}.csn__map span,.csn__signals span{display:inline}}</style></noscript><meta property="og:type" content="website"><meta property="og:site_name" content="Common Shade"><meta property="og:url" content="https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000017/"><meta property="og:title" content="Departure from normal temperature · Heat Taxonomy"><meta property="og:description" content="Departure from normal temperature: How far a temperature is above the long-term normal for that place and date."><meta property="og:image" content="https://commonshade.asia/images/share-systems-map-2.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Common Shade's systems map of extreme heat: heat at the centre, linked to health, work, water, energy, food, cities, education, nature, society and governance, with the vicious cycles running between them."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Departure from normal temperature · Heat Taxonomy"><meta name="twitter:description" content="Departure from normal temperature: How far a temperature is above the long-term normal for that place and date."><meta name="twitter:image" content="https://commonshade.asia/images/share-systems-map-2.jpg"><meta name="twitter:image:alt" content="Common Shade's systems map of extreme heat: heat at the centre, linked to health, work, water, energy, food, cities, education, nature, society and governance, with the vicious cycles running between them."><script type="application/json" id="cs-share-data">{"title":"Departure from normal temperature · Heat Taxonomy","text":"Departure from normal temperature · Heat Taxonomy: one term in the Heat Taxonomy, Common Shade's shared language for heat, with its definition, what it includes and leaves out, and how it connects to other terms. A working edition, open for reuse under CC BY 4.0.","url":"https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000017/","js":"/share.js?v=389"}</script><!--/csn-->
+.ticker__lv--2 { background: #D7263D; color: #fff; }</style><noscript><style>.csn__gb,.csn__burger,.csn__search,.csn__start,.csn__panel,.csn__sheet,.csn__scrim{display:none!important}.csn__gl{display:inline-flex!important;align-items:center;min-height:44px;padding:0 12px;font-weight:650}.csn__nj{display:inline-flex!important;align-items:center;min-height:44px;padding:0 10px;font-weight:650}.csn__nj--start{background:#F26430;color:#16202B;border-radius:999px;padding:0 16px;text-decoration:none}@media (max-width:1023.98px){.csn__in{flex-wrap:wrap}.csn__tools{flex-wrap:wrap;flex-shrink:1;min-width:0;justify-content:flex-end}.csn__nj{white-space:normal}.csn__main{display:block!important;flex:1 0 100%;order:3;height:auto}.csn__groups{display:flex!important;flex-wrap:wrap;height:auto}.csn__groups>li{height:auto}.csn__map span,.csn__signals span{display:inline}}</style></noscript><meta property="og:type" content="website"><meta property="og:site_name" content="Common Shade"><meta property="og:url" content="https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000017/"><meta property="og:title" content="Departure from normal temperature · Heat Taxonomy"><meta property="og:description" content="Departure from normal temperature: How far a temperature is above the long-term normal for that place and date."><meta property="og:image" content="https://commonshade.asia/images/share-systems-map-2.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Common Shade's systems map of extreme heat: heat at the centre, linked to health, work, water, energy, food, cities, education, nature, society and governance, with the vicious cycles running between them."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Departure from normal temperature · Heat Taxonomy"><meta name="twitter:description" content="Departure from normal temperature: How far a temperature is above the long-term normal for that place and date."><meta name="twitter:image" content="https://commonshade.asia/images/share-systems-map-2.jpg"><meta name="twitter:image:alt" content="Common Shade's systems map of extreme heat: heat at the centre, linked to health, work, water, energy, food, cities, education, nature, society and governance, with the vicious cycles running between them."><script type="application/json" id="cs-share-data">{"title":"Departure from normal temperature · Heat Taxonomy","text":"Departure from normal temperature · Heat Taxonomy: one term in the Heat Taxonomy, Common Shade's shared language for heat, with its definition, what it includes and leaves out, and how it connects to other terms. A working edition, open for reuse under CC BY 4.0.","url":"https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000017/","js":"/share.js?v=397"}</script><!--/csn-->
 <!--agent--><link rel="alternate" type="text/markdown" href="/evidence/heat-taxonomy/concept/CS-C-000017/index.md"><link rel="describedby" type="text/markdown" href="/llms.txt"><link rel="alternate" type="application/atom+xml" title="What changed on Common Shade" href="/feed.xml"><meta name="color-scheme" content="light"><meta name="referrer" content="strict-origin-when-cross-origin"><meta property="article:modified_time" content="2026-12-23"><script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/*.*","/sources/*"]}},{"not":{"selector_matches":"[download],[target=_blank],[rel~=nofollow]"}}]},"eagerness":"conservative"}]}</script><!--/agent-->
 </head>
 <body class="cs-pg" data-changed="2026-12-23">
@@ -427,7 +405,7 @@ if(!n.length)return;var d=document.createElement("div");d.className="csn-new";d.
     <p class="csf__cite"><b>Spot something wrong?</b> We are building this together and will gladly correct it. <a href="/corrections/">See corrections, or suggest one</a></p>
     <p class="csf__text">Text versions, for slow connections and screen readers: <a href="/practical-actions/">Practical actions<span class="csn-vh"> (text version)</span></a> · <a href="/paying-for-protection/">Paying for protection<span class="csn-vh"> (text version)</span></a></p>
   </div>
-</nav><script src="/menu.js?v=389" onerror="for(var n=document.head.querySelectorAll('noscript'),i=0;i<n.length;i++)if(/csn__nj/.test(n[i].textContent))document.head.insertAdjacentHTML('beforeend',n[i].textContent)"></script><script src="/ticker.js?v=389" defer></script><script>addEventListener("load",function(){setTimeout(function(){["/join.js?v=389","/everything.js?v=389"].forEach(function(s){var e=document.createElement("script");e.src=s;document.body.appendChild(e)})},2500)})</script><!--/csn-->
+</nav><script src="/menu.js?v=397" onerror="for(var n=document.head.querySelectorAll('noscript'),i=0;i<n.length;i++)if(/csn__nj/.test(n[i].textContent))document.head.insertAdjacentHTML('beforeend',n[i].textContent)"></script><script src="/ticker.js?v=397" defer></script><script src="/visits.js?v=397" data-visit-page="/evidence/heat-taxonomy/concept/CS-C-000017/" data-visit-acts="[[&quot;change&quot;,&quot;[type=search]&quot;,&quot;taxonomy-search&quot;]]" defer></script><script>addEventListener("load",function(){setTimeout(function(){["/join.js?v=397","/everything.js?v=397"].forEach(function(s){var e=document.createElement("script");e.src=s;document.body.appendChild(e)})},2500)})</script><!--/csn-->
 <footer class="wkp-foot"><div class="container"><p>Common Shade · Text: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="/sources/">All sources</a></p></div></footer>
 </body>
 </html>

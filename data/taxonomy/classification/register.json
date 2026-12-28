@@ -4202,6 +4202,11 @@
    "reason": "weekly leads: never evidence; a lead becomes a record only through a research batch"
   },
   {
+   "file": "data/site/analytics.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
    "file": "data/site/api.json",
    "disposition": "excluded",
    "reason": "site configuration, menus, counts, share words, growth log or page records"

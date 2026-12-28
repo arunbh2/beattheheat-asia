@@ -16,7 +16,7 @@ Every decision elevates the reader's experience (UX), the maintainer's experienc
 1. **Zero budget.** GitHub Pages only: no paid APIs, servers, databases or accounts. The one exception is the read-only partner API in `workers/api/` (free plan, its own pinned packages).
 2. **No new dependencies without asking.** Pages are plain HTML, CSS and vanilla JS. The Node scripts in `tools/` generate the pages, and the output is committed. Ask before adding any library to pages or tools.
 3. **Privacy first.** Visitor input stays in the browser (localStorage or the URL). Fonts are served from the site itself (`/fonts/`: WOFF2 files and `fonts.css` for Anton, Hanken Grotesk and Newsreader, `noto.css` for the Arabic, Sinhala and Thai titles on /how-heat-is-reported/, each family's OFL licence beside them); no page loads a font service. Already in use, and nothing else without asking:
-   - GoatCounter, cookieless analytics (`SITE_ANALYTICS` in data.js)
+   - GoatCounter, cookieless analytics, only through the site's own `/visits.js` (`data/site/analytics.json` lists every event; `docs/analytics.md`)
    - Open-Meteo and data.gov.sg (live heat)
    - Europe PMC (recent papers on /news/, a fixed search in `news.js`)
    - Microsoft Forms (the join form embed on /join/)

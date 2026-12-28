@@ -30,8 +30,8 @@ const LOCAL = /^(http:\/\/127\.0\.0\.1:8765\/|blob:|data:|about:)/;
     // a request leaving this machine is recorded above, then stopped, so a live service's rate limit on the shared ticker never decides the result
     p.route(u => !LOCAL.test(String(u)), r => r.abort());
   };
-  const ownErrs = errs => errs.filter(e => !/goatcounter|open-meteo|data\.gov\.sg|ERR_|net::/i.test(e));
-  const ownExt = ext => ext.filter(u => !/goatcounter|open-meteo|data\.gov\.sg|raw\.githubusercontent|fonts/.test(u));
+  const ownErrs = errs => errs.filter(e => !/open-meteo|data\.gov\.sg|ERR_|net::/i.test(e));
+  const ownExt = ext => ext.filter(u => !/open-meteo|data\.gov\.sg|raw\.githubusercontent|fonts/.test(u));
 
   // 1. seven widths: opens, no script error, no sideways scroll, no request from the edition leaves this machine
   for (const [w, h] of SIZES) {

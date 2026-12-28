@@ -60,7 +60,7 @@ The bands as first published (12 December 2026):
 5. **How far does the evidence go?**: the evidence map's studies by kind and the word-for-word source check, as charts with conclusion titles, sources and downloads; kinds of evidence are told apart by tints of ink, never ranked by colour.
 6. **Spend a day in the heat**: the eight hours, each opening its film in the story, then the whole story.
 
-Every number is read from data at build time. Presses on the homepage's doors are counted by GoatCounter under `home-…` names (`/privacy/` says so). `tools/check-home.js` fails when the map snapshot no longer matches the map's data (rerun the render script), a link has no page, or old addresses stop forwarding. The map's look is the brand: the same wedges, colours and dots everywhere it appears.
+Every number is read from data at build time. Presses on the homepage's doors are counted under `home-…` names ([visit counting](analytics.md); `/privacy/` says so). `tools/check-home.js` fails when the map snapshot no longer matches the map's data (rerun the render script), a link has no page, or old addresses stop forwarding. The map's look is the brand: the same wedges, colours and dots everywhere it appears.
 
 ### Extending the homepage for Phase 5.3 (heat investment assessment and resilience finance)
 
