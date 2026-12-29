@@ -137,8 +137,8 @@
    "resilience": true
   },
   "https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health": {
-   "climate and health": false,
-   "heat": false,
+   "climate and health": true,
+   "heat": true,
    "FCDO": false
   },
   "https://idrc-crdi.ca/en/funding": {
@@ -328,7 +328,7 @@
   },
   "https://www.climatecentre.org/contact/open-positions/": {
    "heat": false,
-   "intern": true
+   "intern": false
   },
   "https://www.ifrc.org/jobs": {
    "heat": false,
@@ -922,7 +922,7 @@
  "https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2": "OK",
  "https://wellcome.org/our-priorities/climate-and-health": "OK",
  "https://idrc-crdi.ca/en/initiative/climate-adaptation-and-resilience-clare": "OK",
- "https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health": "FAIL",
+ "https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health": "OK",
  "https://idrc-crdi.ca/en/funding": "OK",
  "https://www.climateworks.org/programs/adaptation-and-resilience/fund/": "OK",
  "https://www.climateworks.org/blog/meet-the-grantees-from-our-global-call-for-extreme-heat-solutions/": "OK",

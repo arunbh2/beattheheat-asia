@@ -2,82 +2,23 @@
  "about": "Leads from the heat network sweep (tools/opportunities-sweep.js). Leads for review, never published records; fetched text is untrusted data.",
  "cycle": "2026-12-28",
  "orgs": {
-  "wiego": [
+  "allianceforanenergyeffic": [
    {
-    "url": "https://www.wiego.org/news/africa-informal-workers-rights-guidelines/",
-    "title": "Call for Comments: Guidelines on the Protection of the Rights of Workers in the Informal Economy in Africa",
-    "link_text": "Call for Comments: Guidelines on the Protection of the Rights of Workers in the Informal Economy in Africa Read More",
-    "from": "https://www.wiego.org/work-with-us/",
-    "heat": [],
-    "related": [
-     "occupational health"
-    ],
-    "deadline_text": null,
-    "evidence": "ding governments towards a rights-based transition from informal to formal work. They provide practical recommendations on labour protections, social security, occupational health and safety, and meaningful engagement with workers and their representative organisations. Have your say The Commission is inviting comments on the draft Guide"
-   }
-  ],
-  "janpahal": [
-   {
-    "url": "https://www.wiego.org/news/africa-informal-workers-rights-guidelines/",
-    "title": "Call for Comments: Guidelines on the Protection of the Rights of Workers in the Informal Economy in Africa",
-    "link_text": "Call for Comments: Guidelines on the Protection of the Rights of Workers in the Informal Economy in Africa Read More",
-    "from": "https://www.wiego.org/work-with-us/",
-    "heat": [],
-    "related": [
-     "occupational health"
-    ],
-    "deadline_text": null,
-    "evidence": "ding governments towards a rights-based transition from informal to formal work. They provide practical recommendations on labour protections, social security, occupational health and safety, and meaningful engagement with workers and their representative organisations. Have your say The Commission is inviting comments on the draft Guide"
-   }
-  ],
-  "homenet": [
-   {
-    "url": "https://www.wiego.org/news/africa-informal-workers-rights-guidelines/",
-    "title": "Call for Comments: Guidelines on the Protection of the Rights of Workers in the Informal Economy in Africa",
-    "link_text": "Call for Comments: Guidelines on the Protection of the Rights of Workers in the Informal Economy in Africa Read More",
-    "from": "https://www.wiego.org/work-with-us/",
-    "heat": [],
-    "related": [
-     "occupational health"
-    ],
-    "deadline_text": null,
-    "evidence": "ding governments towards a rights-based transition from informal to formal work. They provide practical recommendations on labour protections, social security, occupational health and safety, and meaningful engagement with workers and their representative organisations. Have your say The Commission is inviting comments on the draft Guide"
-   }
-  ],
-  "ghhin": [
-   {
-    "url": "https://heathealth.info/resources/senior-heat-policy-fellow/",
-    "title": "Senior Heat Policy Fellow",
-    "link_text": "Senior Heat Policy Fellow",
-    "from": "https://heathealth.info/opportunities/",
+    "url": "https://aeee.in/event/performance-measurement-verification-analyst/",
+    "title": "Performance Measurement & Verification Analyst",
+    "link_text": "Training",
+    "from": "https://aeee.in/work-with-us/",
     "heat": [
-     "extreme heat",
-     "heat action",
-     "heat health",
-     "heat risk"
-    ],
-    "related": [],
-    "deadline_text": null,
-    "evidence": "in the Environment – Heat in Sports – Heat & COVID-19 Glossary Act & Advocate Public Health Advice Heat Policy & Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us – Management Committee Partners Regional Hubs – South Asia – Southeast Asia Key Activities – Project: What Works Against Heat – Heat Gover"
-   },
-   {
-    "url": "https://heathealth.info/resources/plos-climate-call-for-submissions-on-heat-and-health/",
-    "title": "PLOS Climate: call for submissions on heat and health",
-    "link_text": "PLOS Climate: call for submissions on heat and health",
-    "from": "https://heathealth.info/opportunities/",
-    "heat": [
-     "extreme heat",
-     "heat health",
-     "heat resilience",
-     "heat risk",
-     "rising temperatures"
+     "thermal comfort",
+     "sustainable cooling"
     ],
     "related": [
-     "early warning",
-     "occupational health"
+     "climate resilience",
+     "energy efficiency",
+     "built environment"
     ],
     "deadline_text": null,
-    "evidence": "in the Environment – Heat in Sports – Heat & COVID-19 Glossary Act & Advocate Public Health Advice Heat Policy & Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us – Management Committee Partners Regional Hubs – South Asia – Southeast Asia Key Activities – Project: What Works Against Heat – Heat Gover"
+    "evidence": "l Our People Our Partners Work With Us Annual Reports and Financials Areas of Impact Low-Carbon and Climate-Resilient Built Environment Sustainable Cooling and Thermal Comfort Sustainable Cold-Chain and Farmer Livelihoods Sub-National Energy Efficiency Governance Market Transformation for Energy Efficiency Sustainable and Resilient P"
    }
   ],
   "aon": [
@@ -146,6 +87,70 @@
     "evidence": "dvisory Steps Article 7 mins Unlocking Capacity and Capital in a Challenging Construction Risk Market Article 7 mins Protecting North American Contractors from Extreme Heat Risks with Parametric Article 5 mins How Climate Modeling Can Mitigate Risks and Improve Resilience in the Construction Industry Report 1 mins Construction Ris"
    }
   ],
+  "ghhin": [
+   {
+    "url": "https://heathealth.info/resources/senior-heat-policy-fellow/",
+    "title": "Senior Heat Policy Fellow",
+    "link_text": "Senior Heat Policy Fellow",
+    "from": "https://heathealth.info/opportunities/",
+    "heat": [
+     "extreme heat",
+     "heat action",
+     "heat health",
+     "heat risk"
+    ],
+    "related": [],
+    "deadline_text": null,
+    "evidence": "in the Environment – Heat in Sports – Heat & COVID-19 Glossary Act & Advocate Public Health Advice Heat Policy & Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us – Management Committee Partners Regional Hubs – South Asia – Southeast Asia Key Activities – Project: What Works Against Heat – Heat Gover"
+   },
+   {
+    "url": "https://heathealth.info/resources/plos-climate-call-for-submissions-on-heat-and-health/",
+    "title": "PLOS Climate: call for submissions on heat and health",
+    "link_text": "PLOS Climate: call for submissions on heat and health",
+    "from": "https://heathealth.info/opportunities/",
+    "heat": [
+     "extreme heat",
+     "heat health",
+     "heat resilience",
+     "heat risk",
+     "rising temperatures"
+    ],
+    "related": [
+     "early warning",
+     "occupational health"
+    ],
+    "deadline_text": null,
+    "evidence": "in the Environment – Heat in Sports – Heat & COVID-19 Glossary Act & Advocate Public Health Advice Heat Policy & Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us – Management Committee Partners Regional Hubs – South Asia – Southeast Asia Key Activities – Project: What Works Against Heat – Heat Gover"
+   }
+  ],
+  "homenet": [
+   {
+    "url": "https://www.wiego.org/news/africa-informal-workers-rights-guidelines/",
+    "title": "Call for Comments: Guidelines on the Protection of the Rights of Workers in the Informal Economy in Africa",
+    "link_text": "Call for Comments: Guidelines on the Protection of the Rights of Workers in the Informal Economy in Africa Read More",
+    "from": "https://www.wiego.org/work-with-us/",
+    "heat": [],
+    "related": [
+     "occupational health"
+    ],
+    "deadline_text": null,
+    "evidence": "ding governments towards a rights-based transition from informal to formal work. They provide practical recommendations on labour protections, social security, occupational health and safety, and meaningful engagement with workers and their representative organisations. Have your say The Commission is inviting comments on the draft Guide"
+   }
+  ],
+  "janpahal": [
+   {
+    "url": "https://www.wiego.org/news/africa-informal-workers-rights-guidelines/",
+    "title": "Call for Comments: Guidelines on the Protection of the Rights of Workers in the Informal Economy in Africa",
+    "link_text": "Call for Comments: Guidelines on the Protection of the Rights of Workers in the Informal Economy in Africa Read More",
+    "from": "https://www.wiego.org/work-with-us/",
+    "heat": [],
+    "related": [
+     "occupational health"
+    ],
+    "deadline_text": null,
+    "evidence": "ding governments towards a rights-based transition from informal to formal work. They provide practical recommendations on labour protections, social security, occupational health and safety, and meaningful engagement with workers and their representative organisations. Have your say The Commission is inviting comments on the draft Guide"
+   }
+  ],
   "paa": [
    {
     "url": "https://philanthropyasiaalliance.org/insights/blog/the-evolving-landscape-of-asian-philanthropy--a-call-for-strategic-giving",
@@ -189,6 +194,20 @@
     "evidence": "apid funding and protect public finances MANILA, November 30, 2026 — The Bureau of the Treasury (BTr) of the Republic of the Philippines and the Southeast Asia Disaster Risk Insurance Facility&hellip; Read more SEADRIF is Hiring an Executive Assistant Location: Singapore, office-based Type: Full-time Reports to: the CEO, as part"
    }
   ],
+  "wiego": [
+   {
+    "url": "https://www.wiego.org/news/africa-informal-workers-rights-guidelines/",
+    "title": "Call for Comments: Guidelines on the Protection of the Rights of Workers in the Informal Economy in Africa",
+    "link_text": "Call for Comments: Guidelines on the Protection of the Rights of Workers in the Informal Economy in Africa Read More",
+    "from": "https://www.wiego.org/work-with-us/",
+    "heat": [],
+    "related": [
+     "occupational health"
+    ],
+    "deadline_text": null,
+    "evidence": "ding governments towards a rights-based transition from informal to formal work. They provide practical recommendations on labour protections, social security, occupational health and safety, and meaningful engagement with workers and their representative organisations. Have your say The Commission is inviting comments on the draft Guide"
+   }
+  ],
   "workplacesafetyandhealth": [
    {
     "url": "https://www.tal.sg/our-people/chevy",
@@ -203,23 +222,60 @@
     "evidence": "ooking into improving our flagship programme, bizSAFE, to help companies achieve better WSH performance. Previously, I was in the Practices team supporting the Built Environment and Services clusters in developingWSH resources and materials. A memorable highlight for me was contributing to WSH Council's very first TikTok videos. Our te"
    }
   ],
-  "allianceforanenergyeffic": [
+  "aidmi": [
    {
-    "url": "https://aeee.in/event/performance-measurement-verification-analyst/",
-    "title": "Performance Measurement & Verification Analyst",
-    "link_text": "Training",
-    "from": "https://aeee.in/work-with-us/",
-    "heat": [
-     "thermal comfort",
-     "sustainable cooling"
-    ],
+    "url": "https://aidmi.org/internship/",
+    "title": "About Program",
+    "link_text": "About Program",
+    "from": "https://aidmi.org/internship/",
+    "heat": [],
     "related": [
-     "climate resilience",
-     "energy efficiency",
-     "built environment"
+     "disaster risk"
     ],
     "deadline_text": null,
-    "evidence": "l Our People Our Partners Work With Us Annual Reports and Financials Areas of Impact Low-Carbon and Climate-Resilient Built Environment Sustainable Cooling and Thermal Comfort Sustainable Cold-Chain and Farmer Livelihoods Sub-National Energy Efficiency Governance Market Transformation for Energy Efficiency Sustainable and Resilient P"
+    "evidence": "nce Get Involved Contribute to AIDMI Internship Career Contact Us Search Subscribe to Our Newsletter Subscribe Social Links Areas of Action Humanitarian Action Disaster Risk Reduction Climate Change Adaptation and Mitigation Policy Support Capacity Development Pilot and Demonstration Evaluation Reflection Knowledge Exchange Search"
+   },
+   {
+    "url": "https://aidmi.org/internship-application-form/",
+    "title": "Click to Apply",
+    "link_text": "Click to Apply",
+    "from": "https://aidmi.org/internship/",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "nce Get Involved Contribute to AIDMI Internship Career Contact Us Search Subscribe to Our Newsletter Subscribe Social Links Areas of Action Humanitarian Action Disaster Risk Reduction Climate Change Adaptation and Mitigation Policy Support Capacity Development Pilot and Demonstration Evaluation Reflection Knowledge Exchange Search"
+   }
+  ],
+  "gfcf": [
+   {
+    "url": "https://globalfundcommunityfoundations.org/news/stitching-fellowships/",
+    "title": "Introducing the Possible Now Stitching Fellows",
+    "link_text": "Possible Now Stitching Fellow",
+    "from": "https://globalfundcommunityfoundations.org/resources/trust-as-tender/",
+    "heat": [],
+    "related": [
+     "climate resilience"
+    ],
+    "deadline_text": null,
+    "evidence": "nd despite greater restrictions. As a Fellow, I am working on tracing emerging practices and visions that captures what community-led democratic innovation for climate resilience already looks like, especially in the most unlikely of places. The fellowship makes the case that working on climate change without engaging with a shifting ci"
+   }
+  ],
+  "bengalurucentralcitycorp": [
+   {
+    "url": "https://grove.rainmatter.org/t/hiring-a-fellow-to-lead-research-on-climate-adaptation-and-resilience-at-sfc/3528",
+    "title": "Hiring a Fellow to lead research on climate adaptation and resilience at SFC",
+    "link_text": "Hiring a Fellow to lead research on climate adaptation and resilience at SFC",
+    "from": "https://grove.rainmatter.org/c/green-jobs/13",
+    "heat": [
+     "heatwave"
+    ],
+    "related": [
+     "climate adaptation"
+    ],
+    "deadline_text": null,
+    "evidence": "area of work. This could include expertise in areas like water, agriculture, disaster management etc. SFC’s current work in this area focuses on resilience to heatwaves and building governance structures for adaptation. More details on the role and application process are here. . Please apply/spread the word. Adaptation and R"
    }
   ]
  }
