@@ -1,6 +1,6 @@
 Title: Indonesia: heat country snapshot
 Address: https://commonshade.asia/countries/indonesia/
-Updated: 2026-12-27
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Extreme heat in Indonesia: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
@@ -701,7 +701,7 @@ Developments in Indonesia tracked on Signals, newest first, with the furthest st
 - [Support for the Southeast Asia Heat Health Hub's next stage](https://commonshade.asia/signals/#sig-sea-heat-health-hub-2026) Funded, original checked · latest development 8 October 2026
 - [Indonesia adopts a climate action plan for the health sector](https://commonshade.asia/signals/#sig-indonesia-health-climate-action-plan-2025) Adopted, original checked · latest development 22 January 2026
 
-[All 6 for Indonesia on Signals](https://commonshade.asia/signals/?place=indonesia) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
+[All 6 for Indonesia on Signals](https://commonshade.asia/signals/?place=indonesia) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## What the evidence connects
 

@@ -1,6 +1,6 @@
 Title: Extreme heat in Quezon City: plans, cycles and who is at work | Common Shade
 Address: https://commonshade.asia/cities/quezoncity/
-Updated: 2026-12-28
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > A Metro Manila city that has set up its own heat action team and opened libraries as cooling centres. Heat plan: parts in place, no full plan found.
@@ -252,7 +252,7 @@ Developments in the Philippines tracked on Signals, newest first, with the furth
 - [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://commonshade.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 12 November 2026
 - [The Philippines' SEC adopts sustainability disclosure standards](https://commonshade.asia/signals/#sig-ph-sec-sustainability-2025) Adopted, original checked · latest development December 2025
 
-[On Signals, with the evidence](https://commonshade.asia/signals/?place=philippines) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
+[On Signals, with the evidence](https://commonshade.asia/signals/?place=philippines) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## Where to go next
 

@@ -6,7 +6,7 @@
  "records": [
   {
    "record": "signals:sig-accord-heat-stress-pilot-2026",
-   "sourceHash": "87b2ff5d8e634dc1",
+   "sourceHash": "94ca911d58430bb3",
    "state": "supported",
    "answers": {
     "event_date": true,
@@ -314,7 +314,7 @@
   },
   {
    "record": "signals:sig-clinicians-heat-pregnancy-2026",
-   "sourceHash": "2938405f9748105c",
+   "sourceHash": "36f5d2fdb814be8f",
    "state": "unresolved",
    "answers": {
     "event_date": true,
@@ -1627,7 +1627,7 @@
   },
   {
    "record": "signals:sig-viet-nam-outdoor-workers-2026",
-   "sourceHash": "225771f724612a77",
+   "sourceHash": "95c68a20db699a8a",
    "state": "partial",
    "answers": {
     "event_date": true,

@@ -1,6 +1,6 @@
 Title: Extreme heat in Chattogram: plans, cycles and who is at work | Common Shade
 Address: https://commonshade.asia/cities/chattogram/
-Updated: 2026-12-28
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Bangladesh’s port city, which had the country’s highest climate-driven heat exposure in a recent summer. Heat plan: no published city heat plan found.
@@ -256,7 +256,7 @@ Developments in Bangladesh tracked on Signals, newest first, with the furthest s
 - [The International Accord pilots heat stress assessments at garment factories](https://commonshade.asia/signals/#sig-accord-heat-stress-pilot-2026) Delivered, original checked · latest development 18 November 2026
 - [Bangladesh adopts its Health National Adaptation Plan](https://commonshade.asia/signals/#sig-bangladesh-hnap-2026) Adopted, original checked · latest development 31 March 2026
 
-[All 8 for Bangladesh on Signals](https://commonshade.asia/signals/?place=bangladesh) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
+[All 8 for Bangladesh on Signals](https://commonshade.asia/signals/?place=bangladesh) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## Where to go next
 

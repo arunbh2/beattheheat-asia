@@ -1,6 +1,6 @@
 Title: Extreme heat in Surabaya: plans, cycles and who is at work | Common Shade
 Address: https://commonshade.asia/cities/surabaya/
-Updated: 2026-12-28
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Indonesia’s second city, long known for its heat, which put in public parks where others put in buildings. Heat plan: no published city heat plan found.
@@ -261,7 +261,7 @@ Developments in Indonesia tracked on Signals, newest first, with the furthest st
 - [Support for the Southeast Asia Heat Health Hub's next stage](https://commonshade.asia/signals/#sig-sea-heat-health-hub-2026) Funded, original checked · latest development 8 October 2026
 - [Indonesia adopts a climate action plan for the health sector](https://commonshade.asia/signals/#sig-indonesia-health-climate-action-plan-2025) Adopted, original checked · latest development 22 January 2026
 
-[All 6 for Indonesia on Signals](https://commonshade.asia/signals/?place=indonesia) · [25 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
+[All 6 for Indonesia on Signals](https://commonshade.asia/signals/?place=indonesia) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## Where to go next
 

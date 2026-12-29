@@ -2959,7 +2959,7 @@
      "first": "sig-accord-heat-stress-pilot-2026",
      "last": "sig-copernicus-november-2026",
      "count": 25,
-     "hash": "a583130c0729c2b9"
+     "hash": "6ecc8e3723818f6c"
     },
     {
      "n": 2,
@@ -2980,11 +2980,11 @@
      "first": "sig-sea-heat-health-hub-2026",
      "last": "sig-world-bank-livable-future-2026",
      "count": 20,
-     "hash": "cba9785785a435df"
+     "hash": "60fc0aecb2f8472c"
     }
    ],
    "records": {
-    "sig-accord-heat-stress-pilot-2026": "87b2ff5d8e634dc1",
+    "sig-accord-heat-stress-pilot-2026": "94ca911d58430bb3",
     "sig-ace-asean-ac-green-procurement-2026": "9cec05ca62c39968",
     "sig-adaptation-gap-2026": "f4392bf30c0344b1",
     "sig-adb-cambodia-hospitals-heat-2026": "e7ef819af1fa2f80",
@@ -3000,7 +3000,7 @@
     "sig-cetex-india-food-inflation-2026": "a4ba05f9a5361bf8",
     "sig-clasp-india-ac-standards-2025": "792b780d4ea483ca",
     "sig-climate-health-funders-coalition-2025": "1c642589dbfca3de",
-    "sig-clinicians-heat-pregnancy-2026": "2938405f9748105c",
+    "sig-clinicians-heat-pregnancy-2026": "36f5d2fdb814be8f",
     "sig-colombo-outdoor-workers-heat-2026": "52afb9642336e777",
     "sig-cop31-2026": "01d6cc249c48bef2",
     "sig-cop31-adaptation-fund-2026": "36068db1921994dd",
@@ -3073,7 +3073,7 @@
     "sig-thailand-label-no5-merged-2026": "da84ba46c533ad1d",
     "sig-uk-climate-security-five-eyes-2026": "e0ba0c861f180488",
     "sig-unep-global-cooling-watch-2025": "9599602ba62950cc",
-    "sig-viet-nam-outdoor-workers-2026": "225771f724612a77",
+    "sig-viet-nam-outdoor-workers-2026": "95c68a20db699a8a",
     "sig-vn-cooling-plan-2025": "7c07074aea83e1ff",
     "sig-wheat-distress-sales-2025": "a189ed343749b46a",
     "sig-who-el-nino-response-2026": "086767d861fb9252",

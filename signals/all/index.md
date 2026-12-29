@@ -1,6 +1,6 @@
 Title: Signals: every record
 Address: https://commonshade.asia/signals/all/
-Updated: 2026-12-26
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > All 95 records on Signals, newest first, on one page.
@@ -920,7 +920,7 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 ReviewRecord last reviewed 26 November 2026. Next review due 26 February 2027.
 
-18 November 2026BangladeshCommitment
+18 November 2026Bangladesh, PakistanCommitment
 
 ### [The International Accord pilots heat stress assessments at garment factories](https://commonshade.asia/signals/#sig-accord-heat-stress-pilot-2026)
 
@@ -952,6 +952,10 @@ Not known yet
 
 - The pilot's findings and method: not found in the sources read
 - How many factories, and whether heat checks enter routine inspections: not found in the sources read
+
+Corrected by Common Shade
+
+- 28 December 2026 This record was filed under Bangladesh only, so it did not appear for Pakistan, where the pilot also took place. It is now filed under both. [Corrections](https://commonshade.asia/corrections/)
 
 #### Health and equity reach
 
@@ -1675,7 +1679,7 @@ What to watchGuidance, not a commitment: watch for heat stress enforcement, ruli
 
 ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
-September 2026South and Southeast AsiaFinding
+September 2026India, South and Southeast AsiaFinding
 
 ### [98% of surveyed maternity and newborn clinicians say they have cared for a pregnant woman they believe heat harmed](https://commonshade.asia/signals/#sig-clinicians-heat-pregnancy-2026)
 
@@ -1693,6 +1697,10 @@ What to watchA finding, not a commitment: watch whether the guidance clinicians 
 - [Wellcome, 2026: Keeping Mothers Safe from Extreme Heat: A Global Call to Action](https://wellcome.org/our-priorities/climate-and-health/extreme-heat/pregnancy) Originalchecked 19 November 2026
 - [Down To Earth, 16 November 2026: COP31: Extreme heat affecting pregnant women and newborns in India, 98% of surveyed clinicians report](https://www.downtoearth.org.in/climate-change/cop31-extreme-heat-affecting-pregnant-women-and-newborns-in-india-98-of-surveyed-clinicians-report) Secondarychecked 19 November 2026
 - [Ministry of Health and Family Welfare and UNFPA India, 2026: Heat and Pregnancy: Guidance for Healthcare Providers and Community Health Workers](https://india.unfpa.org/en/publications/heat-and-pregnancy-guidance-healthcare-providers-and-community-health-workers) Originalchecked 20 November 2026
+
+Corrected by Common Shade
+
+- 28 December 2026 This record was filed under the region only, so it did not appear for India, one of the five countries surveyed. It is now filed under both. [Corrections](https://commonshade.asia/corrections/)
 
 ReviewRecord last reviewed 11 December 2026. Next review due 11 March 2027.
 
@@ -2252,7 +2260,7 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 ReviewRecord last reviewed 6 December 2026. Next review due 6 March 2027.
 
-June 2026South and Southeast AsiaFinding
+June 2026Viet NamFinding
 
 ### [Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems](https://commonshade.asia/signals/#sig-viet-nam-outdoor-workers-2026)
 
@@ -2267,6 +2275,10 @@ National Economics University with UNDP Viet Nam Hanoi and Ho Chi Minh City, Vie
 What to watchA finding, not a commitment: watch whether Viet Nam's labour and social protection rules add heat, as the study suggests.
 
 - [Ministry of Agriculture and Environment, Viet Nam, 2026: 94% of outdoor workers report heat-related health problems: UNDP report](https://en.mae.gov.vn/94-of-outdoor-workers-report-heatrelated-health-problems-undp-report-9432.htm) Secondarychecked 15 November 2026
+
+Corrected by Common Shade
+
+- 28 December 2026 This record was filed under the region only, so it did not appear for Viet Nam. It is now filed under Viet Nam. [Corrections](https://commonshade.asia/corrections/)
 
 ReviewRecord last reviewed 16 November 2026. Next review due 16 May 2027.
 

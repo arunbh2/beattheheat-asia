@@ -1,6 +1,6 @@
 Title: Corrections
 Address: https://commonshade.asia/corrections/
-Updated: 2026-12-28
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Common Shade is built together. When something here is wrong, unfair or unclear, we say sorry, correct it in the open and record what changed.
@@ -42,6 +42,14 @@ If you hold the rights to something shown on the site and have a concern about h
 **What changed.** The cities are now listed by air temperature, hottest first. The label reads "Hottest among tracked cities" and stands before them. The line says how many cities have a reading, and a new button explains what the figures measure, when they are from and what they leave out. Readings more than an hour old are no longer shown.
 
 We are sorry. A live figure is only useful if it is clear what it says.
+
+- 28 December 2026 · Signals: outdoor workers in Viet Nam, Signals: the Accord heat stress pilot, Signals: clinicians, heat and pregnancy
+
+**What was wrong.** Three records did not appear when a reader chose one of the countries they are about: Viet Nam, Pakistan and India. The text of each record named the country, but the place it was filed under did not.
+
+**What changed.** Each record is now filed under every covered country it names, and shows on that country's page. What the records say, their sources and their evidence labels have not changed.
+
+We are sorry. Someone looking for their own country could have thought we held less about it than we do.
 
 - 27 December 2026 · Watch Common Shade grow: what we set aside
 
