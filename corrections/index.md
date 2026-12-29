@@ -35,6 +35,14 @@ If you hold the rights to something shown on the site and have a concern about h
 
 ## What we have corrected
 
+- 29 December 2026 · Rest without losing income, Care that continues through heat, Nepal country page, Public finance and heat, The evidence map, the heat network and the list of sources
+
+**What was wrong.** A 2025 study of heat in two districts of Bangladesh was credited to Concern Worldwide, and a 2025 policy brief on Nepal and a study of schools in Madhesh Province to Mercy Corps. The credits did not say that the study in Bangladesh was funded by the Z Zurich Foundation, or that all three are connected to the Zurich Climate Resilience Alliance. Mercy Corps is now called Prosper Global.
+
+**What changed.** The credits now name the funder of the Bangladesh study, the link to the alliance and the new name. The findings are the same.
+
+We are sorry. Readers can weigh a study better when they know who paid for it.
+
 - 29 December 2026 · The Story page: heat right now, the city view and the opening line, City pages: heat today, The heat atlas: heat right now, The note that appears on links to cities
 
 **What was wrong.** These places could still show a reading as "now" when it was up to three hours old, and a page left open kept its first reading for longer. On the Story page, "Feels hottest right now" could go to a city because of an older reading.

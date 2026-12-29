@@ -1,6 +1,6 @@
 Title: Actions that break the vicious cycles of extreme heat | Common Shade
 Address: https://commonshade.asia/actions/
-Updated: 2026-12-27
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > 37 actions that cut a link in one or more vicious cycles of extreme heat: who can take each one, how soon it works, examples from Asia and practical guides.
@@ -144,7 +144,6 @@ Sources: [Cooling Singapore: digital urban climate twin](https://www.thegpsc.org
 
 ### Practical guides
 
-- [Urban heat: resources and partner networks](https://zcralliance.org/resources-urban-heat/) Zurich Climate Resilience Alliance
 - [Nature-Based Solutions to Climate Change Adaptation in Urban Areas](https://doi.org/10.1007/978-3-319-56091-5) Kabisch, Korn, Stadler and Bonn (eds), Springer, 2017, open access
 - [Heat in the city: guidance and resources for urban heat](https://heathealth.info/in-the-city/) Global Heat Health Information Network (GHHIN)
 - [Climate Change Adaptation Actions in Indian Cities (Learning Note 2): show results by pairing what is built, such as hectares of green cover added, with what changes for people (pp. 53-54)](https://niua.in/publication-details/Climate_Change_Adaptation_Actions_in_Indian_Cities) National Institute of Urban Affairs, Climate Centre for Cities (C-Cube), with GIZ India, 2026

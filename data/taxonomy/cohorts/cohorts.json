@@ -6,7 +6,7 @@
    "cohorts": 216,
    "members": 1312,
    "records": 898,
-   "hash": "44a99c3c875a48d1"
+   "hash": "1ba0699cbcae9d20"
   }
  },
  "cohorts": [
@@ -12488,7 +12488,7 @@
     {
      "record": "levers:greencity",
      "label": "Green, cool cities",
-     "sourceHash": "64a493f4ea284bd5"
+     "sourceHash": "beab8a7ddfa3a5f5"
     }
    ],
    "controls": [],
@@ -12503,7 +12503,7 @@
     "coolbydesign goes to CS-C-000111 (Built-environment measure), not here"
    ],
    "meaning": "The record's own id field reads \"greencity\", which the lookup maps to Urban trees and green cover. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
-   "hash": "cbb61104ab0c39a6",
+   "hash": "7b1937282a51f456",
    "open": 1
   },
   {
@@ -13115,7 +13115,7 @@
     {
      "record": "levers:greencity",
      "label": "Green, cool cities",
-     "sourceHash": "64a493f4ea284bd5"
+     "sourceHash": "beab8a7ddfa3a5f5"
     },
     {
      "record": "levers:heatbudget",
@@ -13188,7 +13188,7 @@
    ],
    "nearMisses": [],
    "meaning": "The record's own when field reads \"years\", which the lookup maps to Long-term risk reduction. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
-   "hash": "14723e901e26465b",
+   "hash": "cc4cee92b4ccd82a",
    "open": 23
   },
   {

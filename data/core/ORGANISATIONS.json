@@ -506,7 +506,7 @@
   {
     "id": "mercycorps",
     "role": "global",
-    "name": "Mercy Corps",
+    "name": "Prosper Global, formerly Mercy Corps",
     "url": "https://europe.mercycorps.org/sites/default/files/2025-09/too-hot-to-ignore.pdf",
     "does": "A Zurich Climate Resilience Alliance partner leading work on extreme heat in Nepal, where the southern plains passed 40 °C on 50 days in 2024.",
     "levers": ["hap","anticipatory"]
@@ -3060,7 +3060,7 @@
     "role": "global",
     "name": "Concern Worldwide",
     "url": "https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf",
-    "does": "Commissioned a 2025 study of heat exposure, impacts and responses in Gaibandha and Lalmonirhat, Bangladesh, from a survey of 576 people, focus groups and interviews.",
+    "does": "Commissioned a 2025 study of heat exposure, impacts and responses in Gaibandha and Lalmonirhat, Bangladesh, from a survey of 576 people, focus groups and interviews. The study was funded by the Z Zurich Foundation as part of the Zurich Climate Resilience Alliance.",
     "levers": []
   },
   {

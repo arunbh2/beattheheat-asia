@@ -1,6 +1,6 @@
 Title: Evidence map
 Address: https://commonshade.asia/evidence-map/
-Updated: 2026-12-27
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > How sure we are, cycle by cycle: 217 studies graded by kind, where evidence looks stronger than the funding we traced, and 65 questions nobody has answered yet.
@@ -341,7 +341,7 @@ Its limit: A rule change; how money flows in practice is still to be seen.
 - Peer-reviewed **[Implementing a climate-resilient and inclusive WASH guidance in Indonesia: A mixed-methods case study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13618932/)** Landa et al., PLoS ONE, 2026 · 12 villages in Manggarai and Sumbawa, Indonesia · Sample: 1,243 household surveys; 29 interviews
 In Indonesian villages hit by floods, landslides and drought, inclusive water and sanitation guidance was adapted rather than adopted whole, and household changes helped access but could not replace investment in the wider system. **What was measured:** institutional uptake and sustained operation, service use and access **Kind of result:** measured result **How far it travels:** Evidence from the place studied
 Its limit: No baseline; programme monitoring data; floods, landslides and drought rather than heat.
-- Other studies and reports **[Extreme Heat in Nepal: Risks and Response](https://europe.mercycorps.org/sites/default/files/2025-09/extreme-heat-nepal-policy-brief.pdf)** Mercy Corps, Policy brief, 2025 · Nepal ·
+- Other studies and reports **[Extreme Heat in Nepal: Risks and Response](https://europe.mercycorps.org/sites/default/files/2025-09/extreme-heat-nepal-policy-brief.pdf)** Mercy Corps, now Prosper Global, a member of the Zurich Climate Resilience Alliance, Policy brief, 2025 · Nepal ·
 Proposes pre-approved, dedicated resources for heat preparedness at every level of government and extending the Disaster Management Fund to heat; notes that local and provincial governments often lack staff to interpret weather information. **What was measured:** financing heat preparedness **Kind of result:** author interpretation **How far it travels:** Evidence from the place studied
 Its limit: A policy brief; its proposals are recommendations, not adopted policy.
 - Other studies and reports **[The Increasing Impacts of Heat in Thailand and Southeast Asia: Challenges and Emerging Solutions](https://www.adb.org/publications/heat-crisis-thailand-southeast-asia)** Asian Development Bank, Report, 2026 · Thailand and Southeast Asia ·
@@ -916,7 +916,7 @@ Its limit: Two case studies with small surveys, as the article reports them.
 - Other studies and reports **[Life in a heatwave: what it's like, and what we need to do](https://www.bracusa.org/news/life-in-a-heatwave-what-its-like-and-what-we-need-to-do/)** BRAC (BRAC USA), News report on a rapid survey and seminar, 2024 · Urban Bangladesh ·
 In a rapid survey in May 2024, rickshaw pullers, electric rickshaw drivers and street vendors could not work their usual hours in the heat; pedal rickshaw pullers worked about two hours less a day, a 22 per cent loss in income. **What was measured:** income lost to heat in informal work **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
 Its limit: A news report on a rapid survey; the full survey method is not set out.
-- Other studies and reports **[Extreme Heat in Bangladesh: A study about heat wave exposure, vulnerability, impact and response options](https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf)** Concern Worldwide (study by Associates for Innovative Research and Development), Study (survey, focus groups and interviews), 2025 · Gaibandha and Lalmonirhat, Bangladesh ·
+- Other studies and reports **[Extreme Heat in Bangladesh: A study about heat wave exposure, vulnerability, impact and response options](https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf)** Concern Worldwide (study by Associates for Innovative Research and Development, funded by the Z Zurich Foundation as part of the Zurich Climate Resilience Alliance), Study (survey, focus groups and interviews), 2025 · Gaibandha and Lalmonirhat, Bangladesh ·
 Farmers working outdoors with little shade or cooling lose productivity and labour capacity in heat, and with them yields; rural respondents lived an average of 4.48 km from the nearest health facility, some up to 28 km. **What was measured:** farm work, income and access to care in heat **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
 Its limit: A survey of 576 people, focus groups and interviews in two districts.
 - Other studies and reports **[Protecting Thailand's sugarcane workers from dangerous heat](https://www.bmh.manchester.ac.uk/stories/protecting-thailand-sugarcane-workers/)** Naresuan University and The University of Manchester, University research story (field measurements in 2023) · Nakhon Sawan Province, Thailand ·

@@ -858,7 +858,7 @@
    "cycle": "reactive",
    "cycle_name": "The reactive-spending loop",
    "title": "Extreme Heat in Nepal: Risks and Response",
-   "by": "Mercy Corps, Policy brief",
+   "by": "Mercy Corps, now Prosper Global, a member of the Zurich Climate Resilience Alliance, Policy brief",
    "year": "2025",
    "kind": "Other studies and reports",
    "grade": "other",
@@ -866,7 +866,7 @@
    "where": "Nepal",
    "url": "https://europe.mercycorps.org/sites/default/files/2025-09/extreme-heat-nepal-policy-brief.pdf",
    "limit": "A policy brief; its proposals are recommendations, not adopted policy.",
-   "bib": "@misc{mercy2025,\n  title = {Extreme Heat in Nepal: Risks and Response},\n  author = {{Mercy Corps, Policy brief}},\n  year = {2025},\n  howpublished = {\\url{https://europe.mercycorps.org/sites/default/files/2025-09/extreme-heat-nepal-policy-brief.pdf}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
+   "bib": "@misc{mercy2025,\n  title = {Extreme Heat in Nepal: Risks and Response},\n  author = {{Mercy Corps, now Prosper Global, a member of the Zurich Climate Resilience Alliance, Policy brief}},\n  year = {2025},\n  howpublished = {\\url{https://europe.mercycorps.org/sites/default/files/2025-09/extreme-heat-nepal-policy-brief.pdf}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
   },
   {
    "cycle": "reactive",
@@ -2972,7 +2972,7 @@
    "cycle": "poverty",
    "cycle_name": "The poverty–heat trap",
    "title": "Extreme Heat in Bangladesh: A study about heat wave exposure, vulnerability, impact and response options",
-   "by": "Concern Worldwide (study by Associates for Innovative Research and Development), Study (survey, focus groups and interviews)",
+   "by": "Concern Worldwide (study by Associates for Innovative Research and Development, funded by the Z Zurich Foundation as part of the Zurich Climate Resilience Alliance), Study (survey, focus groups and interviews)",
    "year": "2025",
    "kind": "Other studies and reports",
    "grade": "other",
@@ -2980,7 +2980,7 @@
    "where": "Gaibandha and Lalmonirhat, Bangladesh",
    "url": "https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf",
    "limit": "A survey of 576 people, focus groups and interviews in two districts.",
-   "bib": "@misc{concern2025,\n  title = {Extreme Heat in Bangladesh: A study about heat wave exposure, vulnerability, impact and response options},\n  author = {{Concern Worldwide (study by Associates for Innovative Research and Development), Study (survey, focus groups and interviews)}},\n  year = {2025},\n  howpublished = {\\url{https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
+   "bib": "@misc{concern2025,\n  title = {Extreme Heat in Bangladesh: A study about heat wave exposure, vulnerability, impact and response options},\n  author = {{Concern Worldwide (study by Associates for Innovative Research and Development, funded by the Z Zurich Foundation as part of the Zurich Climate Resilience Alliance), Study (survey, focus groups and interviews)}},\n  year = {2025},\n  howpublished = {\\url{https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
   },
   {
    "cycle": "poverty",
