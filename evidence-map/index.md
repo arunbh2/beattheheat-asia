@@ -3,11 +3,11 @@ Address: https://commonshade.asia/evidence-map/
 Updated: 2026-12-29
 Licence: CC BY 4.0
 
-> How sure we are, cycle by cycle: 217 studies graded by kind, where evidence looks stronger than the funding we traced, and 65 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 219 studies graded by kind, where evidence looks stronger than the funding we traced, and 66 questions nobody has answered yet.
 
 What is still unknown?
 
-65 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
+66 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
 
 **Read first:** [Questions nobody has answered yet](#questions) · [Stronger evidence, little funding traced](#stronger)
 
@@ -17,7 +17,7 @@ What is still unknown?
 
 How sure are we, and what is still unknown?
 
-Every study graded by kind, cycle by cycle, and 65 questions nobody has answered yet.
+Every study graded by kind, cycle by cycle, and 66 questions nobody has answered yet.
 
 **Read first:** [Questions nobody has answered yet](#questions)
 
@@ -33,7 +33,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 
 ## Cycle by cycle
 
-22 vicious cycles, 217 studies. A study that speaks to two cycles is listed under both, so the rows below add up to 232. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study in that cycle, coloured by its kind; select a cycle to see every study and the limits it states.
+22 vicious cycles, 219 studies. A study that speaks to two cycles is listed under both, so the rows below add up to 234. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study in that cycle, coloured by its kind; select a cycle to see every study and the limits it states.
 
 - **Peer-reviewed
 - **Modelled or projected
@@ -319,8 +319,8 @@ Open question: [When heat cuts a harvest, how often does debt follow, and what h
 [See this cycle on the map](https://commonshade.asia/story/#loop-farmdebt)
 
 The reactive-spending loopEvidence emerging
-*A******A**A**A**A**A**A**A**************A**A*******
-21 studies · 11 peer-reviewed · 10 from the region
+*A******A**A**A**A**A**A**A**************A**A********A*
+22 studies · 11 peer-reviewed · 11 from the region
 
 Stretched budgets skimp on prevention. Emergencies multiply, and costly emergency response stretches budgets further.
 
@@ -386,6 +386,9 @@ Its limit: A guidance method; it does not report outcomes for people.
 - Peer-reviewed **[Economic evaluation of adaptation interventions to reduce the adverse health effects of temperature extremes: a systematic review](https://doi.org/10.1186/s13561-026-00840-x)** Sabater Mezquita et al., Health Economics Review, 2026 · Many countries (17 evaluations) · Sample: 17 full economic evaluations
 Heat-health warning systems most consistently returned more than they cost; mechanical cooling generally did; greening and reflective surfaces gave mixed results; workplace measures returned less than they cost at first and more later. **What was measured:** costs and benefits **Kind of result:** modelled result **How far it travels:** Needs local assessment before use
 Its limit: Largely model-based evaluations; results depend on discounting, targeting and whether deaths avoided are valued.
+- Other studies and reports **[An assessment of heat action plans: global standards, good practices and partnerships](https://heathealth.info/wp-content/uploads/Assessment-of-Heat-Action-Plans-3.pdf)** Global Heat Health Information Network, 2025 · Australia, Canada, France, India, the United Kingdom and the United States · Sample: plans from six countries; twelve countries were considered
+Read against nine criteria, the plans were strongest on warnings and short-term response; funding, long-term adaptation and use of health records to improve warnings were less developed. **What was measured:** content of heat action plans **Kind of result:** author interpretation **How far it travels:** Evidence from a comparable setting
+Its limit: Reads what published plans say, not what was carried out or whether fewer people fell ill. No public plan was identified for the other six countries at the time.
 
 Open question: [Does money spent on prevention before summer reduce what is spent during heatwaves?](#q-prevention-pays)
 
@@ -871,8 +874,8 @@ Open question: [Does a practical cooling package for workers' dormitories improv
 [See this cycle on the map](https://commonshade.asia/story/#loop-sleep)
 
 The poverty–heat trapWell established
-*A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A****A******A**A*
-35 studies · 15 peer-reviewed · 29 from the region
+*A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A****A********A**A*
+36 studies · 15 peer-reviewed · 29 from the region
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable.
 
@@ -973,6 +976,9 @@ Its limit: Study results vary widely; pooled associations across different setti
 - Peer-reviewed **[An Umbrella Review of Systematic Reviews and Meta-Analyses on Occupational Heat Exposure, Health Risks, and Productivity Losses Globally](https://doi.org/10.1007/s40572-025-00520-8)** Nath et al., Current Environmental Health Reports, 2026 · Many countries (14 reviews) · Sample: 14 systematic reviews and meta-analyses
 Heat at work is consistently linked to heat illness, kidney impairment and injuries; the evidence is rated low to moderate. **What was measured:** worker health and output **Kind of result:** observational association **How far it travels:** Needs local assessment before use
 Its limit: Reviews overlap in the studies they include; most designs are observational.
+- Other studies and reports **[The unjust climate: measuring the impacts of climate change on rural poor, women and youth](https://www.fao.org/3/cc9680en/cc9680en.pdf)** FAO, 2024 · Rural areas of 24 low- and middle-income countries · Sample: 109,341 rural households
+In an average year, heat stress was linked to a larger loss of income in poor rural households and in those headed by women. **Effect:** 5% of income for poor households, relative to better-off ones; 8% for households headed by women, relative to those headed by men **What was measured:** household income **Kind of result:** observational association **How far it travels:** Needs local assessment before use
+Its limit: Rural homes only, so it does not describe cities. The figures compare groups; they are not a total loss, and they come from surveys joined to climate records.
 - Peer-reviewed **[Too Hot to Slow Down: Extreme Heat, Working Hours, and Constrained Adaptation in Punjab, Pakistan](https://doi.org/10.1007/s41885-026-00220-z)** Haroon MH, Economics of Disasters and Climate Change, 2026 · 30 districts of Punjab, Pakistan · Sample: 2,269 district-quarters, 2001 to 2021, and about 30 interviews
 In hotter spells people worked fewer hours rather than leaving work; daily-wage and piece-rate workers interviewed said they could not afford to stop, and more women took up work. **Effect:** 0.33 fewer hours a week for each 1°C of peak heat above the seasonal norm; 1.21 fewer in summer **What was measured:** working hours **Kind of result:** observational association **How far it travels:** Evidence from the place studied Added in the weekly evidence review, 2026-W48.
 Its limit: Figures read from the preprint's abstract; the journal version was not opened in full. District averages, not one person's hours or pay.
@@ -1826,6 +1832,18 @@ Opened 21 December 2026. [How the commons is growing](https://commonshade.asia/g
 
 - The reactive-spending loop · Uncertain
 
+### What do heat plans and warnings change for people in Africa, the Middle East and Latin America?
+
+Opened 29 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
+
+**What we have**: In that search, no study from these regions measured what a plan or a warning changed in deaths or illness. A 2022 review of evaluations and a 2026 report on G20 and BRICS countries both name evaluation in low- and middle-income countries as a gap. The search read English-language records only, so studies it did not reach may exist. [The studies](#ev-reactive)
+
+**What could answer it (our suggestion)**: Compare illness, ambulance calls and deaths on hot days with and without a warning in one city, using records that a health department already keeps.
+
+**Scale**: Illustrative: one city, three to five hot seasons of existing records
+
+- The reactive-spending loop · Uncertain
+
 ### How do heat-health pilots in Southeast Asia keep their institutional footing once their first funding ends?
 
 **What we have**: A funder’s own account of the region notes that successful pilots often lose their institutional footing once funding ends. [The studies](#ev-reactive)
@@ -1840,7 +1858,7 @@ Know of a study that answers one of these, or a better question? [Tell us](https
 
 This map keeps growing. Each week, a harvest asks open research services for new studies on heat and health, passive cooling and heat finance in South and Southeast Asia: Europe PMC (which includes PubMed and preprints), Crossref (including SSRN, World Bank and ADB papers), arXiv, OpenAlex (including university repositories), the World Bank’s document library and WHO’s repository. Studies set in the region that report new data are queued, with their sample size, place, climate zone, effect size, unit cost and shortcomings copied from the abstract where the abstract states them.
 
-Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 154 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
+Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 156 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
 
 - **[Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India](https://europepmc.org/article/MED/43182658)** Peer-reviewed study · Kolkata, India · [The invisible-deaths loop](#ev-invisible) · 2026-W52
 - **[Physiological strain and hydration responses to occupational heat exposure among male brick molders in eastern India](https://doi.org/10.1080/15459624.2026.2763468)** Peer-reviewed study · Nadia, Murshidabad and Hooghly, West Bengal, India · [The poverty–heat trap](#ev-poverty) · 2026-W52
@@ -1848,8 +1866,8 @@ Nothing reaches this map until a reviewer has read the study, written its findin
 - **[Too Hot to Slow Down: Extreme Heat, Working Hours, and Constrained Adaptation in Punjab, Pakistan](https://doi.org/10.1007/s41885-026-00220-z)** Peer-reviewed study · 30 districts of Punjab, Pakistan · [The poverty–heat trap](#ev-poverty) · 2026-W48
 - **[Ambient temperature and non-communicable disease presentations and mortality in a Pakistani ED](https://pmc.ncbi.nlm.nih.gov/articles/PMC13742321/)** Peer-reviewed study · One emergency department, Karachi, Pakistan · [The overwhelmed-clinic loop](#ev-clinic) · 2026-W47
 - **[Data-driven estimation of the onset of heat-related mortality in five Indian cities](https://doi.org/10.64898/2026.11.08.26367540)** Preprint, awaiting review by other researchers · Ahmedabad, Chennai, Delhi, Kolkata and Mumbai, India · [The invisible-deaths loop](#ev-invisible) · 2026-W47
-- **[Economic evaluation of adaptation interventions to reduce the adverse health effects of temperature extremes: a systematic review](https://doi.org/10.1186/s13561-026-00840-x)** Peer-reviewed study · Many countries (17 evaluations) · [The reactive-spending loop](#ev-reactive) · 2026-12-study-updates
-- **[A systematic review of ambient heat and sleep in a warming climate](https://doi.org/10.1016/j.smrv.2024.101915)** Peer-reviewed study · Worldwide · [The sleepless-nights loop](#ev-sleep) · 2026-12-study-updates
+- **[The unjust climate: measuring the impacts of climate change on rural poor, women and youth](https://www.fao.org/3/cc9680en/cc9680en.pdf)** Working paper or research report · Rural areas of 24 low- and middle-income countries · [The poverty–heat trap](#ev-poverty) · 2026-12-urban-heat-originals
+- **[An assessment of heat action plans: global standards, good practices and partnerships](https://heathealth.info/wp-content/uploads/Assessment-of-Heat-Action-Plans-3.pdf)** Working paper or research report · Australia, Canada, France, India, the United Kingdom and the United States · [The reactive-spending loop](#ev-reactive) · 2026-12-urban-heat-originals
 
 ## AIDMI's heat issues: a practitioner series beside the studies
 

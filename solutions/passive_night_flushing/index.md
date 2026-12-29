@@ -1,6 +1,6 @@
 Title: Night flushing / night-purge ventilation
 Address: https://commonshade.asia/solutions/passive_night_flushing/
-Updated: 2026-12-27
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > When outdoor air is cooler than the building, opening suitable flow paths can remove stored heat at night.
@@ -108,6 +108,8 @@ On the map, it can help break: [The sleepless-nights loop](https://commonshade.a
 Related practical actions: [Homes](https://commonshade.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://commonshade.asia/practical/#practical-work) · [Schools and childcare](https://commonshade.asia/practical/#practical-schools)
 
 [What to check here](https://commonshade.asia/plan/field-check/?solution=passive_night_flushing)
+
+**Does it suit this climate and this building?** [When each measure helps, and when it can hold heat in](https://commonshade.asia/cooling-options/#passive-when).
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

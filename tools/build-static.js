@@ -46,10 +46,10 @@ const D = ctx, TODAY = new Date().toISOString().slice(0, 10);
 // ---- shared conditions: blocks on the hand-written homepage and plan page, filled between <!--sh:KEY--> markers from
 // tools/shared-heat-text.js, so the homepage, /plan/ and llms-full.txt never differ ----
 {
-  const SH = require("./shared-heat-text.js"), e = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const UH = require("./urban-heat-text.js"), SH = require("./shared-heat-text.js"), e = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const BLOCKS = {
     "story/index.html": { home: `<div class="cs-note sh-home" id="connected"><span class="cs-note__label">${e(SH.INTRO.h)}</span><p>${e(SH.INTRO.scene)}</p><p>${e(SH.INTRO.phrase)}</p><p>${e(SH.INTRO.resilience)} <a href="${SH.INTRO.go[0]}">${e(SH.INTRO.go[1])}&nbsp;<span aria-hidden="true">→</span></a></p></div>` },
-    "plan/index.html": { plan: `<section class="container sh-plan" id="shared-plan" aria-labelledby="shared-plan-h"><h2 class="h3" id="shared-plan-h">${e(SH.PLAN.h)}</h2><p>${e(SH.PLAN.intro)}</p><ol>${SH.PLAN.questions.map(q => `<li><b>${e(q.t)}.</b> ${e(q.d)}</li>`).join("")}</ol><p><a href="${SH.PLAN.go[0]}">${e(SH.PLAN.go[1])}&nbsp;<span aria-hidden="true">→</span></a></p></section>` }
+    "plan/index.html": { plan: `<section class="container sh-plan" id="shared-plan" aria-labelledby="shared-plan-h"><h2 class="h3" id="shared-plan-h">${e(SH.PLAN.h)}</h2><p>${e(SH.PLAN.intro)}</p><ol>${SH.PLAN.questions.map(q => `<li><b>${e(q.t)}.</b> ${e(q.d)}</li>`).join("")}</ol><p><a href="${SH.PLAN.go[0]}">${e(SH.PLAN.go[1])}&nbsp;<span aria-hidden="true">→</span></a></p></section>`, "plan-others": UH.html["plan-others"](), "plan-results": UH.html["plan-results"]() }
   };
   Object.entries(BLOCKS).forEach(([f, keys]) => {
     const file = path.join(ROOT, f), html = fs.readFileSync(file, "utf8");
@@ -306,7 +306,7 @@ const leverSols = id => LEVER_SOLS.filter(o => (o.levers || []).includes(id));
   const RISK_SIM = { older: ["/a-night-in-the-heat/", "Live through a hot night"], mothers: ["/a-night-in-the-heat/", "Live through a hot night"], disability: ["/a-night-in-the-heat/", "Live through a hot night"],
     settlements: ["/a-city-under-strain/", "See a city under strain"], workers: ["/a-week-in-the-heat/", "Live through a worker’s week"] };
   D.AT_RISK.forEach(g => {
-    const facts = [g.fact ? g : null, ...(g.more || [])].filter(Boolean);
+    const facts = [g.fact ? g : null, ...(g.more || []), ...require("./urban-heat-text.js").atRisk(g.id)].filter(Boolean);
     h += `<h2 id="${g.id}">${esc(g.name)}</h2><p><strong>Exposed to:</strong> ${esc(g.exposure)}</p><p><strong>Held back by:</strong> ${esc(g.barriers)}</p>
       ${facts.map(f => `<p>${esc(f.fact)} ${ext(f.source.url, f.source.label)}</p>`).join("")}
       <p><strong>What helps:</strong> ${g.levers.map(id => lever[id] ? `<a href="/actions/#${id}">${esc(lever[id].title)}</a>` : "").filter(Boolean).join(", ")}</p>
@@ -345,6 +345,7 @@ const leverSols = id => LEVER_SOLS.filter(o => (o.levers || []).includes(id));
   m.push("### Questions before you choose", ...A.frame.map(f => `- ${f.name}: ${f.text}`), `(${A.frameSource.label}, ${A.frameSource.url})`, ...A.questions.map(q => `- ${q}`), `Keep the outcomes apart. ${A.outcomes}`);
   h += `<h2>Five traps that waste cooling money</h2><ul>${D.COOL_TRAPS.map(t => `<li><strong>${esc(t.name)}.</strong> ${esc(t.what)} Instead: ${esc(t.fix)}</li>`).join("")}</ul>
     <h2>What changes the result</h2>${D.COOL_EVIDENCE.map(e => `<h3>${esc(e.name)}</h3><p>${esc(e.text)} ${ext(e.source.url, e.source.label)}</p>`).join("")}
+    ${require("./urban-heat-text.js").html.cooling()}
     <h2 id="four-heats">Four heats in a home</h2><p>${esc(D.HOME_HEATS.intro)}</p>
     <ol>${D.HOME_HEATS.heats.map(h => `<li><strong>${esc(h.name)}.</strong> ${esc(h.text)}${h.source ? ` ${ext(h.source.url, h.source.label)}` : ""}</li>`).join("")}</ol>
     <p><strong>At night.</strong> ${esc(D.HOME_HEATS.night.text)} ${ext(D.HOME_HEATS.night.source.url, D.HOME_HEATS.night.source.label)}</p>
@@ -753,6 +754,7 @@ md.push(require("./new-reads.js").md(SITE));
 md.push(require("./build-institutional-heat.js").md(SITE));
 md.push(require("./build-urban-heat-risk.js").md(SITE));
 md.push(require("./build-heat-checks.js").md(SITE));
+md.push(require("./urban-heat-text.js").md(SITE));
 { const FL = require("./fund-lenses-text.js"); md.push(FL.lensesMd(SITE)); FL.PAGES.forEach(p => md.push(FL.md(p, SITE))); }
 { const SL = require("./system-lenses-text.js"); SL.PAGES.forEach(p => md.push(SL.md(p, SITE))); }
 md.push("## Tools on the lens and report pages\n\n" + require("./build-lens-tools.js").md(SITE));   // the same words and items as the pages (tools/lens-tools-text.js)

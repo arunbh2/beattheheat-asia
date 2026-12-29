@@ -1,6 +1,6 @@
 Title: From seed to plate: extreme heat across South and Southeast Asia's food system
 Address: https://commonshade.asia/understand/food-and-agriculture/
-Updated: 2026-12-27
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > How extreme heat moves through South and Southeast Asia's food system, from seeds, crops, livestock and fish ponds to cold chains, farm debt, food prices and city households, line by line in the documents' own checked words, with Common Shade's reading, labelled proposals, open questions and every document with its check.
@@ -77,6 +77,7 @@ The losses are measured across whole farm systems, and they fall on the people w
 - Heat stress may cost India 1.8 million tonnes of milk a year, almost 2% of production, an estimate from earlier research cited in a landscape review of heat and human and animal health, India Water Portal reports; the review finds research on livestock and heat in India limited. [India Water Portal, 2026](https://www.indiawaterportal.org/climate-change/rethinking-indias-heat-action-plans-protect-people-workers-and-livestock)
 - In Nepal's Terai, a survey of 404 households links heat-tolerant maize with 16% higher yield and 44% higher income in the hot spring season. It asks how the crop did, not how the people working that season did. [Frontiers in Sustainable Food Systems, 2023](https://doi.org/10.3389/fsufs.2023.1101717)
 - In Ganjam district, Odisha, three workshops in 2024 with women farmers covered heat in the field and in work at home. The account describes the training; what changed after it is not reported. [CGIAR, 2024](https://cgspace.cgiar.org/server/api/core/items/d0511fde-077e-41dd-9bff-d00397c4d0aa)
+- Across rural areas of 24 countries, FAO finds that heat stress costs poor households 5% of their income in an average year, relative to better-off ones. The survey covers rural homes only, so it does not describe cities. [FAO, 2024](https://www.fao.org/3/cc9680en/cc9680en.pdf)
 
 ## One decision, through one hot season
 

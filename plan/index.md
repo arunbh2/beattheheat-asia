@@ -84,6 +84,32 @@ A plan holds up when it names the shared arrangement it depends on. Check that y
 
 [See it worked through for one market ](https://commonshade.asia/shared-heat/)
 
+## Do the city's other plans cool it, warm it, or say nothing?
+
+A heat plan shares the city with plans for land, roads, housing, water and buildings. Reading them side by side starts with a list and a ward map.
+
+- Which plans decide where buildings, roads, trees and water go, and does each one mention heat?
+- For each rule or project: will it cool the place, warm it, or do the words not say?
+- Put the cooling ones on a ward map. Do they reach the hottest wards, and the homes with least protection?
+- Where two plans pull in different directions, who can settle it, and when is each one next revised?
+
+The method, called the Plan Integration for Resilience Scorecard for Heat, was tried in five United States cities: Baltimore, Boston, Fort Lauderdale, Houston and Seattle. [Heat scorecard guidebook, PDF p. 4](https://planning-org-uploaded-media.s3.amazonaws.com/publication/download_pdf/PIRS_for_Heat_Guidebook_update.pdf) Boston's plans held more than 100 policies likely to affect heat. Reading them together, the team judged 66 likely to cool the city and one likely to warm it. For 37 policies the words did not say enough to tell. The areas given most attention were not always the hottest, or home to the people with least protection. [Heat scorecard guidebook, PDF p. 12](https://planning-org-uploaded-media.s3.amazonaws.com/publication/download_pdf/PIRS_for_Heat_Guidebook_update.pdf) How plans work together, and which mix protects people best, is still listed as a research question by the American Planning Association. [American Planning Association, PDF p. 87](https://planning-org-uploaded-media.s3.amazonaws.com/publication/download_pdf/PAS-Report-600-r1.pdf)
+
+This reads what plans say, not what was built or whether anyone was cooler. The cities that tried it are in the United States.
+
+## From money spent to people protected
+
+A painted roof is not yet a cooler night. Four links join a budget to a life, and each needs its own record.
+
+- **What went in:** money released, staff days, water.
+- **What was delivered:** roofs painted, water points open, shade put up.
+- **What changed for people:** a cooler room at night, a break that was taken, an alert that was acted on.
+- **What it adds up to:** fewer people falling ill or dying, fewer days of pay lost.
+
+For each link: who holds the record, how often is it collected, and who sees it? If only the first two have an answer, the plan can show activity, not protection.
+
+The World Bank's handbook suggests a first look no sooner than six months after the plan is approved, then at least once a year. Lining it up with the budget review can help. The four links follow the handbook's own order: inputs, outputs, outcomes and impact. The examples here are Common Shade's, and illustrative. [World Bank handbook, PDF p. 112](https://documents1.worldbank.org/curated/en/099090225111530574/pdf/P170027-8734c3d2-9b13-4cd7-9ea9-7cea8dab1706.pdf)
+
 **Open heat opportunities on this topic:** [WRI Ross Center Prize for Cities, 2027–2028 cycle](https://commonshade.asia/opportunities/opp-wri-prize-for-cities-2027/) (WRI Ross Center for Sustainable Cities (World Resources Institute); 13 January 2027, 23:59 ET · 15 days left); [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://commonshade.asia/opportunities/opp-gcf-readiness-2027/) (Green Climate Fund; 31 March 2027). [Heat Opportunities](https://commonshade.asia/opportunities/?theme=municipal)
 
 **Local practices documented for this topic.** [Lime or alum coating of roofs and floors, and lime plaster](https://commonshade.asia/living-knowledge/lime-coating/); [Public water points: pots, taps and reservoirs](https://commonshade.asia/living-knowledge/public-water/); [Village information groups that pass on heat alerts](https://commonshade.asia/living-knowledge/village-alert-group/); [Chalivendrams: summer drinking-water booths kept by social organisations](https://commonshade.asia/living-knowledge/chalivendram/); [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://commonshade.asia/living-knowledge/plan-light-roofs/). Each with its evidence and limits. [Living Knowledge](https://commonshade.asia/living-knowledge/)

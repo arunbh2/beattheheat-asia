@@ -100,7 +100,7 @@ PF.SECTIONS = [
     C("The same study examined 891 projects under the Bangladesh Climate Change Trust.",
       ["Data on 891 projects under the Bangladesh Climate Change Trust"], "pub-2025-tib-bd-climate-governance"),
     ...SE_AT("public-finance", "flows"),
-  ] },
+  ], go: [["/heat-economic-risk/#benefit-figure", "How to read a benefit figure before it goes into a budget note"], ["/plan/#money-to-people", "From money spent to people protected"]] },
   { id: "procurement", h: "Buying cooling at public scale", lede: "Where subsidies meet budget limits, public buyers shape markets through concessions, codes and their own buildings.", list: [
     C("Andhra Pradesh tendered district cooling for its government complex in 2018 as a 32-year public-private concession for 20,000 RT; Tabreed was selected and the concession was signed in 2019.",
       ["32-year public-private partnership (PPP) concession, targeting a capacity of 20,000 RT", "concession was signed in 2019"], "pub-2024-iki-amaravati-dcs"),

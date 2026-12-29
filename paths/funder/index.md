@@ -1,6 +1,6 @@
 Title: Funders and philanthropy: a path through Common Shade
 Address: https://commonshade.asia/paths/funder/
-Updated: 2026-12-21
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Where support could matter most, what works, and who could carry it to people. A guided path for funders and philanthropy.
@@ -37,7 +37,7 @@ Where support could matter most, what works, and who could carry it to people.
 
 ## [What is still unknown?](https://commonshade.asia/evidence-map/)
 
-65 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
+66 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
 
 **Read first:** [Questions nobody has answered yet](https://commonshade.asia/evidence-map/#questions) · [Stronger evidence, little funding traced](https://commonshade.asia/evidence-map/#stronger)
 

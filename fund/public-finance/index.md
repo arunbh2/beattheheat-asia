@@ -87,6 +87,8 @@ Money allocated is not money spent. Audits and reviews show where it slows.
 - A World Bank model of Lucknow, Chennai and Surat estimates benefits of about three times the cost for greening and more than fifty times for heat warnings. These are modelled ratios. They rest on warnings being acted on, and the paper itself says shifting work hours is hard in practice. [World Bank, 2024](https://documents1.worldbank.org/curated/en/099304410282418477/pdf/IDU-4636d4df-ab37-4460-8579-7779c8690438.pdf)
 - The same model assumes lime wash on a roof lasts two years and a membrane five, so a roof budget has a second-year line. [World Bank, 2024](https://documents1.worldbank.org/curated/en/099304410282418477/pdf/IDU-4636d4df-ab37-4460-8579-7779c8690438.pdf)
 
+Where Common Shade covers it: [How to read a benefit figure before it goes into a budget note](https://commonshade.asia/heat-economic-risk/#benefit-figure) · [From money spent to people protected](https://commonshade.asia/plan/#money-to-people)
+
 ## India's heat resilient cities pilot, stage by stage
 
 Under AMRUT 2.0, the Ministry of Housing and Urban Affairs has named 12 cities for "Building Heat Resilient Cities: A Strategic Pilot for Urban India". Each stage of public money needs its own evidence; a city named is not a city funded.

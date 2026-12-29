@@ -1382,6 +1382,11 @@
    "reason": null
   },
   {
+   "file": "data/evidence/inbox/2026-12-urban-heat-originals.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
    "file": "data/evidence/inbox/2026-W45.json",
    "disposition": "collection",
    "reason": null
@@ -3793,6 +3798,26 @@
   },
   {
    "file": "data/inbox/2026-12-taxonomy-d0067/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-urban-heat-originals/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-urban-heat-originals/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-urban-heat-originals/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-urban-heat-originals/sources.json",
    "disposition": "excluded",
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
   },

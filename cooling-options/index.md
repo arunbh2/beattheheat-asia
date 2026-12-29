@@ -1,6 +1,6 @@
 Title: Cooling options by place, and what keeps them working | Common Shade
 Address: https://commonshade.asia/cooling-options/
-Updated: 2026-12-20
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > What to build or change where people are: homes, outdoor work, schools, markets, waiting areas, heat with waterlogging and greening where water is short. With what keeps each option working, rough costs and the traps to avoid.
@@ -215,6 +215,54 @@ In Singapore, a misting fan cut air temperature by about 1.5 °C and made peopl
 ### Trees cool people more than thermometers show
 
 WRI’s Cool Cities Lab puts the improvement trees make to thermal comfort at roughly 2–8 °C. That measures how hot people feel, which is not the same as air temperature. [World Resources Institute: Urban trees, an underused tool for keeping people cool](https://www.wri.org/insights/urban-trees-cooling-potential)
+
+## When each measure helps, and when it can hold heat in
+
+The same measure can cool one building and warm another. Three things to check first: the climate, whether night air can come in, and whether an air conditioner is running.
+
+### Insulation in walls and roof
+
+**Helps most:** Hot, dry places with cool nights, when windows open after dark. In a two-storey school in Riyadh, 1.9 °C cooler on average. [Oxfam and ADAPT, PDF p. 111](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+**Can do little, or make it hotter:** When the building stays shut at night. In the same school, 1.3 °C hotter, because the day's heat could not leave. [Oxfam and ADAPT, PDF p. 112](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf) In hot, humid places the guide finds it does much less. [Oxfam and ADAPT, PDF p. 21](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+### Heavy walls and floors that store heat
+
+**Helps most:** Places where nights are much cooler than days, with night air let in. In the Riyadh school, 1.6 °C cooler on average. [Oxfam and ADAPT, PDF p. 111](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+**Can do little, or make it hotter:** Without night air it made no difference there. [Oxfam and ADAPT, PDF p. 112](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf) Where nights stay warm and damp, the guide favours light, breathable, shaded walls and roofs. [Oxfam and ADAPT, PDF p. 20](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+### Opening up at night
+
+**Helps most:** Whenever it is cooler outside than in. Opening by temperature works better than opening by the clock, the guide says, above all in crowded rooms such as clinic wards. [Oxfam and ADAPT, PDF p. 21](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+**Can do little, or make it hotter:** On humid nights it removes less heat and can draw damp air in. Where safety or insects keep windows shut, the guide suggests bars and mosquito mesh. [Oxfam and ADAPT, PDF p. 21](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+### Cooling with water
+
+**Helps most:** Hot, dry air, with water to spare. In shelters tested at Azraq camp in Jordan, a solar-powered desert cooler lowered the average by 2.4 °C. [Oxfam and ADAPT, PDF p. 114](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+**Can do little, or make it hotter:** Too much moisture brings mould, which the guide calls especially hazardous in clinics. A cooler that is not looked after can breed mosquitoes. [Oxfam and ADAPT, PDF p. 20](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf) In very humid air little water evaporates, so it cools little. [Oxfam and ADAPT, PDF p. 21](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+### White or reflective paint
+
+**Helps most:** Roofs and walls in strong sun. In a study of a prefabricated building, painting roof and walls took 1.2 °C off the hottest hours in Mumbai. [Oxfam and ADAPT, PDF p. 116](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+**Can do little, or make it hotter:** In an air-conditioned seminar room in Malaysia a white roof changed the temperature by 0.11 °C, against 0.81 °C for wall insulation. [Oxfam and ADAPT, PDF p. 117](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+### Shades and covers
+
+**Helps most:** Shade over a wall or roof in direct sun, with a gap so hot air can leave, and air moving through the room. [Oxfam and ADAPT, PDF p. 21](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+**Can do little, or make it hotter:** A plastic sheet fixed tight against the walls to keep rain out traps humidity inside. [Oxfam and ADAPT, PDF p. 20](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+### Reflective paving
+
+**Helps most:** Roads and yards with few people on foot in the middle of the day. [World Bank, Latin America, PDF p. 89](https://documents1.worldbank.org/curated/en/099091925132542945/pdf/P504085-d53bd008-c83a-446f-9f07-0fc363794cfb.pdf)
+
+**Can do little, or make it hotter:** Where many people walk at midday: in some settings the ground sends heat back up at them. [World Bank, Latin America, PDF p. 89](https://documents1.worldbank.org/curated/en/099091925132542945/pdf/P504085-d53bd008-c83a-446f-9f07-0fc363794cfb.pdf)
+
+Each figure comes from one building, shelter or study, so it shows direction, not what another building will do. The figures are air temperatures, not health results, and they do not add up. A thermometer in the room, day and night, before and after, is the local test.
 
 ## Four heats in a home
 

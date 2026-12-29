@@ -5,8 +5,22 @@
   <link href="https://commonshade.asia/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://commonshade.asia/growing/" rel="alternate" type="text/html"/>
   <id>https://beattheheat.asia/</id>
-  <updated>2026-12-27T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <rights>CC BY 4.0</rights>
+  <entry>
+    <title>When a cooling measure helps, and when it can make a room hotter</title>
+    <link href="https://commonshade.asia/growing/#g-when-cooling-helps" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-when-cooling-helps</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>Insulation cooled one school when night air came in, and heated the same school when it did not. Cooling options now sets both sides next to each other for seven common measures.</summary>
+  </entry>
+  <entry>
+    <title>From a budget line to a cooler night</title>
+    <link href="https://commonshade.asia/growing/#g-plan-money-to-people" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-plan-money-to-people</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>A roof that has been painted is not yet a person protected. The plan page now asks what the city's other plans do to heat, and what record joins money spent to people kept safe.</summary>
+  </entry>
   <entry>
     <title>Keep a copy of what you saved here</title>
     <link href="https://commonshade.asia/growing/#g-saved-work-backup" rel="alternate" type="text/html"/>
@@ -202,19 +216,5 @@
     <id>https://beattheheat.asia/growing/#g-q-night-recovery-2026-12-21</id>
     <updated>2026-12-21T00:00:00Z</updated>
     <summary>Monitors worn by older residents of a Kolkata slum recorded hotter air indoors than out, most of all at night, and a global review links heat to poorer sleep.</summary>
-  </entry>
-  <entry>
-    <title>Does heat strain build up</title>
-    <link href="https://commonshade.asia/growing/#g-q-strain-builds-2026-12-21" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-q-strain-builds-2026-12-21</id>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <summary>Five closely controlled studies saw no build-up in the body over consecutive hot work days, and none followed people home. The question of recovery is now on the agenda.</summary>
-  </entry>
-  <entry>
-    <title>Seven heat checks to fill in, on screen or on paper</title>
-    <link href="https://commonshade.asia/growing/#g-heat-checks" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-heat-checks</id>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <summary>Seven short checks sit where the question comes up: a power cut, a warning, a paid break, a queue in the sun, a season, an insurance payment and a budget line. Each keeps two answers apart that are easy to merge, such as a machine bought and a room that stays cool.</summary>
   </entry>
 </feed>

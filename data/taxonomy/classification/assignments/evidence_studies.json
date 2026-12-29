@@ -2732,6 +2732,50 @@
    "notes": []
   },
   {
+   "record": "evidence_studies:uh-fao-unjust",
+   "sourceHash": "ce3d659b01cd3ec7",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:uh-ghhin-plans",
+   "sourceHash": "a1bb87bad8711d6e",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
    "record": "evidence_studies:url:https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx",
    "sourceHash": "4155d119e3db73e2",
    "state": "partial",

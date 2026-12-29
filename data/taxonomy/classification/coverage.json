@@ -2,17 +2,17 @@
  "version": "0.1.0",
  "note": "Records and tags are counted apart. Assessment is not classification: an unresolved record was read and holds no tag. direct_share is the proportion of tags that rest directly on an exact controlled value.",
  "totals": {
-  "raw": 2409,
+  "raw": 2412,
   "duplicate_aliases": 31,
-  "unique_entities": 2378,
+  "unique_entities": 2381,
   "excluded": 34,
-  "eligible": 2344,
+  "eligible": 2347,
   "supported": 1310,
-  "partial": 447,
-  "unresolved": 587,
+  "partial": 448,
+  "unresolved": 589,
   "unassessed": 0,
   "direct_tags": 2552,
-  "inferred_tags": 1606
+  "inferred_tags": 1610
  },
  "collections": [
   {
@@ -326,29 +326,29 @@
   },
   {
    "collection": "evidence_studies",
-   "raw": 174,
+   "raw": 176,
    "duplicate_aliases": 2,
-   "unique_entities": 172,
+   "unique_entities": 174,
    "excluded": 18,
-   "eligible": 154,
+   "eligible": 156,
    "supported": 18,
-   "partial": 113,
-   "unresolved": 23,
+   "partial": 114,
+   "unresolved": 24,
    "unassessed": 0,
    "direct_tags": 18,
-   "inferred_tags": 310,
-   "source_hash": "3d3270f25e04df44",
-   "direct_share": 0.055,
+   "inferred_tags": 314,
+   "source_hash": "92090b79c6293dec",
+   "direct_share": 0.054,
    "records_with_direct_tag": 18,
    "questions": {
     "group": "research",
     "answered": {
-     "studied": 154,
-     "unit": 102,
-     "method": 148,
+     "studied": 156,
+     "unit": 104,
+     "method": 150,
      "population": 0,
-     "place": 154,
-     "endpoint": 154
+     "place": 156,
+     "endpoint": 156
     },
     "not_in_any_record": [
      "population"
@@ -1059,25 +1059,25 @@
   },
   {
    "collection": "learning_questions",
-   "raw": 64,
+   "raw": 65,
    "duplicate_aliases": 0,
-   "unique_entities": 64,
+   "unique_entities": 65,
    "excluded": 0,
-   "eligible": 64,
+   "eligible": 65,
    "supported": 0,
    "partial": 0,
-   "unresolved": 64,
+   "unresolved": 65,
    "unassessed": 0,
    "direct_tags": 0,
    "inferred_tags": 0,
-   "source_hash": "b3e1c9fc2e1b6a70",
+   "source_hash": "f06ca2477dae6cfa",
    "direct_share": null,
    "records_with_direct_tag": 0,
    "questions": {
     "group": "learning",
     "answered": {
-     "intent": 64,
-     "scope": 64
+     "intent": 65,
+     "scope": 65
     },
     "not_in_any_record": []
    },

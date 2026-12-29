@@ -1,6 +1,6 @@
 Title: Powered direct evaporative air cooler
 Address: https://commonshade.asia/solutions/active_direct_evaporative_cooler/
-Updated: 2026-12-27
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > A fan draws air through wet media; evaporating water removes sensible heat from that air and adds moisture.
@@ -126,6 +126,8 @@ Recheck hourly climate, building load, ventilation, occupancy, water/power suppl
 Related practical actions: [Homes](https://commonshade.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://commonshade.asia/practical/#practical-work) · [Schools and childcare](https://commonshade.asia/practical/#practical-schools) · [Health facilities](https://commonshade.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer)
 
 [What to check here](https://commonshade.asia/plan/field-check/?solution=active_direct_evaporative_cooler)
+
+**Does it suit this climate and this building?** [When each measure helps, and when it can hold heat in](https://commonshade.asia/cooling-options/#passive-when).
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

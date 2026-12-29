@@ -27,8 +27,8 @@ Follow one consequence
 
 - [25Cities](https://commonshade.asia/story/#lost)
 - [151Solutions](https://commonshade.asia/solutions/)
-- [217Studies](https://commonshade.asia/evidence-map/)
-- [2,712Sources](https://commonshade.asia/sources/)
+- [219Studies](https://commonshade.asia/evidence-map/)
+- [2,715Sources](https://commonshade.asia/sources/)
 
 All 10 systems and how to read the map
 
@@ -170,9 +170,9 @@ One open evidence base, built source by source. Every figure opens its collectio
 
 ### The evidence
 
-- [2,712sourcescited, every one listed](https://commonshade.asia/sources/)
-- [217studies gradedcycle by cycle, on the evidence map](https://commonshade.asia/evidence-map/)
-- [65learning questionsnobody has answered yet](https://commonshade.asia/evidence-map/#questions)
+- [2,715sourcescited, every one listed](https://commonshade.asia/sources/)
+- [219studies gradedcycle by cycle, on the evidence map](https://commonshade.asia/evidence-map/)
+- [66learning questionsnobody has answered yet](https://commonshade.asia/evidence-map/#questions)
 - [397report referencesthe Lancet Countdown 2026, in plain language](https://commonshade.asia/lancet-countdown-2026/)
 - [286news headlinesand 71 articles studied for how heat is reported](https://commonshade.asia/news/)
 
@@ -194,28 +194,28 @@ What we know and what we don't
 
 Every claim names its source. Where the evidence is thin, the pages say so, and missing public evidence is never read as missing action.
 
-### 122 of the 217 studies on the evidence map are peer-reviewed
+### 122 of the 219 studies on the evidence map are peer-reviewed
 
 Studies on the evidence map, by kind, from each study's own description. It grades the knowledge, never a place.
 
 - Peer-reviewed**122****
 - Modelled or projected**17****
 - Official and agency**10****
-- Other studies and reports**58****
+- Other studies and reports**60****
 - News reports**10****
 
 Source: Common Shade evidence map. [Download the studies (CSV)](https://commonshade.asia/evidence-map/studies.csv) · [Open the evidence map](https://commonshade.asia/evidence-map/)
 
-### 2,424 of 3,621 records put through the word-for-word check passed it
+### 2,436 of 3,633 records put through the word-for-word check passed it
 
 A record is one page or document read for the exact words a claim would rest on, whether or not the site came to use it. A page that only opened is not evidence.
 
-- Every word was found**2,424****
+- Every word was found**2,436****
 - Not every word found, or the page could not be opened**1,197****
 
 Lines resting on words not found stay off the pages until their source passes.
 
-Counted separately: 2,712 sources are cited across the site. Some of them predate this check, and some records in it were never cited.
+Counted separately: 2,715 sources are cited across the site. Some of them predate this check, and some records in it were never cited.
 
 [How Common Shade checks a claim](https://commonshade.asia/approach/)
 
@@ -234,7 +234,7 @@ One record, two terms
 
 A working edition. The terms name what the record describes; they do not report that shade was built, used or worked.
 
-- [65 questions nobody has answered yet](https://commonshade.asia/evidence-map/#questions)
+- [66 questions nobody has answered yet](https://commonshade.asia/evidence-map/#questions)
 - [Corrections, made in the open](https://commonshade.asia/corrections/)
 - [Every source, listed](https://commonshade.asia/sources/)
 
