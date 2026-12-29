@@ -11,10 +11,19 @@
   "Sài Gòn"
  ],
  "keepDays": 14,
- "updated": "2026-12-06T11:10:11.745Z",
+ "updated": "2026-12-29T07:26:37.773Z",
  "sources": {
   "feed": "Common Shade's heat news feed and archive, matched by city name",
   "gdelt": "The GDELT Project's DOC 2.0 API, asked about a group of cities in turn"
  },
- "items": []
+ "items": [
+  {
+   "title": "HCMC's brief year-end chill to give way to another heatwave",
+   "url": "https://e.vnexpress.net/news/news/environment/hcmc-s-brief-year-end-chill-to-give-way-to-another-heatwave-5161408.html",
+   "domain": "e.vnexpress.net",
+   "date": "2026-12-29T05:58:07Z",
+   "lang": "English",
+   "via": "VnExpress International"
+  }
+ ]
 }
