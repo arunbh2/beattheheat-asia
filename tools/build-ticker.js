@@ -146,7 +146,8 @@ ${CORE.source}
     // the reading a city shows on the strip now, or null: the homepage's city snapshot reads this, never its own copy
     window.CSTicker.now = function (id) { var c = shown.filter(function (x) { return x.id === id; })[0]; if (c) c.measured = data.wbgt; return c || null; };
   }
-  window.CSTicker = { mount: mount, now: function () { return null; } };
+  // fresh(d): one stored reading by the strip's own rule (numbers read, an hour's limit), or null: /story/ asks this for its cards
+  window.CSTicker = { mount: mount, now: function () { return null; }, fresh: function (d) { return readings({ cities: { x: d } }, [{ id: "x" }], Date.now())[0] || null; } };
   var bar = document.getElementById("cs-ticker"), rail = document.getElementById("cs-ticker-track");
   if (bar && rail) mount({ bar: bar, rail: rail, pause: document.getElementById("cs-ticker-pause"), href: "/story/#city-", week: "/story/#heat-now", get: get });
 })();

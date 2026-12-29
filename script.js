@@ -2941,11 +2941,16 @@
 
   /* ---- live heat data (part 21): one cached fetch, shared by "Heat right now" and the plan's forecast check ---- */
   const LIVE = typeof LIVE_CITIES !== "undefined" ? LIVE_CITIES : [];
-  const LIVE_KEY = "bth-live-v1", LIVE_TTL = 30 * 60 * 1000, LIVE_STALE = 3 * 3600 * 1000;
-  let livePromise = null;
+  const LIVE_KEY = "bth-live-v1", LIVE_TTL = 30 * 60 * 1000;
+  let livePromise = null, liveLast = null;   // the last answer, which the ticker renews every 30 minutes
   const deg = v => `${Math.round(v)} °C`;
-  // a reading's time is local to the city; turn it into a moment in time to judge how old it is
-  const liveAge = c => Date.now() - (Date.parse(c.time + ":00Z") - (c.offset || 0) * 1000);
+  // a city's reading if it can be shown now, by the ticker's own rule (tools/ticker-core.js): real numbers, no more than an hour old
+  const liveNow = (data, id) => data && data.cities[id] && window.CSTicker ? window.CSTicker.fresh(data.cities[id]) : null;
+  const wbgtNow = data => data && data.wbgt && Date.now() - data.wbgt.at <= 2 * 3600 * 1000 ? data.wbgt : null;
+  // once a minute, and when the reader comes back: draw again, from the answer the ticker holds, whatever is new or has expired
+  function liveKeep(draw) { const t = () => { if (!document.hidden) draw(); }; setInterval(t, 60000); document.addEventListener("visibilitychange", t); }
+  // redraws a box without taking the reader's place in it: the same link has the focus afterwards
+  function redraw(box, html) { const a = document.activeElement, at = box.contains(a) && a.getAttribute("href"); box.innerHTML = html; const b = at && [...box.querySelectorAll("a")].find(x => x.getAttribute("href") === at); if (b) b.focus({ preventScroll: true }); }
   function findAll(o, test, out = []) {
     if (Array.isArray(o)) o.forEach(x => findAll(x, test, out));
     else if (o && typeof o === "object") { if (test(o)) out.push(o); else Object.values(o).forEach(v => findAll(v, test, out)); }
@@ -2964,7 +2969,7 @@
   }
   function liveFetch() {
     if (livePromise) return livePromise;
-    try { const c = JSON.parse(localStorage.getItem(LIVE_KEY) || "null"); if (c && Date.now() - c.at < LIVE_TTL && c.cities) return (livePromise = Promise.resolve(c)); } catch (e) {}
+    try { const c = JSON.parse(localStorage.getItem(LIVE_KEY) || "null"); if (c && Date.now() - c.at < LIVE_TTL && c.cities) return (livePromise = Promise.resolve(liveLast = c)); } catch (e) {}
     const q = "https://api.open-meteo.com/v1/forecast?latitude=" + LIVE.map(c => c.lat).join(",") + "&longitude=" + LIVE.map(c => c.lon).join(",") +
       "&current=temperature_2m,apparent_temperature,relative_humidity_2m&daily=temperature_2m_max,apparent_temperature_max&hourly=temperature_2m,relative_humidity_2m&timezone=auto&forecast_days=7";
     const model = fetch(q).then(r => { if (!r.ok) throw new Error("model " + r.status); return r.json(); }).then(j => Array.isArray(j) ? j : [j]);
@@ -2976,7 +2981,7 @@
           days: (d.daily.time || []).map((dt, k) => ({ date: dt, max: d.daily.temperature_2m_max[k], feelsMax: d.daily.apparent_temperature_max[k], wbgt: wbgtPeak(d.hourly, dt) })) }; });
       if (!Object.keys(out.cities).length) throw new Error("no data");
       try { localStorage.setItem(LIVE_KEY, JSON.stringify(out)); } catch (e) {}
-      return out;
+      return (liveLast = out);
     }).catch(e => { setTimeout(() => { livePromise = null; }, 120000); throw e; }); // wait two minutes before trying again
     return livePromise;
   }
@@ -3001,8 +3006,8 @@
   function warnLevel(c, d, w) {
     const L = typeof LIVE_LEVELS !== "undefined" ? LIVE_LEVELS[c.country] : null; if (!L || !d || (L.only && !L.only.includes(c.id))) return null;
     let v = null, what = "";
-    if (L.basis === "hi") { v = heatIndex(d.t, d.rh); what = `estimated heat index ${deg(v)}`; }
-    else if (L.basis === "tmax" && d.days && d.days[0]) { v = d.days[0].max; what = `today’s forecast high ${deg(v)}`; }
+    if (L.basis === "hi" && d.rh !== null) { v = heatIndex(d.t, d.rh); what = `estimated heat index ${deg(v)}`; }
+    else if (L.basis === "tmax" && d.days && d.days[0] && d.days[0].max != null) { v = d.days[0].max; what = `today’s forecast high ${deg(v)}`; }
     else if (L.basis === "wbgt" && c.wbgt && w) { v = w.max; what = `measured WBGT ${w.max.toFixed(1)} °C`; }
     if (v === null) return null;
     let i = -1; L.levels.forEach(([min], k) => { if (v >= min) i = k; });
@@ -3024,16 +3029,16 @@
     const foot = document.getElementById("now-foot");
     if (foot) foot.innerHTML = `Sources: ${liveCredit()}${typeof LIVE_SOURCES !== "undefined" ? " · " + extLink(LIVE_SOURCES.wbgt.url, LIVE_SOURCES.wbgt.label) : ""}. Feels-like is the apparent temperature, from heat, humidity and wind.${typeof LIVE_LEVELS_NOTE !== "undefined" ? " " + esc(LIVE_LEVELS_NOTE) : ""}`;
     const card = (c, d, w, hottest) => {
-      const ok = d && liveAge(d) < LIVE_STALE, pct = ok ? clamp01((d.feels - 20) / 35) * 100 : 0, today = ok && d.days[0];
+      const ok = !!d, pct = ok && d.feels !== null ? clamp01((d.feels - 20) / 35) * 100 : 0, today = ok && d.days && d.days[0];
       return `<li class="now-c${hottest ? " is-hottest" : ""}">
         <h3 class="now-c__city">${esc(c.name)}<span>${esc(c.country)}</span></h3>
         ${hottest ? `<p class="now-c__flag">Feels hottest right now</p>` : ""}
         ${ok ? `<p class="now-c__t">${Math.round(d.t)}<span> °C</span></p>
-          <p class="now-c__f">Feels like <b>${deg(d.feels)}</b></p>
+          ${d.feels === null ? "" : `<p class="now-c__f">Feels like <b>${deg(d.feels)}</b></p>`}
           <div class="now-c__bar" aria-hidden="true"><span style="width:${(100 - pct).toFixed(0)}%"></span></div>
-          ${today ? `<p class="now-c__d">Today’s high ${deg(today.max)}, feeling like ${deg(today.feelsMax)}</p>` : ""}
-          <p class="now-c__h">Humidity ${Math.round(d.rh)}% · ${esc(d.time.slice(11, 16))} local time</p>`
-          : `<p class="now-c__none">${d ? "Reading out of date" : "Live data unavailable"}</p>`}
+          ${today && today.max != null ? `<p class="now-c__d">Today’s high ${deg(today.max)}${today.feelsMax != null ? `, feeling like ${deg(today.feelsMax)}` : ""}</p>` : ""}
+          <p class="now-c__h">${d.rh === null ? "" : `Humidity ${Math.round(d.rh)}% · `}${new Date(d.at + d.offset * 1000).toISOString().slice(11, 16)} local time</p>`
+          : `<p class="now-c__none">Live reading unavailable just now</p>`}
         ${c.wbgt && w ? `<p class="now-c__wbgt"><b>Measured WBGT ${w.max.toFixed(1)} °C</b>${w.level ? ` · ${esc(w.level)} heat stress at the highest of ${w.n} stations` : ` across ${w.n} stations`}</p>` : ""}
         ${FP ? `<p class="now-c__csi"><a href="${esc(FP.map.url)}" target="_blank" rel="noopener">${esc(FP.cardLink)}<span class="visually-hidden"> in ${esc(c.name)}, on Climate Central’s Climate Shift Index map (opens in a new tab)</span>&nbsp;<span aria-hidden="true">↗</span></a></p>` : ""}
         ${ok && warnLevel(c, d, w) ? (lv => `<p class="now-c__lv now-c__lv--${Math.min(lv.rank, 2)}"><b>${esc(lv.agency)}: ${esc(lv.name)}</b> <span>Our estimate from the ${esc(lv.what)}, using ${/^[A-Z]+$/.test(lv.full) ? "" : "the "}${esc(lv.full)}’s bands. Not an official warning. ${extLink(lv.source.url, "The bands")}</span></p>`)(warnLevel(c, d, w)) : ""}
@@ -3048,17 +3053,19 @@
       <p class="now-fp__src">${esc(FP.defn)} Source: ${extLink(FP.source.url, FP.source.label)}.</p>`;
     if (fpBox && FP) nowMore();
     const status = document.getElementById("now-status");
-    list.innerHTML = LIVE.map(c => card(c, null, null, false).replace("Live data unavailable", "Loading…")).join("");
+    list.innerHTML = LIVE.map(c => card(c, null, null, false).replace("Live reading unavailable just now", "Loading…")).join("");
     limitList(list, 3, "cities");
-    const load = () => liveFetch().then(data => {
-      const ok = LIVE.filter(c => data.cities[c.id] && liveAge(data.cities[c.id]) < LIVE_STALE);
-      const hot = ok.length ? ok.reduce((a, b) => data.cities[b.id].feels > data.cities[a.id].feels ? b : a).id : null;
-      // the hottest city leads
-      const order = LIVE.slice().sort((a, b) => ((data.cities[b.id] || {}).feels ?? -99) - ((data.cities[a.id] || {}).feels ?? -99));
-      list.innerHTML = order.map(c => card(c, data.cities[c.id], data.wbgt, c.id === hot)).join("");
+    // the cards, their order and "Feels hottest right now" come from one list: the readings that can be shown now
+    let drawn = null;
+    const draw = () => {
+      const now = Object.fromEntries(LIVE.map(c => [c.id, liveNow(liveLast, c.id)])), w = wbgtNow(liveLast), feels = c => now[c.id] && now[c.id].feels !== null ? now[c.id].feels : -99;
+      const order = LIVE.slice().sort((a, b) => feels(b) - feels(a) || !!now[b.id] - !!now[a.id]), any = LIVE.some(c => now[c.id]);
+      const key = JSON.stringify([order.map(c => now[c.id]), w]); if (key === drawn) return; drawn = key;
+      redraw(list, order.map((c, i) => card(c, now[c.id], w, i === 0 && feels(c) > -99)).join(""));
       limitList(list, 3, "cities");
-      if (status) status.textContent = `Updated ${new Date(data.at).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })} your time.`;
-    }, () => { list.innerHTML = LIVE.map(c => card(c, null, null, false)).join(""); limitList(list, 3, "cities"); if (status) status.textContent = "Live data could not be loaded just now. The official warning links still work."; });
+      if (status) status.textContent = any ? `Updated ${new Date(liveLast.at).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })} your time.` : "Live data could not be loaded just now. The official warning links still work.";
+    };
+    const load = () => liveFetch().then(draw, draw).then(() => liveKeep(draw));
     // fetch only when the section comes near the screen
     const sec = document.getElementById("heat-now");
     if ("IntersectionObserver" in window) { const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); load(); } }, { rootMargin: "800px 0px" }); io.observe(sec); }
@@ -3074,7 +3081,7 @@
   // so they add nothing to the first view of the homepage
   let CITIES = [], cityById = {}, profilesPromise = null, cityDrawn = false, cityWanted = null;
   function loadProfiles() {
-    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=405").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
+    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=408").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
       .then(list => { CITIES = Array.isArray(list) ? list.filter(p => LIVE.some(c => c.id === p.id)) : []; cityById = Object.fromEntries(CITIES.map(p => [p.id, p])); if (!CITIES.length) throw new Error("no profiles"); return CITIES; })
       .catch(e => { profilesPromise = null; throw e; });
     return profilesPromise;
@@ -3094,7 +3101,8 @@
 
   function cityForecast(d) {
     if (!d || !d.days || !d.days.length) return "";
-    const days = d.days.slice(0, 7), max = Math.max(...days.map(x => x.feelsMax)), min = Math.min(...days.map(x => x.feelsMax));
+    const days = d.days.slice(0, 7).filter(x => x.feelsMax != null); if (!days.length) return "";
+    const max = Math.max(...days.map(x => x.feelsMax)), min = Math.min(...days.map(x => x.feelsMax));
     const lo = Math.min(25, Math.floor(min - 2)), hi = Math.max(lo + 10, Math.ceil(max + 1));
     const W = 320, H = 120, bw = W / days.length;
     const bars = days.map((x, i) => {
@@ -3116,10 +3124,17 @@
     return `<p class="cp__f">${esc(LIVE_WBGT.name)}: <b>${wbgtEst(d.t, d.rh).toFixed(1)} °C</b> now${pk.length ? `; estimated peaks ${pk.map(o => `${day(o.x, o.i)} ${Math.round(o.x.wbgt)}`).join(", ")} °C` : ""}. Not a warning. <a href="/cities/${id}/#heat-today">How it is estimated</a></p>`;
   }
 
+  // the live part of the panel, on its own so a new or expired reading changes nothing else the reader has open
+  function cityReading(id) {
+    const d = liveNow(cityLive, id); if (!d) return `<p class="cp__none">${cityLive ? "Live reading unavailable just now." : "Loading live readings…"}</p>`;
+    const more = [d.feels === null ? "" : `Feels like <b>${deg(d.feels)}</b>`, d.rh === null ? "" : `${d.feels === null ? "Humidity" : "humidity"} ${Math.round(d.rh)}%`].filter(Boolean).join(" · ");
+    return `<p class="cp__t" style="--heat:${heatColor(d.feels === null ? d.t : d.feels)}">${Math.round(d.t)}<span> °C</span></p>
+            ${more ? `<p class="cp__f">${more}</p>` : ""}${cityWbgt(id, d)}${cityForecast(d)}`;
+  }
+
   function renderCityPanel(id) {
     const p = cityById[id], c = LIVE.find(x => x.id === id), box = document.getElementById("city-panel");
     if (!p || !c || !box) return;
-    const d = cityLive && cityLive.cities[id], ok = d && liveAge(d) < LIVE_STALE;
     const orgs = p.orgs.map(o => ORGS.find(x => x.id === o)).filter(Boolean);
     const exs = p.examples.map(e => EXAMPLES.find(x => x.id === e)).filter(Boolean);
     const risks = p.risk.map(r => AT_RISK.find(x => x.id === r)).filter(Boolean);
@@ -3132,9 +3147,7 @@
       <div class="cp__grid">
         <div class="cp__card cp__now">
           <p class="cp__k">Right now</p>
-          ${ok ? `<p class="cp__t" style="--heat:${heatColor(d.feels)}">${Math.round(d.t)}<span> °C</span></p>
-            <p class="cp__f">Feels like <b>${deg(d.feels)}</b> · humidity ${Math.round(d.rh)}%</p>${cityWbgt(id, d)}${cityForecast(d)}`
-            : `<p class="cp__none">${cityLive ? "Live reading unavailable just now." : "Loading live readings…"}</p>`}
+          <div data-cp-live style="display:contents">${cityReading(id)}</div>
           ${p.heat ? `<p class="cp__heat"><b>Heat type</b> ${gloss(p.heat)}</p>${watchButton("dryhumid", "Dry heat and humid heat, explained", "watch-btn cp__watch")}` : ""}
           <p class="cp__links">Official warnings: ${extLink(c.warn.url, c.warn.label)}${FP ? ` · ${extLink(FP.map.url, FP.cardLink)}` : ""}</p>
           ${weekLink(c) ? `<p class="cp__links">${weekLink(c)}</p>` : ""}
@@ -3194,7 +3207,7 @@
   function cityDots() {
     const map = document.getElementById("city-map"); if (!map) return;
     map.querySelectorAll(".cm__dot").forEach(b => {
-      const id = b.dataset.city, d = cityLive && cityLive.cities[id], ok = d && liveAge(d) < LIVE_STALE;
+      const id = b.dataset.city, d = liveNow(cityLive, id), ok = d && d.feels !== null;
       b.style.setProperty("--heat", ok ? heatColor(d.feels) : "#A9B0BA");
       b.querySelector(".cm__v").textContent = ok ? Math.round(d.feels) + "°" : "";
       b.classList.toggle("is-on", id === cityNow);
@@ -3257,7 +3270,11 @@
     showCity(want || CITIES[0].id, !!cityWanted);
     if (want && !cityWanted) setTimeout(() => sec.scrollIntoView({ block: "start" }), 50);
     cityWanted = null;
-    const load = () => liveFetch().then(data => { cityLive = data; renderCityPanel(cityNow); cityDots(); }, () => { cityLive = { cities: {} }; renderCityPanel(cityNow); cityDots(); });
+    let drawn = null;
+    const draw = () => { cityLive = liveLast || { cities: {} };
+      const key = cityNow + JSON.stringify(LIVE.map(c => liveNow(cityLive, c.id))); if (key === drawn) return; drawn = key;
+      const box = document.querySelector("[data-cp-live]"); if (box) redraw(box, cityReading(cityNow)); cityDots(); };
+    const load = () => liveFetch().then(draw, draw).then(() => liveKeep(draw));
     if ("IntersectionObserver" in window) { const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); load(); } }, { rootMargin: "800px 0px" }); io.observe(sec); }
     else load();
   }

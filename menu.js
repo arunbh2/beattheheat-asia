@@ -148,10 +148,10 @@ var shWait=null;function shOpen(b){if(window.CS_SHARE)return CS_SHARE.open(b);if
  s.onerror=function(){shWait=null;if(!document.getElementById("cs-sh-off")){var m=document.createElement("span");m.id="cs-sh-off";m.className="cs-sh-off";m.setAttribute("role","status");b.parentNode.insertBefore(m,b.nextSibling);m.textContent="Sharing could not load. Copy the address from your browser to share this page."}};document.head.appendChild(s)}
 $$("[data-cs-share]").forEach(function(b){b.hidden=false;b.addEventListener("click",function(){shOpen(b)})});
 (function(){if(!new RegExp("^/(solutions(/[a-z0-9_]+)?|heat-network|evidence-map|heat-economy/money|signals|opportunities(/[a-z0-9-]+)?|cities/[a-z0-9-]+)/$").test(location.pathname))return;var d={};try{d=JSON.parse(document.getElementById("cs-share-data").textContent)}catch(e){}var v=(d.js||"").split("?v=")[1],s=document.createElement("script");s.src="/save.js"+(v?"?v="+v:"");s.defer=true;document.head.appendChild(s)})();
-(function(){var live=load("bth-live-v1",null);if(!live||!live.cities)return;var tip=null;
- function show(a){var m=(a.getAttribute("href")||"").match(new RegExp("(?:/cities/([a-z]+))|(?:#city-([a-z]+))"));if(!m)return;var id=m[1]||m[2],c=live.cities[id];if(!c||Date.now()-live.at>3*36e5)return;
+(function(){var tip=null;
+ function show(a){var m=(a.getAttribute("href")||"").match(new RegExp("(?:/cities/([a-z]+))|(?:#city-([a-z]+))"));var c=m&&window.CSTicker&&CSTicker.now(m[1]||m[2]);if(!c)return hide();
   if(!tip){tip=document.createElement("div");tip.className="cs-tip";tip.setAttribute("role","tooltip");document.body.appendChild(tip)}
-  tip.innerHTML=Math.round(c.t)+"°C now · feels like "+Math.round(c.feels)+"°C<small>Model estimate, not an official warning</small>";
+  tip.innerHTML=Math.round(c.t)+"°C now"+(c.feels===null?"":" · feels like "+Math.round(c.feels)+"°C")+"<small>Model estimate, not an official warning</small>";
   var r=a.getBoundingClientRect();tip.style.left=Math.min(innerWidth-220,Math.max(8,r.left))+"px";tip.style.top=(r.bottom+8)+"px";tip.classList.add("is-on")}
  function hide(){if(tip)tip.classList.remove("is-on")}
  document.addEventListener("mouseover",function(e){var a=e.target.closest&&e.target.closest('a[href*="/cities/"],a[href*="#city-"]');if(a)show(a);else hide()});

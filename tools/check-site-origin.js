@@ -23,6 +23,10 @@ for (const f of pages) { const m = read(f).match(/<link rel="canonical" href="([
 ok(canon > 1000 && !off.length, `${canon} pages name a canonical address on ${O.HOST}`, off);
 const locs = [...read("sitemap.xml").matchAll(/<loc>([^<]+)</g)].map(m => m[1]), stray = locs.filter(u => !u.startsWith(O.SITE + "/"));
 ok(locs.length > 1000 && !stray.length, `${locs.length} sitemap addresses are on ${O.HOST}`, stray);
+// the form Google asks for: the declaration first, the sitemap namespace, and one clean address in every entry
+const smx = read("sitemap.xml"), entries = [...smx.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(m => m[1]), loose = entries.filter(e => (e.match(/<loc>[^\s<>&]+<\/loc>/g) || []).length !== 1);
+ok(smx.startsWith('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">') && smx.trimEnd().endsWith("</urlset>"), "sitemap.xml opens with the XML declaration and the sitemap namespace");
+ok(entries.length === locs.length && !loose.length && !/<url\s*\/>/.test(smx) && new Set(locs).size === locs.length, "every sitemap entry holds one address, once, with no spaces in it", loose);
 ok(read("robots.txt").includes(`Sitemap: ${O.SITE}/sitemap.xml`), "robots.txt points to the sitemap");
 
 // ---- 3. ids already published stay in their namespace ----
