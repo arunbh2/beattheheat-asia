@@ -3,7 +3,7 @@ Address: https://commonshade.asia/sources/
 Updated: 2026-12-29
 Licence: CC BY 4.0
 
-> Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2717 sources, each with where it is used on the site.
+> Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2720 sources, each with where it is used on the site.
 
 Where does every claim come from?
 
@@ -22,7 +22,7 @@ Every claim on Common Shade links to its source. Each entry below shows who publ
 
 Search sources
 
-2,717 sources
+2,720 sources
 
 Browse by source type
 
@@ -30,7 +30,7 @@ Watch the introduction
 
 **Watch: Every claim, linked** · 0:26 · narrated, captions in the picture
 
-## Heat in the news 286
+## Heat in the news 289
 
 Every headline and new paper that has appeared on Heat in the news, newest first. The live page shows the latest two weeks of news and four months of research; this list keeps them all. Headlines are the outlets’ own; listing one is not an endorsement of its framing.
 
@@ -101,6 +101,8 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 - [Advances in image-based monitoring of individual and combined drought and heat stress in plants](https://doi.org/10.3389/fpls.2026.2036553)Eunji Lee et al. · Frontiers in Plant Science · 11 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Code and data for: Association of extreme Heat Index exposure with cardiovascular disease burden and its economic cost in India](https://doi.org/10.5281/zenodo.25086344)Soundarya Soundararajan et al. · Zenodo (CERN European Organization for Nuclear Research) · 11 Dec 2026 · doi.orgUsed on: Heat in the news: new research
+
+- [Characterization of the Apis cerana cerana heat shock protein DnaJC2 and its responses following heat stress exposure](https://doi.org/10.3389/fphys.2026.2024993)Li G et al. · Frontiers in physiology · 11 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Divergent regimes of summer heatwaves over South Asia: drying in the west vs. moistening in the east and asynchronous onset](https://doi.org/10.1088/1748-9326/aeccfa)Sidra Syed et al. · Environmental Research Letters · 10 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
@@ -204,9 +206,13 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 
 - [Coral Holobionts During Long-Term Heat Stress and Recovery: Temporal Dynamics of Holobiont Physiology, Symbiotic Algae and Associated Bacteria](https://doi.org/10.1111/1462-2920.70530)Li Y et al. · Environmental microbiology · 1 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
+- [Supplementation of N-Carbamylglutamate Enhances Semen Quality, Supra-, Marginal, and Intra-Testicular Hemodynamics, Seminal Plasma Markers, and Hormonal Profile in Male Camels (Camelus dromedarius) Under Heat Stress Conditions](https://europepmc.org/article/PMC/PMC13910524)Abdelnaby E et al. · Veterinary sciences · 1 Dec 2026 · europepmc.orgUsed on: Heat in the news: new research
+
 - [Indonesia faces ‘double threat’ of wildfire smoke and heatwaves, according to new study](https://www.eco-business.com/news/indonesia-faces-double-threat-of-wildfire-smoke-and-heatwaves-according-to-new-study/)Eco-Business · Indonesia · 30 Nov 2026 · eco-business.comUsed on: Heat in the news: headlines
 
 - [Unequal exposure to sustained extreme heat amplifies life-related urban CO2 emissions worldwide](https://doi.org/10.1016/j.ese.2026.100791)Wu T et al. · Environmental science and ecotechnology · 28 Nov 2026 · doi.orgUsed on: Heat in the news: new research
+
+- [Rice Chloroplast Genome Diversity and Transcriptional Responses to Heat Stress](https://europepmc.org/article/PMC/PMC13904314)Zhang W et al. · Genes · 28 Nov 2026 · europepmc.orgUsed on: Heat in the news: new research
 
 - [Dangerous heat index hits 5 areas on Thursday](https://newsinfo.inquirer.net/2347779/dangerous-heat-index-hits-5-areas-on-thursday)Inquirer · Philippines · 26 Nov 2026 · newsinfo.inquirer.netUsed on: Heat in the news: headlines
 

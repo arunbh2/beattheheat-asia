@@ -505,6 +505,14 @@
    "preprint": false
   },
   {
+   "title": "Characterization of the Apis cerana cerana heat shock protein DnaJC2 and its responses following heat stress exposure.",
+   "url": "https://doi.org/10.3389/fphys.2026.2024993",
+   "journal": "Frontiers in physiology",
+   "date": "2026-12-11",
+   "firstAuthor": "Li G",
+   "preprint": false
+  },
+  {
    "title": "Divergent regimes of summer heatwaves over South Asia: drying in the west vs. moistening in the east and asynchronous onset",
    "url": "https://doi.org/10.1088/1748-9326/aeccfa",
    "journal": "Environmental Research Letters",
@@ -913,11 +921,27 @@
    "preprint": false
   },
   {
+   "title": "Supplementation of N-Carbamylglutamate Enhances Semen Quality, Supra-, Marginal, and Intra-Testicular Hemodynamics, Seminal Plasma Markers, and Hormonal Profile in Male Camels (Camelus dromedarius) Under Heat Stress Conditions",
+   "url": "https://europepmc.org/article/PMC/PMC13910524",
+   "journal": "Veterinary sciences",
+   "date": "2026-12-01",
+   "firstAuthor": "Abdelnaby E",
+   "preprint": false
+  },
+  {
    "title": "Unequal exposure to sustained extreme heat amplifies life-related urban CO&lt;sub&gt;2&lt;/sub&gt; emissions worldwide.",
    "url": "https://doi.org/10.1016/j.ese.2026.100791",
    "journal": "Environmental science and ecotechnology",
    "date": "2026-11-28",
    "firstAuthor": "Wu T",
+   "preprint": false
+  },
+  {
+   "title": "Rice Chloroplast Genome Diversity and Transcriptional Responses to Heat Stress",
+   "url": "https://europepmc.org/article/PMC/PMC13904314",
+   "journal": "Genes",
+   "date": "2026-11-28",
+   "firstAuthor": "Zhang W",
    "preprint": false
   },
   {
@@ -2258,5 +2282,5 @@
    "preprint": false
   }
  ],
- "updated": "2026-12-29T07:26:53.014Z"
+ "updated": "2026-12-29T20:12:16.816Z"
 }
