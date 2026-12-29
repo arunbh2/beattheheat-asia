@@ -1,6 +1,6 @@
 Title: Heat Opportunities: coverage of the heat network
 Address: https://commonshade.asia/opportunities/coverage/
-Updated: 2026-12-22
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Which of the 389 heat network organisations had their opportunity pages read in the latest review cycle, and what was found.

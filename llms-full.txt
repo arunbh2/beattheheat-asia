@@ -1642,8 +1642,6 @@ In practice: Cooling Singapore, a research programme across agencies, models whe
 
 Watch for: No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: Vegetated or green roof (https://commonshade.asia/solutions/#passive_green_roof); Climbing-plant green facades and trellises (https://commonshade.asia/solutions/#passive_climbing_green_facades); Street trees and retained mature canopy (https://commonshade.asia/solutions/#passive_street_trees); Public parks with shade and permeable planted ground (https://commonshade.asia/solutions/#passive_urban_parks); Retain or restore urban lakes and ponds with climate screening (https://commonshade.asia/solutions/#passive_urban_waterbodies); Blue-green river corridors and naturalised drainage landscapes (https://commonshade.asia/solutions/#passive_bluegreen_corridors); Schoolyard greening, depaving and shade as a coordinated retrofit (https://commonshade.asia/solutions/#passive_schoolyard_greening).
 
-- Guide: Urban heat: resources and partner networks (Zurich Climate Resilience Alliance) https://zcralliance.org/resources-urban-heat/
-
 - Guide: Nature-Based Solutions to Climate Change Adaptation in Urban Areas (Kabisch, Korn, Stadler and Bonn (eds), Springer, 2017, open access) https://doi.org/10.1007/978-3-319-56091-5
 
 - Guide: Heat in the city: guidance and resources for urban heat (Global Heat Health Information Network (GHHIN)) https://heathealth.info/in-the-city/
@@ -3050,7 +3048,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Start Network (Platform; Network or alliance; Pakistan; focus: Climate, weather and urban heat): Its members run heatwave anticipatory action in Pakistan, releasing funds automatically when forecasts cross agreed triggers. (https://startnetwork.org/news-and-blogs/getting-ahead-deadly-heat)
 
-- Mercy Corps (Supply; Non-profit organisation; Nepal; focus: Climate, weather and urban heat): A Zurich Climate Resilience Alliance partner leading work on extreme heat in Nepal, where the southern plains passed 40 °C on 50 days in 2024. (https://europe.mercycorps.org/sites/default/files/2025-09/too-hot-to-ignore.pdf)
+- Prosper Global, formerly Mercy Corps (Supply; Non-profit organisation; Nepal; focus: Climate, weather and urban heat): A Zurich Climate Resilience Alliance partner leading work on extreme heat in Nepal, where the southern plains passed 40 °C on 50 days in 2024. (https://europe.mercycorps.org/sites/default/files/2025-09/too-hot-to-ignore.pdf)
 
 - United Nations Development Programme (UNDP) (Platform; UN or multilateral body; Thailand; focus: Public health, Buildings, cities and cooling, Policy and governance): Helps governments connect heat resilience with health systems, urban planning and finance. Its work includes a financing strategy for tackling urban heat in Bangkok. (https://www.undp.org/thailand/publications/bangkok-financing-strategy-tackling-urban-heat)
 
@@ -3096,7 +3094,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Natural Resources Defense Council (NRDC), India programme (Supply; Non-profit organisation; India; focus: Public health, Policy and governance): Works with Indian cities and states on heat action plans. It developed Ahmedabad's 2013 heat action plan, the first in South Asia, with the Indian Institute of Public Health-Gandhinagar, and reviews heat policy in India. (https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
 
-- Concern Worldwide (Supply; Non-profit organisation; Bangladesh): Commissioned a 2025 study of heat exposure, impacts and responses in Gaibandha and Lalmonirhat, Bangladesh, from a survey of 576 people, focus groups and interviews. (https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf)
+- Concern Worldwide (Supply; Non-profit organisation; Bangladesh; focus: Climate, weather and urban heat): Commissioned a 2025 study of heat exposure, impacts and responses in Gaibandha and Lalmonirhat, Bangladesh, from a survey of 576 people, focus groups and interviews. The study was funded by the Z Zurich Foundation as part of the Zurich Climate Resilience Alliance. (https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf)
 
 - PATH (Supply; Non-profit organisation; India; focus: Climate, weather and urban heat, Public health, Buildings, cities and cooling): Runs the Climate x Health Challenge for climate solutions in public health settings in India; its winners include a low-power cooling system for health facilities and for emergency use during heat waves. (https://www.path.org/our-impact/media-center/join-the-climate-x-health-challenge/)
 
@@ -11043,7 +11041,7 @@ See what we are learning, what is changing, and how it connects to protection fr
 
 ### How the work behind the commons grew
 
-Dated by the publication date of the work Common Shade draws on (1171 of 2004 works dated; 808 have no established date yet, 25 only an "online by" date; 496 links to organisations are counted apart and never dated). Common Shade began gathering this work in October 2026; the dates below are when the work was published, not when it was added.
+Dated by the publication date of the work Common Shade draws on (1171 of 2003 works dated; 807 have no established date yet, 25 only an "online by" date; 496 links to organisations are counted apart and never dated). Common Shade began gathering this work in October 2026; the dates below are when the work was published, not when it was added.
 
 - Before 2024: 482 works. Financing: 81; Institutions and plans: 64; Practical measures: 102; Experience: 25; Evidence: 210.
 
@@ -15459,7 +15457,7 @@ From allocation to delivery:
 - Because heat risk clusters across neighbouring districts and states, CEEW proposes regional parametric insurance to pay out quickly after extreme heat, with a focus on outdoor workers' lost livelihoods. This is a proposal, not an existing scheme.
 - Weak distribution company finances, with a deficit the CDRI and Prayas (Energy Group) scoping note puts at ₹6.48 lakh crore, hold back investment in a power system that keeps working through heat; the note calls for cost-benefit analyses and coordination across ministries.
 - Nepal's Disaster Management Fund has no dedicated financing line for heat, the GHHIN South Asia Hub report notes; it records that Madhesh Province and five municipalities committed 5 per cent of sectoral budgets to adaptation and disaster risk reduction, with support from the Zurich Climate Resilience Alliance through Practical Action and Mercy Corps.
-- Mercy Corps' 2025 policy brief on extreme heat in Nepal proposes that governments at all levels set aside pre-approved, dedicated resources for heat preparedness and response, and that the Disaster Management Fund, often used for floods, be expanded to heat-related hazards; it notes that local and provincial governments often lack staff to interpret weather information.
+- A 2025 policy brief on extreme heat in Nepal by Mercy Corps (now Prosper Global), a member of the Zurich Climate Resilience Alliance, proposes that governments at all levels set aside pre-approved, dedicated resources for heat preparedness and response, and that the Disaster Management Fund, often used for floods, be expanded to heat-related hazards; it notes that local and provincial governments often lack staff to interpret weather information.
 - For Thailand, an ADB report (June 2026) notes that climate finance for heat-specific measures such as cooling centres and green roofs remains scarce, and suggests consistent budget allocations written into five-year plans, added to by development, philanthropic and climate funds; it closes with a proposed road map toward a national heat action plan.
 - In October 2026 HERA and the SEADRIF Insurance Company, part of a regional platform established and owned by ASEAN+3 countries, announced an Extreme Heat Insurance Accelerator to develop parametric insurance for extreme heat, drawing on HERA's HERInsura work and SEADRIF's experience placing parametric disaster insurance for ASEAN governments. An announcement describes intent; it is not a record of insurance placed.
 - A 2026 systematic review of 17 economic evaluations found that heat-health warning systems most consistently returned more than they cost. Results for greening and reflective surfaces were mixed, and workplace measures returned less than they cost in the first years and more later. Most of the evaluations are models.

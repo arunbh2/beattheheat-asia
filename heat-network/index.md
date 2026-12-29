@@ -99,7 +99,7 @@ Works on: [Cool by design](https://commonshade.asia/actions/#coolbydesign)
 - [Start Network](https://startnetwork.org/news-and-blogs/getting-ahead-deadly-heat) (Platform): Its members run heatwave anticipatory action in Pakistan, releasing funds automatically when forecasts cross agreed triggers.
 Network or alliancePakistanClimate, weather and urban heat
 Works on: [Anticipatory action](https://commonshade.asia/actions/#anticipatory)
-- [Mercy Corps](https://europe.mercycorps.org/sites/default/files/2025-09/too-hot-to-ignore.pdf) (Supply): A Zurich Climate Resilience Alliance partner leading work on extreme heat in Nepal, where the southern plains passed 40 °C on 50 days in 2024.
+- [Prosper Global, formerly Mercy Corps](https://europe.mercycorps.org/sites/default/files/2025-09/too-hot-to-ignore.pdf) (Supply): A Zurich Climate Resilience Alliance partner leading work on extreme heat in Nepal, where the southern plains passed 40 °C on 50 days in 2024.
 Non-profit organisationNepalClimate, weather and urban heat
 Works on: [Heat action plans](https://commonshade.asia/actions/#hap), [Anticipatory action](https://commonshade.asia/actions/#anticipatory)
 - [United Nations Development Programme (UNDP)](https://www.undp.org/thailand/publications/bangkok-financing-strategy-tackling-urban-heat) (Platform): Helps governments connect heat resilience with health systems, urban planning and finance. Its work includes a financing strategy for tackling urban heat in Bangkok.
@@ -168,8 +168,8 @@ Works on: [Heat-safe work](https://commonshade.asia/actions/#heatrules)
 - [Natural Resources Defense Council (NRDC), India programme](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf) (Supply): Works with Indian cities and states on heat action plans. It developed Ahmedabad's 2013 heat action plan, the first in South Asia, with the Indian Institute of Public Health-Gandhinagar, and reviews heat policy in India.
 Non-profit organisationIndiaPublic healthPolicy and governance
 Works on: [Heat action plans](https://commonshade.asia/actions/#hap), [Cool by design](https://commonshade.asia/actions/#coolbydesign), [Cooling centres and check-ins](https://commonshade.asia/actions/#coolingcentres)
-- [Concern Worldwide](https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf) (Supply): Commissioned a 2025 study of heat exposure, impacts and responses in Gaibandha and Lalmonirhat, Bangladesh, from a survey of 576 people, focus groups and interviews.
-Non-profit organisationBangladesh
+- [Concern Worldwide](https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf) (Supply): Commissioned a 2025 study of heat exposure, impacts and responses in Gaibandha and Lalmonirhat, Bangladesh, from a survey of 576 people, focus groups and interviews. The study was funded by the Z Zurich Foundation as part of the Zurich Climate Resilience Alliance.
+Non-profit organisationBangladeshClimate, weather and urban heat
 - [PATH](https://www.path.org/our-impact/media-center/join-the-climate-x-health-challenge/) (Supply): Runs the Climate x Health Challenge for climate solutions in public health settings in India; its winners include a low-power cooling system for health facilities and for emergency use during heat waves.
 Non-profit organisationIndiaClimate, weather and urban heatPublic healthBuildings, cities and cooling
 Works on: [Heat-ready health services](https://commonshade.asia/actions/#readyclinics)

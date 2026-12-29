@@ -4561,7 +4561,7 @@
   },
   {
    "url": "https://europe.mercycorps.org/sites/default/files/2025-09/too-hot-to-ignore.pdf",
-   "label": "Mercy Corps",
+   "label": "Prosper Global, formerly Mercy Corps",
    "root": "institutions",
    "org": true,
    "date": "2025-09",
@@ -18650,12 +18650,6 @@
   {
    "url": "https://zcralliance.org/resources-ews/",
    "label": "Early warning systems: resources",
-   "root": "practical",
-   "org": false
-  },
-  {
-   "url": "https://zcralliance.org/resources-urban-heat/",
-   "label": "Urban heat: resources and partner networks",
    "root": "practical",
    "org": false
   },

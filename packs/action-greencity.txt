@@ -29,7 +29,6 @@ VICIOUS CYCLES IT COULD HELP INTERRUPT
 - The cooling trap: Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.
 
 GUIDES
-- Zurich Climate Resilience Alliance: Urban heat: resources and partner networks [https://zcralliance.org/resources-urban-heat/]
 - Kabisch, Korn, Stadler and Bonn (eds), Springer, 2017, open access: Nature-Based Solutions to Climate Change Adaptation in Urban Areas [https://doi.org/10.1007/978-3-319-56091-5]
 - Global Heat Health Information Network (GHHIN): Heat in the city: guidance and resources for urban heat [https://heathealth.info/in-the-city/]
 - National Institute of Urban Affairs, Climate Centre for Cities (C-Cube), with GIZ India, 2026: Climate Change Adaptation Actions in Indian Cities (Learning Note 2): show results by pairing what is built, such as hectares of green cover added, with what changes for people (pp. 53-54) [https://niua.in/publication-details/Climate_Change_Adaptation_Actions_in_Indian_Cities]
@@ -39,7 +38,6 @@ SOURCES
 - Cooling Singapore: digital urban climate twin: https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf
 - Tamil Nadu Pollution Control Board, G.O. 215, 2023: the Green Tamil Nadu Mission target: https://tnpcb.gov.in/PDF/About_Us/Announcementgos/GoNo_215_101123.pdf
 - NRDC, 2026: Extreme Heat in India, a review of the evolving policy and practice landscape: https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf
-- Zurich Climate Resilience Alliance: Urban heat: resources and partner networks: https://zcralliance.org/resources-urban-heat/
 - Kabisch, Korn, Stadler and Bonn (eds), Springer, 2017, open access: Nature-Based Solutions to Climate Change Adaptation in Urban Areas: https://doi.org/10.1007/978-3-319-56091-5
 - Global Heat Health Information Network (GHHIN): Heat in the city: guidance and resources for urban heat: https://heathealth.info/in-the-city/
 - National Institute of Urban Affairs, Climate Centre for Cities (C-Cube), with GIZ India, 2026: Climate Change Adaptation Actions in Indian Cities (Learning Note 2): show results by pairing what is built, such as hectares of green cover added, with what changes for people (pp. 53-54): https://niua.in/publication-details/Climate_Change_Adaptation_Actions_in_Indian_Cities
