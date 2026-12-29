@@ -47,7 +47,7 @@ We are sorry. A live figure is only useful if it is clear what it says.
 
 **What was wrong.** Three records did not appear when a reader chose one of the countries they are about: Viet Nam, Pakistan and India. The text of each record named the country, but the place it was filed under did not.
 
-**What changed.** Each record is now filed under every covered country it names, and shows on that country's page. What the records say, their sources and their evidence labels have not changed.
+**What changed.** Each record is now filed under every covered country it names, and shows when a reader chooses that country in Signals. What the records say, their sources and their evidence labels have not changed.
 
 We are sorry. Someone looking for their own country could have thought we held less about it than we do.
 
