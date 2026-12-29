@@ -100,6 +100,7 @@ for (const r of require("../data/core/HEATWAVE_DAY.json")) {
 const T = require("./home-text.js"), D2 = Object.assign({}, require("./data-blocks.js")());
 const HI = require("./heat-investment-text.js"), CAPS = JSON.parse(fs.readFileSync(path.join(ROOT, "plan", "investment", "capabilities.json"), "utf8")).capabilities;
 const CT = require("./heat-finance-lab-text.js");
+const PT = require("./planet-text.js");
 // a band runs from its own opening tag to the next band (bands hold sections of their own, so the first </section> is not its end)
 const bandOf = (m, id) => { const i = m.indexOf(`<section class="hp-band" id="${id}"`); if (i < 0) return ""; const j = m.indexOf('<section class="hp-band"', i + 1); return m.slice(i, j < 0 ? undefined : j); };
 // what a reader can reach without opening anything: scripts, and details closed in the markup, are left out
@@ -134,8 +135,15 @@ function contract(page) {
   // what a returning reader saved never reaches the page's addresses
   if (/href="[^"]*[?&#](?:city|plan|q|place|title|role)=/i.test(op) || /data-hp-my[^>]*href="[^"]*\?/.test(op)) out.push("a link in the opening carries a query that could hold a reader's saved work");
   // the bands in reading order, after the jump links
-  const at = id => m.indexOf(`id="${id}"`), order = ["do", "sectors", "scale", "evidence", "day"];
+  const at = id => m.indexOf(`id="${id}"`), order = ["wider-picture", "do", "sectors", "scale", "evidence", "day"];
   if (order.some(id => at(id) < 0) || order.some((id, i) => i && at(id) < at(order[i - 1])) || m.indexOf('class="hp-jump"') > at("do")) out.push(`the bands are not in the order jump links, ${order.join(", ")}`);
+  // the wider picture: its words are tools/planet-text.js, each sourced line was found in its source, the heading comes after
+  // the map, and it says that the synthesis is the site's own and that the two kinds of cycle are not one process
+  const wp = (m.match(/<section class="hp-band wp"[\s\S]*?<\/section>/) || [""])[0], wt = wp.replace(/<[^>]+>/g, "").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&");
+  if (m.indexOf('class="hp-fig"') > at(PT.W.id)) out.push("the wider picture stands before the systems map");
+  for (const w of [PT.W.h, ...PT.W.say, PT.W.unequal, PT.W.synthesis, ...PT.W.more.flatMap(x => [x.h, x.after]), ...PT.LINES.map(l => l.text)].filter(Boolean)) if (!wt.includes(w)) out.push(`the wider picture lost the words "${w.slice(0, 60)}" (a held line, or tools/planet-text.js was not rebuilt)`);
+  for (const [u] of PT.W.go) if (!linkTo(visible(wp), u).length) out.push(`the wider picture has no visible link to ${u}`);
+  if (/\d(?:\.\d+)? ?°|point of no return|doomed|too late/i.test(wt)) out.push("the wider picture states a temperature threshold or an outcome as settled: it is written without either");
   const jumps = [...((m.match(/<nav class="hp-jump"[\s\S]*?<\/ul>/) || [""])[0]).matchAll(/href="#([a-z]+)"/g)].map(x => x[1]);
   if (!jumps.length || jumps.some(id => at(id) < 0)) out.push("a jump link under the opening points at no band");
   if (!jumps.includes("sectors")) out.push("the jump links do not reach the sector lenses in one action");
@@ -180,6 +188,7 @@ function contract(page) {
   return out;
 }
 contract(html).forEach(p => bad.push(p));
+{ const L = fs.readFileSync(path.join(ROOT, "llms-full.txt"), "utf8"); for (const w of [...PT.W.say, PT.W.unequal, PT.W.synthesis, ...PT.W.more.map(x => x.after), ...PT.LINES.map(l => l.text)].filter(Boolean)) if (!L.includes(w)) bad.push(`llms-full.txt does not say what the homepage says: "${w.slice(0, 60)}" (node tools/build-static.js)`); }
 // the plan's own words for the five tasks reach the page as the capabilities define them
 HI.CAPS.forEach(c => { const r = HI.ROUTES.find(x => x.key === c.key); if (!CAPS.some(k => k.route === r.path)) bad.push(`capability ${c.key} is not in plan/investment/capabilities.json: rebuild`); });
 
@@ -204,6 +213,9 @@ const FIX = [
   ["the field visit only in a script", h => h.replace(/<li><h3><a class="hp-arrow" href="\/plan\/field-check\/"[\s\S]*?<\/li>/, "").replace('<ul class="hp-dec">', '<script>/*<a href="/plan/field-check/">Prepare a field visit</a>*/</script><ul class="hp-dec">'), /Prepare a field visit/],
   ["the field visit only in a closed disclosure", h => h.replace(/<li><h3><a class="hp-arrow" href="\/plan\/field-check\/"[\s\S]*?<\/li>/, "").replace("<summary>Investment assessment tools</summary><ul>", '<summary>Investment assessment tools</summary><ul><li><a href="/plan/field-check/">Prepare a field visit</a></li>'), /Prepare a field visit/],
   ["the decisions out of order", h => h.replace(/(<li><h3><a class="hp-arrow" href="\/plan\/field-check\/"[\s\S]*?<\/li>)(<li>[\s\S]*?<\/li>)/, "$2$1"), /not in the order/],
+  ["the wider picture missing", h => h.replace(/<section class="hp-band wp"[\s\S]*?<\/section>/, ""), /wider picture/],
+  ["the wider picture without its own-synthesis line", h => h.replace(/<p class="wp-note wp-note--s">[^<]*<\/p>/, ""), /wider picture lost/],
+  ["a threshold stated as settled", h => h.replace('<p class="wp-note">', '<p class="wp-note">2 °C is the point of no return. '), /threshold/],
   ["the full library index requested", h => h.replace("</body>", '<script>fetch("/solutions/index.json")</script></body>'), /solutions\/index\.json/],
 ];
 FIX.forEach(([what, f, re]) => { const broken = f(html); if (broken === html) { bad.push(`fixture "${what}" changed nothing: the contract or the page moved`); return; }

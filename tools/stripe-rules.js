@@ -9,8 +9,8 @@ const KEEP = [
   // the story's ruled figures: one dark line above a set of ruled rows, and the ground line under the four moments
   ["story figure rule", [".cs-essay__horizons", ".cs-essay__moment img", "[data-cs-essay=\"risk\"] .atrisk__barriers", ".pd-body > .traits", ".cs-essay__reading", ".cs-essay__pair", ".cs-essay__ledger dl", ".cs-essay__pairing figcaption"]],
   ["heading rule", ["h2"]],
-  // drawings (.hp-mk__a and __b are the homepage market drawing's key: green built once, orange paid for again): legend samples, timeline and step connectors, progress tracks, icons (a disclosure chevron drawn with two borders)
-  ["legend or drawing", [".key__line", ".wk-key", ".conn__type", ".gw-ico", ".gw-key", ".wayin__stop", ".jn-steps", ".rf-rib", ".sg-track", ".hv-list", ".iha-swatch--ours", ".iha-swatch--imd", "summary::after", ".hp-mk__a", ".hp-mk__b", ".cs-essay__back::before"]],
+  // drawings (.hp-mk__a and __b are the homepage market drawing's key: green built once, orange paid for again; .wp-strands li::before is the line that joins the four steps of a strand in the wider picture): legend samples, timeline and step connectors, progress tracks, icons (a disclosure chevron drawn with two borders)
+  ["legend or drawing", [".key__line", ".wk-key", ".conn__type", ".gw-ico", ".gw-key", ".wayin__stop", ".jn-steps", ".rf-rib", ".sg-track", ".hv-list", ".iha-swatch--ours", ".iha-swatch--imd", "summary::after", ".hp-mk__a", ".hp-mk__b", ".wp-strands li::before", ".cs-essay__back::before"]],
   // states that tell a reader where they are or what is chosen (.hp-eg i: the consequence whose path the map shows)
   ["state", [".hp-eg i", ".header-nav", ".is-also", ".site-menu", ".csn__gb", ".bp-card.is-on", ".csn-d__res", ".csn__links", ":focus", "[aria-current", ":target"]],
   // the pop-ups are not touched (the owner's standing rule)
