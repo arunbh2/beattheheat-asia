@@ -2,6 +2,13 @@
  "note": "Every item that has appeared on /news/. Built by tools/archive-news.js.",
  "news": [
   {
+   "title": "HCMC's brief year-end chill to give way to another heatwave",
+   "url": "https://e.vnexpress.net/news/news/environment/hcmc-s-brief-year-end-chill-to-give-way-to-another-heatwave-5161408.html",
+   "via": "VnExpress International",
+   "date": "2026-12-29T05:58:07Z",
+   "place": "Vietnam"
+  },
+  {
    "title": "Hot weather persists in Ho Chi Minh City as Xmas around the corner",
    "url": "https://e.vnexpress.net/news/news/environment/hot-weather-persists-in-ho-chi-minh-city-as-xmas-around-the-corner-5156063.html",
    "via": "VnExpress International",
@@ -2251,5 +2258,5 @@
    "preprint": false
   }
  ],
- "updated": "2026-12-25T18:52:11.082Z"
+ "updated": "2026-12-29T07:26:53.014Z"
 }

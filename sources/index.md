@@ -1,9 +1,9 @@
 Title: Sources and references | Common Shade
 Address: https://commonshade.asia/sources/
-Updated: 2026-12-27
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
-> Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2712 sources, each with where it is used on the site.
+> Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2713 sources, each with where it is used on the site.
 
 Where does every claim come from?
 
@@ -22,7 +22,7 @@ Every claim on Common Shade links to its source. Each entry below shows who publ
 
 Search sources
 
-2,712 sources
+2,713 sources
 
 Browse by source type
 
@@ -30,7 +30,7 @@ Watch the introduction
 
 **Watch: Every claim, linked** · 0:26 · narrated, captions in the picture
 
-## Heat in the news 285
+## Heat in the news 286
 
 Every headline and new paper that has appeared on Heat in the news, newest first. The live page shows the latest two weeks of news and four months of research; this list keeps them all. Headlines are the outlets’ own; listing one is not an endorsement of its framing.
 
@@ -63,6 +63,10 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 - [Suspected Critical Illness-Related Corticosteroid Insufficiency Complicating Severe Heat Stroke With Delayed Unexplained Hypothermia: A Case Report](https://doi.org/10.12659/ajcr.954774)Aiko Tokushige et al. · American Journal of Case Reports · 15 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Measuring Mental Health Awareness Through the Preparedness for Urban Heatwave: A Qualitative Comparative Analysis Approach](https://doi.org/10.1017/gmh.2026.10385)Md. Mazaharul Hider Joy et al. · Cambridge Prisms Global Mental Health · 15 Dec 2026 · doi.orgUsed on: Heat in the news: new research
+
+- [Hot weather persists in Ho Chi Minh City as Xmas around the corner](https://e.vnexpress.net/news/news/environment/hot-weather-persists-in-ho-chi-minh-city-as-xmas-around-the-corner-5156063.html)VnExpress International · Vietnam · 14 Dec 2026 · e.vnexpress.netUsed on: Heat in the news: headlines
+
+- [Dangerous heat index hits 3 areas on Monday, Nov. 30](https://newsinfo.inquirer.net/2349690/dangerous-heat-index-hits-3-areas-on-monday-nov-30)Inquirer · Philippines · 30 Nov 2026 · newsinfo.inquirer.netUsed on: Heat in the news: headlines
 
 - [Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India](https://europepmc.org/article/MED/43182658)Roy S. et al. · Journal of injury & violence research · 14 Dec 2026 · europepmc.orgUsed on: Heat in the news: new research
 
@@ -112,6 +116,10 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 
 - [Beetroot ameliorates heat-stress-induced brain dysfunction through an eNOS/NO-dependent mechanism](https://doi.org/10.1007/s00484-026-03395-y)Jaswal P et al. · International journal of biometeorology · 9 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
+- [Discover Hazards, 2026](https://doi.org/10.1007/s44475-026-00075-8)Pingku Chandra Barman et al. · Discover Hazards · 25 Oct 2026 · doi.orgUsed on: Find practical actions · Heat in the news: new research
+
+- [Frontiers in Climate, 2026 (model study)](https://doi.org/10.3389/fclim.2026.1843008)Jacqueline Muthoni Mbugua et al. · Frontiers in Climate · 14 Oct 2026 · doi.orgUsed on: Find practical actions · Heat in the news: new research
+
 - [Multi-scale spatiotemporal dynamics of human heat stress across north india using the india heat index (IHI)](https://doi.org/10.1007/s10708-026-11765-7)Tanmay S. Jadhav et al. · GeoJournal · 9 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Global Clean Economic Convergence and the Reduction of Human Exposure to Air Pollution and Heat Stress Throughout the 21st Century: How Clean Energy Transitions, Economic Development, Technological Diffusion, Infrastructure Modernization, and International Convergence Can Improve Human Environmental Conditions Through 2126](https://doi.org/10.5281/zenodo.24994582)Hunter Hughes et al. · Zenodo (CERN European Organization for Nuclear Research) · 9 Dec 2026 · doi.orgUsed on: Heat in the news: new research
@@ -137,8 +145,6 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 - [Migrant Worker Protection in the Gulf and Lebanon: A Critical Analysis of Kafala, Extreme Heat, and Sexual Violence](https://doi.org/10.68745/ajqr.2026.015)Yaseer Obady et al. · Asian Journal of Qualitative Research · 8 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Decoding the carry-over effects of larval heat stress on adult male accessory gland transcripts and reproductive consequences in Spodoptera litura](https://doi.org/10.1016/j.cbd.2026.102104)Kumar H et al. · Comparative biochemistry and physiology. Part D, Genomics & proteomics · 8 Dec 2026 · doi.orgUsed on: Heat in the news: new research
-
-- [Hanoi temperature tops 33 C in the middle of winter as dozens of heat records set nationwide](https://e.vnexpress.net/news/news/environment/hanoi-temperature-tops-33-c-in-the-middle-of-winter-as-dozens-of-heat-records-set-nationwide-5153379.html)VnExpress International · Vietnam · 7 Dec 2026 · e.vnexpress.netUsed on: Heat in the news: headlines
 
 - [Marine heatwaves fuel Northern European heatwaves via atmospheric blocking](https://doi.org/10.1038/s41467-026-80276-3)Nan Lei et al. · Nature Communications · 7 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
@@ -202,7 +208,7 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 
 - [Coral Holobionts During Long-Term Heat Stress and Recovery: Temporal Dynamics of Holobiont Physiology, Symbiotic Algae and Associated Bacteria](https://doi.org/10.1111/1462-2920.70530)Li Y et al. · Environmental microbiology · 1 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
-- [Dangerous heat index hits 3 areas on Monday, Nov. 30](https://newsinfo.inquirer.net/2349690/dangerous-heat-index-hits-3-areas-on-monday-nov-30)Inquirer · Philippines · 30 Nov 2026 · newsinfo.inquirer.netUsed on: Heat in the news: headlines
+- [Indonesia faces ‘double threat’ of wildfire smoke and heatwaves, according to new study](https://www.eco-business.com/news/indonesia-faces-double-threat-of-wildfire-smoke-and-heatwaves-according-to-new-study/)Eco-Business · Indonesia · 30 Nov 2026 · eco-business.comUsed on: Heat in the news: headlines
 
 - [Unequal exposure to sustained extreme heat amplifies life-related urban CO2 emissions worldwide](https://doi.org/10.1016/j.ese.2026.100791)Wu T et al. · Environmental science and ecotechnology · 28 Nov 2026 · doi.orgUsed on: Heat in the news: new research
 
@@ -212,13 +218,9 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 
 - [5 areas reach danger-level heat index amid El Niño on Nov. 25](https://newsinfo.inquirer.net/2347145/5-areas-reach-danger-level-heat-index-amid-el-nino-on-nov-25)Inquirer · Philippines · 25 Nov 2026 · newsinfo.inquirer.netUsed on: Heat in the news: headlines
 
-- [Developing a Personalized Occupational Heat Exposure Index](https://europepmc.org/article/PMC/PMC13794220)Wiskel T et al. · Environment & Health · 25 Nov 2026 · europepmc.orgUsed on: Heat in the news: new research
-
-- [Discover Hazards, 2026](https://doi.org/10.1007/s44475-026-00075-8)Pingku Chandra Barman et al. · Discover Hazards · 25 Oct 2026 · doi.orgUsed on: Find practical actions · Heat in the news: new research
-
-- [Frontiers in Climate, 2026 (model study)](https://doi.org/10.3389/fclim.2026.1843008)Jacqueline Muthoni Mbugua et al. · Frontiers in Climate · 14 Oct 2026 · doi.orgUsed on: Find practical actions · Heat in the news: new research
-
 - [Study reveals rising ‘double threat’ of wildfire smoke and heatwaves in Indonesia](https://news.mongabay.com/2026/11/study-reveals-rising-double-threat-of-wildfire-smoke-and-heatwaves-in-indonesia/)Mongabay · Indonesia · 25 Nov 2026 · news.mongabay.comUsed on: Heat in the news: headlines
+
+- [Developing a Personalized Occupational Heat Exposure Index](https://europepmc.org/article/PMC/PMC13794220)Wiskel T et al. · Environment & Health · 25 Nov 2026 · europepmc.orgUsed on: Heat in the news: new research
 
 - [Uncertainty-aware heatwave hazard zoning for India from two gridded temperature records](https://doi.org/10.21203/rs.3.rs-11616642/v1)Sharma A et al. · Preprint · preprint · 25 Nov 2026 · doi.orgUsed on: Heat in the news: new research
 
@@ -236,9 +238,9 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 
 - [Heatwaves push up premature births in Bangladesh: study](https://www.eco-business.com/news/heatwaves-push-up-premature-births-in-bangladesh-study/)Eco-Business · Bangladesh · 19 Nov 2026 · eco-business.comUsed on: Heat in the news: headlines
 
-- [Hot weather persists in Ho Chi Minh City as Xmas around the corner](https://e.vnexpress.net/news/news/environment/hot-weather-persists-in-ho-chi-minh-city-as-xmas-around-the-corner-5156063.html)VnExpress International · Vietnam · 14 Dec 2026 · e.vnexpress.netUsed on: Heat in the news: headlines
+- [HCMC's brief year-end chill to give way to another heatwave](https://e.vnexpress.net/news/news/environment/hcmc-s-brief-year-end-chill-to-give-way-to-another-heatwave-5161408.html)VnExpress International · Vietnam · 29 Dec 2026 · e.vnexpress.netUsed on: Heat in the news: headlines
 
-- [Indonesia faces ‘double threat’ of wildfire smoke and heatwaves, according to new study](https://www.eco-business.com/news/indonesia-faces-double-threat-of-wildfire-smoke-and-heatwaves-according-to-new-study/)Eco-Business · Indonesia · 30 Nov 2026 · eco-business.comUsed on: Heat in the news: headlines
+- [Hanoi temperature tops 33 C in the middle of winter as dozens of heat records set nationwide](https://e.vnexpress.net/news/news/environment/hanoi-temperature-tops-33-c-in-the-middle-of-winter-as-dozens-of-heat-records-set-nationwide-5153379.html)VnExpress International · Vietnam · 7 Dec 2026 · e.vnexpress.netUsed on: Heat in the news: headlines
 
 - [White-backed chalky grains of japonica rice caused by heat stress during maturation is associated with morphological and epigenetic regulation](https://doi.org/10.1093/aob/mcag367)Kobayashi T et al. · Annals of botany · 19 Nov 2026 · doi.orgUsed on: Heat in the news: new research
 

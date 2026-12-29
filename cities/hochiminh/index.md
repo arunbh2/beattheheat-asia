@@ -155,9 +155,9 @@ Modelling found that more green and permeable surfaces in the most built-up area
 
 Headlines that name Ho Chi Minh City and speak of heat or El Niño, in English or the city's own language, as each outlet published them. Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.
 
-Not found yet: no headline in the last two weeks names Ho Chi Minh City and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
+- [HCMC's brief year-end chill to give way to another heatwave](https://e.vnexpress.net/news/news/environment/hcmc-s-brief-year-end-chill-to-give-way-to-another-heatwave-5161408.html) e.vnexpress.net · 2026-12-29
 
-List last changed 2026-12-06. Checked every six hours. [All heat news](https://commonshade.asia/news/).
+List last changed 2026-12-29. Checked every six hours. [All heat news](https://commonshade.asia/news/).
 
 How headlines are found
 
@@ -169,13 +169,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- Rain in the last 30 days42.8 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days33.8 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Rain in the last 30 days31.3 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days32.8 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - Highest vapour pressure deficit, last 7 days3.21 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
 - Soil moisture in the top metre0.365 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- River flow at the nearest model river cell0 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
+- River flow at the nearest model river cell0.01 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 27 December 2026; soil moisture for 27 December 2026 (it is published a few days behind); river flow for 28 December 2026.
+Weather to 28 December 2026; soil moisture for 28 December 2026 (it is published a few days behind); river flow for 29 December 2026.
 
 What these figures are not
 
@@ -359,6 +359,7 @@ Show every source and credit
 - [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
 - [Ministry of Agriculture and Environment, Viet Nam, 2026](https://en.mae.gov.vn/94-of-outdoor-workers-report-heatrelated-health-problems-undp-report-9432.htm) en.mae.gov.vn
 - [RMIT University Vietnam, 2026](https://www.rmit.edu.vn/news/all-news/2026/oct/a-new-heat-map-helps-vietnam-prepare-cities-for-a-warmer-future) rmit.edu.vn
+- [HCMC's brief year-end chill to give way to another heatwave](https://e.vnexpress.net/news/news/environment/hcmc-s-brief-year-end-chill-to-give-way-to-another-heatwave-5161408.html) e.vnexpress.net
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com

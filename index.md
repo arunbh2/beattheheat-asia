@@ -1,6 +1,6 @@
 Title: Common Shade · Extreme heat in Asia, an open evidence platform
 Address: https://commonshade.asia/
-Updated: 2026-12-27
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > An open evidence platform on extreme heat in South and Southeast Asia: how heat breaks the systems people rely on, who it reaches first, and what helps.
@@ -28,7 +28,7 @@ Follow one consequence
 - [25Cities](https://commonshade.asia/story/#lost)
 - [151Solutions](https://commonshade.asia/solutions/)
 - [217Studies](https://commonshade.asia/evidence-map/)
-- [2,712Sources](https://commonshade.asia/sources/)
+- [2,713Sources](https://commonshade.asia/sources/)
 
 All 10 systems and how to read the map
 
@@ -170,11 +170,11 @@ One open evidence base, built source by source. Every figure opens its collectio
 
 ### The evidence
 
-- [2,712sourcescited, every one listed](https://commonshade.asia/sources/)
+- [2,713sourcescited, every one listed](https://commonshade.asia/sources/)
 - [217studies gradedcycle by cycle, on the evidence map](https://commonshade.asia/evidence-map/)
 - [65learning questionsnobody has answered yet](https://commonshade.asia/evidence-map/#questions)
 - [397report referencesthe Lancet Countdown 2026, in plain language](https://commonshade.asia/lancet-countdown-2026/)
-- [285news headlinesand 71 articles studied for how heat is reported](https://commonshade.asia/news/)
+- [286news headlinesand 71 articles studied for how heat is reported](https://commonshade.asia/news/)
 
 ### What helps
 
@@ -215,7 +215,7 @@ A record is one page or document read for the exact words a claim would rest on,
 
 Lines resting on words not found stay off the pages until their source passes.
 
-Counted separately: 2,712 sources are cited across the site. Some of them predate this check, and some records in it were never cited.
+Counted separately: 2,713 sources are cited across the site. Some of them predate this check, and some records in it were never cited.
 
 [How Common Shade checks a claim](https://commonshade.asia/approach/)
 
