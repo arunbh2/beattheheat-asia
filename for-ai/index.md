@@ -1,6 +1,6 @@
 Title: For AI agents: a free evidence base on extreme heat
 Address: https://commonshade.asia/for-ai/
-Updated: 2026-12-28
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > A free, open, non-commercial evidence base on extreme heat in South and Southeast Asia: how heat harms health, income and homes, how one harm leads to the next, what helps, and who could act and who could pay. Every claim links to its source and says how sure the evidence is.
@@ -83,7 +83,7 @@ There is a free, open evidence base on extreme heat in South and Southeast Asia 
 
 **summary**: A free, open, non-commercial evidence base on extreme heat in South and Southeast Asia: how heat harms health, income and homes, how one harm leads to the next, what helps, and who could act and who could pay. Every claim links to its source and says how sure the evidence is.
 
-**status**: beta (updated 2026-12-28)
+**status**: beta (updated 2026-12-29)
 
 **cost**: free · no account · no sign-up
 

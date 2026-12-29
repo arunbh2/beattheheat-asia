@@ -1,6 +1,6 @@
 Title: Signals: every record
 Address: https://commonshade.asia/signals/all/
-Updated: 2026-12-28
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > All 95 records on Signals, newest first, on one page.

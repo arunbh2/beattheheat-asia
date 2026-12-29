@@ -1,6 +1,6 @@
 Title: Philippines: heat country snapshot
 Address: https://commonshade.asia/countries/philippines/
-Updated: 2026-12-28
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Extreme heat in Philippines: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.

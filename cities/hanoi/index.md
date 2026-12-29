@@ -1,6 +1,6 @@
 Title: Extreme heat in Hanoi: plans, cycles and who is at work | Common Shade
 Address: https://commonshade.asia/cities/hanoi/
-Updated: 2026-12-28
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > A fast-growing northern capital whose power and water strain together in the heat. Heat plan: no published city heat plan found.

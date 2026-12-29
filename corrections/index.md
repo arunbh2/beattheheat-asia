@@ -1,6 +1,6 @@
 Title: Corrections
 Address: https://commonshade.asia/corrections/
-Updated: 2026-12-28
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Common Shade is built together. When something here is wrong, unfair or unclear, we say sorry, correct it in the open and record what changed.
@@ -34,6 +34,14 @@ The page changes, the change is listed below, and older figures are kept as supe
 If you hold the rights to something shown on the site and have a concern about how it is used, the same form reaches us: name the page and the material. We will look at it promptly and, where the concern holds, remove the material or correct its credit.
 
 ## What we have corrected
+
+- 28 December 2026 · The live temperature line at the top of every page
+
+**What was wrong.** The line marked one city "Hottest now". It chose that city by how hot it feels, without saying so. The label also stood after the city's name in a moving line, so it could read as a heading for the cooler cities that came next.
+
+**What changed.** The cities are now listed by air temperature, hottest first. The label reads "Hottest among tracked cities" and stands before them. The line says how many cities have a reading, and a new button explains what the figures measure, when they are from and what they leave out. Readings more than an hour old are no longer shown.
+
+We are sorry. A live figure is only useful if it is clear what it says.
 
 - 28 December 2026 · Signals: outdoor workers in Viet Nam, Signals: the Accord heat stress pilot, Signals: clinicians, heat and pregnancy
 

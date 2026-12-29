@@ -6,7 +6,7 @@ Common Shade is in beta. A group of organisations is helping shape it as a share
 
 Text, data, films and illustrations © Common Shade contributors, shared under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): you may copy, adapt and translate them, with credit and a link to commonshade.asia. Code is under the MIT licence. Linked sources, quotations, and organisations’ names and logos remain their owners’ and are not covered.
 
-Interactive map: https://commonshade.asia/ · Generated 2026-12-28
+Interactive map: https://commonshade.asia/ · Generated 2026-12-29
 
 ## The web of extreme heat: every consequence, system by system
 

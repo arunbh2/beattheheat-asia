@@ -1,6 +1,6 @@
 Title: Thailand: heat country snapshot
 Address: https://commonshade.asia/countries/thailand/
-Updated: 2026-12-28
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Extreme heat in Thailand: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
