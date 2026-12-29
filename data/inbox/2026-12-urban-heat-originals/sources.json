@@ -1,0 +1,246 @@
+[
+ {
+  "type": "source",
+  "id": "uh-oxfam-passive",
+  "title": "Passive cooling for public buildings: guidance for humanitarian practitioners",
+  "publisher": "Oxfam and the ADAPT Initiative",
+  "year": 2025,
+  "kind": "Guidance note",
+  "url": "https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf",
+  "expect": [
+   "Wall and Roof Insulation",
+   "with Night Ventilation",
+   "1.9 °C",
+   "without Night",
+   "-1.3 °C",
+   "can remain trapped inside",
+   "insulation is much less effective as a passive cooling approach in hot",
+   "High Heat Storage",
+   "1.6 °C",
+   "0.0 °C",
+   "A lightweight, breathable shaded envelope",
+   "works better than a fixed strategy",
+   "Night ventilation is less effective in humid climates than in hot-dry climates",
+   "humid air can be drawn indoors",
+   "bars to stop children from falling out",
+   "mosquito meshes installed at openings",
+   "Desert Cooler",
+   "2.4 °C",
+   "care must be taken not to over-saturate the air",
+   "especially hazardous in clinics",
+   "can become breeding grounds for mosquitoes",
+   "Direct Evaporative Cooling is also generally less effective in extremely humid environments",
+   "Cool Painting",
+   "1.2 °C",
+   "seminar room with air-conditioners on",
+   "0.11 °C",
+   "0.81 °C",
+   "should be used alongside natural ventilation",
+   "there should be a gap between the cover and the roof",
+   "Putting a non-breathable cover over the walls",
+   "will trap the humidity inside"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "uh-wb-lac",
+  "title": "Unlivable: confronting extreme urban heat in Latin America and the Caribbean",
+  "publisher": "World Bank",
+  "year": 2025,
+  "kind": "Report",
+  "url": "https://documents1.worldbank.org/curated/en/099091925132542945/pdf/P504085-d53bd008-c83a-446f-9f07-0fc363794cfb.pdf",
+  "expect": [
+   "they may subject pedestrians to oppressive levels of radiant heat from the ground",
+   "avoiding cool pavements in locations with high pedestrian traffic around midday"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "uh-pirs-heat",
+  "title": "Plan Integration for Resilience Scorecard for Heat: a guidebook",
+  "publisher": "American Planning Association",
+  "year": 2022,
+  "kind": "Guidebook",
+  "url": "https://planning-org-uploaded-media.s3.amazonaws.com/publication/download_pdf/PIRS_for_Heat_Guidebook_update.pdf",
+  "expect": [
+   "would likely mitigate heat",
+   "was unclear from the description in the plan",
+   "over 106 policies",
+   "only one was identified as likely to increase heat risks",
+   "66 policies were identified as likely to help mitigate heat",
+   "(37), it was impossible to determine",
+   "are not necessarily the hottest or most socially vulnerable areas"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "uh-apa-heat",
+  "title": "Planning for urban heat resilience",
+  "publisher": "American Planning Association",
+  "year": 2022,
+  "kind": "Report",
+  "url": "https://planning-org-uploaded-media.s3.amazonaws.com/publication/download_pdf/PAS-Report-600-r1.pdf",
+  "expect": [
+   "Similarly, how various community plans work together"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "uh-wb-eca",
+  "title": "Unlivable: how cities in Europe and Central Asia can survive and thrive in a hotter future",
+  "publisher": "World Bank",
+  "year": 2025,
+  "kind": "Report",
+  "url": "https://documents1.worldbank.org/curated/en/099062325172010940/pdf/P500641-44dd85ad-548c-4043-acf4-abcd02a81147.pdf",
+  "expect": [
+   "rapid review of 60+ global case studies",
+   "11 to over 1800",
+   "vary depending on assumptions and valuation methods",
+   "often return BCRs below 1"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "st-econ-adaptation",
+  "title": "Economic evaluation of adaptation to extreme temperatures: a systematic review",
+  "publisher": "Health Economics Review",
+  "year": 2026,
+  "kind": "Systematic review",
+  "url": "https://doi.org/10.1186/s13561-026-00840-x",
+  "expect": [
+   "for morbidity-only estimates to two-, three-, and four-digit ratios for mortality-based estimates",
+   "it accounted for the largest share of estimated benefits",
+   "below one in the first years after implementation",
+   "above one over longer time horizons",
+   "four out of six studies reporting at least one economically unfavourable central estimate",
+   "based largely on model- and simulation-based evaluations",
+   "Economic performance depended on methodological choices and study context"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "uh-econ-full",
+  "title": "Economic evaluation of adaptation to extreme temperatures: a systematic review (full text)",
+  "publisher": "Health Economics Review",
+  "year": 2026,
+  "kind": "Systematic review",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13846328/fullTextXML",
+  "expect": [
+   "omitted from healthcare-sector perspectives"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "uh-wb-handbook",
+  "title": "Handbook on urban heat management in the Global South",
+  "publisher": "World Bank",
+  "year": 2025,
+  "kind": "Handbook",
+  "url": "https://documents1.worldbank.org/curated/en/099090225111530574/pdf/P170027-8734c3d2-9b13-4cd7-9ea9-7cea8dab1706.pdf",
+  "expect": [
+   "no sooner than",
+   "six months after approval of your HAP",
+   "at least once",
+   "Inputs are the direct measures that have",
+   "Outputs are direct achievements of the solution",
+   "Outcomes are changes that have occurred because",
+   "Impact is the contribution of the solution to larger"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "uh-cdri-schools",
+  "title": "Heat smart schools: guidance for building resilience to extreme heat",
+  "publisher": "Coalition for Disaster Resilient Infrastructure",
+  "year": 2025,
+  "kind": "Guidance",
+  "url": "https://dymez6ioe12by.cloudfront.net/media/wp-content/uploads/2025/11/12150339/Heat-Smart-Schools_Guidance-Document.pdf",
+  "expect": [
+   "Create a School Level Heat Action Plan linked to heat thresholds",
+   "including pre-summer checks",
+   "Nominate heat monitors",
+   "practice emergency drills",
+   "Join School Heat Action Committees",
+   "install gauges, ensure shade and",
+   "micro-grants for shade and hydration",
+   "Share surveillance data and thresholds",
+   "shift strenuous",
+   "Track temperature, symptoms, and attendance",
+   "Ensure hydration breaks and shaded teaching",
+   "Follow hydration routines; care for peers",
+   "Provide water, safe food, light clothing",
+   "Ensure ambulance links and cooling shelters",
+   "Document and review incidents",
+   "catch-up classes, psychosocial support, and maintenance before the next summer season"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "uh-scorching-divide",
+  "title": "The scorching divide: how extreme heat inflames gender inequalities in health and income",
+  "publisher": "Arsht-Rock Resilience Center",
+  "year": 2023,
+  "kind": "Report (modelled estimates)",
+  "url": "https://onebillionresilient.org/extreme-heat-inflames-gender-inequalities/",
+  "expect": [
+   "heat-related productivity losses increase by 260 percent",
+   "losses only increase by 76 percent",
+   "Workability functions are assumed to be the same for males and females",
+   "As there is no equivalent data for India or Nigeria"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "uh-fao-unjust",
+  "title": "The unjust climate: measuring the impacts of climate change on rural poor, women and youth",
+  "publisher": "FAO",
+  "year": 2024,
+  "kind": "Report (household surveys)",
+  "url": "https://www.fao.org/3/cc9680en/cc9680en.pdf",
+  "expect": [
+   "5 percent of their total income due to heat",
+   "stress relative to better-off households",
+   "income losses of 8 percent due to heat",
+   "109 341 rural households in 24 countries"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "uh-ghhin-plans",
+  "title": "An assessment of heat action plans: global standards, good practices and partnerships",
+  "publisher": "Global Heat Health Information Network",
+  "year": 2025,
+  "kind": "Report",
+  "url": "https://heathealth.info/wp-content/uploads/Assessment-of-Heat-Action-Plans-3.pdf",
+  "expect": [
+   "heat action plans from six countries",
+   "Although twelve countries were initially",
+   "few EWS integrate health"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "uh-samrc-brics",
+  "title": "Heat-related health risks and responses of G20 and BRICS countries",
+  "publisher": "South African Medical Research Council",
+  "year": 2026,
+  "kind": "Report",
+  "url": "https://www.samrc.ac.za/sites/default/files/attachments/2026-06/BRICS%20Heat%20Adaptation%20Plans_G20%20Rockafella%20Report.pdf",
+  "expect": [
+   "limited evaluation of HAP effectiveness"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ }
+]
