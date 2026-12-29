@@ -445,12 +445,13 @@ function countryPage(s) {
 
 fs.mkdirSync(path.join(ROOT, "solutions"), { recursive: true });
 // one page per record; the card sits between markers so the checks and the API read exactly what the page shows
+const UHT = require("./urban-heat-text.js");
 const recPage = e => page({ slug: `solutions/${e.id}`, title: e.n, desc: e.s, body: `
     <section class="sol-page sol-rec"><div class="container">
       <p class="eyebrow eyebrow--break"><a href="/solutions/">Solutions library</a> · ${esc(e.l)}</p>
       <h1 class="h2 tool-h1">${esc(e.n)}</h1>
       <p class="tool-lede">${esc(e.s)}</p>
-      <!--card-->${e.html.replace(/^<details class="sol"/, '<details class="sol" open')}<!--/card-->
+      <!--card-->${e.html.replace(/^<details class="sol"/, '<details class="sol" open')}<!--/card-->${UHT.recordNote(e.id)}
       <p class="sol-caveat"><b>How to read this.</b> A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.</p>
       <p class="tool-alt"><a href="/solutions/">Back to the solutions library</a> · <a href="/solutions/all/">Every solution, page by page</a> · <a href="/solutions/#compare">Your shortlist</a></p>
     </div></section>`, script: `  <script type="application/json" id="sol-cities">${CITY_JSON}</script>
@@ -492,6 +493,7 @@ for (let n = 1; n <= DIR_PAGES; n++) {
         <p class="sol-gp">${esc(p.lede)}</p>
         ${p.layers.map((l, i) => `<h3 class="sol-pw-h">${i + 1}. ${esc(l.h)}</h3><p class="sol-gp">${esc(l.why)}</p>
         <ol class="sol-sl">${l.ids.map(id => summary(byId.get(id))).join("")}</ol>`).join("")}
+        ${p.id === "schools" ? UHT.html.schools() : ""}
       </section>`).join("")}
       <p class="tool-alt"><a href="/solutions/">Back to the solutions library</a> · <a href="/solutions/all/">Every solution, page by page</a></p>
     </div></section>` }));

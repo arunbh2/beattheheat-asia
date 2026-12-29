@@ -3,7 +3,7 @@ Address: https://commonshade.asia/growing/
 Updated: 2026-12-29
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 213 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 215 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,11 +11,43 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-213 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 807 are still being dated.
+215 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 807 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Evidence added · Practical measures
+
+### When a cooling measure helps, and when it can make a room hotter
+
+Added 29 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingInsulation cooled one school when night air came in, and heated the same school when it did not. Cooling options now sets both sides next to each other for seven common measures.
+
+ReviewEach figure comes from one building, shelter or study, and its words were found in the source. They show direction, not what another building will do.
+
+[Check a measure](https://commonshade.asia/cooling-options/#passive-when)
+[Who does what in a school](https://commonshade.asia/solutions/together/#school-roles)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=When%20a%20cooling%20measure%20helps%2C%20and%20when%20it%20can%20make%20a%20room%20hotter&ref=g-when-cooling-helps#way-share)
+
+Plan or guidance added · Practical measures
+
+### From a budget line to a cooler night
+
+Added 29 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingA roof that has been painted is not yet a person protected. The plan page now asks what the city's other plans do to heat, and what record joins money spent to people kept safe.
+
+- Heat action plans
+
+ReviewThe questions were tried on plans in United States cities. Most benefit figures come from models, not from money counted after a hot season.
+
+[Ask the four questions](https://commonshade.asia/plan/#other-plans)
+[From money spent to people protected](https://commonshade.asia/plan/#money-to-people)[How to read a benefit figure](https://commonshade.asia/heat-economic-risk/#benefit-figure)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://commonshade.asia/join/?about=From%20a%20budget%20line%20to%20a%20cooler%20night&ref=g-plan-money-to-people#way-share)
 
 Practical experience contributed · Practical measures
 
@@ -5530,7 +5562,7 @@ Know something that would improve this? [Share evidence, experience or a correct
 
 Question opened · Evidence
 
-### A learning agenda: the questions the evidence has not yet answered (64 questions)
+### A learning agenda: the questions the evidence has not yet answered (65 questions)
 
 Added 31 October 2026 · Questions drawn from the limits studies state: dates vary; each source shows its own
 

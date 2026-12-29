@@ -1,6 +1,6 @@
 Title: Shaded thermal mass with a heat-rejection strategy
 Address: https://commonshade.asia/solutions/passive_thermal_mass/
-Updated: 2026-12-27
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Dense materials absorb and release heat slowly, reducing or delaying temperature swings.
@@ -111,6 +111,8 @@ Transfer storage/discharge logic rather than Australian design costs. The Jodhpu
 Related practical actions: [Homes](https://commonshade.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://commonshade.asia/practical/#practical-work) · [Schools and childcare](https://commonshade.asia/practical/#practical-schools)
 
 [What to check here](https://commonshade.asia/plan/field-check/?solution=passive_thermal_mass)
+
+**Does it suit this climate and this building?** [When each measure helps, and when it can hold heat in](https://commonshade.asia/cooling-options/#passive-when).
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

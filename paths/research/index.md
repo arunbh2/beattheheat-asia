@@ -1,6 +1,6 @@
 Title: Journalists and researchers: a path through Common Shade
 Address: https://commonshade.asia/paths/research/
-Updated: 2026-12-21
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > How heat is reported, the evidence behind every claim, and the open questions. A guided path for journalists and researchers.
@@ -45,7 +45,7 @@ Every consequence of heat and every link between them, each with its evidence.
 
 ## [How sure are we, and what is still unknown?](https://commonshade.asia/evidence-map/)
 
-Every study graded by kind, cycle by cycle, and 65 questions nobody has answered yet.
+Every study graded by kind, cycle by cycle, and 66 questions nobody has answered yet.
 
 **Read first:** [Questions nobody has answered yet](https://commonshade.asia/evidence-map/#questions)
 

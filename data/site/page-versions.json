@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "87cd26fb891e41e9",
+  "hash": "8954c85b0ad11579",
   "changed": "2026-12-29",
-  "t": "b3099c7b25d73680"
+  "t": "36644181b2a5843f"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -17010,7 +17010,7 @@
   "t": "3395157f12e24eb7"
  },
  "/actions/": {
-  "hash": "cf0ae3f4c49f56c3",
+  "hash": "de1a94d63da9f8f9",
   "changed": "2026-12-29",
   "t": "003d2b8a322605fe"
  },
@@ -17335,7 +17335,7 @@
   "t": "2fbd6bd56ad0c56f"
  },
  "/cities/delhi/": {
-  "hash": "085402ec89e41b38",
+  "hash": "7a2bc803afdff4b1",
   "changed": "2026-12-29",
   "t": "bd66772cc9f47e67"
  },
@@ -17480,9 +17480,9 @@
   "t": "066c34315749f204"
  },
  "/cooling-options/": {
-  "hash": "f024f92a419be3c4",
-  "changed": "2026-12-20",
-  "t": "13d65053d3472644"
+  "hash": "a484e1a2b4b59d6e",
+  "changed": "2026-12-29",
+  "t": "88b0d9f699934dd1"
  },
  "/corrections/": {
   "hash": "be6ef3ee7a979159",
@@ -17545,14 +17545,14 @@
   "t": "ed3da2453d016be6"
  },
  "/evidence-map/": {
-  "hash": "5f2830426b5d7026",
+  "hash": "bb12c839ea8789aa",
   "changed": "2026-12-29",
-  "t": "334560e425679dbb"
+  "t": "d32a9b201e8a5370"
  },
  "/evidence/": {
-  "hash": "aa836a5a203f2a44",
-  "changed": "2026-12-22",
-  "t": "e4ab90c3e22f0bb2"
+  "hash": "d472acd6b4d36c28",
+  "changed": "2026-12-29",
+  "t": "36ff01d6ef6b3b47"
  },
  "/evidence/heat-taxonomy/": {
   "hash": "6f058e2da000afba",
@@ -19035,9 +19035,9 @@
   "t": "b1b969395a8fe073"
  },
  "/for-ai/": {
-  "hash": "ed177bc758b47aeb",
+  "hash": "ee942c2f24fd0b00",
   "changed": "2026-12-29",
-  "t": "f4080a2921adc307"
+  "t": "91fbe8605b934008"
  },
  "/fund/": {
   "hash": "44fd0e53665e860a",
@@ -19180,9 +19180,9 @@
   "t": "b5b500cee61b66b2"
  },
  "/fund/public-finance/": {
-  "hash": "70ef4d8ae7a3ef83",
+  "hash": "112be681618d5833",
   "changed": "2026-12-29",
-  "t": "145c6814c6f92cd6"
+  "t": "46c5618f63fede6a"
  },
  "/glossary/": {
   "hash": "cbf69f143587a786",
@@ -19190,9 +19190,9 @@
   "t": "098c759f5ab56a8b"
  },
  "/growing/": {
-  "hash": "55bc53a2cac9d280",
+  "hash": "47d1b6c141676309",
   "changed": "2026-12-29",
-  "t": "a6ff43bf8286e418"
+  "t": "544c76fa1717526c"
  },
  "/guide/": {
   "hash": "a09fc79b1500d811",
@@ -19215,14 +19215,14 @@
   "t": "d8a3856b2ab7bb42"
  },
  "/heat-assembly/": {
-  "hash": "b6633e7f9db9894b",
+  "hash": "38f729ca1bddc91a",
   "changed": "2026-12-13",
   "t": "bce5c774ef498f47"
  },
  "/heat-economic-risk/": {
-  "hash": "468cac44b4c7e537",
-  "changed": "2026-12-26",
-  "t": "e1823d17eef738dc"
+  "hash": "ee6e2cccc82fef7c",
+  "changed": "2026-12-29",
+  "t": "12885d272a8f0bc1"
  },
  "/heat-economy/": {
   "hash": "41cad979aff06fd0",
@@ -20253,7 +20253,7 @@
   "t": "d5f40ca58368c0a0"
  },
  "/heat-network/": {
-  "hash": "0f5fc3c9215c0d34",
+  "hash": "6bee5cc7f3fff991",
   "changed": "2026-12-29",
   "t": "c730891fc9817454"
  },
@@ -20488,9 +20488,9 @@
   "t": "84260a30d848ed3b"
  },
  "/home-is-also-the-workplace/": {
-  "hash": "b75ee179922dee44",
-  "changed": "2026-12-27",
-  "t": "4beafbaecffe9f28"
+  "hash": "e5633186121c357c",
+  "changed": "2026-12-29",
+  "t": "6acc17e3a1569431"
  },
  "/how-heat-became-visible/": {
   "hash": "7e676883564528a5",
@@ -20528,7 +20528,7 @@
   "t": "e23ab9ced124e33d"
  },
  "/live-through-a-heatwave/": {
-  "hash": "3e59a3e584d5c1e7",
+  "hash": "553e3c7b3182da3d",
   "changed": "2026-12-13",
   "t": "3c93f17a0283637b"
  },
@@ -21113,7 +21113,7 @@
   "t": "ec2f7be913d5cc45"
  },
  "/my/": {
-  "hash": "8f48bebd02457adb",
+  "hash": "6fe2734c2d70afe9",
   "changed": "2026-12-28",
   "t": "1d0ce4b4e731623d"
  },
@@ -21422,9 +21422,9 @@
   "t": "a53b52868e57ec20"
  },
  "/paths/funder/": {
-  "hash": "d62ee809b0938cb7",
-  "changed": "2026-12-21",
-  "t": "b05d25dc4a090197"
+  "hash": "03da24581e8507fc",
+  "changed": "2026-12-29",
+  "t": "850119d10c3b008e"
  },
  "/paths/health/": {
   "hash": "7515e4902dde7982",
@@ -21437,9 +21437,9 @@
   "t": "6e8abba63660ff97"
  },
  "/paths/research/": {
-  "hash": "fee5fa3dbcc9045f",
-  "changed": "2026-12-21",
-  "t": "cd16b91b73cc662a"
+  "hash": "d1c0427fb3ca6958",
+  "changed": "2026-12-29",
+  "t": "b88c186962271e51"
  },
  "/paying-for-protection/": {
   "hash": "94d840d3a18b5427",
@@ -21447,12 +21447,12 @@
   "t": "e9b4d420400a026f"
  },
  "/paying-when-heat-strikes/": {
-  "hash": "81a0f0645b86adc5",
+  "hash": "3c7d6db0be48192d",
   "changed": "2026-12-21",
   "t": "055b6cb94379662f"
  },
  "/paying-when-heat-strikes/insurance/": {
-  "hash": "b0a90657d1efdfce",
+  "hash": "e99d91cf4c364f0d",
   "changed": "2026-12-27",
   "t": "7001200449c72e97"
  },
@@ -21482,17 +21482,17 @@
   "t": "985246fb0a66bfda"
  },
  "/paying-when-heat-strikes/insurance/tools/": {
-  "hash": "aca9a171662dfd10",
+  "hash": "1ea8fcc84c656001",
   "changed": "2026-12-17",
   "t": "a1962d8ae03034aa"
  },
  "/plan/": {
-  "hash": "15a62c98738e2eb3",
+  "hash": "807fc190a0a0120c",
   "changed": "2026-12-29",
-  "t": "600f099c68f6aa6d"
+  "t": "a5958e491a80482f"
  },
  "/plan/field-check/": {
-  "hash": "4063293b1f87a021",
+  "hash": "50149113eb697c6a",
   "changed": "2026-12-27",
   "t": "66b7e8cc0e9ef4ad"
  },
@@ -21502,7 +21502,7 @@
   "t": "c193cfdc729f7aad"
  },
  "/plan/investment/compare/": {
-  "hash": "e6dac2c0f2d363ec",
+  "hash": "82066e79333c3581",
   "changed": "2026-12-22",
   "t": "ba16cd9419602f30"
  },
@@ -21567,7 +21567,7 @@
   "t": "762f0836798d125d"
  },
  "/plan/investment/warnings/": {
-  "hash": "c9c9753d31cddeff",
+  "hash": "c74683a747a9677f",
   "changed": "2026-12-27",
   "t": "ef9c5c3f48b2a6ad"
  },
@@ -22337,7 +22337,7 @@
   "t": "022c2b4609128d69"
  },
  "/rest-without-losing-income/": {
-  "hash": "4bdf4e849095336c",
+  "hash": "b5bab6f3a5185040",
   "changed": "2026-12-29",
   "t": "6201656b28dc9368"
  },
@@ -22352,7 +22352,7 @@
   "t": "ab4ed29cddc4a4ab"
  },
  "/signals/": {
-  "hash": "38aa774d103a8a0e",
+  "hash": "bf5d2c8c455dd59d",
   "changed": "2026-12-29",
   "t": "f1ad153882cda9e5"
  },
@@ -22402,9 +22402,9 @@
   "t": "bebcefb2a62e4e12"
  },
  "/solutions/active_direct_evaporative_cooler/": {
-  "hash": "c0f78445b9ea4a92",
-  "changed": "2026-12-27",
-  "t": "0d9b6270a4e3121d"
+  "hash": "50eaad38f11586a8",
+  "changed": "2026-12-29",
+  "t": "2bbdb3234d6ce256"
  },
  "/solutions/active_efficient_inverter_room_ac/": {
   "hash": "8837a9df5fc47263",
@@ -22737,9 +22737,9 @@
   "t": "f59844b21f046fac"
  },
  "/solutions/passive_cool_roof_coating/": {
-  "hash": "902ed22c9336435c",
-  "changed": "2026-12-27",
-  "t": "ca067dcb3ce023a0"
+  "hash": "0ab40ddc5b562fdd",
+  "changed": "2026-12-29",
+  "t": "71803a151f453bff"
  },
  "/solutions/passive_cool_roof_membrane/": {
   "hash": "a6c72a3b33cc70e9",
@@ -22842,9 +22842,9 @@
   "t": "9305342f238f5dab"
  },
  "/solutions/passive_night_flushing/": {
-  "hash": "c8e253993f433d4e",
-  "changed": "2026-12-27",
-  "t": "328eb54b2c53f404"
+  "hash": "3f0ee995623fe1cc",
+  "changed": "2026-12-29",
+  "t": "dfd274a5611cf07b"
  },
  "/solutions/passive_organic_soil_mulch/": {
   "hash": "4f7e52b76995055c",
@@ -22892,9 +22892,9 @@
   "t": "32ba611ff04065f4"
  },
  "/solutions/passive_roof_bulk_insulation/": {
-  "hash": "aef459d5817b9e93",
-  "changed": "2026-12-27",
-  "t": "9b643e11f1f4187c"
+  "hash": "f120264b12c92b87",
+  "changed": "2026-12-29",
+  "t": "4461531184e7a867"
  },
  "/solutions/passive_schoolyard_greening/": {
   "hash": "f336dc04df36671e",
@@ -22932,9 +22932,9 @@
   "t": "9db000da19c577ee"
  },
  "/solutions/passive_thermal_mass/": {
-  "hash": "49add1b64d51461e",
-  "changed": "2026-12-27",
-  "t": "743fd0951e26c456"
+  "hash": "12019d811d7e0e8e",
+  "changed": "2026-12-29",
+  "t": "57fe45b52eec4442"
  },
  "/solutions/passive_urban_parks/": {
   "hash": "1476d22739109e2f",
@@ -23167,14 +23167,14 @@
   "t": "9bf67532138a27e7"
  },
  "/solutions/together/": {
-  "hash": "3f131525b986e287",
-  "changed": "2026-12-27",
-  "t": "fbb847a13d9629ac"
+  "hash": "d48833c2574109ef",
+  "changed": "2026-12-29",
+  "t": "77e62380cdecc7ba"
  },
  "/sources/": {
-  "hash": "455eb198a8bd2f47",
+  "hash": "81208735a4ca1ee4",
   "changed": "2026-12-29",
-  "t": "857ee41e69aa7512"
+  "t": "bd338d079303d541"
  },
  "/sources/open-data/": {
   "hash": "533a0b743b24f916",
@@ -23212,9 +23212,9 @@
   "t": "59888237f9e3379d"
  },
  "/understand/food-and-agriculture/": {
-  "hash": "fa31c3658481b31e",
-  "changed": "2026-12-27",
-  "t": "aff75c5fde9e7b87"
+  "hash": "531760afb98d9fee",
+  "changed": "2026-12-29",
+  "t": "0be65c18587e7c8a"
  },
  "/use-with-ai/": {
   "hash": "6a0b73611039878b",
@@ -23287,9 +23287,9 @@
   "t": "f5c38adede851f6b"
  },
  "/who-is-at-risk/": {
-  "hash": "3437bf2cac546b0c",
-  "changed": "2026-12-19",
-  "t": "7cb260b839c71147"
+  "hash": "397354107af49732",
+  "changed": "2026-12-29",
+  "t": "b457adc18297c71b"
  },
  "/worked-plans/": {
   "hash": "74edcaeb556d0bee",

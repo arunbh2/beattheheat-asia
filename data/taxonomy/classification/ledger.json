@@ -936,16 +936,16 @@
     {
      "n": 6,
      "first": "st-ahmedabad-deaths",
-     "last": "w3a-pmi-medan",
+     "last": "w3a-ilo-lk",
      "count": 25,
-     "hash": "fe2a6265714a1e17"
+     "hash": "dfcb0a4012b5c4cc"
     },
     {
      "n": 7,
-     "first": "w3a-slycan",
+     "first": "w3a-mc-np",
      "last": "w3f-hera-eval",
-     "count": 4,
-     "hash": "3d2e76cd8d2058ea"
+     "count": 6,
+     "hash": "81869eb4567efd97"
     }
    ],
    "records": {
@@ -1084,6 +1084,8 @@
     "st-sleep-review": "9a742cd973ecbca5",
     "st-work-umbrella": "ca3840597348c463",
     "st-working-age": "4dec97d96d2ca618",
+    "uh-fao-unjust": "ce3d659b01cd3ec7",
+    "uh-ghhin-plans": "a1bb87bad8711d6e",
     "url:https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx": "4155d119e3db73e2",
     "url:https://ntrs.nasa.gov/citations/20180003614": "01aa2528983c9a8a",
     "url:https://pmc.ncbi.nlm.nih.gov/articles/PMC10329802/": "ac767a213ee6a279",
@@ -2881,8 +2883,8 @@
      "n": 3,
      "first": "q-paid-rest-uptake",
      "last": "q-waste-heat",
-     "count": 14,
-     "hash": "2c31722c82dfc5f8"
+     "count": 15,
+     "hash": "cfb895d3fb2215ad"
     }
    ],
    "records": {
@@ -2949,6 +2951,7 @@
     "q-street-trees": "01042711cdbc5ec8",
     "q-successive-shocks": "c72c57023f146867",
     "q-uncounted": "3b2e4dca8ce86736",
+    "q-warning-results-elsewhere": "9e222bc3fd31a140",
     "q-waste-heat": "3df3f945808b96b3"
    }
   },

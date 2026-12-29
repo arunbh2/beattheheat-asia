@@ -1,5 +1,5 @@
 {
- "about": "Every study on Common Shade's evidence map: 217 studies in 232 rows, one row per study and cycle, graded by kind from each study's own description. It grades the knowledge, never a country, city or organisation.",
+ "about": "Every study on Common Shade's evidence map: 219 studies in 234 rows, one row per study and cycle, graded by kind from each study's own description. It grades the knowledge, never a country, city or organisation.",
  "licence": "CC BY 4.0",
  "fields": [
   "cycle",
@@ -1063,6 +1063,20 @@
    "url": "https://doi.org/10.1186/s13561-026-00840-x",
    "limit": "Largely model-based evaluations; results depend on discounting, targeting and whether deaths avoided are valued.",
    "bib": "@misc{sabater2026,\n  title = {Economic evaluation of adaptation interventions to reduce the adverse health effects of temperature extremes: a systematic review},\n  author = {{Sabater Mezquita et al., Health Economics Review}},\n  year = {2026},\n  howpublished = {\\url{https://doi.org/10.1186/s13561-026-00840-x}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
+  },
+  {
+   "cycle": "reactive",
+   "cycle_name": "The reactive-spending loop",
+   "title": "An assessment of heat action plans: global standards, good practices and partnerships",
+   "by": "Global Heat Health Information Network",
+   "year": "2025",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "yes",
+   "where": "Australia, Canada, France, India, the United Kingdom and the United States",
+   "url": "https://heathealth.info/wp-content/uploads/Assessment-of-Heat-Action-Plans-3.pdf",
+   "limit": "Reads what published plans say, not what was carried out or whether fewer people fell ill. No public plan was identified for the other six countries at the time.",
+   "bib": "@misc{global2025,\n  title = {An assessment of heat action plans: global standards, good practices and partnerships},\n  author = {{Global Heat Health Information Network}},\n  year = {2025},\n  howpublished = {\\url{https://heathealth.info/wp-content/uploads/Assessment-of-Heat-Action-Plans-3.pdf}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
   },
   {
    "cycle": "invisible",
@@ -3233,6 +3247,20 @@
    "url": "https://doi.org/10.1007/s40572-025-00520-8",
    "limit": "Reviews overlap in the studies they include; most designs are observational.",
    "bib": "@misc{nath2026,\n  title = {An Umbrella Review of Systematic Reviews and Meta-Analyses on Occupational Heat Exposure, Health Risks, and Productivity Losses Globally},\n  author = {{Nath et al., Current Environmental Health Reports}},\n  year = {2026},\n  howpublished = {\\url{https://doi.org/10.1007/s40572-025-00520-8}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
+  },
+  {
+   "cycle": "poverty",
+   "cycle_name": "The poverty–heat trap",
+   "title": "The unjust climate: measuring the impacts of climate change on rural poor, women and youth",
+   "by": "FAO",
+   "year": "2024",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "no",
+   "where": "Rural areas of 24 low- and middle-income countries",
+   "url": "https://www.fao.org/3/cc9680en/cc9680en.pdf",
+   "limit": "Rural homes only, so it does not describe cities. The figures compare groups; they are not a total loss, and they come from surveys joined to climate records.",
+   "bib": "@misc{fao2024,\n  title = {The unjust climate: measuring the impacts of climate change on rural poor, women and youth},\n  author = {{FAO}},\n  year = {2024},\n  howpublished = {\\url{https://www.fao.org/3/cc9680en/cc9680en.pdf}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
   },
   {
    "cycle": "poverty",

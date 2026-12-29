@@ -100,6 +100,7 @@ module.exports = function build({ page, write, esc, ROOT }) {
 
   // ---------- /heat-economic-risk/ ----------
   /* d.now: the document at its current address, linked once it opened */ const docLine = d => { const r = G.get(d.now && G.passed(d.now) ? d.now : d.id); return r ? `<li>${ext(r.url, `<i>${esc(d.name)}</i>`)} <span class="sol-note">${esc(d.by)}</span></li>` : ""; };
+  const UH = require("./urban-heat-text.js");
   const econ = `
   <article class="container br wbh">
     <header class="br-head"><p class="eyebrow">Read for action · insurance, development finance and consulting</p>
@@ -108,7 +109,7 @@ module.exports = function build({ page, write, esc, ROOT }) {
     </header>
     <section class="br-s" id="documents"><h2>The documents</h2><ul class="br-ex">${Object.values(T.DOCS).map(docLine).join("")}</ul></section>
     <nav class="br-s" aria-label="On this page"><ul class="sol-bar">
-      <li><a href="#world">The world</a></li><li><a href="#growth">Growth</a></li><li><a href="#asia">Asia and the Pacific</a></li><li><a href="#india">India</a></li><li><a href="#insurance">Insurance and beside it</a></li><li><a href="#limits">Limits</a></li><li><a href="#references">Endnotes</a></li><li><a href="#imf-references">IMF references</a></li></ul></nav>
+      <li><a href="#world">The world</a></li><li><a href="#growth">Growth</a></li><li><a href="#asia">Asia and the Pacific</a></li><li><a href="#india">India</a></li><li><a href="#insurance">Insurance and beside it</a></li>${UH.shown.benefit() ? `<li><a href="#${UH.BLOCKS.benefit.id}">Reading a benefit figure</a></li>` : ""}<li><a href="#limits">Limits</a></li><li><a href="#references">Endnotes</a></li><li><a href="#imf-references">IMF references</a></li></ul></nav>
     ${section("world", "The world, as the insurance report finds", "", T.ECON_WORLD)}
     ${section("growth", "What heat does to growth", "From two IMF working papers, which describe research in progress in their authors' views.", T.ECON_GROWTH)}
     ${section("asia", "Asia and the Pacific", "From the World Economic Forum story written with the Asian Development Bank.", T.ECON_ASIA)}
@@ -117,6 +118,7 @@ module.exports = function build({ page, write, esc, ROOT }) {
     ${T.gate(T.SECURITY).shown.length ? `<section class="br-s" id="security"><h2>How security institutions read it</h2>
       <div class="cs-note cs-note--limit"><p class="cs-note__label">A labelled note: their framing, not Common Shade's</p><ul>${T.gate(T.SECURITY).shown.map(c => `<li>${esc(c.text)}</li>`).join("")}</ul><p>${esc(T.SECURITY_NOTE)}</p>
       <p class="sol-note">${[["hr2-nie-2021", "National Intelligence Estimate (2021, PDF)"], ["hr2-army-2022", "Army University Press (2022, PDF)"]].filter(([id]) => T.gate(T.SECURITY).shown.some(c => c.src.includes(id))).map(([id, l]) => ext(G.get(id).url, esc(l))).join(" · ")}</p></div></section>` : ""}
+    ${UH.html.benefit()}
     <section class="br-s" id="go"><h2>Where to go from here</h2><p>${T.ECON_LINKS.map(link).join(" · ")}</p></section>
     <section class="br-s" id="limits"><h2>Limits</h2><div class="cs-note cs-note--limit"><p class="cs-note__label">How to read these figures</p><ul>${T.ECON_LIMITS.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div></section>
     ${refsSection("wef", "The insurance report's endnotes, each with its own check (an endnote repeating an earlier one is listed once).")}

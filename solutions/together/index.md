@@ -1,6 +1,6 @@
 Title: Measures that work together
 Address: https://commonshade.asia/solutions/together/
-Updated: 2026-12-27
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Solutions from the library grouped by what each does in one setting, starting with schools: an editorial reading, not new solutions.
@@ -112,6 +112,30 @@ When heat closes a school, learning continues only if materials and contact are 
 Plans, work and moneyDry and humid heatOfficial guidance or data
 
 When in-person learning cannot safely continue, provide an accessible alternative and a return plan.
+
+### Who does what before, during and after heat
+
+A school's heat plan works through people, inside and outside the gate. These roles are shortened from guidance by the Coalition for Disaster Resilient Infrastructure.
+
+**Before the hot season**
+
+- School leaders: put heat in the school's safety plan, with roles, local thresholds and a check before summer.
+- Teachers: name heat monitors, look after first aid kits and practise drills that include every child.
+- Parents: join the school's heat committee and agree how timings could change.
+- City, health and finance offices: put up gauges, provide shade, water and small grants, and share health data and thresholds.
+
+**On hot days**
+
+- Teachers: move hard exercise, keep water breaks, teach in the shade, and note temperature, symptoms and who is absent.
+- Students: keep to water breaks and look out for one another.
+- Parents: follow alerts, and send water, safe food and light clothing.
+- City and health offices: send alerts to schools and keep the ambulance link working.
+
+**Afterwards**
+
+- Everyone: write down what happened, change the plan, arrange catch-up lessons and emotional support, and finish repairs before the next summer.
+
+These are practices the guidance recommends. It does not report a test of whether they reduced illness or missed lessons. [CDRI, Heat smart schools, 2025 (PDF, p. 18 and 30 to 33)](https://dymez6ioe12by.cloudfront.net/media/wp-content/uploads/2025/11/12150339/Heat-Smart-Schools_Guidance-Document.pdf)
 
 [Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/)
 

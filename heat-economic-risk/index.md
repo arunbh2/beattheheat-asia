@@ -1,6 +1,6 @@
 Title: Heat as an economic risk, read for action
 Address: https://commonshade.asia/heat-economic-risk/
-Updated: 2026-12-26
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Heat as an economic risk, read for action: a World Economic Forum report on insuring against extreme heat, two IMF working papers on heat and growth, an Asia-Pacific story with the Asian Development Bank, and two McKinsey studies of India's heat and adaptation costs, with each figure in its own frame and every endnote checked.
@@ -87,6 +87,19 @@ A labelled note: their framing, not Common Shade's
 Security institutions are another audience reading the same warming. These documents say little about heat itself, and Common Shade does not adopt their framing of countries as risks; they are noted here so readers know how heat enters those conversations.
 
 [Army University Press (2022, PDF)](https://www.govinfo.gov/content/pkg/GOVPUB-D110-PURL-gpo216189/pdf/GOVPUB-D110-PURL-gpo216189.pdf)
+
+## How to read a benefit figure
+
+"Every 1 spent returns 10" can be true and still mislead. Six questions to ask before a figure goes into a budget note.
+
+- **How wide is the range?** A World Bank rapid review of more than 60 case studies found warning systems returning from 11 to over 1,800 for each 1 spent. The report ties the spread to assumptions and to how benefits are valued. [World Bank, Europe and Central Asia, PDF p. 103](https://documents1.worldbank.org/curated/en/099062325172010940/pdf/P500641-44dd85ad-548c-4043-acf4-abcd02a81147.pdf)
+- **What is being valued?** A 2026 review of 17 economic evaluations found returns of about 2 to 3 when only illness was counted, and from tens to thousands when lives saved were given a money value. Where lives were valued, they made up most of the benefit. [Health Economics Review, 2026](https://doi.org/10.1186/s13561-026-00840-x)
+- **Over how many years?** In the same review, workplace measures returned less than they cost in the first years, and more than they cost over longer periods. [Health Economics Review, 2026](https://doi.org/10.1186/s13561-026-00840-x)
+- **Whose saving is it?** The review notes that studies written for society as a whole often count work, energy or the environment, while studies written for a health service leave these out. [Health Economics Review, 2026, full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13846328/)
+- **What came out below 1?** Four of its six studies of greening, reflective or planted surfaces had at least one central estimate where costs were higher than benefits. [Health Economics Review, 2026](https://doi.org/10.1186/s13561-026-00840-x) In the World Bank review, heat-proofing power lines or railways often returned less than it cost. A service that keeps running can still matter for reasons the sum leaves out. [World Bank, Europe and Central Asia, PDF p. 103](https://documents1.worldbank.org/curated/en/099062325172010940/pdf/P500641-44dd85ad-548c-4043-acf4-abcd02a81147.pdf)
+- **Was it measured or modelled?** Most of these figures come from models and simulations, not from money counted after a hot season. [Health Economics Review, 2026](https://doi.org/10.1186/s13561-026-00840-x)
+
+A ratio above 1 means the study counted more benefit than cost. It is not a return that a city or an investor can expect, and figures from different studies cannot be ranked against each other.
 
 ## Where to go from here
 

@@ -1,0 +1,272 @@
+[
+ {
+  "id": "uhInsGood",
+  "page": "cooling",
+  "src": "uh-oxfam-passive",
+  "text": "Hot, dry places with cool nights, when windows open after dark. In a two-storey school in Riyadh, 1.9 °C cooler on average."
+ },
+ {
+  "id": "uhInsBad",
+  "page": "cooling",
+  "src": "uh-oxfam-passive",
+  "text": "When the building stays shut at night. In the same school, 1.3 °C hotter, because the day's heat could not leave."
+ },
+ {
+  "id": "uhInsHumid",
+  "page": "cooling",
+  "src": "uh-oxfam-passive",
+  "text": "In hot, humid places the guide finds it does much less."
+ },
+ {
+  "id": "uhMassGood",
+  "page": "cooling",
+  "src": "uh-oxfam-passive",
+  "text": "Places where nights are much cooler than days, with night air let in. In the Riyadh school, 1.6 °C cooler on average."
+ },
+ {
+  "id": "uhMassBad",
+  "page": "cooling",
+  "src": "uh-oxfam-passive",
+  "text": "Without night air it made no difference there."
+ },
+ {
+  "id": "uhMassHumid",
+  "page": "cooling",
+  "src": "uh-oxfam-passive",
+  "text": "Where nights stay warm and damp, the guide favours light, breathable, shaded walls and roofs."
+ },
+ {
+  "id": "uhNightGood",
+  "page": "cooling",
+  "src": "uh-oxfam-passive",
+  "text": "Whenever it is cooler outside than in. Opening by temperature works better than opening by the clock, the guide says, above all in crowded rooms such as clinic wards."
+ },
+ {
+  "id": "uhNightBad",
+  "page": "cooling",
+  "src": "uh-oxfam-passive",
+  "text": "On humid nights it removes less heat and can draw damp air in. Where safety or insects keep windows shut, the guide suggests bars and mosquito mesh."
+ },
+ {
+  "id": "uhEvapGood",
+  "page": "cooling",
+  "src": "uh-oxfam-passive",
+  "text": "Hot, dry air, with water to spare. In shelters tested at Azraq camp in Jordan, a solar-powered desert cooler lowered the average by 2.4 °C."
+ },
+ {
+  "id": "uhEvapBad",
+  "page": "cooling",
+  "src": "uh-oxfam-passive",
+  "text": "Too much moisture brings mould, which the guide calls especially hazardous in clinics. A cooler that is not looked after can breed mosquitoes."
+ },
+ {
+  "id": "uhEvapHumid",
+  "page": "cooling",
+  "src": "uh-oxfam-passive",
+  "text": "In very humid air little water evaporates, so it cools little."
+ },
+ {
+  "id": "uhPaintGood",
+  "page": "cooling",
+  "src": "uh-oxfam-passive",
+  "text": "Roofs and walls in strong sun. In a study of a prefabricated building, painting roof and walls took 1.2 °C off the hottest hours in Mumbai."
+ },
+ {
+  "id": "uhPaintBad",
+  "page": "cooling",
+  "src": "uh-oxfam-passive",
+  "text": "In an air-conditioned seminar room in Malaysia a white roof changed the temperature by 0.11 °C, against 0.81 °C for wall insulation."
+ },
+ {
+  "id": "uhCoverGood",
+  "page": "cooling",
+  "src": "uh-oxfam-passive",
+  "text": "Shade over a wall or roof in direct sun, with a gap so hot air can leave, and air moving through the room."
+ },
+ {
+  "id": "uhCoverBad",
+  "page": "cooling",
+  "src": "uh-oxfam-passive",
+  "text": "A plastic sheet fixed tight against the walls to keep rain out traps humidity inside."
+ },
+ {
+  "id": "uhPaveBad",
+  "page": "cooling",
+  "src": "uh-wb-lac",
+  "text": "Where many people walk at midday: in some settings the ground sends heat back up at them."
+ },
+ {
+  "id": "uhPaveGood",
+  "page": "cooling",
+  "src": "uh-wb-lac",
+  "text": "Roads and yards with few people on foot in the middle of the day."
+ },
+ {
+  "id": "uhPirsHow",
+  "page": "plan-others",
+  "src": "uh-pirs-heat",
+  "text": "The method, called the Plan Integration for Resilience Scorecard for Heat, was tried in five United States cities: Baltimore, Boston, Fort Lauderdale, Houston and Seattle."
+ },
+ {
+  "id": "uhPirsBoston",
+  "page": "plan-others",
+  "src": "uh-pirs-heat",
+  "text": "Boston's plans held more than 100 policies likely to affect heat. Reading them together, the team judged 66 likely to cool the city and one likely to warm it."
+ },
+ {
+  "id": "uhPirsUnknown",
+  "page": "plan-others",
+  "src": "uh-pirs-heat",
+  "text": "For 37 policies the words did not say enough to tell. The areas given most attention were not always the hottest, or home to the people with least protection."
+ },
+ {
+  "id": "uhApaTogether",
+  "page": "plan-others",
+  "src": "uh-apa-heat",
+  "text": "How plans work together, and which mix protects people best, is still listed as a research question by the American Planning Association."
+ },
+ {
+  "id": "uhChainWhen",
+  "page": "plan-results",
+  "src": "uh-wb-handbook",
+  "text": "The World Bank's handbook suggests a first look no sooner than six months after the plan is approved, then at least once a year. Lining it up with the budget review can help."
+ },
+ {
+  "id": "uhChainWhat",
+  "page": "plan-results",
+  "src": "uh-wb-handbook",
+  "text": "The four links follow the handbook's own order: inputs, outputs, outcomes and impact. The examples here are Common Shade's, and illustrative."
+ },
+ {
+  "id": "uhBenRange",
+  "page": "benefit",
+  "src": "uh-wb-eca",
+  "text": "A World Bank rapid review of more than 60 case studies found warning systems returning from 11 to over 1,800 for each 1 spent. The report ties the spread to assumptions and to how benefits are valued."
+ },
+ {
+  "id": "uhBenValued",
+  "page": "benefit",
+  "src": "st-econ-adaptation",
+  "text": "A 2026 review of 17 economic evaluations found returns of about 2 to 3 when only illness was counted, and from tens to thousands when lives saved were given a money value. Where lives were valued, they made up most of the benefit."
+ },
+ {
+  "id": "uhBenWhen",
+  "page": "benefit",
+  "src": "st-econ-adaptation",
+  "text": "In the same review, workplace measures returned less than they cost in the first years, and more than they cost over longer periods."
+ },
+ {
+  "id": "uhBenWhose",
+  "page": "benefit",
+  "src": "uh-econ-full",
+  "text": "Whose saving is it? The review notes that studies written for society as a whole often count work, energy or the environment, while studies written for a health service leave these out."
+ },
+ {
+  "id": "uhBenMixed",
+  "page": "benefit",
+  "src": "st-econ-adaptation",
+  "text": "Four of its six studies of greening, reflective or planted surfaces had at least one central estimate where costs were higher than benefits."
+ },
+ {
+  "id": "uhBenGrid",
+  "page": "benefit",
+  "src": "uh-wb-eca",
+  "text": "In the World Bank review, heat-proofing power lines or railways often returned less than it cost. A service that keeps running can still matter for reasons the sum leaves out."
+ },
+ {
+  "id": "uhBenModel",
+  "page": "benefit",
+  "src": "st-econ-adaptation",
+  "text": "Most of these figures come from models and simulations, not from money counted after a hot season."
+ },
+ {
+  "id": "uhSchLead",
+  "page": "schools",
+  "src": "uh-cdri-schools",
+  "text": "School leaders: put heat in the school's safety plan, with roles, local thresholds and a check before summer."
+ },
+ {
+  "id": "uhSchTeachB",
+  "page": "schools",
+  "src": "uh-cdri-schools",
+  "text": "Teachers: name heat monitors, look after first aid kits and practise drills that include every child."
+ },
+ {
+  "id": "uhSchParB",
+  "page": "schools",
+  "src": "uh-cdri-schools",
+  "text": "Parents: join the school's heat committee and agree how timings could change."
+ },
+ {
+  "id": "uhSchCityB",
+  "page": "schools",
+  "src": "uh-cdri-schools",
+  "text": "City, health and finance offices: put up gauges, provide shade, water and small grants, and share health data and thresholds."
+ },
+ {
+  "id": "uhSchTeachD",
+  "page": "schools",
+  "src": "uh-cdri-schools",
+  "text": "Teachers: move hard exercise, keep water breaks, teach in the shade, and note temperature, symptoms and who is absent."
+ },
+ {
+  "id": "uhSchStuD",
+  "page": "schools",
+  "src": "uh-cdri-schools",
+  "text": "Students: keep to water breaks and look out for one another."
+ },
+ {
+  "id": "uhSchParD",
+  "page": "schools",
+  "src": "uh-cdri-schools",
+  "text": "Parents: follow alerts, and send water, safe food and light clothing."
+ },
+ {
+  "id": "uhSchCityD",
+  "page": "schools",
+  "src": "uh-cdri-schools",
+  "text": "City and health offices: send alerts to schools and keep the ambulance link working."
+ },
+ {
+  "id": "uhSchAfter",
+  "page": "schools",
+  "src": "uh-cdri-schools",
+  "text": "Everyone: write down what happened, change the plan, arrange catch-up lessons and emotional support, and finish repairs before the next summer."
+ },
+ {
+  "id": "uhGapSize",
+  "page": "home",
+  "src": "uh-scorching-divide",
+  "text": "A modelled study of India, Nigeria and the United States finds that counting unpaid work raises the estimate of women's working time lost to heat by 260%, and men's by 76%."
+ },
+ {
+  "id": "uhGapRests",
+  "page": "home",
+  "src": "uh-scorching-divide",
+  "text": "What that gap rests on: how many hours each spends on unpaid work. The model gives women and men the same response to heat, and borrows United States job records for India and Nigeria, where no equal records exist. It is an estimate of time, not of wages lost."
+ },
+ {
+  "id": "uhFaoPoor",
+  "page": "food-and-agriculture",
+  "src": "uh-fao-unjust",
+  "text": "Across rural areas of 24 countries, FAO finds that heat stress costs poor households 5% of their income in an average year, relative to better-off ones. The survey covers rural homes only, so it does not describe cities."
+ },
+ {
+  "id": "uhFaoWomen",
+  "page": "record",
+  "src": "uh-fao-unjust",
+  "text": "The 8% is an average year in rural homes across 24 countries, measured against homes headed by men. It does not describe cities."
+ },
+ {
+  "id": "uhPlansSix",
+  "page": "record",
+  "src": "uh-ghhin-plans",
+  "text": "A reading of heat action plans in six countries."
+ },
+ {
+  "id": "uhGapStated",
+  "page": "record",
+  "src": "uh-samrc-brics",
+  "text": "A 2026 report names limited evaluation of heat plans in low- and middle-income countries as a research gap."
+ }
+]

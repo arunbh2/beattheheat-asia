@@ -1,6 +1,6 @@
 Title: Who extreme heat hits hardest | Common Shade
 Address: https://commonshade.asia/who-is-at-risk/
-Updated: 2026-12-19
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > The same heatwave lands differently. Who is harmed depends on how exposed people are and what stands between them and safety.
@@ -62,6 +62,8 @@ At the International Rice Research Institute’s farm in the Philippines, rice y
 In India, crop-damaging heat in the growing season is linked to more suicides; warming over 30 years is estimated to account for 59,300. [Carleton, PNAS, 2017: crop-damaging temperatures increase suicide rates in India](https://pubmed.ncbi.nlm.nih.gov/28760983/)
 
 On 25 April 2024, the UN reported drought in 41 Philippine provinces during a hot, dry spell, as FAO and partners activated anticipatory action in Isabela and Bangsamoro. [United Nations in the Philippines, 25 April 2024](https://philippines.un.org/en/267032-un-calls-increased-support-climate-resilience-philippines-drought-wreaks-havoc)
+
+Across rural areas of 24 countries, FAO finds that heat stress costs poor households 5% of their income in an average year, relative to better-off ones. The survey covers rural homes only, so it does not describe cities. [FAO, 2024, PDF p. 15](https://www.fao.org/3/cc9680en/cc9680en.pdf)
 
 **What helps:** [Crop insurance and fair credit](https://commonshade.asia/actions/#farmcredit), [Keep water in the soil](https://commonshade.asia/actions/#soilwater), [Smart irrigation and groundwater rules](https://commonshade.asia/actions/#irrigate), [Social protection floors](https://commonshade.asia/actions/#socialprotection), [Mental health in heat plans](https://commonshade.asia/actions/#mindheat)
 
@@ -150,6 +152,8 @@ Personal sensors worn by women aged 40 to 79 in rural Tamil Nadu sometimes read 
 In April 2024, about 73,900 households in the Mekong Delta were short of water, and women and girls carried most of the extra fetching. [UNICEF Viet Nam, 27 April 2024](https://www.unicef.org/media/156076/file/Viet_Nam_Humanitarian_Situation_Report_No._01_%28drought%29_reporting_period__-27_April_2024.pdf)
 
 Among women garment workers in Phnom Penh, reported heat symptoms rose from 68% in cool months to 88% in hot months. [Chea et al., BMC Public Health, 2025](https://link.springer.com/article/10.1186/s12889-025-22787-0)
+
+The 8% is an average year in rural homes across 24 countries, measured against homes headed by men. It does not describe cities. [FAO, 2024, PDF p. 15](https://www.fao.org/3/cc9680en/cc9680en.pdf)
 
 **What helps:** [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash), [Social protection floors](https://commonshade.asia/actions/#socialprotection), [Heat action plans](https://commonshade.asia/actions/#hap), [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing), [Violence prevention in heat planning](https://commonshade.asia/actions/#safeathome)
 
