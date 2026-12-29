@@ -3074,7 +3074,7 @@
   // so they add nothing to the first view of the homepage
   let CITIES = [], cityById = {}, profilesPromise = null, cityDrawn = false, cityWanted = null;
   function loadProfiles() {
-    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=399").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
+    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=404").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
       .then(list => { CITIES = Array.isArray(list) ? list.filter(p => LIVE.some(c => c.id === p.id)) : []; cityById = Object.fromEntries(CITIES.map(p => [p.id, p])); if (!CITIES.length) throw new Error("no profiles"); return CITIES; })
       .catch(e => { profilesPromise = null; throw e; });
     return profilesPromise;
@@ -3212,38 +3212,17 @@
       if (window.matchMedia("(max-width: 900px)").matches) document.getElementById("city-panel").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" }); } }
   }
 
-  /* ---- live temperature ticker: one line above the header, from the shared live reading ---- */
+  /* ---- live temperature ticker: /ticker.js draws it here as on every page; this page adds its own links and shares its reading ---- */
   function renderTicker() {
-    const bar = document.getElementById("ticker"), rail = document.getElementById("ticker-track"), pause = document.getElementById("ticker-pause");
-    if (!bar || !rail || !LIVE.length) return;
-    // the line is held from the first paint (an inline script in index.html); if no reading comes, it says so in place
-    // rather than vanishing, so the page never jumps; a ticker already showing readings keeps them
-    const wait = bar.querySelector("[data-ticker-wait]");
-    const tickerDown = () => { if (rail.childElementCount) return; if (wait) wait.textContent = "Live readings unavailable just now."; };
-    const draw = () => liveFetch().then(data => {
-      const ok = LIVE.filter(c => data.cities[c.id] && liveAge(data.cities[c.id]) < LIVE_STALE); if (!ok.length) { tickerDown(); return; }
-      const hot = ok.reduce((a, b) => data.cities[b.id].feels > data.cities[a.id].feels ? b : a).id;
-      const set = copy => `<ul class="ticker__set"${copy ? ' aria-hidden="true"' : ""}>${ok.map(c => { const d = data.cities[c.id];
-        return `<li${c.id === hot ? ' class="is-hot"' : ""}><a href="#city-${c.id}" data-ticker-city="${c.id}"${copy ? ' tabindex="-1"' : ""}><span class="ticker__pin" style="background:${heatColor(d.feels)}" aria-hidden="true"></span><b>${esc(c.name)}</b><span>${deg(d.t)}<span class="ticker__f">, feels like ${deg(d.feels)}</span></span>${c.id === hot ? '<span class="ticker__hot">Hottest now</span>' : ""}${(lv => lv ? `<span class="ticker__lv ticker__lv--${Math.min(lv.rank, 2)}">${esc(lv.agency)}: ${esc(lv.name)}<span class="visually-hidden"> (our estimate from ${esc(lv.what)}, not an official warning)</span></span>` : "")(warnLevel(c, d, data.wbgt))}</a></li>`; }).join("")}
-        <li class="ticker__more"><a href="#heat-now"${copy ? ' tabindex="-1"' : ""}>All ${ok.length} cities and the week ahead</a></li></ul>`;
-      // two identical sets make the loop seamless; the second is hidden from screen readers and the keyboard
-      rail.innerHTML = set(false) + set(true);
-      if (wait) wait.remove();
-      pause.hidden = false;
-      bar.hidden = false;
-      // about 45 pixels a second; half that for people who prefer reduced motion, who can also pause it
-      rail.style.setProperty("--ticker-dur", `${Math.max(30, Math.round(rail.scrollWidth / 2 / (reduceMotion ? 22 : 45)))}s`);
-    }, () => tickerDown());
-    draw();
-    // a page left open keeps its readings fresh: fetch again once the 30-minute cache has run out
-    setInterval(() => { if (document.hidden) return; livePromise = null; draw(); }, LIVE_TTL + 60000);
+    const bar = document.getElementById("ticker"), rail = document.getElementById("ticker-track");
+    if (!bar || !rail || !LIVE.length || !window.CSTicker) return;
+    window.CSTicker.mount({ bar, rail, pause: document.getElementById("ticker-pause"), href: "#city-", week: "#heat-now", attr: id => ` data-ticker-city="${id}"`,
+      get: again => { if (again) livePromise = null; return liveFetch(); } });
     bar.addEventListener("click", ev => {
       const a = ev.target.closest("[data-ticker-city]"); if (!a) return;
       ev.preventDefault(); showCity(a.dataset.tickerCity); setHash("city-" + a.dataset.tickerCity); track("ticker-" + a.dataset.tickerCity);
       document.getElementById("city").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth" });
     });
-    pause.addEventListener("click", () => { const on = pause.getAttribute("aria-pressed") !== "true";
-      pause.setAttribute("aria-pressed", String(on)); pause.textContent = on ? "Play" : "Pause"; bar.classList.toggle("is-paused", on); });
   }
 
   function renderCity(now) {

@@ -2085,9 +2085,9 @@ html:has(> body > .ticker:not([hidden])) { --tk-h: 34px; }
 .ticker__k { flex: none; min-height: 34px; display: inline-flex; align-items: center; gap: 6px; color: var(--canvas); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; font-size: var(--fs-12); text-decoration: none; }
 .ticker__dot { width: 8px; height: 8px; border-radius: 50%; background: #E0442B; box-shadow: 0 0 0 3px rgba(224,68,43,.25); }
 .ticker__view { flex: 1; min-width: 0; overflow: hidden; margin: 0 4px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 36px, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(90deg, transparent, #000 36px, #000 calc(100% - 36px), transparent); }
-.ticker__view:has(.ticker__wait) { -webkit-mask-image: none; mask-image: none; }
+.ticker__view:has(.ticker__wait:not([hidden])) { -webkit-mask-image: none; mask-image: none; }
 .ticker__track { display: flex; width: max-content; animation: ticker var(--ticker-dur, 60s) linear infinite; }
-.ticker__pause[hidden] { display: none; }
+.ticker__pause[hidden], .ticker__wait[hidden] { display: none; }
 .ticker__wait { margin: 0; padding-left: 4px; color: #C9CED6; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 /* pauses with its Pause button or keyboard focus. Not on hover: the band is where a desktop pointer rests after using the
    browser's tabs or address bar, which kept it still; and on touch screens a tap leaves :hover stuck */
@@ -2099,12 +2099,17 @@ html:has(> body > .ticker:not([hidden])) { --tk-h: 34px; }
 .ticker__set a:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
 .ticker__pin { width: 9px; height: 9px; border-radius: 50%; flex: none; box-shadow: 0 0 0 1.5px rgba(250,247,242,.55); }
 .ticker__f { color: #B9C2CC; }
-.ticker__hot { margin-left: 6px; padding: 1px 7px; border-radius: 999px; background: #A93A1C; color: #fff; font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; }
+.ticker__lead, .ticker__n { display: inline-flex; align-items: center; white-space: nowrap; }
+.ticker__lead { margin-right: -14px; }
+.ticker__n { color: #B9C2CC; }
+.ticker__hot i { font-style: normal; white-space: pre; }
+.ticker__hot { padding: 1px 7px; border-radius: 999px; background: #A93A1C; color: #fff; font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; }
 .ticker__more a { color: #F7B79C; font-weight: 700; }
 .ticker__pause { flex: none; min-height: 26px; padding: 2px 10px; border-radius: 999px; border: 1px solid rgba(250,247,242,.35); background: none; color: var(--canvas); font: inherit; font-size: var(--fs-12); font-weight: 700; cursor: pointer; }
-.ticker__pause:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+.ticker__about { flex: none; width: 26px; height: 26px; padding: 0; border-radius: 50%; border: 1px solid rgba(250,247,242,.35); background: none; color: var(--canvas); font: inherit; font-weight: 700; line-height: 1; cursor: pointer; }
+.ticker button:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
 @keyframes ticker { to { transform: translateX(-50%); } }
-@media (max-width: 640px) { .ticker__f { display: none; } .ticker__k { letter-spacing: .1em; } }
+@media (max-width: 640px) { .ticker__f { display: none; } .ticker__hot i { position: absolute; clip-path: inset(50%); } .ticker__k { letter-spacing: .1em; } }
 /* with reduced motion the line still moves, at half speed (script.js), and its Pause button stops it. The site-wide
    reduced-motion rule switches every animation off with !important, so the ticker needs its own, more specific exception */
 @media (prefers-reduced-motion: reduce) {

@@ -12,6 +12,7 @@ The rules every change follows are in [CLAUDE.md](../CLAUDE.md). These pages exp
 | [Act](maintaining/act.md) | solutions, setting guides, planning and field tools, local practices, equity |
 | [Fund](maintaining/fund.md) | funding, opportunities, the heat economy, insurance, the finance lab |
 | [Places](maintaining/places.md) | cities, countries, live feeds, the district atlas |
+| [The live temperature ticker](maintaining/live-ticker.md) | what the order means, where the readings come from, when they are dropped |
 | [Evidence](maintaining/evidence.md) | source checks, studies, reconciliation, collections |
 | [Institutions read into pages](maintaining/organisation-readings.md) | where each reading's claims and gates are kept |
 | [Signals and briefings](maintaining/signals-and-briefings.md) | dated records, monthly editions, El Niño |

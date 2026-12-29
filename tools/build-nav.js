@@ -11,8 +11,10 @@ const VISITS = require("./build-visits.js");
 const ROOT = path.join(__dirname, "..");
 // the live ticker: same look as the home page's, with its rules copied from styles.css so it also works on the light text pages
 const STYLES = fs.readFileSync(path.join(ROOT, "styles.css"), "utf8");
-const TICKER_CSS = ".ticker{--canvas:#FAF7F2;--orange:#F26430;--gutter:clamp(16px,3.5vw,40px);font-family:\"Hanken Grotesk\",\"Hanken fallback\",\"Segoe UI\",Roboto,Arial,sans-serif;line-height:1.4}" +
-  (STYLES.match(/\/\* live temperature ticker, above the header \*\/[\s\S]*?\.ticker__lv--2 \{[^}]*\}/) || [""])[0];
+// a page that loads styles.css has those rules already, so it carries only the first line (TICKER_BASE)
+const TICKER_BASE = ".ticker{--canvas:#FAF7F2;--orange:#F26430;--gutter:clamp(16px,3.5vw,40px);font-family:\"Hanken Grotesk\",\"Hanken fallback\",\"Segoe UI\",Roboto,Arial,sans-serif;line-height:1.4}";
+const TICKER_CSS = TICKER_BASE +
+  (STYLES.match(/\/\* live temperature ticker, above the header \*\/[\s\S]*?\.ticker__lv--2 \{[^}]*\}/) || [""])[0].replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*([{};])\s*/g, "$1").replace(/([{;][\w-]+): /g, "$1:");
 const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
 // the header's styles sit in every page, so their comments stay in the source and out of what readers download
 const LEAN = css => css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\n\s*/g, "\n");
@@ -108,7 +110,7 @@ function apply(file, pn) {
   const title = titleOf(html);
 
   // styles, the small menu script and the one set of social tags, once, in the head
-  html = html.replace("</head>", () => `<!--csn--><style id="csn-css">${LEAN(`${NAV.CSS}\n${TICKER_CSS}`)}</style>${NOSCRIPT}${unserved ? "" : SHARE.head(share, noShare ? "" : SHARE_JS)}<!--/csn-->\n</head>`);
+  html = html.replace("</head>", () => `<!--csn--><style id="csn-css">${LEAN(`${NAV.CSS}\n${/<link[^>]+href="\/styles\.css/.test(html) ? TICKER_BASE : TICKER_CSS}`)}</style>${NOSCRIPT}${unserved ? "" : SHARE.head(share, noShare ? "" : SHARE_JS)}<!--/csn-->\n</head>`);
   // "Share this page" just under the page title (the same button closes the page, in the ending)
   // a printable sheet keeps the sheet itself clean: its button joins the page tools above the sheet
   const tools = /^\/print\/./.test(pathname) && /<nav class="tools"[^>]*>[\s\S]*?<\/nav>/.test(html);
