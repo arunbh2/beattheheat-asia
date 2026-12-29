@@ -9,8 +9,8 @@ The homepage (`/`) is built by `tools/build-home.js` from `tools/home-text.js`, 
 ### Phase 5A (December 2026): the opening as a working surface
 
 The opening (`OPEN` and `MAP` in `tools/home-text.js`) holds, in reading order (the visual brief, 22 December 2026: the map leads):
-- the regional label "South & Southeast Asia", with a link to `/my/` beside it
-- one h1, "Extreme heat in Asia", and the question "How can one hot day lead to lost wages, power cuts or crowded clinics?"
+- the label "Open evidence" (it names no region: `docs/platform-scope.md`), with a link to `/my/` beside it
+- one h1, "Understanding extreme heat", and the question "How can one hot day lead to lost wages, power cuts or crowded clinics?"
 - the map, the largest object on the screen, with one example path drawn on it from the heat to a consequence, the path in words under it, and "Open the interactive map", the opening's one filled action
 - three named consequences (Lost wages, Power cuts, Crowded clinics); pointing at or focusing one draws its path and shows its sentence, with CSS alone. Lost wages is drawn at rest, so a phone and a page without a script always show one whole path
 - the search box, which hands what is typed to the header's search dialog and takes focus back when that dialog closes
@@ -53,7 +53,7 @@ The link always goes to `/my/`, carries the same counted name either way, shows 
 
 The bands as first published (12 December 2026):
 
-1. **Extreme heat in Asia**: the title (retitled from "wicked"; the story keeps that word one tap away), search, and the map itself, captured from the interactive map by `tools/home-map/render.js` (since 22 December 2026 as positions, `geometry.json`, drawn by `draw.js`) and inlined, every dot a link into `/story/`. The page loads no `data.js` or `script.js`.
+1. **Understanding extreme heat**: the title (retitled from "wicked"; the story keeps that word one tap away), search, and the map itself, captured from the interactive map by `tools/home-map/render.js` (since 22 December 2026 as positions, `geometry.json`, drawn by `draw.js`) and inlined, every dot a link into `/story/`. The page loads no `data.js` or `script.js`.
 2. **The scale of Common Shade**: the collections and their counts, the same list as the exit card (`tools/collections.js`).
 3. **Explore heat by sector**: the six lenses (`LENSES`), each with the wedge of the map it sits closest to (an editorial reading, drawn, not stated).
 4. **What can you do with it?**: Plan, Fund, Brief.

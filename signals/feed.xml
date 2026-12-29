@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Common Shade: Signals</title>
-  <subtitle>Which way heat policy, finance, research and practice are moving in South and Southeast Asia: what was announced, found or agreed, what the evidence confirms for each promise, and what would show the next step.</subtitle>
+  <subtitle>Which way heat policy, finance, research and practice are moving: what was announced, found or agreed, what the evidence confirms for each promise, and what would show the next step. Most records so far are from South and Southeast Asia.</subtitle>
   <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/"/>
   <link rel="self" type="application/atom+xml" href="https://commonshade.asia/signals/feed.xml"/>
   <id>https://beattheheat.asia/signals/</id>

@@ -1,6 +1,6 @@
 Title: Brand & Media
 Address: https://commonshade.asia/brand/
-Updated: 2026-12-27
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Common Shade’s logo files, colours and fonts, shareable images, every film on the site with its captions, and the official social channels, with notes on using them.
@@ -120,9 +120,9 @@ All three are free under the [SIL Open Font License 1.1](https://openfontlicense
 
 The image every page shows when its link is shared: a capture of the real systems map with the line “How heat connects our lives”. It carries the Common Shade logo.
 
-JPEG · 1200 × 630 px · 98 KB · CC BY 4.0, credit Common Shade
+JPEG · 1200 × 630 px · 94 KB · CC BY 4.0, credit Common Shade
 
-[Download JPEG](https://commonshade.asia/images/share-systems-map-2.jpg)
+[Download JPEG](https://commonshade.asia/images/share-systems-map-3.jpg)
 
 - [Image: Preview of Dusk banner illustration]
 

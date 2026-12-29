@@ -1,6 +1,6 @@
 # CLAUDE.md: working on Common Shade
 
-Common Shade is a free, open, non-commercial evidence platform on extreme heat in South and Southeast Asia. Readers are city officials, health workers, unions, community organisations, funders and researchers, many of them on low-end Android phones and slow networks. This file holds the rules every change follows. How each part is built is in `docs/` (start at `docs/README.md`): read the page for the part you are changing before you change it.
+Common Shade is a free, open, non-commercial evidence platform on extreme heat. Its evidence so far comes mainly from South and Southeast Asia; that describes the evidence, never a limit on the platform (`docs/platform-scope.md`). Readers are city officials, health workers, unions, community organisations, funders and researchers, many of them on low-end Android phones and slow networks. This file holds the rules every change follows. How each part is built is in `docs/` (start at `docs/README.md`): read the page for the part you are changing before you change it.
 
 ## The first rule
 Every decision elevates the reader's experience (UX), the maintainer's experience (DX) and the AI agent's experience (AX) at once, without breaking anything. A change that helps one at the cost of another is not finished: for example, a feature that adds weight to the homepage for a page most readers never open, a check whose failure does not say what to fix, or page text that differs from what llms-full.txt says. Test what already works before shipping.

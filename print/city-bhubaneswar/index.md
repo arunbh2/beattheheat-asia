@@ -55,7 +55,7 @@ Listing does not imply partnership, affiliation or endorsement.
 - World Bank, 2025. [worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank](https://www.worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank)
 - Centre for Policy Research, 2023. [cprindia.org/briefsreports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action](https://cprindia.org/briefsreports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action/)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/story/#city-bhubaneswar
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/story/#city-bhubaneswar
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

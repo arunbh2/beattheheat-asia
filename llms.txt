@@ -1,6 +1,8 @@
 # Common Shade
 
-> An interactive systems map of extreme heat in Asia: how heat ripples through 10 systems and 92 consequences, the 22 vicious cycles that make it worse, the 37 actions that could break them, and the 14 kinds of institution that hold those levers. Every claim links to its source.
+> Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps. Its interactive systems map shows how heat ripples through 10 systems and 92 consequences, the 22 vicious cycles that make it worse, the 37 actions that could break them, and the 14 kinds of institution that hold those levers. Every claim links to its source.
+
+Open to evidence from any place. The evidence gathered so far comes mainly from South and Southeast Asia, and it grows place by place, source by source. It does not hold checked evidence for every country: each record names its place, and a finding from one place may not hold in another. A place with no record here has not been covered yet. That says nothing about the heat there, or about what is being done.
 
 It was first published as BeatTheHeat.Asia and moved to commonshade.asia; links to the earlier address lead here. It is independent of the Beat the Heat initiative that UNEP's Cool Coalition runs with the COP30 Presidency.
 

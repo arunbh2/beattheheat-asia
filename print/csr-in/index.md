@@ -1,6 +1,6 @@
 Title: India: company giving (CSR) and heat | Common Shade two-page sheet
 Address: https://commonshade.asia/print/csr-in/
-Updated: 2026-12-10
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > What India's CSR rules ask of companies, in checked words, and the questions to settle before a heat proposal reaches a CSR committee.
@@ -76,7 +76,7 @@ This page explains how corporate social responsibility rules are written and whe
 - TaxGuru, 2021. [taxguru.in/company-law/mca-issues-updated-faqs-corporate-social-responsibility-csr.html](https://taxguru.in/company-law/mca-issues-updated-faqs-corporate-social-responsibility-csr.html)
 - JICA India office, 2021. [jica.go.jp/india/office/others/ku57pq00003tsps1-att/20210922_03.pdf](https://www.jica.go.jp/india/office/others/ku57pq00003tsps1-att/20210922_03.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/understand/csr/#c-in
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/understand/csr/#c-in
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

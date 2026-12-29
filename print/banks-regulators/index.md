@@ -1,6 +1,6 @@
 Title: Banks, microfinance and regulators: the two-page sheet | Common Shade two-page sheet
 Address: https://commonshade.asia/print/banks-regulators/
-Updated: 2026-12-07
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > How do central banks, lenders, microfinance institutions and insurance regulators see extreme heat? Their own checked words, the instruments already working, and a tool that walks a supervisor, lender, insurer or investor through where heat enters a loan or an investment. Nothing here is financial advice.
@@ -75,7 +75,7 @@ How do hot months change repayment for small borrowers, told apart from election
 - Reserve Bank of India (RBI Bulletin), 2025. [rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23390](https://rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23390)
 - CETEx / London School of Economics (LSE), 2026. [cetex.org/wp-content/uploads/2026/06/Climate-related-drivers-food-inflation-India.pdf](https://cetex.org/wp-content/uploads/2026/06/Climate-related-drivers-food-inflation-India.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/fund/banks-regulators
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/fund/banks-regulators
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

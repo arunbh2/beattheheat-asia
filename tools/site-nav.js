@@ -3,6 +3,7 @@
 // Used by tools/build-nav.js. Self-contained styles, so it looks the same on the full pages and on the light text pages.
 "use strict";
 const ORIGIN = require("./site-origin.js");
+const PLATFORM = require("./platform-text.js");   // what the platform is, and where its evidence is from today
 const fs = require("fs"), path = require("path");
 const SITE_DIR = path.join(__dirname, "..", "data", "site");
 const NAV = require("./nav-data.js")();
@@ -226,7 +227,7 @@ function footer(pathname, title, updated) {
   const cur = currentOf(pathname), url = ORIGIN.HOST + pathname;
   return `<nav class="csf" aria-label="Site map">
   <div class="csf__in">
-    <div class="csf__top"><a class="csf__home" href="/">COMMON SHADE</a><span>A shared map for everyone working to protect people from extreme heat in South and Southeast Asia. Plain language, every claim sourced.</span><a class="csf__up" href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+    <div class="csf__top"><a class="csf__home" href="/">COMMON SHADE</a><span>${PLATFORM.FOOTER} Plain language, every claim sourced.</span><a class="csf__up" href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
     <div class="csf__grid">
       ${GROUPS.map(g => `<div><h2><a href="${g.hub}">${esc(g.h)}</a></h2><ul>${[g.lead, ...g.items].filter(i => (i[3] || 1) === 1).map(([u, t]) => `<li><a href="${u}"${u === cur ? ' aria-current="page"' : ""}>${esc(t)}</a></li>`).join("")}</ul></div>`).join("\n      ")}
     </div>

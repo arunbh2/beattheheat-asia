@@ -56,7 +56,7 @@ function page({ page, write, esc, hero, D }) {
       ${grp("cycle", "cycles", "Vicious cycles", "Each cycle pack holds the cycle, each link in it with its source, the studies behind it with the limits they state, and the actions that could interrupt it.")}
       ${grp("action", "actions", "Actions", "Each action pack holds what the action is, who acts, how it is measured, examples with sources, side effects to watch for, and the cycles it could interrupt.")}
     </section>`;
-  write(SLUG, page(SLUG, TITLE, "Evidence packs on extreme heat in South and Southeast Asia, one plain-text file per country, vicious cycle and action, to load into the AI assistant or notebook tool you already use.",
+  write(SLUG, page(SLUG, TITLE, "Evidence packs on extreme heat, one plain-text file per country, vicious cycle and action, to load into the AI assistant or notebook tool you already use.",
     body));
   // the same words in llms-full.txt
   const f = path.join(ROOT, "llms-full.txt"); let t = fs.readFileSync(f, "utf8"); const i = t.indexOf("## " + TITLE);

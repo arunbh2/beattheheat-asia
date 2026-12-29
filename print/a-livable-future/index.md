@@ -1,6 +1,6 @@
 Title: A Livable Future, read for action: the two-page sheet | Common Shade two-page sheet
 Address: https://commonshade.asia/print/a-livable-future/
-Updated: 2026-12-26
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > The World Bank's 2026 report on heat, jobs and growth in South Asia's cities, read for action: its findings with their limits, its interventions mapped to where Common Shade covers them, and a one-page meeting sheet with three questions for city teams, health workers, funders or community groups.
@@ -57,7 +57,7 @@ The first lines of the page, each with its source number. The page holds the res
 
 - World Bank, 2026. [documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/a-livable-future
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/a-livable-future
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

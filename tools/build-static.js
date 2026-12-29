@@ -10,6 +10,7 @@
    and cited. They are generated: edit data/core, not the pages or data.js.
    ========================================================== */
 const ORIGIN = require("./site-origin.js");
+const PLATFORM = require("./platform-text.js");   // what the platform is, and where its evidence is from today
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const COUNTS = () => fs.readFileSync(path.join(__dirname, "../data/site/counts.json"), "utf8"), countsWere = COUNTS();
 require("./site-address.js").run();   // page shells and scripts kept by hand name the address in data/site/origin.json
@@ -408,7 +409,7 @@ const hapState = c => {
 // heat network
 {
   require("./site-counts.js")({ organisations: D.ORGANISATIONS.length, levers: D.LEVERS.length, heatwaves: D.HEATWAVES.length, atRisk: D.AT_RISK.length, cities: D.CITY_PROFILES.length, loops: D.LOOPS.length, glossaryTerms: D.GLOSSARY.length, glossaryFilms: D.GLOSSARY.filter(g => g.video).length });
-  const p = PAGES[7], intro = `${D.ORGANISATIONS.length} organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.`;
+  const p = PAGES[7], intro = `${D.ORGANISATIONS.length} organisations already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.`;
   const sideName = id => (D.ORG_SIDES.find(x => x.id === D.ORG_SIDE[id]) || {}).name || "";
   const missing = D.ORGANISATIONS.filter(o => !D.ORG_SIDE[o.id]).map(o => o.id);
   if (missing.length) throw new Error("ORG_SIDE has no side for: " + missing.join(", "));
@@ -775,7 +776,7 @@ md.push(require("./sof-text.js").llms(SITE));
 [...PAGES, ...CITY_PAGES].forEach(p => { const dir = path.join(ROOT, p.slug); fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(path.join(dir, "index.html"), out[p.slug]); });
 
 // ---- llms.txt: a short guide for AI systems; llms-full.txt: the whole map as text ----
-const about = `> An interactive systems map of extreme heat in Asia: how heat ripples through ${D.SYSTEMS.length} systems and ${D.CONSEQUENCES.length} consequences, the ${D.LOOPS.length} vicious cycles that make it worse, the ${D.LEVERS.length} actions that could break them, and the ${D.INSTITUTIONS.length} kinds of institution that hold those levers. Every claim links to its source.`;
+const about = `> ${PLATFORM.DESCRIPTOR} Its interactive systems map shows how heat ripples through ${D.SYSTEMS.length} systems and ${D.CONSEQUENCES.length} consequences, the ${D.LOOPS.length} vicious cycles that make it worse, the ${D.LEVERS.length} actions that could break them, and the ${D.INSTITUTIONS.length} kinds of institution that hold those levers. Every claim links to its source.\n\n${PLATFORM.FOR_MACHINES} ${PLATFORM.NO_RECORD}`;
 fs.writeFileSync(path.join(ROOT, "llms.txt"), `# Common Shade
 
 ${about}

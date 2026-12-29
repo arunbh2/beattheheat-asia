@@ -102,7 +102,7 @@
         '<button type="button" class="invite__x" aria-label="Not now, close">×</button>' +
         '<p class="invite__eyebrow">Common Shade</p>' +
         '<h2 class="invite__h" id="invite-h">Working on heat?</h2>' +
-        '<p class="invite__p">Common Shade is being built by people across South and Southeast Asia who work on heat in many different ways. If you would like to take part, at whatever pace suits you, there is room for you.</p>' +
+        '<p class="invite__p">Common Shade is being built by people who work on heat in many different ways. If you would like to take part, at whatever pace suits you, there is room for you.</p>' +
         '<div class="invite__acts">' +
           '<a class="invite__btn invite__btn--main" href="/join/" target="_blank" rel="noopener" data-act="join">See the ways in<span class="visually-hidden"> (opens in a new tab)</span>&nbsp;<span aria-hidden="true">↗</span></a>' +
           '<a class="invite__btn" href="/join/#way-listen" target="_blank" rel="noopener" data-act="updates">Just keep me updated<span class="visually-hidden"> (opens in a new tab)</span></a>' +

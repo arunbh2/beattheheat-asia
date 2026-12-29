@@ -1,6 +1,6 @@
 Title: Nepal: company giving (CSR) and heat | Common Shade two-page sheet
 Address: https://commonshade.asia/print/csr-np/
-Updated: 2026-12-10
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > What Nepal's CSR rules ask of companies, in checked words, and the questions to settle before a heat proposal reaches a CSR committee.
@@ -75,7 +75,7 @@ This page explains how corporate social responsibility rules are written and whe
 - Pioneer Law Associates, 2022. [pioneerlaw.com/wp-content/uploads/2022/02/legal-note-csr-iea.pdf](https://pioneerlaw.com/wp-content/uploads/2022/02/legal-note-csr-iea.pdf)
 - Republica, 2023. [myrepublica.nagariknetwork.com/news/banks-now-required-to-spend-5-percent-out-of-total-csr-fund-on-financial-literacy](https://myrepublica.nagariknetwork.com/news/banks-now-required-to-spend-5-percent-out-of-total-csr-fund-on-financial-literacy)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/understand/csr/#c-np
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/understand/csr/#c-np
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

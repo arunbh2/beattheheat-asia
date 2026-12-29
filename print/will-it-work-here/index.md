@@ -1,6 +1,6 @@
 Title: Will it work here? A blank sheet | Common Shade one-pager
 Address: https://commonshade.asia/print/will-it-work-here/
-Updated: 2026-10-01
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > One sheet for one idea. “We don’t know” is a good answer: write who could find out.
@@ -41,7 +41,7 @@ A planning note. Not permission, not an engineer’s opinion, not a promise of m
 
 ☐ Look closer☐ Try the cheaper step☐ Ask for advice☐ Wait☐ Don’t do it We look again on: ____________
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/plan/will-it-work-here
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/plan/will-it-work-here
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

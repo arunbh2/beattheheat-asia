@@ -1,6 +1,6 @@
 Title: What can we agree today? A guide for one meeting | Common Shade two-page sheet
 Address: https://commonshade.asia/print/cluster-meeting-guide/
-Updated: 2026-10-01
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Forty minutes, one problem, one next step. Finishing with a question is a good result.
@@ -66,7 +66,7 @@ Place: ______________________ Date: ______________ Written by (role): __________
 
 **This note isn’t permission to spend. A proposed role isn’t an accepted one.**
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/when-the-rains-fail/cluster-plan
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/when-the-rains-fail/cluster-plan
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

@@ -51,7 +51,7 @@ Recorded deaths are a floor, not a total: many heat deaths are never counted as 
 - The Tribune (PTI), 2024: 110 deaths, 40,000 suspected heatstroke cases. [tribuneindia.com/news/india/india-reports-110-deaths-40-000-heatstroke-cases-this-summer-632500/amp](https://www.tribuneindia.com/news/india/india-reports-110-deaths-40-000-heatstroke-cases-this-summer-632500/amp)
 - World Weather Attribution, 2026. [worldweatherattribution.org/climate-change-exposes-hundreds-of-millions-to-longer-and-deadlier-pre-monsoon-heat-in-south-asia](https://www.worldweatherattribution.org/climate-change-exposes-hundreds-of-millions-to-longer-and-deadlier-pre-monsoon-heat-in-south-asia/)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/story/#heatwaves
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/story/#heatwaves
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

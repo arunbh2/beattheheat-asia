@@ -76,7 +76,7 @@ Costs, where shown, are rough Indian planning ranges from the site’s cooling o
 - US Centers for Disease Control and Prevention, in the GHHIN resource library. [heathealth.info/wp-content/uploads/cdc_47657_DS1-compressed-1.pdf](https://heathealth.info/wp-content/uploads/cdc_47657_DS1-compressed-1.pdf)
 - Hansen et al., chapter 10 in Nature-Based Solutions for Cities, 2023. [doi.org/10.4337/9781800376762](https://doi.org/10.4337/9781800376762)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/practical/#practical-neighbourhoods
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/practical/#practical-neighbourhoods
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

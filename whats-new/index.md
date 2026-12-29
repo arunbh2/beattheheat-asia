@@ -1,15 +1,15 @@
 Title: State of the field
 Address: https://commonshade.asia/whats-new/
-Updated: 2026-12-11
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
-> State of the field, November 2026: A heat rule for outdoor work is scheduled to take effect; whether rules reach workers is not yet visible. A monthly briefing on extreme heat in South and Southeast Asia, with its sources and dates.
+> State of the field, November 2026: A heat rule for outdoor work is scheduled to take effect; whether rules reach workers is not yet visible. A monthly briefing on extreme heat, with its sources and dates.
 
 News and evidence
 
 # State of the field
 
-A monthly briefing on heat resilience in South and Southeast Asia: one argument about what changed, what the evidence establishes, what it could mean for decisions, and what to watch next.
+A monthly briefing on heat resilience, drawing mainly on evidence from South and Southeast Asia: one argument about what changed, what the evidence establishes, what it could mean for decisions, and what to watch next.
 
 Next edition planned for December 2026, covering 1 to 31 December 2026. It plans to set what was promised beside how the heat season went, place by place, where checked sources allow it. It appears only once reviewed and published. Follow without an account[Editions feed (Atom)](https://commonshade.asia/whats-new/feed.xml)[Calendar of scheduled dates](https://commonshade.asia/signals/calendar.ics)[Signals feed](https://commonshade.asia/signals/feed.xml)
 

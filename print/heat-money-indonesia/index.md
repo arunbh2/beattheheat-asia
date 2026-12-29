@@ -1,6 +1,6 @@
 Title: Indonesia: how public money can reach a heat action | Common Shade two-page sheet
 Address: https://commonshade.asia/print/heat-money-indonesia/
-Updated: 2026-10-01
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Country by country, what the laws, finance commission reports, budget calendars and charts of accounts read so far say about where money for a heat action sits. Each line rests on the words a source check found in the document itself.
@@ -57,7 +57,7 @@ Countries are read one at a time and never set side by side. A country with few 
 - PEFA Secretariat, 2024: Supplementary Framework for Assessing Climate Responsive Public Financial Management (PEFA Climate), First Edition. [pefa.org/sites/default/files/resources/downloads/20240501-PEFA%20Climate%20supplementary%20Framework%20for%20publication%20-%20Clean.pdf](https://www.pefa.org/sites/default/files/resources/downloads/20240501-PEFA%20Climate%20supplementary%20Framework%20for%20publication%20-%20Clean.pdf)
 - Eurostat, 2019: Manual on sources and methods for the compilation of COFOG statistics. [ec.europa.eu/eurostat/documents/3859598/10142242/KS-GQ-19-010-EN-N.pdf](https://ec.europa.eu/eurostat/documents/3859598/10142242/KS-GQ-19-010-EN-N.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/plan/national/?country=indonesia
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/plan/national/?country=indonesia
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

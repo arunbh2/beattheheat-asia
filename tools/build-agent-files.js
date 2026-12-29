@@ -12,6 +12,7 @@
 // here; the twins are the static answer. Runs last in tools/build-static.js, after build-nav.js.
 "use strict";
 const ORIGIN = require("./site-origin.js");
+const P = require("./platform-text.js");   // what the platform is, and where its evidence is from today
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 const T = require("./for-ai-text.js");
@@ -79,7 +80,7 @@ for (const [p, what, fmt] of T.ENDPOINTS.filter(e => !e[0].endsWith("/"))) {
 }
 w("openapi.json", json({
   openapi: "3.1.0",
-  info: { title: "Common Shade open files", version: TODAY, summary: "Read-only files about extreme heat in South and Southeast Asia.", description: "Common Shade is a static website. There is no server API: these are the open files it publishes, each a plain GET. Text, data and films are CC BY 4.0. Cite the original source of any figure as well; the sources are listed at /sources/.", license: { name: "CC BY 4.0", url: "https://creativecommons.org/licenses/by/4.0/" }, contact: { name: "Corrections and questions", url: SITE + "/corrections/" }, termsOfService: SITE + "/privacy/" },
+  info: { title: "Common Shade open files", version: TODAY, summary: "Read-only files of evidence on extreme heat.", description: P.DESCRIPTOR + " " + P.FOR_MACHINES + " It is a static website. There is no server API: these are the open files it publishes, each a plain GET. Text, data and films are CC BY 4.0. Cite the original source of any figure as well; the sources are listed at /sources/.", license: { name: "CC BY 4.0", url: "https://creativecommons.org/licenses/by/4.0/" }, contact: { name: "Corrections and questions", url: SITE + "/corrections/" }, termsOfService: SITE + "/privacy/" },
   servers: [{ url: SITE, description: "Production (GitHub Pages)" }],
   security: [],
   tags: [{ name: "data", description: "Open JSON data" }, { name: "guides", description: "Guides to the site for AI systems, and the sitemap" }],
@@ -91,7 +92,7 @@ w("openapi.json", json({
 const exp = new Date(Date.now() + 300 * 864e5).toISOString().slice(0, 10) + "T00:00:00.000Z";
 const feed = SITE + "/feed.xml";
 w(".well-known/ard.json", json({
-  version: "0.91", name: ORIGIN.HOST, description: "Agent interface directory for Common Shade, a free evidence base on extreme heat in South and Southeast Asia. A static website: open files, no server API, no login.",
+  version: "0.91", name: ORIGIN.HOST, description: "Agent interface directory for Common Shade, a free, open evidence platform on extreme heat. " + P.COVERAGE + " A static website: open files, no server API, no login.",
   openapi: SITE + "/openapi.json", llmstxt: SITE + "/llms.txt", llms_full: SITE + "/llms-full.txt", sitemap: SITE + "/sitemap.xml", sitemap_json: SITE + "/sitemap.json", api_catalog: SITE + "/.well-known/api-catalog",
   for_ai: SITE + "/for-ai/", record: SITE + "/for-ai.json", feed, agents_txt: SITE + "/agents.txt", authentication: { type: "none", note: "Everything is open to read; see " + SITE + "/auth.md" }, license: "CC BY 4.0", terms: SITE + "/terms-of-use.md", privacy: SITE + "/privacy/", security: SITE + "/.well-known/security.txt"
 }));
@@ -106,7 +107,7 @@ w("terms-of-use.md", `# Terms of use\n\nCommon Shade (${SITE}) shares what it kn
 
 // ---- Atom feed: every reviewed change on Common Shade, newest first ----
 const G = require("./nav-data.js").entries(JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "growth.json"), "utf8")).entries).slice().sort((a, b) => String(b.added).localeCompare(String(a.added)));
-w("feed.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n  <title>What changed on Common Shade</title>\n  <subtitle>Each reviewed change to the free evidence base on extreme heat in South and Southeast Asia</subtitle>\n  <link href="${feed}" rel="self" type="application/atom+xml"/>\n  <link href="${SITE}/growing/" rel="alternate" type="text/html"/>\n  <id>${ORIGIN.ID}/</id>\n  <updated>${G.length ? G[0].added : TODAY}T00:00:00Z</updated>\n  <rights>CC BY 4.0</rights>\n${G.slice(0, 30).map(e => `  <entry>\n    <title>${xml(e.title)}</title>\n    <link href="${SITE}/growing/#${xml(e.id)}" rel="alternate" type="text/html"/>\n    <id>${ORIGIN.ID}/growing/#${xml(e.id)}</id>\n    <updated>${e.added}T00:00:00Z</updated>\n    <summary>${xml(e.why)}</summary>\n  </entry>`).join("\n")}\n</feed>\n`);
+w("feed.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n  <title>What changed on Common Shade</title>\n  <subtitle>Each reviewed change to the free, open evidence platform on extreme heat</subtitle>\n  <link href="${feed}" rel="self" type="application/atom+xml"/>\n  <link href="${SITE}/growing/" rel="alternate" type="text/html"/>\n  <id>${ORIGIN.ID}/</id>\n  <updated>${G.length ? G[0].added : TODAY}T00:00:00Z</updated>\n  <rights>CC BY 4.0</rights>\n${G.slice(0, 30).map(e => `  <entry>\n    <title>${xml(e.title)}</title>\n    <link href="${SITE}/growing/#${xml(e.id)}" rel="alternate" type="text/html"/>\n    <id>${ORIGIN.ID}/growing/#${xml(e.id)}</id>\n    <updated>${e.added}T00:00:00Z</updated>\n    <summary>${xml(e.why)}</summary>\n  </entry>`).join("\n")}\n</feed>\n`);
 
 // ---- robots.txt, llms.txt and the sitemap point to them ----
 const add = (file, marker, text) => { const f = path.join(ROOT, file); let s = fs.readFileSync(f, "utf8"); const i = s.indexOf(marker); if (i >= 0) { const j = s.indexOf("\n## ", i + marker.length); s = s.slice(0, i) + (j >= 0 ? s.slice(j + 1) : ""); } fs.writeFileSync(f, s.replace(/\n*$/, "\n\n") + text + "\n"); };

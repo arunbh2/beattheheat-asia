@@ -65,7 +65,7 @@ Measure | What it adds | Who uses it |
 - Coffel et al., Earth’s Future, 2025: more distinct dry and humid heat. [agupubs.onlinelibrary.wiley.com/doi/10.1029/2024EF005770](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2024EF005770)
 - Ministry of Sustainability and the Environment, Singapore, 2023: Heat Stress Advisory. [mse.gov.sg/latest-news/press-release-heat-stress-advisory](https://mse.gov.sg/latest-news/press-release-heat-stress-advisory)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/story/#watch-dryhumid
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/story/#watch-dryhumid
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

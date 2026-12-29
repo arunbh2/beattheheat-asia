@@ -1,6 +1,6 @@
 Title: Bangladesh: heat resilience, stage by stage | Common Shade two-page sheet
 Address: https://commonshade.asia/print/stage-by-stage-bangladesh/
-Updated: 2026-12-09
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Five questions a national heat plan answers, read from Common Shade's checked records for Bangladesh. Nothing here scores or ranks a country. Where a line reads "Not found in the sources read", it describes the records read, not the country.
@@ -71,7 +71,7 @@ The 2024 nationwide heatwave early actions reached 4,000 households with BDT 500
 - Finance Division, Ministry of Finance, Bangladesh, 2025: Climate Financing for Sustainable Development: Budget Report 2025-26 (8th Edition). [objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf)
 - Transparency International Bangladesh (TIB), 2025: Executive Summary on Climate Finance Governance in Bangladesh. [ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf](https://www.ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/countries/bangladesh/#stage-by-stage
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/countries/bangladesh/#stage-by-stage
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

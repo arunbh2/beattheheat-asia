@@ -1,6 +1,6 @@
 Title: How long do people wait in the sun? | Common Shade two-page sheet
 Address: https://commonshade.asia/print/heat-check-waiting-in-the-sun/
-Updated: 2026-12-22
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > A woman waits outside a clinic with her father. There is shade ten steps away, but names are called at the door, and moving could cost them their turn. Watch one queue for an hour: who stands in the sun, who could step into the shade, and what keeps them where they are.
@@ -84,7 +84,7 @@ What to write down | Site A | Site B | Site C |
 - World Bank, Preparing resilient transportation systems for heatwaves (2025). [documents1.worldbank.org/curated/en/099091325152519620/pdf/P177201-49413aff-c813-459d-b0c0-c35bbb61e01d.pdf](https://documents1.worldbank.org/curated/en/099091325152519620/pdf/P177201-49413aff-c813-459d-b0c0-c35bbb61e01d.pdf)
 - World Resources Institute, Beyond the thermometer: 5 heat metrics that drive better decision-making (2025). [wri.org/insights/beyond-thermometer-measuring-heat](https://www.wri.org/insights/beyond-thermometer-measuring-heat)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/plan/field-check/#waiting-in-the-sun
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/plan/field-check/#waiting-in-the-sun
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

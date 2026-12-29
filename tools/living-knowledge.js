@@ -13,7 +13,8 @@ const norm = s => String(s || "").toLowerCase().replace(/[’‘]/g, "'").replac
 const CORE = require("../living-knowledge/lk-core.js");
 
 // countries searched in this edition (every query family named them by region) and the domains searched
-const SOUTH = ["IN", "PK", "BD", "NP", "BT", "LK", "MV", "AF"], SOUTHEAST = ["ID", "PH", "VN", "TH", "KH", "LA", "MM", "MY", "SG", "BN", "TL"];
+const REGIONS = require("../data/site/coverage.json").regions;
+const codes = id => REGIONS.find(r => r.id === id).countries.map(c => c.iso2), SOUTH = codes("south-asia"), SOUTHEAST = codes("southeast-asia");
 
 let _m;
 function load(opts = {}) {
@@ -52,13 +53,13 @@ function load(opts = {}) {
 // searched with no eligible evidence located (none). "None located" never means the practice does not exist.
 function coverage() {
   const m = load(), rows = [];
-  for (const code of [...SOUTH, ...SOUTHEAST]) {
+  for (const [code, region] of REGIONS.flatMap(r => r.countries.map(c => [c.iso2, r.name]))) {
     const cells = {};
     for (const d of Object.keys(CORE.DOMAIN)) {
       const n = m.public.filter(p => p.domain === d && p.places.some(pl => pl.country === code)).length;
       cells[d] = n >= 2 ? "documented" : n === 1 ? "preliminary" : "searched-none";
     }
-    rows.push({ code, region: SOUTH.includes(code) ? "South Asia" : "Southeast Asia", cells, total: m.public.filter(p => p.places.some(pl => pl.country === code)).length });
+    rows.push({ code, region, cells, total: m.public.filter(p => p.places.some(pl => pl.country === code)).length });
   }
   return rows;
 }

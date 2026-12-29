@@ -1,6 +1,6 @@
 Title: What is paid for, and what isn’t | Common Shade one-pager
 Address: https://commonshade.asia/print/funding-note/
-Updated: 2026-10-01
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > One part of the cost on each sheet. Yearly upkeep gets a sheet of its own.
@@ -37,7 +37,7 @@ Question | Which role can answer | Which paper would show it | Ask again on |
 
 Seen by, as roles: ____________ Date: ____________
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/when-the-rains-fail/who-can-act/#one-cost
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/when-the-rains-fail/who-can-act/#one-cost
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

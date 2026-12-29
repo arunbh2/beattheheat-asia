@@ -25,8 +25,8 @@ async function wrapAsync(fn: () => Promise<ReturnType<typeof reply>>) {
 const take = <T>(rows: T[], n?: number) => ({ total: rows.length, shown: Math.min(rows.length, n ?? 10), results: rows.slice(0, n ?? 10) });
 
 export function createServer() {
-  const s = new McpServer({ name: "common-shade", title: "Common Shade: extreme heat in South and Southeast Asia", version: "1.0.0", websiteUrl: C.SITE },
-    { instructions: `Read-only evidence on extreme heat in South and Southeast Asia from ${C.SOURCE}, licensed ${C.LICENSE}. Cite the 'url' of each record. ${C.CAVEATS.general}` });
+  const s = new McpServer({ name: "common-shade", title: "Common Shade: open evidence on extreme heat", version: "1.0.0", websiteUrl: C.SITE },
+    { instructions: `${C.PLATFORM.descriptor} ${C.PLATFORM.coverage} ${C.PLATFORM.no_record} Read-only, from ${C.SOURCE}, licensed ${C.LICENSE}. Cite the 'url' of each record. ${C.CAVEATS.general}` });
 
   s.registerTool("get_city_heat_profile", {
     title: "City heat profile",

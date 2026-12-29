@@ -1,0 +1,29 @@
+{
+ "about": "The regions and countries Common Shade's evidence covers today, in one place. It describes the evidence, not a limit on the platform: add a region or a country here when its first checked records are ready (docs/platform-scope.md). iso2 is the ISO 3166-1 code, slug the ending of a knowledge-base place id (country-<slug>), name the form the site uses, also other forms its data uses. tools/check-data.js, tools/living-knowledge.js, tools/build-pages.js and tools/platform-text.js read it.",
+ "regions": [
+  { "id": "south-asia", "name": "South Asia", "countries": [
+   { "iso2": "IN", "slug": "india", "name": "India" },
+   { "iso2": "PK", "slug": "pakistan", "name": "Pakistan" },
+   { "iso2": "BD", "slug": "bangladesh", "name": "Bangladesh" },
+   { "iso2": "NP", "slug": "nepal", "name": "Nepal" },
+   { "iso2": "BT", "slug": "bhutan", "name": "Bhutan" },
+   { "iso2": "LK", "slug": "sri-lanka", "name": "Sri Lanka" },
+   { "iso2": "MV", "slug": "maldives", "name": "Maldives" },
+   { "iso2": "AF", "slug": "afghanistan", "name": "Afghanistan" }
+  ] },
+  { "id": "southeast-asia", "name": "Southeast Asia", "countries": [
+   { "iso2": "ID", "slug": "indonesia", "name": "Indonesia" },
+   { "iso2": "PH", "slug": "philippines", "name": "Philippines" },
+   { "iso2": "VN", "slug": "viet-nam", "name": "Viet Nam", "also": ["Vietnam"] },
+   { "iso2": "TH", "slug": "thailand", "name": "Thailand" },
+   { "iso2": "KH", "slug": "cambodia", "name": "Cambodia" },
+   { "iso2": "LA", "slug": "lao-pdr", "name": "Lao PDR", "also": ["Laos"] },
+   { "iso2": "MM", "slug": "myanmar", "name": "Myanmar" },
+   { "iso2": "MY", "slug": "malaysia", "name": "Malaysia" },
+   { "iso2": "SG", "slug": "singapore", "name": "Singapore" },
+   { "iso2": "BN", "slug": "brunei", "name": "Brunei" },
+   { "iso2": "TL", "slug": "timor-leste", "name": "Timor-Leste" }
+  ] }
+ ],
+ "wider": [ { "id": "asia", "name": "Asia" }, { "id": "global", "name": "Global" } ]
+}

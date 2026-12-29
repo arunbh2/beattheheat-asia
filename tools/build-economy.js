@@ -418,7 +418,7 @@ const FLOW_JS = `<script>window.FL=${JSON.stringify({ d: FDATA, m: FMETA }).repl
 
 // ---- write the pages ----
 const write = (slug, title, desc, body, script = "") => { const dir = path.join(ROOT, slug); fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(path.join(dir, "index.html"), page({ slug, title, desc, body, script })); };
-write("heat-economy", "The heat economy", "Businesses, funding and ideas that protect people from heat in Asia, and what to ask before you buy, fund or start something.", overview);
+write("heat-economy", "The heat economy", "Businesses, funding and ideas that protect people from heat, and what to ask before you buy, fund or start something.", overview);
 write("heat-economy/flows", "Follow the money", `Where funding for heat protection comes from and where it reaches: ${FDATA.length} pieces of traced funding, followed from who gave them to the cycles they could help break.`, flows, FLOW_JS);
 write("heat-economy/money", "Funding and support for protection from heat", `The funding landscape and access routes, open calls and careers, plus ${N.inv} funders and investors, ${N.traced} pieces of funding traced and ${N.prog} accelerators, prizes and challenges in protection from extreme heat.`, money, FILTER("he-count", "funders and programmes") + FUND.LAND_JS);
 write("heat-economy/opportunities", "Ideas for businesses and services that protect people from heat", `${N.opp} ideas for businesses and services, one or more for each vicious cycle of extreme heat: who could pay, who it helps, what needs to be in place.`, opportunities, FILTER("he-count", "ideas"));

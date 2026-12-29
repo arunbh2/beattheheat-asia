@@ -1,6 +1,6 @@
 Title: Follow the payment | Common Shade two-page sheet
 Address: https://commonshade.asia/print/heat-check-follow-the-payment/
-Updated: 2026-10-01
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > The thermometer passed the line. Did anyone's phone buzz with money? Between those two moments sit an insurer, a bank, an organisation and a list of names. Follow one payment along the way and mark the first place where the record stops.
@@ -85,7 +85,7 @@ Could a few members say, without their names, what arrived and when?
 - Microinsurance Network, Index insurance innovation: protecting families against extreme heat in India (2024). [microinsurancenetwork.org/posts/index-insurance-innovation-protecting-families-against-extreme-heat-in-india](https://microinsurancenetwork.org/posts/index-insurance-innovation-protecting-families-against-extreme-heat-in-india)
 - Artemis, AXA launches heatwave parametric insurance in Hong Kong (2024). [artemis.bm/news/axa-launches-heatwave-parametric-insurance-in-hong-kong](https://www.artemis.bm/news/axa-launches-heatwave-parametric-insurance-in-hong-kong/)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/paying-when-heat-strikes/#follow-the-payment
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/paying-when-heat-strikes/#follow-the-payment
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

@@ -1,6 +1,6 @@
 Title: Who is missing? A community review | Common Shade one-pager
 Address: https://commonshade.asia/print/community-inclusion-review/
-Updated: 2026-10-01
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Read the first box aloud. Nobody has to answer, and nothing about any one family is written here.
@@ -39,7 +39,7 @@ Read the first box aloud. Nobody has to answer, and nothing about any one family
 
 No amounts of money, names, illnesses or photographs of people. If someone is in danger or unwell now, stop and get help first.
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/plan/will-it-work-here/#fair
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/plan/will-it-work-here/#fair
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

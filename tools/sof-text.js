@@ -3,7 +3,7 @@
 "use strict";
 const M = require("./sof-model.js");
 const TITLE = "State of the field";
-const LEDE = "A monthly briefing on heat resilience in South and Southeast Asia: one argument about what changed, what the evidence establishes, what it could mean for decisions, and what to watch next.";
+const LEDE = "A monthly briefing on heat resilience, drawing mainly on evidence from South and Southeast Asia: one argument about what changed, what the evidence establishes, what it could mean for decisions, and what to watch next.";
 const DISTINCT = [
   ["/signals/", "Signals", "follows each outside development on its own, with what the evidence confirms"],
   ["/growing/", "Watch Common Shade grow", "records every change to Common Shade"],

@@ -90,7 +90,7 @@ Costs, where shown, are rough Indian planning ranges from the site’s cooling o
 - All India Disaster Mitigation Institute (AIDMI): heatwave guidelines for schools. [aidmi.org/heatwave-preparedness](https://aidmi.org/heatwave-preparedness/)
 - Frantzeskaki et al., chapter 11 in Nature-Based Solutions for Cities, 2023. [doi.org/10.4337/9781800376762](https://doi.org/10.4337/9781800376762)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/practical/#practical-schools
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/practical/#practical-schools
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

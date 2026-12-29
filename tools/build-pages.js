@@ -3,6 +3,7 @@
 // data/kb; build-nav.js then adds the shared header and footer. Run by build-static.js before build-nav.js.
 "use strict";
 const ORIGIN = require("./site-origin.js");
+const PLATFORM = require("./platform-text.js");   // what the platform is, and where its evidence is from today
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 const NAV = require("./site-nav.js");
@@ -19,7 +20,9 @@ const KB_DIR = path.join(ROOT, "data", "kb");
 const KB = fs.existsSync(KB_DIR) ? fs.readdirSync(KB_DIR).filter(f => f.endsWith(".json") && !f.startsWith("_")).flatMap(f => JSON.parse(fs.readFileSync(path.join(KB_DIR, f), "utf8"))).filter(r => r.status === "current") : [];
 const KBID = Object.fromEntries(fs.existsSync(KB_DIR) ? fs.readdirSync(KB_DIR).filter(f => f.endsWith(".json") && !f.startsWith("_")).flatMap(f => JSON.parse(fs.readFileSync(path.join(KB_DIR, f), "utf8"))).map(r => [r.id, r]) : []);
 const srcOf = r => { const x = KBID[(r.sources || [])[0]]; return x ? [x.publisher ? `${x.publisher}: ${x.title}` : x.title, x.url] : null; };
-const PLACE = p => /^country-/.test(p) ? p.slice(8).split("-").map(w => w[0].toUpperCase() + w.slice(1)).join(" ").replace("Viet Nam", "Viet Nam") : { "region-asia": "Asia", "region-south-asia": "South Asia", "region-southeast-asia": "Southeast Asia", "region-global": "Global" }[p] || p.replace(/^city-/, "");
+// region names for a record's place, from the one list of what the evidence covers (data/site/coverage.json)
+const COVER = require("../data/site/coverage.json"), REGION_NAME = Object.fromEntries([...COVER.regions, ...COVER.wider].map(r => ["region-" + r.id, r.name]));
+const PLACE = p => /^country-/.test(p) ? p.slice(8).split("-").map(w => w[0].toUpperCase() + w.slice(1)).join(" ").replace("Viet Nam", "Viet Nam") : REGION_NAME[p] || p.replace(/^city-/, "");
 const MONTH = new Date().toLocaleDateString("en-GB", { month: "long", year: "numeric" });
 
 function page(slug, title, desc, body, extraHead = "") {
@@ -130,7 +133,7 @@ const STANDARDS = [
   ["Kept current, with history", "The knowledge base is updated monthly. Older figures are marked as superseded, not deleted, so changes can be traced."],
 ];
 write("approach", page("approach", "How Common Shade sees heat", "The ideas behind Common Shade, and the standards every page follows: sourced, honest about evidence, careful in tone, and kept current.",
-  `${hero("News and evidence", "How Common Shade sees heat", "A shared map for everyone working to protect people from extreme heat in South and Southeast Asia. These are the ideas it is built on, and the standards it holds itself to.")}
+  `${hero("News and evidence", "How Common Shade sees heat", `${PLATFORM.FOOTER} These are the ideas it is built on, and the standards it holds itself to.`)}
     <section class="container hub">
       <h2 class="hub-h">${["", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine"][IDEAS.length]} ideas</h2>
       <ol class="idea-list">${IDEAS.map(([h, p, u, t], i) => `<li><span class="path-n">${i + 1}</span><div><h3>${esc(h)}</h3><p>${esc(p)}</p><p class="path-read"><a href="${u}">${esc(t)} <span aria-hidden="true">→</span></a></p></div></li>`).join("")}</ol>
@@ -142,6 +145,9 @@ write("approach", page("approach", "How Common Shade sees heat", "The ideas behi
       <ul class="hub-grid hub-grid--plain">${SH.RESILIENCE.times.map(t => `<li class="std"><b>${esc(t.t)}</b><span>${esc(t.d)}</span></li>`).join("")}</ul>
       <p class="hub-p">${esc(SH.RESILIENCE.ask)}</p><ul class="hub-p">${SH.RESILIENCE.questions.map(q => `<li>${esc(q)}</li>`).join("")}</ul>
       <p class="hub-p"><a href="/${SH.SLUG}/">${esc(SH.INTRO.go[1])} <span aria-hidden="true">→</span></a></p>
+      <h2 class="hub-h" id="coverage">${esc(PLATFORM.SCOPE.h)}</h2>
+      <p class="hub-p">${esc(PLATFORM.SCOPE.lede)} ${esc(PLATFORM.SCOPE.note)}</p>
+      <ul class="hub-grid hub-grid--plain">${PLATFORM.SCOPE.parts({ cities: D.CITY_PROFILES.length, countries: require("./open-data/regions.json").countries.length }).map(([h, p]) => `<li class="std"><b>${esc(h)}</b><span>${esc(p)}</span></li>`).join("")}</ul>
       <h2 class="hub-h" id="standards">How we check facts</h2>
       <ul class="hub-grid hub-grid--plain">${STANDARDS.map(([h, p]) => `<li class="std"><b>${esc(h)}</b><span>${esc(p)}</span></li>`).join("")}</ul>
       <h2 class="hub-h">An open collaborative</h2>
@@ -453,7 +459,7 @@ write("cite", page("cite", "Cite and reuse", "How to cite Common Shade and reuse
     <section class="container hub">
       <h2 class="hub-h">How to cite</h2>
       <p class="hub-p">Every page carries a ready citation at its foot. For the site as a whole:</p>
-      <blockquote class="cite-box">Common Shade. <i>Extreme heat in South and Southeast Asia: a shared map of consequences, cycles and protection.</i> ${ORIGIN.HOST}. Updated ${esc(MONTH)}. CC BY 4.0.</blockquote>
+      <blockquote class="cite-box">Common Shade. <i>Extreme heat: a shared map of consequences, cycles and protection.</i> ${ORIGIN.HOST}. Updated ${esc(MONTH)}. CC BY 4.0.</blockquote>
       <p class="hub-p">When you cite a figure, please cite its original source too: each one is linked where it appears, and listed in <a href="/sources/">Sources and references</a>.</p>
       <h2 class="hub-h">The data</h2>
       <p class="hub-p">The content behind the map is open, as plain JSON files, one for each part. They are updated as the knowledge base grows.</p>

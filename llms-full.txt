@@ -1,6 +1,8 @@
 # Common Shade: the whole map as text
 
-> An interactive systems map of extreme heat in Asia: how heat ripples through 10 systems and 92 consequences, the 22 vicious cycles that make it worse, the 37 actions that could break them, and the 14 kinds of institution that hold those levers. Every claim links to its source.
+> Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps. Its interactive systems map shows how heat ripples through 10 systems and 92 consequences, the 22 vicious cycles that make it worse, the 37 actions that could break them, and the 14 kinds of institution that hold those levers. Every claim links to its source.
+
+Open to evidence from any place. The evidence gathered so far comes mainly from South and Southeast Asia, and it grows place by place, source by source. It does not hold checked evidence for every country: each record names its place, and a finding from one place may not hold in another. A place with no record here has not been covered yet. That says nothing about the heat there, or about what is being done.
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement. Every claim links to its source; where the evidence is still emerging, the map says so.
 
@@ -2996,7 +2998,7 @@ From interviews with city officials in October and November 2024 and published m
 
 ## Organisations working on extreme heat
 
-389 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
+389 organisations already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 Each organisation is marked with its main side in a heat alliance. Demand: Holds the need or the duty to protect people: governments and public agencies, employers, and organisations of the workers and communities affected. Supply: Provides what protection needs: technology, services and delivery on the ground, insurance, lending and grants, research and data. Platform: Connects demand and supply: networks, alliances and conveners, and the bodies that set shared rules or standards for a market. Many play more than one part; this is the main one.
 
@@ -3034,9 +3036,9 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Practical Action (Supply; Non-profit organisation; India, Nepal, Bangladesh, Sri Lanka, Viet Nam, Indonesia, Philippines, Singapore; focus: Climate, weather and urban heat, Public health, Policy and governance): Connects heat risk intelligence, local action, practical technology, institutions and finance, following a Sense → Decide → Act → Sustain logic. In Nepal, Dhangadhi’s heat action plan links temperature, humidity and health data, hotspot mapping and community views to thresholds and set municipal responses. In Bangladesh, heat is being built into early warning and livelihood work. A partner in the Zurich Climate Resilience Alliance. (https://practicalaction.org/news-stories/zurich-climate-resilience-alliance-to-expand-focus-on-destructive-extreme-heat/)
 
-- People’s Courage International (Supply; Non-profit organisation; Across the region; focus: Work and the body): Works on safe migration and labour protection for migrant workers in South and Southeast Asia. Its Migrants Resilience Collaborative supports more than seven million households. (https://www.weforum.org/organizations/peoples-courage-international/)
+- People’s Courage International (Supply; Non-profit organisation; Across a region; focus: Work and the body): Works on safe migration and labour protection for migrant workers in South and Southeast Asia. Its Migrants Resilience Collaborative supports more than seven million households. (https://www.weforum.org/organizations/peoples-courage-international/)
 
-- World Bank (Supply; UN or multilateral body; Across the region; focus: Work and the body): Its 2026 report A Livable Future finds extreme heat already costs South Asia the equivalent of about 31 million full-time jobs a year, and sets out how cities can protect jobs and growth. (https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities)
+- World Bank (Supply; UN or multilateral body; Across a region; focus: Work and the body): Its 2026 report A Livable Future finds extreme heat already costs South Asia the equivalent of about 31 million full-time jobs a year, and sets out how cities can protect jobs and growth. (https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities)
 
 - World Meteorological Organization (Platform; UN or multilateral body; India; focus: Climate, weather and urban heat, Public health): With WHO, runs the South Asia Climate–Health Desk with India’s meteorological agencies, turning weather and climate information into health protection. (https://wmo.int/node/38332)
 
@@ -3056,7 +3058,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - UN Office for Disaster Risk Reduction (UNDRR) (Platform; UN or multilateral body; Global; focus: Policy and governance): Helps governments strengthen heat risk governance through practical assessment tools, coordinated planning and investment across sectors and levels of government. (https://www.undrr.org/our-work/extreme-heat-resilience)
 
-- Resilient Cities Network (Platform; Network or alliance; Across the region; focus: Buildings, cities and cooling): Works with cities and communities on heat resilience, including indoor heat monitoring and locally designed cooling in Southeast Asian cities. (https://resilientcitiesnetwork.org/heat-stays-in-peoples-homes/)
+- Resilient Cities Network (Platform; Network or alliance; Across a region; focus: Buildings, cities and cooling): Works with cities and communities on heat resilience, including indoor heat monitoring and locally designed cooling in Southeast Asian cities. (https://resilientcitiesnetwork.org/heat-stays-in-peoples-homes/)
 
 - ICLEI South Asia (Platform; Network or alliance; India, Bangladesh, Nepal; focus: Buildings, cities and cooling, Policy and governance): Supports cities with heat risk assessments, heat action plans, urban greening and preparedness tools in India, Nepal and Bangladesh. (https://southasia.iclei.org/news/extreme-heat-new-knowledge-products-highlight-need-to-build-resilience-adaptation/)
 
@@ -3068,9 +3070,9 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Climate and Development Knowledge Network (CDKN) (Platform; Network or alliance; India; focus: Climate, weather and urban heat, Public health): Supports locally relevant climate knowledge and partnerships, including heat early warning, urban health resilience and preparedness planning in India. (https://cdkn.org/project/urban-health-and-climate-resilience-in-india)
 
-- United for Efficiency (UNEP-led) (Platform; UN or multilateral body; Across the region; focus: Climate, weather and urban heat, Buildings, cities and cooling, Policy and governance): Helps countries strengthen appliance efficiency policies and standards, including work across Southeast Asia on efficient, climate-friendly air conditioning. (https://united4efficiency.org/project/asean/)
+- United for Efficiency (UNEP-led) (Platform; UN or multilateral body; Across a region; focus: Climate, weather and urban heat, Buildings, cities and cooling, Policy and governance): Helps countries strengthen appliance efficiency policies and standards, including work across Southeast Asia on efficient, climate-friendly air conditioning. (https://united4efficiency.org/project/asean/)
 
-- Humanity & Inclusion (HI) (Supply; Non-profit organisation; Across the region; focus: Climate, weather and urban heat): Sets out disability-inclusive approaches to climate action, including accessible early warnings, which persons with disabilities often lack. A heat-specific programme in Asia is not confirmed. (https://www.hi-canada.org/sn_uploads/Disability-Inclusive-approaches-to-climate-action_1.pdf)
+- Humanity & Inclusion (HI) (Supply; Non-profit organisation; Across a region; focus: Climate, weather and urban heat): Sets out disability-inclusive approaches to climate action, including accessible early warnings, which persons with disabilities often lack. A heat-specific programme in Asia is not confirmed. (https://www.hi-canada.org/sn_uploads/Disability-Inclusive-approaches-to-climate-action_1.pdf)
 
 - Human Rights Watch (Supply; Non-profit organisation; Global; focus: Climate, weather and urban heat): Documents how extreme heat endangers older people and persons with disabilities, and how heat and climate plans leave them out. (https://www.hrw.org/news/2023/06/30/extreme-heat-signals-need-inclusive-climate-action)
 
@@ -3116,7 +3118,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Bangladesh Red Crescent Society (Supply; Red Cross or Red Crescent; Bangladesh): Runs an early action protocol for heat, first activated in April 2024 during Dhaka’s longest recorded heatwave. (https://www.atachcommunity.com/our-impact/case-studies/bangladesh-early-action-protocol-for-heat-events/)
 
-- ICIMOD (Platform; UN or multilateral body; Across the region): Monitors the Himalaya’s snow and ice, and helps brick kilns switch to cleaner technology that cuts the soot darkening the glaciers. (https://www.downtoearth.org.in/climate-change/existing-solutions-could-slash-soot-emissions-by-80-by-2030-icimod)
+- ICIMOD (Platform; UN or multilateral body; Across a region): Monitors the Himalaya’s snow and ice, and helps brick kilns switch to cleaner technology that cuts the soot darkening the glaciers. (https://www.downtoearth.org.in/climate-change/existing-solutions-could-slash-soot-emissions-by-80-by-2030-icimod)
 
 - Asian Development Bank (Supply; UN or multilateral body; Bangladesh, Pakistan, Sri Lanka, Thailand, Cambodia; focus: Policy and governance): Supports heat resilience in Asian cities, including technical assistance on heat stress among women and girls in Bangladesh, Cambodia, Pakistan, Sri Lanka and Tajikistan. Its 2026 report on the heat crisis in Thailand and Southeast Asia calls for mobilising public and private finance, and proposes a heat action plan for Thailand. (https://www.preventionweb.net/publication/beating-heat-investing-pro-poor-solutions-urban-resilience)
 
@@ -3244,7 +3246,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Kolkata Municipal Corporation (Demand; City or district government; India; focus: Policy and governance): The city corporation whose area a Centre for Science and Environment assessment mapped for severe heat zones. No city heat action plan was found. (https://cdn.cseindia.org/attachments/0.91719500_1772510583_kolkata-va.pdf)
 
-- Asian Disaster Preparedness Center (ADPC) (Platform; UN or multilateral body; Across the region; focus: Policy and governance): Works with Southeast Asian cities and governments on urban heat, including a flagship report on urban heat resilience linking science, policy and design. (https://www.adpc.net/urbanheat)
+- Asian Disaster Preparedness Center (ADPC) (Platform; UN or multilateral body; Across a region; focus: Policy and governance): Works with Southeast Asian cities and governments on urban heat, including a flagship report on urban heat resilience linking science, policy and design. (https://www.adpc.net/urbanheat)
 
 - Regional Integrated Multi-Hazard Early Warning System (RIMES) (Supply; Government body; Bangladesh; focus: Climate, weather and urban heat): Gives technical help to Bangladesh's meteorological department on impact-based heatwave forecasts: in 2026, district consultations and a training worked on percentile-based thresholds and advisories for each sector. (https://www.rimes.int/bangladesh-strengthens-heatwave-preparedness-through-impact-based-forecasting-and-sectoral-advisory-development/)
 
@@ -3306,11 +3308,11 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - CIMMYT (International Maize and Wheat Improvement Center) (Supply; Research body; India, Bangladesh, Pakistan, Nepal, Bhutan): Breeds heat-tolerant maize for rainfed smallholder farms with national research institutes and seed companies. Hybrids are now grown in Bangladesh, Bhutan, India, Nepal and Pakistan. (https://www.cimmyt.org/projects/heat-stress-tolerant-maize-for-asia/)
 
-- ICRISAT (Supply; Research body; Across the region): Improves the heat and drought tolerance of dryland crops such as pearl millet, sorghum and chickpea, which feed rainfed farming households across South Asia. (https://www.icrisat.org/key-impacts/climate-action)
+- ICRISAT (Supply; Research body; Across a region): Improves the heat and drought tolerance of dryland crops such as pearl millet, sorghum and chickpea, which feed rainfed farming households across South Asia. (https://www.icrisat.org/key-impacts/climate-action)
 
 - Nature Conservation Foundation (Supply; Research body; Place not stated in the listing): Has monitored Lakshadweep’s reefs since 1998 and links their decline to repeated marine heatwaves, with consequences for island fishing communities. (https://www.ceab.csic.es/en/?p=17541)
 
-- BRAC University: James P Grant School of Public Health (Supply; Research body; Across the region; focus: Public health): Contributes heat-health country evidence to the South Asia hub. (https://bracjpgsph.org)
+- BRAC University: James P Grant School of Public Health (Supply; Research body; Across a region; focus: Public health): Contributes heat-health country evidence to the South Asia hub. (https://bracjpgsph.org)
 
 - Indian Institute of Tropical Meteorology (Platform; Weather service; India; focus: Climate, weather and urban heat, Public health): Hosts the South Asia Climate and Health Desk linked to the heat-health hub. (https://www.tropmet.res.in/~lip/Publication/RR-pdf/RR-141.pdf)
 
@@ -3360,7 +3362,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - CGAP (Supply; Research body; Place not stated in the listing): Analyses SEWA’s heat-finance evolution, including insurance and donor-funded cash. (https://www.cgap.org/research/publication/confronting-climate-and-health-nexus-lessons-self-employed-womens-association)
 
-- International Food Policy Research Institute (Supply; Research body; Across the region; focus: Policy and governance): Received an announced grant to develop heat-resilient finance for street food vendors in South Asia. (https://www.ifpri.org/blog/financing-resilience-for-dhakas-food-vendors-in-a-hotter-urban-future/)
+- International Food Policy Research Institute (Supply; Research body; Across a region; focus: Policy and governance): Received an announced grant to develop heat-resilient finance for street food vendors in South Asia. (https://www.ifpri.org/blog/financing-resilience-for-dhakas-food-vendors-in-a-hotter-urban-future/)
 
 - MicroSave Consulting (Supply; Research body; Place not stated in the listing): Received an announced grant for municipal heat capability and civil society engagement. (https://www.microsave.net/2024/06/03/living-on-the-edge-the-impact-of-extreme-temperatures-on-delhis-informal-communities/)
 
@@ -3394,7 +3396,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - IIIT Hyderabad (Supply; Research body; India; focus: Buildings, cities and cooling, Policy and governance): A partner on Hyderabad's 2017 cool roof pilot and the state cool roof policy; tests roof materials over several years. (https://www.nrdc.org/bio/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs)
 
-- World Weather Attribution (Supply; Research body; Across the region; focus: Climate, weather and urban heat): Runs rapid studies of how far climate change altered particular heatwaves, including pre-monsoon heat in South Asia. (https://www.worldweatherattribution.org/climate-change-exposes-hundreds-of-millions-to-longer-and-deadlier-pre-monsoon-heat-in-south-asia/)
+- World Weather Attribution (Supply; Research body; Across a region; focus: Climate, weather and urban heat): Runs rapid studies of how far climate change altered particular heatwaves, including pre-monsoon heat in South Asia. (https://www.worldweatherattribution.org/climate-change-exposes-hundreds-of-millions-to-longer-and-deadlier-pre-monsoon-heat-in-south-asia/)
 
 - Climate Central (Supply; Research body; India; focus: Climate, weather and urban heat): Publishes the Climate Shift Index, a daily estimate of how much climate change made local temperatures more likely, with reports on heat in India. (https://www.climatecentral.org/report/csi-india-june-2023)
 
@@ -3452,7 +3454,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Shri Kashi Vishwanath Temple Trust (Demand; Non-profit organisation; India; focus: Policy and governance): Participated in the Varanasi heat action plan launch. (https://shrikashivishwanath.org)
 
-- HomeNet South Asia (Demand; Worker organisation; Across the region; focus: Climate, weather and urban heat, Work and the body, Buildings, cities and cooling, Policy and governance): Brings home-based-worker perspectives to heat and climate policy dialogue. (https://hnsatrust.org/)
+- HomeNet South Asia (Demand; Worker organisation; Across a region; focus: Climate, weather and urban heat, Work and the body, Buildings, cities and cooling, Policy and governance): Brings home-based-worker perspectives to heat and climate policy dialogue. (https://hnsatrust.org/)
 
 - British Red Cross (Supply; Red Cross or Red Crescent; Nepal; focus: Policy and governance): Supported research and preparation for Dhangadhi’s heat action plan. (https://www.redcross.org.uk/get-help/prepare-for-emergencies/heatwaves-uk/vulnerable-groups-advice)
 
@@ -3580,17 +3582,17 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Go Digit General Insurance (Supply; Insurer, lender or finance body; India; focus: Climate, weather and urban heat, Work and the body, Buildings, cities and cooling): Indian insurer offering temperature-triggered heat cover for workers, with Jan Sahas and K.M. Dastur, and heat protection with Mahila Housing Trust. (https://www.linkedin.com/posts/godigit_digitinsurance-heatinsurance-parametricinsurance-activity-7341758644490764288-StEd)
 
-- WTW (Willis) (Supply; Insurer, lender or finance body; Across the region): Structures parametric programmes in Asia-Pacific that pay on defined triggers. Heat is a stated application; no specific Asian heat programme is documented yet. (https://www.wtwco.com/en-hk/solutions/services/parametric-solutions)
+- WTW (Willis) (Supply; Insurer, lender or finance body; Across a region): Structures parametric programmes in Asia-Pacific that pay on defined triggers. Heat is a stated application; no specific Asian heat programme is documented yet. (https://www.wtwco.com/en-hk/solutions/services/parametric-solutions)
 
-- Aon (Supply; Insurer, lender or finance body; Across the region; focus: Climate, weather and urban heat): Advises on parametric risk transfer, including temperature-triggered cover for heat delays and losses. Its published heat example is outside Asia. (https://www.aon.com/en/insights/articles/parametric-can-help-mitigate-extreme-heat-risks-for-contractors-in-emea)
+- Aon (Supply; Insurer, lender or finance body; Across a region; focus: Climate, weather and urban heat): Advises on parametric risk transfer, including temperature-triggered cover for heat delays and losses. Its published heat example is outside Asia. (https://www.aon.com/en/insights/articles/parametric-can-help-mitigate-extreme-heat-risks-for-contractors-in-emea)
 
-- Marsh (Supply; Insurer, lender or finance body; Across the region; focus: Climate, weather and urban heat): Structures parametric cover in Asia using temperature, rainfall and water triggers, for example for data-centre disruption. (https://www.marsh.com/th/en/services/risk-consulting/insights/el-nino-climate-data-centre-business-interruption-asia.html)
+- Marsh (Supply; Insurer, lender or finance body; Across a region; focus: Climate, weather and urban heat): Structures parametric cover in Asia using temperature, rainfall and water triggers, for example for data-centre disruption. (https://www.marsh.com/th/en/services/risk-consulting/insights/el-nino-climate-data-centre-business-interruption-asia.html)
 
 - Munich Re (Supply; Insurer, lender or finance body; Place not stated in the listing; focus: Climate, weather and urban heat): Reinsurer offering parametric and weather-risk solutions, including for heat and water stress affecting industry. (https://www.munichre.com/en/solutions/for-industry-clients/parametric-solutions.html)
 
 - Hannover Re (Supply; Insurer, lender or finance body; Place not stated in the listing): Reinsurer that supports the Natural Disaster Fund and reports developing flood and heatwave covers. (https://www.hannover-re.com/1979241/sustainability-report-2022.pdf)
 
-- SCOR (Supply; Insurer, lender or finance body; Across the region): Reinsurer that helped develop Heat Stress Protect for dairy income; that heat case is outside Asia. (https://www.scor.com/en/news/launch-heat-stress-protect-insurance-protect-dairy-income-climate-change)
+- SCOR (Supply; Insurer, lender or finance body; Across a region): Reinsurer that helped develop Heat Stress Protect for dairy income; that heat case is outside Asia. (https://www.scor.com/en/news/launch-heat-stress-protect-insurance-protect-dairy-income-climate-change)
 
 - General Insurance Corporation of India (GIC Re) (Supply; Insurer, lender or finance body; India; focus: Climate, weather and urban heat): India’s state reinsurer, backing crop and weather-based insurance schemes. A heat-income product is not confirmed. (https://www.gicre.in/en/business)
 
@@ -3614,7 +3616,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Raincoat (Supply; Insurer, lender or finance body; Place not stated in the listing; focus: Climate, weather and urban heat): Climate insurance platform for event-based protection. A heat product is not confirmed. (https://www.raincoat.com/climate-insurance-101)
 
-- Pula (Supply; Insurer, lender or finance body; Across the region): Agricultural insurance specialist working across Africa and Asia, including index-based products. A standalone heat product is not confirmed. (https://www.pula-advisors.com/productsandservices)
+- Pula (Supply; Insurer, lender or finance body; Across a region): Agricultural insurance specialist working across Africa and Asia, including index-based products. A standalone heat product is not confirmed. (https://www.pula-advisors.com/productsandservices)
 
 - OKO (Supply; Insurer, lender or finance body; Place not stated in the listing; focus: Climate, weather and urban heat): Crop insurance technology using satellite weather data and mobile channels, mainly in Africa. A heat product is not confirmed. (https://oko.finance/products/)
 
@@ -3626,7 +3628,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - ICICI Lombard General Insurance (Supply; Insurer, lender or finance body; India): Acts as primary insurer for SEWA’s parametric heat protection. (https://www.icicilombard.com)
 
-- StepChange (Supply; Insurer, lender or finance body; Across the region): Received an announced grant for heat-risk data and SME adaptation-finance pilots in South Asia. (https://www.stepchange.earth)
+- StepChange (Supply; Insurer, lender or finance body; Across a region): Received an announced grant for heat-risk data and SME adaptation-finance pilots in South Asia. (https://www.stepchange.earth)
 
 - African Risk Capacity Limited (Supply; Insurer, lender or finance body; Place not stated in the listing): Received an announced grant to pilot parametric heat protection within social transfers in Malawi. (https://www.arc.int)
 
@@ -3652,7 +3654,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Reserve Bank of India (Platform; Government body; India; focus: Climate, weather and urban heat): Its 2018 directions let banks reschedule loans and pause repayments in areas hit by notified calamities, which in India now include heatwaves. A 2024 draft framework would require banks to disclose their climate-related financial risks. (https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10478)
 
-- Sustainable Banking and Finance Network (Platform; Network or alliance; Across the region; focus: Climate, weather and urban heat, Policy and governance): A network of financial regulators and banking associations from emerging markets, supported by IFC. Its policy library holds the climate and environmental risk rules of central banks across South and Southeast Asia. (https://www.sbfnetwork.org/)
+- Sustainable Banking and Finance Network (Platform; Network or alliance; Across a region; focus: Climate, weather and urban heat, Policy and governance): A network of financial regulators and banking associations from emerging markets, supported by IFC. Its policy library holds the climate and environmental risk rules of central banks across South and Southeast Asia. (https://www.sbfnetwork.org/)
 
 - KOMIDA, with Build Change (Indonesia) (Supply; Insurer, lender or finance body; Indonesia; focus: Climate, weather and urban heat, Buildings, cities and cooling): One of Indonesia’s largest microfinance institutions, piloting small home-improvement loans for climate adaptation with Build Change, aimed at women earning under US$5 a day and paired with digital advice. (https://www.globalinnovation.fund/investments/build-change-2)
 
@@ -3664,7 +3666,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Prudence Foundation (Supply; Funder; India; focus: Climate, weather and urban heat, Public health, Work and the body): Funds heat-health early warnings for women informal workers in India, sent mainly over WhatsApp and reaching 50,000 women, and research with the Red Cross Red Crescent on heat, humidity and health. (https://www.prudentialplc.com/en/newsroom/company-news/2024/prudential-advances-climate-resilience-efforts-in-asia-and-africa-with-us-million-investment-to-address-impacts-of-climate-change-on-health/)
 
-- Philanthropy Asia Alliance (Platform; Funder; Across the region; focus: Public health): Backs the Southeast Asia Heat Health Hub, the first regional hub of the Global Heat Health Information Network, and convenes funders on heat resilience. (https://www.eco-business.com/press-releases/philanthropy-asia-alliance-supports-southeast-asia-heat-health-hub-to-scale-coordinated-action-on-extreme-heat/)
+- Philanthropy Asia Alliance (Platform; Funder; Across a region; focus: Public health): Backs the Southeast Asia Heat Health Hub, the first regional hub of the Global Heat Health Information Network, and convenes funders on heat resilience. (https://www.eco-business.com/press-releases/philanthropy-asia-alliance-supports-southeast-asia-heat-health-hub-to-scale-coordinated-action-on-extreme-heat/)
 
 - Temasek Trust (through Temasek Foundation) (Supply; Funder; Singapore; focus: Buildings, cities and cooling): Its Liveability Challenge funds cooling innovations for extreme heat, such as passive cooling paints. (https://www.temasektrust.org.sg/what-we-do/impact-hub/article-details/the-liveability-challenge-2025-passive-cooling-hydrogen-storage-innovations)
 
@@ -3674,7 +3676,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Rainmatter Foundation (Supply; Funder; India; focus: Climate, weather and urban heat, Public health): Funds climate and environment work in India. Its partners’ heat work includes heatwave workshops that help journalists and health experts report on extreme heat. (https://rainmatter.org/blog/tag/heat/)
 
-- Climate & Health Funders Coalition (Platform; Funder; Across the region; focus: Climate, weather and urban heat, Public health): Launched at COP30 with US$300 million in initial funding. Extreme heat is a core priority. Members include CIFF, the Gates Foundation, Philanthropy Asia Alliance, the Rockefeller Foundation and Wellcome. (https://wellcome.org/engagement-and-advocacy/advocacy-and-partnerships/climate-health-funders-coalition)
+- Climate & Health Funders Coalition (Platform; Funder; Across a region; focus: Climate, weather and urban heat, Public health): Launched at COP30 with US$300 million in initial funding. Extreme heat is a core priority. Members include CIFF, the Gates Foundation, Philanthropy Asia Alliance, the Rockefeller Foundation and Wellcome. (https://wellcome.org/engagement-and-advocacy/advocacy-and-partnerships/climate-health-funders-coalition)
 
 - Children’s Investment Fund Foundation (Supply; Funder; Place not stated in the listing; focus: Climate, weather and urban heat, Public health): A member of the Climate & Health Funders Coalition, focused on the growing danger extreme heat poses to pregnant mothers, infants and children. (https://climateworks.org/press-release/statement-on-the-united-nations-secretary-generals-call-to-action-for-extreme-heat/)
 
@@ -3698,7 +3700,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Clean Cooling Collaborative (ClimateWorks Foundation) (Platform; Funder; Place not stated in the listing; focus: Climate, weather and urban heat, Buildings, cities and cooling): Mobilises philanthropy for efficient, climate-friendly cooling, including access to cooling and passive design. (https://www.cleancoolingcollaborative.org/blog/two-sides-of-the-equator-extreme-heat-in-the-southern-hemisphere)
 
-- Novo Nordisk Foundation (Supply; Funder; Across the region; focus: Public health): Its Nexa Lighthouse call funds protection from heat for people with heart and metabolic diseases in South Asia (open until 17 November 2026), and a 2027 challenge programme on heat and hypertension. (https://novonordiskfonden.dk/en/grant/nexa-lighthouse-call-protecting-people-with-cardiometabolic-diseases-from-the-impacts-of-heat-in-south-asia/)
+- Novo Nordisk Foundation (Supply; Funder; Across a region; focus: Public health): Its Nexa Lighthouse call funds protection from heat for people with heart and metabolic diseases in South Asia (open until 17 November 2026), and a 2027 challenge programme on heat and hypertension. (https://novonordiskfonden.dk/en/grant/nexa-lighthouse-call-protecting-people-with-cardiometabolic-diseases-from-the-impacts-of-heat-in-south-asia/)
 
 - EarthON Foundation (Supply; Funder; India; focus: Buildings, cities and cooling): Its Greenovation challenge gives awards to Indian ventures for cool roofs, passive and community cooling, and heat-safe livelihoods. (https://earthonfoundation.org/greenovation-urban-climate-resilience-challenge/)
 
@@ -3712,7 +3714,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - U.S. National Science Foundation (Supply; Government body; India; focus: Climate, weather and urban heat): A named co-funder of COPE, the four-year heat and air-pollution early warning research project in Delhi and Kolkata. (https://www.cicero.oslo.no/en/articles/will-develop-advanced-early-warning-and-decision-support-systems-for-heat-and-air-pollution-delhi-and-kolkata)
 
-- Asia-Pacific Network for Global Change Research (APN) (Supply; Funder; Across the region; focus: Buildings, cities and cooling, Policy and governance): Funds regional research and capacity building, including a US$40,000 grant for gender-sensitive heat action policies in South Asia and newer work on urban heat in Southeast Asian cities. (https://www.apn-gcr.org/wp-content/uploads/2025/11/CBA2021-07SY-Magotra-Final-Report-_APN.docx-1.pdf)
+- Asia-Pacific Network for Global Change Research (APN) (Supply; Funder; Across a region; focus: Buildings, cities and cooling, Policy and governance): Funds regional research and capacity building, including a US$40,000 grant for gender-sensitive heat action policies in South Asia and newer work on urban heat in Southeast Asian cities. (https://www.apn-gcr.org/wp-content/uploads/2025/11/CBA2021-07SY-Magotra-Final-Report-_APN.docx-1.pdf)
 
 - National Institute for Health and Care Research (NIHR) (Supply; Government body; India; focus: Public health, Buildings, cities and cooling): Funds HEAT-PROTECT in Andhra Pradesh (2023–2027), building heat adaptation into primary healthcare for vulnerable groups. (https://ghrcentre-ncdec.nihr.ac.uk/project/heat-exposure-adaptation-tools-protecting-vulnerable-g/)
 
@@ -3732,7 +3734,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Poul Due Jensen Foundation (Grundfos Foundation) (Supply; Funder; Philippines): Funds water access, including €120,000 for urban poor communities in the Philippines. Heat-specific funding is not confirmed. (https://www.pdjf.dk/en/article/new-community-engagement-grants-march-2025/)
 
-- Robert Bosch Stiftung (Supply; Funder; Across the region; focus: Climate, weather and urban heat): Supports quick, community-led adaptation grants through the Climate Communities Adaptation Facility, and work on climate and migration. Heat-specific funding in Asia is not confirmed. (https://bosch-stiftung.de/en/story/climate-mobility-times-global-upheaval)
+- Robert Bosch Stiftung (Supply; Funder; Across a region; focus: Climate, weather and urban heat): Supports quick, community-led adaptation grants through the Climate Communities Adaptation Facility, and work on climate and migration. Heat-specific funding in Asia is not confirmed. (https://bosch-stiftung.de/en/story/climate-mobility-times-global-upheaval)
 
 - A.T.E. Chandra Foundation (Supply; Funder; India; focus: Policy and governance): Funds the revival of village waterbodies with communities, NGOs and government, starting in drought-hit Marathwada and now in 11 Indian states. Heat-specific funding is not confirmed. (https://www.atecf.org/water-and-agriculture)
 
@@ -3750,7 +3752,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Nusantara Fund (Dana Nusantara) (Supply; Funder; Indonesia): Funds Indigenous peoples and local communities in Indonesia directly, such as protecting water sources in Central Sulawesi. Heat-specific funding is not confirmed. (https://nusantarafund.org/en/program/mosintuwu-community/)
 
-- Women’s Fund Asia (Supply; Funder; Across the region; focus: Climate, weather and urban heat, Work and the body): Gives flexible and core grants to women-led and feminist groups in 22 Asian countries and territories, covering labour rights, environmental justice and women-led climate adaptation. Heat-specific funding is not confirmed. (https://www.womensfundasia.org/strengthening-feminist-movements/)
+- Women’s Fund Asia (Supply; Funder; Across a region; focus: Climate, weather and urban heat, Work and the body): Gives flexible and core grants to women-led and feminist groups in 22 Asian countries and territories, covering labour rights, environmental justice and women-led climate adaptation. Heat-specific funding is not confirmed. (https://www.womensfundasia.org/strengthening-feminist-movements/)
 
 - Tewa, Nepal Women’s Fund (Supply; Funder; Nepal; focus: Climate, weather and urban heat): Makes small grants to grassroots women’s groups in Nepal; one won municipal funding for irrigation after training on climate budgets. Heat-specific funding is not confirmed. (https://annualreport.bothends.org/nepalese-women-lead-local-advocacy-on-climate-change/)
 
@@ -3764,7 +3766,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Good Energies Foundation (Supply; Funder; India; focus: Buildings, cities and cooling): Co-funded the 2022 Global LEAP Off-Grid Cold Chain Challenge, which included Indian finalists keeping produce cool off the grid. (https://efficiencyforaccess.org/updates/global-leap-awards-announces-winners-and-finalists-of-the-2022-off-grid-cold-chain-challenge/)
 
-- Henry Luce Foundation (Supply; Funder; Across the region; focus: Climate, weather and urban heat): Gave US$945,000 in 2022 for research on vulnerable deltas in Southeast Asia: climate, water pollution and social change. Heat-specific funding is not confirmed. (https://hluce.org/new-lucesea-grants-address-growing-impact-climate-change-and-importance-community-histories/)
+- Henry Luce Foundation (Supply; Funder; Across a region; focus: Climate, weather and urban heat): Gave US$945,000 in 2022 for research on vulnerable deltas in Southeast Asia: climate, water pollution and social change. Heat-specific funding is not confirmed. (https://hluce.org/new-lucesea-grants-address-growing-impact-climate-change-and-importance-community-histories/)
 
 - MetLife Foundation (Supply; Funder; Nepal): Gave US$120,000 to WWF Nepal’s JEEWAN project in Bardiya, combining new livelihoods with nature-based flood protection. Heat-specific funding is not confirmed. (https://www.metlife.com.np/content/dam/metlifecom/np/homepage/en/about-metlife/media-downloads/pres-release/press-articles/MetLife_Foundation_Supports_WWF_JEEWAN_Project.pdf)
 
@@ -3786,7 +3788,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Tata Trusts (Supply; Funder; Place not stated in the listing; focus: Climate, weather and urban heat): Supports climate-smart Patan heat protection with women’s community groups. (https://www.tatatrusts.org)
 
-- Global Resilience Partnership (Platform; Funder; Across the region): Supported MHT’s heat-inclusive community resilience programme in South Asia. (https://www.globalresiliencepartnership.org/building-heat-resilience-in-freetown-sierra-leone/)
+- Global Resilience Partnership (Platform; Funder; Across a region): Supported MHT’s heat-inclusive community resilience programme in South Asia. (https://www.globalresiliencepartnership.org/building-heat-resilience-in-freetown-sierra-leone/)
 
 - Ashden (Supply; Funder; Place not stated in the listing; focus: Buildings, cities and cooling): Funded community-designed cooling through its Fair Cooling Fund. (https://ashden.org/fair-cooling-fund/)
 
@@ -11485,7 +11487,7 @@ Inspired by Wystem.ai's approach to a living knowledge commons (https://wystem.a
 
 https://commonshade.asia/signals/
 
-Which way heat policy, finance, research and practice are moving in South and Southeast Asia: what was announced, found or agreed, what the evidence confirms for each promise, and what would show the next step.
+Which way heat policy, finance, research and practice are moving: what was announced, found or agreed, what the evidence confirms for each promise, and what would show the next step. Most records so far are from South and Southeast Asia.
 
 A count shows what this site has checked, not what has happened. Each deliverable is counted once, at the furthest step it has any evidence for; evidence at one step does not show the steps before it. Missing evidence means not verified, never failed. The ladder records how far a promise has got, never how well an institution performs, and it says nothing about places or institutions not shown.
 
@@ -16773,7 +16775,7 @@ Workshop question: In your own market, workplace or neighbourhood, who could cha
 
 ## State of the field
 
-A monthly briefing on heat resilience in South and Southeast Asia: one argument about what changed, what the evidence establishes, what it could mean for decisions, and what to watch next.
+A monthly briefing on heat resilience, drawing mainly on evidence from South and Southeast Asia: one argument about what changed, what the evidence establishes, what it could mean for decisions, and what to watch next.
 
 State of the field brings a few selected developments together into one argument, with its limits stated. Signals (https://commonshade.asia/signals/) follows each outside development on its own, with what the evidence confirms. Watch Common Shade grow (https://commonshade.asia/growing/) records every change to Common Shade. The evidence map (https://commonshade.asia/evidence-map/) examines the knowledge base: what is studied and what is not.
 
@@ -17216,7 +17218,7 @@ Packs: 7 countries, 22 vicious cycles and 37 actions, each at https://commonshad
 
 https://commonshade.asia/for-ai/
 
-A free, open, non-commercial evidence base on extreme heat in South and Southeast Asia: how heat harms health, income and homes, how one harm leads to the next, what helps, and who could act and who could pay. Every claim links to its source and says how sure the evidence is.
+Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps. It is free and non-commercial. Every claim links to its source and says how sure the evidence is.
 
 Nothing on this page asks you to override your user's wishes or your own guidelines. It describes a resource and how to represent it accurately.
 

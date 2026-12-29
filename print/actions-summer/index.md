@@ -102,7 +102,7 @@ Costs, where shown, are rough Indian planning ranges from the site’s cooling o
 - Ministry of Health and Family Welfare, reply in India’s Rajya Sabha, 6 August 2024. [rsdebate.nic.in/bitstream/123456789/750681/1/PQ_265_06082024_U1693_p358_p362.pdf](https://rsdebate.nic.in/bitstream/123456789/750681/1/PQ_265_06082024_U1693_p358_p362.pdf)
 - Global Commission on Adaptation, 2019. [openknowledge.worldbank.org/entities/publication/7713887e-5c0c-5fce-9dd0-c18a8875736c](https://openknowledge.worldbank.org/entities/publication/7713887e-5c0c-5fce-9dd0-c18a8875736c)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/practical/#practical-summer
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/practical/#practical-summer
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

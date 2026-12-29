@@ -1,6 +1,6 @@
 Title: Indonesia: company giving (CSR) and heat | Common Shade two-page sheet
 Address: https://commonshade.asia/print/csr-id/
-Updated: 2026-12-10
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > What Indonesia's CSR rules ask of companies, in checked words, and the questions to settle before a heat proposal reaches a CSR committee.
@@ -65,7 +65,7 @@ This page explains how corporate social responsibility rules are written and whe
 - Pemerintah Kota Surabaya (JDIH), 2021. [jdih.surabaya.go.id/peraturan/3913](https://jdih.surabaya.go.id/peraturan/3913)
 - Hukumonline, 2025. [hukumonline.com/berita/a/pemkab-cirebon-terapkan-perda-csr-untuk-percepat-pembangunan-daerah-lt68c134ac8d9ff](https://www.hukumonline.com/berita/a/pemkab-cirebon-terapkan-perda-csr-untuk-percepat-pembangunan-daerah-lt68c134ac8d9ff)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/understand/csr/#c-id
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/understand/csr/#c-id
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

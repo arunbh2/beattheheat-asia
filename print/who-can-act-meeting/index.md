@@ -1,6 +1,6 @@
 Title: One plan, one hour, one next step | Common Shade one-pager
 Address: https://commonshade.asia/print/who-can-act-meeting/
-Updated: 2026-10-01
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > One plan at a time. No names of families, no private troubles.
@@ -31,7 +31,7 @@ Plan: ______________________ Place: ______________ Date: __________
 
 Being at this meeting doesn’t mean agreeing. Anyone can add or change something later, or speak in private.
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/when-the-rains-fail/who-can-act
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/when-the-rains-fail/who-can-act
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

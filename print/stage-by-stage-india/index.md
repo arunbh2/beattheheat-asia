@@ -1,6 +1,6 @@
 Title: India: heat resilience, stage by stage | Common Shade two-page sheet
 Address: https://commonshade.asia/print/stage-by-stage-india/
-Updated: 2026-12-09
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Five questions a national heat plan answers, read from Common Shade's checked records for India. Nothing here scores or ranks a country. Where a line reads "Not found in the sources read", it describes the records read, not the country.
@@ -78,7 +78,7 @@ The Sixteenth Finance Commission's recommendations include a corpus of ₹2,04,4
 - Ministry of Finance, Government of India, 2026: Explanatory Memorandum on the Recommendations of the Sixteenth Finance Commission (2026-31). [indiabudget.gov.in/doc/16fc.pdf](https://www.indiabudget.gov.in/doc/16fc.pdf)
 - Green Climate Fund (GCF) & SIDBI, 2024: FP241: Financing Mitigation and Adaptation Projects (FMAP) in Indian MSMEs ($215.6M GCF). [greenclimate.fund/portfolio/projects/fp241](https://www.greenclimate.fund/portfolio/projects/fp241)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/countries/india/#stage-by-stage
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/countries/india/#stage-by-stage
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

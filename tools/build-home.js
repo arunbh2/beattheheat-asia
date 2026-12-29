@@ -76,7 +76,7 @@ module.exports = function buildHome() {
   // the way on from the opening: jump links to the bands below (the Heat Clock strip, when on, is the day's own shortcut)
   const CLOCK_SW = !!(T.CLOCK && T.CLOCK.on);
   const jump = `<nav class="hp-jump" aria-label="${esc(T.OPEN.jumpK)}"><div class="hp-in"><ul>${T.OPEN.jump(CLOCK_SW).filter(([id]) => !(CLOCK_SW && id === "day")).map(([id, t]) => `<li>${a("#" + id, esc(t), "", "jump")}</li>`).join("")}</ul>
-<p class="hp-intro">${esc(T.OPEN.line)} ${esc(T.OPEN.sub)}</p>
+<p class="hp-intro">${esc(T.OPEN.line)} ${esc(T.OPEN.sub)} ${esc(T.OPEN.cover)} ${a(T.OPEN.coverGo[0], esc(T.OPEN.coverGo[1]), "", "coverage")}</p>
 <ul class="hp-try"><li>${esc(T.OPEN.tryK)}</li>${T.OPEN.tries.map(([t, u]) => `<li>${a(u, esc(t), "", "try")}</li>`).join("")}${T.OPEN.ways.map(([u, t]) => `<li>${a(u, esc(t) + arrow, "hp-arrow", "way")}</li>`).join("")}</ul></div></nav>`;
 
   // a band's head
@@ -215,8 +215,8 @@ ${goRow}
   // machine-readable: the site and the dataset, with counts from the build
   const ld = [
     { "@context": "https://schema.org", "@type": "WebSite", name: "Common Shade", alternateName: "BeatTheHeat.Asia", url: `${SITE}/`, description: T.META.desc, inLanguage: "en" },
-    { "@context": "https://schema.org", "@type": "Dataset", name: "Common Shade: a systems map of extreme heat in Asia",
-      description: `A sourced, open systems map of extreme heat in South and Southeast Asia: ${nums.systems} systems, ${nums.consequences} consequences and the links between them, ${nums.loops} vicious cycles, ${nums.levers} actions that could break them, ${n(C.solutions)} solutions, ${n(C.sources)} sources and ${n(C.studies)} graded studies. Every claim links to its published source.`,
+    { "@context": "https://schema.org", "@type": "Dataset", name: "Common Shade: a systems map of extreme heat",
+      description: `A sourced, open systems map of extreme heat: ${nums.systems} systems, ${nums.consequences} consequences and the links between them, ${nums.loops} vicious cycles, ${nums.levers} actions that could break them, ${n(C.solutions)} solutions, ${n(C.sources)} sources and ${n(C.studies)} graded studies. Every claim links to its published source. ${T.OPEN.cover}`,
       url: `${SITE}/`, keywords: ["extreme heat", "heatwave", "heat action plan", "climate adaptation", "systems map", "urban heat", "heat health", "South Asia", "Southeast Asia"],
       spatialCoverage: { "@type": "Place", name: "South and Southeast Asia" }, isAccessibleForFree: true, license: "https://creativecommons.org/licenses/by/4.0/",
       copyrightNotice: "© Common Shade contributors", inLanguage: "en", creator: { "@type": "Organization", name: "Common Shade", url: `${SITE}/` },

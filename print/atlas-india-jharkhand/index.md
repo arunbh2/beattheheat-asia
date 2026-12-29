@@ -1,6 +1,6 @@
 Title: Jharkhand: the hot season on two pages | Common Shade two-page sheet
 Address: https://commonshade.asia/print/atlas-india-jharkhand/
-Updated: 2026-12-12
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Days over 40 °C from March to May, averaged over the state: 15 days a year, 1991-2020; change across 1981-2025: +8 days, a clear trend (modified Mann-Kendall test, 5% level); projected change by 2041-2060 under SSP2-4.5: +12 days (+2 days to +19 days; 30 of 31 models agree on the direction).
@@ -82,7 +82,7 @@ Observed: NOAA CPC Global Unified Temperature, 1981-2025, checked against India 
 - Registry of Open Data on AWS, 2022. [registry.opendata.aws/nex-gddp-cmip6](https://registry.opendata.aws/nex-gddp-cmip6/)
 - geoBoundaries, William & Mary geoLab, 2023. [geoboundaries.org/api/current/gbOpen/IND/ADM2](https://www.geoboundaries.org/api/current/gbOpen/IND/ADM2/)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/atlas/india/jharkhand
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/atlas/india/jharkhand
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

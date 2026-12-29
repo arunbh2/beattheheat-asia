@@ -1,9 +1,9 @@
 Title: Organisations working on extreme heat | Common Shade
 Address: https://commonshade.asia/heat-network/
-Updated: 2026-12-27
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
-> 389 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
+> 389 organisations already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 Who could we work with?
 
@@ -17,7 +17,7 @@ Organisations already at work, by the part they play.
 
 # Organisations working on extreme heat
 
-389 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
+389 organisations already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 [Open the interactive network](https://commonshade.asia/story/#network)
 
@@ -79,10 +79,10 @@ Works on: [Cool by design](https://commonshade.asia/actions/#coolbydesign), [Pow
 Non-profit organisationIndia, Nepal, Bangladesh, Sri Lanka, Viet Nam, Indonesia, Philippines, SingaporeClimate, weather and urban heatPublic healthPolicy and governance
 Works on: [Heat action plans](https://commonshade.asia/actions/#hap), [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget), [Cool by design](https://commonshade.asia/actions/#coolbydesign), [Green, cool cities](https://commonshade.asia/actions/#greencity)
 - [People’s Courage International](https://www.weforum.org/organizations/peoples-courage-international/) (Supply): Works on safe migration and labour protection for migrant workers in South and Southeast Asia. Its Migrants Resilience Collaborative supports more than seven million households.
-Non-profit organisationAcross the regionWork and the bodyLink not confirmed: the site turned the check away
+Non-profit organisationAcross a regionWork and the bodyLink not confirmed: the site turned the check away
 Works on: [Social protection floors](https://commonshade.asia/actions/#socialprotection)
 - [World Bank](https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities) (Supply): Its 2026 report A Livable Future finds extreme heat already costs South Asia the equivalent of about 31 million full-time jobs a year, and sets out how cities can protect jobs and growth.
-UN or multilateral bodyAcross the regionWork and the body
+UN or multilateral bodyAcross a regionWork and the body
 Works on: [Green, cool cities](https://commonshade.asia/actions/#greencity), [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget)
 - [World Meteorological Organization](https://wmo.int/node/38332) (Platform): With WHO, runs the South Asia Climate–Health Desk with India’s meteorological agencies, turning weather and climate information into health protection.
 UN or multilateral bodyIndiaClimate, weather and urban heatPublic health
@@ -112,7 +112,7 @@ Works on: [Cool by design](https://commonshade.asia/actions/#coolbydesign), [Gre
 UN or multilateral bodyGlobalPolicy and governanceLink not confirmed: the site turned the check away
 Works on: [Heat action plans](https://commonshade.asia/actions/#hap), [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget)
 - [Resilient Cities Network](https://resilientcitiesnetwork.org/heat-stays-in-peoples-homes/) (Platform): Works with cities and communities on heat resilience, including indoor heat monitoring and locally designed cooling in Southeast Asian cities.
-Network or allianceAcross the regionBuildings, cities and coolingLink not confirmed: the site turned the check away
+Network or allianceAcross a regionBuildings, cities and coolingLink not confirmed: the site turned the check away
 Works on: [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing), [Green, cool cities](https://commonshade.asia/actions/#greencity)
 - [ICLEI South Asia](https://southasia.iclei.org/news/extreme-heat-new-knowledge-products-highlight-need-to-build-resilience-adaptation/) (Platform): Supports cities with heat risk assessments, heat action plans, urban greening and preparedness tools in India, Nepal and Bangladesh.
 Network or allianceIndia, Bangladesh, NepalBuildings, cities and coolingPolicy and governance
@@ -130,10 +130,10 @@ Works on: [Heat action plans](https://commonshade.asia/actions/#hap), [Cooling c
 Network or allianceIndiaClimate, weather and urban heatPublic health
 Works on: [Heat action plans](https://commonshade.asia/actions/#hap)
 - [United for Efficiency (UNEP-led)](https://united4efficiency.org/project/asean/) (Platform): Helps countries strengthen appliance efficiency policies and standards, including work across Southeast Asia on efficient, climate-friendly air conditioning.
-UN or multilateral bodyAcross the regionClimate, weather and urban heatBuildings, cities and coolingPolicy and governance
+UN or multilateral bodyAcross a regionClimate, weather and urban heatBuildings, cities and coolingPolicy and governance
 Works on: [Clean, efficient cooling](https://commonshade.asia/actions/#cleancool)
 - [Humanity & Inclusion (HI)](https://www.hi-canada.org/sn_uploads/Disability-Inclusive-approaches-to-climate-action_1.pdf) (Supply): Sets out disability-inclusive approaches to climate action, including accessible early warnings, which persons with disabilities often lack. A heat-specific programme in Asia is not confirmed.
-Non-profit organisationAcross the regionClimate, weather and urban heat
+Non-profit organisationAcross a regionClimate, weather and urban heat
 Works on: [Heat action plans](https://commonshade.asia/actions/#hap)
 - [Human Rights Watch](https://www.hrw.org/news/2023/06/30/extreme-heat-signals-need-inclusive-climate-action) (Supply): Documents how extreme heat endangers older people and persons with disabilities, and how heat and climate plans leave them out.
 Non-profit organisationGlobalClimate, weather and urban heat
@@ -201,7 +201,7 @@ Works on: [Keep children in school](https://commonshade.asia/actions/#keepinscho
 Red Cross or Red CrescentBangladeshLink opens a page by someone else
 Works on: [Anticipatory action](https://commonshade.asia/actions/#anticipatory), [Cooling centres and check-ins](https://commonshade.asia/actions/#coolingcentres)
 - [ICIMOD](https://www.downtoearth.org.in/climate-change/existing-solutions-could-slash-soot-emissions-by-80-by-2030-icimod) (Platform): Monitors the Himalaya’s snow and ice, and helps brick kilns switch to cleaner technology that cuts the soot darkening the glaciers.
-UN or multilateral bodyAcross the regionLink opens a page by someone else
+UN or multilateral bodyAcross a regionLink opens a page by someone else
 Works on: [Cut black carbon](https://commonshade.asia/actions/#blackcarbon)
 - [Asian Development Bank](https://www.preventionweb.net/publication/beating-heat-investing-pro-poor-solutions-urban-resilience) (Supply): Supports heat resilience in Asian cities, including technical assistance on heat stress among women and girls in Bangladesh, Cambodia, Pakistan, Sri Lanka and Tajikistan. Its 2026 report on the heat crisis in Thailand and Southeast Asia calls for mobilising public and private finance, and proposes a heat action plan for Thailand.
 UN or multilateral bodyBangladesh, Pakistan, Sri Lanka, Thailand, CambodiaPolicy and governanceLink not confirmed: the site turned the check away
@@ -391,7 +391,7 @@ Works on: [Cool by design](https://commonshade.asia/actions/#coolbydesign), [Hea
 - [Kolkata Municipal Corporation](https://cdn.cseindia.org/attachments/0.91719500_1772510583_kolkata-va.pdf) (Demand): The city corporation whose area a Centre for Science and Environment assessment mapped for severe heat zones. No city heat action plan was found.
 City or district governmentIndiaPolicy and governance
 - [Asian Disaster Preparedness Center (ADPC)](https://www.adpc.net/urbanheat) (Platform): Works with Southeast Asian cities and governments on urban heat, including a flagship report on urban heat resilience linking science, policy and design.
-UN or multilateral bodyAcross the regionPolicy and governance
+UN or multilateral bodyAcross a regionPolicy and governance
 Works on: [Heat action plans](https://commonshade.asia/actions/#hap), [Green, cool cities](https://commonshade.asia/actions/#greencity)
 - [Regional Integrated Multi-Hazard Early Warning System (RIMES)](https://www.rimes.int/bangladesh-strengthens-heatwave-preparedness-through-impact-based-forecasting-and-sectoral-advisory-development/) (Supply): Gives technical help to Bangladesh's meteorological department on impact-based heatwave forecasts: in 2026, district consultations and a training worked on percentile-based thresholds and advisories for each sector.
 Government bodyBangladeshClimate, weather and urban heat
@@ -482,12 +482,12 @@ Works on: [Heat action plans](https://commonshade.asia/actions/#hap)
 Research bodyIndia, Bangladesh, Pakistan, Nepal, Bhutan
 Works on: [Keep water in the soil](https://commonshade.asia/actions/#soilwater)
 - [ICRISAT](https://www.icrisat.org/key-impacts/climate-action) (Supply): Improves the heat and drought tolerance of dryland crops such as pearl millet, sorghum and chickpea, which feed rainfed farming households across South Asia.
-Research bodyAcross the region
+Research bodyAcross a region
 Works on: [Keep water in the soil](https://commonshade.asia/actions/#soilwater)
 - [Nature Conservation Foundation](https://www.ceab.csic.es/en/?p=17541) (Supply): Has monitored Lakshadweep’s reefs since 1998 and links their decline to repeated marine heatwaves, with consequences for island fishing communities.
 Research bodyPlace not stated in the listing
 - [BRAC University: James P Grant School of Public Health](https://bracjpgsph.org) (Supply): Contributes heat-health country evidence to the South Asia hub.
-Research bodyAcross the regionPublic healthLink not confirmed: the site turned the check away
+Research bodyAcross a regionPublic healthLink not confirmed: the site turned the check away
 Works on: [Heat action plans](https://commonshade.asia/actions/#hap), [Heat-ready health services](https://commonshade.asia/actions/#readyclinics)
 - [Indian Institute of Tropical Meteorology](https://www.tropmet.res.in/~lip/Publication/RR-pdf/RR-141.pdf) (Platform): Hosts the South Asia Climate and Health Desk linked to the heat-health hub.
 Weather serviceIndiaClimate, weather and urban heatPublic health
@@ -562,7 +562,7 @@ Works on: [Cool by design](https://commonshade.asia/actions/#coolbydesign), [Gre
 Research bodyPlace not stated in the listing
 Works on: [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash), [Shared risk pools](https://commonshade.asia/actions/#riskpools), [Social protection floors](https://commonshade.asia/actions/#socialprotection)
 - [International Food Policy Research Institute](https://www.ifpri.org/blog/financing-resilience-for-dhakas-food-vendors-in-a-hotter-urban-future/) (Supply): Received an announced grant to develop heat-resilient finance for street food vendors in South Asia.
-Research bodyAcross the regionPolicy and governance
+Research bodyAcross a regionPolicy and governance
 Works on: [Affordable cooling for the poorest](https://commonshade.asia/actions/#affordablecool), [Heat-smart lending](https://commonshade.asia/actions/#heatlending)
 - [MicroSave Consulting](https://www.microsave.net/2024/06/03/living-on-the-edge-the-impact-of-extreme-temperatures-on-delhis-informal-communities/) (Supply): Received an announced grant for municipal heat capability and civil society engagement.
 Research bodyPlace not stated in the listing
@@ -611,7 +611,7 @@ Works on: [Cool by design](https://commonshade.asia/actions/#coolbydesign), [Coo
 Research bodyIndiaBuildings, cities and coolingPolicy and governance
 Works on: [Cool by design](https://commonshade.asia/actions/#coolbydesign)
 - [World Weather Attribution](https://www.worldweatherattribution.org/climate-change-exposes-hundreds-of-millions-to-longer-and-deadlier-pre-monsoon-heat-in-south-asia/) (Supply): Runs rapid studies of how far climate change altered particular heatwaves, including pre-monsoon heat in South Asia.
-Research bodyAcross the regionClimate, weather and urban heat
+Research bodyAcross a regionClimate, weather and urban heat
 Works on: [Count every heat death](https://commonshade.asia/actions/#countdeaths)
 - [Climate Central](https://www.climatecentral.org/report/csi-india-june-2023) (Supply): Publishes the Climate Shift Index, a daily estimate of how much climate change made local temperatures more likely, with reports on heat in India.
 Research bodyIndiaClimate, weather and urban heat
@@ -698,7 +698,7 @@ Works on: [Affordable cooling for the poorest](https://commonshade.asia/actions/
 Non-profit organisationIndiaPolicy and governanceLink opens the homepage only
 Works on: [Heat action plans](https://commonshade.asia/actions/#hap), [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget)
 - [HomeNet South Asia](https://hnsatrust.org/) (Demand): Brings home-based-worker perspectives to heat and climate policy dialogue.
-Worker organisationAcross the regionClimate, weather and urban heatWork and the bodyBuildings, cities and coolingPolicy and governanceLink opens the homepage only
+Worker organisationAcross a regionClimate, weather and urban heatWork and the bodyBuildings, cities and coolingPolicy and governanceLink opens the homepage only
 Works on: [Affordable cooling for the poorest](https://commonshade.asia/actions/#affordablecool), [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing), [Cool nights and support](https://commonshade.asia/actions/#coolnights)
 - [British Red Cross](https://www.redcross.org.uk/get-help/prepare-for-emergencies/heatwaves-uk/vulnerable-groups-advice) (Supply): Supported research and preparation for Dhangadhi’s heat action plan.
 Red Cross or Red CrescentNepalPolicy and governance
@@ -889,11 +889,11 @@ Works on: [Income protection in heatwaves](https://commonshade.asia/actions/#hea
 Insurer, lender or finance bodyIndiaClimate, weather and urban heatWork and the bodyBuildings, cities and cooling
 Works on: [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash)
 - [WTW (Willis)](https://www.wtwco.com/en-hk/solutions/services/parametric-solutions) (Supply): Structures parametric programmes in Asia-Pacific that pay on defined triggers. Heat is a stated application; no specific Asian heat programme is documented yet.
-Insurer, lender or finance bodyAcross the regionLink not confirmed: the site turned the check away
+Insurer, lender or finance bodyAcross a regionLink not confirmed: the site turned the check away
 - [Aon](https://www.aon.com/en/insights/articles/parametric-can-help-mitigate-extreme-heat-risks-for-contractors-in-emea) (Supply): Advises on parametric risk transfer, including temperature-triggered cover for heat delays and losses. Its published heat example is outside Asia.
-Insurer, lender or finance bodyAcross the regionClimate, weather and urban heat
+Insurer, lender or finance bodyAcross a regionClimate, weather and urban heat
 - [Marsh](https://www.marsh.com/th/en/services/risk-consulting/insights/el-nino-climate-data-centre-business-interruption-asia.html) (Supply): Structures parametric cover in Asia using temperature, rainfall and water triggers, for example for data-centre disruption.
-Insurer, lender or finance bodyAcross the regionClimate, weather and urban heat
+Insurer, lender or finance bodyAcross a regionClimate, weather and urban heat
 - [Munich Re](https://www.munichre.com/en/solutions/for-industry-clients/parametric-solutions.html) (Supply): Reinsurer offering parametric and weather-risk solutions, including for heat and water stress affecting industry.
 Insurer, lender or finance bodyPlace not stated in the listingClimate, weather and urban heat
 Works on: [Shared risk pools](https://commonshade.asia/actions/#riskpools)
@@ -901,7 +901,7 @@ Works on: [Shared risk pools](https://commonshade.asia/actions/#riskpools)
 Insurer, lender or finance bodyPlace not stated in the listing
 Works on: [Shared risk pools](https://commonshade.asia/actions/#riskpools)
 - [SCOR](https://www.scor.com/en/news/launch-heat-stress-protect-insurance-protect-dairy-income-climate-change) (Supply): Reinsurer that helped develop Heat Stress Protect for dairy income; that heat case is outside Asia.
-Insurer, lender or finance bodyAcross the region
+Insurer, lender or finance bodyAcross a region
 Works on: [Crop insurance and fair credit](https://commonshade.asia/actions/#farmcredit)
 - [General Insurance Corporation of India (GIC Re)](https://www.gicre.in/en/business) (Supply): India’s state reinsurer, backing crop and weather-based insurance schemes. A heat-income product is not confirmed.
 Insurer, lender or finance bodyIndiaClimate, weather and urban heat
@@ -934,7 +934,7 @@ Works on: [Crop insurance and fair credit](https://commonshade.asia/actions/#far
 - [Raincoat](https://www.raincoat.com/climate-insurance-101) (Supply): Climate insurance platform for event-based protection. A heat product is not confirmed.
 Insurer, lender or finance bodyPlace not stated in the listingClimate, weather and urban heat
 - [Pula](https://www.pula-advisors.com/productsandservices) (Supply): Agricultural insurance specialist working across Africa and Asia, including index-based products. A standalone heat product is not confirmed.
-Insurer, lender or finance bodyAcross the region
+Insurer, lender or finance bodyAcross a region
 Works on: [Crop insurance and fair credit](https://commonshade.asia/actions/#farmcredit)
 - [OKO](https://oko.finance/products/) (Supply): Crop insurance technology using satellite weather data and mobile channels, mainly in Africa. A heat product is not confirmed.
 Insurer, lender or finance bodyPlace not stated in the listingClimate, weather and urban heat
@@ -951,7 +951,7 @@ Works on: [Income protection in heatwaves](https://commonshade.asia/actions/#hea
 Insurer, lender or finance bodyIndiaLink not confirmed: the site turned the check away
 Works on: [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash), [Shared risk pools](https://commonshade.asia/actions/#riskpools)
 - [StepChange](https://www.stepchange.earth) (Supply): Received an announced grant for heat-risk data and SME adaptation-finance pilots in South Asia.
-Insurer, lender or finance bodyAcross the regionLink opens the homepage only
+Insurer, lender or finance bodyAcross a regionLink opens the homepage only
 Works on: [Affordable cooling for the poorest](https://commonshade.asia/actions/#affordablecool), [Heat-smart lending](https://commonshade.asia/actions/#heatlending)
 - [African Risk Capacity Limited](https://www.arc.int) (Supply): Received an announced grant to pilot parametric heat protection within social transfers in Malawi.
 Insurer, lender or finance bodyPlace not stated in the listingLink opens the homepage only
@@ -991,7 +991,7 @@ Works on: [Heat-smart lending](https://commonshade.asia/actions/#heatlending)
 Government bodyIndiaClimate, weather and urban heat
 Works on: [Heat-smart lending](https://commonshade.asia/actions/#heatlending)
 - [Sustainable Banking and Finance Network](https://www.sbfnetwork.org/) (Platform): A network of financial regulators and banking associations from emerging markets, supported by IFC. Its policy library holds the climate and environmental risk rules of central banks across South and Southeast Asia.
-Network or allianceAcross the regionClimate, weather and urban heatPolicy and governanceLink opens the homepage only
+Network or allianceAcross a regionClimate, weather and urban heatPolicy and governanceLink opens the homepage only
 Works on: [Heat-smart lending](https://commonshade.asia/actions/#heatlending)
 - [KOMIDA, with Build Change (Indonesia)](https://www.globalinnovation.fund/investments/build-change-2) (Supply): One of Indonesia’s largest microfinance institutions, piloting small home-improvement loans for climate adaptation with Build Change, aimed at women earning under US$5 a day and paired with digital advice.
 Insurer, lender or finance bodyIndonesiaClimate, weather and urban heatBuildings, cities and cooling
@@ -1009,7 +1009,7 @@ Works on: [Cool, affordable housing](https://commonshade.asia/actions/#coolhousi
 FunderIndiaClimate, weather and urban heatPublic healthWork and the body
 Works on: [Heat action plans](https://commonshade.asia/actions/#hap), [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash)
 - [Philanthropy Asia Alliance](https://www.eco-business.com/press-releases/philanthropy-asia-alliance-supports-southeast-asia-heat-health-hub-to-scale-coordinated-action-on-extreme-heat/) (Platform): Backs the Southeast Asia Heat Health Hub, the first regional hub of the Global Heat Health Information Network, and convenes funders on heat resilience.
-FunderAcross the regionPublic health
+FunderAcross a regionPublic health
 Works on: [Heat action plans](https://commonshade.asia/actions/#hap)
 - [Temasek Trust (through Temasek Foundation)](https://www.temasektrust.org.sg/what-we-do/impact-hub/article-details/the-liveability-challenge-2025-passive-cooling-hydrogen-storage-innovations) (Supply): Its Liveability Challenge funds cooling innovations for extreme heat, such as passive cooling paints.
 FunderSingaporeBuildings, cities and cooling
@@ -1024,7 +1024,7 @@ Works on: [Green, cool cities](https://commonshade.asia/actions/#greencity), [Co
 - [Rainmatter Foundation](https://rainmatter.org/blog/tag/heat/) (Supply): Funds climate and environment work in India. Its partners’ heat work includes heatwave workshops that help journalists and health experts report on extreme heat.
 FunderIndiaClimate, weather and urban heatPublic healthLink did not answer the last check
 - [Climate & Health Funders Coalition](https://wellcome.org/engagement-and-advocacy/advocacy-and-partnerships/climate-health-funders-coalition) (Platform): Launched at COP30 with US$300 million in initial funding. Extreme heat is a core priority. Members include CIFF, the Gates Foundation, Philanthropy Asia Alliance, the Rockefeller Foundation and Wellcome.
-FunderAcross the regionClimate, weather and urban heatPublic health
+FunderAcross a regionClimate, weather and urban heatPublic health
 - [Children’s Investment Fund Foundation](https://climateworks.org/press-release/statement-on-the-united-nations-secretary-generals-call-to-action-for-extreme-heat/) (Supply): A member of the Climate & Health Funders Coalition, focused on the growing danger extreme heat poses to pregnant mothers, infants and children.
 FunderPlace not stated in the listingClimate, weather and urban heatPublic health
 - [ClimateWorks Foundation](https://www.climateworks.org/blog/meet-the-grantees-from-our-global-call-for-extreme-heat-solutions/) (Supply): Its Adaptation & Resilience Fund made extreme heat its first focus, awarding US$9.3 million for parametric insurance, adaptive social protection, heat action plans and early warnings.
@@ -1056,7 +1056,7 @@ FunderIndiaClimate, weather and urban heatWork and the body
 FunderPlace not stated in the listingClimate, weather and urban heatBuildings, cities and cooling
 Works on: [Clean, efficient cooling](https://commonshade.asia/actions/#cleancool), [Affordable cooling for the poorest](https://commonshade.asia/actions/#affordablecool)
 - [Novo Nordisk Foundation](https://novonordiskfonden.dk/en/grant/nexa-lighthouse-call-protecting-people-with-cardiometabolic-diseases-from-the-impacts-of-heat-in-south-asia/) (Supply): Its Nexa Lighthouse call funds protection from heat for people with heart and metabolic diseases in South Asia (open until 17 November 2026), and a 2027 challenge programme on heat and hypertension.
-FunderAcross the regionPublic health
+FunderAcross a regionPublic health
 Works on: [Heat-ready health services](https://commonshade.asia/actions/#readyclinics), [Heat action plans](https://commonshade.asia/actions/#hap)
 - [EarthON Foundation](https://earthonfoundation.org/greenovation-urban-climate-resilience-challenge/) (Supply): Its Greenovation challenge gives awards to Indian ventures for cool roofs, passive and community cooling, and heat-safe livelihoods.
 FunderIndiaBuildings, cities and cooling
@@ -1077,7 +1077,7 @@ Works on: [Heat action plans](https://commonshade.asia/actions/#hap), [Anticipat
 Government bodyIndiaClimate, weather and urban heat
 Works on: [Heat action plans](https://commonshade.asia/actions/#hap)
 - [Asia-Pacific Network for Global Change Research (APN)](https://www.apn-gcr.org/wp-content/uploads/2025/11/CBA2021-07SY-Magotra-Final-Report-_APN.docx-1.pdf) (Supply): Funds regional research and capacity building, including a US$40,000 grant for gender-sensitive heat action policies in South Asia and newer work on urban heat in Southeast Asian cities.
-FunderAcross the regionBuildings, cities and coolingPolicy and governance
+FunderAcross a regionBuildings, cities and coolingPolicy and governance
 Works on: [Heat action plans](https://commonshade.asia/actions/#hap)
 - [National Institute for Health and Care Research (NIHR)](https://ghrcentre-ncdec.nihr.ac.uk/project/heat-exposure-adaptation-tools-protecting-vulnerable-g/) (Supply): Funds HEAT-PROTECT in Andhra Pradesh (2023–2027), building heat adaptation into primary healthcare for vulnerable groups.
 Government bodyIndiaPublic healthBuildings, cities and cooling
@@ -1103,7 +1103,7 @@ Works on: [Cooling centres and check-ins](https://commonshade.asia/actions/#cool
 - [Poul Due Jensen Foundation (Grundfos Foundation)](https://www.pdjf.dk/en/article/new-community-engagement-grants-march-2025/) (Supply): Funds water access, including €120,000 for urban poor communities in the Philippines. Heat-specific funding is not confirmed.
 FunderPhilippines
 - [Robert Bosch Stiftung](https://bosch-stiftung.de/en/story/climate-mobility-times-global-upheaval) (Supply): Supports quick, community-led adaptation grants through the Climate Communities Adaptation Facility, and work on climate and migration. Heat-specific funding in Asia is not confirmed.
-FunderAcross the regionClimate, weather and urban heat
+FunderAcross a regionClimate, weather and urban heat
 - [A.T.E. Chandra Foundation](https://www.atecf.org/water-and-agriculture) (Supply): Funds the revival of village waterbodies with communities, NGOs and government, starting in drought-hit Marathwada and now in 11 Indian states. Heat-specific funding is not confirmed.
 FunderIndiaPolicy and governance
 Works on: [Keep water in the soil](https://commonshade.asia/actions/#soilwater), [Smart irrigation and groundwater rules](https://commonshade.asia/actions/#irrigate)
@@ -1127,7 +1127,7 @@ Works on: [Anticipatory action](https://commonshade.asia/actions/#anticipatory)
 - [Nusantara Fund (Dana Nusantara)](https://nusantarafund.org/en/program/mosintuwu-community/) (Supply): Funds Indigenous peoples and local communities in Indonesia directly, such as protecting water sources in Central Sulawesi. Heat-specific funding is not confirmed.
 FunderIndonesia
 - [Women’s Fund Asia](https://www.womensfundasia.org/strengthening-feminist-movements/) (Supply): Gives flexible and core grants to women-led and feminist groups in 22 Asian countries and territories, covering labour rights, environmental justice and women-led climate adaptation. Heat-specific funding is not confirmed.
-FunderAcross the regionClimate, weather and urban heatWork and the bodyLink not confirmed: the site turned the check away
+FunderAcross a regionClimate, weather and urban heatWork and the bodyLink not confirmed: the site turned the check away
 - [Tewa, Nepal Women’s Fund](https://annualreport.bothends.org/nepalese-women-lead-local-advocacy-on-climate-change/) (Supply): Makes small grants to grassroots women’s groups in Nepal; one won municipal funding for irrigation after training on climate budgets. Heat-specific funding is not confirmed.
 FunderNepalClimate, weather and urban heat
 Works on: [Smart irrigation and groundwater rules](https://commonshade.asia/actions/#irrigate), [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget)
@@ -1143,7 +1143,7 @@ FunderIndiaBuildings, cities and cooling
 - [Good Energies Foundation](https://efficiencyforaccess.org/updates/global-leap-awards-announces-winners-and-finalists-of-the-2022-off-grid-cold-chain-challenge/) (Supply): Co-funded the 2022 Global LEAP Off-Grid Cold Chain Challenge, which included Indian finalists keeping produce cool off the grid.
 FunderIndiaBuildings, cities and cooling
 - [Henry Luce Foundation](https://hluce.org/new-lucesea-grants-address-growing-impact-climate-change-and-importance-community-histories/) (Supply): Gave US$945,000 in 2022 for research on vulnerable deltas in Southeast Asia: climate, water pollution and social change. Heat-specific funding is not confirmed.
-FunderAcross the regionClimate, weather and urban heat
+FunderAcross a regionClimate, weather and urban heat
 - [MetLife Foundation](https://www.metlife.com.np/content/dam/metlifecom/np/homepage/en/about-metlife/media-downloads/pres-release/press-articles/MetLife_Foundation_Supports_WWF_JEEWAN_Project.pdf) (Supply): Gave US$120,000 to WWF Nepal’s JEEWAN project in Bardiya, combining new livelihoods with nature-based flood protection. Heat-specific funding is not confirmed.
 FunderNepal
 - [Stone Family Foundation](https://www.stonefamilyfoundation.org.uk/water-to-the-home/who-we-work-with/) (Supply): Finances household water services in Cambodia, with grants, loans and technical support for water operators. Heat-specific funding is not confirmed.
@@ -1168,7 +1168,7 @@ UN or multilateral bodySri Lanka
 FunderPlace not stated in the listingClimate, weather and urban heatLink opens the homepage only
 Works on: [Affordable cooling for the poorest](https://commonshade.asia/actions/#affordablecool), [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing), [Cool nights and support](https://commonshade.asia/actions/#coolnights)
 - [Global Resilience Partnership](https://www.globalresiliencepartnership.org/building-heat-resilience-in-freetown-sierra-leone/) (Platform): Supported MHT’s heat-inclusive community resilience programme in South Asia.
-FunderAcross the region
+FunderAcross a region
 Works on: [Affordable cooling for the poorest](https://commonshade.asia/actions/#affordablecool), [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing), [Cool nights and support](https://commonshade.asia/actions/#coolnights)
 - [Ashden](https://ashden.org/fair-cooling-fund/) (Supply): Funded community-designed cooling through its Fair Cooling Fund.
 FunderPlace not stated in the listingBuildings, cities and cooling

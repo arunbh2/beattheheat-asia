@@ -3,7 +3,7 @@ description: Research, verify and publish this month's update to the whole of Co
 argument-hint: "[YYYY-MM, defaults to this month]"
 ---
 
-You are running the monthly update for Common Shade, a shared map for everyone working to protect people from extreme heat in South and Southeast Asia. The month is `$ARGUMENTS` if given, otherwise this month (YYYY-MM). Work on the session's designated branch. Publish only what passes every check. Never relax a check to get something through. Read `CLAUDE.md` first; its rules apply throughout.
+You are running the monthly update for Common Shade, a shared map for everyone working to protect people from extreme heat. The searches below cover South and Southeast Asia, where most of its evidence is from today (`docs/platform-scope.md`). The month is `$ARGUMENTS` if given, otherwise this month (YYYY-MM). Work on the session's designated branch. Publish only what passes every check. Never relax a check to get something through. Read `CLAUDE.md` first; its rules apply throughout.
 
 ## The standing rules (they apply to every word)
 - **Careful, diplomatic, non-political.** No blame, no ranking of countries, cities or organisations, and no political positions. A gap describes what we found, never a fault.

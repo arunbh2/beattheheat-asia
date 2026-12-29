@@ -1,6 +1,6 @@
 Title: Cooling India, read for action: the two-page sheet | Common Shade two-page sheet
 Address: https://commonshade.asia/print/cooling-investment-india/
-Updated: 2026-12-07
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Who in India has cooling, and where could investment go? The World Bank's 2022 report on India's cooling sector, read for action: the India Cooling Action Plan, investment opportunities with figures kept in the report's frame, limits, every reference checked, and a meeting sheet for your role.
@@ -57,7 +57,7 @@ The first lines of the page, each with its source number. The page holds the res
 
 - World Bank, 2022. [documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf](https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/cooling-investment-india
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/cooling-investment-india
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

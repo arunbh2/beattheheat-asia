@@ -1,6 +1,6 @@
 Title: Rising heat across Asia and the Pacific, read for action: the two-page sheet | Common Shade two-page sheet
 Address: https://commonshade.asia/print/rising-heat-rising-risk/
-Updated: 2026-12-26
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > ESCAP's Asia-Pacific Disaster Report 2025, Rising Heat, Rising Risk, read for action: cities, health, work, power and warnings, a regional heat-resilience framework and how to pay for it, each figure in its own frame, every bibliography entry checked, and a meeting sheet for your role.
@@ -57,7 +57,7 @@ The first lines of the page, each with its source number. The page holds the res
 
 - United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025. [repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/rising-heat-rising-risk
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/rising-heat-rising-risk
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

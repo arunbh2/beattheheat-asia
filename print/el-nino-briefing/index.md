@@ -67,7 +67,7 @@ Our readingThe odds favour El Niño persisting into the start of the hot season 
 - IMD: ENSO and IOD Bulletin, October 2026. [mausam.imd.gov.in/ClimateInformation/imdweb/CLIMATE_FCST/Bulletin/ENSO_IOD_Update_Bulletin.pdf](https://mausam.imd.gov.in/ClimateInformation/imdweb/CLIMATE_FCST/Bulletin/ENSO_IOD_Update_Bulletin.pdf)
 - WMO: Global Seasonal Climate Update for December 2026 to February 2027, 3 December 2026. [wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027](https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/el-nino
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/el-nino
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

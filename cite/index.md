@@ -1,6 +1,6 @@
 Title: Cite and reuse
 Address: https://commonshade.asia/cite/
-Updated: 2026-12-06
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > How to cite Common Shade and reuse its content and data, free under CC BY 4.0.
@@ -15,7 +15,7 @@ Everything on Common Shade is free to use, share and adapt under CC BY 4.0, with
 
 Every page carries a ready citation at its foot. For the site as a whole:
 
-Common Shade. *Extreme heat in South and Southeast Asia: a shared map of consequences, cycles and protection.* commonshade.asia. Updated December 2026. CC BY 4.0.
+Common Shade. *Extreme heat: a shared map of consequences, cycles and protection.* commonshade.asia. Updated December 2026. CC BY 4.0.
 
 When you cite a figure, please cite its original source too: each one is linked where it appears, and listed in [Sources and references](https://commonshade.asia/sources/).
 

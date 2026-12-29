@@ -1,15 +1,15 @@
-Title: Common Shade · Extreme heat in Asia, an open evidence platform
+Title: Common Shade · Understanding extreme heat, an open evidence platform
 Address: https://commonshade.asia/
 Updated: 2026-12-29
 Licence: CC BY 4.0
 
-> An open evidence platform on extreme heat in South and Southeast Asia: how heat breaks the systems people rely on, who it reaches first, and what helps.
+> Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps.
 
-South & Southeast Asia
+Open evidence
 
 [My Common ShadeContinue my work](https://commonshade.asia/my/)
 
-# Extreme heat in Asia
+# Understanding extreme heat
 
 How can one hot day lead to lost wages, power cuts or crowded clinics?
 
@@ -242,7 +242,7 @@ A day in the heat
 
 ## Spend a day in the heat
 
-One hot day across the region, hour by hour. The people here are illustrative composites, not real individuals; the cycles they are caught in are on the map.
+One hot day in South and Southeast Asia, hour by hour. The people here are illustrative composites, not real individuals; the cycles they are caught in are on the map.
 
 The Heat Clock
 
