@@ -62,6 +62,14 @@ The bands as first published (12 December 2026):
 
 Every number is read from data at build time. Presses on the homepage's doors are counted under `home-…` names ([visit counting](analytics.md); `/privacy/` says so). `tools/check-home.js` fails when the map snapshot no longer matches the map's data (rerun the render script), a link has no page, or old addresses stop forwarding. The map's look is the brand: the same wedges, colours and dots everywhere it appears.
 
+### The wider picture (29 December 2026)
+
+`#wider-picture`, the first band after the opening and its jump links, says how a warming planet reaches everyday life and hands the reader to the map and the evidence. It is not a second map or a second opening: no orange button, no motion, no script, no number.
+
+- **Words and gate.** `tools/planet-text.js` holds the words for the page and for `llms-full.txt`. Sourced lines are in `research/2026-12/planet-everyday/claims.js`; a line shows only when its terms were found (`data/inbox/2026-12-planet-everyday/`).
+- **The picture.** Five strands of HTML text under one drawn horizon, so the text is its own alternative. Each strand names the map consequences it follows, and the build stops when one of them, or a link between them, leaves the map. Joining them to the planet is the site's own synthesis, and the section says so.
+- **What it leaves out.** Temperature thresholds, dates and sensitivity figures; `research/2026-12/planet-everyday/dropped.md` says why. `tools/check-home.js` fails if a threshold is stated as settled, or if the own-synthesis line goes.
+
 ### Extending the homepage for Phase 5.3 (heat investment assessment and resilience finance)
 
 The homepage is built so that later capabilities join existing components through content and configuration, with no new band, card type or menu section. Nothing for Phase 5.3 is shown until it is live and checked: `tools/check-home.js` fails on "coming soon" wording, a disabled link or an empty link in the page's own markup, with fixtures that prove it.
@@ -86,7 +94,7 @@ When Phase 5.3 ships, update these, in this order, once each capability is live 
 4. **The menu**: place new pages in Act or Fund through `data/site/nav.json` (tier 2 on the hub page unless it replaces a tier 1 page) and `data/site/menu.json`; no new top-level section. `tools/check-nav-coverage.js` fails on a page in neither.
 5. **A new count**: only if a new collection has a figure the build records in `counts.json`; add it to `OPEN.counts`.
 6. **Checks**: extend `tools/check-heat-investment.js` and its UI check for the new parts. `tools/check-home.js` and `tools/check-home-opening-ui.js` read the registries, so they need no change unless the opening's shape changes.
-7. **Weight**: the homepage limit is 225,280 bytes (about 200 bytes to spare in December 2026), so new homepage words cost bytes. Prefer linking a capability through the existing task list to adding sentences.
+7. **Weight**: `tools/check-home.js` holds the page itself to 225,280 bytes, and `tools/check-weight.js` holds the page with its stylesheets and scripts to a compressed limit. The second is the tight one, so new homepage words cost bytes. Prefer linking a capability through the existing task list to adding sentences.
 
 ## December 2026: the story around the map
 

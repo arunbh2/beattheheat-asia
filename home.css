@@ -334,3 +334,48 @@
 
 /* on this page the map's own button is the one filled action; Start here steps back to an outline */
 body.home .csn__start:not(:hover) { background: transparent; box-shadow: inset 0 0 0 1.5px var(--ink); }
+
+/* the wider picture (tools/planet-text.js): the planet's horizon, and five strands that come down from it through a
+   system into everyday life; green is where protection can help. Phones read each strand as one entry. No motion. */
+.wp-top { display: grid; gap: var(--s-5) var(--s-7); }
+.wp .hp-head { margin: 0; align-self: start; }
+.wp-say p { margin: 0 0 var(--s-3); max-width: 38rem; font-family: var(--font-serif); font-size: var(--fs-18); line-height: 1.55; color: var(--grey-700); }
+.wp-say .wp-go { display: flex; flex-wrap: wrap; gap: 0 var(--s-5); margin: var(--s-4) 0 0; font-family: inherit; font-size: var(--fs-16); color: var(--ink); }
+.wp-go a { display: inline-block; padding: 10px 0; }
+.wp-fig { margin: var(--s-6) 0 0; }
+.wp-planet { position: relative; margin: 0; text-align: center; font-size: var(--fs-16); font-weight: 700; }
+.wp-planet svg { display: block; width: 100%; height: 44px; }
+.wp-planet path { fill: none; stroke: var(--orange); stroke-width: 3; vector-effect: non-scaling-stroke; }
+.wp-planet span { position: absolute; inset: auto 0 4px; }
+.wp-stages { display: none; }
+.wp-strands { display: grid; margin: 0; padding: 0; list-style: none; }
+.wp-strands li { position: relative; display: grid; gap: var(--s-1); padding: var(--s-4) 0 var(--s-4) var(--s-5); border-bottom: 1px solid var(--line); font-size: var(--fs-16); line-height: 1.4; }
+.wp-strands li::before { content: ""; position: absolute; left: 5px; top: 0; bottom: calc(var(--s-4) + 12px); border-left: 2px solid var(--orange); }
+.wp-strands li > span { position: relative; }
+.wp-strands li > span::before { content: ""; position: absolute; left: calc(-1 * var(--s-5) + 1px); top: 6px; width: 10px; height: 10px; box-sizing: border-box; border: 2px solid var(--orange); border-radius: 50%; background: var(--canvas); }
+.wp-hz { color: var(--grey-700); }
+.wp-life { font-weight: 700; }
+.wp-strands li > .wp-help::before { top: 12px; border: 0; border-radius: 0; background: var(--break); transform: rotate(45deg); }
+.wp-help a { display: inline-flex; align-items: center; min-height: 32px; text-decoration: underline; text-decoration-color: var(--break); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.wp-note { max-width: 46rem; margin: var(--s-5) 0 0; font-size: var(--fs-16); line-height: 1.55; }
+.wp-note--s { margin-top: var(--s-3); font-size: var(--fs-14); color: var(--grey-700); }
+.wp-more { max-width: 46rem; margin-top: var(--s-4); border-top: 1px solid var(--line); }
+.wp-more details { border-bottom: 1px solid var(--line); }
+.wp-more summary { min-height: 44px; padding: 10px 0; box-sizing: border-box; font-size: var(--fs-16); font-weight: 700; cursor: pointer; }
+.wp-more p { margin: 0 0 var(--s-3); font-size: var(--fs-16); line-height: 1.55; color: var(--grey-700); }
+@media (min-width: 960px) {
+  .wp-top { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+  .wp-fig { display: grid; grid-template-columns: 9rem minmax(0, 1fr); grid-template-rows: auto repeat(4, auto); column-gap: var(--s-5); }
+  .wp-planet { grid-column: 2; }
+  .wp-planet svg { height: 60px; }
+  .wp-stages, .wp-strands, .wp-strands li { display: grid; grid-row: 2 / span 4; grid-template-rows: subgrid; }
+  .wp-stages { margin: 0; padding: 0; list-style: none; font-size: var(--fs-14); line-height: 1.4; color: var(--grey-700); }
+  .wp-stages li, .wp-strands li > span { padding: var(--s-4) 0; border-top: 1px solid var(--line); }
+  .wp-stages li:first-child, .wp-strands li > span:first-child { border-top: 0; }
+  .wp-strands { grid-column: 2; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .wp-strands li { grid-row: 1 / span 4; gap: 0; padding: 0; border: 0; }
+  .wp-strands li > span { padding-left: var(--s-5); padding-right: var(--s-3); }
+  .wp-strands li::before { bottom: 40px; }
+  .wp-strands li > span::before { left: 1px; top: 22px; }
+  .wp-strands li > .wp-help::before { top: 28px; }
+}

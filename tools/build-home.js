@@ -79,6 +79,13 @@ module.exports = function buildHome() {
 <p class="hp-intro">${esc(T.OPEN.line)} ${esc(T.OPEN.sub)} ${esc(T.OPEN.cover)} ${a(T.OPEN.coverGo[0], esc(T.OPEN.coverGo[1]), "", "coverage")}</p>
 <ul class="hp-try"><li>${esc(T.OPEN.tryK)}</li>${T.OPEN.tries.map(([t, u]) => `<li>${a(u, esc(t), "", "try")}</li>`).join("")}${T.OPEN.ways.map(([u, t]) => `<li>${a(u, esc(t) + arrow, "hp-arrow", "way")}</li>`).join("")}</ul></div></nav>`;
 
+  // the wider picture: how a warming planet reaches everyday life, then on to the map and the evidence. Every consequence a
+  // strand follows must be on the map; words, sources and the gate are tools/planet-text.js (shared with llms-full.txt)
+  const PT = require("./planet-text.js");
+  PT.W.strands.forEach(s => { s[4].forEach((id, i, ids) => { if (!CNS.get(id)) throw new Error(`build-home: the wider picture follows ${id}, which is not a consequence on the map (tools/planet-text.js)`);
+    if (i && !LINKS.some(l => l[0] === ids[i - 1] && l[1] === id)) throw new Error(`build-home: the wider picture joins ${ids[i - 1]} to ${id}, which the map does not (tools/planet-text.js)`); }); });
+  const wider = PT.html(a);
+
   // a band's head
   const head = (id, B, more) => `<div class="hp-head"><p class="hp-k">${esc(B.k)}</p><h2 class="hp-h" id="${id}-h">${esc(B.h)}</h2>${B.lede ? `<p class="hp-lede">${esc(B.lede)}</p>` : ""}${more || ""}</div>`;
 
@@ -223,7 +230,7 @@ ${goRow}
       distribution: [{ "@type": "DataDownload", encodingFormat: "text/plain", contentUrl: `${SITE}/llms-full.txt` }, { "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: `${SITE}/evidence-map/studies.csv` }] }];
 
   // the homepage's ids: anything else in the address belonged to the old single-page homepage and now lives at /story/
-  const IDS = ["main", "scale", "sectors", "do", "heat-finance-lab", "climate-to-capital", "evidence", "day"];
+  const IDS = ["main", PT.W.id, "scale", "sectors", "do", "heat-finance-lab", "climate-to-capital", "evidence", "day"];
   // the saved-work question, written once in tools/home-my.js and inlined as text, so the check runs the same code
   const MYW = require("./home-my.js").work.toString().replace(/\n\s*/g, "");
   const html = `<!DOCTYPE html>
@@ -249,7 +256,8 @@ ${ld.map(j => `<script type="application/ld+json">${JSON.stringify(j)}</script>`
 <main id="main" class="hp">
 ${open}
 ${jump}
-${strip}${doBand}
+${strip}${wider}
+${doBand}
 ${sectors}
 ${scale}
 ${evidence}

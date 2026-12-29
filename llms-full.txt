@@ -15483,6 +15483,24 @@ Afterwards:
 - Everyone: write down what happened, change the plan, arrange catch-up lessons and emotional support, and finish repairs before the next summer. (CDRI, Heat smart schools, PDF p. 30, https://dymez6ioe12by.cloudfront.net/media/wp-content/uploads/2025/11/12150339/Heat-Smart-Schools_Guidance-Document.pdf)
 These are practices the guidance recommends. It does not report a test of whether they reduced illness or missed lessons.
 
+## Every fraction of a degree matters: how a warming planet reaches everyday life
+https://commonshade.asia/#wider-picture
+
+A warming planet changes the conditions under which our food systems, cities, economies and communities have to function.
+Heat does not stay in the atmosphere. It travels through the systems that sustain everyday life.
+Reducing emissions limits future warming. Protecting people, and strengthening the systems they rely on, can reduce the harm heat causes today. Both are essential.
+
+How a warming planet reaches everyday life:
+- Heat with drought. Harvests shrink. Food costs more and meals get smaller. Protection can help: Protect food, from seed to plate (https://commonshade.asia/understand/food-and-agriculture/).
+- Hotter working days. Work slows or makes people ill. Pay is lost, and hot days are worked anyway. Protection can help: Rest without losing income (https://commonshade.asia/rest-without-losing-income/).
+- Hotter days and nights. Cooling demand strains the grid. The power fails when cooling matters most. Protection can help: Cooling that suits the place (https://commonshade.asia/cooling-options/).
+- Longer heatwaves. Clinics fill quickly. Care comes later, and illness turns severe. Protection can help: Care that continues through heat (https://commonshade.asia/care-through-heat/).
+- Longer dry spells. Rivers and wells run low. Someone walks further for water. Protection can help: Plan for water and shade (https://commonshade.asia/cities/land-water-and-heat/).
+The same hot day does not land equally. What people earn, where they live and work, and who can reach protection all shape the harm. Many of the communities that contributed least to climate change are affected most. (Climate Change 2023: Synthesis Report, Summary for Policymakers, IPCC, 2023: https://www.ipcc.ch/report/ar6/syr/)
+This picture is Common Shade's own synthesis. Not every place or hot day follows these paths. The steps come from the systems map, where each consequence lists its sources.
+Can we put the heat back? Not everything. Even if warming passes a limit and is later brought back down, some of the harm done in between is permanent: lives are not returned, and some damaged ecosystems do not recover. (Climate Change 2023: Synthesis Report, Summary for Policymakers, IPCC, 2023: https://www.ipcc.ch/report/ar6/syr/) Nor is it certain that temperatures could be brought back down as quickly as is expected today. (Overconfidence in climate overshoot, Nature, 2024: https://www.nature.com/articles/s41586-024-08020-9) But the future is not fixed. If carbon dioxide emissions fell to net zero, the most likely result over the next few decades is little further warming from that gas, though climate models differ. (Is there warming in the pipeline? A multi-model analysis of the Zero Emissions Commitment from CO2, Biogeosciences, 2020: https://bg.copernicus.org/articles/17/2987/2020/) Every increment of warming avoided reduces additional risk. Protection reduces harm too, but it has limits, so it cannot stand in for cutting emissions. (Climate Change 2023: Synthesis Report, Summary for Policymakers, IPCC, 2023: https://www.ipcc.ch/report/ar6/syr/)
+Two kinds of cycle, two scales In the Earth system, the planet's own responses can slow warming or add to it. One example: if carbon dioxide emissions keep rising, oceans and land are projected to become less effective at slowing its build-up in the air. (Climate Change 2021: The Physical Science Basis, Summary for Policymakers, IPCC Working Group I, 2021: https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf) In everyday life, cycles run through homes, workplaces, grids and budgets. A day's lost pay can mean working through the next hot day. The first kind is physical and planetary, over decades to centuries. The second is social and economic, and households, employers and governments can act on it directly. They are not the same process.
+
 ## Institutional and system lenses: how power sees extreme heat
 https://commonshade.asia/understand/#lenses
 Defence ministries, treasuries, central banks and investors each read heat through their own models, and cooling markets and food systems carry heat in their own ways. These pages read the documents in their own checked words, then ask what each lens does not yet see about the people who live with heat.

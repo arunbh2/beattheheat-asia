@@ -1,6 +1,6 @@
 {
  "note": "Written by tools/asset-version.js after every build: the site's cache version (?v=N) and a fingerprint of each stylesheet and script pages load with it, the number blanked out. N rises by one only when one of these files changes. Never edit by hand.",
- "version": 412,
+ "version": 416,
  "files": {
   "/a-city-under-strain/cy.js": "d3e5fe37f78e1b91",
   "/a-livable-future/wb-heat.css": "20779dc77f4796cd",
@@ -43,7 +43,7 @@
   "/el-nino/el-nino.css": "5d25732761efa576",
   "/el-nino/el-nino.js": "fde014226b25c070",
   "/el-nino/watch.css": "9345985b17f8e534",
-  "/everything.js": "ab6d36fd4b08bf87",
+  "/everything.js": "dc4c31860f0c6be6",
   "/evidence-map/evidence-map.js": "86dcbb4b8f30c451",
   "/evidence/heat-taxonomy/assets/classify-core.js": "e72275cf7b13d0f6",
   "/evidence/heat-taxonomy/assets/finance-core.js": "30dcd35d40d700bd",
@@ -94,7 +94,7 @@
   "/home-clock.js": "cf2cdaa1dda2a208",
   "/home-lively.css": "2fbde0f88884d6d8",
   "/home-lively.js": "9464f9b4075f4345",
-  "/home.css": "846a769babccb711",
+  "/home.css": "c17e21c76c32c5fe",
   "/how-heat-became-visible/visibility.css": "b6bc3607019b4f1c",
   "/how-heat-became-visible/visibility.js": "6d024278fa8bc1d3",
   "/how-heat-is-reported/media.css": "07834d1ffce71e4e",

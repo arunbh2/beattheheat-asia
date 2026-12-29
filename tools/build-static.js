@@ -755,6 +755,7 @@ md.push(require("./build-institutional-heat.js").md(SITE));
 md.push(require("./build-urban-heat-risk.js").md(SITE));
 md.push(require("./build-heat-checks.js").md(SITE));
 md.push(require("./urban-heat-text.js").md(SITE));
+md.push(require("./planet-text.js").md(SITE));
 { const FL = require("./fund-lenses-text.js"); md.push(FL.lensesMd(SITE)); FL.PAGES.forEach(p => md.push(FL.md(p, SITE))); }
 { const SL = require("./system-lenses-text.js"); SL.PAGES.forEach(p => md.push(SL.md(p, SITE))); }
 md.push("## Tools on the lens and report pages\n\n" + require("./build-lens-tools.js").md(SITE));   // the same words and items as the pages (tools/lens-tools-text.js)

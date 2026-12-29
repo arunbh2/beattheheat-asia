@@ -852,6 +852,9 @@ function searchIndex() {
     const plain = t => String(t || "").replace(/<[^>]+>/g, "");
     HC.CHECKS.forEach(c => add(`/${c.page}/#${c.sec}`, plain(c.h || c.title), plain(c.lede), "Heat checks", 3, KW[c.id] || ""));
     add(`/plan/investment/warnings/#${HC.EVALS.id}`, HC.EVALS.h, HC.EVALS.lede, "Heat checks", 3.25, "heat warning heat action plan evaluation evaluations excess deaths mortality avoided effectiveness early warning system"); }
+  // the wider picture on the homepage (tools/planet-text.js)
+  { const W = require("./planet-text.js").W;
+    add(`/#${W.id}`, `${W.h}: ${W.figure.toLowerCase()}`, W.say.slice(0, 2).join(" "), "Pages", 3, "global warming climate change planet earth system overshoot net zero emissions tipping feedback can we put the heat back hothouse mitigation adaptation"); }
   // "When heat reaches lenders" on /finance/, found by the words of its own citation (FINANCE.lenders.source, outlet and date; no personal names)
   if (D.FINANCE && D.FINANCE.lenders) { const L = D.FINANCE.lenders;
     add("/finance/#fin-lenders", L.title, L.intro, "Pages", 3, `lenders banks microfinance loan repayments collections heat risk ${L.source.label.replace(/,\s*/g, " ")}`); }

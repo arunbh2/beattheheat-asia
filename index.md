@@ -28,7 +28,7 @@ Follow one consequence
 - [25Cities](https://commonshade.asia/story/#lost)
 - [151Solutions](https://commonshade.asia/solutions/)
 - [219Studies](https://commonshade.asia/evidence-map/)
-- [2,715Sources](https://commonshade.asia/sources/)
+- [2,717Sources](https://commonshade.asia/sources/)
 
 All 10 systems and how to read the map
 
@@ -51,6 +51,48 @@ Extreme heat at the centre, 10 systems around it, 92 consequences, 22 vicious cy
 - [Read the story](https://commonshade.asia/story/)
 
 [The Heat Clock 02:00 · Dhaka Spend a minute](#day)
+
+The wider picture
+
+## Every fraction of a degree matters
+
+A warming planet changes the conditions under which our food systems, cities, economies and communities have to function.
+
+Heat does not stay in the atmosphere. It travels through the systems that sustain everyday life.
+
+Reducing emissions limits future warming. Protecting people, and strengthening the systems they rely on, can reduce the harm heat causes today. Both are essential.
+
+[Explore the connections](https://commonshade.asia/story/#explore) [Understand the evidence](https://commonshade.asia/evidence-map/)
+
+How a warming planet reaches everyday life
+
+A warming planet
+
+*A system strains: *Harvests shrink*Everyday life feels it: *Food costs more and meals get smaller*Protection can help: *[Protect food, from seed to plate](https://commonshade.asia/understand/food-and-agriculture/)
+- *The hazard changes: *Hotter working days*A system strains: *Work slows or makes people ill*Everyday life feels it: *Pay is lost, and hot days are worked anyway*Protection can help: *[Rest without losing income](https://commonshade.asia/rest-without-losing-income/)
+- *The hazard changes: *Hotter days and nights*A system strains: *Cooling demand strains the grid*Everyday life feels it: *The power fails when cooling matters most*Protection can help: *[Cooling that suits the place](https://commonshade.asia/cooling-options/)
+- *The hazard changes: *Longer heatwaves*A system strains: *Clinics fill quickly*Everyday life feels it: *Care comes later, and illness turns severe*Protection can help: *[Care that continues through heat](https://commonshade.asia/care-through-heat/)
+- *The hazard changes: *Longer dry spells*A system strains: *Rivers and wells run low*Everyday life feels it: *Someone walks further for water*Protection can help: *[Plan for water and shade](https://commonshade.asia/cities/land-water-and-heat/)
+
+The same hot day does not land equally. What people earn, where they live and work, and who can reach protection all shape the harm. Many of the communities that contributed least to climate change are affected most. [IPCC, 2023](https://www.ipcc.ch/report/ar6/syr/)
+
+This picture is Common Shade's own synthesis. Not every place or hot day follows these paths. The steps come from the systems map, where each consequence lists its sources.
+
+Can we put the heat back?
+
+Not everything. Even if warming passes a limit and is later brought back down, some of the harm done in between is permanent: lives are not returned, and some damaged ecosystems do not recover. [IPCC, 2023](https://www.ipcc.ch/report/ar6/syr/)
+
+Nor is it certain that temperatures could be brought back down as quickly as is expected today. [Nature, 2024](https://www.nature.com/articles/s41586-024-08020-9)
+
+But the future is not fixed. If carbon dioxide emissions fell to net zero, the most likely result over the next few decades is little further warming from that gas, though climate models differ. [Biogeosciences, 2020](https://bg.copernicus.org/articles/17/2987/2020/)
+
+Every increment of warming avoided reduces additional risk. Protection reduces harm too, but it has limits, so it cannot stand in for cutting emissions. [IPCC, 2023](https://www.ipcc.ch/report/ar6/syr/)
+
+Two kinds of cycle, two scales
+
+In the Earth system, the planet's own responses can slow warming or add to it. One example: if carbon dioxide emissions keep rising, oceans and land are projected to become less effective at slowing its build-up in the air. [IPCC, 2021](https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf)
+
+In everyday life, cycles run through homes, workplaces, grids and budgets. A day's lost pay can mean working through the next hot day. The first kind is physical and planetary, over decades to centuries. The second is social and economic, and households, employers and governments can act on it directly. They are not the same process.
 
 Planning and finance
 
@@ -170,7 +212,7 @@ One open evidence base, built source by source. Every figure opens its collectio
 
 ### The evidence
 
-- [2,715sourcescited, every one listed](https://commonshade.asia/sources/)
+- [2,717sourcescited, every one listed](https://commonshade.asia/sources/)
 - [219studies gradedcycle by cycle, on the evidence map](https://commonshade.asia/evidence-map/)
 - [66learning questionsnobody has answered yet](https://commonshade.asia/evidence-map/#questions)
 - [397report referencesthe Lancet Countdown 2026, in plain language](https://commonshade.asia/lancet-countdown-2026/)
@@ -206,16 +248,16 @@ Studies on the evidence map, by kind, from each study's own description. It grad
 
 Source: Common Shade evidence map. [Download the studies (CSV)](https://commonshade.asia/evidence-map/studies.csv) · [Open the evidence map](https://commonshade.asia/evidence-map/)
 
-### 2,436 of 3,633 records put through the word-for-word check passed it
+### 2,439 of 3,636 records put through the word-for-word check passed it
 
 A record is one page or document read for the exact words a claim would rest on, whether or not the site came to use it. A page that only opened is not evidence.
 
-- Every word was found**2,436****
+- Every word was found**2,439****
 - Not every word found, or the page could not be opened**1,197****
 
 Lines resting on words not found stay off the pages until their source passes.
 
-Counted separately: 2,715 sources are cited across the site. Some of them predate this check, and some records in it were never cited.
+Counted separately: 2,717 sources are cited across the site. Some of them predate this check, and some records in it were never cited.
 
 [How Common Shade checks a claim](https://commonshade.asia/approach/)
 
