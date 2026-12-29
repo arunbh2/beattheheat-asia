@@ -35,6 +35,14 @@ If you hold the rights to something shown on the site and have a concern about h
 
 ## What we have corrected
 
+- 29 December 2026 · The Story page: heat right now, the city view and the opening line, City pages: heat today, The heat atlas: heat right now, The note that appears on links to cities
+
+**What was wrong.** These places could still show a reading as "now" when it was up to three hours old, and a page left open kept its first reading for longer. On the Story page, "Feels hottest right now" could go to a city because of an older reading.
+
+**What changed.** A reading more than an hour old is no longer shown as current anywhere on the site. Pages left open ask for a new reading, and say so when there is none. A missing feels-like figure is left out.
+
+We are sorry. An old reading can mislead when the heat is changing.
+
 - 28 December 2026 · The live temperature line at the top of every page
 
 **What was wrong.** The line marked one city "Hottest now". It chose that city by how hot it feels, without saying so. The label also stood after the city's name in a moving line, so it could read as a heading for the cooler cities that came next.

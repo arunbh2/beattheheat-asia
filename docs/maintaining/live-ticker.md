@@ -13,6 +13,7 @@ One line above the header on every page. `tools/build-ticker.js` writes `/ticker
 2. The answer is kept in the browser for 30 minutes (`bth-live-v1`), with each city's own model time and UTC offset. Other parts of the site read the same key, so its shape stays as it is.
 3. `readings()` picks what may be shown: a real number, and a model time no more than an hour old. An hour matches the wet-bulb wall: with a 15-minute step and a 30-minute hold, an older value means the refreshes have failed.
 4. `rank()` orders that list. `paint()` draws the order, the figures and the count from it, all at once. The homepage's city snapshot asks `CSTicker.now(id)`, so it shows the same reading.
+   Everything else that says "now" keeps the same hour. `/story/` (cards, city view, opening line) asks `CSTicker.fresh(reading)`; the note on city links asks `CSTicker.now(id)`; a city page (`city-heat/city-heat.js`) and the atlas make their own request, so each carries the rule itself. All of them look again once a minute, so a page left open drops a reading when it expires.
 5. Once a minute, and when the reader returns to the page, expired readings go and a new request is made if it is due. After a "too many requests" answer or five failures it waits ten minutes. With nothing usable the line says "Live readings unavailable just now."
 
 Open-Meteo's free service has limits by address (about 10,000 calls a day). Readers behind one shared address share that limit.

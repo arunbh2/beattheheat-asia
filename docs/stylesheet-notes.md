@@ -85,3 +85,21 @@ Page templates (Phase 2, December 2026) Five templates by the reader's task (too
 The opening of `cities/dossier.css`.
 
 The city dossier (December 2026, the owner's request): hero with the live card beside it, a rail of the sections a city has (220px, sticky) beside a reading column of at most 760px on desktop, a bar of jump pills under the header on phones and tablets. Built by tools/build-static.js and tools/city-dossier.js. Plain CSS, no images.
+
+The notes on its rules, moved out of the file in December 2026 so that a city page stays inside its weight budget:
+
+- Above `@font-face`: fallbacks sized to the web fonts, so text does not move when they arrive (city pages do not load styles.css)
+- Above `--ink: #16202B; --orange: #F26430; --amber: #F5A623; --canvas: #FAF7F2`: city pages do not load styles.css, so the tokens they use are set here with the same values
+- Above `.dz-hero`: hero
+- Above `.dz-body`: rail and reading column
+- Above `.dz-toc`: "On this page": one native disclosure under the header on phones and tablets, an open rail from 1024px
+- Above `.dz-plan`: plan status: the pill links to the plan section; a state-level plan that covers the city is named beside it
+- Above `.dz-col h2`: sections: a hairline rule, section heads in the display face
+- Above `.dz-kpis`: key figures: label, value and unit, caveat, each in its own line
+- Above `.dz-col .br-table`: the atlas table: labels left, figures right, bars beside them
+- Above `.dz-cycles`: vicious cycles as flow cards
+- Above `.dz-opts .cs-note`: options linked to the evidence (Phase 3): one row per documented cycle, the city's own reason, at most three options
+- Above `.dz-col .dz-gaps`: what is still missing, and the sources
+- Above `.dz-main .br-tablewrap`: the table's hidden reasons stay inside its scrolling box
+- Above `.dz-main :focus-visible`: Phase 2 page templates: the same 3px ink focus ring as the other template pages.
+- Above `.fc-map__cols`: What should we check here? (Phase 5.4, tools/build-field-check.js) on city pages
