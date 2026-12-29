@@ -183,6 +183,7 @@ const counts = read("data/site/counts.json");
 const git = (() => { try { return require("child_process").execSync("git log -1 --format=%cI", { cwd: ROOT }).toString().trim(); } catch { return new Date().toISOString(); } })();
 const bundle = {
   updated_at: git.slice(0, 10),
+  platform: (p => ({ descriptor: p.DESCRIPTOR, coverage: p.FOR_MACHINES, no_record: p.NO_RECORD, regions: p.REGIONS }))(require("./platform-text.js")),   // what the platform is and where its evidence is from
   site: ORIGIN.SITE, api: ORIGIN.API,   // the addresses in data/site/origin.json, so the Worker never types one
   // the page the earlier address keeps after a move, for work saved in a reader's browser there (tools/saved-work-page.js)
   earlier: ORIGIN.MOVED ? { host: ORIGIN.ID_HOST, page: require("./saved-work-page.js").html() } : null,

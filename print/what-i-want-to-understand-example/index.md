@@ -1,6 +1,6 @@
 Title: What I want to understand: a made-up example | Common Shade one-pager
 Address: https://commonshade.asia/print/what-i-want-to-understand-example/
-Updated: 2026-12-23
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > An invented conversation about homework, filled in to show how the sheet can be used. No real person is described.
@@ -37,7 +37,7 @@ When to look again: After the school holiday
 
 These are possibilities to check, not findings. They may be unrelated.
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/what-is-changing/#examples
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/what-is-changing/#examples
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

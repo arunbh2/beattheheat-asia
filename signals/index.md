@@ -1,13 +1,13 @@
 Title: Signals: what is changing in the response to extreme heat
 Address: https://commonshade.asia/signals/
-Updated: 2026-12-28
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
-> What is changing in the response to extreme heat across South and Southeast Asia: policy, finance, research and implementation. See what has been announced, what has happened and what remains unproven.
+> What is changing in the response to extreme heat: policy, finance, research and implementation, so far mainly from South and Southeast Asia. See what has been announced, what has happened and what remains unproven.
 
 # Signals
 
-What is changing in the response to extreme heat across South and Southeast Asia: policy, finance, research and implementation. See what has been announced, what has happened and what remains unproven.
+What is changing in the response to extreme heat: policy, finance, research and implementation, so far mainly from South and Southeast Asia. See what has been announced, what has happened and what remains unproven.
 
 Last reviewed 26 December 2026. Sources last checked 26 December 2026. 95 records. A selection that passed a source check, not a census of the region. [How records are kept](#sg-method)
 

@@ -2,7 +2,7 @@
 
 **Protection from extreme heat, built together.**
 
-Common Shade is a free, open and non-commercial evidence platform on extreme heat in South and Southeast Asia. Read it at **[commonshade.asia](https://commonshade.asia/)**.
+Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps. It is free and non-commercial. The evidence gathered so far comes mainly from South and Southeast Asia, and it grows place by place, source by source. Read it at **[commonshade.asia](https://commonshade.asia/)**.
 
 ## What Common Shade does
 

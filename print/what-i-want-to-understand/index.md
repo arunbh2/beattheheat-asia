@@ -1,6 +1,6 @@
 Title: What I want to understand | Common Shade one-pager
 Address: https://commonshade.asia/print/what-i-want-to-understand/
-Updated: 2026-12-23
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > For a conversation about something that has changed. Fill in as little as you like. Leave out names and addresses.
@@ -31,7 +31,7 @@ For a conversation about something that has changed. Fill in as little as you li
 
 These are possibilities to check, not findings. They may be unrelated.
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/what-is-changing
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/what-is-changing
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

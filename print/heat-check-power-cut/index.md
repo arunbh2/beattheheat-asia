@@ -1,6 +1,6 @@
 Title: What still protects people when the electricity fails? | Common Shade two-page sheet
 Address: https://commonshade.asia/print/heat-check-power-cut/
-Updated: 2026-12-22
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > An efficient air conditioner can be a good purchase and still leave a room hot at two in the afternoon, if that is when the power goes. This check keeps the two apart: what was bought, and what works in the hours people are there.
@@ -68,7 +68,7 @@ An efficient air conditioner can be a good purchase and still leave a room hot a
 - German Red Cross and Viet Nam Red Cross, Installation and management of community cooling centres (2021). [drk.de/fileadmin/user_upload/02_Hilfe_weltweit/023_Was_wir_tun/Gesundheit/Community_Cooling_Centre_Manual.pdf](https://www.drk.de/fileadmin/user_upload/02_Hilfe_weltweit/023_Was_wir_tun/Gesundheit/Community_Cooling_Centre_Manual.pdf)
 - WRI India, From heat stress to health security: prioritising solar-powered health facilities in Jharkhand (2026). [wri-india.org/perspectives/heat-stress-health-security-prioritising-solar-powered-health-facilities-jharkhand](https://wri-india.org/perspectives/heat-stress-health-security-prioritising-solar-powered-health-facilities-jharkhand)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/plan/investment/compare/#when-power-fails
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/plan/investment/compare/#when-power-fails
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

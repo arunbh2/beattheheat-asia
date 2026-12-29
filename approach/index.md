@@ -1,6 +1,6 @@
 Title: How Common Shade sees heat
 Address: https://commonshade.asia/approach/
-Updated: 2026-12-12
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > The ideas behind Common Shade, and the standards every page follows: sourced, honest about evidence, careful in tone, and kept current.
@@ -9,7 +9,7 @@ News and evidence
 
 # How Common Shade sees heat
 
-A shared map for everyone working to protect people from extreme heat in South and Southeast Asia. These are the ideas it is built on, and the standards it holds itself to.
+A shared map for everyone working to protect people from extreme heat. These are the ideas it is built on, and the standards it holds itself to.
 
 ## Seven ideas
 
@@ -95,6 +95,14 @@ When something is said to build resilience, it helps to ask:
 - Who could still be left out, or end up paying more?
 
 [Follow one market through a hot season](https://commonshade.asia/shared-heat/)
+
+## Where the evidence comes from
+
+Common Shade is for anyone working to protect people from extreme heat, wherever they are. Its evidence grows place by place, source by source. A place with no record here has not been covered yet. That says nothing about the heat there, or about what is being done.
+
+- **What the platform is for**Extreme heat, in any place. How heat moves through power, water, health, work and homes is a question people ask in many climates and cities.
+- **What it covers today**Mainly South and Southeast Asia: 25 city profiles and 7 country snapshots, all in these regions, and studies, laws, plans and funding records that each name their own place. Some studies and examples come from elsewhere and say so.
+- **What comes next**More places, as credible sources are found and checked. A place is added when its evidence is ready, never to fill a map.
 
 ## How we check facts
 

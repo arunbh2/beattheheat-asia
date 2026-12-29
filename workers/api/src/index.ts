@@ -30,7 +30,7 @@ function route(url: URL): Response | Promise<Response> {
   const [v, name, id, extra] = parts;
   if (v !== "v1" || extra !== undefined) throw new C.ApiError(404, `No endpoint ${url.pathname}`, `Endpoints: ${ENDPOINTS.join(", ")}`);
   switch (name) {
-    case "meta": return send({ name: "Common Shade partner API", version: "1.0.0", counts: C.data.counts, endpoints: ENDPOINTS, mcp: `${url.origin}/mcp`, openapi: `${url.origin}/v1/openapi.json`, attribution: `${C.SOURCE}, ${C.LICENSE}. Link the record's url.`, etiquette: "No key needed. Keep to a few requests a second and cache answers for an hour." }, `${C.SITE}/for-ai/`);
+    case "meta": return send({ name: "Common Shade partner API", version: "1.0.0", about: C.PLATFORM.descriptor, coverage: { regions: C.PLATFORM.regions, note: `${C.PLATFORM.coverage} ${C.PLATFORM.no_record}` }, counts: C.data.counts, endpoints: ENDPOINTS, mcp: `${url.origin}/mcp`, openapi: `${url.origin}/v1/openapi.json`, attribution: `${C.SOURCE}, ${C.LICENSE}. Link the record's url.`, etiquette: "No key needed. Keep to a few requests a second and cache answers for an hour." }, `${C.SITE}/for-ai/`);
     case "openapi.json": if (!id) return json(openapi(url.origin)); break;
     case "cities":
       if (id) { const c = C.cityProfile(id); return send(c, c.url || `${C.SITE}/cities/`, [C.CAVEATS.city_live, C.CAVEATS.signals]); }

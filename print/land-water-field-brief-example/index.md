@@ -1,6 +1,6 @@
 Title: Field brief: a filled-in example | Common Shade one-pager
 Address: https://commonshade.asia/print/land-water-field-brief-example/
-Updated: 2026-10-01
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > An invented market, to show how the sheet can be used. Nothing here was measured.
@@ -39,7 +39,7 @@ An invented market, to show how the sheet can be used. Nothing here was measured
 
 **12. Who will check the outstanding question, and by what date?**Our team’s water lead asks the market office for the refill log before the next committee meeting. Date to be agreed.
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/cities/land-water-and-heat/#brief
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/cities/land-water-and-heat/#brief
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

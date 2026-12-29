@@ -3,7 +3,7 @@ Address: https://commonshade.asia/story/
 Updated: 2026-12-29
 Licence: CC BY 4.0
 
-> A free, sourced map of extreme heat in South and Southeast Asia: how harm ripples through daily life, the cycles that worsen it, and where they can be broken.
+> A free, sourced map of extreme heat: how harm ripples through daily life, the cycles that worsen it, and where they can be broken.
 
 # Extreme heat is a wicked problem
 
@@ -24,7 +24,7 @@ Every consequence is sourced, and where the evidence is thin, the map says so.
 
 Shade is something we hold up together.
 
-A free, sourced journey through how extreme heat harms health, income and homes across South and Southeast Asia, how one harm leads to the next, and what helps. Built with, and for, the people working on it.
+A free, sourced journey through how extreme heat harms health, income and homes, how one harm leads to the next, and what helps. Its scenes and examples come from South and Southeast Asia. Built with, and for, the people working on it.
 
 Five short acts, about fifteen minutes. Free, no sign up, and what you choose stays in your browser.
 
@@ -586,7 +586,7 @@ The heat network
 ## Who is already
 pulling the levers.
 
-Organisations across Asia and the world already working on parts of this web. Choose a group, or open any lever on the map to see who is working on it.
+Organisations already working on parts of this web. Choose a group, or open any lever on the map to see who is working on it.
 
 Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 

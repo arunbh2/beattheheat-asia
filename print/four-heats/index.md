@@ -58,7 +58,7 @@ Indoors is not always hotter at midday: in an experiment in The Gambia, metal-ro
 - Malaria Journal, 2021: roof colour and indoor temperature in rural Gambia. [malariajournal.biomedcentral.com/articles/10.1186/s12936-021-03951-4](https://malariajournal.biomedcentral.com/articles/10.1186/s12936-021-03951-4)
 - Centre for Policy Research, 2023. [cprindia.org/briefsreports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action](https://cprindia.org/briefsreports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action/)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/story/#four-heats
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/story/#four-heats
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

@@ -1,6 +1,6 @@
 Title: Field brief: water and shade | Common Shade one-pager
 Address: https://commonshade.asia/print/land-water-field-brief/
-Updated: 2026-10-01
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Twelve questions to answer before choosing a water point, a canopy or a planting site.
@@ -39,7 +39,7 @@ Twelve questions to answer before choosing a water point, a canopy or a planting
 
 Leave out names, home addresses and anything that points to one person. A blank is not a zero or a “no”.
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/cities/land-water-and-heat/#brief
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/cities/land-water-and-heat/#brief
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

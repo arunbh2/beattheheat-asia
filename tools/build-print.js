@@ -100,7 +100,7 @@ async function sheet({ slug, kind, title, lede, body, live, sources, undated, pa
   ${sources && sources.length ? `<h2>Sources</h2>${srcList(sources)}` : ""}
   <footer>
     <div>
-      <p><b>Common Shade</b> · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: ${esc(short(live.startsWith("http") ? live : SITE + live))}</p>
+      <p><b>Common Shade</b> · A living map of extreme heat, updated as the evidence grows. Live page: ${esc(short(live.startsWith("http") ? live : SITE + live))}</p>
       <p>Common Shade is ${ORIGIN.BETA}. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.</p>
       <p><b>Licence:</b> © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to ${ORIGIN.HOST}. Sources cited remain their owners’. ${undated ? "Check the live page for updates." : `Printed from the map’s data on ${TODAY}; check the live page for updates.`}</p>
     </div>

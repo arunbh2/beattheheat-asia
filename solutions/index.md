@@ -1,6 +1,6 @@
 Title: Solutions library
 Address: https://commonshade.asia/solutions/
-Updated: 2026-12-27
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > 151 ways to protect people from extreme heat: passive cooling, active cooling, and the plans, rules and money that make it last, with evidence, costs and what each depends on.
@@ -20,7 +20,7 @@ Solutions library
 # 151 ways to protect people
 from heat, and what each needs.
 
-Passive cooling, active cooling, and the plans, rules and money that make protection last, gathered from around the world with a focus on South and Southeast Asia. Each one says how it works, whether it suits dry or humid heat, what it has done, what it costs, who acts and what could stop it.
+Passive cooling, active cooling, and the plans, rules and money that make protection last, gathered from around the world, many with evidence from South and Southeast Asia. Each one says how it works, whether it suits dry or humid heat, what it has done, what it costs, who acts and what could stop it.
 
 What are you trying to protect?
 [People at work](https://commonshade.asia/solutions/?q=worker)[Older persons](https://commonshade.asia/solutions/?q=older)[Children at school](https://commonshade.asia/solutions/?q=school)[Homes](https://commonshade.asia/solutions/?q=home)[Animals](https://commonshade.asia/solutions/?q=livestock)[Crops](https://commonshade.asia/solutions/?q=crop)[Food after harvest](https://commonshade.asia/solutions/?q=food)[Health care](https://commonshade.asia/solutions/?q=clinic)

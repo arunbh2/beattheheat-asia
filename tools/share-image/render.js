@@ -1,18 +1,18 @@
 #!/usr/bin/env node
-// Common Shade: renders the one link-preview image every page shares, images/share-systems-map-2.jpg (1200 x 630).
+// Common Shade: renders the one link-preview image every page shares, images/share-systems-map-3.jpg (1200 x 630).
 // It is a capture of the real systems map from the built homepage, never a redrawing: the same dots, links, rings and
 // break markers, with the small consequence labels hidden (they cannot be read at preview size) and the whole circle
 // in view. card.html holds the words and layout around it. Deterministic: the map's own fixed layout, a fixed viewport,
 // no live data on the map. Re-run only as a deliberate change (platforms cache previews, and the file name is the cache
 // key: change the name in data/site/share.json "image" if the picture changes a lot).
 //   python3 -m http.server 8765 &   then   node tools/share-image/render.js [http://localhost:8765/]
-// The card uses the site's own fonts (/fonts/), from the same local server. images/share-systems-map.jpg is the first picture,
-// kept because platforms and older posts still ask for it.
+// The card uses the site's own fonts (/fonts/), from the same local server. images/share-systems-map.jpg and images/share-systems-map-2.jpg are the earlier
+// pictures, kept because platforms and older posts still ask for it.
 "use strict";
 const { chromium } = require(process.env.PW || "playwright");
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..", ".."), BASE = process.argv[2] || "http://localhost:8765/";
-const OUT = path.join(ROOT, "images", "share-systems-map-2.jpg");
+const OUT = path.join(ROOT, "images", "share-systems-map-3.jpg");
 (async () => {
   const b = await chromium.launch();
   // 1. the map, from the homepage, at twice the size it is shown on the card

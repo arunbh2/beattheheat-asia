@@ -1,6 +1,6 @@
 Title: One setting, protected before the heat | Common Shade one-pager
 Address: https://commonshade.asia/print/el-nino-worksheet/
-Updated: 2026-11-26
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > One sheet for each setting, filled in together at one meeting with what you already know. In part 3, tick each item on the day and fix anything left unticked.
@@ -109,7 +109,7 @@ Hints and the example are illustrative; write your own answers. Bring this sheet
 
 **Used this sheet? Tell us what you changed, and what you would add, through the form at commonshade.asia/join. No names needed.**
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/el-nino-and-cities
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/el-nino-and-cities
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

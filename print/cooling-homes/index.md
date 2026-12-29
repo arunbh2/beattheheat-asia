@@ -51,7 +51,7 @@ Costs are rough planning ranges for early budgeting, not quotes. They are Indian
 - Telangana Cool Roof Policy coverage, 2023: about ₹300 per m². [ap7am.com/en/63616/telangana-launches-cool-roof-policy-to-reduce-heat-stress](https://www.ap7am.com/en/63616/telangana-launches-cool-roof-policy-to-reduce-heat-stress)
 - U.S. dollar–Indian rupee rates, 2026 (Pound Sterling Live). [poundsterlinglive.com/history/USD-INR-2026](https://www.poundsterlinglive.com/history/USD-INR-2026)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/story/#cool-homes
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/story/#cool-homes
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

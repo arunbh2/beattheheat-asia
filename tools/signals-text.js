@@ -7,7 +7,7 @@ const fs = require("fs"), path = require("path"), SM = require("./signals-model.
 const ROOT = path.join(__dirname, ".."), FILE = path.join(ROOT, "data", "site", "signals.json"), FC = path.join(ROOT, "data", "site", "signals-checks.json");
 const date = SM.date;
 const TITLE = "Signals";
-const LEDE = "Which way heat policy, finance, research and practice are moving in South and Southeast Asia: what was announced, found or agreed, what the evidence confirms for each promise, and what would show the next step.";
+const LEDE = "Which way heat policy, finance, research and practice are moving: what was announced, found or agreed, what the evidence confirms for each promise, and what would show the next step. Most records so far are from South and Southeast Asia.";
 const NOTE = "A count shows what this site has checked, not what has happened. Each deliverable is counted once, at the furthest step it has any evidence for; evidence at one step does not show the steps before it. Missing evidence means not verified, never failed. The ladder records how far a promise has got, never how well an institution performs, and it says nothing about places or institutions not shown.";
 const USES = [
   "What changed in heat policy, finance, research and practice, with dates and sources.",
@@ -110,7 +110,7 @@ function record(s, C, today) {
 const TOPICS = { food: "Food and agriculture", cooling: "Cooling", labour: "Labour and cities", esg: "Corporate ESG and reporting", csr: "Company giving (CSR) rules" };
 // the permanent page (tools/build-signals.js): its description, its views, and what each view says about itself
 const PAGE = {
-  desc: "What is changing in the response to extreme heat across South and Southeast Asia: policy, finance, research and implementation. See what has been announced, what has happened and what remains unproven.",
+  desc: "What is changing in the response to extreme heat: policy, finance, research and implementation, so far mainly from South and Southeast Asia. See what has been announced, what has happened and what remains unproven.",
   views: [["recent", "Latest developments"], ["commitments", "Commitments and delivery"], ["findings", "Research and findings"], ["upcoming", "Upcoming decisions"], ["saved", "Saved records"], ["all", "All records"]],
   sel: "A selection that passed a source check, not a census of the region.",
   period: [["", "Any time"], ["30", "The last 30 days"], ["90", "The last 90 days"]],

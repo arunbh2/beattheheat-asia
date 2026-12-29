@@ -71,7 +71,7 @@ When cooling is financed for one building or site, what happens to heat and even
 - Bureau of Energy Efficiency (BEE) & GIZ India, 2025. [beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf](https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf)
 - World Bank ESMAP, 2024. [documents1.worldbank.org/curated/en/099053124150533090/pdf/P174321194a3b10131a1ee1c550a837e664.pdf](https://documents1.worldbank.org/curated/en/099053124150533090/pdf/P174321194a3b10131a1ee1c550a837e664.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/fund/private-capital
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/fund/private-capital
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

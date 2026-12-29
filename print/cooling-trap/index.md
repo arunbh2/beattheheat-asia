@@ -1,6 +1,6 @@
 Title: The cooling trap: the two-page sheet | Common Shade two-page sheet
 Address: https://commonshade.asia/print/cooling-trap/
-Updated: 2026-12-21
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Heat sells air conditioners, and air conditioners heat the street. This page reads what markets, efficiency standards, refrigerant rules and power grids say about cooling, in their own checked words, with three tiers of cooling, passive first, and a tool to choose a tier for a place.
@@ -73,7 +73,7 @@ The first lines of the page, each with its source number. The page holds the res
 - CLASP, 2026. [clasp.ngo/about/insights/to-combat-extreme-heat-india-is-becoming-a-global-leader-in-ac-efficiency](https://www.clasp.ngo/about/insights/to-combat-extreme-heat-india-is-becoming-a-global-leader-in-ac-efficiency/)
 - Coalition for Disaster Resilient Infrastructure (CDRI) with Prayas (Energy Group), 2025. [cdri.world/navigating-the-indian-power-sector-in-the-face-of-extreme-heat-a-scoping-note](https://cdri.world/navigating-the-indian-power-sector-in-the-face-of-extreme-heat-a-scoping-note/)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/understand/cooling-trap
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/understand/cooling-trap
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

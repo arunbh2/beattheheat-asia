@@ -1,6 +1,6 @@
 Title: Company giving and heat: the two-page sheet | Common Shade two-page sheet
 Address: https://commonshade.asia/print/csr/
-Updated: 2026-12-10
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Company giving rules rarely name heat, yet heat protection can sit under health, water, environment and disaster. This page reads the CSR rules of seven countries in their own checked words, and helps prepare a concept note and a checklist for a CSR committee. Not legal, tax or financial advice.
@@ -68,7 +68,7 @@ The first lines of the page, each with its source number. The page holds the res
 - Indonesia Investments, 2020. [indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311](https://www.indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311)
 - Ministry of Finance, Indonesia (JDIH), 2012. [jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm](https://jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/understand/csr
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/understand/csr
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

@@ -9,6 +9,8 @@ export const SITE: string = (B as any).site;
 export const API: string = (B as any).api;
 export const SOURCE = `Common Shade (${SITE.slice(8)})`;
 export const LICENSE = "CC BY 4.0";
+// what the platform is, and where its evidence is from today (tools/platform-text.js, through the bundle)
+export const PLATFORM: { descriptor: string; coverage: string; no_record: string; regions: string[] } = (B as any).platform;
 export const data: any = B;
 
 export const CAVEATS = {

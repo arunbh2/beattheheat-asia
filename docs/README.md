@@ -22,6 +22,7 @@ The rules every change follows are in [CLAUDE.md](../CLAUDE.md). These pages exp
 ## In more depth
 
 - [Design system](design-system.md) and [homepage opening and header](homepage-opening.md), and the longer [notes for the stylesheet](stylesheet-notes.md)
+- [What the platform is, and where its evidence is from](platform-scope.md): the identity words, and how a new place is added
 - [The site's address](site-origin.md) and [platform capacity](platform-capacity.md)
 - [Visit counting](analytics.md): what is counted, campaign links, weekly and monthly review
 - [Evidence reconciliation](evidence-reconciliation.md) and [the monthly Signals routine](signals-monthly.md)

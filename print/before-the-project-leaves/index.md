@@ -1,6 +1,6 @@
 Title: Before the project leaves, and the year after | Common Shade two-page sheet
 Address: https://commonshade.asia/print/before-the-project-leaves/
-Updated: 2026-10-01
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > A handover paper doesn’t settle who gets water. Ask these first, then go back next dry season.
@@ -46,7 +46,7 @@ Who has stopped using it, and why | | | |
 - Both versions stay in the record. People who disagree can add their own line.
 - Complaints about abuse, threats or pressure don’t go through this. Help the person reach someone they trust, in private.
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/when-the-rains-fail/recovery/#leaving
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/when-the-rains-fail/recovery/#leaving
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

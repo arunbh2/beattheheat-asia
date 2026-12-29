@@ -5,21 +5,24 @@
 // counts are tools/collections.js (shared with the exit card); the six lenses are LENSES in tools/fund-lenses-text.js
 // (shared with /understand/#lenses); the hours of the day are HEATWAVE_DAY in data/core.
 "use strict";
+const P = require("./platform-text.js");   // what the platform is, and where its evidence is from today
 
 const META = {
-  title: "Common Shade · Extreme heat in Asia, an open evidence platform",
-  desc: "An open evidence platform on extreme heat in South and Southeast Asia: how heat breaks the systems people rely on, who it reaches first, and what helps.",
+  title: "Common Shade · Understanding extreme heat, an open evidence platform",
+  desc: P.DESCRIPTOR,
 };
 
 const OPEN = {
-  // the identity row: the region on the left, the reader's own work on the right (both states go to /my/, tools/home-my.js)
-  k: "South & Southeast Asia",
+  // the identity row: what this is on the left, the reader's own work on the right (both states go to /my/, tools/home-my.js)
+  k: "Open evidence",
   my: { href: "/my/", t: "My Common Shade", back: "Continue my work" },
-  h: "Extreme heat in Asia",
+  h: "Understanding extreme heat",
   // the human question: each of its three examples is a consequence on the map, named under the picture (MAP.eg)
   q: "How can one hot day lead to lost wages, power cuts or crowded clinics?",
-  lede: "How heat breaks the systems people rely on, who it reaches first, and what helps.",
+  lede: P.SHORT,
   sub: "An open evidence platform for city officials, health workers, unions, funders and researchers. Every claim names its source; where the evidence is thin, the pages say so.",
+  // where the evidence is from today: a property of the evidence, not a limit on the platform
+  cover: P.COVERAGE, coverGo: ["/approach/#coverage", "What is covered"],
   // one plain line under the opening, after the jump links
   line: "Follow a connection on the map, then check the evidence or find a response.",
   searchLabel: "Search Common Shade",
@@ -163,7 +166,7 @@ const EVIDENCE = {
 const DAY = {
   k: "A day in the heat",
   h: "Spend a day in the heat",
-  lede: "One hot day across the region, hour by hour. The people here are illustrative composites, not real individuals; the cycles they are caught in are on the map.",
+  lede: "One hot day in South and Southeast Asia, hour by hour. The people here are illustrative composites, not real individuals; the cycles they are caught in are on the map.",
   watch: "Watch",
   go: ["/story/#day", "Spend the day"],
   end: [["/cite/", "Cite Common Shade"], ["/corrections/", "Corrections, made in the open"], ["/whats-new/", "This month’s briefing"]],
@@ -179,7 +182,7 @@ const CLOCK = {
   on: true,
   k: "The Heat Clock",
   // by the record's time; tz is the place's own clock. The unnamed city has no clock of its own, so it is found by
-  // Dhaka's, in the middle of the region's time zones, and shows no "now" line.
+  // Dhaka's, in the middle of the other places' time zones, and shows no "now" line.
   moments: {
     "02:00": { place: "Dhaka", tz: "Asia/Dhaka", inPlace: "in Dhaka", q: "How do you start work at seven when your room never cooled down?", draw: "fan" },
     "06:00": { place: "Mekong Delta", tz: "Asia/Ho_Chi_Minh", inPlace: "in the Mekong Delta", q: "What happens when the water you need for your crop becomes unusable?", draw: "water" },
@@ -191,7 +194,7 @@ const CLOCK = {
     "22:00": { place: "Chennai", tz: "Asia/Kolkata", inPlace: "in Chennai", q: "Who notices when someone living alone stops answering the phone?", draw: "ring" },
   },
   now: (time, inPlace) => `It is ${time} ${inPlace} now.`,
-  anyCity: "The hottest hour, in any city of the region.",
+  anyCity: "The hottest hour, in a city with no name.",
   composite: "Composite scene, built from documented conditions, not one named person.",
   stops: "Choose an hour",
   minute: "Spend a minute here",

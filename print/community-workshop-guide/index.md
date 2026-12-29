@@ -56,7 +56,7 @@ Write each request as an invitation to work together: what would help, why it ma
 
 - Common Shade: how to use this site. [commonshade.asia/guide](https://commonshade.asia/guide/)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/guide
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/guide
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

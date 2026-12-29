@@ -1,6 +1,6 @@
 Title: Can workers take a safe break without losing pay? | Common Shade two-page sheet
 Address: https://commonshade.asia/print/heat-check-paid-break/
-Updated: 2026-10-01
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > A notice on the wall says rest when you feel unwell. The target for the day has not moved. Permission is one answer and pay is another, so this check writes them down apart.
@@ -57,7 +57,7 @@ A notice on the wall says rest when you feel unwell. The target for the day has 
 - C40 Cities, How cities can support workers in extreme heat (2026). [c40knowledgehub.org/s/article/How-cities-can-support-workers-in-extreme-heat?language=en_US](https://www.c40knowledgehub.org/s/article/How-cities-can-support-workers-in-extreme-heat?language=en_US)
 - International Labour Organization, Addressing the impacts of extreme heat through social protection (2026). [ilo.org/resource/article/addressing-impacts-extreme-heat-through-social-protection](https://www.ilo.org/resource/article/addressing-impacts-extreme-heat-through-social-protection)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/rest-without-losing-income/#a-break-without-losing-pay
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/rest-without-losing-income/#a-break-without-losing-pay
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

@@ -209,7 +209,7 @@
     });
   }
   function whatsapp(btn) {
-    var v = visible(), msg = ["Signals from Common Shade: which way heat policy is moving in South and Southeast Asia.", v.length + " record" + (v.length === 1 ? "" : "s") + " in this view" + (v.length > 5 ? ", the first five:" : ":")]
+    var v = visible(), msg = ["Signals from Common Shade: which way the response to extreme heat is moving, so far mainly in South and Southeast Asia.", v.length + " record" + (v.length === 1 ? "" : "s") + " in this view" + (v.length > 5 ? ", the first five:" : ":")]
       .concat(v.slice(0, 5).map(function (c) { return "- " + txt(c.querySelector(".sg-h")) + " (" + txt(c.querySelector(".sg-meta__d")).replace(/^Latest development /, "latest development ") + ")"; }))
       .concat(["Missing evidence means not verified, not failed.", location.href.split("#")[0]]).join("\n");
     copy(msg, btn, "Copied, paste it into a chat", "Message copied for WhatsApp.");

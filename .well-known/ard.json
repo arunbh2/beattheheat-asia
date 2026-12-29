@@ -1,7 +1,7 @@
 {
   "version": "0.91",
   "name": "commonshade.asia",
-  "description": "Agent interface directory for Common Shade, a free evidence base on extreme heat in South and Southeast Asia. A static website: open files, no server API, no login.",
+  "description": "Agent interface directory for Common Shade, a free, open evidence platform on extreme heat. The evidence gathered so far comes mainly from South and Southeast Asia, and it grows place by place, source by source. A static website: open files, no server API, no login.",
   "openapi": "https://commonshade.asia/openapi.json",
   "llmstxt": "https://commonshade.asia/llms.txt",
   "llms_full": "https://commonshade.asia/llms-full.txt",

@@ -5,7 +5,7 @@ description: Make a short animated explainer film (about 30 to 90 s, vertical 9:
 
 # Heat shorts (Common Shade)
 
-Short films that explain one idea about extreme heat in South and Southeast Asia: a harm, a vicious cycle, a lever, or how to use part of the site.
+Short films that explain one idea about extreme heat: a harm, a vicious cycle, a lever, or how to use part of the site.
 - **Worked example:** the map guide film (`tools/mapguide/`, `media/mapguide/`). A drawn guide walks through real captures of the heat map.
 - **Origin:** this skill adapts the MIT-licensed `claude-animated-shorts` skill (see "Licence and origin" at the end). The upstream method is kept in `references/` for study. The rules below come first.
 

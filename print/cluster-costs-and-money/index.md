@@ -1,6 +1,6 @@
 Title: What it costs, and how far the money has got | Common Shade two-page sheet
 Address: https://commonshade.asia/print/cluster-costs-and-money/
-Updated: 2026-10-01
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Asked for, approved, received and spent are four different things. Fill each one from a paper you’ve seen.
@@ -51,7 +51,7 @@ What was changed from the plan, and who agreed | |
 
 A finished list isn’t a certificate. The office that gave the money decides what it accepts.
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/when-the-rains-fail/cluster-plan/#pay
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/when-the-rains-fail/cluster-plan/#pay
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

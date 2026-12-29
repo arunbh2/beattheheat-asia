@@ -1,6 +1,6 @@
 Title: Money by the month | Common Shade one-pager
 Address: https://commonshade.asia/print/money-by-the-month/
-Updated: 2026-10-01
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > It stays with whoever fills it in. Nobody needs to see it, and leaving a box empty is fine.
@@ -36,7 +36,7 @@ Month | In hand at the start | Earned | Help that arrived | Borrowed, or somethi
 
 **What did it take that isn’t money: hours, sleep, school, health?**
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/when-the-rains-fail/money-in-time
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/when-the-rains-fail/money-in-time
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

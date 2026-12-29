@@ -9,6 +9,7 @@
 "use strict";
 const CHECKS = [
   { name: "backup", cmd: "node tools/check-backup.js", guards: "the backup of saved work: every store the site writes is in it or left out with a reason, putting one back never overwrites unless chosen, unsafe files are refused, and nothing is sent" },
+  { name: "platform-scope", cmd: "node tools/check-platform-scope.js", guards: "the platform is described without a regional boundary, in the same words on the pages, in the machine-readable files and in the partner API, while where the evidence is from today stays stated and true (docs/platform-scope.md)" },
   { name: "site-origin", cmd: "node tools/check-site-origin.js", guards: "one address for the whole site (data/site/origin.json): canonical links, sitemap, CNAME and files kept by hand agree, ids already published keep their namespace, and after a move every mention of the earlier address is explained" },
   { name: "visits", cmd: "node tools/check-visits.js", guards: "visit counting (docs/analytics.md): every page with a menu loads /visits.js once with its own address, no other counter loads, referrers and campaign words are cut to the list, and every event used is in data/site/analytics.json" },
   { name: "voice", cmd: "node tools/check-voice.js", guards: "no instructing voice, no words that suggest wrongdoing, no em dashes, on every page" },

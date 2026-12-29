@@ -18,8 +18,8 @@ export function openapi(base: string = C.API) {
     info: {
       title: "Common Shade partner API",
       version: "1.0.0",
-      summary: "Read-only evidence on extreme heat in South and Southeast Asia.",
-      description: `${C.CAVEATS.general} Data is ${C.LICENSE}: credit "${C.SOURCE}" and link the record's url. No key is needed; please keep to a few requests a second and cache answers (responses may be cached for an hour). An MCP server with the same data is at ${base}/mcp.`,
+      summary: "Read-only evidence on extreme heat.",
+      description: `${C.PLATFORM.descriptor} ${C.PLATFORM.coverage} ${C.PLATFORM.no_record} ${C.CAVEATS.general} Data is ${C.LICENSE}: credit "${C.SOURCE}" and link the record's url. No key is needed; please keep to a few requests a second and cache answers (responses may be cached for an hour). An MCP server with the same data is at ${base}/mcp.`,
       license: { name: "CC BY 4.0", identifier: "CC-BY-4.0" },
       contact: { name: "Common Shade", url: `${C.SITE}/for-ai/` }
     },

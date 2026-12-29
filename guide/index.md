@@ -1,6 +1,6 @@
 Title: How to use this site | Common Shade
 Address: https://commonshade.asia/guide/
-Updated: 2026-12-13
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Find your way in: two questions give a short path through the site. The five tools, in the order they build on each other, and a running order for a 90-minute workshop.
@@ -10,7 +10,7 @@ How to use this site
 # Find your
 way in.
 
-Common Shade maps how extreme heat harms health, income and homes across Asia, and what can be done about it. It is large on purpose. You do not need all of it: answer two questions and follow a short path.
+Common Shade maps how extreme heat harms health, income and homes, and what can be done about it. It is large on purpose. You do not need all of it: answer two questions and follow a short path.
 
 **Watch: How to use Common Shade** · 0:37 · narrated, captions in the picture
 

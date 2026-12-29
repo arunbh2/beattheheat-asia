@@ -115,7 +115,7 @@ module.exports = function heatTools({ page, write, esc, hero, V, D }) {
   <script src="/${SLUG}/finder-core.js?v=${V}" defer></script>
   <script src="/${SLUG}/finder.js?v=${V}" defer></script>
 </div>`;
-  write(SLUG, page(SLUG, "Heat Tool Finder: which heat tool fits your decision", "Find tools for heat warnings, risk assessment, cooling and protection planning in South and Southeast Asia. Compare what each needs, what it gives and where its limits matter.", body, css));
+  write(SLUG, page(SLUG, "Heat Tool Finder: which heat tool fits your decision", "Find tools for heat warnings, risk assessment, cooling and protection planning. Compare what each needs, what it gives, where its limits matter and what is known about using it in South and Southeast Asia.", body, css));
 
   // ---- one profile per record ----
   for (const r of R) {

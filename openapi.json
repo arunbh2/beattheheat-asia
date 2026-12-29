@@ -3,8 +3,8 @@
   "info": {
     "title": "Common Shade open files",
     "version": "2026-12-29",
-    "summary": "Read-only files about extreme heat in South and Southeast Asia.",
-    "description": "Common Shade is a static website. There is no server API: these are the open files it publishes, each a plain GET. Text, data and films are CC BY 4.0. Cite the original source of any figure as well; the sources are listed at /sources/.",
+    "summary": "Read-only files of evidence on extreme heat.",
+    "description": "Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps. Open to evidence from any place. The evidence gathered so far comes mainly from South and Southeast Asia, and it grows place by place, source by source. It does not hold checked evidence for every country: each record names its place, and a finding from one place may not hold in another. It is a static website. There is no server API: these are the open files it publishes, each a plain GET. Text, data and films are CC BY 4.0. Cite the original source of any figure as well; the sources are listed at /sources/.",
     "license": {
       "name": "CC BY 4.0",
       "url": "https://creativecommons.org/licenses/by/4.0/"
@@ -80,7 +80,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Common Shade: for AI agents\nUpdated 2026-12-29. Human edition: https://commonshade.asia/\n\nA free, open, non-commercial evidence base on extreme heat in South and Southeast Asia: how heat harms health, income and homes, how one harm leads to the next, what helps, and who could act and who could pay. Every claim links to its source and says how sure the evidence is.\n\nstatus: beta | cost: free | account required: no | coverage: South Asia and Southeast Asia | language: en"
+                "example": "Common Shade: for AI agents\nUpdated 2026-12-29. Human edition: https://commonshade.asia/\n\nCommon Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps. It is free and non-commercial. Every claim links to its source and says how sure the evidence is.\n\nstatus: beta | cost: free | account required: no | evidence so far mainly from: South Asia and Southeast Asia | language: en"
               }
             }
           }
@@ -103,7 +103,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "# Common Shade\n\n> An interactive systems map of extreme heat in Asia: how heat ripples through 10 systems and 92 consequences, the 22 vicious cycles that make it worse, the 37 actions that could break them, and the 14 kinds of institution that hold those levers. Every claim links to its source.\n\nIt was first published as BeatTheHeat.Asia and moved to commonshade.asia; links to the earlier address lead here. It is independent of the Beat the Heat initiative that UNEP's Cool Coalition runs with the COP30 Presidency.\n"
+                "example": "# Common Shade\n\n> Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps. Its interactive systems map shows how heat ripples through 10 systems and 92 consequences, the 22 vicious cycles that make it worse, the 37 actions that could break them, and the 14 kinds of institution that hold those levers. Every claim links to its source.\n\nOpen to evidence from any place. The evidence gathered so far comes mainly from South and Southeast Asia, and it grows place by place, source by source. It does not hold checked evi"
               }
             }
           }
@@ -126,7 +126,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "# Common Shade: the whole map as text\n\n> An interactive systems map of extreme heat in Asia: how heat ripples through 10 systems and 92 consequences, the 22 vicious cycles that make it worse, the 37 actions that could break them, and the 14 kinds of institution that hold those levers. Every claim links to its source.\n\nCommon Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnershi"
+                "example": "# Common Shade: the whole map as text\n\n> Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps. Its interactive systems map shows how heat ripples through 10 systems and 92 consequences, the 22 vicious cycles that make it worse, the 37 actions that could break them, and the 14 kinds of institution that hold those levers. Every claim links to its source.\n\nOpen to evidence from any place. The evidence gathered so far comes mainly from South and Southeast Asia, and it grows place by place, source by source. It do"
               }
             }
           }
@@ -254,7 +254,7 @@
                 "example": {
                   "version": "0.91",
                   "name": "commonshade.asia",
-                  "description": "Agent interface directory for Common Shade, a free evidence base on extreme heat in South and Southeast Asia. A static website: open files, no server API, no login.",
+                  "description": "Agent interface directory for Common Shade, a free, open evidence platform on extreme heat. The evidence gathered so far comes mainly from South and Southeast Asia, and it grows place by place, source by source. A static website: open files, no server API, no login.",
                   "openapi": "https://commonshade.asia/openapi.json",
                   "llmstxt": "https://commonshade.asia/llms.txt",
                   "llms_full": "https://commonshade.asia/llms-full.txt",
@@ -370,7 +370,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<feed xmlns=\"http://www.w3.org/2005/Atom\">\n  <title>What changed on Common Shade</title>\n  <subtitle>Each reviewed change to the free evidence base on extreme heat in South and Southeast Asia</subtitle>\n  <link href=\"https://commonshade.asia/feed.xml\" rel=\"self\" type=\"application/atom+xml\"/>\n  <link href=\"https://commonshade.asia/growing/\" rel=\"alternate\" type=\"text/html\"/>"
+                "example": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<feed xmlns=\"http://www.w3.org/2005/Atom\">\n  <title>What changed on Common Shade</title>\n  <subtitle>Each reviewed change to the free, open evidence platform on extreme heat</subtitle>\n  <link href=\"https://commonshade.asia/feed.xml\" rel=\"self\" type=\"application/atom+xml\"/>\n  <link href=\"https://commonshade.asia/growing/\" rel=\"alternate\" type=\"text/html\"/>"
               }
             }
           }
@@ -416,7 +416,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<feed xmlns=\"http://www.w3.org/2005/Atom\">\n  <title>Common Shade: Signals</title>\n  <subtitle>Which way heat policy, finance, research and practice are moving in South and Southeast Asia: what was announced, found or agreed, what the evidence confirms for each promise, and what would show the next step.</subtitle>\n  <link rel=\"alternate\" type=\"text/html\" href=\"https://commonshade.asia/signals/\"/>\n  <link rel=\"self\" type=\"application/atom+xml\" href=\"https://commonshade.asia/signals/feed.xml\"/>"
+                "example": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<feed xmlns=\"http://www.w3.org/2005/Atom\">\n  <title>Common Shade: Signals</title>\n  <subtitle>Which way heat policy, finance, research and practice are moving: what was announced, found or agreed, what the evidence confirms for each promise, and what would show the next step. Most records so far are from South and Southeast Asia.</subtitle>\n  <link rel=\"alternate\" type=\"text/html\" href=\"https://commonshade.asia/signals/\"/>\n  <link rel=\"self\" type=\"application/atom+xml\" href=\"https://commonshade.asia/signals/feed.xml\"/>"
               }
             }
           }
@@ -462,7 +462,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<feed xmlns=\"http://www.w3.org/2005/Atom\">\n  <title>Common Shade: State of the field</title>\n  <subtitle>A monthly briefing on heat resilience in South and Southeast Asia: one argument about what changed, what the evidence establishes, what it could mean for decisions, and what to watch next.</subtitle>\n  <link rel=\"alternate\" type=\"text/html\" href=\"https://commonshade.asia/whats-new/\"/>\n  <link rel=\"self\" type=\"application/atom+xml\" href=\"https://commonshade.asia/whats-new/feed.xml\"/>"
+                "example": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<feed xmlns=\"http://www.w3.org/2005/Atom\">\n  <title>Common Shade: State of the field</title>\n  <subtitle>A monthly briefing on heat resilience, drawing mainly on evidence from South and Southeast Asia: one argument about what changed, what the evidence establishes, what it could mean for decisions, and what to watch next.</subtitle>\n  <link rel=\"alternate\" type=\"text/html\" href=\"https://commonshade.asia/whats-new/\"/>\n  <link rel=\"self\" type=\"application/atom+xml\" href=\"https://commonshade.asia/whats-new/feed.xml\"/>"
               }
             }
           }
@@ -531,7 +531,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Title: Common Shade · Extreme heat in Asia, an open evidence platform\nAddress: https://commonshade.asia/\nUpdated: 2026-12-29\nLicence: CC BY 4.0\n\n> An open evidence platform on extreme heat in South and Southeast Asia: how heat breaks the systems people rely on, who it reaches first, and what helps."
+                "example": "Title: Common Shade · Understanding extreme heat, an open evidence platform\nAddress: https://commonshade.asia/\nUpdated: 2026-12-29\nLicence: CC BY 4.0\n\n> Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps."
               }
             }
           }

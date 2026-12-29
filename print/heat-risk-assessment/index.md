@@ -1,6 +1,6 @@
 Title: Assessing a city's heat risk: the two-page sheet | Common Shade two-page sheet
 Address: https://commonshade.asia/print/heat-risk-assessment/
-Updated: 2026-12-26
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > How can a city team assess its heat risk? Three levels of assessment from a World Bank technical note, with the questions to ask about hazard, health, work and infrastructure, the methods that answer them, where to start on Common Shade, and a meeting sheet for each kind of reader.
@@ -57,7 +57,7 @@ The first lines of the page, each with its source number. The page holds the res
 
 - World Bank (City Climate Finance Gap Fund), 2026. [documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/heat-risk-assessment
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/heat-risk-assessment
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

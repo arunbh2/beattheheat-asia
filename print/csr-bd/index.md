@@ -1,6 +1,6 @@
 Title: Bangladesh: company giving (CSR) and heat | Common Shade two-page sheet
 Address: https://commonshade.asia/print/csr-bd/
-Updated: 2026-12-10
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > What Bangladesh's CSR rules ask of companies, in checked words, and the questions to settle before a heat proposal reaches a CSR committee.
@@ -65,7 +65,7 @@ This page explains how corporate social responsibility rules are written and whe
 - IFRS Foundation, 2025. [ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/bangladesh-ifrs-profile.pdf](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/bangladesh-ifrs-profile.pdf)
 - Bangladesh Bank (copy held by the Sustainable Banking and Finance Network), 2023. [data.sbfnetwork.org/sites/default/files/oct222023sfd04new.pdf](https://data.sbfnetwork.org/sites/default/files/oct222023sfd04new.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/understand/csr/#c-bd
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/understand/csr/#c-bd
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

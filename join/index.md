@@ -1,16 +1,16 @@
 Title: Help build Common Shade
 Address: https://commonshade.asia/join/
-Updated: 2026-12-11
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
-> Help shape the collaborative behind Common Shade: people and organisations working together on protection from extreme heat in South and Southeast Asia. Different entry points, one shared commitment.
+> Help shape the collaborative behind Common Shade: people and organisations working together on protection from extreme heat, wherever they are. Different entry points, one shared commitment.
 
 Help build Common Shade
 
 # Come as you are.
 Bring what you know.
 
-Common Shade is being built by people who work on extreme heat in many different ways: in clinics and city offices, unions and community groups, laboratories, businesses and foundations, across South and Southeast Asia. There is room here for whatever you bring, and for however much time you have.
+Common Shade is being built by people who work on extreme heat in many different ways: in clinics and city offices, unions and community groups, laboratories, businesses and foundations. Its evidence so far comes mainly from South and Southeast Asia, and knowledge from anywhere else is as welcome. There is room here for whatever you bring, and for however much time you have.
 
 [Find your way in ](#ways)
 [Or just keep me updated](#way-listen)

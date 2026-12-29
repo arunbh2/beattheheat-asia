@@ -92,7 +92,7 @@ Costs, where shown, are rough Indian planning ranges from the site’s cooling o
 - Context (Thomson Reuters Foundation), 2024. [context.news/climate-risks/ice-baths-and-ventilators-indias-hospitals-adapt-to-killer-heat](https://www.context.news/climate-risks/ice-baths-and-ventilators-indias-hospitals-adapt-to-killer-heat)
 - Chea et al., BMC Public Health, 2025. [bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-025-22787-0](https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-025-22787-0)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/practical/#practical-work
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/practical/#practical-work
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

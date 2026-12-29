@@ -58,7 +58,7 @@ The first lines of the page, each with its source number. The page holds the res
 - The Lancet, 2021. [doi.org/10.1016/S0140-6736(21)01208-3](https://doi.org/10.1016/S0140-6736(21)01208-3)
 - The Lancet, 2021. [thelancet.com/journals/lancet/article/PIIS0140-6736(21)01208-3/fulltext](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(21)01208-3/fulltext)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/heat-health-risks
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/heat-health-risks
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

@@ -1,6 +1,6 @@
 Title: Heat as an economic risk, read for action: the two-page sheet | Common Shade two-page sheet
 Address: https://commonshade.asia/print/heat-economic-risk/
-Updated: 2026-12-07
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Heat is becoming an economic risk. A World Economic Forum report on insurance, IMF working papers on heat and growth, an Asia-Pacific story with the Asian Development Bank and McKinsey studies of India, read for action: each figure in its own frame, every endnote checked, and a meeting sheet.
@@ -62,7 +62,7 @@ The first lines of the page, each with its source number. The page holds the res
 - McKinsey Global Institute, 2020. [mckinsey.com/~/media/mckinsey/business%20functions/sustainability/our%20insights/will%20india%20get%20too%20hot%20to%20work/will-india-get%20too-hot-to-work-vf.pdf](https://www.mckinsey.com/~/media/mckinsey/business%20functions/sustainability/our%20insights/will%20india%20get%20too%20hot%20to%20work/will-india-get%20too-hot-to-work-vf.pdf)
 - McKinsey Global Institute, 2026. [mckinsey.com/mgi/media-center/addressing-indias-climate-adaptation-gap](https://www.mckinsey.com/mgi/media-center/addressing-indias-climate-adaptation-gap)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/heat-economic-risk
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/heat-economic-risk
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

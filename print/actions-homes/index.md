@@ -90,7 +90,7 @@ Costs, where shown, are rough Indian planning ranges from the site’s cooling o
 - Ghimire and others, Frontiers in Public Health, 2025. [frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1657267/full](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1657267/full)
 - Minor et al., One Earth, 2022. [orbit.dtu.dk/en/publications/rising-temperatures-erode-human-sleep-globally](https://orbit.dtu.dk/en/publications/rising-temperatures-erode-human-sleep-globally)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/practical/#practical-homes
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/practical/#practical-homes
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

@@ -3,7 +3,7 @@ Address: https://commonshade.asia/heat-tools/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
-> Find tools for heat warnings, risk assessment, cooling and protection planning in South and Southeast Asia. Compare what each needs, what it gives and where its limits matter.
+> Find tools for heat warnings, risk assessment, cooling and protection planning. Compare what each needs, what it gives, where its limits matter and what is known about using it in South and Southeast Asia.
 
 Heat Tool Finder
 

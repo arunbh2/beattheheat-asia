@@ -1,6 +1,6 @@
 Title: From seed to plate: the two-page sheet | Common Shade two-page sheet
 Address: https://commonshade.asia/print/food-and-agriculture/
-Updated: 2026-12-07
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Heat reaches the plate long before the market. This page follows extreme heat from seeds, crops, livestock and fish ponds through cold chains, farm debt and food prices to city households, in the documents' own checked words, with a tool to follow one food stage by stage.
@@ -70,7 +70,7 @@ The first lines of the page, each with its source number. The page holds the res
 - FAO & World Meteorological Organization (WMO), 2026. [un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf](https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf)
 - International Institute for Environment and Development (IIED), 2026. [iied.org/sites/default/files/pdfs/2026-07/22750iied.pdf](https://www.iied.org/sites/default/files/pdfs/2026-07/22750iied.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/understand/food-and-agriculture
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/understand/food-and-agriculture
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 

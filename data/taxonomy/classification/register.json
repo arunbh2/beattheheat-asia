@@ -4257,6 +4257,11 @@
    "reason": "site configuration, menus, counts, share words, growth log or page records"
   },
   {
+   "file": "data/site/coverage.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
    "file": "data/site/doorways.json",
    "disposition": "excluded",
    "reason": "site configuration, menus, counts, share words, growth log or page records"

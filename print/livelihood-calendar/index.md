@@ -1,6 +1,6 @@
 Title: A year of making a living | Common Shade one-pager
 Address: https://commonshade.asia/print/livelihood-calendar/
-Updated: 2026-10-01
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Use the season names people use here. Leave gaps where nobody wants to say.
@@ -33,7 +33,7 @@ What | On paper | Who uses it | Who decides | Who does the work | Who isn’t in
 
 **Whose account is missing?**
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: commonshade.asia/when-the-rains-fail/making-a-living
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/when-the-rains-fail/making-a-living
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
