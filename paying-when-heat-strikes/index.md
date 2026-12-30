@@ -1,6 +1,6 @@
 Title: Paying when heat strikes
 Address: https://commonshade.asia/paying-when-heat-strikes/
-Updated: 2026-12-21
+Updated: 2026-12-30
 Licence: CC BY 4.0
 
 > Which layer of money could carry heat? Insurance, pools, credit, forecast-based funds and social protection for extreme heat in South and Southeast Asia: what exists, whether it paid, and when.
@@ -4345,6 +4345,35 @@ No single measure sees all of heat. Each one catches some harm and can miss anot
 **What it can miss** Requires local calibration, reliability and decision-cost testing; a probability of above-normal seasonal heat is not a probability of the contracted event.
 
 **Data in Asia** ECMWF/GFS inputs used by Dhaka; NOAA GEFS publishes heat-exceedance probabilities. No financial probability threshold inferred.
+
+### Why a heat level belongs to its own city
+
+Three city studies by Red Cross and Red Crescent teams each propose a heat index for acting early. Side by side, they show that a level carries its own city's choices inside it.
+
+- **Dhaka: heat index 38**The first of three levels, chosen for a pilot because effects on health were seen from there. The study adds 2.38 °C for the city's own extra heat.[Bangladesh Red Crescent Society, 2021, PDF p. 22](https://www.anticipation-hub.org/Documents/Feasibility_Study/Feasibility_Study_on_Heatwave_in_Dhaka.pdf) · [Bangladesh Red Crescent Society, 2021, PDF p. 20](https://www.anticipation-hub.org/Documents/Feasibility_Study/Feasibility_Study_on_Heatwave_in_Dhaka.pdf)
+- **Rajshahi: heat index 41**The lowest point of the range seen in extreme heat spells there. The study adds 3.68 °C for the city's own extra heat.[Red Cross Red Crescent Climate Centre, 2022, PDF p. 39](https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Rajshani%2C%20Bangladesh.pdf) · [Red Cross Red Crescent Climate Centre, 2022, PDF p. 27](https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Rajshani%2C%20Bangladesh.pdf)
+- **Nepalgunj: heat index 47**The level at which one survey found that rickshaw pullers and auto drivers earned 20% less. The study also names a lower level, 40.85, as the least at which effects are seen. The study adds 1.01 °C for the city's own extra heat.[Red Cross Red Crescent Climate Centre, 2022, PDF p. 38](https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf) · [Red Cross Red Crescent Climate Centre, 2022, PDF p. 25](https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf)
+
+**Questions for your own city**
+
+- Which measure of heat is already forecast here every day?
+- Which station stands for the hottest wards, and what is added for the city's own heat?
+- What does the level stand for: a rare day, illness, or lost pay?
+- Who agreed to it, and when will it be looked at again?
+
+These are levels proposed in studies, not official warnings. A heat index is not an air temperature, and each study built its level in its own way, so the three numbers do not rank the cities and are not made to be copied.
+
+### Acting early includes some cooler days
+
+A forecast gives time before it gives certainty.
+
+- For Dhaka, a Red Crescent study set the national weather service's forecasts beside what one station recorded from 1 March to 28 April 2020. [Bangladesh Red Crescent Society, 2021, PDF p. 13](https://www.anticipation-hub.org/Documents/Feasibility_Study/Feasibility_Study_on_Heatwave_in_Dhaka.pdf)
+- When a very hot day was forecast three days ahead, 58 in 100 of those forecasts were followed by a cooler day than expected. Five days ahead, it was 67 in 100. [Bangladesh Red Crescent Society, 2021, PDF p. 14](https://www.anticipation-hub.org/Documents/Feasibility_Study/Feasibility_Study_on_Heatwave_in_Dhaka.pdf)
+- The study's pilot works with this in two steps: get ready about ten days ahead, and act about five days ahead. [Bangladesh Red Crescent Society, 2021, PDF p. 22](https://www.anticipation-hub.org/Documents/Feasibility_Study/Feasibility_Study_on_Heatwave_in_Dhaka.pdf)
+
+Our reading: it helps when those who release the money and those who receive it agree beforehand that a cooler day is an expected part of acting early. Water, shade, rest and a call to a neighbour can do some good on that day too.
+
+One station, one spring, and the forecasts of 2020. The study gives the cut-off for a very hot day as 37 °C in one place and 36 °C in another. It does not describe today's forecasts, or any other city.
 
 ### How long the data takes
 

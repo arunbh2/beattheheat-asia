@@ -1,6 +1,6 @@
 Title: Bangladesh: heat country snapshot
 Address: https://commonshade.asia/countries/bangladesh/
-Updated: 2026-12-29
+Updated: 2026-12-30
 Licence: CC BY 4.0
 
 > Extreme heat in Bangladesh: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
@@ -270,6 +270,15 @@ The layers of money we found for heat in Bangladesh, from the systems that reach
 **National framework source ids:** [Bangladesh Meteorological Department heat-wave warning portal ](https://server6.bmd.gov.bd/p/Heat-Wave-Warning/) · [National Guideline on Heat-Related Illness ](https://heathealth.info/wp-content/uploads/National-Guideline-on-Heat-Related-Illness_FINAL.pdf) · [Bangladesh Labour Act section 52 - ventilation and temperature ](https://bdlaws.minlaw.gov.bd/act-952/section-26468.html) · [Bangladesh Labour Act section 58 - drinking water ](https://bdlaws.minlaw.gov.bd/act-952/section-26474.html) · [Ministry of Labour and Employment legislative information ](https://mole.gov.bd/pages/legislative-informations) · [Bangladesh National Building Code 2020, Part 3 Chapter 4 ](https://rmgcode.com/files/safety/bnbc2020/part-3-chapter-4.pdf) · [Bangladesh National Cooling Plan for implementation of Montreal Protocol ](https://ozonecellbd.org/uploads/publications/b1232-national-cooling-plan_final.pdf) · [UNFPA welcomes adoption of Health National Adaptation Plan ](https://bangladesh.un.org/en/313192-unfpa-welcomes-bangladesh%E2%80%99s-adoption-health-national-adaptation-plan-safeguard-health) · [Bangladesh Health National Adaptation Plan 2026 ](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-iedcr/2026/2/9ef9325c-4d07-45ce-9159-94a51b2fce43.pdf)
 
 **National framework note:** See country record for health guidance, warnings, occupational law caveat and building/cooling policy. National documents do not verify city implementation or present service access.
+
+## What a city heat study adds
+
+- In Rajshahi, a survey found that rickshaw pullers lose 20% of their income, and auto drivers 18%, if they work four hours less on three very hot days. [Red Cross Red Crescent Climate Centre, 2022, PDF p. 38](https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Rajshani%2C%20Bangladesh.pdf)
+- Construction workers and street hawkers there can move some work to the evening. Rickshaw pullers and auto drivers do not have that option, the study notes, so a change of hours helps some workers more than others. [Red Cross Red Crescent Climate Centre, 2022, PDF p. 38](https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Rajshani%2C%20Bangladesh.pdf)
+
+The income figures hold for that situation only: four fewer hours, on three days. They are not a season's average. The survey was short and light because of pandemic restrictions, and the pages read do not say how many people took part. The study suggests a fuller look with health records and communities.
+
+[How Dhaka and Rajshahi each arrived at a heat level](https://commonshade.asia/paying-when-heat-strikes/#own-level)
 
 ## Programmes
 

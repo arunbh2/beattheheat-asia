@@ -1526,13 +1526,13 @@
                   ]
                 },
                 "example": {
-                  "updated": "2026-12-30T06:52:54.460Z",
+                  "updated": "2026-12-30T23:39:21.159Z",
                   "keepDays": 14,
                   "sources": [
                     {
                       "name": "regional news outlets",
                       "ok": true,
-                      "found": 452
+                      "found": 482
                     },
                     {
                       "name": "GDELT Project",

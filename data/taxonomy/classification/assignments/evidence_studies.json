@@ -24,6 +24,88 @@
    "notes": []
   },
   {
+   "record": "evidence_studies:ct-csa",
+   "sourceHash": "7bad243d69188125",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:ct-hanoi",
+   "sourceHash": "1e16c3f6426e307a",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:protection"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:ct-nepalgunj",
+   "sourceHash": "8c86934432c50e99",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:ct-rajshahi",
+   "sourceHash": "c1da52820f54708a",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
    "record": "evidence_studies:dh-bd-sanitation",
    "sourceHash": "82d511b3f46a3f3e",
    "state": "partial",

@@ -1,1 +1,122 @@
-[]
+[
+ {
+  "id": "ctDhakaLevel",
+  "page": "place",
+  "src": "ct-dhaka",
+  "text": "The first of three levels, chosen for a pilot because effects on health were seen from there."
+ },
+ {
+  "id": "ctDhakaCity",
+  "page": "place",
+  "src": "ct-dhaka",
+  "text": "The study adds 2.38 °C for the city's own extra heat."
+ },
+ {
+  "id": "ctRajLevel",
+  "page": "place",
+  "src": "ct-rajshahi",
+  "text": "The lowest point of the range seen in extreme heat spells there."
+ },
+ {
+  "id": "ctRajCity",
+  "page": "place",
+  "src": "ct-rajshahi",
+  "text": "The study adds 3.68 °C for the city's own extra heat."
+ },
+ {
+  "id": "ctNepLevel",
+  "page": "place",
+  "src": "ct-nepalgunj",
+  "text": "The level at which one survey found that rickshaw pullers and auto drivers earned 20% less. The study also names a lower level, 40.85, as the least at which effects are seen."
+ },
+ {
+  "id": "ctNepCity",
+  "page": "place",
+  "src": "ct-nepalgunj",
+  "text": "The study adds 1.01 °C for the city's own extra heat."
+ },
+ {
+  "id": "ctDhakaCheck",
+  "page": "early",
+  "src": "ct-dhaka",
+  "text": "For Dhaka, a Red Crescent study set the national weather service's forecasts beside what one station recorded from 1 March to 28 April 2020."
+ },
+ {
+  "id": "ctDhakaCalm",
+  "page": "early",
+  "src": "ct-dhaka",
+  "text": "When a very hot day was forecast three days ahead, 58 in 100 of those forecasts were followed by a cooler day than expected. Five days ahead, it was 67 in 100."
+ },
+ {
+  "id": "ctDhakaSteps",
+  "page": "early",
+  "src": "ct-dhaka",
+  "text": "The study's pilot works with this in two steps: get ready about ten days ahead, and act about five days ahead."
+ },
+ {
+  "id": "ctNepIncome",
+  "page": "nepal",
+  "src": "ct-nepalgunj",
+  "text": "In Nepalgunj, a survey found that rickshaw pullers lose 23% of their income, and auto drivers 20%, if they work four hours less a day on six peak-heat days in a row."
+ },
+ {
+  "id": "ctNepWards",
+  "page": "nepal",
+  "src": "ct-nepalgunj",
+  "text": "The same study maps five wards as highly exposed to heat (13, 14, 19, 21 and 22), and links this to dense building, few trees and ponds, and busy roads."
+ },
+ {
+  "id": "ctRajIncome",
+  "page": "bangladesh",
+  "src": "ct-rajshahi",
+  "text": "In Rajshahi, a survey found that rickshaw pullers lose 20% of their income, and auto drivers 18%, if they work four hours less on three very hot days."
+ },
+ {
+  "id": "ctRajEvening",
+  "page": "bangladesh",
+  "src": "ct-rajshahi",
+  "text": "Construction workers and street hawkers there can move some work to the evening. Rickshaw pullers and auto drivers do not have that option, the study notes, so a change of hours helps some workers more than others."
+ },
+ {
+  "id": "ctHanoiVisits",
+  "page": "cooling-spaces",
+  "src": "ct-hanoi",
+  "text": "In summer 2019, a forecast of extreme heat opened street cooling centres twice in Hanoi. 396 people came to two centres, then 1,787 to four, and 79% of visitors worked outdoors. The briefing counts visits, not changes in health."
+ },
+ {
+  "id": "ctHanoiStalls",
+  "page": "cooling-spaces",
+  "src": "ct-hanoi",
+  "text": "Hanoi began with two tents in one ward. That small test helped the city's authorities agree to more."
+ },
+ {
+  "id": "ctCsaSystems",
+  "page": "record",
+  "src": "ct-csa",
+  "text": "Heat warning systems run in Argentina, Chile and Uruguay."
+ },
+ {
+  "id": "ctCsaSearch",
+  "page": "record",
+  "src": "ct-csa",
+  "text": "The review's own search for studies of effects on health returned none."
+ },
+ {
+  "id": "ctEwea",
+  "page": "record",
+  "src": "ct-ewea",
+  "text": "Guidance for smaller cities on the four parts of a warning system."
+ },
+ {
+  "id": "ctNepMethod",
+  "page": "record",
+  "src": "ct-nepalgunj",
+  "text": "How the Nepalgunj study was made."
+ },
+ {
+  "id": "ctRajMethod",
+  "page": "record",
+  "src": "ct-rajshahi",
+  "text": "How the Rajshahi study was made."
+ }
+]

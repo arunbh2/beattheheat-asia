@@ -1,6 +1,6 @@
 Title: Nepal: heat country snapshot
 Address: https://commonshade.asia/countries/nepal/
-Updated: 2026-12-29
+Updated: 2026-12-30
 Licence: CC BY 4.0
 
 > Extreme heat in Nepal: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
@@ -462,6 +462,15 @@ The layers of money we found for heat in Nepal, from the systems that reach peop
 - Gendered unpaid care and volunteer labour; disability/language/tenure access
 - Rent increases, displacement and green gentrification
 - Worker pay, permission to rest and safe transport to refuges
+
+## What a city heat study adds
+
+- In Nepalgunj, a survey found that rickshaw pullers lose 23% of their income, and auto drivers 20%, if they work four hours less a day on six peak-heat days in a row. [Red Cross Red Crescent Climate Centre, 2022, PDF p. 37](https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf)
+- The same study maps five wards as highly exposed to heat (13, 14, 19, 21 and 22), and links this to dense building, few trees and ponds, and busy roads. [Red Cross Red Crescent Climate Centre, 2022, PDF p. 38](https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf)
+
+The income figures hold for that situation only: four fewer hours, six days running. They are not a season's average. The survey was short and light because of pandemic restrictions, and the pages read do not say how many people took part. The study suggests a fuller look with health records and communities.
+
+[Why Nepalgunj's heat level belongs to Nepalgunj](https://commonshade.asia/paying-when-heat-strikes/#own-level)
 
 ## Programmes
 

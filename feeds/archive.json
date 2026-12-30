@@ -249,6 +249,22 @@
  ],
  "research": [
   {
+   "title": "Effects of heat stress on physiological responses, sport-specific performance, and cognition in basketball players: a narrative review",
+   "url": "https://europepmc.org/article/PMC/PMC13918355",
+   "journal": "Frontiers in physiology",
+   "date": "2026-12-30",
+   "firstAuthor": "Li Z",
+   "preprint": false
+  },
+  {
+   "title": "Interactive and joint associations of ambient temperature and PM₂.₅ with daily stroke counts: a 12-year time-series study in Heze, China",
+   "url": "https://europepmc.org/article/PMC/PMC13917586",
+   "journal": "Frontiers in public health",
+   "date": "2026-12-30",
+   "firstAuthor": "Ren X",
+   "preprint": false
+  },
+  {
    "title": "Detection and Attribution of Anthropogenic and Natural Influences on Compound Heatwave–Drought Events Over Bangladesh",
    "url": "https://doi.org/10.21203/rs.3.rs-11777328/v1",
    "journal": "Preprint",
@@ -2282,5 +2298,5 @@
    "preprint": false
   }
  ],
- "updated": "2026-12-29T20:12:16.816Z"
+ "updated": "2026-12-30T23:39:35.403Z"
 }

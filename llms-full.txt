@@ -13507,6 +13507,8 @@ A fixed centre asks workers for what they cannot give. Shade and rest brought to
 - Over the longer term, it adds, social protection such as financial support or income guarantees during heatwaves can help workers manage lost earnings.
 - In Kishan Kunj, East Delhi, SEEDS built a cooling shelter from eco-friendly materials where rickshaw pullers and construction workers can rest, and women from the community made street shade from old sarees and plastic bottles, a 2024 feature on the work reports.
 - Learning from elsewhere: in Freetown, Sierra Leone, HERA is co-creating shade and cooling with market women, engineers and the city in three markets, Bombay Street, Congo and Dove Cot: shade structures, solar-powered lights, and cold storage and fans to protect health and goods, as HERA's page describes them. Planned and under way; no results are reported yet.
+- In summer 2019, a forecast of extreme heat opened street cooling centres twice in Hanoi. 396 people came to two centres, then 1,787 to four, and 79% of visitors worked outdoors. The briefing counts visits, not changes in health.
+- Hanoi began with two tents in one ward. That small test helped the city's authorities agree to more.
 Public space as a network:
 Parks, temples, water points and camps can join indoor centres into a network of lighter refuges.
 - Bangkok counted more than 59,000 visits in its cooling centres' first two weeks. Beyond 313 indoor centres, it set up 272 heat relief points in public parks, 15-minute parks and temples.
@@ -15483,6 +15485,39 @@ Afterwards:
 - Everyone: write down what happened, change the plan, arrange catch-up lessons and emotional support, and finish repairs before the next summer. (CDRI, Heat smart schools, PDF p. 30, https://dymez6ioe12by.cloudfront.net/media/wp-content/uploads/2025/11/12150339/Heat-Smart-Schools_Guidance-Document.pdf)
 These are practices the guidance recommends. It does not report a test of whether they reduced illness or missed lessons.
 
+## Why a heat level belongs to its own city
+https://commonshade.asia/paying-when-heat-strikes/#own-level
+Three city studies by Red Cross and Red Crescent teams each propose a heat index for acting early. Side by side, they show that a level carries its own city's choices inside it.
+- Dhaka: heat index 38. The first of three levels, chosen for a pilot because effects on health were seen from there. (Bangladesh Red Crescent Society, 2021, PDF p. 22, https://www.anticipation-hub.org/Documents/Feasibility_Study/Feasibility_Study_on_Heatwave_in_Dhaka.pdf) The study adds 2.38 °C for the city's own extra heat. (Bangladesh Red Crescent Society, 2021, PDF p. 20, https://www.anticipation-hub.org/Documents/Feasibility_Study/Feasibility_Study_on_Heatwave_in_Dhaka.pdf)
+- Rajshahi: heat index 41. The lowest point of the range seen in extreme heat spells there. (Red Cross Red Crescent Climate Centre, 2022, PDF p. 39, https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Rajshani%2C%20Bangladesh.pdf) The study adds 3.68 °C for the city's own extra heat. (Red Cross Red Crescent Climate Centre, 2022, PDF p. 27, https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Rajshani%2C%20Bangladesh.pdf)
+- Nepalgunj: heat index 47. The level at which one survey found that rickshaw pullers and auto drivers earned 20% less. The study also names a lower level, 40.85, as the least at which effects are seen. (Red Cross Red Crescent Climate Centre, 2022, PDF p. 38, https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf) The study adds 1.01 °C for the city's own extra heat. (Red Cross Red Crescent Climate Centre, 2022, PDF p. 25, https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf)
+Questions for your own city:
+- Which measure of heat is already forecast here every day?
+- Which station stands for the hottest wards, and what is added for the city's own heat?
+- What does the level stand for: a rare day, illness, or lost pay?
+- Who agreed to it, and when will it be looked at again?
+These are levels proposed in studies, not official warnings. A heat index is not an air temperature, and each study built its level in its own way, so the three numbers do not rank the cities and are not made to be copied.
+
+## Acting early includes some cooler days
+https://commonshade.asia/paying-when-heat-strikes/#cooler-days
+A forecast gives time before it gives certainty.
+- For Dhaka, a Red Crescent study set the national weather service's forecasts beside what one station recorded from 1 March to 28 April 2020. (Bangladesh Red Crescent Society, 2021, PDF p. 13, https://www.anticipation-hub.org/Documents/Feasibility_Study/Feasibility_Study_on_Heatwave_in_Dhaka.pdf)
+- When a very hot day was forecast three days ahead, 58 in 100 of those forecasts were followed by a cooler day than expected. Five days ahead, it was 67 in 100. (Bangladesh Red Crescent Society, 2021, PDF p. 14, https://www.anticipation-hub.org/Documents/Feasibility_Study/Feasibility_Study_on_Heatwave_in_Dhaka.pdf)
+- The study's pilot works with this in two steps: get ready about ten days ahead, and act about five days ahead. (Bangladesh Red Crescent Society, 2021, PDF p. 22, https://www.anticipation-hub.org/Documents/Feasibility_Study/Feasibility_Study_on_Heatwave_in_Dhaka.pdf)
+Our reading: it helps when those who release the money and those who receive it agree beforehand that a cooler day is an expected part of acting early. Water, shade, rest and a call to a neighbour can do some good on that day too.
+One station, one spring, and the forecasts of 2020. The study gives the cut-off for a very hot day as 37 °C in one place and 36 °C in another. It does not describe today's forecasts, or any other city.
+
+## Nepal: what a city heat study adds
+https://commonshade.asia/countries/nepal/#city-heat-study
+- In Nepalgunj, a survey found that rickshaw pullers lose 23% of their income, and auto drivers 20%, if they work four hours less a day on six peak-heat days in a row. (Red Cross Red Crescent Climate Centre, 2022, PDF p. 37, https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf)
+- The same study maps five wards as highly exposed to heat (13, 14, 19, 21 and 22), and links this to dense building, few trees and ponds, and busy roads. (Red Cross Red Crescent Climate Centre, 2022, PDF p. 38, https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf)
+The income figures hold for that situation only: four fewer hours, six days running. They are not a season's average. The survey was short and light because of pandemic restrictions, and the pages read do not say how many people took part. The study suggests a fuller look with health records and communities.
+
+## Bangladesh: what a city heat study adds
+https://commonshade.asia/countries/bangladesh/#city-heat-study
+- In Rajshahi, a survey found that rickshaw pullers lose 20% of their income, and auto drivers 18%, if they work four hours less on three very hot days. (Red Cross Red Crescent Climate Centre, 2022, PDF p. 38, https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Rajshani%2C%20Bangladesh.pdf)
+- Construction workers and street hawkers there can move some work to the evening. Rickshaw pullers and auto drivers do not have that option, the study notes, so a change of hours helps some workers more than others. (Red Cross Red Crescent Climate Centre, 2022, PDF p. 38, https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Rajshani%2C%20Bangladesh.pdf)
+The income figures hold for that situation only: four fewer hours, on three days. They are not a season's average. The survey was short and light because of pandemic restrictions, and the pages read do not say how many people took part. The study suggests a fuller look with health records and communities.
 
 
 ## Every fraction of a degree matters: how a warming planet reaches everyday life
