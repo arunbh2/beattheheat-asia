@@ -1,6 +1,6 @@
 Title: Sources and references | Common Shade
 Address: https://commonshade.asia/sources/
-Updated: 2026-12-29
+Updated: 2026-12-30
 Licence: CC BY 4.0
 
 > Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2720 sources, each with where it is used on the site.
