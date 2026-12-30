@@ -1,0 +1,12 @@
+{
+ "question": "Has a newer study measured what heat warnings changed for health in Central and South America?",
+ "searches": [
+  {
+   "date": "2026-12-30",
+   "where": "Europe PMC",
+   "query": "(TITLE_ABS:\"heat warning\" OR TITLE_ABS:\"heat warnings\" OR TITLE_ABS:\"heat alert\" OR TITLE_ABS:\"heat alerts\" OR TITLE_ABS:\"heatwave early warning\" OR TITLE_ABS:\"heat early warning\" OR TITLE_ABS:\"heat-health warning\" OR TITLE_ABS:\"heat action plan\") AND (TITLE_ABS:Argentina OR TITLE_ABS:Chile OR TITLE_ABS:Uruguay OR TITLE_ABS:Brazil OR TITLE_ABS:\"Latin America\" OR TITLE_ABS:\"South America\" OR TITLE_ABS:\"Central America\")",
+   "hits": 2,
+   "note": "One sets temperature markers for a warning system in Belo Horizonte (2026); one estimates deaths in the 2023 heatwave in Rio de Janeiro (2025). By their abstracts, neither measures what a warning changed."
+  }
+ ]
+}
