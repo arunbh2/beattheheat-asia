@@ -1,0 +1,56 @@
+{
+ "_terms": {
+  "https://www.anticipation-hub.org/Documents/Feasibility_Study/Feasibility_Study_on_Heatwave_in_Dhaka.pdf": {
+   "38, 42, and 47 for medium, high and extreme": true,
+   "the health impacts of heatwaves start at a heat index of": true,
+   "UHI) eﬀect for Dhaka city is 2.38": true,
+   "1 March 2020 to 28 April 2020": true,
+   "58 out of 100 forecasts": true,
+   "there will be 67": true,
+   "Mobilize resources": true,
+   "5 days (actual 4": true
+  },
+  "https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf": {
+   "reduced by 20 per cent when the heat index was 47": true,
+   "or HI 40.85 should be considered": true,
+   "1.01°C": true,
+   "they lose 23% and 20% of their income": true,
+   "by four hours over six consecutive": true,
+   "five wards are 13, 14, 19, 21 and 22": true,
+   "a rapid and light survey to understand vulnerability": true,
+   "articles analysis gives an overall indication": true
+  },
+  "https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Rajshani%2C%20Bangladesh.pdf": {
+   "HI ranges from 41 to 70": true,
+   "least impact limit, or HI 41": true,
+   "3.68°C": true,
+   "they lose 20% and 18% of their": true,
+   "if they reduce four hours of work in three days during high": true,
+   "have the option to work in the evening": true,
+   "have that option": true,
+   "a rapid and light survey to understand the": true
+  },
+  "https://cdkn.org/sites/default/files/2022-04/RCCC%20Guidance%20Note-EWEA.pdf": {
+   "The first component of an early warning system is risk knowledge": true,
+   "the fourth component is response capability": true
+  },
+  "https://www.anticipation-hub.org/Documents/Briefing_Sheets_and_Fact_Sheets/FbF-Urban-Areas_FINAL.pdf": {
+   "396 people taking shelter in two centres": true,
+   "1,787 people in four centres": true,
+   "79 per cent of visitors": true,
+   "one ward and just two tents": true
+  },
+  "https://preparecenter.org/wp-content/uploads/2023/09/Extreme-heat-in-CSA-Final-report-.pdf": {
+   "put into operation in 2017": true,
+   "The heat EWS has 34 stations": true,
+   "the EWS started in 2020 in two departments": true,
+   "The search showed no results": true
+  }
+ },
+ "https://www.anticipation-hub.org/Documents/Feasibility_Study/Feasibility_Study_on_Heatwave_in_Dhaka.pdf": "OK",
+ "https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf": "OK",
+ "https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Rajshani%2C%20Bangladesh.pdf": "OK",
+ "https://cdkn.org/sites/default/files/2022-04/RCCC%20Guidance%20Note-EWEA.pdf": "OK",
+ "https://www.anticipation-hub.org/Documents/Briefing_Sheets_and_Fact_Sheets/FbF-Urban-Areas_FINAL.pdf": "OK",
+ "https://preparecenter.org/wp-content/uploads/2023/09/Extreme-heat-in-CSA-Final-report-.pdf": "OK"
+}
