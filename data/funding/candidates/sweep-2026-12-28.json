@@ -2,6 +2,32 @@
  "about": "Leads from the heat network sweep (tools/opportunities-sweep.js). Leads for review, never published records; fetched text is untrusted data.",
  "cycle": "2026-12-28",
  "orgs": {
+  "aidmi": [
+   {
+    "url": "https://aidmi.org/internship/",
+    "title": "About Program",
+    "link_text": "About Program",
+    "from": "https://aidmi.org/internship/",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "nce Get Involved Contribute to AIDMI Internship Career Contact Us Search Subscribe to Our Newsletter Subscribe Social Links Areas of Action Humanitarian Action Disaster Risk Reduction Climate Change Adaptation and Mitigation Policy Support Capacity Development Pilot and Demonstration Evaluation Reflection Knowledge Exchange Search"
+   },
+   {
+    "url": "https://aidmi.org/internship-application-form/",
+    "title": "Click to Apply",
+    "link_text": "Click to Apply",
+    "from": "https://aidmi.org/internship/",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "nce Get Involved Contribute to AIDMI Internship Career Contact Us Search Subscribe to Our Newsletter Subscribe Social Links Areas of Action Humanitarian Action Disaster Risk Reduction Climate Change Adaptation and Mitigation Policy Support Capacity Development Pilot and Demonstration Evaluation Reflection Knowledge Exchange Search"
+   }
+  ],
   "allianceforanenergyeffic": [
    {
     "url": "https://aeee.in/event/performance-measurement-verification-analyst/",
@@ -85,6 +111,36 @@
     ],
     "deadline_text": null,
     "evidence": "dvisory Steps Article 7 mins Unlocking Capacity and Capital in a Challenging Construction Risk Market Article 7 mins Protecting North American Contractors from Extreme Heat Risks with Parametric Article 5 mins How Climate Modeling Can Mitigate Risks and Improve Resilience in the Construction Industry Report 1 mins Construction Ris"
+   }
+  ],
+  "bengalurucentralcitycorp": [
+   {
+    "url": "https://grove.rainmatter.org/t/hiring-a-fellow-to-lead-research-on-climate-adaptation-and-resilience-at-sfc/3528",
+    "title": "Hiring a Fellow to lead research on climate adaptation and resilience at SFC",
+    "link_text": "Hiring a Fellow to lead research on climate adaptation and resilience at SFC",
+    "from": "https://grove.rainmatter.org/c/green-jobs/13",
+    "heat": [
+     "heatwave"
+    ],
+    "related": [
+     "climate adaptation"
+    ],
+    "deadline_text": null,
+    "evidence": "area of work. This could include expertise in areas like water, agriculture, disaster management etc. SFC’s current work in this area focuses on resilience to heatwaves and building governance structures for adaptation. More details on the role and application process are here. . Please apply/spread the word. Adaptation and R"
+   }
+  ],
+  "gfcf": [
+   {
+    "url": "https://globalfundcommunityfoundations.org/news/stitching-fellowships/",
+    "title": "Introducing the Possible Now Stitching Fellows",
+    "link_text": "Possible Now Stitching Fellow",
+    "from": "https://globalfundcommunityfoundations.org/resources/trust-as-tender/",
+    "heat": [],
+    "related": [
+     "climate resilience"
+    ],
+    "deadline_text": null,
+    "evidence": "nd despite greater restrictions. As a Fellow, I am working on tracing emerging practices and visions that captures what community-led democratic innovation for climate resilience already looks like, especially in the most unlikely of places. The fellowship makes the case that working on climate change without engaging with a shifting ci"
    }
   ],
   "ghhin": [
@@ -222,60 +278,272 @@
     "evidence": "ooking into improving our flagship programme, bizSAFE, to help companies achieve better WSH performance. Previously, I was in the Practices team supporting the Built Environment and Services clusters in developingWSH resources and materials. A memorable highlight for me was contributing to WSH Council's very first TikTok videos. Our te"
    }
   ],
-  "aidmi": [
+  "wellcome": [
    {
-    "url": "https://aidmi.org/internship/",
-    "title": "About Program",
-    "link_text": "About Program",
-    "from": "https://aidmi.org/internship/",
+    "url": "https://wellcome.org/insights/articles?f%5B0%5D=news_article_type%3Aresearcher_story",
+    "title": "Articles",
+    "link_text": "Read more researcher stories",
+    "from": "https://wellcome.org/research-funding",
     "heat": [],
     "related": [
-     "disaster risk"
+     "climate and health"
     ],
     "deadline_text": null,
-    "evidence": "nce Get Involved Contribute to AIDMI Internship Career Contact Us Search Subscribe to Our Newsletter Subscribe Social Links Areas of Action Humanitarian Action Disaster Risk Reduction Climate Change Adaptation and Mitigation Policy Support Capacity Development Pilot and Demonstration Evaluation Reflection Knowledge Exchange Search"
+    "evidence": "om across science, innovation and society to generate new knowledge and find equitable solutions to improve life, health and wellbeing. Our priorities overview Climate and Health Infectious Disease Mental Health Discovery Research Our strategy Equity Sustainability Expert perspective Why equity is science’s greatest opportunity 3 August"
    },
    {
-    "url": "https://aidmi.org/internship-application-form/",
-    "title": "Click to Apply",
-    "link_text": "Click to Apply",
-    "from": "https://aidmi.org/internship/",
+    "url": "https://wellcome.org/research-funding/guidance/prepare-to-apply/early-career-research",
+    "title": "Early-career researcher",
+    "link_text": "Early-career researcher",
+    "from": "https://wellcome.org/research-funding/schemes",
+    "heat": [],
+    "related": [
+     "climate and health"
+    ],
+    "deadline_text": null,
+    "evidence": "om across science, innovation and society to generate new knowledge and find equitable solutions to improve life, health and wellbeing. Our priorities overview Climate and Health Infectious Disease Mental Health Discovery Research Our strategy Equity Sustainability Expert perspective Why equity is science’s greatest opportunity 3 August"
+   },
+   {
+    "url": "https://wellcome.org/research-funding/guidance/prepare-to-apply/mid-career-researcher",
+    "title": "Mid-career researcher",
+    "link_text": "Mid-career researcher",
+    "from": "https://wellcome.org/research-funding/schemes",
+    "heat": [],
+    "related": [
+     "climate and health"
+    ],
+    "deadline_text": null,
+    "evidence": "om across science, innovation and society to generate new knowledge and find equitable solutions to improve life, health and wellbeing. Our priorities overview Climate and Health Infectious Disease Mental Health Discovery Research Our strategy Equity Sustainability Expert perspective Why equity is science’s greatest opportunity 3 August"
+   },
+   {
+    "url": "https://wellcome.org/research-funding/guidance/prepare-to-apply/established-researcher",
+    "title": "Established researcher",
+    "link_text": "Established researcher",
+    "from": "https://wellcome.org/research-funding/schemes",
+    "heat": [],
+    "related": [
+     "climate and health"
+    ],
+    "deadline_text": null,
+    "evidence": "om across science, innovation and society to generate new knowledge and find equitable solutions to improve life, health and wellbeing. Our priorities overview Climate and Health Infectious Disease Mental Health Discovery Research Our strategy Equity Sustainability Expert perspective Why equity is science’s greatest opportunity 3 August"
+   },
+   {
+    "url": "https://wellcome.org/research-funding/guidance/policies-grant-conditions/sir-henry-dale-fellowship-grant-conditions",
+    "title": "Sir Henry Dale Fellowship Grant Conditions",
+    "link_text": "Sir Henry Dale Fellowship Grant Conditions",
+    "from": "https://wellcome.org/research-funding/guidance/policies-grant-conditions",
+    "heat": [],
+    "related": [
+     "climate and health"
+    ],
+    "deadline_text": null,
+    "evidence": "om across science, innovation and society to generate new knowledge and find equitable solutions to improve life, health and wellbeing. Our priorities overview Climate and Health Infectious Disease Mental Health Discovery Research Our strategy Equity Sustainability Expert perspective Why equity is science’s greatest opportunity 3 August"
+   }
+  ],
+  "swissre": [
+   {
+    "url": "https://www.swissre.com/about-us/Leading-forward.html",
+    "title": "Built to Lead",
+    "link_text": "Built to Lead",
+    "from": "https://www.swissre.com/careers.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Senior-Analyst-Corporate-Actuarial-P-and-C/1461620933",
+    "title": "Senior Analyst Corporate Actuarial P&C",
+    "link_text": "Senior Analyst Corporate Actuarial P&C, Bangalore (KA, IN)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Underwriting-Initiatives-Manager-Hybrid-m-f-x-d-80-100-/1461613933",
+    "title": "Underwriting Initiatives Manager (Hybrid; m/f/x/d; 80-100%)",
+    "link_text": "Underwriting Initiatives Manager (Hybrid; m/f/x/d; 80-100%), Milano (IT)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Underwriting-Initiatives-Manager-Hybrid-m-f-x-d-80-100-/1461610233",
+    "title": "Underwriting Initiatives Manager (Hybrid; m/f/x/d; 80-100%)",
+    "link_text": "Underwriting Initiatives Manager (Hybrid; m/f/x/d; 80-100%), Madrid (M, ES)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Data-Quality-Specialist/1431782933",
+    "title": "Data Quality Specialist",
+    "link_text": "Data Quality Specialist, Bratislava (SK)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Senior-Analytics-Engineer/1461575033",
+    "title": "Senior Analytics Engineer",
+    "link_text": "Senior Analytics Engineer, Hyderabad (TG, IN)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Senior-Crisis-and-Resilience-Manager-Hybrid-set-up-/1469668133",
+    "title": "Senior Crisis & Resilience Manager (Hybrid set up)",
+    "link_text": "Senior Crisis & Resilience Manager (Hybrid set up), Bratislava (SK)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Audit-Director-Operations-and-Change/1432024933",
+    "title": "Audit Director Operations & Change",
+    "link_text": "Audit Director Operations & Change, Bratislava (SK)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Property-Treaty-UW-Advisor/1453095133",
+    "title": "Property Treaty UW Advisor",
+    "link_text": "Property Treaty UW Advisor, Bangalore (KA, IN)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Lead-Data-Architect/1399928833",
+    "title": "Lead Data Architect",
+    "link_text": "Lead Data Architect, Bratislava (SK)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   },
+   {
+    "url": "https://www.swissre.com/careers/job/Application-Engineer-II/1452471633",
+    "title": "Application Engineer II",
+    "link_text": "Application Engineer II, Hyderabad (TG, IN)",
+    "from": "https://www.swissre.com/careers/jobSearch.html",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "owledge Risk Knowledge provides fresh perspectives on key topics, with a focus on enabling growth and innovation in the insurance industry. Discover Mitigating climate risk Living longer, healthier lives Advance with AI Building a sustainable future Navigating global markets Risk Perspectives blog Swiss Re's Group Topics Discover"
+   }
+  ],
+  "yayasanpetronas": [
+   {
+    "url": "https://www.yayasanpetronas.com.my/request-for-quotation/",
+    "title": "Sourcing Exercise for Establishment of Price Agreement 2026",
+    "link_text": "Request for Quotation",
+    "from": "https://www.yayasanpetronas.com.my/careers/",
     "heat": [],
     "related": [
      "disaster risk"
     ],
-    "deadline_text": null,
-    "evidence": "nce Get Involved Contribute to AIDMI Internship Career Contact Us Search Subscribe to Our Newsletter Subscribe Social Links Areas of Action Humanitarian Action Disaster Risk Reduction Climate Change Adaptation and Mitigation Policy Support Capacity Development Pilot and Demonstration Evaluation Reflection Knowledge Exchange Search"
+    "deadline_text": "Submission Deadline : 13 April 2026",
+    "evidence": "s Media Releases Annual Reports Archived Stories Access for Impact Proposal Calls Request for Proposal: One Million Trees Request for Proposal: Community-Based Disaster Risk Management (CBDRM) Request for Proposal: Implementation of Climate Education Programme (Regenerative Living Lab) Request for Quotation Request for Proposal: Im"
    }
   ],
-  "gfcf": [
+  "indianinstituteofpublich": [
    {
-    "url": "https://globalfundcommunityfoundations.org/news/stitching-fellowships/",
-    "title": "Introducing the Possible Now Stitching Fellows",
-    "link_text": "Possible Now Stitching Fellow",
-    "from": "https://globalfundcommunityfoundations.org/resources/trust-as-tender/",
+    "url": "https://iiphg.edu.in/director/",
+    "title": "Director ",
+    "link_text": "Director",
+    "from": "https://iiphg.edu.in/scholarships-and-fellowships/",
+    "heat": [
+     "heat wave",
+     "heat health"
+    ],
+    "related": [],
+    "deadline_text": null,
+    "evidence": "ies & Working Papers Conference Papers Journal Articles Reports and Periodicals Webinar & Presentation IIPHG Newsletter Unnat Bharat Abhiyan Covid19 Activities Heat Wave Videos Tender Work With Us Work With Us About US About IIPHG Acts, Accreditation, Ranking & Recognition Dignitaries messages and appreciation RTI Donors Dr. Ni"
+   },
+   {
+    "url": "https://iiphg.edu.in/associate-fellow-of-industrial-health/",
+    "title": "Associate  Fellow  of  Industrial  Health ",
+    "link_text": "Associate Fellow of Industrial Health",
+    "from": "https://iiphg.edu.in/scholarships-and-fellowships/",
+    "heat": [
+     "heat wave",
+     "heat health"
+    ],
+    "related": [
+     "occupational health"
+    ],
+    "deadline_text": "Last date for receipt of application is 15th February 2023",
+    "evidence": "ies & Working Papers Conference Papers Journal Articles Reports and Periodicals Webinar & Presentation IIPHG Newsletter Unnat Bharat Abhiyan Covid19 Activities Heat Wave Videos Tender Work With Us Work With Us About US About IIPHG Acts, Accreditation, Ranking & Recognition Dignitaries messages and appreciation RTI Donors Dr. Ni"
+   }
+  ],
+  "cse": [
+   {
+    "url": "https://www.cseindia.org/internship-at-cse-13391",
+    "title": "Internship at CSE",
+    "link_text": "Internship for a The Renewable Energy Programme",
+    "from": "https://www.cseindia.org/internship-at-cse-1392",
     "heat": [],
     "related": [
-     "climate resilience"
+     "air quality"
     ],
     "deadline_text": null,
-    "evidence": "nd despite greater restrictions. As a Fellow, I am working on tracing emerging practices and visions that captures what community-led democratic innovation for climate resilience already looks like, especially in the most unlikely of places. The fellowship makes the case that working on climate change without engaging with a shifting ci"
+    "evidence": "e Our Board Our Leadership Annual Reports Programmes Biodiversity and Food Overview My Food Story The Green Kitchen Clean Air and Sustainable Mobility Overview Air Quality and Public Health Public Transport and Mobility Vehicle Technology and Fuel City Action Training EPCA Climate Change and Green Economy Overview COPs COP31 COP3"
    }
   ],
-  "bengalurucentralcitycorp": [
+  "slycantrust": [
    {
-    "url": "https://grove.rainmatter.org/t/hiring-a-fellow-to-lead-research-on-climate-adaptation-and-resilience-at-sfc/3528",
-    "title": "Hiring a Fellow to lead research on climate adaptation and resilience at SFC",
-    "link_text": "Hiring a Fellow to lead research on climate adaptation and resilience at SFC",
-    "from": "https://grove.rainmatter.org/c/green-jobs/13",
-    "heat": [
-     "heatwave"
-    ],
+    "url": "https://knowledge.slycantrust.org/join-our-sri-lanka-experts-roster",
+    "title": "Call for Experts - Sri Lanka Research and Knowledge Management Colombo, Sri Lanka June 30, 2025",
+    "link_text": "Call for Experts - Sri Lanka Research and Knowledge Management Colombo, Sri Lanka June 30, 2025",
+    "from": "https://knowledge.slycantrust.org/vacancies",
+    "heat": [],
     "related": [
-     "climate adaptation"
+     "climate risk"
     ],
     "deadline_text": null,
-    "evidence": "area of work. This could include expertise in areas like water, agriculture, disaster management etc. SFC’s current work in this area focuses on resilience to heatwaves and building governance structures for adaptation. More details on the role and application process are here. . Please apply/spread the word. Adaptation and R"
+    "evidence": "its roster of experienced local professionals to support ongoing bids and newly awarded projects in the areas of climate change, entrepreneurship development, climate risk finance, sustainable finance, food systems and related thematic fields. These opportunities span a diverse range of initiatives implemented at national and sub"
    }
   ]
  }
