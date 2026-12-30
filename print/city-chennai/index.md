@@ -1,6 +1,6 @@
 Title: Extreme heat in Chennai | Common Shade one-pager
 Address: https://commonshade.asia/print/city-chennai/
-Updated: 2026-12-29
+Updated: 2026-12-30
 Licence: CC BY 4.0
 
 > One of India’s hottest and most humid big cities, where homes stay hot long after sunset.
@@ -66,7 +66,7 @@ Listing does not imply partnership, affiliation or endorsement.
 
 Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-29; check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-30; check the live page for updates.
 
 commonshade.asia/story/#city-chennai
 

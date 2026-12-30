@@ -1,6 +1,6 @@
 Title: Watch Common Shade grow
 Address: https://commonshade.asia/growing/
-Updated: 2026-12-29
+Updated: 2026-12-30
 Licence: CC BY 4.0
 
 > See what we are learning, what is changing, and how it connects to protection from extreme heat. 215 changes recorded since 23 October 2026, with what it took to add each one.

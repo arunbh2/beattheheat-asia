@@ -1,5 +1,5 @@
 Common Shade evidence pack: Nepal
-Country · https://commonshade.asia/countries/nepal/ · built 2026-12-29
+Country · https://commonshade.asia/countries/nepal/ · built 2026-12-30
 Licence: CC BY 4.0. Credit Common Shade and link to commonshade.asia; cite each figure's original source too.
 
 HOW TO USE THIS PACK
@@ -500,7 +500,7 @@ Listing does not imply partnership, endorsement or ranking.
 
 - **[Aasaman Nepal ](https://www.mercycorps.org/sites/default/files/2025-05/heat-study-final-report-jun-2025.pdf)** Named study partner for Madhesh schools research.
 - **[American Red Cross / Global Disaster Preparedness Center ](https://preparecenter.org/)** Documented partner in NRCS heat work and client for institutionalisation study.
-- **[BEE Group ](https://zcralliance.org/blogs/international-youth-day/)** Named local implementer in school heat pilot.
+- **[BEE Group ](https://beegroup.org.np/)** Named local implementer in school heat pilot.
 - **[Biratnagar Metropolitan City ](https://biratnagarmun.gov.np/)** NRCS reports heat-action planning and activities.
 - **[British Red Cross ](https://www.redcross.org.uk/)** Supported Dhangadhi HAP research.
 - **[Community Self Reliance Centre Nepal ](https://csrcnepal.org/)** RAIN implementing partner named in heat account; individual activity allocation not established.
@@ -525,7 +525,7 @@ Listing does not imply partnership, endorsement or ranking.
 - **[Nepal Electricity Authority ](https://www.nea.org.np/)** National plan assigns power-continuity responsibilities.
 - **[Nepal Red Cross Society ](https://nrcs.org/)** Heat planning, outreach, demonstrations and anticipatory arrangements in Terai cities.
 - **[Nepalgunj Sub-Metropolitan City ](https://nepalgunjmun.gov.np/)** Published 2023 municipal HAP; later Movement accounts describe implementation.
-- **[PESWAN Kanchanpur ](https://zcralliance.org/blogs/international-youth-day/)** Named local implementer in school heat learning/pilot.
+- **[PESWAN Kanchanpur ](https://peswan.org.np/)** Named local implementer in school heat learning/pilot.
 - **[People in Need Nepal ](https://nepal.peopleinneed.net/en/)** RAIN lead and author of 2025 heat early-action account.
 - **[Practical Action Nepal ](https://practicalaction.org/)** School cooling/heat learning and supported Lumbini heat assessment.
 - **[Prerana ](https://prerana.org.np/)** RAIN implementing partner named in heat account.

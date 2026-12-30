@@ -27,7 +27,7 @@
     "id": "zcra",
     "role": "global",
     "name": "Zurich Climate Resilience Alliance",
-    "url": "https://zcralliance.org/resources/?q=heat",
+    "url": "https://zcralliance.org/",
     "does": "An alliance of humanitarian, development and research partners with Zurich Insurance Group. In 2024 it expanded from floods to extreme heat, with work in countries including Bangladesh and Nepal. Its 2026 study of heat early warning systems covered eight countries, among them Bangladesh, Nepal, Pakistan, the Philippines and Vietnam.",
     "levers": ["hap","anticipatory","heatbudget"]
   },

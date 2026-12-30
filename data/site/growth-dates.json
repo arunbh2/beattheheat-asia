@@ -18648,16 +18648,16 @@
    "org": true
   },
   {
+   "url": "https://zcralliance.org/",
+   "label": "Zurich Climate Resilience Alliance",
+   "root": "institutions",
+   "org": true
+  },
+  {
    "url": "https://zcralliance.org/resources-ews/",
    "label": "Early warning systems: resources",
    "root": "practical",
    "org": false
-  },
-  {
-   "url": "https://zcralliance.org/resources/?q=heat",
-   "label": "Zurich Climate Resilience Alliance",
-   "root": "institutions",
-   "org": true
   }
  ]
 }

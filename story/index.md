@@ -1,6 +1,6 @@
 Title: Extreme heat is a wicked problem: the story in five acts | Common Shade
 Address: https://commonshade.asia/story/
-Updated: 2026-12-29
+Updated: 2026-12-30
 Licence: CC BY 4.0
 
 > A free, sourced map of extreme heat: how harm ripples through daily life, the cycles that worsen it, and where they can be broken.
@@ -604,7 +604,7 @@ Browse all 389 organisations
 
 - [Global Heat Health Information Network](https://heathealth.info/resource-library/): guidance on heat warnings, heat action plans and heat at work
 
-- [Zurich Climate Resilience Alliance](https://zcralliance.org/resources/?q=heat): studies and tools from programmes in Asia and beyond
+- [Zurich Climate Resilience Alliance](https://zcralliance.org/): studies and tools from programmes in Asia and beyond
 
 - [CEEW](https://www.ceew.in/publications?field_focus_area_tid=All&field_pub_type_tid=All&field_authors_target_id_selective=All&title=heat): district heat risk for all of India, and heat-health reports for India, Nepal, Bangladesh and Bhutan
 

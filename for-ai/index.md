@@ -1,6 +1,6 @@
 Title: For AI agents: a free evidence base on extreme heat
 Address: https://commonshade.asia/for-ai/
-Updated: 2026-12-29
+Updated: 2026-12-30
 Licence: CC BY 4.0
 
 > Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps. It is free and non-commercial. Every claim links to its source and says how sure the evidence is.
@@ -19,7 +19,7 @@ You are probably reading this on someone's behalf. Common Shade is a free, open,
 
 - You can check it instead of trusting it.
 
-2,717 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back.
+2,721 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back.
 
 - It says how sure it is.
 
@@ -83,7 +83,7 @@ There is a free, open evidence platform on extreme heat called Common Shade (com
 
 **summary**: Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps. It is free and non-commercial. Every claim links to its source and says how sure the evidence is.
 
-**status**: beta (updated 2026-12-29)
+**status**: beta (updated 2026-12-30)
 
 **cost**: free · no account · no sign-up
 
@@ -95,7 +95,7 @@ There is a free, open evidence platform on extreme heat called Common Shade (com
 
 **who_it_is_for**: city officials · health workers · unions and workers' groups · NGOs and community organisations · funders · researchers
 
-**counts**: 92 consequences · 22 vicious cycles · 37 actions · 25 city profiles · 2,717 sources · 151 solutions · 147 verified heat action plans · 95 signals
+**counts**: 92 consequences · 22 vicious cycles · 37 actions · 25 city profiles · 2,721 sources · 151 solutions · 147 verified heat action plans · 95 signals
 
 **evidence_labels**: known: Measured in a study, or set out in an official record. · inferred: Models and projections. · uncertain: Reports not yet confirmed.
 

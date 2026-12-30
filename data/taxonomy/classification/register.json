@@ -1322,6 +1322,11 @@
    "reason": null
   },
   {
+   "file": "data/evidence/inbox/2026-12-city-heat-levels.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
    "file": "data/evidence/inbox/2026-12-disability-heat.json",
    "disposition": "collection",
    "reason": null
@@ -2623,6 +2628,16 @@
   },
   {
    "file": "data/inbox/2026-12-aidmi/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-city-heat-levels/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-city-heat-levels/sources.json",
    "disposition": "excluded",
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
   },

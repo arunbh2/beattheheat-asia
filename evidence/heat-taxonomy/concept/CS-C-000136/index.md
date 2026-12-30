@@ -1,6 +1,6 @@
 Title: Anticipatory action · Heat Taxonomy
 Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000136/
-Updated: 2026-12-23
+Updated: 2026-12-30
 Licence: CC BY 4.0
 
 > Anticipatory action: Action taken after a forecast and before the heat arrives or harm peaks.

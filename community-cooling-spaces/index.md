@@ -1,6 +1,6 @@
 Title: Community cooling spaces: a masterclass in cool hours
 Address: https://commonshade.asia/community-cooling-spaces/
-Updated: 2026-12-27
+Updated: 2026-12-30
 Licence: CC BY 4.0
 
 > A practical masterclass on community cooling spaces for extreme heat in South and Southeast Asia: why cool rooms stand empty, the night and daytime problems in checked evidence, seven design principles, 21 ideas to test in public space, risks, two pilots to propose and a tool to design your own experiment.
@@ -649,7 +649,7 @@ Read beside this: [Cooling options by place](https://commonshade.asia/cooling-op
 
 ## Sources, checked one by one
 
-A source is linked once it opened and the words its lines rest on were found there. 45 of 48 are checked so far.
+A source is linked once it opened and the words its lines rest on were found there. 45 of 49 are checked so far.
 
 - [Cooling Centers and Heat Waves: Can Current Data Inform Guidance?](https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/) Environmental Health Perspectives · 2023 · Peer-reviewed commentary on a laboratory trial · Opened and checked
 - No Reprieve: Extreme Heat at Night Contributes to Heat Wave Mortality Environmental Health Perspectives · 2023 · Research summary of a national study in Japan · Not yet confirmed
@@ -699,6 +699,7 @@ A source is linked once it opened and the words its lines rest on were found the
 - [Heat-health action plans: guidance, second edition](https://repisalud.isciii.es/bitstreams/ff5bb55b-e654-44e9-b00c-3c2317d4ee79/download) WHO Regional Office for Europe · 2026 · International guidance, written for the WHO European Region · Opened and checked
 - [Fan-first heat-health protection](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12167609/fullTextXML) Medical Journal of Australia · 2025 · Peer-reviewed perspective (modelling and laboratory studies) · Opened and checked
 - [Electric fans for reducing adverse health impacts in heatwaves](https://pubmed.ncbi.nlm.nih.gov/22786530/) Cochrane Database of Systematic Reviews · 2012 · Systematic review · Opened and checked
+- Heat waves in Hanoi: how anticipatory action can help to mitigate a growing urban threat Anticipation Hub and German Red Cross · 2023 · Practice briefing · Not yet confirmed
 
 ## What the evidence connects
 
