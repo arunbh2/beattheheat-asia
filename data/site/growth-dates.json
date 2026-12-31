@@ -987,6 +987,15 @@
    "org": true
   },
   {
+   "url": "https://cdkn.org/sites/default/files/2022-04/RCCC%20Guidance%20Note-EWEA.pdf",
+   "label": "Early warning early action in secondary cities in South Asia: guidance note",
+   "root": "practical",
+   "org": false,
+   "date": "2022-04",
+   "precision": "month",
+   "how": "url"
+  },
+  {
    "url": "https://cdkn.org/story/heat-health-advisories-rural-india-learning-during-pandemic-era",
    "label": "Watershed Organisation Trust (WOTR)",
    "root": "institutions",
@@ -18652,12 +18661,6 @@
    "label": "Zurich Climate Resilience Alliance",
    "root": "institutions",
    "org": true
-  },
-  {
-   "url": "https://zcralliance.org/resources-ews/",
-   "label": "Early warning systems: resources",
-   "root": "practical",
-   "org": false
   }
  ]
 }

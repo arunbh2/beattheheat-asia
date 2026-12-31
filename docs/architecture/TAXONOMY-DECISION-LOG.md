@@ -75,5 +75,6 @@ The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` 
 | D-0068 | Adopted: three new terms, CS-C-000239 to CS-C-000241; none classifies a record. |
 | D-0069 | Adopted: "excess deaths" leads to Excess death estimate, no longer to Heat-related death. |
 | D-0070 | Adopted: three held statements stay held and one study stays pending. |
+| D-0071 | Adopted: the Anticipatory action card keeps its tag, approved again after one guide link in it changed. |
 
 Add a decision by appending a row with the next id, then a line here. A decision that replaces another names it in `supersedes`.

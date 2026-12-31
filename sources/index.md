@@ -3032,7 +3032,7 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Dynamic Ground Water Resources Assessment of India, 2025 (release 2206073)](https://pib.gov.in/PressReleasePage.aspx?PRID=2206073)pib.gov.inUsed on: Heat in the news
 
-- [Early warning systems: resources](https://zcralliance.org/resources-ews/)zcralliance.orgUsed on: Actions
+- [Early warning early action in secondary cities in South Asia: guidance note](https://cdkn.org/sites/default/files/2022-04/RCCC%20Guidance%20Note-EWEA.pdf)cdkn.orgUsed on: Actions
 
 - [Earth Observatory of Singapore: field data from Asia’s coral reefs](https://earthobservatory.sg/news/blog/heat-stress-and-hope-how-field-data-from-asia-s-coral-reefs-can-help-us-improve-climate-resilience)earthobservatory.sgUsed on: The web
 

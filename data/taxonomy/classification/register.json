@@ -3632,6 +3632,26 @@
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
   },
   {
+   "file": "data/inbox/2026-12-season/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-season/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-season/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-season/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
    "file": "data/inbox/2026-12-seforall-heat/README.md",
    "disposition": "excluded",
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
@@ -4298,6 +4318,11 @@
   },
   {
    "file": "data/site/briefs/2026-11.json",
+   "disposition": "excluded",
+   "reason": "State of the field editions: release-specific publications, sealed by their own ledger; their claims cite Signals and sources already classified"
+  },
+  {
+   "file": "data/site/briefs/2026-12.json",
    "disposition": "excluded",
    "reason": "State of the field editions: release-specific publications, sealed by their own ledger; their claims cite Signals and sources already classified"
   },

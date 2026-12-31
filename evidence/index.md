@@ -1,6 +1,6 @@
 Title: News and evidence
 Address: https://commonshade.asia/evidence/
-Updated: 2026-12-30
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
 > News and evidence on Common Shade: What the evidence says, how sure we are, and where every claim comes from.
@@ -59,10 +59,10 @@ One square is one study in one cycle, coloured by its kind; a study that speaks 
 - [Watch Common Shade growWhat we are learning, what changed, and what it took](https://commonshade.asia/growing/)
 - [How heat is reportedWhat the coverage shows, across 10 languagesOn the path for: Research](https://commonshade.asia/how-heat-is-reported/)
 - [Glossary96 terms, 85 with a short film](https://commonshade.asia/glossary/)
-- [Heat Taxonomy New since the November 2026 editionA shared language for heat: a working vocabulary for heat, people, places, protection, money and results, with four tools and open downloads](https://commonshade.asia/evidence/heat-taxonomy/)
+- [Heat TaxonomyA shared language for heat: a working vocabulary for heat, people, places, protection, money and results, with four tools and open downloads](https://commonshade.asia/evidence/heat-taxonomy/)
 - [How Common Shade sees heatThe ideas and standards behind the site](https://commonshade.asia/approach/)
-- [How heat harms health, read for action New since the November 2026 editionThe Lancet's 2021 review: the body, who carries more risk, work, sport and cities, with every reference checked](https://commonshade.asia/heat-health-risks/)
-- [A Livable Future, read for action New since the November 2026 editionThe World Bank's 2026 report on heat and jobs in South Asia's cities: findings, its interventions and where to start](https://commonshade.asia/a-livable-future/)
+- [How heat harms health, read for actionThe Lancet's 2021 review: the body, who carries more risk, work, sport and cities, with every reference checked](https://commonshade.asia/heat-health-risks/)
+- [A Livable Future, read for actionThe World Bank's 2026 report on heat and jobs in South Asia's cities: findings, its interventions and where to start](https://commonshade.asia/a-livable-future/)
 - [Heat and the health of mothers, children and mindsAn evidence brief: known, inferred, uncertain, and five open questions](https://commonshade.asia/briefs/heat-mothers-children-minds/)
 - [Printable one-pagersBriefs for officials, partners and funders](https://commonshade.asia/print/)
 - [Use with your own AIEvidence packs to load into the assistant or notebook tool you already use](https://commonshade.asia/use-with-ai/)

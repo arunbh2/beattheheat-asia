@@ -1,6 +1,6 @@
 Title: Signals: what is changing in the response to extreme heat
 Address: https://commonshade.asia/signals/
-Updated: 2026-12-29
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
 > What is changing in the response to extreme heat: policy, finance, research and implementation, so far mainly from South and Southeast Asia. See what has been announced, what has happened and what remains unproven.
@@ -536,9 +536,9 @@ In Singapore, water within reach and heat training are now required at outdoor w
 
 ## State of the field
 
-A heat rule for outdoor work is scheduled to take effect; whether rules reach workers is not yet visible
+More of the response to heat is being counted; the person most exposed is still hard to find in the counts
 
-[Read the November 2026 assessment](https://commonshade.asia/whats-new/)
+[Read the December 2026 assessment](https://commonshade.asia/whats-new/)
 
 ## What moved in the last 45 days
 
