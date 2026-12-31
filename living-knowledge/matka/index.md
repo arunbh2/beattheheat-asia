@@ -1,11 +1,11 @@
 Title: Earthen pots (matka) for drinking water: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/matka/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/matka/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Keeping drinking water in unglazed earthen pots, which cool it by evaporation. Researchers observed pots outside most houses in two Jodhpur villages, open to everyone; the Churu plan proposes distributing them and filling community pots in public places.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Earthen pots (matka) for drinking water
 
@@ -27,7 +27,7 @@ Water seeps slowly through the clay and evaporates from the outside surface, coo
 
 **Heat type**: Dry heat
 
-**Family**: [Cooling by evaporation](https://beattheheat.asia/living-knowledge/family/evaporative-cooling/)
+**Family**: [Cooling by evaporation](https://commonshade.asia/living-knowledge/family/evaporative-cooling/)
 
 **Knowledge category**: Traditional or inherited practice. Described as a traditional village practice in India by a livestock study and the Churu plan; observed outside most houses in Jodhpur district.
 
@@ -99,29 +99,29 @@ The sources for this practice do not describe who can or cannot use it, such as 
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Fund safe public drinking water in the hot season.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Fund safe public drinking water in the hot season.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Site, fill and clean public water points; check water quality.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Site, fill and clean public water points; check water quality.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Design shaded, cleanable water points.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Design shaded, cleanable water points.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Provide cool, safe drinking water at work.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Provide cool, safe drinking water at work.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Advise on safe storage; cool water is not treatment for heat illness.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Advise on safe storage; cool water is not treatment for heat illness.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Keep safe drinking water within reach of every classroom.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Keep safe drinking water within reach of every classroom.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Earthen pot water for livestock](https://beattheheat.asia/living-knowledge/livestock-pot-water/)
+- Analogue [Earthen pot water for livestock](https://commonshade.asia/living-knowledge/livestock-pot-water/)
 **What matches:** Both keep drinking water in unglazed earthen pots, cooled by evaporation.
 
 **What differs:** For people, use is observed and described; for animals, effects were measured in a chamber with sheep. Animal results do not show any effect for people.
@@ -136,7 +136,7 @@ Common Shade's comparison of the two records' own fields and sources.
 
 ## Related on Common Shade
 
-- [Clay pot-in-pot or pot-in-dish produce cooler](https://beattheheat.asia/solutions/#passive_clay_pot_produce) (solutions library: performance evidence)
+- [Clay pot-in-pot or pot-in-dish produce cooler](https://commonshade.asia/solutions/#passive_clay_pot_produce) (solutions library: performance evidence)
 
 ## Sources
 
@@ -154,17 +154,17 @@ Controlled chamber experiment (18 rams, three groups, one month). India (experim
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- What else is documented for heat in India?[Read the India heat snapshot](https://beattheheat.asia/countries/india/)
+- What else is documented for heat in India?[Read the India heat snapshot](https://commonshade.asia/countries/india/)
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/matka/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/matka/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

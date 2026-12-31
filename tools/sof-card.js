@@ -7,6 +7,7 @@
 //   node tools/sof-card.js            every published edition without a card
 //   node tools/sof-card.js 2026-11    one edition (overwrites)
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), M = require("./sof-model.js");
 const ROOT = M.ROOT, FONTS = path.join(ROOT, "tools", "films", "fonts");
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -27,7 +28,7 @@ p.h{font:700 ${size}px/1.16 Hanken;margin-top:30px;max-width:1040px;text-wrap:ba
 .foot b{font:400 30px/1 Anton;letter-spacing:.03em;color:#FAF7F2;}
 </style><div class="top"><span class="rule"></span><span class="k">${esc(M.label(e))} edition</span></div>
 <h1>State of the field</h1><p class="h">${esc(h)}</p>
-<div class="foot"><span>A monthly briefing on heat resilience<br>in South and Southeast Asia, with its sources</span><span style="text-align:right"><b>Common Shade</b><br>beattheheat.asia${esc(M.url(e))}</span></div>`;
+<div class="foot"><span>A monthly briefing on heat resilience,<br>with its sources</span><span style="text-align:right"><b>Common Shade</b><br>${ORIGIN.HOST}${esc(M.url(e))}</span></div>`;
 }
 
 (async () => {

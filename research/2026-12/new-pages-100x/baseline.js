@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// The newest pages, 100x (briefs/new-pages-100x-prompt.md), research step 1: the inventory, counted by this script and
+// The newest pages, 100x, research step 1: the inventory, counted by this script and
 // never typed. Phase 1 covers /understand/corporate-esg/ and /act/workplace-heat-law/ (tools/esg-workplace-text.js);
 // later phases add their pages to PAGES. For each page: lines shown and held, as first published and with the primary-
 // text pass; the sources by kind of document; the open leads (tools/new-reads.js); and, for the law page, which covered
@@ -82,7 +82,7 @@ let leads = ""; // tools/new-reads.js --leads, read as text
 try { leads = execFileSync(process.execPath, [path.join(ROOT, "tools/new-reads.js"), "--leads"], { encoding: "utf8" }); } catch (e) { leads = ""; }
 const leadFor = slug => leads.split("\n").filter(l => l.includes(`/${slug}/`)).map(l => l.replace(/^- /, "").split(" | ")).map(p => ({ id: p[0], kind: p[1], who: p[2], title: p[3] }));
 const pages = PAGES.map(P => Object.assign(count(P), { open_leads: leadFor(P.slug) }));
-const data = { about: "Inventory for Phases 1 and 2 of briefs/new-pages-100x-prompt.md, written by research/2026-12/new-pages-100x/baseline.js. Counted, never typed. Kinds of document are an editorial reading of what each address holds.", written: new Date().toISOString().slice(0, 10), pages };
+const data = { about: "Inventory for Phases 1 and 2, written by research/2026-12/new-pages-100x/baseline.js. Counted, never typed. Kinds of document are an editorial reading of what each address holds.", written: new Date().toISOString().slice(0, 10), pages };
 fs.writeFileSync(path.join(__dirname, "baseline.json"), JSON.stringify(data, null, 1) + "\n");
 
 const kinds = o => Object.entries(o).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${n} ${KIND[k] ? KIND[k].toLowerCase() : k}`).join(", ") || "none";

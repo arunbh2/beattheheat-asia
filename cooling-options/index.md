@@ -1,6 +1,6 @@
 Title: Cooling options by place, and what keeps them working | Common Shade
-Address: https://beattheheat.asia/cooling-options/
-Updated: 2026-12-20
+Address: https://commonshade.asia/cooling-options/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > What to build or change where people are: homes, outdoor work, schools, markets, waiting areas, heat with waterlogging and greening where water is short. With what keeps each option working, rough costs and the traps to avoid.
@@ -11,15 +11,15 @@ Cooling for workplaces and rest points, with what keeps it working.
 
 **Read first:** [Work](#work)
 
-**Then:** [Compare solutions](https://beattheheat.asia/solutions/)
+**Then:** [Compare solutions](https://commonshade.asia/solutions/)
 
-[Next stop: Who offers it?](https://beattheheat.asia/heat-economy/businesses/)
+[Next stop: Who offers it?](https://commonshade.asia/heat-economy/businesses/)
 
 # Cooling options by place, and what keeps them working
 
 What to build or change where people are: homes, outdoor work, schools, markets, waiting areas, heat with waterlogging and greening where water is short. With what keeps each option working, rough costs and the traps to avoid.
 
-[Open the interactive cooling options](https://beattheheat.asia/story/#cooling)
+[Open the interactive cooling options](https://commonshade.asia/story/#cooling)
 Costs are rough planning ranges for early budgeting, not quotes. They are Indian prices, from a practitioner’s planning workbook, shown in US dollars at about ₹95 to US$1 (mid-2026) with the rupee range alongside. India has some of the lowest building prices in Asia, so expect most Southeast Asian cities to pay more: see the regional prices below. Where a public figure exists, it is linked. Where no range is solid enough to share, the card says so: get local quotes.
 
 ## Homes
@@ -216,6 +216,54 @@ In Singapore, a misting fan cut air temperature by about 1.5 °C and made peopl
 
 WRI’s Cool Cities Lab puts the improvement trees make to thermal comfort at roughly 2–8 °C. That measures how hot people feel, which is not the same as air temperature. [World Resources Institute: Urban trees, an underused tool for keeping people cool](https://www.wri.org/insights/urban-trees-cooling-potential)
 
+## When each measure helps, and when it can hold heat in
+
+The same measure can cool one building and warm another. Three things to check first: the climate, whether night air can come in, and whether an air conditioner is running.
+
+### Insulation in walls and roof
+
+**Helps most:** Hot, dry places with cool nights, when windows open after dark. In a two-storey school in Riyadh, 1.9 °C cooler on average. [Oxfam and ADAPT, PDF p. 111](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+**Can do little, or make it hotter:** When the building stays shut at night. In the same school, 1.3 °C hotter, because the day's heat could not leave. [Oxfam and ADAPT, PDF p. 112](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf) In hot, humid places the guide finds it does much less. [Oxfam and ADAPT, PDF p. 21](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+### Heavy walls and floors that store heat
+
+**Helps most:** Places where nights are much cooler than days, with night air let in. In the Riyadh school, 1.6 °C cooler on average. [Oxfam and ADAPT, PDF p. 111](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+**Can do little, or make it hotter:** Without night air it made no difference there. [Oxfam and ADAPT, PDF p. 112](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf) Where nights stay warm and damp, the guide favours light, breathable, shaded walls and roofs. [Oxfam and ADAPT, PDF p. 20](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+### Opening up at night
+
+**Helps most:** Whenever it is cooler outside than in. Opening by temperature works better than opening by the clock, the guide says, above all in crowded rooms such as clinic wards. [Oxfam and ADAPT, PDF p. 21](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+**Can do little, or make it hotter:** On humid nights it removes less heat and can draw damp air in. Where safety or insects keep windows shut, the guide suggests bars and mosquito mesh. [Oxfam and ADAPT, PDF p. 21](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+### Cooling with water
+
+**Helps most:** Hot, dry air, with water to spare. In shelters tested at Azraq camp in Jordan, a solar-powered desert cooler lowered the average by 2.4 °C. [Oxfam and ADAPT, PDF p. 114](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+**Can do little, or make it hotter:** Too much moisture brings mould, which the guide calls especially hazardous in clinics. A cooler that is not looked after can breed mosquitoes. [Oxfam and ADAPT, PDF p. 20](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf) In very humid air little water evaporates, so it cools little. [Oxfam and ADAPT, PDF p. 21](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+### White or reflective paint
+
+**Helps most:** Roofs and walls in strong sun. In a study of a prefabricated building, painting roof and walls took 1.2 °C off the hottest hours in Mumbai. [Oxfam and ADAPT, PDF p. 116](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+**Can do little, or make it hotter:** In an air-conditioned seminar room in Malaysia a white roof changed the temperature by 0.11 °C, against 0.81 °C for wall insulation. [Oxfam and ADAPT, PDF p. 117](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+### Shades and covers
+
+**Helps most:** Shade over a wall or roof in direct sun, with a gap so hot air can leave, and air moving through the room. [Oxfam and ADAPT, PDF p. 21](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+**Can do little, or make it hotter:** A plastic sheet fixed tight against the walls to keep rain out traps humidity inside. [Oxfam and ADAPT, PDF p. 20](https://www.oxfamwash.org/wp-content/uploads/Guidance-Note-4-Passive-Cooling-for-Public-Buildings-Guidance-for-Humanitarian-Practitioners.pdf)
+
+### Reflective paving
+
+**Helps most:** Roads and yards with few people on foot in the middle of the day. [World Bank, Latin America, PDF p. 89](https://documents1.worldbank.org/curated/en/099091925132542945/pdf/P504085-d53bd008-c83a-446f-9f07-0fc363794cfb.pdf)
+
+**Can do little, or make it hotter:** Where many people walk at midday: in some settings the ground sends heat back up at them. [World Bank, Latin America, PDF p. 89](https://documents1.worldbank.org/curated/en/099091925132542945/pdf/P504085-d53bd008-c83a-446f-9f07-0fc363794cfb.pdf)
+
+Each figure comes from one building, shelter or study, so it shows direction, not what another building will do. The figures are air temperatures, not health results, and they do not add up. A thermometer in the room, day and night, before and after, is the local test.
+
 ## Four heats in a home
 
 A heat warning gives one number: the air temperature in the shade. A family under a tin roof lives with four heats at once, and the worst of it often comes after dark.
@@ -233,7 +281,7 @@ A heat warning gives one number: the air temperature in the shade. A family unde
 
 Indoors is not always hotter at midday: in an experiment in The Gambia, metal-roofed houses were about 1.4 °C cooler than the outdoor shade by day, but warmer at night. The danger is nights that do not cool. [Malaria Journal, 2021: roof colour and indoor temperature in rural Gambia](https://malariajournal.biomedcentral.com/articles/10.1186/s12936-021-03951-4)
 
-**For heat plans:** Heat warnings measure the street. Heat plans can protect the room too: count indoor and night-time heat, warn for hot nights, and pay for cooler roofs where people sleep. [Watch the film (1:25)](https://beattheheat.asia/media/films/four-heats-in-a-home.mp4)
+**For heat plans:** Heat warnings measure the street. Heat plans can protect the room too: count indoor and night-time heat, warn for hot nights, and pay for cooler roofs where people sleep. [Watch the film (1:25)](https://commonshade.asia/media/films/four-heats-in-a-home.mp4)
 
 ## What cooling costs elsewhere in the region
 
@@ -280,11 +328,11 @@ Cool roofs in low-income homes | Ahmedabad | 16 slum households, 4 to 10 October
 
 Programmes and calls in the funding dataset whose published remit touches this topic. A programme is not an open call; each record says how it can be reached.
 
-- [The Liveability Challenge 2027: Cool Earth](https://beattheheat.asia/opportunities/opp-liveability-cool-earth-2027/) Open · Prize or challenge
-- [ClimaFii Alliance, third cohort (India)](https://beattheheat.asia/opportunities/opp-climafii-india-cohort3-2027/) Open · Accelerator or support programme
-- [10th Global District Energy Climate Awards 2027](https://beattheheat.asia/opportunities/opp-gdeca-2027/) Open · Prize or challenge
+- [The Liveability Challenge 2027: Cool Earth](https://commonshade.asia/opportunities/opp-liveability-cool-earth-2027/) Open · Prize or challenge
+- [ClimaFii Alliance, third cohort (India)](https://commonshade.asia/opportunities/opp-climafii-india-cohort3-2027/) Open · Accelerator or support programme
+- [10th Global District Energy Climate Awards 2027](https://commonshade.asia/opportunities/opp-gdeca-2027/) Open · Prize or challenge
 
-[Open calls on this topic](https://beattheheat.asia/opportunities/?view=funding&theme=cooling) · [The funding landscape](https://beattheheat.asia/heat-economy/money/#landscape) · [Jobs and consultancies](https://beattheheat.asia/opportunities/?view=jobs)
+[Open calls on this topic](https://commonshade.asia/opportunities/?view=funding&theme=cooling) · [The funding landscape](https://commonshade.asia/heat-economy/money/#landscape) · [Jobs and consultancies](https://commonshade.asia/opportunities/?view=jobs)
 
 ---
-Human edition: https://beattheheat.asia/cooling-options/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cooling-options/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

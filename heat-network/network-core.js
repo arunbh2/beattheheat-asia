@@ -8,12 +8,12 @@
   else root.HNCore = factory();
 }(typeof self !== "undefined" ? self : this, function () {
   "use strict";
-  // South and Southeast Asia, the region this site covers, in alphabetical order
+  // South and Southeast Asia, where most of the evidence is from today (data/site/coverage.json), in alphabetical order
   const REGION = [["AF", "Afghanistan"], ["BD", "Bangladesh"], ["BT", "Bhutan"], ["BN", "Brunei"], ["KH", "Cambodia"], ["IN", "India"], ["ID", "Indonesia"], ["LA", "Laos"], ["MY", "Malaysia"], ["MV", "Maldives"],
     ["MM", "Myanmar"], ["NP", "Nepal"], ["PK", "Pakistan"], ["PH", "Philippines"], ["SG", "Singapore"], ["LK", "Sri Lanka"], ["TH", "Thailand"], ["TL", "Timor-Leste"], ["VN", "Viet Nam"]];
   const BEYOND = [["AU", "Australia"], ["CN", "China"], ["GR", "Greece"], ["HK", "Hong Kong"], ["JP", "Japan"], ["SL", "Sierra Leone"]];
   const COUNTRY = Object.fromEntries(REGION.concat(BEYOND)), IN_REGION = new Set(REGION.map(c => c[0]));
-  const SCALE = { city: "One city or district", subnational: "One state or province", country: "One country", "multi-country": "Several countries", regional: "Across the region", global: "Global", unstated: "Place not stated in the listing" };
+  const SCALE = { city: "One city or district", subnational: "One state or province", country: "One country", "multi-country": "Several countries", regional: "Across a region", global: "Global", unstated: "Place not stated in the listing" };
   const TYPE = { government: "Government body", weather: "Weather service", health: "Health body", city: "City or district government", multilateral: "UN or multilateral body",
     network: "Network or alliance", redcross: "Red Cross or Red Crescent", ngo: "Non-profit organisation", worker: "Worker organisation", employer: "Employer",
     research: "Research body", finance: "Insurer, lender or finance body", funder: "Funder", company: "Company", standards: "Standards body", media: "Media" };
@@ -21,7 +21,7 @@
   const LINK = { work: "", home: "The link opens the organisation's homepage, not a page about its heat work.", third: "The link opens a page about this work published by someone else." };
   // place filter values beyond a country code
   const WIDE = "_wide", BEYOND_V = "_beyond", NONE = "_none";
-  const PLACE_EXTRA = [[WIDE, "Across the region or global"], [BEYOND_V, "Beyond the region"], [NONE, "Place not stated in the listing"]];
+  const PLACE_EXTRA = [[WIDE, "A whole region, or global"], [BEYOND_V, "Another country"], [NONE, "Place not stated in the listing"]];
 
   const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const norm = s => String(s || "").toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/[’']/g, "").replace(/[^a-z0-9]+/g, " ").trim();

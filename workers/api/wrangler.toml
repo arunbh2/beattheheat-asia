@@ -5,5 +5,12 @@ compatibility_date = "2025-12-01"
 compatibility_flags = ["nodejs_compat"]
 workers_dev = true
 
-# Once beattheheat.asia's DNS is on Cloudflare, uncomment to serve the API at its own address:
-# routes = [{ pattern = "api.beattheheat.asia", custom_domain = true }]
+# Request logs stay off: Cloudflare turns them on for new Workers, and they hold addresses, questions in the URL and client IPs.
+[observability]
+enabled = false
+
+# api.commonshade.asia is attached by a maintainer in Cloudflare (this Worker > Settings > Domains & Routes > Add > Custom Domain),
+# not here: a routes line would need a token that can also change the domain's own settings. Deploying leaves it in place.
+
+# After the site has moved and commonshade.asia is on Cloudflare, add this so /saved-work/ keeps answering there (see docs/site-origin.md):
+# { pattern = "commonshade.asia/saved-work*", zone_name = "commonshade.asia" }

@@ -125,7 +125,7 @@
     else if (t.getAttribute("data-act") === "print" || t.id === "fc-print") { fillSheet(); window.print(); }
     else if (t.getAttribute("data-act") === "save") save();
     else if (t.getAttribute("data-act") === "clear") clearAll();
-    else if (t.getAttribute("data-act") === "copy") { var txt = F.shareText(st.s, D, false); if (navigator.clipboard) navigator.clipboard.writeText(txt).then(function () { status("Copied, without your notes."); }, function () { status("This browser did not allow copying."); }); else status("This browser did not allow copying."); }
+    else if (t.getAttribute("data-act") === "copy") { var txt = F.shareText(st.s, D, false); (window.CSCopy ? CSCopy(txt) : Promise.reject()).then(function () { status("Copied, without your notes."); }, function () { status("This browser did not allow copying."); }); }
   });
   document.addEventListener("input", function (e) {
     var t = e.target, s = st.s;

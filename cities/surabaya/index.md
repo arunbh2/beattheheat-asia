@@ -1,6 +1,6 @@
 Title: Extreme heat in Surabaya: plans, cycles and who is at work | Common Shade
-Address: https://beattheheat.asia/cities/surabaya/
-Updated: 2026-12-23
+Address: https://commonshade.asia/cities/surabaya/
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
 > Indonesia’s second city, long known for its heat, which put in public parks where others put in buildings. Heat plan: no published city heat plan found.
@@ -13,9 +13,9 @@ City dossier · Indonesia
 
 Indonesia’s second city, long known for its heat, which put in public parks where others put in buildings. The evidence read here ties 2 vicious cycles to Surabaya: the dying-green loop, the green-displacement loop.
 
-[Explore options for Surabaya](https://beattheheat.asia/solutions/?city=surabaya)[Open on interactive map](https://beattheheat.asia/story/#city-surabaya)[Atlas view](https://beattheheat.asia/atlas/#city-surabaya)
+[Explore options for Surabaya](https://commonshade.asia/solutions/?city=surabaya)[Open on interactive map](https://commonshade.asia/story/#city-surabaya)[Atlas view](https://commonshade.asia/atlas/#city-surabaya)
 
-**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://commonshade.asia/glossary/#dryhumid).
 
 ## Heat today and the next three days
 
@@ -33,7 +33,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-surabaya). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://commonshade.asia/story/#city-surabaya). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 On this page
 
@@ -47,9 +47,9 @@ Sources: [BMKG (Indonesia's meteorology agency), 2024](https://www.bmkg.go.id/si
 
 ### Broad actions that could help
 
-Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://commonshade.asia/cooling-options/#measured).
 
-**Over the next few years:** [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) · [Green without pushing people out](https://beattheheat.asia/actions/#fairgreen)
+**Over the next few years:** [Keep city trees alive](https://commonshade.asia/actions/#keepgreen) · [Green without pushing people out](https://commonshade.asia/actions/#fairgreen)
 
 ## Options linked to the evidence for Surabaya
 
@@ -57,27 +57,27 @@ Broad planning actions that break the vicious cycles tied to this city, grouped 
 
 What needs checking here These options relate to the issue described here. Local suitability still needs checking.
 
-### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
+### [The dying-green loop](https://commonshade.asia/loops/#deadgreen)
 
 The city added public parks where others added buildings, and has seen cooling, economic and creative benefits. Source: [360info.org](https://360info.org/surabayas-antidote-to-the-rise-of-concrete-jungles/)
 
-- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees)
-- [Community maintenance arrangements backed by public/service support](https://beattheheat.asia/solutions/#nonphysical_community_maintenance)
-- [Blue-green river corridors and naturalised drainage landscapes](https://beattheheat.asia/solutions/#passive_bluegreen_corridors)
+- [Street trees and retained mature canopy](https://commonshade.asia/solutions/#passive_street_trees)
+- [Community maintenance arrangements backed by public/service support](https://commonshade.asia/solutions/#nonphysical_community_maintenance)
+- [Blue-green river corridors and naturalised drainage landscapes](https://commonshade.asia/solutions/#passive_bluegreen_corridors)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=surabaya&loop=deadgreen)
+[Explore 4 options](https://commonshade.asia/solutions/?city=surabaya&loop=deadgreen)
 
-### [The green-displacement loop](https://beattheheat.asia/loops/#greendisplace)
+### [The green-displacement loop](https://commonshade.asia/loops/#greendisplace)
 
 A policy report on Surabaya’s kampungs notes that greening and other cooling measures tend to benefit wealthier groups first, and looks at small-scale cooling for dense kampungs. Source: [kyoto.cseas.kyoto-u.ac.jp](https://kyoto.cseas.kyoto-u.ac.jp/wp-content/uploads/2025/03/FINAL20250214_G5GR.pdf)
 
-- [Women-led co-design and worker governance](https://beattheheat.asia/solutions/#nonphysical_women_led_codesign)
-- [Heat-vulnerability mapping linked to beneficiary targeting](https://beattheheat.asia/solutions/#nonphysical_vulnerability_targeting)
-- [Community maintenance arrangements backed by public/service support](https://beattheheat.asia/solutions/#nonphysical_community_maintenance)
+- [Women-led co-design and worker governance](https://commonshade.asia/solutions/#nonphysical_women_led_codesign)
+- [Heat-vulnerability mapping linked to beneficiary targeting](https://commonshade.asia/solutions/#nonphysical_vulnerability_targeting)
+- [Community maintenance arrangements backed by public/service support](https://commonshade.asia/solutions/#nonphysical_community_maintenance)
 
-[Explore 3 options](https://beattheheat.asia/solutions/?city=surabaya&loop=greendisplace)
+[Explore 3 options](https://commonshade.asia/solutions/?city=surabaya&loop=greendisplace)
 
-[See all 6 options linked to Surabaya](https://beattheheat.asia/solutions/?city=surabaya) · [Start a plan for Surabaya](https://beattheheat.asia/plan/#review-solutions?city=surabaya) · [Browse all solutions](https://beattheheat.asia/solutions/)
+[See all 6 options linked to Surabaya](https://commonshade.asia/solutions/?city=surabaya) · [Start a plan for Surabaya](https://commonshade.asia/plan/#review-solutions?city=surabaya) · [Browse all solutions](https://commonshade.asia/solutions/)
 
 ## Heat and El Niño in the news: Surabaya
 
@@ -85,7 +85,7 @@ Headlines that name Surabaya and speak of heat or El Niño, in English or the ci
 
 Not found yet: no headline in the last two weeks names Surabaya and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
-List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+List last changed 2026-12-06. Checked every six hours. [All heat news](https://commonshade.asia/news/).
 
 How headlines are found
 
@@ -97,13 +97,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- Rain in the last 30 days420.1 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days24.6 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- Highest vapour pressure deficit, last 7 days2.38 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.141 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- Rain in the last 30 days533.2 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days25.5 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days2.06 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.212 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
 - River flow at the nearest model river cellNot availableThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 22 December 2026; soil moisture for 22 December 2026 (it is published a few days behind); river flow for 23 December 2026.
+Weather to 30 December 2026; soil moisture for 30 December 2026 (it is published a few days behind); river flow for 31 December 2026.
 
 What these figures are not
 
@@ -115,9 +115,9 @@ Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river b
 
 ### Local reports
 
-No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://beattheheat.asia/join/).
+No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://commonshade.asia/join/).
 
-Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://beattheheat.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/).
+Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://commonshade.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/).
 
 ## What open maps show, and miss, in Surabaya
 
@@ -139,7 +139,7 @@ Data source & OpenStreetMap tags
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses
 
@@ -153,40 +153,40 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/)
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
-[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/#osm-places).
 
 ## Vicious cycles the evidence ties to Surabaya
 
-### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
+### [The dying-green loop](https://commonshade.asia/loops/#deadgreen)
 
-- City trees and parks die [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) (between Urban heat islands and City trees and parks die)
+- City trees and parks die [Keep city trees alive](https://commonshade.asia/actions/#keepgreen) (between Urban heat islands and City trees and parks die)
 
 The city added public parks where others added buildings, and has seen cooling, economic and creative benefits. Source: [360info.org](https://360info.org/surabayas-antidote-to-the-rise-of-concrete-jungles/)
 
-Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees. [Follow it on the map](https://beattheheat.asia/story/#loop-deadgreen).
+Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees. [Follow it on the map](https://commonshade.asia/story/#loop-deadgreen).
 
-### [The green-displacement loop](https://beattheheat.asia/loops/#greendisplace)
+### [The green-displacement loop](https://commonshade.asia/loops/#greendisplace)
 
-- Deepening inequality [Green without pushing people out](https://beattheheat.asia/actions/#fairgreen) (between Green space follows wealth and Greening pushes people out)
+- Deepening inequality [Green without pushing people out](https://commonshade.asia/actions/#fairgreen) (between Green space follows wealth and Greening pushes people out)
 
 A policy report on Surabaya’s kampungs notes that greening and other cooling measures tend to benefit wealthier groups first, and looks at small-scale cooling for dense kampungs. Source: [kyoto.cseas.kyoto-u.ac.jp](https://kyoto.cseas.kyoto-u.ac.jp/wp-content/uploads/2025/03/FINAL20250214_G5GR.pdf)
 
-Green space follows wealth. When greening reaches poorer districts without protection, rents rise, residents are pushed into hotter housing, and the gap grows. [Follow it on the map](https://beattheheat.asia/story/#loop-greendisplace).
+Green space follows wealth. When greening reaches poorer districts without protection, rents rise, residents are pushed into hotter housing, and the gap grows. [Follow it on the map](https://commonshade.asia/story/#loop-greendisplace).
 
 ## Recently updated here
 
 - Support for the Southeast Asia Heat Health Hub’s next stage (added in the October 2026 update)
 
-Every change is checked before it appears. [What changed this month](https://beattheheat.asia/whats-new/) · [Corrections](https://beattheheat.asia/corrections/)
+Every change is checked before it appears. [What changed this month](https://commonshade.asia/whats-new/) · [Corrections](https://commonshade.asia/corrections/)
 
 ## Who heat hits hardest here
 
-- [People in informal settlements](https://beattheheat.asia/who-is-at-risk/#settlements)
-- [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
+- [People in informal settlements](https://commonshade.asia/who-is-at-risk/#settlements)
+- [Workers in heat-exposed jobs](https://commonshade.asia/who-is-at-risk/#workers)
 
 ## The national picture
 
-Plans and law, warnings, rules for heat at work, cooling, money and other cities in Indonesia: [the Indonesia country snapshot](https://beattheheat.asia/countries/indonesia/).
+Plans and law, warnings, rules for heat at work, cooling, money and other cities in Indonesia: [the Indonesia country snapshot](https://commonshade.asia/countries/indonesia/).
 
 ## What to check locally
 
@@ -205,31 +205,31 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=surabaya)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=surabaya)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
-No checked record for this place yet; the records describe what has been found, not the place.Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+No checked record for this place yet; the records describe what has been found, not the place.Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://commonshade.asia/heat-economy/work-it-through/)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
 13 businesses work in Indonesia
 
-- [Arashi - fans](https://beattheheat.asia/heat-economy/businesses/arashi/) Established company
-- [Coldspace](https://beattheheat.asia/heat-economy/businesses/coldspace/) Small or medium business
-- [Cosmos - air coolers](https://beattheheat.asia/heat-economy/businesses/cosmos-id/) Established company
-- [Gree Indonesia](https://beattheheat.asia/heat-economy/businesses/gree-id/) Established company
-- [Igloo - weather index insurance](https://beattheheat.asia/heat-economy/businesses/igloo/) Start-up
-- [Kaer](https://beattheheat.asia/heat-economy/businesses/kaer/) Small or medium business
-- [Miyako - fans](https://beattheheat.asia/heat-economy/businesses/miyako/) Established company
-- [Paxel - cold-chain services](https://beattheheat.asia/heat-economy/businesses/paxel/) Small or medium business
-- [Polytron - air conditioning and fans](https://beattheheat.asia/heat-economy/businesses/polytron/) Established company
-- [Recoolit](https://beattheheat.asia/heat-economy/businesses/recoolit/) Start-up
-- [Sharp Indonesia - air conditioning](https://beattheheat.asia/heat-economy/businesses/sharp-id/) Established company
-- [Superkul](https://beattheheat.asia/heat-economy/businesses/superkul/) Start-up
-- [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/) Established company
+- [Arashi - fans](https://commonshade.asia/heat-economy/businesses/arashi/) Established company
+- [Coldspace](https://commonshade.asia/heat-economy/businesses/coldspace/) Small or medium business
+- [Cosmos - air coolers](https://commonshade.asia/heat-economy/businesses/cosmos-id/) Established company
+- [Gree Indonesia](https://commonshade.asia/heat-economy/businesses/gree-id/) Established company
+- [Igloo - weather index insurance](https://commonshade.asia/heat-economy/businesses/igloo/) Start-up
+- [Kaer](https://commonshade.asia/heat-economy/businesses/kaer/) Small or medium business
+- [Miyako - fans](https://commonshade.asia/heat-economy/businesses/miyako/) Established company
+- [Paxel - cold-chain services](https://commonshade.asia/heat-economy/businesses/paxel/) Small or medium business
+- [Polytron - air conditioning and fans](https://commonshade.asia/heat-economy/businesses/polytron/) Established company
+- [Recoolit](https://commonshade.asia/heat-economy/businesses/recoolit/) Start-up
+- [Sharp Indonesia - air conditioning](https://commonshade.asia/heat-economy/businesses/sharp-id/) Established company
+- [Superkul](https://commonshade.asia/heat-economy/businesses/superkul/) Start-up
+- [V-KOOL window films](https://commonshade.asia/heat-economy/businesses/v-kool/) Established company
 
-No record names this city; these are listed for Indonesia as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=id) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+No record names this city; these are listed for Indonesia as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://commonshade.asia/heat-economy/businesses/?country=id) · [What the market has not built yet](https://commonshade.asia/heat-economy/businesses/#not-built)
 
 ## Read on the newest pages
 
@@ -246,26 +246,26 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** Indonesia's rule is a duty rather than a fixed share of profit; how much is spent is left to the company's plan and its sense of what is proper and fair.
 
-[Prepare a CSR proposal for heat in Indonesia](https://beattheheat.asia/understand/csr/?c=id#prepare) · [Read Indonesia's rules](https://beattheheat.asia/understand/csr/#c-id) (3 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Indonesia](https://commonshade.asia/understand/csr/?c=id#prepare) · [Read Indonesia's rules](https://commonshade.asia/understand/csr/#c-id) (3 more lines on the page). Not legal, tax or financial advice.
 
-**Find tools for this decision.** Official warnings, heat risk and cooler places in Indonesia: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=ID)
+**Find tools for this decision.** Official warnings, heat risk and cooler places in Indonesia: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://commonshade.asia/heat-tools/?country=ID)
 
-**Who is already working here.** Organisations whose listed heat work is in Indonesia, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=ID)
+**Who is already working here.** Organisations whose listed heat work is in Indonesia, by the part each plays. [The heat network](https://commonshade.asia/heat-network/?country=ID)
 
 ## What is moving here
 
 Developments in Indonesia tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
-- [Support for the Southeast Asia Heat Health Hub's next stage](https://beattheheat.asia/signals/#sig-sea-heat-health-hub-2026) Funded, original checked · latest development 8 October 2026
-- [Indonesia adopts a climate action plan for the health sector](https://beattheheat.asia/signals/#sig-indonesia-health-climate-action-plan-2025) Adopted, original checked · latest development 22 January 2026
-- [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
-- [Indonesia raises its minimum efficiency standard for air conditioners](https://beattheheat.asia/signals/#sig-indonesia-ac-meps-2023) Adopted, original checked · latest development 23 October 2023
+- [Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard](https://commonshade.asia/signals/#sig-indonesia-heat-warning-dashboard-2026) Announced, reported · latest development 19 December 2026
+- [Makassar works out how a heat-health plan could become city regulation](https://commonshade.asia/signals/#sig-makassar-heat-health-plan-2026) Announced, reported · latest development 14 December 2026
+- [Support for the Southeast Asia Heat Health Hub's next stage](https://commonshade.asia/signals/#sig-sea-heat-health-hub-2026) Funded, original checked · latest development 8 October 2026
+- [Indonesia adopts a climate action plan for the health sector](https://commonshade.asia/signals/#sig-indonesia-health-climate-action-plan-2025) Adopted, original checked · latest development 22 January 2026
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=indonesia) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 6 for Indonesia on Signals](https://commonshade.asia/signals/?place=indonesia) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -275,13 +275,13 @@ Gaps in the sources read so far for Surabaya. Each describes the record, not the
 - **Heat over time.** No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
 - **Already at work here.** Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city.
 
-Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+Who is at risk across the region: [who is at risk](https://commonshade.asia/who-is-at-risk/) · the [heat network](https://commonshade.asia/heat-network/).
 
-[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+[Know a verified local study, plan, or dataset? Share it](https://commonshade.asia/join/)
 
 Does this page feel right for Surabaya?
 
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+If something is missing or not quite right, [please tell us](https://commonshade.asia/corrections/). People who know a place help keep it accurate.
 
 ## Sources & data credits
 
@@ -304,7 +304,7 @@ Show every source and credit
 - [Indonesia Investments, 2020](https://www.indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311) indonesia-investments.com
 - [Ministry of Finance, Indonesia (JDIH), 2012](https://jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm) jdih.kemenkeu.go.id
 
-Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://commonshade.asia/sources/) · [How to cite this page](https://commonshade.asia/cite/)
 
 ---
-Human edition: https://beattheheat.asia/cities/surabaya/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/surabaya/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

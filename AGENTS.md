@@ -1,6 +1,6 @@
-# AGENTS.md: Common Shade (beattheheat.asia)
+# AGENTS.md: Common Shade
 
-The full instructions for working in this repository are in [CLAUDE.md](CLAUDE.md). Read it first.
+The rules for working in this repository are in [CLAUDE.md](CLAUDE.md), whichever tool you use. Read it first, then the page in [docs/](docs/README.md) for the part you are changing.
 
 ## Precedence
 

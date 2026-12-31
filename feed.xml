@@ -1,220 +1,220 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>What changed on Common Shade</title>
-  <subtitle>Each reviewed change to the free evidence base on extreme heat in South and Southeast Asia</subtitle>
-  <link href="https://beattheheat.asia/feed.xml" rel="self" type="application/atom+xml"/>
-  <link href="https://beattheheat.asia/growing/" rel="alternate" type="text/html"/>
+  <subtitle>Each reviewed change to the free, open evidence platform on extreme heat</subtitle>
+  <link href="https://commonshade.asia/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://commonshade.asia/growing/" rel="alternate" type="text/html"/>
   <id>https://beattheheat.asia/</id>
-  <updated>2026-12-23T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <rights>CC BY 4.0</rights>
   <entry>
+    <title>When a cooling measure helps, and when it can make a room hotter</title>
+    <link href="https://commonshade.asia/growing/#g-when-cooling-helps" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-when-cooling-helps</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>Insulation cooled one school when night air came in, and heated the same school when it did not. Cooling options now sets both sides next to each other for seven common measures.</summary>
+  </entry>
+  <entry>
+    <title>From a budget line to a cooler night</title>
+    <link href="https://commonshade.asia/growing/#g-plan-money-to-people" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-plan-money-to-people</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>A roof that has been painted is not yet a person protected. The plan page now asks what the city's other plans do to heat, and what record joins money spent to people kept safe.</summary>
+  </entry>
+  <entry>
+    <title>Keep a copy of what you saved here</title>
+    <link href="https://commonshade.asia/growing/#g-saved-work-backup" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-saved-work-backup</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Plans, saved cities, workbooks and notes live only in the reader's own browser. My Common Shade can now put them in one file, and bring them back in another browser or on another phone.</summary>
+  </entry>
+  <entry>
+    <title>From a village discussion to a plan, and back again</title>
+    <link href="https://commonshade.asia/growing/#g-cluster-plan" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-cluster-plan</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>One page helps a meeting leave with a single next step and a list of what nobody knows yet. The other goes back after the work is finished and counts who still goes without, hamlet by hamlet.</summary>
+  </entry>
+  <entry>
+    <title>A month of heat news you can read in five minutes</title>
+    <link href="https://commonshade.asia/growing/#g-signals-december-2026" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-signals-december-2026</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>Signals now opens with December 2026: what changed, for whom, and what is still unproven. Each month keeps its own page, so a year from now a reader can see what was promised and what followed.</summary>
+  </entry>
+  <entry>
     <title>A name for the place where people queue</title>
-    <link href="https://beattheheat.asia/growing/#g-taxonomy-waiting-place" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-taxonomy-waiting-place" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-taxonomy-waiting-place</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <summary>The heat taxonomy can now name a clinic queue, an estimate of excess deaths and the level at which a public warning is issued. Searching &quot;satellite&quot;, &quot;airflow&quot; or &quot;heat alert&quot; leads somewhere, and &quot;exposure&quot; asks which meaning you want.</summary>
   </entry>
   <entry>
     <title>Where will the water and shade come from?</title>
-    <link href="https://beattheheat.asia/growing/#g-land-water-heat" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-land-water-heat" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-land-water-heat</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <summary>Five short paths, for a market, a clinic, a pond, a farm and shared land, each end with a one-page field brief. In parts of India a public map can show the wider area; everywhere, the next step is to ask who supplies the site and walk it together.</summary>
   </entry>
   <entry>
     <title>What is changing for you?</title>
-    <link href="https://beattheheat.asia/growing/#g-what-is-changing" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-what-is-changing" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-what-is-changing</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <summary>For someone who has noticed a change and isn’t sure why: water, work, sleep, study, food or a bill. It offers at most two possible connections at a time, takes back what doesn’t fit and ends with one question to ask, aloud or on paper.</summary>
   </entry>
   <entry>
     <title>When the rains fail</title>
-    <link href="https://beattheheat.asia/growing/#g-when-the-rains-fail" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-when-the-rains-fail" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-when-the-rains-fail</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <summary>This follows a dry season from the sky to the soil, the feed store and a loan, and lets a reader rule drought out. Beside it are a year in the life of three made-up families and what public records can and can’t establish about places in eleven districts of Maharashtra.</summary>
   </entry>
   <entry>
     <title>Will it work here?</title>
-    <link href="https://beattheheat.asia/growing/#g-will-it-work-here" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-will-it-work-here" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-will-it-work-here</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <summary>A repaired tank, a fodder bank, a women’s food business and a solar pump have each helped somewhere and stood unused somewhere else. This finds the question that could change the plan, keeps disagreement in view and sets a cheaper step beside each one.</summary>
   </entry>
   <entry>
     <title>Can the money reach the right people in time?</title>
-    <link href="https://beattheheat.asia/growing/#g-money-in-time" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-money-in-time" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-money-in-time</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <summary>Help that comes after the bill falls due can leave a family short even when the year adds up. One page follows a made-up family through two dry seasons, and the other asks, for four village plans, which part is missing and which office to ask.</summary>
   </entry>
   <entry>
     <title>What busier clinics say about a heat alert</title>
-    <link href="https://beattheheat.asia/growing/#g-heat-alerts-san-diego" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-heat-alerts-san-diego" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-heat-alerts-san-diego</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <summary>A 2026 study in San Diego County found slightly more emergency visits on days with a heat alert. It cannot say whether the heat did it or people acted on the message, and it now stands beside eight others.</summary>
   </entry>
   <entry>
     <title>Every section, drawn in the map's language</title>
-    <link href="https://beattheheat.asia/growing/#g-visual-families-2026-12" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-visual-families-2026-12" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-visual-families-2026-12</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <summary>Seventeen places heat reaches now have a drawing of their own. Each cycle shows where it runs on the map, the cities have a map, and long lists read as lines rather than boxes.</summary>
   </entry>
   <entry>
     <title>The homepage, drawn around the map</title>
-    <link href="https://beattheheat.asia/growing/#g-homepage-map-2026-12" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-homepage-map-2026-12" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-homepage-map-2026-12</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <summary>The systems map now carries its own names, one path at a time, and the sector figures were drawn again. A reader on a small phone sees how one hot day reaches wages, clinics and homes.</summary>
   </entry>
   <entry>
     <title>Do heat warnings and plans save lives?</title>
-    <link href="https://beattheheat.asia/growing/#g-heat-health-evaluations" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-heat-health-evaluations" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-heat-health-evaluations</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <summary>Eight studies stand side by side: some found fewer deaths, some found none avoided. The warning check now also asks who can say go, how many hours are left, and who gets the message and cannot act on it.</summary>
   </entry>
   <entry>
     <title>Can they wait in the shade and keep their turn?</title>
-    <link href="https://beattheheat.asia/growing/#g-clinic-queue" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-clinic-queue" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-clinic-queue</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <summary>Shade beside a clinic helps only if moving into it does not cost someone their place. The queue check now starts there, and has room for a look before and after a change.</summary>
   </entry>
   <entry>
     <title>A famous number, with its range</title>
-    <link href="https://beattheheat.asia/growing/#g-ahmedabad-range" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-ahmedabad-range" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-ahmedabad-range</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <summary>Ahmedabad's plan is often said to avoid 1,190 deaths a year; the estimate runs from 162 to 2,218, and other reasons were not ruled out. Pages and three films now say so.</summary>
   </entry>
   <entry>
     <title>Beyond Ahmedabad, do plans save lives?</title>
-    <link href="https://beattheheat.asia/growing/#g-q-hap-outcomes-2026-12-22" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-q-hap-outcomes-2026-12-22" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-q-hap-outcomes-2026-12-22</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <summary>Evaluations outside South Asia disagree with one another. None was found for a second Indian city.</summary>
   </entry>
   <entry>
     <title>The night before the clinic</title>
-    <link href="https://beattheheat.asia/growing/#g-q-night-recovery-2026-12-22" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-q-night-recovery-2026-12-22" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-q-night-recovery-2026-12-22</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <summary>In Hong Kong the hottest nights are linked with more hospital stays in the days after. Nobody measured the bedrooms.</summary>
   </entry>
   <entry>
     <title>What the evidence connects</title>
-    <link href="https://beattheheat.asia/growing/#g-evidence-connects" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-evidence-connects" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-evidence-connects</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <summary>On the pages about market shade and early action in Dhaka, a reader now sees what one checked source established, what it does not show, and one useful next step.</summary>
   </entry>
   <entry>
     <title>Required and listed measures, told apart in Singapore</title>
-    <link href="https://beattheheat.asia/growing/#g-singapore-breaks" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-singapore-breaks" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-singapore-breaks</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <summary>The Singapore card on heat at work now says which measure the ministry marks as a requirement and which it lists without that mark.</summary>
   </entry>
   <entry>
     <title>Six studies from South Asia's hot seasons</title>
-    <link href="https://beattheheat.asia/growing/#g-review-queue-studies" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-review-queue-studies" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-review-queue-studies</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <summary>Brick molders in West Bengal, daily earners in Punjab, a hospital in Karachi. In Punjab people worked fewer hours in the heat and said they could not afford to stop; in Kolkata a study looked for more road deaths and found none.</summary>
   </entry>
   <entry>
     <title>Nepal's 2026 plan for heat and drought</title>
-    <link href="https://beattheheat.asia/growing/#g-nepal-heat-plan-2026" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-nepal-heat-plan-2026" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-nepal-heat-plan-2026</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <summary>The plan now reaches beyond health to schools, farms and infrastructure. The report that describes it finds little guidance on who pays.</summary>
   </entry>
   <entry>
     <title>Search in the heat taxonomy says what it left out</title>
-    <link href="https://beattheheat.asia/growing/#g-search-left-out" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-search-left-out" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-search-left-out</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <summary>A question such as &quot;shade rather than cool roofs&quot; now leaves cool roofs out of the matches and says so, and the evidence map counts each study once even where it sits on two cycles.</summary>
   </entry>
   <entry>
     <title>The story now follows a patch of shade</title>
-    <link href="https://beattheheat.asia/growing/#g-story-shade-moves" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-story-shade-moves" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-story-shade-moves</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <summary>A bus stop roof shades the queue in the morning and an empty pavement at three. The five acts ask who can get out of the sun, who holds the next decision, and what a team could go and check.</summary>
   </entry>
   <entry>
     <title>Thirty more things the evidence connects</title>
-    <link href="https://beattheheat.asia/growing/#g-evidence-statements-30" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-evidence-statements-30" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-evidence-statements-30</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <summary>City, country and solution pages now show what one checked source established and what it leaves open: roofs coated in Ahmedabad and Hyderabad, homes hotter indoors than out in a Kolkata slum, and home visits about heat in Karachi, after which deaths did not differ significantly.</summary>
   </entry>
   <entry>
     <title>What studies since 2021 add on heat and health</title>
-    <link href="https://beattheheat.asia/growing/#g-study-updates" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-study-updates" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-study-updates</id>
     <updated>2026-12-21T00:00:00Z</updated>
     <summary>Two review papers were followed to their sources and to the works that cite them, so the page on how heat harms health now shows what later studies add or narrow. Lines on hot nights in a Kolkata slum, vaccination on hot days in Sindh and water and toilets for workers in Dhaka join the pages on home, care and rest.</summary>
   </entry>
   <entry>
     <title>Heat and clinics</title>
-    <link href="https://beattheheat.asia/growing/#g-q-clinic-load-2026-12-21" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-q-clinic-load-2026-12-21" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-q-clinic-load-2026-12-21</id>
     <updated>2026-12-21T00:00:00Z</updated>
     <summary>In Sindh, fewer children were vaccinated on hot days, most of all where vaccinators travel to families, so heat also takes away care that is not about heat.</summary>
   </entry>
   <entry>
     <title>Does prevention pay</title>
-    <link href="https://beattheheat.asia/growing/#g-q-prevention-pays-2026-12-21" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-q-prevention-pays-2026-12-21" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-q-prevention-pays-2026-12-21</id>
     <updated>2026-12-21T00:00:00Z</updated>
     <summary>A review of 17 economic evaluations found that warning systems most consistently returned more than they cost, while greening and reflective surfaces were mixed. Most of the evaluations are models.</summary>
   </entry>
   <entry>
     <title>Recovering at night</title>
-    <link href="https://beattheheat.asia/growing/#g-q-night-recovery-2026-12-21" rel="alternate" type="text/html"/>
+    <link href="https://commonshade.asia/growing/#g-q-night-recovery-2026-12-21" rel="alternate" type="text/html"/>
     <id>https://beattheheat.asia/growing/#g-q-night-recovery-2026-12-21</id>
     <updated>2026-12-21T00:00:00Z</updated>
     <summary>Monitors worn by older residents of a Kolkata slum recorded hotter air indoors than out, most of all at night, and a global review links heat to poorer sleep.</summary>
-  </entry>
-  <entry>
-    <title>Does heat strain build up</title>
-    <link href="https://beattheheat.asia/growing/#g-q-strain-builds-2026-12-21" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-q-strain-builds-2026-12-21</id>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <summary>Five closely controlled studies saw no build-up in the body over consecutive hot work days, and none followed people home. The question of recovery is now on the agenda.</summary>
-  </entry>
-  <entry>
-    <title>Seven heat checks to fill in, on screen or on paper</title>
-    <link href="https://beattheheat.asia/growing/#g-heat-checks" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-heat-checks</id>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <summary>Seven short checks sit where the question comes up: a power cut, a warning, a paid break, a queue in the sun, a season, an insurance payment and a budget line. Each keeps two answers apart that are easy to merge, such as a machine bought and a room that stays cool.</summary>
-  </entry>
-  <entry>
-    <title>What eight groups of institutions add on heat</title>
-    <link href="https://beattheheat.asia/growing/#g-institutions-read" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-institutions-read</id>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <summary>The heat work of C40 Cities, UNEP, the Red Cross and Red Crescent, the World Bank, ILO, WRI, CGIAR and insurance bodies was read for what it adds to pages already here. New lines cover roofs in Chandrapur, girls' schooling in rural Bangladesh, and a housing loan whose heat part has no price.</summary>
-  </entry>
-  <entry>
-    <title>Heat and school</title>
-    <link href="https://beattheheat.asia/growing/#g-q-classroom-heat-2026-12-21" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-q-classroom-heat-2026-12-21</id>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <summary>Days above 36°C are linked with girls in rural Bangladesh missing school for work at home. A cooler classroom answers only part of that.</summary>
-  </entry>
-  <entry>
-    <title>Cooler homes, measured</title>
-    <link href="https://beattheheat.asia/growing/#g-q-cooling-package-2026-12-21" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-q-cooling-package-2026-12-21</id>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <summary>A short test in lived-in Indonesian homes measured what foil under a roof does. Sleep, strain and bills are the next things to measure.</summary>
   </entry>
 </feed>

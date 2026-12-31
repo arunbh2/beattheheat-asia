@@ -59,7 +59,7 @@ ok(CORE.clean({ c: "xx", a: "water", i: "ngo" }, DATA).c === "" && !CORE.pick(DA
   const n = CORE.note(DATA, r, true), k = CORE.checklist(DATA, r, true);
   ok(n.startsWith("# ") && n.includes(W.NOT_ADVICE) && n.includes(W.NOTE.reading) && r.rules.every(l => n.includes(l.text)), "the concept note carries the not-advice note, the picked lines and the labelled reading");
   ok(k.includes("- [ ] ") && k.includes(W.NOT_ADVICE), "the checklist is a list of boxes under the not-advice note"); }
-// Phase 2 of briefs/csr-100x-prompt.md: the workbook. Arithmetic on the reader's own figures only: nothing filled in,
+// Phase 2: the workbook. Arithmetic on the reader's own figures only: nothing filled in,
 // nothing converted, a bad figure refused rather than guessed, and the years with no payer named said so.
 { const P = CORE.plan;
   const e = P({}, DATA);
@@ -80,7 +80,7 @@ ok(CORE.clean({ c: "xx", a: "water", i: "ngo" }, DATA).c === "" && !CORE.pick(DA
   ok(CORE.clean({ r: "judge" }, DATA).r === "seek" && CORE.clean({ r: "read" }, DATA).r === "read", "the role is one of the two offered, preparing by default"); }
 ok(!/\b(score|rank(ed|ing)?|best|worst|eligible for)\b/i.test(JSON.stringify(DATA.words)), "the tool's words carry no score, ranking or eligibility verdict");
 
-// Phase 1 of briefs/csr-100x-prompt.md: four common questions per country, answered only from shown lines; otherwise
+// Phase 1: four common questions per country, answered only from shown lines; otherwise
 // "Not found in the sources read", which the page says describes the lines read, not the rules
 { const bad = [], shownAll = new Set(T.gate(all).shown);
   for (const code of codes) { const ans = T.answers(code), c = T.COUNTRIES[code];
@@ -105,7 +105,7 @@ const full = read("llms-full.txt"), md = T.md();
 ok(full.includes(md.split("\n").slice(0, 4).join("\n")) && T.gate(all).shown.every(c => full.includes(c.text)), "llms-full.txt carries the same words", BUILD);
 ok(read("llms.txt").includes("/understand/csr/"), "listed in llms.txt");
 
-// Phases 3 and 4 of briefs/csr-100x-prompt.md: "Company giving rules here" on country and city pages, the page's
+// Phases 3 and 4: "Company giving rules here" on country and city pages, the page's
 // "In short", printed sheet and feed (tools/build-page-follow.js), and Signals records under the topic "csr"
 { const regions = require("./open-data/regions.json").countries, cities = JSON.parse(read("data/core/LIVE_CITIES.json"));
   const names = Object.fromEntries(Object.entries(T.COUNTRIES).map(([k, c]) => [c.name, k]));

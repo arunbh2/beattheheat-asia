@@ -10,7 +10,7 @@
 // test, not proven measures. Nothing is ranked or scored, and no person is named.
 "use strict";
 const G = require("./source-gate.js");
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 
 const PAGE = { slug: "community-cooling-spaces", title: "Community cooling spaces: a masterclass in cool hours" };
 

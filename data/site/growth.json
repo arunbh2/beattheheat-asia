@@ -2907,7 +2907,7 @@
    "effort": {
     "asked": "How hot will it feel to work outdoors in this city today and over the next three days, and what is that based on?",
     "inbox": "data/inbox/2026-11-city-heat",
-    "dropped": "research/2026-11/city-heat/BUILD_BRIEF.md",
+    "record": "research/2026-11/city-heat/README.md",
     "open": "Whether a fuller method that also uses sun and wind can be added without a new service."
    },
    "pages": [
@@ -2953,7 +2953,7 @@
    "effort": {
     "asked": "What is heat doing in India's big cities beyond Delhi, Mumbai and Ahmedabad, and what plans are in place?",
     "inbox": "data/inbox/2026-11-city-heat",
-    "dropped": "research/2026-11/city-heat/batches.json",
+    "record": "research/2026-11/city-heat/README.md",
     "open": "Whether Kolkata, Chennai and Hyderabad publish city heat action plans of their own."
    },
    "pages": [
@@ -2999,7 +2999,7 @@
    "effort": {
     "asked": "What is heat doing in big cities beyond the capitals, and what plans are in place?",
     "inbox": "data/inbox/2026-11-city-heat",
-    "dropped": "research/2026-11/city-heat/batches.json",
+    "record": "research/2026-11/city-heat/README.md",
     "open": "Whether Quezon City's heat action team publishes a city heat action plan, and whether Chiang Mai's haze plans come to cover heat."
    },
    "pages": [
@@ -3047,7 +3047,7 @@
    "effort": {
     "asked": "Inside a city, where do many people, and many older people, live with little park space, much built-up ground and few hospitals nearby?",
     "inbox": "data/inbox/2026-11-city-heat",
-    "dropped": "research/2026-11/city-heat/BUILD_BRIEF.md",
+    "record": "research/2026-11/city-heat/README.md",
     "open": "Hanoi is held back until its city and district outlines line up; which other cities have open outlines good enough to repeat this."
    },
    "pages": [
@@ -3153,7 +3153,7 @@
    "effort": {
     "asked": "Has this city's own heat changed over the past thirty years, by a measure a reader can check?",
     "inbox": "data/inbox/2026-11-city-heat",
-    "dropped": "research/2026-11/city-heat/BUILD_BRIEF.md",
+    "record": "research/2026-11/city-heat/README.md",
     "open": "Which other cities have a station record complete enough to repeat this."
    },
    "pages": [
@@ -3210,7 +3210,7 @@
    "effort": {
     "asked": "Which cities have a station record long and steady enough to show how their heat has changed?",
     "inbox": "data/inbox/2026-11-city-heat",
-    "dropped": "research/2026-11/city-heat/BUILD_BRIEF.md",
+    "record": "research/2026-11/city-heat/README.md",
     "open": "Records for Ahmedabad, Chattogram, Colombo, Dhaka, Kathmandu, Phnom Penh, Quezon City and Surabaya; whether national weather services publish longer series than NOAA holds."
    },
    "pages": [
@@ -3308,7 +3308,7 @@
    "effort": {
     "asked": "What does a monthly briefing on heat need, so a reader can trust it, trace it and act on it?",
     "inbox": "data/inbox/2026-10",
-    "dropped": "research/2026-11/sof-rebuild/README.md",
+    "record": "research/2026-11/sof-rebuild/README.md",
     "open": "The Philippines advisory texts behind the November edition have not been located; the edition says so."
    },
    "pages": [
@@ -3363,7 +3363,7 @@
    "effort": {
     "asked": "Does reporting on heat follow protection from a named responsibility, through money and delivery, to results?",
     "inbox": "research/2026-10/media/pilot",
-    "dropped": "research/2026-11/media-rebuild/README.md",
+    "record": "research/2026-11/media-rebuild/README.md",
     "open": "A speaker's review of each translated headline (the review sheet is published), a human second coder (a protocol is proposed, not scheduled), and the pilot's original codebook (working definitions as applied are published instead)."
    },
    "pages": [
@@ -4308,7 +4308,7 @@
    "effort": {
     "asked": "Where can someone contribute to heat resilience, and what is genuinely open to them now?",
     "inbox": "data/inbox/2026-11-funding-opps",
-    "dropped": "research/2026-11/opportunities/review-2026-11-28.json",
+    "record": "research/2026-11/opportunities/review-2026-11-28.json",
     "open": "Organisations whose opportunity pages need a login, JavaScript or a person to read; national-language listings; government procurement portals; an approved app name for ReliefWeb jobs."
    },
    "pages": [
@@ -4358,7 +4358,7 @@
    "effort": {
     "asked": "What would allow a valuable local practice to remain usable as heat intensifies, and who needs to support that?",
     "inbox": "data/inbox/2026-11-living-knowledge",
-    "dropped": "research/2026-11/living-knowledge/screening.json",
+    "record": "research/2026-11/living-knowledge/screening.json",
     "open": "Local-language searches; traditional houses in Malaysia, Indonesia and the Philippines in journals not read in full; measured effects of any local practice on people's heat strain; findings on women's adaptation in pregnancy; community and expert review."
    },
    "pages": [
@@ -8323,6 +8323,11 @@
   {"id": "g-what-is-changing", "kind": "tool", "root": "practical", "added": "2026-12-23", "pr": 575, "title": "What is changing for you?", "why": "For someone who has noticed a change and isn’t sure why: water, work, sleep, study, food or a bill. It offers at most two possible connections at a time, takes back what doesn’t fit and ends with one question to ask, aloud or on paper.", "places": ["region"], "people": [], "topics": [], "review": "The words behind each study line were found in their sources. No family, community worker or translator has tried it yet.", "pages": [["/what-is-changing/", "What is changing for you?"], ["/print/what-is-changing-conversation-guide/", "Conversation guide to read aloud"], ["/print/what-i-want-to-understand/", "Blank sheet"]], "action": ["Start with what you’ve noticed", "/what-is-changing/"], "links": []},
   {"id": "g-when-the-rains-fail", "kind": "tool", "root": "practical", "added": "2026-12-23", "pr": 578, "title": "When the rains fail", "why": "This follows a dry season from the sky to the soil, the feed store and a loan, and lets a reader rule drought out. Beside it are a year in the life of three made-up families and what public records can and can’t establish about places in eleven districts of Maharashtra.", "places": ["india"], "people": [], "topics": [], "review": "The words behind each study line and order were found in their sources. No farmer, village assembly or field worker has tried it yet.", "pages": [["/when-the-rains-fail/", "When the rains fail"], ["/when-the-rains-fail/making-a-living/", "How a household makes a living"], ["/when-the-rains-fail/maharashtra/", "Maharashtra: what can we establish about a place?"]], "action": ["Follow one season", "/when-the-rains-fail/"], "links": []},
   {"id": "g-will-it-work-here", "kind": "tool", "root": "practical", "added": "2026-12-23", "pr": 581, "title": "Will it work here?", "why": "A repaired tank, a fodder bank, a women’s food business and a solar pump have each helped somewhere and stood unused somewhere else. This finds the question that could change the plan, keeps disagreement in view and sets a cheaper step beside each one.", "places": ["india"], "people": [], "topics": [], "review": "The words behind each study line were found in their sources. Nobody has used it in a real village meeting yet.", "pages": [["/plan/will-it-work-here/", "Will it work here?"], ["/print/community-inclusion-review/", "Who is missing? A community review"]], "action": ["Ask the first question", "/plan/will-it-work-here/"], "links": []},
-  {"id": "g-money-in-time", "kind": "tool", "root": "practical", "added": "2026-12-23", "pr": 582, "title": "Can the money reach the right people in time?", "why": "Help that comes after the bill falls due can leave a family short even when the year adds up. One page follows a made-up family through two dry seasons, and the other asks, for four village plans, which part is missing and which office to ask.", "places": ["india"], "people": [], "topics": [], "review": "The words behind each rule were found in their sources. No family, committee or office has tried either page yet.", "pages": [["/when-the-rains-fail/money-in-time/", "Can the money reach the right people in time?"], ["/when-the-rains-fail/who-can-act/", "Who can act?"], ["/print/funding-register/", "Register: who pays for which part"]], "action": ["Follow one late payment", "/when-the-rains-fail/money-in-time/"], "links": []}
+  {"id": "g-money-in-time", "kind": "tool", "root": "practical", "added": "2026-12-23", "pr": 582, "title": "Can the money reach the right people in time?", "why": "Help that comes after the bill falls due can leave a family short even when the year adds up. One page follows a made-up family through two dry seasons, and the other asks, for four village plans, which part is missing and which office to ask.", "places": ["india"], "people": [], "topics": [], "review": "The words behind each rule were found in their sources. No family, committee or office has tried either page yet.", "pages": [["/when-the-rains-fail/money-in-time/", "Can the money reach the right people in time?"], ["/when-the-rains-fail/who-can-act/", "Who can act?"], ["/print/funding-register/", "Register: who pays for which part"]], "action": ["Follow one late payment", "/when-the-rains-fail/money-in-time/"], "links": []},
+  {"id": "g-cluster-plan", "kind": "tool", "root": "practical", "added": "2026-12-26", "pr": 584, "title": "From a village discussion to a plan, and back again", "why": "One page helps a meeting leave with a single next step and a list of what nobody knows yet. The other goes back after the work is finished and counts who still goes without, hamlet by hamlet.", "places": ["india"], "people": [], "topics": [], "review": "The words behind each finding were found in their sources. Every plan and count shown is made up, and no village meeting has used either page yet.", "pages": [["/when-the-rains-fail/cluster-plan/", "What can we agree today?"], ["/when-the-rains-fail/recovery/", "Who is still going without?"], ["/print/cluster-meeting-guide/", "A guide for one meeting"]], "action": ["Start with one problem", "/when-the-rains-fail/cluster-plan/"], "links": []},
+  {"id": "g-signals-december-2026", "kind": "evidence", "root": "evidence", "added": "2026-12-26", "pr": 587, "title": "A month of heat news you can read in five minutes", "why": "Signals now opens with December 2026: what changed, for whom, and what is still unproven. Each month keeps its own page, so a year from now a reader can see what was promised and what followed.", "places": [], "people": [], "topics": [], "review": "Fifteen new records and four updated ones, each tied to words found in its source. Several rest on news reports, and say so. December stays open until a last search in January. No step was found for ten countries, which describes the sources read, not the places.", "pages": [["/signals/2026-12/", "December 2026 heat briefing"], ["/signals/", "Signals"]], "action": ["Read December", "/signals/2026-12/"], "links": []},
+  {"id": "g-saved-work-backup", "kind": "experience", "root": "practical", "added": "2026-12-27", "pr": 588, "title": "Keep a copy of what you saved here", "why": "Plans, saved cities, workbooks and notes live only in the reader's own browser. My Common Shade can now put them in one file, and bring them back in another browser or on another phone.", "places": [], "people": [], "topics": [], "review": "The file is made and read on the reader's own device, and nothing is sent anywhere. Restoring shows what would change first, and work already there stays unless the reader chooses to replace it.", "pages": [["/my/#backup", "My Common Shade"]], "action": ["Keep a copy", "/my/#backup"], "links": []},
+  {"id": "g-when-cooling-helps", "kind": "evidence", "root": "practical", "added": "2026-12-29", "pr": 610, "title": "When a cooling measure helps, and when it can make a room hotter", "why": "Insulation cooled one school when night air came in, and heated the same school when it did not. Cooling options now sets both sides next to each other for seven common measures.", "places": [], "people": [], "topics": [], "review": "Each figure comes from one building, shelter or study, and its words were found in the source. They show direction, not what another building will do", "pages": [["/cooling-options/#passive-when", "Cooling options by place"], ["/solutions/together/#school-roles", "Who does what in a school"]], "action": ["Check a measure", "/cooling-options/#passive-when"], "links": []},
+  {"id": "g-plan-money-to-people", "kind": "plan", "root": "practical", "added": "2026-12-29", "pr": 610, "title": "From a budget line to a cooler night", "why": "A roof that has been painted is not yet a person protected. The plan page now asks what the city's other plans do to heat, and what record joins money spent to people kept safe.", "places": [], "people": [], "topics": ["hap"], "review": "The questions were tried on plans in United States cities. Most benefit figures come from models, not from money counted after a hot season", "pages": [["/plan/#other-plans", "The city's other plans"], ["/plan/#money-to-people", "From money spent to people protected"], ["/heat-economic-risk/#benefit-figure", "How to read a benefit figure"]], "action": ["Ask the four questions", "/plan/#other-plans"], "links": []}
  ]
 }

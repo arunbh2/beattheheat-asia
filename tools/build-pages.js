@@ -2,8 +2,10 @@
 // How Common Shade sees heat, Cite and reuse, the 404 page, and the search index. Words come from data/site and
 // data/kb; build-nav.js then adds the shared header and footer. Run by build-static.js before build-nav.js.
 "use strict";
+const ORIGIN = require("./site-origin.js");
+const PLATFORM = require("./platform-text.js");   // what the platform is, and where its evidence is from today
 const fs = require("fs"), path = require("path"), vm = require("vm");
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 const NAV = require("./site-nav.js");
 const fillCounts = require("./nav-counts.js");   // {key} in nav.json becomes the count the page itself records
 const NAVJ = require("./nav-data.js")();
@@ -18,7 +20,9 @@ const KB_DIR = path.join(ROOT, "data", "kb");
 const KB = fs.existsSync(KB_DIR) ? fs.readdirSync(KB_DIR).filter(f => f.endsWith(".json") && !f.startsWith("_")).flatMap(f => JSON.parse(fs.readFileSync(path.join(KB_DIR, f), "utf8"))).filter(r => r.status === "current") : [];
 const KBID = Object.fromEntries(fs.existsSync(KB_DIR) ? fs.readdirSync(KB_DIR).filter(f => f.endsWith(".json") && !f.startsWith("_")).flatMap(f => JSON.parse(fs.readFileSync(path.join(KB_DIR, f), "utf8"))).map(r => [r.id, r]) : []);
 const srcOf = r => { const x = KBID[(r.sources || [])[0]]; return x ? [x.publisher ? `${x.publisher}: ${x.title}` : x.title, x.url] : null; };
-const PLACE = p => /^country-/.test(p) ? p.slice(8).split("-").map(w => w[0].toUpperCase() + w.slice(1)).join(" ").replace("Viet Nam", "Viet Nam") : { "region-asia": "Asia", "region-south-asia": "South Asia", "region-southeast-asia": "Southeast Asia", "region-global": "Global" }[p] || p.replace(/^city-/, "");
+// region names for a record's place, from the one list of what the evidence covers (data/site/coverage.json)
+const COVER = require("../data/site/coverage.json"), REGION_NAME = Object.fromEntries([...COVER.regions, ...COVER.wider].map(r => ["region-" + r.id, r.name]));
+const PLACE = p => /^country-/.test(p) ? p.slice(8).split("-").map(w => w[0].toUpperCase() + w.slice(1)).join(" ").replace("Viet Nam", "Viet Nam") : REGION_NAME[p] || p.replace(/^city-/, "");
 const MONTH = new Date().toLocaleDateString("en-GB", { month: "long", year: "numeric" });
 
 function page(slug, title, desc, body, extraHead = "") {
@@ -78,7 +82,7 @@ for (const g of NAVJ.groups) {
   const q = (require("../data/site/menu.json").groups[g.id] || {}).q;
   const leadLink = `<a class="hub-lead" href="${g.lead[0]}"><span class="eyebrow">Start with</span><b>${esc(g.lead[1])}</b><span>${esc(fillCounts(g.lead[2]))}</span><span class="hub-go">Open <span aria-hidden="true">→</span></span></a>`;
   const body = `${hero("", esc(g.h), esc(g.intro)).replace('<p class="eyebrow"></p>', "").replace('</h1>', `</h1>${q ? `<p class="cs-lead hub-q">${esc(q)}</p>` : ""}`)}
-    <section class="container hub">${/^(understand|act)$/.test(g.id) ? "\n      " + HUB_VIEW[g.id]() : ""}${g.id === "fund" ? "\n      " + (T => `<nav class="fund-tasks" aria-labelledby="fund-tasks-h"><p class="fund-tasks__line" id="fund-tasks-h">${esc(T.line)}</p><ol class="fund-tasks__list">${T.items.map(([u, t, d]) => `<li><a href="${esc(u)}"><b>${esc(t)}</b><span>${esc(d)}</span></a></li>`).join("")}</ol><p class="fund-tasks__also">${T.also.map(([u, t]) => `<a href="${esc(u)}">${esc(t)}</a>`).join(" · ")}</p></nav>`)(require("./funding-text.js").TASKS) : ""}
+    <section class="container hub">${/^(understand|act)$/.test(g.id) ? "\n      " + HUB_VIEW[g.id]() : ""}${g.id === "fund" ? "\n      " + (T => `<nav class="fund-tasks" aria-labelledby="fund-tasks-h"><p class="fund-tasks__line" id="fund-tasks-h">${esc(T.line)}</p><ol class="fund-tasks__list">${T.items.map(([u, t, d]) => `<li><a href="${esc(u)}"><b>${esc(t)}</b><span>${esc(d)}</span></a></li>`).join("")}</ol><p class="fund-tasks__also">${T.also.filter(x => require("./nav-data.js").shows(x[0])).map(([u, t]) => `<a href="${esc(u)}">${esc(t)}</a>`).join(" · ")}</p></nav>`)(require("./funding-text.js").TASKS) : ""}
       ${g.id === "evidence" || g.id === "fund" ? leadLink + "\n      " + HUB_VIEW[g.id]() : leadLink}
       <h2 class="hub-h">The core pages</h2>
       <ul class="hub-grid">${g.items.filter(i => i[3] === 1).map(card).join("")}</ul>
@@ -129,7 +133,7 @@ const STANDARDS = [
   ["Kept current, with history", "The knowledge base is updated monthly. Older figures are marked as superseded, not deleted, so changes can be traced."],
 ];
 write("approach", page("approach", "How Common Shade sees heat", "The ideas behind Common Shade, and the standards every page follows: sourced, honest about evidence, careful in tone, and kept current.",
-  `${hero("News and evidence", "How Common Shade sees heat", "A shared map for everyone working to protect people from extreme heat in South and Southeast Asia. These are the ideas it is built on, and the standards it holds itself to.")}
+  `${hero("News and evidence", "How Common Shade sees heat", `${PLATFORM.FOOTER} These are the ideas it is built on, and the standards it holds itself to.`)}
     <section class="container hub">
       <h2 class="hub-h">${["", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine"][IDEAS.length]} ideas</h2>
       <ol class="idea-list">${IDEAS.map(([h, p, u, t], i) => `<li><span class="path-n">${i + 1}</span><div><h3>${esc(h)}</h3><p>${esc(p)}</p><p class="path-read"><a href="${u}">${esc(t)} <span aria-hidden="true">→</span></a></p></div></li>`).join("")}</ol>
@@ -141,6 +145,9 @@ write("approach", page("approach", "How Common Shade sees heat", "The ideas behi
       <ul class="hub-grid hub-grid--plain">${SH.RESILIENCE.times.map(t => `<li class="std"><b>${esc(t.t)}</b><span>${esc(t.d)}</span></li>`).join("")}</ul>
       <p class="hub-p">${esc(SH.RESILIENCE.ask)}</p><ul class="hub-p">${SH.RESILIENCE.questions.map(q => `<li>${esc(q)}</li>`).join("")}</ul>
       <p class="hub-p"><a href="/${SH.SLUG}/">${esc(SH.INTRO.go[1])} <span aria-hidden="true">→</span></a></p>
+      <h2 class="hub-h" id="coverage">${esc(PLATFORM.SCOPE.h)}</h2>
+      <p class="hub-p">${esc(PLATFORM.SCOPE.lede)} ${esc(PLATFORM.SCOPE.note)}</p>
+      <ul class="hub-grid hub-grid--plain">${PLATFORM.SCOPE.parts({ cities: D.CITY_PROFILES.length, countries: require("./open-data/regions.json").countries.length }).map(([h, p]) => `<li class="std"><b>${esc(h)}</b><span>${esc(p)}</span></li>`).join("")}</ul>
       <h2 class="hub-h" id="standards">How we check facts</h2>
       <ul class="hub-grid hub-grid--plain">${STANDARDS.map(([h, p]) => `<li class="std"><b>${esc(h)}</b><span>${esc(p)}</span></li>`).join("")}</ul>
       <h2 class="hub-h">An open collaborative</h2>
@@ -452,7 +459,7 @@ write("cite", page("cite", "Cite and reuse", "How to cite Common Shade and reuse
     <section class="container hub">
       <h2 class="hub-h">How to cite</h2>
       <p class="hub-p">Every page carries a ready citation at its foot. For the site as a whole:</p>
-      <blockquote class="cite-box">Common Shade. <i>Extreme heat in South and Southeast Asia: a shared map of consequences, cycles and protection.</i> beattheheat.asia. Updated ${esc(MONTH)}. CC BY 4.0.</blockquote>
+      <blockquote class="cite-box">Common Shade. <i>Extreme heat: a shared map of consequences, cycles and protection.</i> ${ORIGIN.HOST}. Updated ${esc(MONTH)}. CC BY 4.0.</blockquote>
       <p class="hub-p">When you cite a figure, please cite its original source too: each one is linked where it appears, and listed in <a href="/sources/">Sources and references</a>.</p>
       <h2 class="hub-h">The data</h2>
       <p class="hub-p">The content behind the map is open, as plain JSON files, one for each part. They are updated as the knowledge base grows.</p>
@@ -470,11 +477,12 @@ fs.writeFileSync(path.join(ROOT, "404.html"), page("", "Page not found", "This p
       <ul class="hub-paths">${NAVJ.groups.map(g => `<li><a href="${g.hub}"><b>${esc(g.h)}</b><span>${esc(g.intro)}</span></a></li>`).join("")}</ul>
       <p>Looking for an evidence statement of the heat taxonomy? <a href="/evidence/heat-taxonomy/assertion/">Every evidence statement</a> has its own page there.</p>
     </section>
-    <script>(function(){"use strict";var p;try{p=decodeURIComponent(location.pathname)}catch(e){return}var m=p.match(/^\\/evidence\\/heat-taxonomy\\/assertion\\/assertion:([a-z0-9-]+)\\/?$/);if(m)location.replace("/evidence/heat-taxonomy/assertion/"+m[1]+"/"+location.search+location.hash)})();</script>`).replace('<link rel="canonical" href="https://beattheheat.asia/">', ""));
+    <script>(function(){"use strict";var p;try{p=decodeURIComponent(location.pathname)}catch(e){return}var m=p.match(/^\\/evidence\\/heat-taxonomy\\/assertion\\/assertion:([a-z0-9-]+)\\/?$/);if(m)location.replace("/evidence/heat-taxonomy/assertion/"+m[1]+"/"+location.search+location.hash)})();</script>`).replace('<link rel="canonical" href="' + ORIGIN.SITE + '/">', ""));
 
 // ---- Paying when heat strikes: risk finance for heat (research/2026-10/riskfin, read by tools/riskfin-data.js) ----
 {
   const RF = require("./riskfin-data.js");
+  const CHL = require("./city-heat-levels-text.js");
   const SLUG = "paying-when-heat-strikes", DIRD = path.join(ROOT, SLUG, "data");
   const PEOPLE = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "people.json"), "utf8"));
   const person = id => PEOPLE.people.find(p => p.loop === id);
@@ -639,6 +647,8 @@ fs.writeFileSync(path.join(ROOT, "404.html"), page("", "Page not found", "This p
       <h3 class="rf-h3">Ways to measure heat for a trigger</h3>
       <p class="hub-p">No single measure sees all of heat. Each one catches some harm and can miss another.</p>
       <ul class="rf-fam">${FAM.map(t => `<li><details><summary><b>${esc(t.metric)}</b>${t.humid ? `<span>Humid heat: ${esc(t.humid)}</span>` : ""}</summary>${kv("What it does well", esc(t.good))}${kv("What it can miss", esc(t.weak))}${kv("Data in Asia", esc(t.asia))}${kv("Used in", esc(t.used))}</details></li>`).join("")}</ul>
+      ${CHL.html.place()}
+      ${CHL.html.early()}
       <h3 class="rf-h3">How long the data takes</h3>
       <ul class="rf-lat">${RF.data.map(x => `<li><b>${esc(x.n)}</b><span>${esc(x.latency)}</span>${x.caveat ? `<small>${esc(x.caveat)}</small>` : ""}</li>`).join("")}</ul>
     </div></section>
@@ -684,7 +694,7 @@ fs.writeFileSync(path.join(ROOT, "404.html"), page("", "Page not found", "This p
       <p class="hub-p">Everything on this page, free under CC BY 4.0. Money stays in its kind, the three triggers stay apart, and every source carries the result of our link check.</p>
       <ul class="rf-dl"><li><a href="/${SLUG}/data/heat-risk-finance.json" download><b>Everything, as one file</b><span>heat-risk-finance.json</span></a></li>${FILES.map(([f, , t]) => `<li><a href="/${SLUG}/data/${f}" download><b>${esc(t)}</b><span>${f}</span></a></li>`).join("")}</ul>
       <p class="hub-p">The documents read on the three lenses on money, each with its kind and check: <a href="/data/static/public-finance-sources.json" download>public finance</a> · <a href="/data/static/finance-and-banking-sources.json" download>banks, regulators and private capital</a>. Read them on <a href="/fund/public-finance/">Public finance and procurement</a>, <a href="/fund/banks-regulators/">Banks, microfinance and regulators</a> and <a href="/fund/private-capital/">Private capital and markets</a>.</p>
-      <blockquote class="cite-box">Common Shade. <i>Paying when heat strikes: heat risk finance in South and Southeast Asia.</i> beattheheat.asia/${SLUG}/. Checked ${esc(new Date(RF.checked + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }))}. CC BY 4.0.</blockquote>
+      <blockquote class="cite-box">Common Shade. <i>Paying when heat strikes: heat risk finance in South and Southeast Asia.</i> ${ORIGIN.HOST}/${SLUG}/. Checked ${esc(new Date(RF.checked + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }))}. CC BY 4.0.</blockquote>
       <p class="rf-disc">${esc(RF.disclaimer)} Figures are as reported by their sources on the date checked; amounts are in the currency reported, with a US dollar figure only where the source gave one.</p>
       <p class="hub-p">Something here wrong, out of date or unfair? We would be grateful to <a href="/corrections/">hear it</a>, and we will correct it in the open.</p>
       <p class="hub-p"><a href="/finance/">Paying for protection</a> · <a href="/heat-economy/flows/">Follow the money</a> · <a href="/loops/#protection">The protection-gap loop</a> · <a href="/loops/#reactive">The reactive-spending loop</a> · <a href="/countries/">Countries</a></p>
@@ -726,6 +736,8 @@ require("./build-rains-fail.js").page({ page, write });
 require("./build-will-it-work.js").page({ page, write });
 // ---- Can the money reach the right people in time? and Who can act? (tools/build-money-in-time.js; their switch is data/site/money-in-time.json) ----
 require("./build-money-in-time.js").pages({ page, write });
+// ---- What can we agree today? and Who is still going without? (tools/build-cluster-plan.js; their switch is data/site/cluster-plan.json) ----
+require("./build-cluster-plan.js").pages({ page, write });
 // ---- A shared language for heat: the heat taxonomy's working edition, fed by one public snapshot (tools/build-heat-taxonomy.js; closed when data/taxonomy/release.json is) ----
 require("./build-heat-taxonomy.js").page({ page, write });
 // ---- The Heat Finance Lab: a learning course on financing climate projects (tools/build-heat-finance-lab.js) ----
@@ -818,10 +830,12 @@ function searchIndex() {
   // the field check and the Heat Finance Lab, found by the words the homepage and readers use for them (Phase 5A.1);
   // title and description are each page's own
   [["plan/field-check", "field visit field sheet site visit ground check what to check on the ground printable sheet questions to check locally"],
-   ["what-is-changing", "what is changing for you not sure help me make sense something changed water takes longer less time to study homework cannot sleep bills went up well ran dry less milk earning less food goes off waste collection everything costs more household family conversation guide"],
-   ["when-the-rains-fail", "when the rains fail drought dry spell monsoon break late rain delayed onset rainfall deficit crop failure fodder feed shortage selling cattle animals livestock sale debt loan after drought soil moisture groundwater low"],
-   ["when-the-rains-fail/money-in-time", "late payment cash flow household money before bill due date dry season drought loan debt selling animal transfer wages delayed cost of recovery"],
-   ["when-the-rains-fail/who-can-act", "who can act which office to ask gram panchayat gram sabha tehsildar umed fodder camp approval sanction paid delivered funding register convergence complaint grievance who pays maintenance"],
+   ["what-is-changing", "what is changing for you not sure help me make sense something changed water takes longer less time to study homework cannot sleep bills went up well ran dry less milk earning less food goes off waste collection everything costs more tank borewell dries up early sold an animal goat cow cattle household family conversation guide"],
+   ["when-the-rains-fail", "when the rains fail drought dry spell monsoon break late rain delayed onset rainfall deficit crop failure fodder feed shortage selling cattle animals livestock sale debt loan after drought well borewell dries up early sold a goat cow buffalo early dry season soil moisture groundwater low"],
+   ["when-the-rains-fail/money-in-time", "late payment cash flow household money before bill due date dry season drought loan debt selling animal transfer wages delayed cost of recovery fodder feed arrives after it is needed money approved payment unpaid instalment pending"],
+   ["when-the-rains-fail/cluster-plan", "village plan cluster plan community plan meeting guide minutes decision note concept note detailed project report draft dpr template what can we agree today responsibility matrix procurement desilting village meeting sheet gram sabha agenda"],
+   ["when-the-rains-fail/recovery", "bill paid work finished tank full still without water upper hamlet last homes who is still going without recovery after the project monitoring review meeting who got water access by hamlet indicators outcome claims exit handover maintenance year two complaints"],
+   ["when-the-rains-fail/who-can-act", "who can act which office to ask gram panchayat gram sabha tehsildar umed fodder camp approval sanction paid delivered funding register convergence complaint grievance who pays maintenance tank looked after upkeep maintain maintained caretaker repairs keys funds money approved unpaid feed late"],
    ["plan/will-it-work-here", "will it work here before you build tank desilting restore pond check dam fodder bank store fodder camp women food business processing enterprise dryer solar pump irrigation maintenance second drought who is missing left out inclusion protect animals keep access fair"],
    ["when-the-rains-fail/making-a-living", "livelihood livelihoods seasonal calendar household income sources lean season landless wage work forest produce tendu mahua seasonal migration distress sale coping who decides unpaid care"],
    ["when-the-rains-fail/maharashtra", "maharashtra drought declaration 2026 taluka talukas drought affected list gr government resolution scheduled area pesa nandurbar akkalkuwa akrani dhadgaon korchi gadchiroli palghar yavatmal"],
@@ -830,12 +844,20 @@ function searchIndex() {
     const f = path.join(ROOT, slug, "index.html"), s = fs.existsSync(f) ? fs.readFileSync(f, "utf8") : "";
     if (s) add(`/${slug}/`, (s.match(/<title>([\s\S]*?)<\/title>/) || [, ""])[1].replace(/\s*[·|]\s*Common Shade\s*$/, "").replace(/&amp;/g, "&").trim(),
       (s.match(/name="description" content="([^"]*)"/) || [, ""])[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"'), "Pages", 3, kw); });
+  // two papers a facilitator looks for by name, and urgent help, each while its page is on
+  { const CP = require("./build-cluster-plan.js"), W = require("./build-what-is-changing.js"), WT = require("./what-is-changing-text.js");
+    if (CP.on()) { const G = require("./cluster-plan-text.js").SHEETS.guide, S = require("./recovery-text.js").SHEETS.count;
+      [[G, "village meeting sheet print paper blank gram sabha agenda minutes"], [S, "count sheet print paper blank by hamlet homes without water"]].forEach(([s, k]) => add(`/print/${s.slug}/`, s.title, s.lede, "Printable sheets", 2.5, k)); }
+    if (W.on()) add(`${WT.URL}#urgent`, WT.URGENT.h, WT.URGENT.p[0], "Pages", 3, "emergency number ambulance urgent call for help heatstroke collapsed confused"); }
   // the seven heat checks and the studies of warnings, found by the words practitioners use (tools/heat-checks-text.js)
   { const HC = require("./heat-checks-text.js"), KW = { outage: "power cut outage backup power clinic fridge vaccine continuity", warning: "heat warning alert who does what early warning action chain", break: "paid break rest heat worker pay",
       sun: "clinic queue waiting area outpatient line bus stop shade waiting outdoors lose your turn token", season: "season decision seeds farm", payment: "follow the payment payout insurance", budget: "budget trail heat action plan money" };
     const plain = t => String(t || "").replace(/<[^>]+>/g, "");
     HC.CHECKS.forEach(c => add(`/${c.page}/#${c.sec}`, plain(c.h || c.title), plain(c.lede), "Heat checks", 3, KW[c.id] || ""));
     add(`/plan/investment/warnings/#${HC.EVALS.id}`, HC.EVALS.h, HC.EVALS.lede, "Heat checks", 3.25, "heat warning heat action plan evaluation evaluations excess deaths mortality avoided effectiveness early warning system"); }
+  // the wider picture on the homepage (tools/planet-text.js)
+  { const W = require("./planet-text.js").W;
+    add(`/#${W.id}`, `${W.h}: ${W.figure.toLowerCase()}`, W.say.slice(0, 2).join(" "), "Pages", 3, "global warming climate change planet earth system overshoot net zero emissions tipping feedback can we put the heat back hothouse mitigation adaptation"); }
   // "When heat reaches lenders" on /finance/, found by the words of its own citation (FINANCE.lenders.source, outlet and date; no personal names)
   if (D.FINANCE && D.FINANCE.lenders) { const L = D.FINANCE.lenders;
     add("/finance/#fin-lenders", L.title, L.intro, "Pages", 3, `lenders banks microfinance loan repayments collections heat risk ${L.source.label.replace(/,\s*/g, " ")}`); }
@@ -858,7 +880,7 @@ function searchIndex() {
       if (f) add(uu, t, d, f[0], f[1], f[2]); else add(uu, t, d, "Pages", 3, g ? g.h : "");
     } });
   // the solutions first, so each record page is listed once, under Solutions
-  ["passive", "active", "policy_and_finance"].forEach(f => { const j = JSON.parse(fs.readFileSync(path.join(ROOT, `research/2026-10/${f}_solutions.json`), "utf8")); (j[`${f}_solutions`] || j).forEach(x => add(`/solutions/${x.id}/`, x.name, x.mechanism, "Solutions", 2, `solution cooling ${x.family || ""} ${(x.settings || []).join(" ")}`.replace(/_/g, " "))); });
+  ["passive", "active", "policy_and_finance"].forEach(f => { const j = JSON.parse(fs.readFileSync(path.join(ROOT, `research/2026-10/${f}_solutions.json`), "utf8")); (j[`${f}_solutions`] || j).forEach(x => add(`/solutions/${x.id}/`, x.name, (x.mechanism && x.mechanism.text) || x.mechanism, "Solutions", 2, `solution cooling ${x.family || ""} ${(x.settings || []).join(" ")}`.replace(/_/g, " "))); });
   require("./solution-records.js").sxPublished().forEach(x => add(`/solutions/${x.id}/`, x.name, x.rec.mechanism, "Solutions", 2, `solution ${x.rec.action} ${(x.rec.setting || []).join(" ")}`));
   walk(ROOT);
   D.LOOPS.forEach(l => add(`/loops/#${l.id}`, l.name, l.summary || l.desc || "", "Vicious cycles", 2, "cycle loop"));

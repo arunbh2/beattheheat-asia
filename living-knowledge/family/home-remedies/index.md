@@ -1,11 +1,11 @@
 Title: Home remedies (documented, not recommended): Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/family/home-remedies/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/family/home-remedies/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Remedies people describe for heat symptoms, kept on record with respect and kept out of advice. Heat illness needs official guidance and care.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/) · Family
+[Living Knowledge](https://commonshade.asia/living-knowledge/) · Family
 
 # Home remedies (documented, not recommended)
 
@@ -15,9 +15,9 @@ One idea, many placesA family groups local versions of one idea so places can le
 
 ## Where to go next
 
-- How does care continue through a heatwave?[Read care through heat](https://beattheheat.asia/care-through-heat/)
+- How does care continue through a heatwave?[Read care through heat](https://commonshade.asia/care-through-heat/)
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/family/home-remedies/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/family/home-remedies/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,6 +1,6 @@
 Title: Organisations, rules, data and evaluations: Heat insurance
-Address: https://beattheheat.asia/paying-when-heat-strikes/insurance/evidence/
-Updated: 2026-12-22
+Address: https://commonshade.asia/paying-when-heat-strikes/insurance/evidence/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Who builds, sells, funds and studies heat insurance, the rules found, candidate datasets and independent evaluations, each line content-checked.
@@ -349,9 +349,9 @@ Common Shade's summary of the documented record, not a recommendation of any pro
 
 ## Where to go next
 
-- What has to be in place before rest during heat is an option?[Read about rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+- What has to be in place before rest during heat is an option?[Read about rest without losing income](https://commonshade.asia/rest-without-losing-income/)
 
 A payout is a contract term being met, not evidence of health or welfare results.
 
 ---
-Human edition: https://beattheheat.asia/paying-when-heat-strikes/insurance/evidence/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/paying-when-heat-strikes/insurance/evidence/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

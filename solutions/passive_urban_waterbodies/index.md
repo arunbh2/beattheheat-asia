@@ -1,11 +1,11 @@
 Title: Retain or restore urban lakes and ponds with climate screening
-Address: https://beattheheat.asia/solutions/passive_urban_waterbodies/
-Updated: 2026-12-15
+Address: https://commonshade.asia/solutions/passive_urban_waterbodies/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Water exchanges sensible and latent heat with its surroundings; its thermal storage can moderate daytime conditions but release heat at night.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Passive cooling
+[Solutions library](https://commonshade.asia/solutions/) · Passive cooling
 
 # Retain or restore urban lakes and ponds with climate screening
 
@@ -99,17 +99,17 @@ Transfer mechanism rather than a numerical cooling promise. Check solar geometry
 
 **Uncertain:** Whether a new waterbody improves exposure or welfare at a proposed site is uncertain.
 
-Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+Related practical actions: [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_urban_waterbodies)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=passive_urban_waterbodies)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-- Is the lake connected to anyone’s tap?[Plan a visit about water supply](https://beattheheat.asia/cities/land-water-and-heat/#water-service)
+- Is the lake connected to anyone’s tap?[Plan a visit about water supply](https://commonshade.asia/cities/land-water-and-heat/#water-service)
 
 ---
-Human edition: https://beattheheat.asia/solutions/passive_urban_waterbodies/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/passive_urban_waterbodies/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

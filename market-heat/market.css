@@ -13,7 +13,6 @@
 }
 .fh-timebar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); margin: var(--s-3) 0 0; }
 .fh-timebar__l { font-size: var(--fs-14); line-height: 1.4; color: var(--grey-700); }
-.fh-timebar .fh-btn[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--white); }
 .mh-when { margin: 0 0 var(--s-2); padding: var(--pad-compact); border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--sand-50); font-size: var(--fs-14); line-height: 1.5; }
 .fh-tag--study { border-color: var(--ev-limited); }
 .mhw-q { font-size: var(--fs-12); line-height: 1.4; color: var(--grey-700); }

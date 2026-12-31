@@ -1,9 +1,9 @@
 Title: Heat Tool Finder: which heat tool fits your decision
-Address: https://beattheheat.asia/heat-tools/
+Address: https://commonshade.asia/heat-tools/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
-> Find tools for heat warnings, risk assessment, cooling and protection planning in South and Southeast Asia. Compare what each needs, what it gives and where its limits matter.
+> Find tools for heat warnings, risk assessment, cooling and protection planning. Compare what each needs, what it gives, where its limits matter and what is known about using it in South and Southeast Asia.
 
 Heat Tool Finder
 
@@ -15,11 +15,11 @@ Find tools for warnings, risk assessment, cooling and protection planning. Compa
 
 A navigation and comparison service. Inclusion is not endorsement or certification. Check local applicability, current source information and professional requirements before relying on a tool. It is not a weather feed, a risk score or a complete list, and Common Shade has not run any of these tools itself.
 
-**New interactives:** [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/): how heat and humidity together limit cooling, with the latest weather in every city Common Shade covers. [Heat futures: 2035–2050](https://beattheheat.asia/heat-futures/): projected hot days and nights near every covered city, beside who could be protected.
+**New interactives:** [The wet-bulb wall](https://commonshade.asia/wet-bulb-wall/): how heat and humidity together limit cooling, with the latest weather in every city Common Shade covers. [Heat futures: 2035–2050](https://commonshade.asia/heat-futures/): projected hot days and nights near every covered city, beside who could be protected.
 
 [I need to prepare for El Niño-related seasonal risk](#el-nino): tools from Pacific monitoring to local warnings, by decision horizon.
 
-Reading a seasonal El Niño signal? A probability for the Pacific is not a heatwave forecast for a city: [El Niño and India's smaller cities](https://beattheheat.asia/el-nino-and-cities/#outlook) explains what it can and cannot tell a municipality, with the latest dated outlooks and a route to your own district's warning. How El Niño reaches Asia, region by region: [El Niño and heat in Asia](https://beattheheat.asia/el-nino/).
+Reading a seasonal El Niño signal? A probability for the Pacific is not a heatwave forecast for a city: [El Niño and India's smaller cities](https://commonshade.asia/el-nino-and-cities/#outlook) explains what it can and cannot tell a municipality, with the latest dated outlooks and a route to your own district's warning. How El Niño reaches Asia, region by region: [El Niño and heat in Asia](https://commonshade.asia/el-nino/).
 
 ### Country services and assessments 17
 
@@ -27,7 +27,7 @@ Named coverage of one country. Coverage is not local validation.
 
 Tool: modellingSource description found; further checks needed
 
-#### [ARTPARK heat-risk forecasting (Karnataka)](https://beattheheat.asia/heat-tools/artpark_heat_forecast/)
+#### [ARTPARK heat-risk forecasting (Karnataka)](https://commonshade.asia/heat-tools/artpark_heat_forecast/)
 
 ARTPARK (IISc), with KSNDMC, KSDMA and the Karnataka Department of Health
 
@@ -39,11 +39,11 @@ Country specific: India · Karnataka, sub-district (extent not stated) · Access
 
 Public description reviewed · 2026-11-28
 
-[View profile](https://beattheheat.asia/heat-tools/artpark_heat_forecast/)
+[View profile](https://commonshade.asia/heat-tools/artpark_heat_forecast/)
 
 Dataset: data portalSource description found; further checks needed
 
-#### [ASMC El Niño / La Niña status](https://beattheheat.asia/heat-tools/asmc_enso/)
+#### [ASMC El Niño / La Niña status](https://commonshade.asia/heat-tools/asmc_enso/)
 
 ASEAN Specialised Meteorological Centre
 
@@ -55,11 +55,11 @@ Country specific: Cambodia, Indonesia, Philippines, Singapore, Thailand, Viet Na
 
 Public description reviewed · 2026-11-26
 
-[View profile](https://beattheheat.asia/heat-tools/asmc_enso/)
+[View profile](https://commonshade.asia/heat-tools/asmc_enso/)
 
 GuidanceSource description found; further checks needed
 
-#### [ASMC seasonal outlook](https://beattheheat.asia/heat-tools/asmc_so/)
+#### [ASMC seasonal outlook](https://commonshade.asia/heat-tools/asmc_so/)
 
 ASEAN Specialised Meteorological Centre
 
@@ -71,11 +71,11 @@ Country specific: Cambodia, Indonesia, Philippines, Singapore, Thailand, Viet Na
 
 Public description reviewed · 2026-11-26
 
-[View profile](https://beattheheat.asia/heat-tools/asmc_so/)
+[View profile](https://commonshade.asia/heat-tools/asmc_so/)
 
 Warning servicePublic documentation reviewed
 
-#### [BMD Heat Wave Warnings](https://beattheheat.asia/heat-tools/bmd/)
+#### [BMD Heat Wave Warnings](https://commonshade.asia/heat-tools/bmd/)
 
 Bangladesh Meteorological Department
 
@@ -87,11 +87,11 @@ Country specific: Bangladesh · Bulletin dependent · Free to read
 
 Public description reviewed · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/bmd/)
+[View profile](https://commonshade.asia/heat-tools/bmd/)
 
 AssessmentPublic documentation reviewed
 
-#### [CEEW District Heat Risk Assessment](https://beattheheat.asia/heat-tools/ceew/)
+#### [CEEW District Heat Risk Assessment](https://commonshade.asia/heat-tools/ceew/)
 
 CEEW
 
@@ -103,11 +103,11 @@ Country specific: India · District · Free to read
 
 Public description reviewed · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/ceew/)
+[View profile](https://commonshade.asia/heat-tools/ceew/)
 
 Tool: modellingSource description found; further checks needed
 
-#### [Cooling Singapore Digital Urban Climate Twin](https://beattheheat.asia/heat-tools/cooling_singapore_duct/)
+#### [Cooling Singapore Digital Urban Climate Twin](https://commonshade.asia/heat-tools/cooling_singapore_duct/)
 
 Cooling Singapore
 
@@ -119,11 +119,11 @@ Country specific: Singapore · Singapore, city scale · Access terms not verifie
 
 Public description reviewed · 2026-12-05
 
-[View profile](https://beattheheat.asia/heat-tools/cooling_singapore_duct/)
+[View profile](https://commonshade.asia/heat-tools/cooling_singapore_duct/)
 
 Dataset: data portalSource description found; further checks needed
 
-#### [CoRE Stack datasets directory](https://beattheheat.asia/heat-tools/core_stack_datasets_directory/)
+#### [CoRE Stack datasets directory](https://commonshade.asia/heat-tools/core_stack_datasets_directory/)
 
 CoRE Stack
 
@@ -135,11 +135,11 @@ Country specific: India · Differs by layer · Free to read
 
 Public description reviewed · 2026-12-23
 
-[View profile](https://beattheheat.asia/heat-tools/core_stack_datasets_directory/)
+[View profile](https://commonshade.asia/heat-tools/core_stack_datasets_directory/)
 
 Tool: planning workbookSource description found; further checks needed
 
-#### [DEFT: Ecosystem-based Adaptation Feasibility Tool (Bengaluru)](https://beattheheat.asia/heat-tools/cstep_deft/)
+#### [DEFT: Ecosystem-based Adaptation Feasibility Tool (Bengaluru)](https://commonshade.asia/heat-tools/cstep_deft/)
 
 CSTEP, supported by IUCN (Global EbA Fund)
 
@@ -151,11 +151,11 @@ Country specific: India · Bengaluru and Bangalore Urban District; described as 
 
 Public description reviewed · 2026-11-28
 
-[View profile](https://beattheheat.asia/heat-tools/cstep_deft/)
+[View profile](https://commonshade.asia/heat-tools/cstep_deft/)
 
 GuidanceSource description found; further checks needed
 
-#### [Heat Resilient Cities Framework (NIUA Climate Centre for Cities)](https://beattheheat.asia/heat-tools/niua_heat_resilient_cities_framework/)
+#### [Heat Resilient Cities Framework (NIUA Climate Centre for Cities)](https://commonshade.asia/heat-tools/niua_heat_resilient_cities_framework/)
 
 National Institute of Urban Affairs
 
@@ -167,11 +167,11 @@ Country specific: India · Indian cities · Access terms not verified
 
 Public description reviewed · 2026-12-05
 
-[View profile](https://beattheheat.asia/heat-tools/niua_heat_resilient_cities_framework/)
+[View profile](https://commonshade.asia/heat-tools/niua_heat_resilient_cities_framework/)
 
 GuidanceSource description found; further checks needed
 
-#### [Heat Safety Charter for Apartment Workers (Bengaluru)](https://beattheheat.asia/heat-tools/heatwatch_apartment_charter/)
+#### [Heat Safety Charter for Apartment Workers (Bengaluru)](https://commonshade.asia/heat-tools/heatwatch_apartment_charter/)
 
 HeatWatch Foundation and the Bangalore Apartment Federation, with support from the Bangalore Sustainability Forum
 
@@ -183,11 +183,11 @@ Country specific: India · Written for apartment complexes in Bengaluru · Free 
 
 Public description reviewed · 2026-11-28
 
-[View profile](https://beattheheat.asia/heat-tools/heatwatch_apartment_charter/)
+[View profile](https://commonshade.asia/heat-tools/heatwatch_apartment_charter/)
 
 Warning serviceSource description found; further checks needed
 
-#### [IMD ENSO and IOD update bulletin](https://beattheheat.asia/heat-tools/imd_enso/)
+#### [IMD ENSO and IOD update bulletin](https://commonshade.asia/heat-tools/imd_enso/)
 
 India Meteorological Department
 
@@ -199,11 +199,11 @@ Country specific: India · Tropical Pacific and Indian Ocean, read for India · 
 
 Public description reviewed · 2026-11-26
 
-[View profile](https://beattheheat.asia/heat-tools/imd_enso/)
+[View profile](https://commonshade.asia/heat-tools/imd_enso/)
 
 Warning serviceSource description found; further checks needed
 
-#### [IMD extended range forecast](https://beattheheat.asia/heat-tools/imd_erf/)
+#### [IMD extended range forecast](https://commonshade.asia/heat-tools/imd_erf/)
 
 India Meteorological Department
 
@@ -215,11 +215,11 @@ Country specific: India · India, sub-national · Free to read
 
 Public description reviewed · 2026-11-26
 
-[View profile](https://beattheheat.asia/heat-tools/imd_erf/)
+[View profile](https://commonshade.asia/heat-tools/imd_erf/)
 
 Warning serviceSource description found; further checks needed
 
-#### [IMD Heat Wave Guidance](https://beattheheat.asia/heat-tools/imd/)
+#### [IMD Heat Wave Guidance](https://commonshade.asia/heat-tools/imd/)
 
 India Meteorological Department
 
@@ -231,11 +231,11 @@ Country specific: India · District / subdivision / station, product dependent �
 
 Official indexed description reviewed; direct verification incomplete · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/imd/)
+[View profile](https://commonshade.asia/heat-tools/imd/)
 
 Dataset: data portalSource description found; further checks needed
 
-#### [Know Your Landscape](https://beattheheat.asia/heat-tools/core_stack_know_your_landscape/)
+#### [Know Your Landscape](https://commonshade.asia/heat-tools/core_stack_know_your_landscape/)
 
 CoRE Stack
 
@@ -247,11 +247,11 @@ Country specific: India · Village, micro-watershed (about 1,000 hectares) and t
 
 Public description reviewed · 2026-12-23
 
-[View profile](https://beattheheat.asia/heat-tools/core_stack_know_your_landscape/)
+[View profile](https://commonshade.asia/heat-tools/core_stack_know_your_landscape/)
 
 Warning serviceSource description found; further checks needed
 
-#### [Nepal DHM Weather and Heat-Wave Bulletins](https://beattheheat.asia/heat-tools/dhm/)
+#### [Nepal DHM Weather and Heat-Wave Bulletins](https://commonshade.asia/heat-tools/dhm/)
 
 DHM, Nepal
 
@@ -263,11 +263,11 @@ Country specific: Nepal · Bulletin dependent · Free to read
 
 Official indexed description reviewed; direct verification incomplete · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/dhm/)
+[View profile](https://commonshade.asia/heat-tools/dhm/)
 
 Warning servicePublic documentation reviewed
 
-#### [Singapore Heat Stress Advisory](https://beattheheat.asia/heat-tools/sg/)
+#### [Singapore Heat Stress Advisory](https://commonshade.asia/heat-tools/sg/)
 
 Meteorological Service Singapore
 
@@ -279,11 +279,11 @@ Country specific: Singapore · Sensor locations · Free to read
 
 Public description reviewed · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/sg/)
+[View profile](https://commonshade.asia/heat-tools/sg/)
 
 AssessmentSource description found; further checks needed
 
-#### [Urban heat vulnerability zoning method](https://beattheheat.asia/heat-tools/iitd_heat_vulnerability_zones/)
+#### [Urban heat vulnerability zoning method](https://commonshade.asia/heat-tools/iitd_heat_vulnerability_zones/)
 
 IIT Delhi researchers
 
@@ -295,7 +295,7 @@ Country specific: India · One Indian city, zone level · Free to read
 
 Public description reviewed · 2026-12-05
 
-[View profile](https://beattheheat.asia/heat-tools/iitd_heat_vulnerability_zones/)
+[View profile](https://commonshade.asia/heat-tools/iitd_heat_vulnerability_zones/)
 
 ### Broader tools to assess locally 16
 
@@ -303,7 +303,7 @@ Global or multi-region coverage. Not validated for a particular place in Asia: c
 
 Dataset: data portalSource description found; further checks needed
 
-#### [Bureau of Meteorology climate driver update](https://beattheheat.asia/heat-tools/bom_enso/)
+#### [Bureau of Meteorology climate driver update](https://commonshade.asia/heat-tools/bom_enso/)
 
 Australian Bureau of Meteorology
 
@@ -315,11 +315,11 @@ Global · Tropical Pacific and Indian Ocean · Free to read
 
 Public description reviewed · 2026-11-26
 
-[View profile](https://beattheheat.asia/heat-tools/bom_enso/)
+[View profile](https://commonshade.asia/heat-tools/bom_enso/)
 
 DatasetPublic documentation reviewed
 
-#### [CHIRTS-ERA5 daily temperature and heat data](https://beattheheat.asia/heat-tools/chirts_era5/)
+#### [CHIRTS-ERA5 daily temperature and heat data](https://commonshade.asia/heat-tools/chirts_era5/)
 
 UC Santa Barbara Climate Hazards Center
 
@@ -331,11 +331,11 @@ Global · High-resolution grid · Free to read
 
 Public description reviewed · 2026-11-17
 
-[View profile](https://beattheheat.asia/heat-tools/chirts_era5/)
+[View profile](https://commonshade.asia/heat-tools/chirts_era5/)
 
 Dataset: data portalSource description found; further checks needed
 
-#### [Climate Shift Index](https://beattheheat.asia/heat-tools/climate_shift_index/)
+#### [Climate Shift Index](https://commonshade.asia/heat-tools/climate_shift_index/)
 
 Climate Central
 
@@ -347,11 +347,11 @@ Global · Global maps; city and country reports · Free to read
 
 Public description reviewed · 2026-12-05
 
-[View profile](https://beattheheat.asia/heat-tools/climate_shift_index/)
+[View profile](https://commonshade.asia/heat-tools/climate_shift_index/)
 
 Tool: modellingPublic documentation reviewed
 
-#### [ClimateCHIP WorkHeat](https://beattheheat.asia/heat-tools/workheat/)
+#### [ClimateCHIP WorkHeat](https://commonshade.asia/heat-tools/workheat/)
 
 ClimateCHIP
 
@@ -363,11 +363,11 @@ Global · 0.5-degree grid · Access terms not verified
 
 Public description reviewed · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/workheat/)
+[View profile](https://commonshade.asia/heat-tools/workheat/)
 
 Tool: modellingSource description found; further checks needed
 
-#### [Cool Cities Lab](https://beattheheat.asia/heat-tools/wri_cool_cities_lab/)
+#### [Cool Cities Lab](https://commonshade.asia/heat-tools/wri_cool_cities_lab/)
 
 World Resources Institute (WRI)
 
@@ -379,11 +379,11 @@ Global · City block and street · Free to read
 
 Public description reviewed · 2026-12-10
 
-[View profile](https://beattheheat.asia/heat-tools/wri_cool_cities_lab/)
+[View profile](https://commonshade.asia/heat-tools/wri_cool_cities_lab/)
 
 DatasetPublic documentation reviewed
 
-#### [Copernicus ERA5-HEAT](https://beattheheat.asia/heat-tools/era5/)
+#### [Copernicus ERA5-HEAT](https://commonshade.asia/heat-tools/era5/)
 
 Copernicus / ECMWF
 
@@ -395,11 +395,11 @@ Global (except Antarctica) · 0.25-degree grid · Registration needed for data
 
 Public description reviewed · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/era5/)
+[View profile](https://commonshade.asia/heat-tools/era5/)
 
 DirectoryPublic documentation reviewed
 
-#### [GHHIN Heat Tool Directory](https://beattheheat.asia/heat-tools/ghhin/)
+#### [GHHIN Heat Tool Directory](https://commonshade.asia/heat-tools/ghhin/)
 
 GHHIN
 
@@ -411,11 +411,11 @@ Several regions · Varies by listed resource · Free to read
 
 Public description reviewed · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/ghhin/)
+[View profile](https://commonshade.asia/heat-tools/ghhin/)
 
 Dataset: data portalSource description found; further checks needed
 
-#### [Global Cooling Access Dashboard](https://beattheheat.asia/heat-tools/seforall_cooling_access_dashboard/)
+#### [Global Cooling Access Dashboard](https://commonshade.asia/heat-tools/seforall_cooling_access_dashboard/)
 
 Sustainable Energy for All (SEforALL)
 
@@ -427,11 +427,11 @@ Global · Country and region · Free to read
 
 Public description reviewed · 2026-12-09
 
-[View profile](https://beattheheat.asia/heat-tools/seforall_cooling_access_dashboard/)
+[View profile](https://commonshade.asia/heat-tools/seforall_cooling_access_dashboard/)
 
 DatasetSource description found; further checks needed
 
-#### [Global Downscaled Projections for Climate Impacts Research (GDPCIR)](https://beattheheat.asia/heat-tools/cil_gdpcir/)
+#### [Global Downscaled Projections for Climate Impacts Research (GDPCIR)](https://commonshade.asia/heat-tools/cil_gdpcir/)
 
 Climate Impact Lab
 
@@ -443,11 +443,11 @@ Global · 0.25-degree grid cell (about 28 km) · Free to read
 
 Public description reviewed · 2026-12-10
 
-[View profile](https://beattheheat.asia/heat-tools/cil_gdpcir/)
+[View profile](https://commonshade.asia/heat-tools/cil_gdpcir/)
 
 Tool: modellingPublic documentation reviewed
 
-#### [IFC EDGE](https://beattheheat.asia/heat-tools/edge/)
+#### [IFC EDGE](https://commonshade.asia/heat-tools/edge/)
 
 IFC
 
@@ -459,11 +459,11 @@ Coverage set by the provider; check your country · Building · Free to use, as 
 
 Public description reviewed · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/edge/)
+[View profile](https://commonshade.asia/heat-tools/edge/)
 
 GuidanceSource description found; further checks needed
 
-#### [Investment Prospectus Guide for Heat and Cooling Action Plans](https://beattheheat.asia/heat-tools/seforall_investment_prospectus_guide/)
+#### [Investment Prospectus Guide for Heat and Cooling Action Plans](https://commonshade.asia/heat-tools/seforall_investment_prospectus_guide/)
 
 Sustainable Energy for All (SEforALL)
 
@@ -475,11 +475,11 @@ Global · County or city · Free to read
 
 Public description reviewed · 2026-12-09
 
-[View profile](https://beattheheat.asia/heat-tools/seforall_investment_prospectus_guide/)
+[View profile](https://commonshade.asia/heat-tools/seforall_investment_prospectus_guide/)
 
 Warning serviceSource description found; further checks needed
 
-#### [NOAA ENSO Diagnostic Discussion and probabilities](https://beattheheat.asia/heat-tools/noaa_enso/)
+#### [NOAA ENSO Diagnostic Discussion and probabilities](https://commonshade.asia/heat-tools/noaa_enso/)
 
 NOAA Climate Prediction Center
 
@@ -491,11 +491,11 @@ Global · Tropical Pacific (Niño-3.4 region) · Free to read
 
 Public description reviewed · 2026-11-26
 
-[View profile](https://beattheheat.asia/heat-tools/noaa_enso/)
+[View profile](https://commonshade.asia/heat-tools/noaa_enso/)
 
 Tool: hazard screeningPublic documentation reviewed
 
-#### [ThinkHazard!: extreme heat](https://beattheheat.asia/heat-tools/thinkhazard/)
+#### [ThinkHazard!: extreme heat](https://commonshade.asia/heat-tools/thinkhazard/)
 
 GFDRR
 
@@ -507,11 +507,11 @@ Global · Administrative area · Free to read
 
 Selected methodology documentation reviewed · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/thinkhazard/)
+[View profile](https://commonshade.asia/heat-tools/thinkhazard/)
 
 GuidanceSource description found; further checks needed
 
-#### [WHO–WMO Workplace Heat Stress Guidance (2025)](https://beattheheat.asia/heat-tools/who_work/)
+#### [WHO–WMO Workplace Heat Stress Guidance (2025)](https://commonshade.asia/heat-tools/who_work/)
 
 WHO / WMO
 
@@ -523,11 +523,11 @@ Global guidance · Workplace / sector · Free to read
 
 Official indexed description reviewed; direct verification incomplete · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/who_work/)
+[View profile](https://commonshade.asia/heat-tools/who_work/)
 
 GuidanceSource description found; further checks needed
 
-#### [WMO Global Seasonal Climate Update](https://beattheheat.asia/heat-tools/wmo_gscu/)
+#### [WMO Global Seasonal Climate Update](https://commonshade.asia/heat-tools/wmo_gscu/)
 
 World Meteorological Organization
 
@@ -539,11 +539,11 @@ Global · Global, coarse regional scale · Free to read
 
 Public description reviewed · 2026-11-26
 
-[View profile](https://beattheheat.asia/heat-tools/wmo_gscu/)
+[View profile](https://commonshade.asia/heat-tools/wmo_gscu/)
 
 Dataset: data portalSource description found; further checks needed
 
-#### [World Bank Climate Change Knowledge Portal](https://beattheheat.asia/heat-tools/cckp/)
+#### [World Bank Climate Change Knowledge Portal](https://commonshade.asia/heat-tools/cckp/)
 
 World Bank
 
@@ -555,7 +555,7 @@ Global · Grid and aggregated administrative areas · Free to read
 
 Official indexed description reviewed; direct verification incomplete · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/cckp/)
+[View profile](https://commonshade.asia/heat-tools/cckp/)
 
 ### Needs local inputs 2
 
@@ -563,7 +563,7 @@ Works from the measurements or designs you give it. The answer is only as local 
 
 Tool: calculatorPublic documentation reviewed
 
-#### [CBE Thermal Comfort Tool](https://beattheheat.asia/heat-tools/cbe/)
+#### [CBE Thermal Comfort Tool](https://commonshade.asia/heat-tools/cbe/)
 
 UC Berkeley Center for the Built Environment
 
@@ -575,11 +575,11 @@ Works from the inputs you give it · Room / occupant model · Free to use, as th
 
 Public description reviewed · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/cbe/)
+[View profile](https://commonshade.asia/heat-tools/cbe/)
 
 Tool: modellingPublic documentation reviewed
 
-#### [UMEP / SOLWEIG](https://beattheheat.asia/heat-tools/solweig/)
+#### [UMEP / SOLWEIG](https://commonshade.asia/heat-tools/solweig/)
 
 UMEP project
 
@@ -591,7 +591,7 @@ Works from the inputs you give it · Urban geometry / model grid · Access terms
 
 Selected methodology documentation reviewed · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/solweig/)
+[View profile](https://commonshade.asia/heat-tools/solweig/)
 
 ### Needs contextual adaptation 1
 
@@ -599,7 +599,7 @@ Written for another region and adaptable. Not locally validated.
 
 GuidancePublic documentation reviewed
 
-#### [WHO Heat–Health Action Plans Guidance (2026)](https://beattheheat.asia/heat-tools/who_hhap/)
+#### [WHO Heat–Health Action Plans Guidance (2026)](https://commonshade.asia/heat-tools/who_hhap/)
 
 WHO
 
@@ -611,7 +611,7 @@ Written for Europe; adaptable elsewhere · National / regional / local · Free t
 
 Public description reviewed · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/who_hhap/)
+[View profile](https://commonshade.asia/heat-tools/who_hhap/)
 
 ### Continue in Common Shade 6
 
@@ -619,7 +619,7 @@ Common Shade's own pages: useful next steps, not independent endorsements, and n
 
 Tool: planning workbookPublic documentation reviewed
 
-#### [Common Shade: Build protection](https://beattheheat.asia/heat-tools/cs_build/)
+#### [Common Shade: Build protection](https://commonshade.asia/heat-tools/cs_build/)
 
 Common Shade
 
@@ -631,11 +631,11 @@ South and Southeast Asia · Illustrative place · Free to use, as the provider d
 
 Public description reviewed · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/cs_build/)
+[View profile](https://commonshade.asia/heat-tools/cs_build/)
 
 Learning exercisePublic documentation reviewed
 
-#### [Common Shade: Intersections](https://beattheheat.asia/heat-tools/cs_intersections/)
+#### [Common Shade: Intersections](https://commonshade.asia/heat-tools/cs_intersections/)
 
 Common Shade
 
@@ -647,11 +647,11 @@ Illustrative, not a real place · Illustrative street · Free to use, as the pro
 
 Public description reviewed · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/cs_intersections/)
+[View profile](https://commonshade.asia/heat-tools/cs_intersections/)
 
 DirectoryPublic documentation reviewed
 
-#### [Common Shade: Paying when heat strikes](https://beattheheat.asia/heat-tools/cs_finance/)
+#### [Common Shade: Paying when heat strikes](https://commonshade.asia/heat-tools/cs_finance/)
 
 Common Shade
 
@@ -663,11 +663,11 @@ Several regions · Scheme / instrument · Free to read
 
 Public description reviewed · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/cs_finance/)
+[View profile](https://commonshade.asia/heat-tools/cs_finance/)
 
 Tool: planning workbookPublic documentation reviewed
 
-#### [Common Shade: Plan a response](https://beattheheat.asia/heat-tools/cs_plan/)
+#### [Common Shade: Plan a response](https://commonshade.asia/heat-tools/cs_plan/)
 
 Common Shade
 
@@ -679,11 +679,11 @@ South and Southeast Asia · Team / place · Free to use, as the provider describ
 
 Public description reviewed · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/cs_plan/)
+[View profile](https://commonshade.asia/heat-tools/cs_plan/)
 
 Tool: planning workbookPublic documentation reviewed
 
-#### [Common Shade: Where will the water and shade come from?](https://beattheheat.asia/heat-tools/cs_land_water_guide/)
+#### [Common Shade: Where will the water and shade come from?](https://commonshade.asia/heat-tools/cs_land_water_guide/)
 
 Common Shade
 
@@ -695,11 +695,11 @@ South and Southeast Asia · One site · Free to use, as the provider describes i
 
 Public description reviewed · 2026-12-23
 
-[View profile](https://beattheheat.asia/heat-tools/cs_land_water_guide/)
+[View profile](https://commonshade.asia/heat-tools/cs_land_water_guide/)
 
 Tool: planning workbookSource description found; further checks needed
 
-#### [El Niño preparedness worksheet (one A4 page)](https://beattheheat.asia/heat-tools/cs_enso_worksheet/)
+#### [El Niño preparedness worksheet (one A4 page)](https://commonshade.asia/heat-tools/cs_enso_worksheet/)
 
 Common Shade
 
@@ -711,7 +711,7 @@ Country specific: India · A city or ward · Free to read
 
 Public description reviewed · 2026-11-26
 
-[View profile](https://beattheheat.asia/heat-tools/cs_enso_worksheet/)
+[View profile](https://commonshade.asia/heat-tools/cs_enso_worksheet/)
 
 ### Caution listings
 
@@ -719,7 +719,7 @@ Left out of the results unless asked for. Listed for context, not as an operatio
 
 Tool: mobile appMaintenance or coverage caution
 
-#### [OSHA–NIOSH Heat Safety Tool](https://beattheheat.asia/heat-tools/niosh/)
+#### [OSHA–NIOSH Heat Safety Tool](https://commonshade.asia/heat-tools/niosh/)
 
 CDC / NIOSH
 
@@ -731,11 +731,11 @@ Coverage in Asia not verified: US · Location / manual conditions · Free to use
 
 Public description reviewed · 2026-11-10
 
-[View profile](https://beattheheat.asia/heat-tools/niosh/)
+[View profile](https://commonshade.asia/heat-tools/niosh/)
 
 ## I need to prepare for El Niño-related seasonal risk
 
-Tools sorted by the question each answers, from the Pacific to a local warning. A bulletin, a monitoring dashboard, a forecast service, a warning service and a workbook do different jobs; read each with its own issue date. The current outlook, explained: [El Niño and heat in Asia](https://beattheheat.asia/el-nino/#outlook); preparing a city: [El Niño and India's smaller cities](https://beattheheat.asia/el-nino-and-cities/).
+Tools sorted by the question each answers, from the Pacific to a local warning. A bulletin, a monitoring dashboard, a forecast service, a warning service and a workbook do different jobs; read each with its own issue date. The current outlook, explained: [El Niño and heat in Asia](https://commonshade.asia/el-nino/#outlook); preparing a city: [El Niño and India's smaller cities](https://commonshade.asia/el-nino-and-cities/).
 
 None of these turns El Niño odds into a local heatwave forecast, and Common Shade does not build one. Pacific monitoring and seasonal outlooks give context and lead time; the official local warning sets agreed arrangements in motion.
 
@@ -743,25 +743,25 @@ None of these turns El Niño odds into a local heatwave forecast, and Common Sha
 
 Tool and provider | Kind | Decision it supports | Geography | Lead time | Updated | Inputs | Outputs | Limits | Access |
 
-[NOAA ENSO Diagnostic Discussion and probabilities](https://beattheheat.asia/heat-tools/noaa_enso/)
+[NOAA ENSO Diagnostic Discussion and probabilities](https://commonshade.asia/heat-tools/noaa_enso/)
 NOAA Climate Prediction Center
 [Official page](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml) |
 Bulletin | What is happening in the Pacific, and how long is it expected to last? | Tropical Pacific (Niño-3.4 region) |
 Current status, and phase odds for the coming three-month seasons | Monthly; each discussion names the date of the next | Read the current discussion and its issue date. Read the probability table for the season you plan for. | Alert status (for example El Niño Advisory), observed Pacific conditions, phase odds and strength odds by season. |
 Describes the Pacific, not any town's heat, rain or water supply. Strength odds describe the Pacific index, not the strength of local impacts. | Free to read |
-[Bureau of Meteorology climate driver update](https://beattheheat.asia/heat-tools/bom_enso/)
+[Bureau of Meteorology climate driver update](https://commonshade.asia/heat-tools/bom_enso/)
 Australian Bureau of Meteorology
 [Official page](https://www.bom.gov.au/climate/enso/) |
 Monitoring dashboard | Is the Pacific signal still strengthening or easing, week by week, and what is the Indian Ocean doing? | Tropical Pacific and Indian Ocean |
 Recent weeks, with an outlook for the coming months | Weekly values; check the date given on the page | Read the latest weekly values and the stated week. | Weekly relative Niño3.4 and Indian Ocean Dipole values; a short outlook for both drivers. |
 Weekly values move from week to week; they are not the three-month index used to declare an event. Written for Australia; its impact notes do not transfer to Asia. | Free to read |
-[ASMC El Niño / La Niña status](https://beattheheat.asia/heat-tools/asmc_enso/)
+[ASMC El Niño / La Niña status](https://commonshade.asia/heat-tools/asmc_enso/)
 ASEAN Specialised Meteorological Centre
 [Official page](https://asmc.asean.org/asmc-el-nino/) |
 Bulletin | What does the Pacific state mean for Southeast Asia in broad terms? | ASEAN region |
 Current status and the coming months | Check the update date on the page | Read the update date and the regional notes. | ENSO and IOD status and outlook; typical effects on Southeast Asian rainfall. |
 Typical effects are historical tendencies, not this season's forecast for any province. | Free to read |
-[IMD ENSO and IOD update bulletin](https://beattheheat.asia/heat-tools/imd_enso/)
+[IMD ENSO and IOD update bulletin](https://commonshade.asia/heat-tools/imd_enso/)
 India Meteorological Department
 [Official page](https://mausam.imd.gov.in/ClimateInformation/imdweb/CLIMATE_FCST/Bulletin/ENSO_IOD_Update_Bulletin.pdf) |
 Bulletin | What does India's national service say about ENSO and the Indian Ocean? | Tropical Pacific and Indian Ocean, read for India |
@@ -772,13 +772,13 @@ May differ from other agencies' readings of the Indian Ocean Dipole, which use t
 
 Tool and provider | Kind | Decision it supports | Geography | Lead time | Updated | Inputs | Outputs | Limits | Access |
 
-[WMO Global Seasonal Climate Update](https://beattheheat.asia/heat-tools/wmo_gscu/)
+[WMO Global Seasonal Climate Update](https://commonshade.asia/heat-tools/wmo_gscu/)
 World Meteorological Organization
 [Official page](https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-ndj2026) |
 Bulletin | How might temperature and rainfall odds shift by region over the next three months? | Global, coarse regional scale |
 The next three months | A new edition for each three-month period; check the latest in the series | Read the edition for the three months you plan for. | Global maps of likely above- or below-normal temperature and rainfall; ENSO and Indian Ocean summaries. |
 Global maps are too coarse for a district; read with the national service's outlook. Each edition covers its own three months; compare like with like. | Free to read |
-[ASMC seasonal outlook](https://beattheheat.asia/heat-tools/asmc_so/)
+[ASMC seasonal outlook](https://commonshade.asia/heat-tools/asmc_so/)
 ASEAN Specialised Meteorological Centre
 [Official page](https://asmc.asean.org/asmc-seasonal-outlook/) |
 Forecast service | Which parts of Southeast Asia lean drier, wetter or hotter this season? | ASEAN sub-regions |
@@ -789,7 +789,7 @@ A regional tercile does not give a province's rainfall or temperature. | Free to
 
 Tool and provider | Kind | Decision it supports | Geography | Lead time | Updated | Inputs | Outputs | Limits | Access |
 
-[IMD extended range forecast](https://beattheheat.asia/heat-tools/imd_erf/)
+[IMD extended range forecast](https://commonshade.asia/heat-tools/imd_erf/)
 India Meteorological Department
 [Official page](https://internal.imd.gov.in/section/nhac/dynamic/extended.pdf) |
 Forecast service | What do local services need to get ready for in the coming weeks? | India, sub-national |
@@ -800,25 +800,25 @@ Weeks ahead are less certain than days ahead; local action follows the district 
 
 Tool and provider | Kind | Decision it supports | Geography | Lead time | Updated | Inputs | Outputs | Limits | Access |
 
-[IMD Heat Wave Guidance](https://beattheheat.asia/heat-tools/imd/)
+[IMD Heat Wave Guidance](https://commonshade.asia/heat-tools/imd/)
 India Meteorological Department
 [Official page](https://mausam.imd.gov.in/responsive/heatwave_guidance.php) |
 Warning service | When do locally agreed arrangements activate? | District / subdivision / station, product dependent |
 Days ahead and during an event | Daily bulletins; check issue and validity times | Select the relevant bulletin, place and validity period. | Official heatwave warnings, outlooks and links to experimental heat index. |
 Check issue and validity times at source. Experimental heat index is not a WBGT measurement or workplace safety clearance. | Free to read |
-[Singapore Heat Stress Advisory](https://beattheheat.asia/heat-tools/sg/)
+[Singapore Heat Stress Advisory](https://commonshade.asia/heat-tools/sg/)
 Meteorological Service Singapore
 [Official page](https://www.weather.gov.sg/heat-stress) |
 Warning service | When do locally agreed arrangements activate? | Sensor locations |
 Current conditions and the coming hours | Check issue time at source | Select sensor location and inspect observation time. | WBGT-based heat-stress category and public advice. |
 General-population outdoor advisory; local workplace conditions and occupational requirements need separate assessment. | Free to read |
-[BMD Heat Wave Warnings](https://beattheheat.asia/heat-tools/bmd/)
+[BMD Heat Wave Warnings](https://commonshade.asia/heat-tools/bmd/)
 Bangladesh Meteorological Department
 [Official page](https://www.bmd.gov.bd/web/en/warning) |
 Warning service | When do locally agreed arrangements activate? | Bulletin dependent |
 Days ahead and during an event | Check issue and validity times at source | Open the heat-wave warning from the official directory. | Official warning bulletin when issued. |
 Directory existence does not establish that an active warning exists today. Check the bulletin date, scope and validity. | Free to read |
-[Nepal DHM Weather and Heat-Wave Bulletins](https://beattheheat.asia/heat-tools/dhm/)
+[Nepal DHM Weather and Heat-Wave Bulletins](https://commonshade.asia/heat-tools/dhm/)
 DHM, Nepal
 [Official page](https://dhm.gov.np/mfd/) |
 Warning service | When do locally agreed arrangements activate? | Bulletin dependent |
@@ -829,21 +829,21 @@ Retrieved direct page required JavaScript; heat-wave services confirmed in index
 
 Tool and provider | Kind | Decision it supports | Geography | Lead time | Updated | Inputs | Outputs | Limits | Access |
 
-[WHO Heat–Health Action Plans Guidance (2026)](https://beattheheat.asia/heat-tools/who_hhap/)
+[WHO Heat–Health Action Plans Guidance (2026)](https://commonshade.asia/heat-tools/who_hhap/)
 WHO
 [Official page](https://www.who.int/kazakhstan/publications/i/item/9789289062930) |
 Guidance | Plan heat-health responsibilities and services | National / regional / local |
 Months ahead | Published guidance; check the edition | Local institutions, vulnerable groups, services and preparedness context. | Eight-element planning framework and action briefs. |
 Developed for WHO Europe and adaptable elsewhere; local law, climate and institutional roles need checking. | Free to read |
-[Common Shade: Plan a response](https://beattheheat.asia/heat-tools/cs_plan/)
+[Common Shade: Plan a response](https://commonshade.asia/heat-tools/cs_plan/)
 Common Shade
-[Official page](https://beattheheat.asia/plan/) |
+[Official page](https://commonshade.asia/plan/) |
 Workbook | Record agreed actions, payers, triggers and follow-up | Team / place |
 Months ahead | Kept in your browser; you update it | People, actions, roles, payers, triggers and checks. | Six-step response plan. |
 Named roles are proposals until agreed; completion does not establish funding or readiness. | Free to use, as the provider describes it |
-[El Niño preparedness worksheet (one A4 page)](https://beattheheat.asia/heat-tools/cs_enso_worksheet/)
+[El Niño preparedness worksheet (one A4 page)](https://commonshade.asia/heat-tools/cs_enso_worksheet/)
 Common Shade
-[Official page](https://beattheheat.asia/print/el-nino-worksheet/) |
+[Official page](https://commonshade.asia/print/el-nino-worksheet/) |
 Workbook | Who will act, with what resources and permissions? | A city or ward |
 Months ahead of the hot season | Fixed worksheet | Your setting, the people who use it, and who authorises, operates and pays. | An agreed list of measures, owners, activation and checks. |
 It does not forecast anything; local warnings set the timing. | Free to read |
@@ -854,121 +854,121 @@ Listed for the decisions they support; none is a Common Shade partner, and none 
 
 For a practitioner, the useful answer is often a combination: regional context, an official warning or local measurement, then institutional action. These are illustrative workflows, not validated protocols, automated recommendations or endorsed procedures, and no partnership with any provider is implied.
 
-Once a tool has informed a choice, [Assess a heat investment](https://beattheheat.asia/plan/investment/) helps check who can benefit, compare options, follow a warning through to action and choose indicators, in this browser only. Its optional [funding case review](https://beattheheat.asia/plan/investment/review/) traces the spending to the protection people could use.
+Once a tool has informed a choice, [Assess a heat investment](https://commonshade.asia/plan/investment/) helps check who can benefit, compare options, follow a warning through to action and choose indicators, in this browser only. Its optional [funding case review](https://commonshade.asia/plan/investment/review/) traces the spending to the protection people could use.
 
 Illustrative workflow, not an official recommendation
 
 ### An Indian city preparing its heat plan
 
-- [CEEW District Heat Risk Assessment](https://beattheheat.asia/heat-tools/ceew/)
+- [CEEW District Heat Risk Assessment](https://commonshade.asia/heat-tools/ceew/)
 
 **Why:** Establish district context; commission finer local assessment where needed.
 
 **What it leaves open:** District ranking does not measure street-level or individual risk. Climate and social inputs have different reference years.
 
-- [IMD Heat Wave Guidance](https://beattheheat.asia/heat-tools/imd/)
+- [IMD Heat Wave Guidance](https://commonshade.asia/heat-tools/imd/)
 
 **Why:** Consult current official warnings and local activation rules.
 
 **What it leaves open:** Check issue and validity times at source. Experimental heat index is not a WBGT measurement or workplace safety clearance.
 
-- [WHO Heat–Health Action Plans Guidance (2026)](https://beattheheat.asia/heat-tools/who_hhap/) + [Common Shade: Intersections](https://beattheheat.asia/heat-tools/cs_intersections/)
+- [WHO Heat–Health Action Plans Guidance (2026)](https://commonshade.asia/heat-tools/who_hhap/) + [Common Shade: Intersections](https://commonshade.asia/heat-tools/cs_intersections/)
 
 **Why:** Review planning responsibilities and access barriers.
 
 **What it leaves open:** Developed for WHO Europe and adaptable elsewhere; local law, climate and institutional roles need checking. Not a validated vulnerability score or a prediction of outcomes in a real street.
 
-- [Common Shade: Plan a response](https://beattheheat.asia/heat-tools/cs_plan/)
+- [Common Shade: Plan a response](https://commonshade.asia/heat-tools/cs_plan/)
 
 **Why:** Record agreed actions, payers, triggers and follow-up.
 
 **What it leaves open:** Named roles are proposals until agreed; completion does not establish funding or readiness.
 
-[Compare the outside tools in this workflow](https://beattheheat.asia/heat-tools/?compare=ceew,imd,who_hhap#compare)
+[Compare the outside tools in this workflow](https://commonshade.asia/heat-tools/?compare=ceew,imd,who_hhap#compare)
 
 Illustrative workflow
 
 ### A team considering shade for a market
 
-- [UMEP / SOLWEIG](https://beattheheat.asia/heat-tools/solweig/)
+- [UMEP / SOLWEIG](https://commonshade.asia/heat-tools/solweig/)
 
 **Why:** Ask a qualified modeller to explore shade and radiant heat with local inputs.
 
 **What it leaves open:** Technical inputs and local validation are required; output is not measured air temperature or proven illness reduction.
 
-- [Common Shade: Intersections](https://beattheheat.asia/heat-tools/cs_intersections/) + [Common Shade: Build protection](https://beattheheat.asia/heat-tools/cs_build/)
+- [Common Shade: Intersections](https://commonshade.asia/heat-tools/cs_intersections/) + [Common Shade: Build protection](https://commonshade.asia/heat-tools/cs_build/)
 
 **Why:** Consider safe access, water, paid rest and who maintains protection.
 
 **What it leaves open:** Not a validated vulnerability score or a prediction of outcomes in a real street. Highlighted cycles indicate possible connections, not quantified impact or certified protection.
 
-- [Common Shade: Plan a response](https://beattheheat.asia/heat-tools/cs_plan/)
+- [Common Shade: Plan a response](https://commonshade.asia/heat-tools/cs_plan/)
 
 **Why:** Translate design choices into responsibilities and monitoring.
 
 **What it leaves open:** Named roles are proposals until agreed; completion does not establish funding or readiness.
 
-[Compare the outside tools in this workflow](https://beattheheat.asia/heat-tools/?compare=solweig#compare)
+[Compare the outside tools in this workflow](https://commonshade.asia/heat-tools/?compare=solweig#compare)
 
 Illustrative workflow
 
 ### A funder assessing a heat proposal
 
-- [ThinkHazard!: extreme heat](https://beattheheat.asia/heat-tools/thinkhazard/) + [World Bank Climate Change Knowledge Portal](https://beattheheat.asia/heat-tools/cckp/)
+- [ThinkHazard!: extreme heat](https://commonshade.asia/heat-tools/thinkhazard/) + [World Bank Climate Change Knowledge Portal](https://commonshade.asia/heat-tools/cckp/)
 
 **Why:** Screen hazard and long-term context without claiming quantified investment returns.
 
 **What it leaves open:** Hazard is not full risk or a site-specific engineering assessment; its categories are not work-stop thresholds. Scenario output is not a seasonal forecast. Retain baseline, model, scenario, resolution and uncertainty.
 
-- [Common Shade: Paying when heat strikes](https://beattheheat.asia/heat-tools/cs_finance/)
+- [Common Shade: Paying when heat strikes](https://commonshade.asia/heat-tools/cs_finance/)
 
 **Why:** Examine financial instrument distinctions and evidence gaps.
 
 **What it leaves open:** Listing is not availability, eligibility, procurement advice or a payout guarantee.
 
-- [Common Shade: Plan a response](https://beattheheat.asia/heat-tools/cs_plan/)
+- [Common Shade: Plan a response](https://commonshade.asia/heat-tools/cs_plan/)
 
 **Why:** Ask who pays recurrent costs and how delivery will be checked.
 
 **What it leaves open:** Named roles are proposals until agreed; completion does not establish funding or readiness.
 
-[Compare the outside tools in this workflow](https://beattheheat.asia/heat-tools/?compare=thinkhazard,cckp#compare)
+[Compare the outside tools in this workflow](https://commonshade.asia/heat-tools/?compare=thinkhazard,cckp#compare)
 
 Illustrative workflow, by decision horizon; not an official procedure
 
 ### I need to prepare for El Niño-related seasonal risk
 
-- [NOAA ENSO Diagnostic Discussion and probabilities](https://beattheheat.asia/heat-tools/noaa_enso/) + [Bureau of Meteorology climate driver update](https://beattheheat.asia/heat-tools/bom_enso/) + [ASMC El Niño / La Niña status](https://beattheheat.asia/heat-tools/asmc_enso/) + [IMD ENSO and IOD update bulletin](https://beattheheat.asia/heat-tools/imd_enso/)
+- [NOAA ENSO Diagnostic Discussion and probabilities](https://commonshade.asia/heat-tools/noaa_enso/) + [Bureau of Meteorology climate driver update](https://commonshade.asia/heat-tools/bom_enso/) + [ASMC El Niño / La Niña status](https://commonshade.asia/heat-tools/asmc_enso/) + [IMD ENSO and IOD update bulletin](https://commonshade.asia/heat-tools/imd_enso/)
 
 **Why:** A. ENSO monitoring: what is happening in the Pacific, as each agency reports it, with its own date and index.
 
 **What it leaves open:** Describes the Pacific, not any town's heat, rain or water supply. Weekly values move from week to week; they are not the three-month index used to declare an event. Typical effects are historical tendencies, not this season's forecast for any province. May differ from other agencies' readings of the Indian Ocean Dipole, which use their own indices and thresholds.
 
-- [WMO Global Seasonal Climate Update](https://beattheheat.asia/heat-tools/wmo_gscu/) + [ASMC seasonal outlook](https://beattheheat.asia/heat-tools/asmc_so/)
+- [WMO Global Seasonal Climate Update](https://commonshade.asia/heat-tools/wmo_gscu/) + [ASMC seasonal outlook](https://commonshade.asia/heat-tools/asmc_so/)
 
 **Why:** B. Seasonal outlooks: how temperature and rainfall odds may shift by region over the next three months.
 
 **What it leaves open:** Global maps are too coarse for a district; read with the national service's outlook. A regional tercile does not give a province's rainfall or temperature.
 
-- [IMD extended range forecast](https://beattheheat.asia/heat-tools/imd_erf/)
+- [IMD extended range forecast](https://commonshade.asia/heat-tools/imd_erf/)
 
 **Why:** C. Extended range and local forecasts: what local services prepare for in the coming weeks.
 
 **What it leaves open:** Weeks ahead are less certain than days ahead; local action follows the district warning.
 
-- [IMD Heat Wave Guidance](https://beattheheat.asia/heat-tools/imd/) + [BMD Heat Wave Warnings](https://beattheheat.asia/heat-tools/bmd/) + [Nepal DHM Weather and Heat-Wave Bulletins](https://beattheheat.asia/heat-tools/dhm/) + [Singapore Heat Stress Advisory](https://beattheheat.asia/heat-tools/sg/)
+- [IMD Heat Wave Guidance](https://commonshade.asia/heat-tools/imd/) + [BMD Heat Wave Warnings](https://commonshade.asia/heat-tools/bmd/) + [Nepal DHM Weather and Heat-Wave Bulletins](https://commonshade.asia/heat-tools/dhm/) + [Singapore Heat Stress Advisory](https://commonshade.asia/heat-tools/sg/)
 
 **Why:** D. Official warning services: the local warning that sets agreed arrangements in motion.
 
 **What it leaves open:** Check issue and validity times at source. Experimental heat index is not a WBGT measurement or workplace safety clearance. Directory existence does not establish that an active warning exists today. Check the bulletin date, scope and validity. Retrieved direct page required JavaScript; heat-wave services confirmed in indexed official text. Verify the current bulletin before relying on it. General-population outdoor advisory; local workplace conditions and occupational requirements need separate assessment.
 
-- [El Niño preparedness worksheet (one A4 page)](https://beattheheat.asia/heat-tools/cs_enso_worksheet/) + [Common Shade: Plan a response](https://beattheheat.asia/heat-tools/cs_plan/) + [WHO Heat–Health Action Plans Guidance (2026)](https://beattheheat.asia/heat-tools/who_hhap/)
+- [El Niño preparedness worksheet (one A4 page)](https://commonshade.asia/heat-tools/cs_enso_worksheet/) + [Common Shade: Plan a response](https://commonshade.asia/heat-tools/cs_plan/) + [WHO Heat–Health Action Plans Guidance (2026)](https://commonshade.asia/heat-tools/who_hhap/)
 
 **Why:** E. Readiness and planning: who acts, with what resources and permissions, before the season.
 
 **What it leaves open:** It does not forecast anything; local warnings set the timing. Named roles are proposals until agreed; completion does not establish funding or readiness. Developed for WHO Europe and adaptable elsewhere; local law, climate and institutional roles need checking.
 
-[Compare the outside tools in this workflow](https://beattheheat.asia/heat-tools/?compare=noaa_enso,bom_enso,asmc_enso#compare)
+[Compare the outside tools in this workflow](https://commonshade.asia/heat-tools/?compare=noaa_enso,bom_enso,asmc_enso#compare)
 
 ## How this catalogue works
 
@@ -982,15 +982,15 @@ It lists 37 outside resources and 6 Common Shade pages, researched up to 2026-11
 
 Reviewed never means validated or certified, and none of these tools was run by Common Shade. "Not verified" means nobody has checked it yet, which is different from "no". Free to read is not an open-data licence, and a listed API is not a connection Common Shade has tried. Global coverage is not validation in an Asian city, and different heat measures (air temperature, heat index, WBGT, UTCI) are never interchangeable. Live warnings stay with the official agencies that issue them.
 
-Records are reviewed monthly, with a broader search each quarter; a record older than 90 days is flagged for recheck and kept, not deleted. Know of a tool we have missed, or a detail that has changed? [Tell us, with its source](https://beattheheat.asia/join/?about=Heat%20Tool%20Finder#way-share): suggestions are checked before they appear. The catalogue is open as [one JSON file](https://beattheheat.asia/data/heat-tools/catalogue.json).
+Records are reviewed monthly, with a broader search each quarter; a record older than 90 days is flagged for recheck and kept, not deleted. Know of a tool we have missed, or a detail that has changed? [Tell us, with its source](https://commonshade.asia/join/?about=Heat%20Tool%20Finder#way-share): suggestions are checked before they appear. The catalogue is open as [one JSON file](https://commonshade.asia/data/heat-tools/catalogue.json).
 
 Inspired by UNEP FI's approach to making risk tools easier to compare. Independently developed by Common Shade.
 
-Measures [Same afternoon, different work](https://beattheheat.asia/wet-bulb-wall/#same-afternoon): the same weather read for light and heavy work, in shade and sun, and seven measures of heat side by side.
+Measures [Same afternoon, different work](https://commonshade.asia/wet-bulb-wall/#same-afternoon): the same weather read for light and heavy work, in shade and sun, and seven measures of heat side by side.
 
 Heat Taxonomy
 
-[Classify a project in shared terms](https://beattheheat.asia/evidence/heat-taxonomy/classify/): Describe a project in your own words and get suggested terms with the words that triggered them; nothing leaves your browser.
+[Classify a project in shared terms](https://commonshade.asia/evidence/heat-taxonomy/classify/): Describe a project in your own words and get suggested terms with the words that triggered them; nothing leaves your browser.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

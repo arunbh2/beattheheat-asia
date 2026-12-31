@@ -1,0 +1,114 @@
+[
+ {
+  "type": "source",
+  "id": "ct-dhaka",
+  "title": "Feasibility study on heatwave in Dhaka",
+  "publisher": "Bangladesh Red Crescent Society",
+  "year": 2021,
+  "kind": "Study report",
+  "url": "https://www.anticipation-hub.org/Documents/Feasibility_Study/Feasibility_Study_on_Heatwave_in_Dhaka.pdf",
+  "expect": [
+   "38, 42, and 47 for medium, high and extreme",
+   "the health impacts of heatwaves start at a heat index of",
+   "UHI) eﬀect for Dhaka city is 2.38",
+   "1 March 2020 to 28 April 2020",
+   "58 out of 100 forecasts",
+   "there will be 67",
+   "Mobilize resources",
+   "5 days (actual 4"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20251128202330/https://www.anticipation-hub.org/Documents/Feasibility_Study/Feasibility_Study_on_Heatwave_in_Dhaka.pdf"
+ },
+ {
+  "type": "source",
+  "id": "ct-nepalgunj",
+  "title": "Identification of heat threshold and heat hotspots in Nepalgunj, Nepal",
+  "publisher": "Red Cross Red Crescent Climate Centre",
+  "year": 2022,
+  "kind": "Study report",
+  "url": "https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf",
+  "expect": [
+   "reduced by 20 per cent when the heat index was 47",
+   "or HI 40.85 should be considered",
+   "1.01°C",
+   "they lose 23% and 20% of their income",
+   "by four hours over six consecutive",
+   "five wards are 13, 14, 19, 21 and 22",
+   "a rapid and light survey to understand vulnerability",
+   "articles analysis gives an overall indication"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261210225349/https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf"
+ },
+ {
+  "type": "source",
+  "id": "ct-rajshahi",
+  "title": "Identification of heat threshold and heat hotspots in Rajshahi, Bangladesh",
+  "publisher": "Red Cross Red Crescent Climate Centre",
+  "year": 2022,
+  "kind": "Study report",
+  "url": "https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Rajshani%2C%20Bangladesh.pdf",
+  "expect": [
+   "HI ranges from 41 to 70",
+   "least impact limit, or HI 41",
+   "3.68°C",
+   "they lose 20% and 18% of their",
+   "if they reduce four hours of work in three days during high",
+   "have the option to work in the evening",
+   "have that option",
+   "a rapid and light survey to understand the"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20240913101042/https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Rajshani%2C%20Bangladesh.pdf"
+ },
+ {
+  "type": "source",
+  "id": "ct-ewea",
+  "title": "Early warning early action in secondary cities in South Asia: guidance note",
+  "publisher": "Red Cross Red Crescent Climate Centre",
+  "year": 2022,
+  "kind": "Guidance note",
+  "url": "https://cdkn.org/sites/default/files/2022-04/RCCC%20Guidance%20Note-EWEA.pdf",
+  "expect": [
+   "The first component of an early warning system is risk knowledge",
+   "the fourth component is response capability"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260717085429/https://cdkn.org/sites/default/files/2022-04/RCCC%20Guidance%20Note-EWEA.pdf"
+ },
+ {
+  "type": "source",
+  "id": "ct-hanoi",
+  "title": "Heat waves in Hanoi: how anticipatory action can help to mitigate a growing urban threat",
+  "publisher": "Anticipation Hub and German Red Cross",
+  "year": 2023,
+  "kind": "Practice briefing",
+  "url": "https://www.anticipation-hub.org/Documents/Briefing_Sheets_and_Fact_Sheets/FbF-Urban-Areas_FINAL.pdf",
+  "expect": [
+   "396 people taking shelter in two centres",
+   "1,787 people in four centres",
+   "79 per cent of visitors",
+   "one ward and just two tents"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20251115152515/https://www.anticipation-hub.org/Documents/Briefing_Sheets_and_Fact_Sheets/FbF-Urban-Areas_FINAL.pdf"
+ },
+ {
+  "type": "source",
+  "id": "ct-csa",
+  "title": "Extreme heat in Central and South America: final report",
+  "publisher": "Global Disaster Preparedness Center",
+  "year": 2022,
+  "kind": "Report",
+  "url": "https://preparecenter.org/wp-content/uploads/2023/09/Extreme-heat-in-CSA-Final-report-.pdf",
+  "expect": [
+   "put into operation in 2017",
+   "The heat EWS has 34 stations",
+   "the EWS started in 2020 in two departments",
+   "The search showed no results"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260208233026/https://preparecenter.org/wp-content/uploads/2023/09/Extreme-heat-in-CSA-Final-report-.pdf"
+ }
+]

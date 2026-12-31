@@ -1,6 +1,6 @@
 Title: Bangladesh: company giving (CSR) and heat | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/csr-bd/
-Updated: 2026-12-10
+Address: https://commonshade.asia/print/csr-bd/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > What Bangladesh's CSR rules ask of companies, in checked words, and the questions to settle before a heat proposal reaches a CSR committee.
@@ -55,7 +55,7 @@ What Bangladesh's CSR rules ask of companies, in checked words, and the question
 - Attach the implementer's registration and the approvals the place requires.
 - For a bank or financial institution: check that the proposal fits its annual CSR budget for the year.
 
-This page explains how corporate social responsibility rules are written and where heat protection could sit among them. It is not legal, tax, accounting or financial advice, it does not say whether any spending qualifies under any rule, and it rates no company. Rules change; check the current text, and ask a qualified adviser and the company's own CSR team before acting. No company is named and nothing is scored. Prepare a concept note for Bangladesh: beattheheat.asia/understand/csr/?c=bd#prepare
+This page explains how corporate social responsibility rules are written and where heat protection could sit among them. It is not legal, tax, accounting or financial advice, it does not say whether any spending qualifies under any rule, and it rates no company. Rules change; check the current text, and ask a qualified adviser and the company's own CSR team before acting. No company is named and nothing is scored. Prepare a concept note for Bangladesh: commonshade.asia/understand/csr/?c=bd#prepare
 
 ## Sources
 
@@ -65,13 +65,13 @@ This page explains how corporate social responsibility rules are written and whe
 - IFRS Foundation, 2025. [ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/bangladesh-ifrs-profile.pdf](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/bangladesh-ifrs-profile.pdf)
 - Bangladesh Bank (copy held by the Sustainable Banking and Finance Network), 2023. [data.sbfnetwork.org/sites/default/files/oct222023sfd04new.pdf](https://data.sbfnetwork.org/sites/default/files/oct222023sfd04new.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/understand/csr/#c-bd
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/understand/csr/#c-bd
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/understand/csr/#c-bd
+commonshade.asia/understand/csr/#c-bd
 
 ---
-Human edition: https://beattheheat.asia/print/csr-bd/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/csr-bd/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

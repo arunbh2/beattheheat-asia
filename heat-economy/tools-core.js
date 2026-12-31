@@ -1,5 +1,5 @@
-// Common Shade: the arithmetic behind "Work it through" (/heat-economy/work-it-through/), Phase 4 of
-// briefs/heat-economy-1000x-prompt.md. Pure functions on the reader's own figures, shared by the page script
+// Common Shade: the arithmetic behind "Work it through" (/heat-economy/work-it-through/).
+// Pure functions on the reader's own figures, shared by the page script
 // (heat-economy/tools.js), the builder and tools/check-heat-economy.js, so the numbers on the page are the ones tested.
 // Nothing here holds a default figure, a source or a recommendation: a tool shows who carries a cost under each
 // arrangement the reader enters, and never says which to choose. Money is never converted between currencies.

@@ -1,11 +1,11 @@
 Title: Health and care services: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/for/health/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/for/health/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > What health and care services could do with each documented local heat practice, with the evidence, limits and enabling conditions.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # For health and care services
 
@@ -13,481 +13,481 @@ One line per practice: a suggestion, the strongest kind of evidence, and what it
 
 Common Shade's suggestion, not a source's recommendation.
 
-- [Light, loose cotton clothing](https://beattheheat.asia/living-knowledge/loose-cotton-clothing/)
+- [Light, loose cotton clothing](https://commonshade.asia/living-knowledge/loose-cotton-clothing/)
 
 Repeat WHO's clothing advice in a way that respects local dress.
 
 Clothing and textiles · Evidence: Community-reported practice; Official health guidance or review; Policy or plan statement · Depends on: Anyone can do it; needs little water · Documented in India, Bangladesh
 
-- [Rajasthani garments and head coverings (as described in the Churu plan)](https://beattheheat.asia/living-knowledge/rajasthani-garments/)
+- [Rajasthani garments and head coverings (as described in the Churu plan)](https://commonshade.asia/living-knowledge/rajasthani-garments/)
 
 Repeat WHO's clothing advice in a way that respects local dress.
 
 Clothing and textiles · Evidence: Policy or plan statement · Depends on: Anyone can do it; needs little water · Documented in India
 
-- [Mud, hay and thatch houses, with more openings](https://beattheheat.asia/living-knowledge/kutcha-roofs/)
+- [Mud, hay and thatch houses, with more openings](https://commonshade.asia/living-knowledge/kutcha-roofs/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Community-reported practice · Depends on: Needs the owner of the building or land; needs little water · Documented in India
 
-- [Lime or alum coating of roofs and floors, and lime plaster](https://beattheheat.asia/living-knowledge/lime-coating/)
+- [Lime or alum coating of roofs and floors, and lime plaster](https://commonshade.asia/living-knowledge/lime-coating/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Observed in the field; Community-reported practice; Policy or plan statement · Depends on: Needs the owner of the building or land; needs little water · Documented in India
 
-- [Wet sacks or cloths over doors and windows](https://beattheheat.asia/living-knowledge/wet-screens/)
+- [Wet sacks or cloths over doors and windows](https://commonshade.asia/living-knowledge/wet-screens/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Community-reported practice · Depends on: Anyone can do it; needs a lot of water · Documented in India
 
-- [Cooking early and late, and stoves outside](https://beattheheat.asia/living-knowledge/cooking-timing/)
+- [Cooking early and late, and stoves outside](https://commonshade.asia/living-knowledge/cooking-timing/)
 
 Follow official guidance (for example exclusive breastfeeding for infants under six months); take reported remedies seriously as a reason to talk, not as treatment.
 
 Care and recovery · Evidence: Community-reported practice; Official health guidance or review; An author's interpretation, not evidence · Depends on: A household decides; needs no water · Documented in India
 
-- [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://beattheheat.asia/living-knowledge/courtyards-lanes/)
+- [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://commonshade.asia/living-knowledge/courtyards-lanes/)
 
 Point people to cool public places in heatwaves.
 
 Neighbourhoods and shared spaces · Evidence: Policy or plan statement; An author's interpretation, not evidence · Depends on: Needs a council, city or authority; needs no water · Documented in India
 
-- [Air wells in terraced houses](https://beattheheat.asia/living-knowledge/air-well-terrace/)
+- [Air wells in terraced houses](https://commonshade.asia/living-knowledge/air-well-terrace/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Measured in a specified setting; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs no water · Documented in Malaysia
 
-- [Double-height mud houses](https://beattheheat.asia/living-knowledge/double-height-mud-house/)
+- [Double-height mud houses](https://commonshade.asia/living-knowledge/double-height-mud-house/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs little water · Documented in Bangladesh
 
-- [Vernacular stilt houses](https://beattheheat.asia/living-knowledge/stilt-house/)
+- [Vernacular stilt houses](https://commonshade.asia/living-knowledge/stilt-house/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs no water · Documented in Indonesia
 
-- [Simalungun traditional houses](https://beattheheat.asia/living-knowledge/simalungun-house/)
+- [Simalungun traditional houses](https://commonshade.asia/living-knowledge/simalungun-house/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs no water · Documented in Indonesia
 
-- [Courtyard houses in Jaffna](https://beattheheat.asia/living-knowledge/jaffna-courtyard/)
+- [Courtyard houses in Jaffna](https://commonshade.asia/living-knowledge/jaffna-courtyard/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs no water · Documented in Sri Lanka
 
-- [Earthen pots (matka) for drinking water](https://beattheheat.asia/living-knowledge/matka/)
+- [Earthen pots (matka) for drinking water](https://commonshade.asia/living-knowledge/matka/)
 
 Advise on safe storage; cool water is not treatment for heat illness.
 
 Water and evaporative practices · Evidence: Observed in the field; Community-reported practice; Policy or plan statement · Depends on: Anyone can do it; needs some water · Documented in India
 
-- [Water bottles wrapped in wet jute](https://beattheheat.asia/living-knowledge/wet-jute-bottle/)
+- [Water bottles wrapped in wet jute](https://commonshade.asia/living-knowledge/wet-jute-bottle/)
 
 Advise on safe storage; cool water is not treatment for heat illness.
 
 Water and evaporative practices · Evidence: Observed in the field · Depends on: Anyone can do it; needs some water · Documented in India
 
-- [Public water points: pots, taps and reservoirs](https://beattheheat.asia/living-knowledge/public-water/)
+- [Public water points: pots, taps and reservoirs](https://commonshade.asia/living-knowledge/public-water/)
 
 Point people to cool public places in heatwaves.
 
 Neighbourhoods and shared spaces · Evidence: Community-reported practice; Policy or plan statement · Depends on: Needs a council, city or authority; needs a lot of water · Documented in India
 
-- [Summer foods and drinks: buttermilk, curd, millet and desert beans](https://beattheheat.asia/living-knowledge/summer-foods/)
+- [Summer foods and drinks: buttermilk, curd, millet and desert beans](https://commonshade.asia/living-knowledge/summer-foods/)
 
 Document food beliefs respectfully; give official advice on hydration and ORS; do not present foods as treatment.
 
 Food and diet · Evidence: Community-reported practice · Depends on: A household decides; needs no water · Documented in India
 
-- [Reported home remedies for heat illness (documented, not recommended)](https://beattheheat.asia/living-knowledge/home-remedies/)
+- [Reported home remedies for heat illness (documented, not recommended)](https://commonshade.asia/living-knowledge/home-remedies/)
 
 Follow official guidance (for example exclusive breastfeeding for infants under six months); take reported remedies seriously as a reason to talk, not as treatment.
 
 Care and recovery · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: A household decides; needs no water · Documented in India
 
-- [Working in cooler hours](https://beattheheat.asia/living-knowledge/work-timing/)
+- [Working in cooler hours](https://commonshade.asia/living-knowledge/work-timing/)
 
 Use alerts to reach outdoor workers.
 
 Work and rest · Evidence: Community-reported practice; Official health guidance or review · Depends on: Needs the employer; needs no water · Documented in India, Bangladesh, Nepal
 
-- [Regular breaks during work](https://beattheheat.asia/living-knowledge/rest-breaks/)
+- [Regular breaks during work](https://commonshade.asia/living-knowledge/rest-breaks/)
 
 Use alerts to reach outdoor workers.
 
 Work and rest · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: Needs the employer; needs some water · Documented in Bangladesh
 
-- [Village information groups that pass on heat alerts](https://beattheheat.asia/living-knowledge/village-alert-group/)
+- [Village information groups that pass on heat alerts](https://commonshade.asia/living-knowledge/village-alert-group/)
 
 Use alerts to reach outdoor workers.
 
 Work and rest · Evidence: Community-reported practice · Depends on: Needs a council, city or authority; needs no water · Documented in India
 
-- [Trees around homes and shared spaces](https://beattheheat.asia/living-knowledge/trees-shade/)
+- [Trees around homes and shared spaces](https://commonshade.asia/living-knowledge/trees-shade/)
 
 Point people to cool public places in heatwaves.
 
 Neighbourhoods and shared spaces · Evidence: Measured in a specified setting; Observed in the field; Community-reported practice; Policy or plan statement · Depends on: Needs a council, city or authority; needs some water · Documented in India, Cambodia
 
-- [Shaded streets and covered walkways](https://beattheheat.asia/living-knowledge/street-shade/)
+- [Shaded streets and covered walkways](https://commonshade.asia/living-knowledge/street-shade/)
 
 Point people to cool public places in heatwaves.
 
 Neighbourhoods and shared spaces · Evidence: Measured in a specified setting; Policy or plan statement · Depends on: Needs a council, city or authority; needs no water · Documented in Singapore
 
-- [Feeding infants in hot weather: water supplements and exclusive breastfeeding](https://beattheheat.asia/living-knowledge/infant-feeding-heat/)
+- [Feeding infants in hot weather: water supplements and exclusive breastfeeding](https://commonshade.asia/living-knowledge/infant-feeding-heat/)
 
 Follow official guidance (for example exclusive breastfeeding for infants under six months); take reported remedies seriously as a reason to talk, not as treatment.
 
 Care and recovery · Evidence: Official health guidance or review · Depends on: A household decides; needs some water · Documented in Several countries
 
-- [Thatched sheds and water spraying for livestock](https://beattheheat.asia/living-knowledge/livestock-sheds/)
+- [Thatched sheds and water spraying for livestock](https://commonshade.asia/living-knowledge/livestock-sheds/)
 
 Reach farm workers with heat advice.
 
 Agriculture and livestock · Evidence: Measured in a specified setting; Community-reported practice · Depends on: Needs the owner of the building or land; needs some water · Documented in India
 
-- [Earthen pot water for livestock](https://beattheheat.asia/living-knowledge/livestock-pot-water/)
+- [Earthen pot water for livestock](https://commonshade.asia/living-knowledge/livestock-pot-water/)
 
 Reach farm workers with heat advice.
 
 Agriculture and livestock · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs some water · Documented in India
 
-- [Chalivendrams: summer drinking-water booths kept by social organisations](https://beattheheat.asia/living-knowledge/chalivendram/)
+- [Chalivendrams: summer drinking-water booths kept by social organisations](https://commonshade.asia/living-knowledge/chalivendram/)
 
 Point people to cool public places in heatwaves.
 
 Neighbourhoods and shared spaces · Evidence: Policy or plan statement · Depends on: Needs a council, city or authority; needs a lot of water · Documented in India
 
-- [Homemade drinks named in state heat advice: lassi, torani, lemon water and buttermilk](https://beattheheat.asia/living-knowledge/plan-homemade-drinks/)
+- [Homemade drinks named in state heat advice: lassi, torani, lemon water and buttermilk](https://commonshade.asia/living-knowledge/plan-homemade-drinks/)
 
 Document food beliefs respectfully; give official advice on hydration and ORS; do not present foods as treatment.
 
 Food and diet · Evidence: Official health guidance or review · Depends on: A household decides; needs no water · Documented in India
 
-- [Wetting floors with water or mud in a Delhi resettlement colony](https://beattheheat.asia/living-knowledge/floor-wetting/)
+- [Wetting floors with water or mud in a Delhi resettlement colony](https://commonshade.asia/living-knowledge/floor-wetting/)
 
 Advise on safe storage; cool water is not treatment for heat illness.
 
 Water and evaporative practices · Evidence: Community-reported practice · Depends on: A household decides; needs some water · Documented in India
 
-- [Sleeping on the floor or outdoors on hot nights](https://beattheheat.asia/living-knowledge/sleeping-cool/)
+- [Sleeping on the floor or outdoors on hot nights](https://commonshade.asia/living-knowledge/sleeping-cool/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Modelled performance; Observed in the field; Community-reported practice · Depends on: A household decides; needs no water · Documented in India
 
-- [Avoiding meat during the hottest summers (Kolkata and Angul)](https://beattheheat.asia/living-knowledge/summer-meat-avoidance/)
+- [Avoiding meat during the hottest summers (Kolkata and Angul)](https://commonshade.asia/living-knowledge/summer-meat-avoidance/)
 
 Document food beliefs respectfully; give official advice on hydration and ORS; do not present foods as treatment.
 
 Food and diet · Evidence: Modelled performance · Depends on: A household decides; needs no water · Documented in India
 
-- [Hearing heat warnings through neighbours in Ahmedabad's slums](https://beattheheat.asia/living-knowledge/neighbour-warnings/)
+- [Hearing heat warnings through neighbours in Ahmedabad's slums](https://commonshade.asia/living-knowledge/neighbour-warnings/)
 
 Point people to cool public places in heatwaves.
 
 Neighbourhoods and shared spaces · Evidence: Observed in the field; Community-reported practice · Depends on: Anyone can do it; needs no water · Documented in India
 
-- [Water on the face and rest in shade on a Gujarat building site](https://beattheheat.asia/living-knowledge/site-water-shade/)
+- [Water on the face and rest in shade on a Gujarat building site](https://commonshade.asia/living-knowledge/site-water-shade/)
 
 Use alerts to reach outdoor workers.
 
 Work and rest · Evidence: Community-reported practice · Depends on: Needs the employer; needs some water · Documented in India
 
-- [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
+- [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://commonshade.asia/living-knowledge/plan-light-roofs/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Measured in a specified setting; Policy or plan statement; An author's interpretation, not evidence · Depends on: A household decides; needs no water · Documented in India
 
-- [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://beattheheat.asia/living-knowledge/straw-roofs/)
+- [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://commonshade.asia/living-knowledge/straw-roofs/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Community-reported practice · Depends on: A household decides; needs no water · Documented in India
 
-- [Cooling off in village ponds, south of Kolkata](https://beattheheat.asia/living-knowledge/village-ponds/)
+- [Cooling off in village ponds, south of Kolkata](https://commonshade.asia/living-knowledge/village-ponds/)
 
 Advise on safe storage; cool water is not treatment for heat illness.
 
 Water and evaporative practices · Evidence: Observed in the field · Depends on: Anyone can do it; needs a lot of water · Documented in India
 
-- [Carrying water to work, and the toilets that decide whether women drink it](https://beattheheat.asia/living-knowledge/work-water-bottles/)
+- [Carrying water to work, and the toilets that decide whether women drink it](https://commonshade.asia/living-knowledge/work-water-bottles/)
 
 Use alerts to reach outdoor workers.
 
 Work and rest · Evidence: Observed in the field; Community-reported practice · Depends on: Needs the employer; needs a lot of water · Documented in India
 
-- [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://beattheheat.asia/living-knowledge/brickfield-rest/)
+- [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://commonshade.asia/living-knowledge/brickfield-rest/)
 
 Use alerts to reach outdoor workers.
 
 Work and rest · Evidence: Observed in the field · Depends on: Needs the employer; needs some water · Documented in India
 
-- [Trees shading tin-roofed homes in coastal Chakaria](https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/)
+- [Trees shading tin-roofed homes in coastal Chakaria](https://commonshade.asia/living-knowledge/homestead-shade-chakaria/)
 
 Point people to cool public places in heatwaves.
 
 Neighbourhoods and shared spaces · Evidence: Measured in a specified setting; An author's interpretation, not evidence · Depends on: A household decides; needs some water · Documented in Bangladesh
 
-- [Head cover, wet towels and shade among rickshaw pullers in Chattogram](https://beattheheat.asia/living-knowledge/rickshaw-wet-towels/)
+- [Head cover, wet towels and shade among rickshaw pullers in Chattogram](https://commonshade.asia/living-knowledge/rickshaw-wet-towels/)
 
 Use alerts to reach outdoor workers.
 
 Work and rest · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: Anyone can do it; needs little water · Documented in Bangladesh
 
-- ['West open' houses that catch the sea breeze in Karachi](https://beattheheat.asia/living-knowledge/west-open-karachi/)
+- ['West open' houses that catch the sea breeze in Karachi](https://commonshade.asia/living-knowledge/west-open-karachi/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Observed in the field; Community-reported practice · Depends on: Needs the owner of the building or land; needs no water · Documented in Pakistan
 
-- [Lemonade and lassi in a Karachi squatter settlement](https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/)
+- [Lemonade and lassi in a Karachi squatter settlement](https://commonshade.asia/living-knowledge/karachi-lemonade-lassi/)
 
 Document food beliefs respectfully; give official advice on hydration and ORS; do not present foods as treatment.
 
 Food and diet · Evidence: Community-reported practice · Depends on: A household decides; needs some water · Documented in Pakistan
 
-- [Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods](https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/)
+- [Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods](https://commonshade.asia/living-knowledge/faisalabad-rooftop-nights/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Measured in a specified setting; Community-reported practice · Depends on: A household decides; needs no water · Documented in Pakistan
 
-- [Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari](https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/)
+- [Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari](https://commonshade.asia/living-knowledge/sindh-vernacular-retrofit/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Policy or plan statement; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs some water · Documented in Pakistan
 
-- [Shade breaks, water and head cloths among Nepal's outdoor workers](https://beattheheat.asia/living-knowledge/nepal-worker-shade/)
+- [Shade breaks, water and head cloths among Nepal's outdoor workers](https://commonshade.asia/living-knowledge/nepal-worker-shade/)
 
 Use alerts to reach outdoor workers.
 
 Work and rest · Evidence: Modelled performance; Community-reported practice · Depends on: Anyone can do it; needs little water · Documented in Nepal
 
-- [Umbrellas, shade and shifted hours among farmers in Nepal's Terai](https://beattheheat.asia/living-knowledge/terai-farm-hours/)
+- [Umbrellas, shade and shifted hours among farmers in Nepal's Terai](https://commonshade.asia/living-knowledge/terai-farm-hours/)
 
 Reach farm workers with heat advice.
 
 Agriculture and livestock · Evidence: Community-reported practice · Depends on: A household decides; needs little water · Documented in Nepal
 
-- [Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://beattheheat.asia/living-knowledge/lk-dryzone-water/)
+- [Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://commonshade.asia/living-knowledge/lk-dryzone-water/)
 
 Advise on safe storage; cool water is not treatment for heat illness.
 
 Water and evaporative practices · Evidence: Observed in the field; Community-reported practice · Depends on: Needs a council, city or authority; needs a lot of water · Documented in Sri Lanka
 
-- [Light wells and open windows in Colombo's low-income high-rises, closed for privacy](https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/)
+- [Light wells and open windows in Colombo's low-income high-rises, closed for privacy](https://commonshade.asia/living-knowledge/colombo-lightwells-privacy/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Observed in the field; Community-reported practice · Depends on: Needs the owner of the building or land; needs no water · Documented in Sri Lanka
 
-- [Fans and hot nights indoors in Makassar's informal settlements](https://beattheheat.asia/living-knowledge/makassar-fans-nights/)
+- [Fans and hot nights indoors in Makassar's informal settlements](https://commonshade.asia/living-knowledge/makassar-fans-nights/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Measured in a specified setting; Community-reported practice; An author's interpretation, not evidence · Depends on: A household decides; needs no water · Documented in Indonesia
 
-- [Carrying water and covering skin among young people in Yogyakarta](https://beattheheat.asia/living-knowledge/yogya-water-cover/)
+- [Carrying water and covering skin among young people in Yogyakarta](https://commonshade.asia/living-knowledge/yogya-water-cover/)
 
 Follow official guidance (for example exclusive breastfeeding for infants under six months); take reported remedies seriously as a reason to talk, not as treatment.
 
 Care and recovery · Evidence: Observed in the field; Community-reported practice · Depends on: A household decides; needs little water · Documented in Indonesia
 
-- [Traditional Bugis raised houses in South Sulawesi](https://beattheheat.asia/living-knowledge/bugis-raised-houses/)
+- [Traditional Bugis raised houses in South Sulawesi](https://commonshade.asia/living-knowledge/bugis-raised-houses/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs no water · Documented in Indonesia
 
-- [Openings in the Javanese joglo roof](https://beattheheat.asia/living-knowledge/joglo-roof-openings/)
+- [Openings in the Javanese joglo roof](https://commonshade.asia/living-knowledge/joglo-roof-openings/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Modelled performance · Depends on: Needs the owner of the building or land; needs no water · Documented in Indonesia
 
-- [Slowing down and seeking shade on building sites in East Sumba](https://beattheheat.asia/living-knowledge/sumba-site-pace/)
+- [Slowing down and seeking shade on building sites in East Sumba](https://commonshade.asia/living-knowledge/sumba-site-pace/)
 
 Use alerts to reach outdoor workers.
 
 Work and rest · Evidence: Observed in the field; Community-reported practice; An author's interpretation, not evidence · Depends on: Needs the employer; needs little water · Documented in Indonesia
 
-- [Openings, eaves and stilts of the bahay kubo](https://beattheheat.asia/living-knowledge/bahay-kubo-strategies/)
+- [Openings, eaves and stilts of the bahay kubo](https://commonshade.asia/living-knowledge/bahay-kubo-strategies/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Measured in a specified setting; Modelled performance; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs no water · Documented in Philippines
 
-- [Water, tree shade and changed class times on a campus in Isabela](https://beattheheat.asia/living-knowledge/isabela-campus/)
+- [Water, tree shade and changed class times on a campus in Isabela](https://commonshade.asia/living-knowledge/isabela-campus/)
 
 Follow official guidance (for example exclusive breastfeeding for infants under six months); take reported remedies seriously as a reason to talk, not as treatment.
 
 Care and recovery · Evidence: Community-reported practice · Depends on: Needs a council, city or authority; needs some water · Documented in Philippines
 
-- [Cane shade and layered clothing in Thai sugarcane fields](https://beattheheat.asia/living-knowledge/sugarcane-shade-layers/)
+- [Cane shade and layered clothing in Thai sugarcane fields](https://commonshade.asia/living-knowledge/sugarcane-shade-layers/)
 
 Use alerts to reach outdoor workers.
 
 Work and rest · Evidence: Observed in the field; Community-reported practice · Depends on: Needs the employer; needs little water · Documented in Thailand
 
-- [Working at night on farms in Tak, among migrants from Myanmar](https://beattheheat.asia/living-knowledge/tak-night-work/)
+- [Working at night on farms in Tak, among migrants from Myanmar](https://commonshade.asia/living-knowledge/tak-night-work/)
 
 Use alerts to reach outdoor workers.
 
 Work and rest · Evidence: Observed in the field; Community-reported practice; An author's interpretation, not evidence · Depends on: Needs the employer; needs little water · Documented in Thailand
 
-- [River-breeze alleys and old houses in Hoi An](https://beattheheat.asia/living-knowledge/hoian-alleys-houses/)
+- [River-breeze alleys and old houses in Hoi An](https://commonshade.asia/living-knowledge/hoian-alleys-houses/)
 
 Point people to cool public places in heatwaves.
 
 Neighbourhoods and shared spaces · Evidence: Measured in a specified setting; Observed in the field; An author's interpretation, not evidence · Depends on: Needs a council, city or authority; needs no water · Documented in Viet Nam
 
-- [Hearing about heat through official channels, social media and local authorities in central Viet Nam](https://beattheheat.asia/living-knowledge/central-vn-heat-info/)
+- [Hearing about heat through official channels, social media and local authorities in central Viet Nam](https://commonshade.asia/living-knowledge/central-vn-heat-info/)
 
 Point people to cool public places in heatwaves.
 
 Neighbourhoods and shared spaces · Evidence: Modelled performance; Observed in the field; Community-reported practice; An author's interpretation, not evidence · Depends on: Needs a council, city or authority; needs no water · Documented in Viet Nam
 
-- [Traditional Malay houses on stilts in Pontian](https://beattheheat.asia/living-knowledge/malay-raised-houses/)
+- [Traditional Malay houses on stilts in Pontian](https://commonshade.asia/living-knowledge/malay-raised-houses/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Measured in a specified setting · Depends on: Needs the owner of the building or land; needs no water · Documented in Malaysia
 
-- [Students mapping hot and cool spots at a rural school in Segamat](https://beattheheat.asia/living-knowledge/segamat-school-mapping/)
+- [Students mapping hot and cool spots at a rural school in Segamat](https://commonshade.asia/living-knowledge/segamat-school-mapping/)
 
 Follow official guidance (for example exclusive breastfeeding for infants under six months); take reported remedies seriously as a reason to talk, not as treatment.
 
 Care and recovery · Evidence: Measured in a specified setting; Observed in the field; Community-reported practice · Depends on: Needs a council, city or authority; needs no water · Documented in Malaysia
 
-- [Rest areas, PPE off at breaks and ice slurry for hospital workers in Singapore](https://beattheheat.asia/living-knowledge/sg-rest-ice-ppe/)
+- [Rest areas, PPE off at breaks and ice slurry for hospital workers in Singapore](https://commonshade.asia/living-knowledge/sg-rest-ice-ppe/)
 
 Use alerts to reach outdoor workers.
 
 Work and rest · Evidence: Measured in a specified setting; Community-reported practice · Depends on: Needs the employer; needs little water · Documented in Singapore, India
 
-- [Water, fans and water over the head among garment workers in Phnom Penh](https://beattheheat.asia/living-knowledge/phnompenh-garment-relief/)
+- [Water, fans and water over the head among garment workers in Phnom Penh](https://commonshade.asia/living-knowledge/phnompenh-garment-relief/)
 
 Use alerts to reach outdoor workers.
 
 Work and rest · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: Needs the employer; needs little water · Documented in Cambodia
 
-- [Steep roofs and deep eaves from traditional Khmer houses](https://beattheheat.asia/living-knowledge/khmer-eaves-roofs/)
+- [Steep roofs and deep eaves from traditional Khmer houses](https://commonshade.asia/living-knowledge/khmer-eaves-roofs/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Observed in the field; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs no water · Documented in Cambodia
 
-- [Thatched stilt houses of the Tai Dam in Houaphanh, built with mutual help](https://beattheheat.asia/living-knowledge/taidam-thatch-houses/)
+- [Thatched stilt houses of the Tai Dam in Houaphanh, built with mutual help](https://commonshade.asia/living-knowledge/taidam-thatch-houses/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Observed in the field; Community-reported practice · Depends on: A household decides; needs no water · Documented in Lao PDR
 
-- [Banco earth roofs in rural Burkina Faso, and the move to metal sheets](https://beattheheat.asia/living-knowledge/banco-roofs-burkina/)
+- [Banco earth roofs in rural Burkina Faso, and the move to metal sheets](https://commonshade.asia/living-knowledge/banco-roofs-burkina/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: A household decides; needs some water · Documented in Burkina Faso
 
-- [White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://beattheheat.asia/living-knowledge/cool-roof-views-africa/)
+- [White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://commonshade.asia/living-knowledge/cool-roof-views-africa/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Observed in the field; Community-reported practice; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs little water · Documented in Burkina Faso, South Africa
 
-- [Papyrus reed mat ceilings and white-painted roofs in rural western Kenya](https://beattheheat.asia/living-knowledge/siaya-mat-ceilings/)
+- [Papyrus reed mat ceilings and white-painted roofs in rural western Kenya](https://commonshade.asia/living-knowledge/siaya-mat-ceilings/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Measured in a specified setting; Observed in the field; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs little water · Documented in Kenya
 
-- [Tree shade, airflow and water for mothers and newborns in coastal Kilifi](https://beattheheat.asia/living-knowledge/kilifi-mothers-shade/)
+- [Tree shade, airflow and water for mothers and newborns in coastal Kilifi](https://commonshade.asia/living-knowledge/kilifi-mothers-shade/)
 
 Follow official guidance (for example exclusive breastfeeding for infants under six months); take reported remedies seriously as a reason to talk, not as treatment.
 
 Care and recovery · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: A household decides; needs a lot of water · Documented in Kenya
 
-- [Moving from shade to shade through the day: pregnancy in the hot season in rural Burkina Faso](https://beattheheat.asia/living-knowledge/delga-shadow-to-shadow/)
+- [Moving from shade to shade through the day: pregnancy in the hot season in rural Burkina Faso](https://commonshade.asia/living-knowledge/delga-shadow-to-shadow/)
 
 Follow official guidance (for example exclusive breastfeeding for infants under six months); take reported remedies seriously as a reason to talk, not as treatment.
 
 Care and recovery · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: Anyone can do it; needs little water · Documented in Burkina Faso
 
-- [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/)
+- [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://commonshade.asia/living-knowledge/gambia-farm-shade/)
 
 Use alerts to reach outdoor workers.
 
 Work and rest · Evidence: Community-reported practice; An author's interpretation, not evidence · Depends on: Anyone can do it; needs some water · Documented in The Gambia
 
-- [Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana](https://beattheheat.asia/living-knowledge/bawku-food-cloth/)
+- [Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana](https://commonshade.asia/living-knowledge/bawku-food-cloth/)
 
 Document food beliefs respectfully; give official advice on hydration and ORS; do not present foods as treatment.
 
 Food and diet · Evidence: Community-reported practice · Depends on: A household decides; needs some water · Documented in Ghana
 
-- [Cold drinking water and rest for women baking injera on clay griddles in Addis Ababa](https://beattheheat.asia/living-knowledge/injera-bakers-rest/)
+- [Cold drinking water and rest for women baking injera on clay griddles in Addis Ababa](https://commonshade.asia/living-knowledge/injera-bakers-rest/)
 
 Use alerts to reach outdoor workers.
 
 Work and rest · Evidence: Modelled performance; An author's interpretation, not evidence · Depends on: Needs the employer; needs some water · Documented in Ethiopia
 
-- [The malqaf, Egypt's windcatcher, in old Cairene houses](https://beattheheat.asia/living-knowledge/egypt-malqaf/)
+- [The malqaf, Egypt's windcatcher, in old Cairene houses](https://commonshade.asia/living-knowledge/egypt-malqaf/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Observed in the field; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs little water · Documented in Egypt
 
-- [Nubian vault earth-brick houses in the Sahel, modelled in Burkina Faso](https://beattheheat.asia/living-knowledge/nubian-vault-burkina/)
+- [Nubian vault earth-brick houses in the Sahel, modelled in Burkina Faso](https://commonshade.asia/living-knowledge/nubian-vault-burkina/)
 
 Ask about home heat at visits, especially for older and ill people.
 
 Homes and buildings · Evidence: Modelled performance; An author's interpretation, not evidence · Depends on: Needs the owner of the building or land; needs some water · Documented in Burkina Faso
 
-- [Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drink](https://beattheheat.asia/living-knowledge/garment-line-water/)
+- [Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drink](https://commonshade.asia/living-knowledge/garment-line-water/)
 
 Use alerts to reach outdoor workers.
 
 Work and rest · Evidence: Observed in the field; Community-reported practice · Depends on: Needs the employer; needs some water · Documented in Bangladesh
 
-- [Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds](https://beattheheat.asia/living-knowledge/kiln-clothing/)
+- [Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds](https://commonshade.asia/living-knowledge/kiln-clothing/)
 
 Repeat WHO's clothing advice in a way that respects local dress.
 
 Clothing and textiles · Evidence: Measured in a specified setting; Community-reported practice; An author's interpretation, not evidence · Depends on: Anyone can do it; needs no water · Documented in India
 
-- [Rest breaks, lassi and buttermilk among Ahmedabad's traffic police, with no extra breaks in the heat season](https://beattheheat.asia/living-knowledge/traffic-police-rest/)
+- [Rest breaks, lassi and buttermilk among Ahmedabad's traffic police, with no extra breaks in the heat season](https://commonshade.asia/living-knowledge/traffic-police-rest/)
 
 Use alerts to reach outdoor workers.
 
 Work and rest · Evidence: Measured in a specified setting; Community-reported practice · Depends on: Needs the employer; needs some water · Documented in India
 
-- [Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads](https://beattheheat.asia/living-knowledge/satkhira-water-summer/)
+- [Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads](https://commonshade.asia/living-knowledge/satkhira-water-summer/)
 
 Advise on safe storage; cool water is not treatment for heat illness.
 
 Water and evaporative practices · Evidence: Community-reported practice · Depends on: A household decides; needs a lot of water · Documented in Bangladesh
 
-- [Hosing and sprinkling dairy buffaloes in Punjab's summers, as wallowing ponds disappear](https://beattheheat.asia/living-knowledge/buffalo-sprinkling/)
+- [Hosing and sprinkling dairy buffaloes in Punjab's summers, as wallowing ponds disappear](https://commonshade.asia/living-knowledge/buffalo-sprinkling/)
 
 Reach farm workers with heat advice.
 
 Agriculture and livestock · Evidence: Measured in a specified setting; Community-reported practice; An author's interpretation, not evidence · Depends on: A household decides; needs a lot of water · Documented in Pakistan
 
-- [Water parades and work-rest cycles in Singapore's military training](https://beattheheat.asia/living-knowledge/sg-work-rest-cycles/)
+- [Water parades and work-rest cycles in Singapore's military training](https://commonshade.asia/living-knowledge/sg-work-rest-cycles/)
 
 Use alerts to reach outdoor workers.
 
@@ -497,9 +497,9 @@ This collection is not exhaustive. A practice missing here is not a practice tha
 
 ## Where to go next
 
-- Who is left out of heat protection, and why?[Read heat, health and equity](https://beattheheat.asia/heat-health-and-equity/)
+- Who is left out of heat protection, and why?[Read heat, health and equity](https://commonshade.asia/heat-health-and-equity/)
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/for/health/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/for/health/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

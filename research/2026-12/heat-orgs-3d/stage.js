@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Stages wave D's documents: IBM, PATH, Upaya, Social Alpha and India Water Portal
-// (briefs/heat-organisations-wave-3-prompt.md), read in December 2026 to strengthen existing pages (no page of their own).
+// Stages wave D's documents: IBM, PATH, Upaya, Social Alpha and India Water Portal,
+// read in December 2026 to strengthen existing pages (no page of their own).
 // Each record's expected terms are the runs of words the lines in claims.js rest on, plus a few that say what the document is (ABOUT), copied from its own text;
 // verify-sources.yml with month 2026-12-heat-orgs-3d checks them, and a line shows only when every term it rests on
 // was found. A PDF with a publication page keeps it as `read`, the address readers are given.

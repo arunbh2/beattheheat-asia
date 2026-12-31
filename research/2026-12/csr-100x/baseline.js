@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Phase 0 of briefs/csr-100x-prompt.md: the inventory of /understand/csr/, counted from the code and the source check,
+// Phase 0: the inventory of /understand/csr/, counted from the code and the source check,
 // never typed. For each country: lines shown and held, the sources its lines cite by kind of document and by check,
 // the heat probes found in its sources, and the common questions it answers from a checked line (COMMON in
 // tools/csr-words.js once Phase 1 adds it). Writes BASELINE.md beside this file. Rerun after each source check.

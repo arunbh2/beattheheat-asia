@@ -1,6 +1,6 @@
 # Heat insurance, research wave B
 
-Research for `briefs/heat-insurance-brief.md` (sections 4, 5, 6, 7, 10, 13, 14 and 19): Asian adjacent products, independent evaluations of index insurance, regulatory references and how fit weather datasets are for contracts. It does not repeat the schemes in `research/2026-10/riskfin/R1-R7.json`.
+Research: Asian adjacent products, independent evaluations of index insurance, regulatory references and how fit weather datasets are for contracts. It does not repeat the schemes in `research/2026-10/riskfin/R1-R7.json`.
 
 ## Files
 

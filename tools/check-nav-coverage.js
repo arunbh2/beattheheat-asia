@@ -5,6 +5,7 @@
 // few pages are deliberately left out; each is listed below with the reason.
 //   node tools/check-nav-coverage.js
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 process.env.CS_NO_WRITE = "1";   // read the recorded first dates; never write them from a check
 const ROOT = path.join(__dirname, "..");
@@ -21,7 +22,7 @@ const UNLISTED = { "/404/": "the error page", "/signals/all/": "the no-JavaScrip
 const inNav = new Set();
 for (const g of nav.groups) { inNav.add(g.hub); inNav.add(g.lead[0].replace(/#.*$/, "")); for (const i of g.items) inNav.add(i[0].replace(/#.*$/, "")); }
 for (const [u] of nav.footer_extra) inNav.add(u);
-const pages = [...fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8").matchAll(/<loc>https:\/\/beattheheat\.asia(\/[^<]*)<\/loc>/g)].map(m => m[1]);
+const pages = [...fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8").matchAll(new RegExp(String.raw`<loc>https:\/\/${ORIGIN.HOST_RE}(\/[^<]*)<\/loc>`, "g"))].map(m => m[1]);
 const missing = [];
 let listed = 0, family = 0, unlisted = 0;
 for (const u of pages) {
@@ -48,7 +49,7 @@ ok(!unrecorded.length, `every menu page has a first-published date in data/site/
 const T1 = nav.groups.flatMap(g => g.items.filter(i => i[3] === 1).map(i => i[0]));
 const freshHub = [...F.fresh].filter(u => !T1.includes(u));
 const llms = fs.readFileSync(path.join(ROOT, "llms.txt"), "utf8");
-ok(!F.fresh.size || [...F.fresh].every(u => (llms.includes(`(https://beattheheat.asia${u})`) || llms.includes(`(https://beattheheat.asia${u}index.md)`)) && llms.includes(`## New since ${F.editionName}`)), "llms.txt lists the same new pages");
+ok(!F.fresh.size || [...F.fresh].every(u => (llms.includes(`(${ORIGIN.SITE}${u})`) || llms.includes(`(${ORIGIN.SITE}${u}index.md)`)) && llms.includes(`## New since ${F.editionName}`)), "llms.txt lists the same new pages");
 ok(!five.length, `each section has five links in the menu: its lead and four core pages${five.length ? "; not: " + five.map(g => g.id).join(", ") + " (set exactly four tier 1 items in data/site/nav.json)" : ""}`);
 ok(!/More in /.test(built), "the menu carries no “More in …” list", "remove it from tools/site-nav.js");
 // the menu's presentation (data/site/menu.json, the owner's navigation brief of 13 December 2026), read against the built page

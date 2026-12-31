@@ -1,11 +1,11 @@
 Title: Courtyards, dense lanes and shaded façades in old Rajasthan towns: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/courtyards-lanes/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/courtyards-lanes/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > In Bikaner's old walled city, narrow streets, internal courtyards and dense building put more of the street and walls in shade than the wide roads of the newer extension. The study describes this but reports no measurements that isolate it.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Courtyards, dense lanes and shaded façades in old Rajasthan towns
 
@@ -27,7 +27,7 @@ The Bikaner study compares the old walled city (narrow streets, courtyards, dens
 
 **Heat type**: Dry heat
 
-**Family**: [Courtyards and air wells](https://beattheheat.asia/living-knowledge/family/courtyards-air-wells/)
+**Family**: [Courtyards and air wells](https://commonshade.asia/living-knowledge/family/courtyards-air-wells/)
 
 **Knowledge category**: Vernacular design. Described in older parts of Bikaner and in the Churu plan.
 
@@ -95,29 +95,29 @@ The sources for this practice do not describe who can or cannot use it, such as 
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Back urban greening and shade with long-term maintenance budgets.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Back urban greening and shade with long-term maintenance budgets.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Map shade and water where people work and wait; plant and maintain trees with residents.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Map shade and water where people work and wait; plant and maintain trees with residents.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Design streets for shade and breeze.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Design streets for shade and breeze.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Provide shaded rest places for outdoor workers.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Provide shaded rest places for outdoor workers.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Point people to cool public places in heatwaves.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Point people to cool public places in heatwaves.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Shade playgrounds and routes to school.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Shade playgrounds and routes to school.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Air wells in terraced houses](https://beattheheat.asia/living-knowledge/air-well-terrace/)
+- Analogue [Air wells in terraced houses](https://commonshade.asia/living-knowledge/air-well-terrace/)
 **What matches:** Both open the middle of a building or block to the sky so warm air can leave and light can enter.
 
 **What differs:** Dry heat in old Bikaner; humid heat in a Malaysian terrace. Bikaner's effect is described, not measured; the Malaysian air well was measured for six months. The Malaysian study found the minimum opening rule less effective than intended in humid, still air.
@@ -132,8 +132,8 @@ Common Shade's comparison of the two records' own fields and sources.
 
 ## Related on Common Shade
 
-- [Courtyards and open air wells](https://beattheheat.asia/solutions/#passive_courtyard_airwell) (solutions library: performance evidence)
-- [External jaali/perforated screens](https://beattheheat.asia/solutions/#passive_jaali_perforated_screens) (solutions library: performance evidence)
+- [Courtyards and open air wells](https://commonshade.asia/solutions/#passive_courtyard_airwell) (solutions library: performance evidence)
+- [External jaali/perforated screens](https://commonshade.asia/solutions/#passive_jaali_perforated_screens) (solutions library: performance evidence)
 
 ## Sources
 
@@ -148,18 +148,18 @@ City heat action plan. Churu, Rajasthan, India. Access: Full text (PDF, 54 pages
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- Where can people cool down nearby?[Read about community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)
-- What else is documented for heat in India?[Read the India heat snapshot](https://beattheheat.asia/countries/india/)
+- Where can people cool down nearby?[Read about community cooling spaces](https://commonshade.asia/community-cooling-spaces/)
+- What else is documented for heat in India?[Read the India heat snapshot](https://commonshade.asia/countries/india/)
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/courtyards-lanes/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/courtyards-lanes/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

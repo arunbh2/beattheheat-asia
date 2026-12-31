@@ -4,18 +4,20 @@
    Every outside link is checked first on GitHub (tools/check-links.js); research/2026-10/link-status.json records the
    result, and anything whose only source failed is left out. Evidence keeps the site's six labels.
    Run by tools/build-static.js, or alone: node tools/build-solutions.js */
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), vm = require("vm");
-const ROOT = path.join(__dirname, ".."), R = path.join(ROOT, "research", "2026-10"), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), R = path.join(ROOT, "research", "2026-10"), SITE = require("./site-origin.js").SITE;
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") + ";Object.assign(this,{EVIDENCE_STATUS,INSTITUTIONS,LEVERS,ACTION_SETTINGS,LOOPS,LOOP_SOLUTIONS})", ctx);
 const D = ctx, J = f => JSON.parse(fs.readFileSync(path.join(R, f), "utf8"));
 const STATUS = fs.existsSync(path.join(R, "link-status.json")) ? J("link-status.json") : {};
-const live = u => !!u && STATUS[u] !== "FAIL" && !/^https?:\/\/(www\.)?beattheheat\.asia/.test(u); // never cite the site to itself
+const live = u => !!u && STATUS[u] !== "FAIL" && !new RegExp(String.raw`^https?:\/\/(www\.)?${ORIGIN.OWN_RE}`).test(u); // never cite the site to itself
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const T = x => x == null ? "" : typeof x === "string" ? x : x.text || x.result || x.risk || x.logic || x.specific || x.proposed || "";
 const ext = (u, l) => live(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l || u)}<span class="visually-hidden"> (opens in a new tab)</span>&nbsp;<span aria-hidden="true">↗</span></a>` : "";
 const EQ = require("./equity-taxonomy.js");
 const SL = require("./system-lenses-text.js");
+const CHL = require("./city-heat-levels-text.js");
 const RANK = ["evaluated", "measured", "guidance", "reported", "test", "concept"];
 const tag = s => D.EVIDENCE_STATUS[s] ? `<span class="ev-tag ev-tag--${s}" title="${esc(D.EVIDENCE_STATUS[s].text)}">${esc(D.EVIDENCE_STATUS[s].name)}</span>` : "";
 const inst = id => (D.INSTITUTIONS.find(i => i.id === id) || {}).name || id;
@@ -308,7 +310,7 @@ const body = `
         <svg class="spot spot--practical" viewBox="0 0 260 160" aria-hidden="true" focusable="false"><g fill="none" stroke="#16202B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 150 H250" opacity=".4"/><path d="M40 150 V40 M220 150 V40"/><path d="M40 44 L220 64 L120 90 Z" fill="#F26430" stroke="#F26430" opacity=".9"/><circle cx="80" cy="82" r="8"/><path d="M80 90 V120 L71 150 M80 120 L89 150 M80 98 L58 74 M80 98 L93 114"/><circle cx="170" cy="82" r="8"/><path d="M170 90 V120 L161 150 M170 120 L179 150 M170 98 L183 112 M170 98 L160 116"/></g></svg>
         <p class="eyebrow eyebrow--break">Solutions library</p>
         <h1 class="h2 tool-h1">${total} ways to protect people <br>from heat, and what each needs.</h1>
-        <p class="tool-lede">Passive cooling, active cooling, and the plans, rules and money that make protection last, gathered from around the world with a focus on South and Southeast Asia. Each one says how it works, whether it suits dry or humid heat, what it has done, what it costs, who acts and what could stop it.</p>
+        <p class="tool-lede">Passive cooling, active cooling, and the plans, rules and money that make protection last, gathered from around the world, many with evidence from South and Southeast Asia. Each one says how it works, whether it suits dry or humid heat, what it has done, what it costs, who acts and what could stop it.</p>
         <div class="sol-bar" role="search">
           <label class="sol-search"><span>What are you trying to protect?</span><input id="sol-q" type="search" autocomplete="off" placeholder="For example: children at school, dairy cattle, outdoor workers"></label>
           <p class="sol-short" aria-label="Common answers">${SHORT.map(([q, l]) => `<a href="/solutions/?q=${encodeURIComponent(q)}" data-q="${esc(q)}">${esc(l)}</a>`).join("")}</p>
@@ -423,7 +425,7 @@ function countryPage(s) {
   const RFC = (() => { try { return require("./riskfin-data.js").layersByCountry[s.name] || []; } catch (e) { return []; } })();
   const RFL = { social: "Social protection", retain: "Budgets and reserves", anticipatory: "Anticipatory action", contingent: "Contingent finance", transfer: "Insurance, pools and bonds" };
   const rfSec = RFC.length ? `<section class="cty-s" id="paying-when-heat-strikes"><h2>Paying when heat strikes</h2><p>The layers of money we found for heat in ${esc(s.name)}, from the systems that reach people to risk shared with insurers: ${[...new Set(RFC.map(x => RFL[x.layer] || x.layer))].map(esc).join(", ")}. Each is shown with how it is released, how it reaches people, and what we could not find.</p><p><a href="/paying-when-heat-strikes/#country-${s.name.toLowerCase().replace(/[^a-z]+/g, "-")}">See ${esc(s.name)}, layer by layer <span aria-hidden="true">→</span></a></p></section>` : "";
-  const all = [...blocks, rfSec, cities, progs ? `<section class="cty-s" id="programmes"><h2>Programmes</h2><ul class="sol-list">${progs}</ul></section>` : "",
+  const all = [...blocks, rfSec, cities, (CHL.html[s.slug] || (() => ""))(), progs ? `<section class="cty-s" id="programmes"><h2>Programmes</h2><ul class="sol-list">${progs}</ul></section>` : "",
     actors ? `<section class="cty-s" id="actors"><h2>Who is working on it</h2><p class="sol-note">Listing does not imply partnership, endorsement or ranking.</p><ul class="cty-actors">${actors}</ul></section>` : "", kiu].filter(Boolean);
   const jump = all.map(b => { const m = b.match(/id="([^"]+)"><h2>(.*?)<\/h2>/); return m ? `<a href="#${m[1]}">${m[2]}</a>` : ""; }).filter(Boolean).join(" · ");
   const body = `
@@ -444,12 +446,13 @@ function countryPage(s) {
 
 fs.mkdirSync(path.join(ROOT, "solutions"), { recursive: true });
 // one page per record; the card sits between markers so the checks and the API read exactly what the page shows
+const UHT = require("./urban-heat-text.js");
 const recPage = e => page({ slug: `solutions/${e.id}`, title: e.n, desc: e.s, body: `
     <section class="sol-page sol-rec"><div class="container">
       <p class="eyebrow eyebrow--break"><a href="/solutions/">Solutions library</a> · ${esc(e.l)}</p>
       <h1 class="h2 tool-h1">${esc(e.n)}</h1>
       <p class="tool-lede">${esc(e.s)}</p>
-      <!--card-->${e.html.replace(/^<details class="sol"/, '<details class="sol" open')}<!--/card-->
+      <!--card-->${e.html.replace(/^<details class="sol"/, '<details class="sol" open')}<!--/card-->${UHT.recordNote(e.id)}
       <p class="sol-caveat"><b>How to read this.</b> A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.</p>
       <p class="tool-alt"><a href="/solutions/">Back to the solutions library</a> · <a href="/solutions/all/">Every solution, page by page</a> · <a href="/solutions/#compare">Your shortlist</a></p>
     </div></section>`, script: `  <script type="application/json" id="sol-cities">${CITY_JSON}</script>
@@ -491,6 +494,7 @@ for (let n = 1; n <= DIR_PAGES; n++) {
         <p class="sol-gp">${esc(p.lede)}</p>
         ${p.layers.map((l, i) => `<h3 class="sol-pw-h">${i + 1}. ${esc(l.h)}</h3><p class="sol-gp">${esc(l.why)}</p>
         <ol class="sol-sl">${l.ids.map(id => summary(byId.get(id))).join("")}</ol>`).join("")}
+        ${p.id === "schools" ? UHT.html.schools() : ""}
       </section>`).join("")}
       <p class="tool-alt"><a href="/solutions/">Back to the solutions library</a> · <a href="/solutions/all/">Every solution, page by page</a></p>
     </div></section>` }));

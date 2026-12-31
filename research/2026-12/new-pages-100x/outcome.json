@@ -1,5 +1,5 @@
 {
- "about": "Leads behind the newest pages examined in Phases 1 and 2 (the money pages, the system lenses, Heat and security and the report pages) of briefs/new-pages-100x-prompt.md, and why no Signals record was written. The rule (the owner's choice, 6 December 2026): a record only where heat is in the document's own text. Read by tools/new-reads.js --leads, which shows each examined lead with its outcome. The financial regulators' leads are in research/2026-12/signals-regulators/outcome.json.",
+ "about": "Leads behind the newest pages examined in Phases 1 and 2 (the money pages, the system lenses, Heat and security and the report pages), and why no Signals record was written. The rule (the owner's choice, 6 December 2026): a record only where heat is in the document's own text. Read by tools/new-reads.js --leads, which shows each examined lead with its outcome. The financial regulators' leads are in research/2026-12/signals-regulators/outcome.json.",
  "checked": "2026-12-06",
  "leads": [
   {

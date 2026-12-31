@@ -5,7 +5,7 @@
 const fs = require("fs"), path = require("path");
 const M = require("./national-model.js"), G = require("./source-gate.js");
 const ROOT = path.join(__dirname, "..");
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 const REGIONS = require(path.join(ROOT, "tools", "open-data", "regions.json")).countries;
 
 const SECTION = {
@@ -49,7 +49,7 @@ const PAGE = {
   start: "Start from a country"
 };
 
-// the workbook's money map, unit costs and planning views (briefs/national-workbook-100x-prompt.md, Phases 1 to 3)
+// the workbook's money map, unit costs and planning views
 const WORKBOOK = {
   moneyH: "How public money can reach a heat action",
   moneyLede: "Country by country, what the laws, finance commission reports, budget calendars and charts of accounts read so far say about where money for a heat action sits. Each line rests on the words a source check found in the document itself.",

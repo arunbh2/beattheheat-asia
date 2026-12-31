@@ -1,16 +1,16 @@
 Title: Help build Common Shade
-Address: https://beattheheat.asia/join/
-Updated: 2026-12-11
+Address: https://commonshade.asia/join/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
-> Help shape the collaborative behind Common Shade: people and organisations working together on protection from extreme heat in South and Southeast Asia. Different entry points, one shared commitment.
+> Help shape the collaborative behind Common Shade: people and organisations working together on protection from extreme heat, wherever they are. Different entry points, one shared commitment.
 
 Help build Common Shade
 
 # Come as you are.
 Bring what you know.
 
-Common Shade is being built by people who work on extreme heat in many different ways: in clinics and city offices, unions and community groups, laboratories, businesses and foundations, across South and Southeast Asia. There is room here for whatever you bring, and for however much time you have.
+Common Shade is being built by people who work on extreme heat in many different ways: in clinics and city offices, unions and community groups, laboratories, businesses and foundations. Its evidence so far comes mainly from South and Southeast Asia, and knowledge from anywhere else is as welcome. There is room here for whatever you bring, and for however much time you have.
 
 [Find your way in ](#ways)
 [Or just keep me updated](#way-listen)
@@ -49,7 +49,7 @@ Your next step
 
 In the form, choose “Staying informed”. Nothing more is needed.
 
-[Go to the form ](#register)[Read this month’s note first](https://beattheheat.asia/whats-new/)
+[Go to the form ](#register)[Read this month’s note first](https://commonshade.asia/whats-new/)
 
 What it looks like
 
@@ -63,7 +63,7 @@ Your next step
 
 In the form, say what you would like to share in the last question. A link or a few lines is plenty.
 
-[Go to the form ](#register)[Spotted something we got wrong?](https://beattheheat.asia/corrections/)[Questions nobody has answered yet](https://beattheheat.asia/evidence-map/#questions)
+[Go to the form ](#register)[Spotted something we got wrong?](https://commonshade.asia/corrections/)[Questions nobody has answered yet](https://commonshade.asia/evidence-map/#questions)
 
 What it looks like
 
@@ -77,7 +77,7 @@ Your next step
 
 In the form, describe what you would like to explore in the last question. A rough idea is a good start.
 
-[Go to the form ](#register)[Sketch a package or a portfolio](https://beattheheat.asia/build/)[See who could hold each part](https://beattheheat.asia/who-holds-it/)
+[Go to the form ](#register)[Sketch a package or a portfolio](https://commonshade.asia/build/)[See who could hold each part](https://commonshade.asia/who-holds-it/)
 
 Select a way in to see what it looks like and what you get back.
 
@@ -94,43 +94,43 @@ Select any that fit. We will show you what you could bring, and where on the sit
 
 What you could bring: What clinics and care workers see each hot season, and what helps them cope.
 
-[The path for health workers](https://beattheheat.asia/paths/health/) · [What the Lancet Countdown means for health](https://beattheheat.asia/lancet-countdown-2026/#for-health)
+[The path for health workers](https://commonshade.asia/paths/health/) · [What the Lancet Countdown means for health](https://commonshade.asia/lancet-countdown-2026/#for-health)
 
 Workers and livelihoods
 
 What you could bring: What members face at work, and what protects both their health and their income.
 
-[The path for worker and community organisations](https://beattheheat.asia/paths/community/) · [Who holds up heat-safe work](https://beattheheat.asia/who-holds-it/#heatrules)
+[The path for worker and community organisations](https://commonshade.asia/paths/community/) · [Who holds up heat-safe work](https://commonshade.asia/who-holds-it/#heatrules)
 
 Homes and cooling
 
 What you could bring: What keeps homes cooler, who can afford it, and what it takes to keep it working.
 
-[Cooling options, place by place](https://beattheheat.asia/cooling-options/) · [Build protection for homes](https://beattheheat.asia/build/#place=homes:)
+[Cooling options, place by place](https://commonshade.asia/cooling-options/) · [Build protection for homes](https://commonshade.asia/build/#place=homes:)
 
 Places and essential services
 
 What you could bring: How a place plans for heat, and who has to say yes for protection to reach people.
 
-[The path for city teams](https://beattheheat.asia/paths/city/) · [The Atlas of Asia’s heat](https://beattheheat.asia/atlas/)
+[The path for city teams](https://commonshade.asia/paths/city/) · [The Atlas of Asia’s heat](https://commonshade.asia/atlas/)
 
 Warnings and financial protection
 
 What you could bring: How a warning becomes action, and how money can arrive in time.
 
-[Paying for protection](https://beattheheat.asia/finance/) · [Follow the money](https://beattheheat.asia/heat-economy/flows/)
+[Paying for protection](https://commonshade.asia/finance/) · [Follow the money](https://commonshade.asia/heat-economy/flows/)
 
 Institutions and finance
 
 What you could bring: Budgets, rules and funding that let protection last beyond a first grant.
 
-[The path for funders and philanthropy](https://beattheheat.asia/paths/funder/) · [Sketch a portfolio](https://beattheheat.asia/build/#folio=)
+[The path for funders and philanthropy](https://commonshade.asia/paths/funder/) · [Sketch a portfolio](https://commonshade.asia/build/#folio=)
 
 Shared knowledge and tools
 
 What you could bring: Evidence, translation, data and local knowledge that others can build on.
 
-[The path for researchers](https://beattheheat.asia/paths/research/) · [The Evidence map](https://beattheheat.asia/evidence-map/)
+[The path for researchers](https://commonshade.asia/paths/research/) · [The Evidence map](https://commonshade.asia/evidence-map/)
 
 No surprises
 
@@ -174,7 +174,7 @@ What we hold ourselves to
 
 - **Shaped together**The collaborative’s priorities, ways of working and governance are still being developed, with the people and organisations involved.
 
-- **Open to correction**We will sometimes get things wrong. When we do, we say sorry and correct it in the open. [See what we have corrected](https://beattheheat.asia/corrections/).
+- **Open to correction**We will sometimes get things wrong. When we do, we say sorry and correct it in the open. [See what we have corrected](https://commonshade.asia/corrections/).
 
 - **Your answers stay with us**They are used only to reply to you about the collaborative, and never sold or passed on. [How your answers are used](#privacy).
 
@@ -194,7 +194,7 @@ The form runs on Microsoft Forms, so your answers are stored by Microsoft on beh
 
 Not ready yet? That is fine.
 
-[Read this month’s State of the field](https://beattheheat.asia/whats-new/) · [Follow a short path for your role](https://beattheheat.asia/paths/) · [See how Common Shade sees heat](https://beattheheat.asia/approach/)
+[Read this month’s State of the field](https://commonshade.asia/whats-new/) · [Follow a short path for your role](https://commonshade.asia/paths/) · [See how Common Shade sees heat](https://commonshade.asia/approach/)
 
 ---
-Human edition: https://beattheheat.asia/join/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/join/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

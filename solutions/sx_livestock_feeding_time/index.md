@@ -1,11 +1,11 @@
 Title: Move livestock feeding to the cool hours
-Address: https://beattheheat.asia/solutions/sx_livestock_feeding_time/
-Updated: 2026-12-22
+Address: https://commonshade.asia/solutions/sx_livestock_feeding_time/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Feed cattle early in the morning and in the evening rather than in the hot middle of the day.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Practices and operations
+[Solutions library](https://commonshade.asia/solutions/) · Practices and operations
 
 # Move livestock feeding to the cool hours
 
@@ -63,7 +63,7 @@ One small trial on heifers, measuring body temperature rather than milk, growth 
 
 #### Nearest alternatives
 
-[Artificial shade shelters for livestock](https://beattheheat.asia/solutions/passive_livestock_shade_structures/)
+[Artificial shade shelters for livestock](https://commonshade.asia/solutions/passive_livestock_shade_structures/)
 
 A change in daily routine with no structure or equipment; it decides when feed is given, not where animals stand.
 
@@ -75,15 +75,15 @@ One source so far: One trial found in the searches so far; a second, independent
 
 Each line above rests on words the source check found in the source. Area of work: Livestock.
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_livestock_feeding_time)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=sx_livestock_feeding_time)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Farm and field](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Farm and field](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000037/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/sx_livestock_feeding_time/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/sx_livestock_feeding_time/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

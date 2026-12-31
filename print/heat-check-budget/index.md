@@ -1,6 +1,6 @@
 Title: What part of this budget protects people from heat, and who pays in year two? | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/heat-check-budget/
-Updated: 2026-10-01
+Address: https://commonshade.asia/print/heat-check-budget/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > A housing loan can mention heatwaves on page forty and never say what the shade will cost. List the lines, mark which ones protect people from heat, and leave a gap where the document leaves one.
@@ -53,13 +53,13 @@ Protects from heat?: not known, yes, as documented, no heat part documented. Sta
 - World Bank, Indonesia National Affordable Housing Program: implementation completion report (P154948) (2023). [documents1.worldbank.org/curated/en/099091223091011615/pdf/BOSIB0b0e738ff0a20a40708cbc11a3a04c.pdf](https://documents1.worldbank.org/curated/en/099091223091011615/pdf/BOSIB0b0e738ff0a20a40708cbc11a3a04c.pdf)
 - World Bank, Combating heat in cities: operationalizing the urban heat agenda at the World Bank (2024). [documents1.worldbank.org/curated/en/099102424152540155/pdf/P177977-03b0e906-115f-4b36-a877-ab599cdd37dc.pdf](https://documents1.worldbank.org/curated/en/099102424152540155/pdf/P177977-03b0e906-115f-4b36-a877-ab599cdd37dc.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/fund/public-finance/#trace-the-budget
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/fund/public-finance/#trace-the-budget
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/fund/public-finance/#trace-the-budget
+commonshade.asia/fund/public-finance/#trace-the-budget
 
 ---
-Human edition: https://beattheheat.asia/print/heat-check-budget/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/heat-check-budget/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

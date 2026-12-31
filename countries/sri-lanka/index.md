@@ -1,6 +1,6 @@
 Title: Sri Lanka: heat country snapshot
-Address: https://beattheheat.asia/countries/sri-lanka/
-Updated: 2026-12-22
+Address: https://commonshade.asia/countries/sri-lanka/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Extreme heat in Sri Lanka: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
@@ -82,7 +82,7 @@ Heat, the plans and rules that shape protection, the organisations at work, and 
 
 The layers of money we found for heat in Sri Lanka, from the systems that reach people to risk shared with insurers: Budgets and reserves, Insurance, pools and bonds. Each is shown with how it is released, how it reaches people, and what we could not find.
 
-[See Sri Lanka, layer by layer](https://beattheheat.asia/paying-when-heat-strikes/#country-sri-lanka)
+[See Sri Lanka, layer by layer](https://commonshade.asia/paying-when-heat-strikes/#country-sri-lanka)
 
 ## Cities
 
@@ -537,7 +537,7 @@ Listing does not imply partnership, endorsement or ranking.
 
 **Uncertain:** Final plan approvals, current legal schedules, present city budgets, open eligibility, unit costs and independent heat-protection outcomes.
 
-Other snapshots: [Bangladesh](https://beattheheat.asia/countries/bangladesh/) · [India](https://beattheheat.asia/countries/india/) · [Indonesia](https://beattheheat.asia/countries/indonesia/) · [Nepal](https://beattheheat.asia/countries/nepal/) · [Philippines](https://beattheheat.asia/countries/philippines/) · [Thailand](https://beattheheat.asia/countries/thailand/) · [Solutions library](https://beattheheat.asia/solutions/)
+Other snapshots: [Bangladesh](https://commonshade.asia/countries/bangladesh/) · [India](https://commonshade.asia/countries/india/) · [Indonesia](https://commonshade.asia/countries/indonesia/) · [Nepal](https://commonshade.asia/countries/nepal/) · [Philippines](https://commonshade.asia/countries/philippines/) · [Thailand](https://commonshade.asia/countries/thailand/) · [Solutions library](https://commonshade.asia/solutions/)
 
 ## Heat resilience, stage by stage
 
@@ -551,19 +551,19 @@ Days above 35 °C a year | 17 (12.6 to 23.1) | 42 (28 to 58.6) |
 Nights above 26 °C a year | 50.8 (41.1 to 60.8) | 111.4 (86.5 to 149.2) |
 Hottest day of the year | 34.8 °C (34.2 °C to 35.7 °C) | 36 °C (35.2 °C to 36.7 °C) |
 
-Averaged by the World Bank's Climate Change Knowledge Portal over the whole country, from the CMIP6 model ensemble: the median, with the 10th to 90th percentile across models in brackets. A national picture, not the figure for any city or district. Where the national met service publishes its own projections and thresholds, those come first; these figures are context. Source: [World Bank Climate Change Knowledge Portal](https://climateknowledgeportal.worldbank.org/) (CC BY 4.0). City grid cells: [Heat futures](https://beattheheat.asia/heat-futures/). El Niño is context for months-ahead preparation, never the trigger for local action. [El Niño and heat in Asia](https://beattheheat.asia/el-nino/).
+Averaged by the World Bank's Climate Change Knowledge Portal over the whole country, from the CMIP6 model ensemble: the median, with the 10th to 90th percentile across models in brackets. A national picture, not the figure for any city or district. Where the national met service publishes its own projections and thresholds, those come first; these figures are context. Source: [World Bank Climate Change Knowledge Portal](https://climateknowledgeportal.worldbank.org/) (CC BY 4.0). City grid cells: [Heat futures](https://commonshade.asia/heat-futures/). El Niño is context for months-ahead preparation, never the trigger for local action. [El Niño and heat in Asia](https://commonshade.asia/el-nino/).
 
 ### 2. See: Where, and who, does heat reach?
 
 Afternoon heat for people in the covered cities, in the hottest month of 2025: estimated wet-bulb globe temperature (WBGT) and the Universal Thermal Climate Index (UTCI), the median and the highest afternoon hour (12:00 to 16:00).
 
-- [Colombo](https://beattheheat.asia/cities/colombo/), hottest month February: WBGT median 29.6 °C, highest 35.5 °C; UTCI median 40.7 °C, highest 47.1 °C.
+- [Colombo](https://commonshade.asia/cities/colombo/), hottest month February: WBGT median 29.6 °C, highest 35.5 °C; UTCI median 40.7 °C, highest 47.1 °C.
 
 What these figures are
 
 Estimates for a place from modelled weather (ERA5 reanalysis, through Open-Meteo) at each city's centre, in full sun: not a measurement and not any person's exposure. WBGT by the Liljegren method; UTCI from its published polynomial, with radiant temperature approximated. No heat-stress category is attached, and PET is not computed. Shade, indoor air and the work being done change what a person carries. [Weather data by Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0).
 
-Background figures on people (health, informal work, electricity, older people, urban share): [Open data feeds](https://beattheheat.asia/sources/open-data/).
+Background figures on people (health, informal work, electricity, older people, urban share): [Open data feeds](https://commonshade.asia/sources/open-data/).
 
 ### 3. Protect: Who is warned, cared for and kept in income?
 
@@ -571,23 +571,23 @@ Who is warned, cared for and kept in income, as the checked sources describe it.
 
 - **Heat warnings and thresholds** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [El Niño and the season ahead](https://beattheheat.asia/el-nino/) · [Official heat warnings (open data)](https://beattheheat.asia/sources/open-data/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [El Niño and the season ahead](https://commonshade.asia/el-nino/) · [Official heat warnings (open data)](https://commonshade.asia/sources/open-data/)
 
 - **Health system preparedness** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection; Regulatory or institutional. Go further: [Heat, health and equity](https://beattheheat.asia/heat-health-and-equity/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection; Regulatory or institutional. Go further: [Heat, health and equity](https://commonshade.asia/heat-health-and-equity/)
 
 - **Cooling centres and spaces** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public infrastructure; Public good or social protection. Go further: [Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)
+Intervention type, as SEforALL's guide groups them: Public infrastructure; Public good or social protection. Go further: [Community cooling spaces](https://commonshade.asia/community-cooling-spaces/)
 
 - **Cash and social protection in heat** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Who could help a household through a hot season](https://beattheheat.asia/social-protection/) · [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Who could help a household through a hot season](https://commonshade.asia/social-protection/) · [Rest without losing income](https://commonshade.asia/rest-without-losing-income/)
 
 - **Heat insurance and risk finance** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Commercial, revenue-generating or cost-saving; Public good or social protection. Go further: [Heat insurance](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
+Intervention type, as SEforALL's guide groups them: Commercial, revenue-generating or cost-saving; Public good or social protection. Go further: [Heat insurance](https://commonshade.asia/paying-when-heat-strikes/insurance/)
 
 ### 4. Act and fund: Which levers exist, who holds them, and how does money reach them?
 
@@ -595,84 +595,84 @@ The levers a national plan can pull, who holds each one, and how money reaches t
 
 - **National heat plan or guideline** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Plan a response](https://beattheheat.asia/plan/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Plan a response](https://commonshade.asia/plan/)
 
 - **City and district heat action plans** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public good or social protection. Go further: [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) · [Plan a response](https://beattheheat.asia/plan/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public good or social protection. Go further: [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/) · [Plan a response](https://commonshade.asia/plan/)
 
 - **Workplace heat rules** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/)
 
 - **National cooling plan** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [The cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
 - **Appliance efficiency standards** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Commercial, revenue-generating or cost-saving. Go further: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Commercial, revenue-generating or cost-saving. Go further: [The cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
 - **Building codes** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Solutions library](https://beattheheat.asia/solutions/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Solutions library](https://commonshade.asia/solutions/)
 
 - **Cool-surface, shade and greening standards** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public infrastructure. Go further: [Solutions library](https://beattheheat.asia/solutions/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public infrastructure. Go further: [Solutions library](https://commonshade.asia/solutions/)
 
 - **Heat in public budgets and disaster funds** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Public finance and heat](https://beattheheat.asia/fund/public-finance/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Public finance and heat](https://commonshade.asia/fund/public-finance/)
 
 - **Research funding on heat** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Heat Opportunities](https://beattheheat.asia/opportunities/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Heat Opportunities](https://commonshade.asia/opportunities/)
 
-How public money can reach a heat action in Sri Lanka: [2 checked lines](https://beattheheat.asia/plan/national/?country=sri-lanka#nhs-money-h) · [Print two pages](https://beattheheat.asia/print/heat-money-sri-lanka/)
+How public money can reach a heat action in Sri Lanka: [2 checked lines](https://commonshade.asia/plan/national/?country=sri-lanka#nhs-money-h) · [Print two pages](https://commonshade.asia/print/heat-money-sri-lanka/)
 
 ### 5. Learn: What is expected to change, and what was found?
 
 What each lever is expected to change comes from its own source; an evaluation, where one is found, is not proof of cause.
 
 - What is moving here: [the records Signals follows for Sri Lanka](#sg-ctx-h).
-- An open question: Where a national heat plan names who holds each lever, do warnings turn into action faster than where holders are not named? [On the learning agenda](https://beattheheat.asia/evidence-map/#q-national-handoffs).
+- An open question: Where a national heat plan names who holds each lever, do warnings turn into action faster than where holders are not named? [On the learning agenda](https://commonshade.asia/evidence-map/#q-national-handoffs).
 
-[Turn this into budget lines: the national workbook](https://beattheheat.asia/plan/national/?country=sri-lanka)
+[Turn this into budget lines: the national workbook](https://commonshade.asia/plan/national/?country=sri-lanka)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
 Records by part of the economy: Firms and value chains (1)
 
-- [In a survey of 384 workers at small and medium apparel firms in Sri Lanka's export zones, 81% reported heat stress, and workers linked headaches, dehydration and diminished concentration to needle injuries, by their own accounts.](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-lk-apparel-injuries)
+- [In a survey of 384 workers at small and medium apparel firms in Sri Lanka's export zones, 81% reported heat stress, and workers linked headaches, dehydration and diminished concentration to needle injuries, by their own accounts.](https://commonshade.asia/heat-economy/where-costs-land/#f-a-lk-apparel-injuries)
 
-Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://commonshade.asia/heat-economy/work-it-through/)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
 4 businesses work in Sri Lanka
 
-- [Abans - fans, air coolers and air conditioning](https://beattheheat.asia/heat-economy/businesses/abans/) Established company
-- [DIMO - refrigeration solutions](https://beattheheat.asia/heat-economy/businesses/dimo/) Established company
-- [Hayleys Fentons - air conditioning and ventilation](https://beattheheat.asia/heat-economy/businesses/hayleys-fentons/) Established company
-- [Promethean Power Systems](https://beattheheat.asia/heat-economy/businesses/promethean/) Small or medium business
+- [Abans - fans, air coolers and air conditioning](https://commonshade.asia/heat-economy/businesses/abans/) Established company
+- [DIMO - refrigeration solutions](https://commonshade.asia/heat-economy/businesses/dimo/) Established company
+- [Hayleys Fentons - air conditioning and ventilation](https://commonshade.asia/heat-economy/businesses/hayleys-fentons/) Established company
+- [Promethean Power Systems](https://commonshade.asia/heat-economy/businesses/promethean/) Small or medium business
 
-Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=lk) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://commonshade.asia/heat-economy/businesses/?country=lk) · [What the market has not built yet](https://commonshade.asia/heat-economy/businesses/#not-built)
 
 ## Read on the newest pages
 
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 4 of the 14 newest pages name Sri Lanka.
 
-- [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- [The cooling trap](https://commonshade.asia/understand/cooling-trap/)
 - Sri Lanka had air conditioner efficiency standards but no facility to test against them; a test laboratory opened in November 2024, and the energy authority expects a mandatory label for air conditioners to follow. Source: [Sri Lanka Sustainable Energy Authority (SLSEA), 2025](https://asiacleanenergyforum.adb.org/wp-content/uploads/2025/06/1.3_ACEF-Korea-Sri-Lanka-Cooperation-02Jun2025.pdf)
 
-- [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+- [Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/)
 - Sri Lanka's Factories Ordinance requires effective provision for securing and maintaining a reasonable temperature in each workroom, and lets the Minister prescribe a standard of reasonable temperature and direct that thermometers be provided. Source: [Department of Labour, Sri Lanka, 1942](https://labourdept.gov.lk/downloads/labour_code/42.pdf)
 
-- [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
+- [Public finance and procurement](https://commonshade.asia/fund/public-finance/)
 - Sri Lanka, IMF programme review, 2026: The review gives access to about US$695 million and records that prior actions on restoring fuel and electricity cost-recovery pricing were met. Source: [International Monetary Fund (IMF) / ADB Repository, 2026](https://www.adb.org/sites/default/files/project-documents/56281/56281-002-ld-1180826-en.pdf)
 
-- [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
+- [A Livable Future, read for action](https://commonshade.asia/a-livable-future/)
 - Public housing, such as India's Pradhan Mantri Awas Yojana and grant schemes in Bangladesh and Sri Lanka: reflective roofing, ventilation and shading written into scheme-funded construction fix thermal performance for decades at a small cost per home. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
 
 ## Company giving rules in Sri Lanka
@@ -686,7 +686,7 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** Sri Lanka's rules read here ask for reporting and reward giving through tax; they do not set how much a company gives.
 
-[Prepare a CSR proposal for heat in Sri Lanka](https://beattheheat.asia/understand/csr/?c=lk#prepare) · [Read Sri Lanka's rules](https://beattheheat.asia/understand/csr/#c-lk) (3 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Sri Lanka](https://commonshade.asia/understand/csr/?c=lk#prepare) · [Read Sri Lanka's rules](https://commonshade.asia/understand/csr/#c-lk) (3 more lines on the page). Not legal, tax or financial advice.
 
 **Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
 
@@ -699,17 +699,18 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 - Urban population: 20.5% (2025) World Bank
 - Informal employment as a share of all employment: 64.4%; women 58.1%, men 67.6% (2025) ILOSTAT
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/)
 
-**Who is already working here.** Organisations whose listed heat work is in Sri Lanka, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=LK)
+**Who is already working here.** Organisations whose listed heat work is in Sri Lanka, by the part each plays. [The heat network](https://commonshade.asia/heat-network/?country=LK)
 
 ## What is moving here
 
 Developments in Sri Lanka tracked on Signals, newest first, with the furthest step each has evidence for.
 
-- [Sri Lanka opens a test laboratory for air conditioner efficiency](https://beattheheat.asia/signals/#sig-sri-lanka-ac-test-lab-2024) Delivered, original checked · latest development November 2024
+- [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://commonshade.asia/signals/#sig-colombo-outdoor-workers-heat-2026) Finding · latest development 15 December 2026
+- [Sri Lanka opens a test laboratory for air conditioner efficiency](https://commonshade.asia/signals/#sig-sri-lanka-ac-test-lab-2024) Delivered, original checked · latest development November 2024
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=sri-lanka) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[On Signals, with the evidence](https://commonshade.asia/signals/?place=sri-lanka) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ---
-Human edition: https://beattheheat.asia/countries/sri-lanka/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/countries/sri-lanka/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

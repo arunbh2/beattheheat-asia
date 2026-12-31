@@ -2,16 +2,22 @@
 // paths by role, the path card on pages that are a stop on a path, and the footer with its citation.
 // Safe to run again: everything it adds sits between <!--csn--> markers and is replaced, not duplicated.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs");
 const path = require("path");
 const NAV = require("./site-nav.js");
 const SHARE = require("./share-text.js");
+const VISITS = require("./build-visits.js");
 const ROOT = path.join(__dirname, "..");
 // the live ticker: same look as the home page's, with its rules copied from styles.css so it also works on the light text pages
 const STYLES = fs.readFileSync(path.join(ROOT, "styles.css"), "utf8");
-const TICKER_CSS = ".ticker{--canvas:#FAF7F2;--orange:#F26430;--gutter:clamp(16px,3.5vw,40px);font-family:\"Hanken Grotesk\",\"Hanken fallback\",\"Segoe UI\",Roboto,Arial,sans-serif;line-height:1.4}" +
-  (STYLES.match(/\/\* live temperature ticker, above the header \*\/[\s\S]*?\.ticker__lv--2 \{[^}]*\}/) || [""])[0];
+// a page that loads styles.css has those rules already, so it carries only the first line (TICKER_BASE)
+const TICKER_BASE = ".ticker{--canvas:#FAF7F2;--orange:#F26430;--gutter:clamp(16px,3.5vw,40px);font-family:\"Hanken Grotesk\",\"Hanken fallback\",\"Segoe UI\",Roboto,Arial,sans-serif;line-height:1.4}";
+const TICKER_CSS = TICKER_BASE +
+  (STYLES.match(/\/\* live temperature ticker, above the header \*\/[\s\S]*?\.ticker__lv--2 \{[^}]*\}/) || [""])[0].replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*([{};])\s*/g, "$1").replace(/([{;][\w-]+): /g, "$1:");
 const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
+// the header's styles sit in every page, so their comments stay in the source and out of what readers download
+const LEAN = css => css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\n\s*/g, "\n");
 const TICKER = `<div class="ticker" id="cs-ticker" role="region" aria-label="Live temperatures in Asian cities" hidden>
   <a class="ticker__k" href="/story/#heat-now"><span class="ticker__dot" aria-hidden="true"></span>Live</a>
   <div class="ticker__view"><p class="ticker__wait" data-ticker-wait>Loading live readings…</p><div class="ticker__track" id="cs-ticker-track"></div></div>
@@ -53,7 +59,8 @@ const VERS = fs.existsSync(VERS_FILE) ? JSON.parse(fs.readFileSync(VERS_FILE, "u
 const TODAY = new Date().toISOString().slice(0, 10);
 function changedOn(pathname, html) {
   const m = html.match(/<main[\s\S]*<\/main>/); if (!m) return "";
-  const body = m[0].replace(/<!--csn-->[\s\S]*?<!--\/csn-->/g, "").replace(/<script[\s\S]*?<\/script>/g, "").replace(/\s+/g, " ");
+  const body = m[0].replace(/<!--csn-->[\s\S]*?<!--\/csn-->/g, "").replace(/<script[\s\S]*?<\/script>/g, "").replace(/\s+/g, " ")
+    .split(`Common Shade is ${ORIGIN.BETA}.`).join(`Common Shade is in beta, currently at ${ORIGIN.ID_HOST}.`).split(ORIGIN.HOST).join(ORIGIN.ID_HOST); // the site moving to another address is not a change to a page's content
   const h = crypto.createHash("sha1").update(body).digest("hex").slice(0, 16), v = VERS[pathname];
   // t: the page's words alone, as a sorted set (no tags, attributes or order), so a change of layout only (a wrapper,
   // a moved film, a template marker) keeps the date the page's own content last changed (Phase 2, December 2026)
@@ -103,7 +110,7 @@ function apply(file, pn) {
   const title = titleOf(html);
 
   // styles, the small menu script and the one set of social tags, once, in the head
-  html = html.replace("</head>", () => `<!--csn--><style id="csn-css">${NAV.CSS}\n${TICKER_CSS}</style>${NOSCRIPT}${unserved ? "" : SHARE.head(share, noShare ? "" : SHARE_JS)}<!--/csn-->\n</head>`);
+  html = html.replace("</head>", () => `<!--csn--><style id="csn-css">${LEAN(`${NAV.CSS}\n${/<link[^>]+href="\/styles\.css/.test(html) ? TICKER_BASE : TICKER_CSS}`)}</style>${NOSCRIPT}${unserved ? "" : SHARE.head(share, noShare ? "" : SHARE_JS)}<!--/csn-->\n</head>`);
   // "Share this page" just under the page title (the same button closes the page, in the ending)
   // a printable sheet keeps the sheet itself clean: its button joins the page tools above the sheet
   const tools = /^\/print\/./.test(pathname) && /<nav class="tools"[^>]*>[\s\S]*?<\/nav>/.test(html);
@@ -147,7 +154,7 @@ function apply(file, pn) {
   // every page: the invitation (join.js, unless the page loads it itself; not on a printable sheet, which has no styles for
   // it) and the exit card (everything.js)
   const pops = later([...(/^\/print\//.test(pathname) || /<script[^>]+src="\/join\.js/.test(html) ? [] : [`/join.js?v=${V}`]), `/everything.js?v=${V}`]);
-  const foot = `<!--csn-->${end}${NAV.footer(pathname, title, UNDATED.has(pathname) ? "" : UPDATED)}${menuScript(pathname)}${/class="(?:sol-bar|refs__bar)[ "]/.test(html) ? `<script>${NAV.PIN_JS}</script>` : ""}<script src="/ticker.js?v=${V}" defer></script>${pops}<!--/csn-->\n`;
+  const foot = `<!--csn-->${end}${NAV.footer(pathname, title, UNDATED.has(pathname) ? "" : UPDATED)}${menuScript(pathname)}${/class="(?:sol-bar|refs__bar)[ "]/.test(html) ? `<script>${NAV.PIN_JS}</script>` : ""}<script src="/ticker.js?v=${V}" defer></script>${unserved ? "" : VISITS.tag(pathname, V)}${pops}<!--/csn-->\n`;
   // a printable sheet carries its own footer inside the A4 sheet; the site footer goes after the sheet, never inside it
   const fAt = /^\/print\//.test(pathname) ? -1 : html.lastIndexOf("<footer");
   // (inserted with a function, never a replacement string: "$$" in the menu script would otherwise collapse to "$")
@@ -168,21 +175,22 @@ function applyHome() {
     ;
   const share = SHARE.resolve("/story/", html); SHARED.push(share);
   html = SHARE.stripSocial(html.replace(/<!--csn-->[\s\S]*?<!--\/csn-->\n?/g, ""));
-  html = html.replace("</head>", () => `<!--csn--><style id="csn-css">${NAV.CSS}</style>${NOSCRIPT}${SHARE.head(share, SHARE_JS)}<!--/csn-->\n</head>`);
+  html = html.replace("</head>", () => `<!--csn--><style id="csn-css">${LEAN(NAV.CSS)}</style>${NOSCRIPT}${SHARE.head(share, SHARE_JS)}<!--/csn-->\n</head>`);
   const head = `<!--csn-->${NAV.header("/story/", "The map of extreme heat")}<!--/csn-->`;
   const hAt = html.search(/<header class="site-header"/);
   if (html.includes("<!--csn-header-->")) html = html.replace("<!--csn-header-->", () => head);
   else if (hAt > -1) { const end = html.indexOf("</header>", hAt) + "</header>".length; html = html.slice(0, hAt) + head + html.slice(end); }
   const fAt = html.lastIndexOf("<footer");
   // the story's opening stays as the owner set it (docs/homepage-opening.md): its share button closes the page
-  const foot = `<!--csn--><div class="cs-sh-home">${SHARE.BUTTON("end")}</div>${NAV.footer("/story/", "Extreme heat, in one map", UPDATED)}<script>${NAV.JS}</script>${later([`/everything.js?v=${V}`])}<!--/csn-->\n`;
+  const foot = `<!--csn--><div class="cs-sh-home">${SHARE.BUTTON("end")}</div>${NAV.footer("/story/", "Extreme heat, in one map", UPDATED)}<script>${NAV.JS}</script>${VISITS.tag("/story/", V)}${later([`/everything.js?v=${V}`])}<!--/csn-->\n`;
   html = fAt > -1 ? html.slice(0, fAt) + foot + html.slice(fAt) : html.replace("</body>", () => foot + "</body>");
   fs.writeFileSync(file, html);
 }
 
 module.exports = function buildNav() {
+  VISITS.build();   // /visits.js, the one script that counts visits (docs/analytics.md)
   const list = pages(ROOT);
-  if (SHARE_MENU) fs.writeFileSync(MENU_FILE, "// Common Shade: the menu, search and path script every page shares. Written by tools/build-nav.js from tools/site-nav.js; never edit it here.\n" + NAV.JS + "\n");
+  if (SHARE_MENU) fs.writeFileSync(MENU_FILE, "// Common Shade: the menu, search and path script every page shares. Written by tools/build-nav.js from tools/site-nav.js; never edit it here.\n" + NAV.JS + "\n// CSCopy: tools/ui-rules.js\n" + require("./ui-rules.js").COPY_JS + "\n");
   else fs.rmSync(MENU_FILE, { force: true });
   list.forEach(f => apply(f));
   if (fs.existsSync(path.join(ROOT, "404.html"))) apply(path.join(ROOT, "404.html"), "/404/");
@@ -197,7 +205,7 @@ module.exports = function buildNav() {
   // pages first published after the latest State of the field edition's cut-off, listed for machines (the menu no longer marks them) (first published after the latest State of the field edition's cut-off), also for machines
   const F = require("./page-firsts.js"), names = {}; NAV.GROUPS.forEach(g => g.items.forEach(([u, t, d]) => { names[u] = [t, d]; }));
   console.log(`Menu marks ${F.fresh.size} page(s) new since ${F.editionName || "no edition"}`);
-  if (F.fresh.size && fs.existsSync(path.join(ROOT, "llms.txt"))) fs.appendFileSync(path.join(ROOT, "llms.txt"), `\n## New since ${F.editionName} of State of the field\n\n${[...F.fresh].map(u => `- [${names[u][0]}](https://beattheheat.asia${u}): ${names[u][1].replace(/\{[a-z_]+\}/g, "").trim()}; first published ${F.firsts[u]}`).join("\n")}\n`);
+  if (F.fresh.size && fs.existsSync(path.join(ROOT, "llms.txt"))) fs.appendFileSync(path.join(ROOT, "llms.txt"), `\n## New since ${F.editionName} of State of the field\n\n${[...F.fresh].map(u => `- [${names[u][0]}](${ORIGIN.SITE}${u}): ${names[u][1].replace(/\{[a-z_]+\}/g, "").trim()}; first published ${F.firsts[u]}`).join("\n")}\n`);
   // share coverage: a page with no written message is shared with its description, and named here so the gap is seen
   const by = k => SHARED.filter(r => r.source === k);
   console.log(`Share this page on ${SHARED.length} pages: ${by("page").length} written messages, ${by("family").length} from their family's pattern, ${by("fallback").length} using the page description`);

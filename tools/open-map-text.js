@@ -2,7 +2,7 @@
 // the city's centre (data/live/osm-places.json, the osm-places feed in tools/open-data/feeds.js), what the counts do not
 // show, and how anyone can add what is missing. One module holds the words for the city page and llms-full.txt.
 // - Each city appears on its own page only; the open data page links to them alphabetically, never as a table.
-// - A count describes the map, not the city; it is never set beside reported cases (briefs/new-pages-open-data-prompt.md).
+// - A count describes the map, not the city; it is never set beside reported cases.
 "use strict";
 // a small drawn mark for each kind of place, decorative only (the label carries the meaning)
 const ICON = {

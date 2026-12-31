@@ -10,6 +10,7 @@
 //   node tools/check-capacity.js --list     also the 100 largest published files and every kind of content
 //   node tools/check-capacity.js --record   record this release as the one the next is compared with (by hand, at release)
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const { execFileSync } = require("child_process");
 const C = require("./capacity.js"), { ROOT } = C;
@@ -24,7 +25,7 @@ const REPEATS = [
   [/^(research\/india-hap-archive|resources\/heat-action-plans\/india)\/India_HAP_Combined_Verified\./, "both addresses are cited"]
 ];
 // files for maintainers: none of these belongs on the site
-const MAINTAINER = /^(tools|scripts|kg|workers|shots-[^/]+)\/|^briefs\/[^/]+-(prompt|brief)\.md$|^(CLAUDE|AGENTS|README)\.md$/;
+const MAINTAINER = /^(tools|scripts|kg|workers|docs\/maintaining)\/|^docs\/README\.md$|^(CLAUDE|AGENTS|README|CONTRIBUTING|SECURITY)\.md$/;
 
 // ---- the rules, on made-up files first, so a broken rule cannot pass quietly
 {
@@ -44,11 +45,12 @@ for (const p of on) ok(!MAINTAINER.test(p), `${p} is a file for maintainers and 
 
 // every link and script address on the published site that points into a folder kept off it
 const cfg = C.config(read("_config.yml").toString()), isOn = C.publisher(cfg), seen = new Set(C.tracked());
+const LINKS = new RegExp(`(?:href|src|poster)="([^"#?]+)|\\]\\(([^)#?\\s]+)|${ORIGIN.SITE_RE}(\\/[^\\s"'<>)#?]+)|fetch\\(["'\`]([^"'\`?#]+)`, "g");
 for (const p of on) {
   if (!/\.(html|js|json|xml|txt|md|css|webmanifest)$/.test(p) || /^(research|data|docs)\//.test(p)) continue;
   const s = read(p).toString("utf8");
-  for (const m of s.matchAll(/(?:href|src|poster)="([^"#?]+)|\]\(([^)#?\s]+)|https:\/\/beattheheat\.asia(\/[^\s"'<>)#?]+)|fetch\(["'`]([^"'`?#]+)/g)) {
-    let u = m[1] || m[2] || m[3] || m[4]; u = u.replace(/^https:\/\/beattheheat\.asia/, "");
+  for (const m of s.matchAll(LINKS)) {
+    let u = m[1] || m[2] || m[3] || m[4]; u = u.replace(new RegExp(String.raw`^https:\/\/${ORIGIN.HOST_RE}`), "");
     if (!u || /^(\w+:|\/\/)/.test(u)) continue;
     let t = u.startsWith("/") ? u.slice(1) : path.posix.join(path.posix.dirname(p), u); if (t.endsWith("/")) t += "index.html";
     if (seen.has(t) && !isOn(t)) ok(false, `${p} links to ${t}, which _config.yml keeps off the site. Link to a published page, or take ${t.split("/")[0]} off the exclude list.`);

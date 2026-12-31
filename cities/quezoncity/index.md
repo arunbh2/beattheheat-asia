@@ -1,6 +1,6 @@
 Title: Extreme heat in Quezon City: plans, cycles and who is at work | Common Shade
-Address: https://beattheheat.asia/cities/quezoncity/
-Updated: 2026-12-23
+Address: https://commonshade.asia/cities/quezoncity/
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
 > A Metro Manila city that has set up its own heat action team and opened libraries as cooling centres. Heat plan: parts in place, no full plan found.
@@ -13,9 +13,9 @@ City dossier · Philippines
 
 A Metro Manila city that has set up its own heat action team and opened libraries as cooling centres. The evidence read here ties 2 vicious cycles to Quezon City: the energy-poverty trap, the energy–water loop.
 
-[Explore options for Quezon City](https://beattheheat.asia/solutions/?city=quezoncity)[Open on interactive map](https://beattheheat.asia/story/#city-quezoncity)[Atlas view](https://beattheheat.asia/atlas/#city-quezoncity)
+[Explore options for Quezon City](https://commonshade.asia/solutions/?city=quezoncity)[Open on interactive map](https://commonshade.asia/story/#city-quezoncity)[Atlas view](https://commonshade.asia/atlas/#city-quezoncity)
 
-**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://commonshade.asia/glossary/#dryhumid).
 
 ## Heat today and the next three days
 
@@ -33,7 +33,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-quezoncity). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://commonshade.asia/story/#city-quezoncity). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 On this page
 
@@ -47,13 +47,13 @@ Sources: [Quezon City Government, 2026: QC beefs up action vs extreme heat](http
 
 ### Broad actions that could help
 
-Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://commonshade.asia/cooling-options/#measured).
 
-**This hot season:** [Free care for heat illness](https://beattheheat.asia/actions/#freecare)
+**This hot season:** [Free care for heat illness](https://commonshade.asia/actions/#freecare)
 
-**Over the next few years:** [Backup power for water](https://beattheheat.asia/actions/#pumpbackup) · [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool) (watch for side effects)
+**Over the next few years:** [Backup power for water](https://commonshade.asia/actions/#pumpbackup) · [Affordable cooling for the poorest](https://commonshade.asia/actions/#affordablecool) (watch for side effects)
 
-**Over a decade:** [Power that doesn’t need water](https://beattheheat.asia/actions/#drypower)
+**Over a decade:** [Power that doesn’t need water](https://commonshade.asia/actions/#drypower)
 
 ## Options linked to the evidence for Quezon City
 
@@ -61,27 +61,27 @@ Broad planning actions that break the vicious cycles tied to this city, grouped 
 
 What needs checking here These options relate to the issue described here. Local suitability still needs checking.
 
-### [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
+### [The energy-poverty trap](https://commonshade.asia/loops/#energypoverty)
 
 Heat indices averaged 42 to 44 °C in 2024 and 2025, and extreme heat drives up electricity use that strains family budgets. Source: [Quezon City Government, 2026](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/)
 
-- [Prevent heat-period electricity/water disconnection for inability to pay](https://beattheheat.asia/solutions/#nonphysical_utility_heat_protection)
-- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
-- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+- [Prevent heat-period electricity/water disconnection for inability to pay](https://commonshade.asia/solutions/#nonphysical_utility_heat_protection)
+- [Solar-reflective roof coatings](https://commonshade.asia/solutions/#passive_cool_roof_coating)
+- [Efficient BLDC ceiling fans](https://commonshade.asia/solutions/#active_bldc_ceiling_fan)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=quezoncity&loop=energypoverty)
+[Explore 4 options](https://commonshade.asia/solutions/?city=quezoncity&loop=energypoverty)
 
-### [The energy–water loop](https://beattheheat.asia/loops/#energywater)
+### [The energy–water loop](https://commonshade.asia/loops/#energywater)
 
 Prolonged dry periods strain water access and raise the cost of essential goods and services. Source: [Quezon City Government, 2026](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/)
 
-- [Solar/hybrid pumping with water storage for resilient water service](https://beattheheat.asia/solutions/#system_water_power_resilience)
-- [Heatwave grid-readiness planning and emergency resource coordination](https://beattheheat.asia/solutions/#system_heatwave_grid_readiness)
-- [Demand response and scheduled flexible loads to relieve heat-period peaks](https://beattheheat.asia/solutions/#system_demand_flexibility)
+- [Solar/hybrid pumping with water storage for resilient water service](https://commonshade.asia/solutions/#system_water_power_resilience)
+- [Heatwave grid-readiness planning and emergency resource coordination](https://commonshade.asia/solutions/#system_heatwave_grid_readiness)
+- [Demand response and scheduled flexible loads to relieve heat-period peaks](https://commonshade.asia/solutions/#system_demand_flexibility)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=quezoncity&loop=energywater)
+[Explore 4 options](https://commonshade.asia/solutions/?city=quezoncity&loop=energywater)
 
-[See all 8 options linked to Quezon City](https://beattheheat.asia/solutions/?city=quezoncity) · [Start a plan for Quezon City](https://beattheheat.asia/plan/#review-solutions?city=quezoncity) · [Browse all solutions](https://beattheheat.asia/solutions/)
+[See all 8 options linked to Quezon City](https://commonshade.asia/solutions/?city=quezoncity) · [Start a plan for Quezon City](https://commonshade.asia/plan/#review-solutions?city=quezoncity) · [Browse all solutions](https://commonshade.asia/solutions/)
 
 ## Heat and El Niño in the news: Quezon City
 
@@ -89,7 +89,7 @@ Headlines that name Quezon City and speak of heat or El Niño, in English or the
 
 Not found yet: no headline in the last two weeks names Quezon City and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
-List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+List last changed 2026-12-06. Checked every six hours. [All heat news](https://commonshade.asia/news/).
 
 How headlines are found
 
@@ -101,13 +101,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- Rain in the last 30 days110 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days26.7 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- Highest vapour pressure deficit, last 7 days3.48 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.299 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- River flow at the nearest model river cell0.24 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days63.4 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days24.3 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days3.37 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.302 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell0.27 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 22 December 2026; soil moisture for 22 December 2026 (it is published a few days behind); river flow for 23 December 2026.
+Weather to 30 December 2026; soil moisture for 30 December 2026 (it is published a few days behind); river flow for 31 December 2026.
 
 What these figures are not
 
@@ -119,9 +119,9 @@ Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river b
 
 ### Local reports
 
-No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://beattheheat.asia/join/).
+No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://commonshade.asia/join/).
 
-Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://beattheheat.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/).
+Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://commonshade.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/).
 
 ## What open maps show, and miss, in Quezon City
 
@@ -143,7 +143,7 @@ Data source & OpenStreetMap tags
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses
 
@@ -157,30 +157,30 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/)
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
-[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/#osm-places).
 
 ## Vicious cycles the evidence ties to Quezon City
 
-### [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
+### [The energy-poverty trap](https://commonshade.asia/loops/#energypoverty)
 
-- Can’t afford to keep cool [Free care for heat illness](https://beattheheat.asia/actions/#freecare) (between Heatstroke and heat exhaustion and Medical costs and debt)
+- Can’t afford to keep cool [Free care for heat illness](https://commonshade.asia/actions/#freecare) (between Heatstroke and heat exhaustion and Medical costs and debt)
 
 Heat indices averaged 42 to 44 °C in 2024 and 2025, and extreme heat drives up electricity use that strains family budgets. Source: [Quezon City Government, 2026](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/)
 
-People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach. [Follow it on the map](https://beattheheat.asia/story/#loop-energypoverty).
+People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach. [Follow it on the map](https://commonshade.asia/story/#loop-energypoverty).
 
-### [The energy–water loop](https://beattheheat.asia/loops/#energywater)
+### [The energy–water loop](https://commonshade.asia/loops/#energywater)
 
-- Power cuts and grid stress [Power that doesn’t need water](https://beattheheat.asia/actions/#drypower) (between Water shortages and Power plants cut output)
+- Power cuts and grid stress [Power that doesn’t need water](https://commonshade.asia/actions/#drypower) (between Water shortages and Power plants cut output)
 
 Prolonged dry periods strain water access and raise the cost of essential goods and services. Source: [Quezon City Government, 2026](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/)
 
-Water systems need power and power plants need water. In a heatwave, each failure deepens the other. [Follow it on the map](https://beattheheat.asia/story/#loop-energywater).
+Water systems need power and power plants need water. In a heatwave, each failure deepens the other. [Follow it on the map](https://commonshade.asia/story/#loop-energywater).
 
 ## Who heat hits hardest here
 
-- [Older people](https://beattheheat.asia/who-is-at-risk/#older)
-- [Persons with disabilities or long-term illness](https://beattheheat.asia/who-is-at-risk/#disability)
+- [Older people](https://commonshade.asia/who-is-at-risk/#older)
+- [Persons with disabilities or long-term illness](https://commonshade.asia/who-is-at-risk/#disability)
 
 ## Already at work here
 
@@ -190,7 +190,7 @@ Listing does not imply partnership, affiliation or endorsement.
 
 ## The national picture
 
-Plans and law, warnings, rules for heat at work, cooling, money and other cities in Philippines: [the Philippines country snapshot](https://beattheheat.asia/countries/philippines/).
+Plans and law, warnings, rules for heat at work, cooling, money and other cities in Philippines: [the Philippines country snapshot](https://commonshade.asia/countries/philippines/).
 
 ## What to check locally
 
@@ -209,18 +209,18 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=quezoncity)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=quezoncity)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
 4 businesses work in Philippines
 
-- [Carrier Philippines - air conditioning](https://beattheheat.asia/heat-economy/businesses/carrier-ph/) Established company
-- [Igloo - weather index insurance](https://beattheheat.asia/heat-economy/businesses/igloo/) Start-up
-- [Koppel - air conditioning](https://beattheheat.asia/heat-economy/businesses/koppel/) Established company
-- [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/) Established company
+- [Carrier Philippines - air conditioning](https://commonshade.asia/heat-economy/businesses/carrier-ph/) Established company
+- [Igloo - weather index insurance](https://commonshade.asia/heat-economy/businesses/igloo/) Start-up
+- [Koppel - air conditioning](https://commonshade.asia/heat-economy/businesses/koppel/) Established company
+- [V-KOOL window films](https://commonshade.asia/heat-economy/businesses/v-kool/) Established company
 
-No record names this city; these are listed for Philippines as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=ph) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+No record names this city; these are listed for Philippines as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://commonshade.asia/heat-economy/businesses/?country=ph) · [What the market has not built yet](https://commonshade.asia/heat-economy/businesses/#not-built)
 
 ## Read on the newest pages
 
@@ -237,25 +237,26 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** In the Philippines, most companies are asked to report rather than to spend; the mining rule is the clearest spending duty read here.
 
-[Prepare a CSR proposal for heat in Philippines](https://beattheheat.asia/understand/csr/?c=ph#prepare) · [Read Philippines's rules](https://beattheheat.asia/understand/csr/#c-ph) (3 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Philippines](https://commonshade.asia/understand/csr/?c=ph#prepare) · [Read Philippines's rules](https://commonshade.asia/understand/csr/#c-ph) (3 more lines on the page). Not legal, tax or financial advice.
 
-**Find tools for this decision.** Official warnings, heat risk and cooler places in Philippines: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=PH)
+**Find tools for this decision.** Official warnings, heat risk and cooler places in Philippines: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://commonshade.asia/heat-tools/?country=PH)
 
-**Who is already working here.** Organisations whose listed heat work is in Philippines, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=PH)
+**Who is already working here.** Organisations whose listed heat work is in Philippines, by the part each plays. [The heat network](https://commonshade.asia/heat-network/?country=PH)
 
 ## What is moving here
 
 Developments in the Philippines tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
-- [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
-- [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 12 November 2026
-- [The Philippines' SEC adopts sustainability disclosure standards](https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025) Adopted, original checked · latest development December 2025
+- [The Philippines sets a heat index of 42 °C for suspending in-person classes](https://commonshade.asia/signals/#sig-philippines-class-suspension-heat-2026) Adopted, reported · latest development 4 December 2026
+- [A heat-tolerant hybrid rice line in IRRI's trials](https://commonshade.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
+- [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://commonshade.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 12 November 2026
+- [The Philippines' SEC adopts sustainability disclosure standards](https://commonshade.asia/signals/#sig-ph-sec-sustainability-2025) Adopted, original checked · latest development December 2025
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=philippines) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[On Signals, with the evidence](https://commonshade.asia/signals/?place=philippines) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -264,13 +265,13 @@ Gaps in the sources read so far for Quezon City. Each describes the record, not 
 - **What a checked study says heat costs here.** No checked estimate found yet for this city.
 - **Heat over time.** No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
 
-Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+Who is at risk across the region: [who is at risk](https://commonshade.asia/who-is-at-risk/) · the [heat network](https://commonshade.asia/heat-network/).
 
-[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+[Know a verified local study, plan, or dataset? Share it](https://commonshade.asia/join/)
 
 Does this page feel right for Quezon City?
 
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+If something is missing or not quite right, [please tell us](https://commonshade.asia/corrections/). People who know a place help keep it accurate.
 
 ## Sources & data credits
 
@@ -294,7 +295,7 @@ Show every source and credit
 - [Philippine Daily Inquirer, 2025](https://newsinfo.inquirer.net/2035538/denr-to-miners-include-un-sustainability-goals-in-devt-plans) newsinfo.inquirer.net
 - [Securities and Exchange Commission, Philippines (Grant Thornton copy), 2025](https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf) grantthornton.com.ph
 
-Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://commonshade.asia/sources/) · [How to cite this page](https://commonshade.asia/cite/)
 
 ---
-Human edition: https://beattheheat.asia/cities/quezoncity/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/quezoncity/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

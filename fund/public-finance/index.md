@@ -1,11 +1,11 @@
 Title: Public finance and extreme heat: what budgets show, and what they do not yet see
-Address: https://beattheheat.asia/fund/public-finance/
-Updated: 2026-12-22
+Address: https://commonshade.asia/fund/public-finance/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > How ministries of finance, finance commissions, cities and audits in South and Southeast Asia budget and buy for extreme heat, line by line in their own checked words, with Common Shade's reading of who public budgets do not yet reach, labelled proposals and every document with its check.
 
-[Fund Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
+[Fund Institutional and system lenses](https://commonshade.asia/understand/#lenses)
 
 # Public finance and extreme heat: what budgets show, and what they do not yet see
 
@@ -19,7 +19,7 @@ In short
 
 Where does heat sit in a public budget? This page reads what finance ministries, finance commissions, cities and audits say about heat, in their own checked words, with a tool to find heat in a national, state or city budget and to tell a budget line from money spent.
 
-[Open in WhatsApp](https://wa.me/?text=Where%20does%20heat%20sit%20in%20a%20public%20budget%3F%20This%20page%20reads%20what%20finance%20ministries%2C%20finance%20commissions%2C%20cities%20and%20audits%20say%20about%20heat%2C%20in%20their%20own%20checked%20words%2C%20with%20a%20tool%20to%20find%20heat%20in%20a%20national%2C%20state%20or%20city%20budget%20and%20to%20tell%20a%20budget%20line%20from%20money%20spent.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Ffund%2Fpublic-finance%2F)[Print a two-page sheet](https://beattheheat.asia/print/public-finance/)
+[Open in WhatsApp](https://wa.me/?text=Where%20does%20heat%20sit%20in%20a%20public%20budget%3F%20This%20page%20reads%20what%20finance%20ministries%2C%20finance%20commissions%2C%20cities%20and%20audits%20say%20about%20heat%2C%20in%20their%20own%20checked%20words%2C%20with%20a%20tool%20to%20find%20heat%20in%20a%20national%2C%20state%20or%20city%20budget%20and%20to%20tell%20a%20budget%20line%20from%20money%20spent.%0A%0Ahttps%3A%2F%2Fcommonshade.asia%2Ffund%2Fpublic-finance%2F)[Print a two-page sheet](https://commonshade.asia/print/public-finance/)
 
 On this page
 
@@ -80,12 +80,14 @@ Money allocated is not money spent. Audits and reviews show where it slows.
 - Because heat risk clusters across neighbouring districts and states, CEEW proposes regional parametric insurance to pay out quickly after extreme heat, with a focus on outdoor workers' lost livelihoods. This is a proposal, not an existing scheme. [Council on Energy, Environment and Water (CEEW), 2025](https://www.ceew.in/sites/default/files/ceew-madrehow-extreme-heat-is-impacting-india-final-web-file.pdf)
 - Weak distribution company finances, with a deficit the CDRI and Prayas (Energy Group) scoping note puts at ₹6.48 lakh crore, hold back investment in a power system that keeps working through heat; the note calls for cost-benefit analyses and coordination across ministries. [Coalition for Disaster Resilient Infrastructure (CDRI) with Prayas (Energy Group), 2025](https://cdri.world/navigating-the-indian-power-sector-in-the-face-of-extreme-heat-a-scoping-note/)
 - Nepal's Disaster Management Fund has no dedicated financing line for heat, the GHHIN South Asia Hub report notes; it records that Madhesh Province and five municipalities committed 5 per cent of sectoral budgets to adaptation and disaster risk reduction, with support from the Zurich Climate Resilience Alliance through Practical Action and Mercy Corps. [Global Heat Health Information Network (GHHIN) South Asia Hub, 2026](https://www.ceew.in/sites/default/files/ceew-nepal-warming-world-heat-health-action.pdf)
-- Mercy Corps' 2025 policy brief on extreme heat in Nepal proposes that governments at all levels set aside pre-approved, dedicated resources for heat preparedness and response, and that the Disaster Management Fund, often used for floods, be expanded to heat-related hazards; it notes that local and provincial governments often lack staff to interpret weather information. [Mercy Corps, 2025](https://europe.mercycorps.org/sites/default/files/2025-09/extreme-heat-nepal-policy-brief.pdf)
+- A 2025 policy brief on extreme heat in Nepal by Mercy Corps (now Prosper Global), a member of the Zurich Climate Resilience Alliance, proposes that governments at all levels set aside pre-approved, dedicated resources for heat preparedness and response, and that the Disaster Management Fund, often used for floods, be expanded to heat-related hazards; it notes that local and provincial governments often lack staff to interpret weather information. [Mercy Corps, now Prosper Global, a member of the Zurich Climate Resilience Alliance, 2025](https://europe.mercycorps.org/sites/default/files/2025-09/extreme-heat-nepal-policy-brief.pdf)
 - For Thailand, an ADB report (June 2026) notes that climate finance for heat-specific measures such as cooling centres and green roofs remains scarce, and suggests consistent budget allocations written into five-year plans, added to by development, philanthropic and climate funds; it closes with a proposed road map toward a national heat action plan. [Asian Development Bank, 2026](https://www.adb.org/sites/default/files/publication/1155851/heat-crisis-thailand-southeast-asia.pdf)
 - In October 2026 HERA and the SEADRIF Insurance Company, part of a regional platform established and owned by ASEAN+3 countries, announced an Extreme Heat Insurance Accelerator to develop parametric insurance for extreme heat, drawing on HERA's HERInsura work and SEADRIF's experience placing parametric disaster insurance for ASEAN governments. An announcement describes intent; it is not a record of insurance placed. [HERA (Heat Resilience Action), 2026](https://heranow.org/hera-and-seadrif-partner-to-accelerate-solutions-to-extreme-heat-across-southeast-asia/)
 - A 2026 systematic review of 17 economic evaluations found that heat-health warning systems most consistently returned more than they cost. Results for greening and reflective surfaces were mixed, and workplace measures returned less than they cost in the first years and more later. Most of the evaluations are models. [Health Economics Review, 2026](https://doi.org/10.1186/s13561-026-00840-x)
 - A World Bank model of Lucknow, Chennai and Surat estimates benefits of about three times the cost for greening and more than fifty times for heat warnings. These are modelled ratios. They rest on warnings being acted on, and the paper itself says shifting work hours is hard in practice. [World Bank, 2024](https://documents1.worldbank.org/curated/en/099304410282418477/pdf/IDU-4636d4df-ab37-4460-8579-7779c8690438.pdf)
 - The same model assumes lime wash on a roof lasts two years and a membrane five, so a roof budget has a second-year line. [World Bank, 2024](https://documents1.worldbank.org/curated/en/099304410282418477/pdf/IDU-4636d4df-ab37-4460-8579-7779c8690438.pdf)
+
+Where Common Shade covers it: [How to read a benefit figure before it goes into a budget note](https://commonshade.asia/heat-economic-risk/#benefit-figure) · [From money spent to people protected](https://commonshade.asia/plan/#money-to-people)
 
 ## India's heat resilient cities pilot, stage by stage
 
@@ -187,7 +189,7 @@ IFC investment 44700, district cooling (registered in Singapore, first market In
 
 Sector totals, such as the size of a cooling market, are left out: an estimate of what could be invested is not a budget anyone can trace.
 
-[Open a blank sheet to print](https://beattheheat.asia/print/heat-check-budget/) · [Trace the share inside a full heat assessment](https://beattheheat.asia/plan/investment/review/)
+[Open a blank sheet to print](https://commonshade.asia/print/heat-check-budget/) · [Trace the share inside a full heat assessment](https://commonshade.asia/plan/investment/review/)
 
 ## Buying cooling at public scale
 
@@ -212,10 +214,10 @@ Heat costs fall hardest where public money is thinnest.
 
 Common Shade's reading, not the documents'
 
-- In the budgets read here, heat mostly sits inside wider lines: disaster relief, climate tags, power subsidies. Naming heat as a disaster makes relief possible; a line that tracks what is spent on preparing for heat, from allocation to delivery, is harder to find. [Plan a heat response](https://beattheheat.asia/plan/) · [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/)
-- Relief money moves when a disaster is declared. Preparation money, for cool roofs, shade, shelters and warnings, depends on projects being ready and audit rules being clear, which is where local governments say they need help. [Solutions library](https://beattheheat.asia/solutions/) · [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
-- Most of the people heat harms most are outside the budget lines read here: informal and outdoor workers, tenants in informal settlements, small towns without credit ratings, rural clinics, persons with disabilities and the women who carry care through hot weeks. [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/) · [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/) · [Care through heat](https://beattheheat.asia/care-through-heat/)
-- Heat pushes power demand up just as it pushes earnings down, so treasuries feel it on both sides: in the cost of keeping power on, and in the incomes and taxes that fall. [Heat as an economic risk](https://beattheheat.asia/heat-economic-risk/) · [Who could help a household through a hot season](https://beattheheat.asia/social-protection/)
+- In the budgets read here, heat mostly sits inside wider lines: disaster relief, climate tags, power subsidies. Naming heat as a disaster makes relief possible; a line that tracks what is spent on preparing for heat, from allocation to delivery, is harder to find. [Plan a heat response](https://commonshade.asia/plan/) · [Where heat's costs land](https://commonshade.asia/heat-economy/where-costs-land/)
+- Relief money moves when a disaster is declared. Preparation money, for cool roofs, shade, shelters and warnings, depends on projects being ready and audit rules being clear, which is where local governments say they need help. [Solutions library](https://commonshade.asia/solutions/) · [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/)
+- Most of the people heat harms most are outside the budget lines read here: informal and outdoor workers, tenants in informal settlements, small towns without credit ratings, rural clinics, persons with disabilities and the women who carry care through hot weeks. [Rest without losing income](https://commonshade.asia/rest-without-losing-income/) · [Disability and extreme heat](https://commonshade.asia/heat-and-disability/) · [Care through heat](https://commonshade.asia/care-through-heat/)
+- Heat pushes power demand up just as it pushes earnings down, so treasuries feel it on both sides: in the cost of keeping power on, and in the incomes and taxes that fall. [Heat as an economic risk](https://commonshade.asia/heat-economic-risk/) · [Who could help a household through a hot season](https://commonshade.asia/social-protection/)
 
 ## Proposals, not findings
 
@@ -274,27 +276,27 @@ Every country's figures are listed below; with JavaScript on, choose one.
 - **Urban population:** 62.8% (2025) World Bank. Each country defines urban in its own way.
 - **Population aged 65 and over:** 16% (2025) World Bank. A national share of the population, not who is at risk in a city.
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/) · [Country snapshots](https://commonshade.asia/countries/)
 
 ## Moving now
 
 Developments Common Shade follows on Signals under Labour and cities and Cooling, newest step first, each with how far its evidence reaches.
 
-- [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) Adopted, original checked · latest development 1 December 2026
-- [The International Accord pilots heat stress assessments at garment factories](https://beattheheat.asia/signals/#sig-accord-heat-stress-pilot-2026) Delivered, original checked · latest development 18 November 2026
-- [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 12 November 2026
+- [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://commonshade.asia/signals/#sig-colombo-outdoor-workers-heat-2026) Finding · latest development 15 December 2026
+- [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://commonshade.asia/signals/#sig-ilo-el-nino-jobs-asia-2026) Finding · latest development 4 December 2026
+- [Garment workers in Bangladesh describe heat at work, on the way and at home](https://commonshade.asia/signals/#sig-eti-bangladesh-garment-heat-2026) Finding · latest development 2 December 2026
 
-- [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
-- [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
-- [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
+- [EESL's efficient fans and air conditioners](https://commonshade.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
+- [Green public procurement for room air conditioners in ASEAN](https://commonshade.asia/signals/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
+- [Haryana's first cold-chain development policy](https://commonshade.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
 
-[Labour and cities on Signals](https://beattheheat.asia/signals/?topic=labour) · [Cooling on Signals](https://beattheheat.asia/signals/?topic=cooling)
+[Labour and cities on Signals](https://commonshade.asia/signals/?topic=labour) · [Cooling on Signals](https://commonshade.asia/signals/?topic=cooling)
 
 ## Open questions
 
 What the documents read here do not yet measure. Each question is also on the learning agenda, dated, with what could answer it.
 
-- How much heat-related public spending reaches informal and outdoor workers and tenants in informal settlements, and through which budget lines? What there is: Climate budget tags, disaster fund records and audits; none read here counts spending by who it reaches. · [On the learning agenda](https://beattheheat.asia/evidence-map/#q-heat-budget-reach)
+- How much heat-related public spending reaches informal and outdoor workers and tenants in informal settlements, and through which budget lines? What there is: Climate budget tags, disaster fund records and audits; none read here counts spending by who it reaches. · [On the learning agenda](https://commonshade.asia/evidence-map/#q-heat-budget-reach)
 
 ## Limits
 
@@ -303,11 +305,11 @@ What the documents read here do not yet measure. Each question is also on the le
 - Figures stay in their source's frame and currency: an allocation is not spending, a target is not an outcome, a fund's size is not money reaching people, and none is added to another or converted.
 - Places, institutions, funds and companies are not compared or ranked, and no document is a measure of a country's preparedness.
 
-The other lenses on money: [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/) · [Private capital and markets](https://beattheheat.asia/fund/private-capital/) · Read beside this: [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) · [Heat Opportunities](https://beattheheat.asia/opportunities/) · [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/) · [Institutional and system lenses](https://beattheheat.asia/understand/#lenses) · [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
+The other lenses on money: [Banks, microfinance and regulators](https://commonshade.asia/fund/banks-regulators/) · [Private capital and markets](https://commonshade.asia/fund/private-capital/) · Read beside this: [Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/) · [Heat Opportunities](https://commonshade.asia/opportunities/) · [Heat as an economic risk, read for action](https://commonshade.asia/heat-economic-risk/) · [Institutional and system lenses](https://commonshade.asia/understand/#lenses) · [Corporate ESG and supply chains](https://commonshade.asia/understand/corporate-esg/)
 
 ## The documents, checked one by one
 
-Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 22 of 30 are checked so far; the list is also [open data](https://beattheheat.asia/data/static/public-finance-sources.json).
+Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 22 of 30 are checked so far; the list is also [open data](https://commonshade.asia/data/static/public-finance-sources.json).
 
 - [How Is India Adapting to Heatwaves? An Assessment of Heat Action Plans](https://www.preventionweb.net/publication/how-india-adapting-heatwaves-assessment-heat-action-plans-insights-transformative) Centre for Policy Research (CPR) · 2023 · Independent · Opened and checked
 - COA Circular No. 2023-001: Audit Guidelines for CCET-Tagged Programs under the GAA Commission on Audit (COA), Republic of the Philippines · 2023 · Official · Not yet confirmed: could not be checked automatically
@@ -341,4 +343,4 @@ Every document behind this page, with its kind. A document is linked once it ope
 - [A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities](https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf) World Bank · 2026 · Multilateral or industry · Opened and checked
 
 ---
-Human edition: https://beattheheat.asia/fund/public-finance/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/public-finance/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

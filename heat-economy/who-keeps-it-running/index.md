@@ -1,5 +1,5 @@
 Title: Who keeps it running
-Address: https://beattheheat.asia/heat-economy/who-keeps-it-running/
+Address: https://commonshade.asia/heat-economy/who-keeps-it-running/
 Updated: 2026-12-05
 Licence: CC BY 4.0
 
@@ -47,30 +47,30 @@ Cases where the person who pays, or who could change the arrangement, is not the
 
 Costs the sources describe falling on workers, households and carers that no scheme, budget or employer named in those sources covers.
 
-- [Madhya Pradesh, India](https://beattheheat.asia/heat-economy/where-costs-land/#f-mp-cotton-unprotected): Outside labour law and social protection, small farmers carry heat's costs themselves.
-- [Several countries in Asia](https://beattheheat.asia/heat-economy/where-costs-land/#f-gig-riders): Platforms that make no hot-weather concessions leave riders to find water, rest and toilets on their own time.
-- [Sindh, Pakistan](https://beattheheat.asia/heat-economy/where-costs-land/#f-sindh-care-time): Unpaid care work fills the hours that could go to rest and recovery; it is paid by no one.
-- [Several countries in Asia](https://beattheheat.asia/heat-economy/where-costs-land/#f-care-recovery): Recovery outside working hours depends on care duties and commutes, which no workplace measure pays for.
-- [India](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-kiln-wage-loss): Where stopping costs a day's pay, workers carry the cost in their bodies instead.
-- [Worldwide](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-no-income-support): When work stops for heat and no scheme pays, the lost day's income stays with the worker.
-- [Worldwide](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-cannot-stop): A warning protects only those who can afford to act on it; for the rest the cost is the income they would lose.
-- [Worldwide](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-informal-outside): Rules written for employers miss workers with no employer, who carry heat's costs on their own.
-- [Nepal](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-nepal-fluid-restriction): Workers protect their pay by drinking less, moving the cost into their health.
-- [Nepal](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-nepal-household-income): Illness from work abroad becomes a loss carried by the household at home.
-- [Nepal](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-nepal-remittance-trap): The economy's reliance on workers' earnings abroad weakens the incentive to protect them from heat there.
-- [Bangladesh](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-bd-rmg-no-allowance): Heat illness at work is common, and its cost is not shared through any allowance.
-- [Bangladesh](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-bd-rmg-leave-pay): Taking leave to recover costs pay, so illness is worked through.
-- [Worldwide](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-brands-codes): Without a buyer's share, the cost of cooling stays with suppliers and their workers.
-- [Pakistan](https://beattheheat.asia/heat-economy/where-costs-land/#f-b-pk-water-sources): When piped water fails, households pay for water from other sources or take the risk of unsafe water.
-- [Bangladesh](https://beattheheat.asia/heat-economy/where-costs-land/#f-b-bd-outages-sleep): Without power or a fan, the cost of a hot night is lost sleep, which no scheme counts.
-- [Several countries in Asia](https://beattheheat.asia/heat-economy/where-costs-land/#f-b-sa-indoor-amenities): Advice to stay indoors assumes a home that stays cool; the cost of a hot home stays with the household.
-- [Nepal](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-np-dialysis-costs): A worker's kidney disease becomes a recurring household bill at home, after the income from work abroad has stopped; the review finds these costs are not counted.
-- [Nepal](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-np-migrant-compensation): When a job ends with the illness, the cost of care and lost income passes from the workplace abroad to the worker's family.
-- [Tamil Nadu, India](https://beattheheat.asia/heat-economy/where-costs-land/#f-c-tn-caregiving): Heat reduces the unpaid care women give at home; that care is valued by no budget, so its loss is not counted either.
-- [Khyber Pakhtunkhwa, Pakistan](https://beattheheat.asia/heat-economy/where-costs-land/#f-d-pk-cash-transfers): Regular cash transfers arrive on a fixed calendar; the income heat takes away is not replaced.
-- [Khyber Pakhtunkhwa, Pakistan](https://beattheheat.asia/heat-economy/where-costs-land/#f-d-pk-work-tools): Heat also damages the tools informal workers earn with, a loss no scheme in the study replaced.
-- [Worldwide](https://beattheheat.asia/heat-economy/where-costs-land/#f-d-world-earmarking): The money for adaptation seldom reaches the pause in work that protects a worker's body.
-- [India](https://beattheheat.asia/heat-economy/where-costs-land/#f-d-in-premium-affordability): Those most exposed to heat are the least able to pay for cover against it.
+- [Madhya Pradesh, India](https://commonshade.asia/heat-economy/where-costs-land/#f-mp-cotton-unprotected): Outside labour law and social protection, small farmers carry heat's costs themselves.
+- [Several countries in Asia](https://commonshade.asia/heat-economy/where-costs-land/#f-gig-riders): Platforms that make no hot-weather concessions leave riders to find water, rest and toilets on their own time.
+- [Sindh, Pakistan](https://commonshade.asia/heat-economy/where-costs-land/#f-sindh-care-time): Unpaid care work fills the hours that could go to rest and recovery; it is paid by no one.
+- [Several countries in Asia](https://commonshade.asia/heat-economy/where-costs-land/#f-care-recovery): Recovery outside working hours depends on care duties and commutes, which no workplace measure pays for.
+- [India](https://commonshade.asia/heat-economy/where-costs-land/#f-a-kiln-wage-loss): Where stopping costs a day's pay, workers carry the cost in their bodies instead.
+- [Worldwide](https://commonshade.asia/heat-economy/where-costs-land/#f-a-no-income-support): When work stops for heat and no scheme pays, the lost day's income stays with the worker.
+- [Worldwide](https://commonshade.asia/heat-economy/where-costs-land/#f-a-cannot-stop): A warning protects only those who can afford to act on it; for the rest the cost is the income they would lose.
+- [Worldwide](https://commonshade.asia/heat-economy/where-costs-land/#f-a-informal-outside): Rules written for employers miss workers with no employer, who carry heat's costs on their own.
+- [Nepal](https://commonshade.asia/heat-economy/where-costs-land/#f-a-nepal-fluid-restriction): Workers protect their pay by drinking less, moving the cost into their health.
+- [Nepal](https://commonshade.asia/heat-economy/where-costs-land/#f-a-nepal-household-income): Illness from work abroad becomes a loss carried by the household at home.
+- [Nepal](https://commonshade.asia/heat-economy/where-costs-land/#f-a-nepal-remittance-trap): The economy's reliance on workers' earnings abroad weakens the incentive to protect them from heat there.
+- [Bangladesh](https://commonshade.asia/heat-economy/where-costs-land/#f-a-bd-rmg-no-allowance): Heat illness at work is common, and its cost is not shared through any allowance.
+- [Bangladesh](https://commonshade.asia/heat-economy/where-costs-land/#f-a-bd-rmg-leave-pay): Taking leave to recover costs pay, so illness is worked through.
+- [Worldwide](https://commonshade.asia/heat-economy/where-costs-land/#f-a-brands-codes): Without a buyer's share, the cost of cooling stays with suppliers and their workers.
+- [Pakistan](https://commonshade.asia/heat-economy/where-costs-land/#f-b-pk-water-sources): When piped water fails, households pay for water from other sources or take the risk of unsafe water.
+- [Bangladesh](https://commonshade.asia/heat-economy/where-costs-land/#f-b-bd-outages-sleep): Without power or a fan, the cost of a hot night is lost sleep, which no scheme counts.
+- [Several countries in Asia](https://commonshade.asia/heat-economy/where-costs-land/#f-b-sa-indoor-amenities): Advice to stay indoors assumes a home that stays cool; the cost of a hot home stays with the household.
+- [Nepal](https://commonshade.asia/heat-economy/where-costs-land/#f-c-np-dialysis-costs): A worker's kidney disease becomes a recurring household bill at home, after the income from work abroad has stopped; the review finds these costs are not counted.
+- [Nepal](https://commonshade.asia/heat-economy/where-costs-land/#f-c-np-migrant-compensation): When a job ends with the illness, the cost of care and lost income passes from the workplace abroad to the worker's family.
+- [Tamil Nadu, India](https://commonshade.asia/heat-economy/where-costs-land/#f-c-tn-caregiving): Heat reduces the unpaid care women give at home; that care is valued by no budget, so its loss is not counted either.
+- [Khyber Pakhtunkhwa, Pakistan](https://commonshade.asia/heat-economy/where-costs-land/#f-d-pk-cash-transfers): Regular cash transfers arrive on a fixed calendar; the income heat takes away is not replaced.
+- [Khyber Pakhtunkhwa, Pakistan](https://commonshade.asia/heat-economy/where-costs-land/#f-d-pk-work-tools): Heat also damages the tools informal workers earn with, a loss no scheme in the study replaced.
+- [Worldwide](https://commonshade.asia/heat-economy/where-costs-land/#f-d-world-earmarking): The money for adaptation seldom reaches the pause in work that protects a worker's body.
+- [India](https://commonshade.asia/heat-economy/where-costs-land/#f-d-in-premium-affordability): Those most exposed to heat are the least able to pay for cover against it.
 
 Common Shade's editorial reading of the cited claim, not a finding of the source.
 
@@ -96,7 +96,7 @@ Running costs are named only in part
 
 Evidence (5)
 
-- [The city reported that it generally receives enough money to build, but running costs are not always covered, which limits continuity and scaling.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-running-gap)
+- [The city reported that it generally receives enough money to build, but running costs are not always covered, which limits continuity and scaling.](https://commonshade.asia/heat-economy/where-costs-land/#f-bkk-running-gap)
 - Its targets include cooling rooms in 80% of schools and public health service centres, at least 100 Cool Community Centers, at least two cooling points in every district, and home visits to at least 5,000 vulnerable households a year during heat alerts.
 - The strategy suggests offering cooling facilities to sponsors as one bundled, citywide programme rather than one site at a time, with agreements that specify operation and maintenance.
 - Narayanganj's 2025 heat action plan in Bangladesh proposes cooling centres in accessible public buildings and counts their daily users as an indicator, a way to see whether people use them.
@@ -122,10 +122,10 @@ No payer for the running costs is named in the sources read
 
 Evidence (5)
 
-- [A 2023 review of 37 Indian heat action plans found them underfunded: only two cited specific sources of finance for any of their actions.](https://beattheheat.asia/heat-economy/where-costs-land/#f-in-plans-finance)
-- [Narayanganj's 2025 heat action plan gives each short-term action a tentative cost in taka and names potential funding sources, often development partners and NGOs.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bd-narayanganj)
-- [Since September 2024, Indian states may use their disaster mitigation funds for heatwave projects; Kerala gave each district collector ₹1 crore for heat protection such as drinking water kiosks and cooling centres.](https://beattheheat.asia/heat-economy/where-costs-land/#f-in-disaster-funds)
-- [A 2026 financing strategy with UNDP costs the plan at about THB 146 million to set up and THB 10.8 million a year to run. These are indicative costs, not a budget shortfall: the plan is mainly paid for from existing city budgets.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-plan-cost)
+- [A 2023 review of 37 Indian heat action plans found them underfunded: only two cited specific sources of finance for any of their actions.](https://commonshade.asia/heat-economy/where-costs-land/#f-in-plans-finance)
+- [Narayanganj's 2025 heat action plan gives each short-term action a tentative cost in taka and names potential funding sources, often development partners and NGOs.](https://commonshade.asia/heat-economy/where-costs-land/#f-bd-narayanganj)
+- [Since September 2024, Indian states may use their disaster mitigation funds for heatwave projects; Kerala gave each district collector ₹1 crore for heat protection such as drinking water kiosks and cooling centres.](https://commonshade.asia/heat-economy/where-costs-land/#f-in-disaster-funds)
+- [A 2026 financing strategy with UNDP costs the plan at about THB 146 million to set up and THB 10.8 million a year to run. These are indicative costs, not a budget shortfall: the plan is mainly paid for from existing city budgets.](https://commonshade.asia/heat-economy/where-costs-land/#f-bkk-plan-cost)
 - District offices have no independent fiscal authority; the strategy proposes dedicated allocations for district climate action and criteria that steer money towards more vulnerable districts.
 
 - Rest breaks at work
@@ -150,10 +150,10 @@ Running costs are named only in part
 
 Evidence (5)
 
-- [A 2017 report from Pakistan's cotton belt described cotton picked by hand, with women carrying their bundles to be weighed at the end of the day to determine their pay; women made up the bulk of an estimated half a million cotton pickers.](https://beattheheat.asia/heat-economy/where-costs-land/#f-pk-weighed-pay)
-- [In a qualitative study at two garment factories in Dhaka in 2022, workers and health professionals attributed headaches, dizziness, fatigue and nausea to heat, and quota pressures restricted workers' use of drinking water.](https://beattheheat.asia/heat-economy/where-costs-land/#f-dhaka-quota-water)
-- [Few delivery platforms in Asia make concessions to riders in hot weather, and riders may not be allowed into restaurants to pick up orders, get a drink of water or use the washroom, according to a source quoted by Eco-Business.](https://beattheheat.asia/heat-economy/where-costs-land/#f-gig-riders)
-- [Across 11 districts of Tamil Nadu, WBGT measured at outdoor workplaces exceeded 30°C, and among 1,560 informal outdoor workers higher heat was associated with 1.4 times the risk of reported productivity loss.](https://beattheheat.asia/heat-economy/where-costs-land/#f-tn-productivity)
+- [A 2017 report from Pakistan's cotton belt described cotton picked by hand, with women carrying their bundles to be weighed at the end of the day to determine their pay; women made up the bulk of an estimated half a million cotton pickers.](https://commonshade.asia/heat-economy/where-costs-land/#f-pk-weighed-pay)
+- [In a qualitative study at two garment factories in Dhaka in 2022, workers and health professionals attributed headaches, dizziness, fatigue and nausea to heat, and quota pressures restricted workers' use of drinking water.](https://commonshade.asia/heat-economy/where-costs-land/#f-dhaka-quota-water)
+- [Few delivery platforms in Asia make concessions to riders in hot weather, and riders may not be allowed into restaurants to pick up orders, get a drink of water or use the washroom, according to a source quoted by Eco-Business.](https://commonshade.asia/heat-economy/where-costs-land/#f-gig-riders)
+- [Across 11 districts of Tamil Nadu, WBGT measured at outdoor workplaces exceeded 30°C, and among 1,560 informal outdoor workers higher heat was associated with 1.4 times the risk of reported productivity loss.](https://commonshade.asia/heat-economy/where-costs-land/#f-tn-productivity)
 - In September 2024 the rules were revised to follow the advisory's three levels: at 33 °C or above, at least 15 minutes' rest an hour is recommended for heavy work; new workers acclimatise over at least 7 days; and construction sites with contracts of S$5 million or more, shipyards and process plants keep their own WBGT meters.
 
 - Drinking water and toilets at work
@@ -178,9 +178,9 @@ Running costs are named only in part
 
 Evidence (3)
 
-- [In a study of Indian women workers across several kinds of work, 87% of those with poor or no toilets at work reported genitourinary problems, and about 1 in 10 showed heat strain and moderate dehydration.](https://beattheheat.asia/heat-economy/where-costs-land/#f-in-toilets)
-- [In a qualitative study at two garment factories in Dhaka in 2022, workers and health professionals attributed headaches, dizziness, fatigue and nausea to heat, and quota pressures restricted workers' use of drinking water.](https://beattheheat.asia/heat-economy/where-costs-land/#f-dhaka-quota-water)
-- [The workshops highlighted inadequate access to safe drinking water, sanitation, washing areas, resting spaces and safe transport, and that the farmers lack coverage under labour legislation and social protection systems.](https://beattheheat.asia/heat-economy/where-costs-land/#f-mp-cotton-unprotected)
+- [In a study of Indian women workers across several kinds of work, 87% of those with poor or no toilets at work reported genitourinary problems, and about 1 in 10 showed heat strain and moderate dehydration.](https://commonshade.asia/heat-economy/where-costs-land/#f-in-toilets)
+- [In a qualitative study at two garment factories in Dhaka in 2022, workers and health professionals attributed headaches, dizziness, fatigue and nausea to heat, and quota pressures restricted workers' use of drinking water.](https://commonshade.asia/heat-economy/where-costs-land/#f-dhaka-quota-water)
+- [The workshops highlighted inadequate access to safe drinking water, sanitation, washing areas, resting spaces and safe transport, and that the farmers lack coverage under labour legislation and social protection systems.](https://commonshade.asia/heat-economy/where-costs-land/#f-mp-cotton-unprotected)
 
 - Cooling inside factories
 
@@ -204,10 +204,10 @@ A payer for the running costs is named
 
 Evidence (4)
 
-- [In garment factories near Bengaluru, a working paper found that switching to LED lighting, which gives off less heat, softened the drop in output on hot days.](https://beattheheat.asia/heat-economy/where-costs-land/#f-blr-led)
-- [The report cites an estimated average fall of 1.5% in productivity for moderate effort in manufacturing for every 1 °C above 25 °C WBGT.](https://beattheheat.asia/heat-economy/where-costs-land/#f-manufacturing-productivity)
+- [In garment factories near Bengaluru, a working paper found that switching to LED lighting, which gives off less heat, softened the drop in output on hot days.](https://commonshade.asia/heat-economy/where-costs-land/#f-blr-led)
+- [The report cites an estimated average fall of 1.5% in productivity for moderate effort in manufacturing for every 1 °C above 25 °C WBGT.](https://commonshade.asia/heat-economy/where-costs-land/#f-manufacturing-productivity)
 - Low-cost measures such as water access, ventilation, fans, shaded rest areas, maintenance and adjusted breaks can be put in place quickly; roof insulation, evaporative cooling, water curtains, sensors and retrofits need capital, planning and buyer support.
-- [Heat at home disrupts workers' sleep and recovery, and its effects carry into the production environment even in factories with effective indoor cooling.](https://beattheheat.asia/heat-economy/where-costs-land/#f-home-recovery)
+- [Heat at home disrupts workers' sleep and recovery, and its effects carry into the production environment even in factories with effective indoor cooling.](https://commonshade.asia/heat-economy/where-costs-land/#f-home-recovery)
 
 - Shade over markets and streets
 
@@ -229,9 +229,9 @@ No payer for the running costs is named in the sources read
 
 Evidence (3)
 
-- [In Nagpur in May 2026, temporary green nets over busy junctions kept collapsing in strong winds; commuters and officials asked for durable structures and a long-term heat action plan instead of seasonal fixes.](https://beattheheat.asia/heat-economy/where-costs-land/#f-nagpur-seasonal)
+- [In Nagpur in May 2026, temporary green nets over busy junctions kept collapsing in strong winds; commuters and officials asked for durable structures and a long-term heat action plan instead of seasonal fixes.](https://commonshade.asia/heat-economy/where-costs-land/#f-nagpur-seasonal)
 - In a small trial in a university car park in Pathum Thani, Thailand, artificial canopy materials of the kind used over market stalls lowered air temperature by 1.6-2.3 °C, and dense tree clusters by up to 2.3-3 °C. It measured air temperature, not a working market or anyone's health.
-- [A 2024 report by Greenpeace India and the National Hawkers Federation recorded the experiences of over 700 street vendors through one of India's worst heat waves, and the toll it took on their livelihoods.](https://beattheheat.asia/heat-economy/where-costs-land/#f-delhi-vendors)
+- [A 2024 report by Greenpeace India and the National Hawkers Federation recorded the experiences of over 700 street vendors through one of India's worst heat waves, and the toll it took on their livelihoods.](https://commonshade.asia/heat-economy/where-costs-land/#f-delhi-vendors)
 
 - Heat warnings that reach workers
 
@@ -302,7 +302,7 @@ A payer for the running costs is named
 
 Evidence (1)
 
-- [In consultations for Bangkok's financing strategy, participants said some childcare centres could not install air conditioning because of concerns about electricity costs.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bkk-childcare-power)
+- [In consultations for Bangkok's financing strategy, participants said some childcare centres could not install air conditioning because of concerns about electricity costs.](https://commonshade.asia/heat-economy/where-costs-land/#f-bkk-childcare-power)
 
 - Cooler homes: roofs, fans and coatings
 
@@ -327,7 +327,7 @@ A payer for the running costs is named
 Evidence (2)
 
 - The authors note these roofs need no legal sanction and are easily dismantled and installed elsewhere, which safeguards the investment of the urban poor.
-- [Heat at home disrupts workers' sleep and recovery, and its effects carry into the production environment even in factories with effective indoor cooling.](https://beattheheat.asia/heat-economy/where-costs-land/#f-home-recovery)
+- [Heat at home disrupts workers' sleep and recovery, and its effects carry into the production environment even in factories with effective indoor cooling.](https://commonshade.asia/heat-economy/where-costs-land/#f-home-recovery)
 
 - Heat-ready health systems
 
@@ -349,9 +349,9 @@ Running costs are named only in part
 
 Evidence (1)
 
-- [Bangladesh's Health National Adaptation Plan 2026 estimates about US$1.4 billion is needed over five years, and plans to draw on public budgets through a climate fiscal framework and on international climate funds such as the Adaptation Fund and the GCF.](https://beattheheat.asia/heat-economy/where-costs-land/#f-bd-health-adaptation)
+- [Bangladesh's Health National Adaptation Plan 2026 estimates about US$1.4 billion is needed over five years, and plans to draw on public budgets through a climate fiscal framework and on international climate funds such as the Adaptation Fund and the GCF.](https://commonshade.asia/heat-economy/where-costs-land/#f-bd-health-adaptation)
 
-Every protection in the solutions library also carries its own who acts, who pays and upkeep notes, and every Living Knowledge practice its own decides, pays, maintains and benefits. [Solutions library](https://beattheheat.asia/solutions/) · [Living Knowledge](https://beattheheat.asia/living-knowledge/) · [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/)
+Every protection in the solutions library also carries its own who acts, who pays and upkeep notes, and every Living Knowledge practice its own decides, pays, maintains and benefits. [Solutions library](https://commonshade.asia/solutions/) · [Living Knowledge](https://commonshade.asia/living-knowledge/) · [Where heat's costs land](https://commonshade.asia/heat-economy/where-costs-land/)
 
 ---
-Human edition: https://beattheheat.asia/heat-economy/who-keeps-it-running/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-economy/who-keeps-it-running/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

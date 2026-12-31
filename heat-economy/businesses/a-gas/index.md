@@ -1,6 +1,6 @@
 Title: A-Gas: safe servicing of cooling gases
-Address: https://beattheheat.asia/heat-economy/businesses/a-gas/
-Updated: 2026-12-22
+Address: https://commonshade.asia/heat-economy/businesses/a-gas/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Refrigerant recovery services and lifecycle refrigerant management for the air-conditioning and refrigeration industries; the company lists operations in Singapore and Thailand.
@@ -11,7 +11,7 @@ The heat economy · Safe servicing of cooling gases
 
 Refrigerant recovery services and lifecycle refrigerant management for the air-conditioning and refrigeration industries; the company lists operations in Singapore and Thailand.
 
-**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
+**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://commonshade.asia/join/).
 
 Each listing says what the business offers in its own words, who buys and uses it, who pays, and the questions to ask. Nothing here is tested by Common Shade, and being listed is not a recommendation.
 
@@ -59,7 +59,7 @@ Not found in the sources read.
 
 #### Can help break
 
-[The cooling trap](https://beattheheat.asia/story/#loop-cooling) · [The global cooling loop](https://beattheheat.asia/story/#loop-global)
+[The cooling trap](https://commonshade.asia/story/#loop-cooling) · [The global cooling loop](https://commonshade.asia/story/#loop-global)
 
 #### Website
 
@@ -100,13 +100,13 @@ The questions are Common Shade's suggestions, drawn from the evidence above.
 
 ## Connected on Common Shade
 
-[Thailand: country snapshot](https://beattheheat.asia/countries/thailand/) · [Other businesses: Safe servicing of cooling gases](https://beattheheat.asia/heat-economy/businesses/#g-refrigerant-services) · [Ideas for businesses and services](https://beattheheat.asia/heat-economy/opportunities/) · [Funding and support](https://beattheheat.asia/heat-economy/money/)
+[Thailand: country snapshot](https://commonshade.asia/countries/thailand/) · [Other businesses: Safe servicing of cooling gases](https://commonshade.asia/heat-economy/businesses/#g-refrigerant-services) · [Ideas for businesses and services](https://commonshade.asia/heat-economy/opportunities/) · [Funding and support](https://commonshade.asia/heat-economy/money/)
 
-[← All businesses](https://beattheheat.asia/heat-economy/businesses/#a-gas)
+[← All businesses](https://commonshade.asia/heat-economy/businesses/#a-gas)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/heat-economy/businesses/a-gas/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-economy/businesses/a-gas/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

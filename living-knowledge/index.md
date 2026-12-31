@@ -1,6 +1,6 @@
 Title: Living Knowledge: Local Practices for Heat Resilience
-Address: https://beattheheat.asia/living-knowledge/
-Updated: 2026-11-30
+Address: https://commonshade.asia/living-knowledge/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > How people have learned to live with heat, and what enables those practices to protect people today. 80 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
@@ -30,25 +30,25 @@ Read this firstThis collection is not exhaustive. A practice missing here is not
 
 ### Families: one idea, many places
 
-- [Cooling by evaporation6 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/evaporative-cooling/)
-- [Light, loose and covering clothing3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/light-clothing/)
-- [Earth, lime and thatch in homes10 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/earth-lime-thatch/)
-- [Raised houses6 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/raised-houses/)
-- [Courtyards and air wells5 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/courtyards-air-wells/)
-- [Shade in shared spaces6 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-shade/)
-- [Shared drinking water3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shared-water/)
-- [Moving tasks out of the hottest hours4 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/shifting-time/)
-- [Rest during work12 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/rest-breaks/)
-- [Local ways of passing on heat warnings3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/local-warning/)
-- [Sleeping where it is coolest3 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/cool-sleeping/)
-- [Keeping hydrated through hot days6 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/keeping-hydrated/)
-- [Seasonal food and drink5 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/seasonal-food/)
-- [Home remedies (documented, not recommended)1 local version](https://beattheheat.asia/living-knowledge/family/home-remedies/)
-- [Feeding infants in hot weather1 local version](https://beattheheat.asia/living-knowledge/family/infant-feeding/)
-- [Shelter and cooling for livestock2 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/animal-shelter/)
-- [Catching the cooling breeze4 local versions · compared across places](https://beattheheat.asia/living-knowledge/family/catching-breeze/)
+- [Cooling by evaporation6 local versions · compared across places](https://commonshade.asia/living-knowledge/family/evaporative-cooling/)
+- [Light, loose and covering clothing3 local versions · compared across places](https://commonshade.asia/living-knowledge/family/light-clothing/)
+- [Earth, lime and thatch in homes10 local versions · compared across places](https://commonshade.asia/living-knowledge/family/earth-lime-thatch/)
+- [Raised houses6 local versions · compared across places](https://commonshade.asia/living-knowledge/family/raised-houses/)
+- [Courtyards and air wells5 local versions · compared across places](https://commonshade.asia/living-knowledge/family/courtyards-air-wells/)
+- [Shade in shared spaces6 local versions · compared across places](https://commonshade.asia/living-knowledge/family/shared-shade/)
+- [Shared drinking water3 local versions · compared across places](https://commonshade.asia/living-knowledge/family/shared-water/)
+- [Moving tasks out of the hottest hours4 local versions · compared across places](https://commonshade.asia/living-knowledge/family/shifting-time/)
+- [Rest during work12 local versions · compared across places](https://commonshade.asia/living-knowledge/family/rest-breaks/)
+- [Local ways of passing on heat warnings3 local versions · compared across places](https://commonshade.asia/living-knowledge/family/local-warning/)
+- [Sleeping where it is coolest3 local versions · compared across places](https://commonshade.asia/living-knowledge/family/cool-sleeping/)
+- [Keeping hydrated through hot days6 local versions · compared across places](https://commonshade.asia/living-knowledge/family/keeping-hydrated/)
+- [Seasonal food and drink5 local versions · compared across places](https://commonshade.asia/living-knowledge/family/seasonal-food/)
+- [Home remedies (documented, not recommended)1 local version](https://commonshade.asia/living-knowledge/family/home-remedies/)
+- [Feeding infants in hot weather1 local version](https://commonshade.asia/living-knowledge/family/infant-feeding/)
+- [Shelter and cooling for livestock2 local versions · compared across places](https://commonshade.asia/living-knowledge/family/animal-shelter/)
+- [Catching the cooling breeze4 local versions · compared across places](https://commonshade.asia/living-knowledge/family/catching-breeze/)
 
-[Answer four questions about your setting](https://beattheheat.asia/living-knowledge/fit/) · [How a city plan uses local practice](https://beattheheat.asia/living-knowledge/churu/) · [What has and has not been found](https://beattheheat.asia/living-knowledge/coverage/) · [What lets people use a practice](https://beattheheat.asia/living-knowledge/conditions/) · Views for [state governments](https://beattheheat.asia/living-knowledge/for/state/), [municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/), [communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/), [artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/), [employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/), [health and care services](https://beattheheat.asia/living-knowledge/for/health/), [schools and educators](https://beattheheat.asia/living-knowledge/for/schools/), [researchers](https://beattheheat.asia/living-knowledge/for/research/), [funders](https://beattheheat.asia/living-knowledge/for/funders/)
+[Answer four questions about your setting](https://commonshade.asia/living-knowledge/fit/) · [How a city plan uses local practice](https://commonshade.asia/living-knowledge/churu/) · [What has and has not been found](https://commonshade.asia/living-knowledge/coverage/) · [What lets people use a practice](https://commonshade.asia/living-knowledge/conditions/) · Views for [state governments](https://commonshade.asia/living-knowledge/for/state/), [municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/), [communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/), [artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/), [employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/), [health and care services](https://commonshade.asia/living-knowledge/for/health/), [schools and educators](https://commonshade.asia/living-knowledge/for/schools/), [researchers](https://commonshade.asia/living-knowledge/for/research/), [funders](https://commonshade.asia/living-knowledge/for/funders/)
 
 ## Browse the practices
 
@@ -56,7 +56,7 @@ Read this firstThis collection is not exhaustive. A practice missing here is not
 
 Clothing and textilesTraditional or inherited practiceDry heatHumid heat
 
-### [Light, loose cotton clothing](https://beattheheat.asia/living-knowledge/loose-cotton-clothing/)
+### [Light, loose cotton clothing](https://commonshade.asia/living-knowledge/loose-cotton-clothing/)
 
 Rajasthan (Churu plan); Bangladesh (construction workers)
 
@@ -64,11 +64,11 @@ Wearing light-coloured, loose, breathable cotton clothes in the hot season, desc
 
 Evidence Community-reported practiceOfficial health guidance or reviewPolicy or plan statement
 
-[Read the record](https://beattheheat.asia/living-knowledge/loose-cotton-clothing/)
+[Read the record](https://commonshade.asia/living-knowledge/loose-cotton-clothing/)
 
 Clothing and textilesTraditional or inherited practiceDry heat
 
-### [Rajasthani garments and head coverings (as described in the Churu plan)](https://beattheheat.asia/living-knowledge/rajasthani-garments/)
+### [Rajasthani garments and head coverings (as described in the Churu plan)](https://commonshade.asia/living-knowledge/rajasthani-garments/)
 
 Churu, Rajasthan
 
@@ -76,11 +76,11 @@ The Churu plan names turbans, odhnis, angarkhas and lehengas as garments that al
 
 Evidence Policy or plan statement
 
-[Read the record](https://beattheheat.asia/living-knowledge/rajasthani-garments/)
+[Read the record](https://commonshade.asia/living-knowledge/rajasthani-garments/)
 
 Homes and buildingsVernacular designDry heat
 
-### [Mud, hay and thatch houses, with more openings](https://beattheheat.asia/living-knowledge/kutcha-roofs/)
+### [Mud, hay and thatch houses, with more openings](https://commonshade.asia/living-knowledge/kutcha-roofs/)
 
 Two villages, Jodhpur district, Rajasthan
 
@@ -88,11 +88,11 @@ Older villagers in Jodhpur district recalled that houses with mud-and-hay walls 
 
 Evidence Community-reported practice
 
-[Read the record](https://beattheheat.asia/living-knowledge/kutcha-roofs/)
+[Read the record](https://commonshade.asia/living-knowledge/kutcha-roofs/)
 
 Homes and buildingsVernacular designDry heat
 
-### [Lime or alum coating of roofs and floors, and lime plaster](https://beattheheat.asia/living-knowledge/lime-coating/)
+### [Lime or alum coating of roofs and floors, and lime plaster](https://commonshade.asia/living-knowledge/lime-coating/)
 
 Jodhpur district and Bikaner, Rajasthan; Churu, Rajasthan (plan)
 
@@ -100,11 +100,11 @@ Villagers in Jodhpur district described coating roofs and floors with limestone 
 
 Evidence Observed in the fieldCommunity-reported practicePolicy or plan statement
 
-[Read the record](https://beattheheat.asia/living-knowledge/lime-coating/)
+[Read the record](https://commonshade.asia/living-knowledge/lime-coating/)
 
 Homes and buildingsLocal adaptationDry heat
 
-### [Wet sacks or cloths over doors and windows](https://beattheheat.asia/living-knowledge/wet-screens/)
+### [Wet sacks or cloths over doors and windows](https://commonshade.asia/living-knowledge/wet-screens/)
 
 Two villages, Jodhpur district, Rajasthan
 
@@ -112,11 +112,11 @@ Some villagers in Jodhpur district hang wet sacks or cloths over doors and windo
 
 Evidence Community-reported practice
 
-[Read the record](https://beattheheat.asia/living-knowledge/wet-screens/)
+[Read the record](https://commonshade.asia/living-knowledge/wet-screens/)
 
 Care and recoveryLocal adaptationDry heatAccess described: women and girls
 
-### [Cooking early and late, and stoves outside](https://beattheheat.asia/living-knowledge/cooking-timing/)
+### [Cooking early and late, and stoves outside](https://commonshade.asia/living-knowledge/cooking-timing/)
 
 Two villages, Jodhpur district, Rajasthan
 
@@ -124,11 +124,11 @@ Households in Jodhpur district cook very early and late in the day, store food f
 
 Evidence Community-reported practiceOfficial health guidance or reviewAn author's interpretation, not evidence
 
-[Read the record](https://beattheheat.asia/living-knowledge/cooking-timing/)
+[Read the record](https://commonshade.asia/living-knowledge/cooking-timing/)
 
 Neighbourhoods and shared spacesVernacular designDry heat
 
-### [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://beattheheat.asia/living-knowledge/courtyards-lanes/)
+### [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://commonshade.asia/living-knowledge/courtyards-lanes/)
 
 Old walled city of Bikaner, Rajasthan
 
@@ -136,11 +136,11 @@ In Bikaner's old walled city, narrow streets, internal courtyards and dense buil
 
 Evidence Policy or plan statementAn author's interpretation, not evidence
 
-[Read the record](https://beattheheat.asia/living-knowledge/courtyards-lanes/)
+[Read the record](https://commonshade.asia/living-knowledge/courtyards-lanes/)
 
 Homes and buildingsLocal adaptationHumid heat
 
-### [Air wells in terraced houses](https://beattheheat.asia/living-knowledge/air-well-terrace/)
+### [Air wells in terraced houses](https://commonshade.asia/living-knowledge/air-well-terrace/)
 
 Malaysia (one terraced house)
 
@@ -148,11 +148,11 @@ A six-month field measurement in one single-storey terraced house in Malaysia fo
 
 Evidence Measured in a specified settingAn author's interpretation, not evidence
 
-[Read the record](https://beattheheat.asia/living-knowledge/air-well-terrace/)
+[Read the record](https://commonshade.asia/living-knowledge/air-well-terrace/)
 
 Homes and buildingsVernacular designHumid heat
 
-### [Double-height mud houses](https://beattheheat.asia/living-knowledge/double-height-mud-house/)
+### [Double-height mud houses](https://commonshade.asia/living-knowledge/double-height-mud-house/)
 
 Dhaka region, Bangladesh
 
@@ -160,11 +160,11 @@ A field and questionnaire study of rural houses in the Dhaka region found double
 
 Evidence Measured in a specified setting
 
-[Read the record](https://beattheheat.asia/living-knowledge/double-height-mud-house/)
+[Read the record](https://commonshade.asia/living-knowledge/double-height-mud-house/)
 
 Homes and buildingsVernacular designHumid heat
 
-### [Vernacular stilt houses](https://beattheheat.asia/living-knowledge/stilt-house/)
+### [Vernacular stilt houses](https://commonshade.asia/living-knowledge/stilt-house/)
 
 Palu City, Central Sulawesi (one house)
 
@@ -172,11 +172,11 @@ Measurements in one vernacular stilt house in Palu City recorded an outdoor peak
 
 Evidence Measured in a specified setting
 
-[Read the record](https://beattheheat.asia/living-knowledge/stilt-house/)
+[Read the record](https://commonshade.asia/living-knowledge/stilt-house/)
 
 Homes and buildingsTraditional or inherited practiceHumid heat
 
-### [Simalungun traditional houses](https://beattheheat.asia/living-knowledge/simalungun-house/)
+### [Simalungun traditional houses](https://commonshade.asia/living-knowledge/simalungun-house/)
 
 Simalungun, North Sumatra
 
@@ -184,11 +184,11 @@ Temperature and humidity were measured in a Simalungun traditional house in Nort
 
 Evidence Measured in a specified setting
 
-[Read the record](https://beattheheat.asia/living-knowledge/simalungun-house/)
+[Read the record](https://commonshade.asia/living-knowledge/simalungun-house/)
 
 Homes and buildingsVernacular designDry heat
 
-### [Courtyard houses in Jaffna](https://beattheheat.asia/living-knowledge/jaffna-courtyard/)
+### [Courtyard houses in Jaffna](https://commonshade.asia/living-knowledge/jaffna-courtyard/)
 
 Jaffna, Sri Lanka
 
@@ -196,11 +196,11 @@ A conference study compared the thermal performance of two vernacular courtyard 
 
 Evidence Measured in a specified setting
 
-[Read the record](https://beattheheat.asia/living-knowledge/jaffna-courtyard/)
+[Read the record](https://commonshade.asia/living-knowledge/jaffna-courtyard/)
 
 Water and evaporative practicesTraditional or inherited practiceDry heat
 
-### [Earthen pots (matka) for drinking water](https://beattheheat.asia/living-knowledge/matka/)
+### [Earthen pots (matka) for drinking water](https://commonshade.asia/living-knowledge/matka/)
 
 Jodhpur district and Churu, Rajasthan
 
@@ -208,11 +208,11 @@ Keeping drinking water in unglazed earthen pots, which cool it by evaporation. R
 
 Evidence Observed in the fieldCommunity-reported practicePolicy or plan statement
 
-[Read the record](https://beattheheat.asia/living-knowledge/matka/)
+[Read the record](https://commonshade.asia/living-knowledge/matka/)
 
 Water and evaporative practicesLocal adaptationDry heat
 
-### [Water bottles wrapped in wet jute](https://beattheheat.asia/living-knowledge/wet-jute-bottle/)
+### [Water bottles wrapped in wet jute](https://commonshade.asia/living-knowledge/wet-jute-bottle/)
 
 Two villages, Jodhpur district, Rajasthan
 
@@ -220,11 +220,11 @@ People in Jodhpur district carry water bottles covered in a wet jute sack when t
 
 Evidence Observed in the field
 
-[Read the record](https://beattheheat.asia/living-knowledge/wet-jute-bottle/)
+[Read the record](https://commonshade.asia/living-knowledge/wet-jute-bottle/)
 
 Neighbourhoods and shared spacesLocal adaptationDry heatHumid heat
 
-### [Public water points: pots, taps and reservoirs](https://beattheheat.asia/living-knowledge/public-water/)
+### [Public water points: pots, taps and reservoirs](https://commonshade.asia/living-knowledge/public-water/)
 
 Jodhpur district and Churu, Rajasthan; Dalkhola, West Bengal
 
@@ -232,11 +232,11 @@ In Jodhpur district, rural employment-scheme workers and villagers set up tempor
 
 Evidence Community-reported practicePolicy or plan statement
 
-[Read the record](https://beattheheat.asia/living-knowledge/public-water/)
+[Read the record](https://commonshade.asia/living-knowledge/public-water/)
 
 Food and dietTraditional or inherited practiceDry heat
 
-### [Summer foods and drinks: buttermilk, curd, millet and desert beans](https://beattheheat.asia/living-knowledge/summer-foods/)
+### [Summer foods and drinks: buttermilk, curd, millet and desert beans](https://commonshade.asia/living-knowledge/summer-foods/)
 
 Jodhpur district and Churu, Rajasthan
 
@@ -244,11 +244,11 @@ In Jodhpur district people describe eating more curd, buttermilk and millet, les
 
 Evidence Community-reported practice
 
-[Read the record](https://beattheheat.asia/living-knowledge/summer-foods/)
+[Read the record](https://commonshade.asia/living-knowledge/summer-foods/)
 
 Care and recoveryTraditional or inherited practiceDry heat
 
-### [Reported home remedies for heat illness (documented, not recommended)](https://beattheheat.asia/living-knowledge/home-remedies/)
+### [Reported home remedies for heat illness (documented, not recommended)](https://commonshade.asia/living-knowledge/home-remedies/)
 
 Two villages, Jodhpur district, Rajasthan
 
@@ -256,11 +256,11 @@ Villagers in Jodhpur district described applying bentonite clay to the skin, dri
 
 Evidence Community-reported practiceAn author's interpretation, not evidence
 
-[Read the record](https://beattheheat.asia/living-knowledge/home-remedies/)
+[Read the record](https://commonshade.asia/living-knowledge/home-remedies/)
 
 Work and restLocal adaptationDry heatHumid heatAccess described: informal and outdoor workers, older people
 
-### [Working in cooler hours](https://beattheheat.asia/living-knowledge/work-timing/)
+### [Working in cooler hours](https://commonshade.asia/living-knowledge/work-timing/)
 
 Jodhpur district, Rajasthan; Bangladesh and Dhaka; Nepal
 
@@ -268,11 +268,11 @@ Shifting outdoor work to early morning and evening. In Jodhpur district, rural e
 
 Evidence Community-reported practiceOfficial health guidance or review
 
-[Read the record](https://beattheheat.asia/living-knowledge/work-timing/)
+[Read the record](https://commonshade.asia/living-knowledge/work-timing/)
 
 Work and restLocal adaptationHumid heatAccess described: informal and outdoor workers
 
-### [Regular breaks during work](https://beattheheat.asia/living-knowledge/rest-breaks/)
+### [Regular breaks during work](https://commonshade.asia/living-knowledge/rest-breaks/)
 
 Bangladesh
 
@@ -280,11 +280,11 @@ Taking regular breaks was the adaptive behaviour construction workers in Banglad
 
 Evidence Community-reported practiceAn author's interpretation, not evidence
 
-[Read the record](https://beattheheat.asia/living-knowledge/rest-breaks/)
+[Read the record](https://commonshade.asia/living-knowledge/rest-breaks/)
 
 Work and restLocal adaptationDry heat
 
-### [Village information groups that pass on heat alerts](https://beattheheat.asia/living-knowledge/village-alert-group/)
+### [Village information groups that pass on heat alerts](https://commonshade.asia/living-knowledge/village-alert-group/)
 
 Jodhpur district, Rajasthan
 
@@ -292,11 +292,11 @@ A village council in Jodhpur district runs an informal group called Sajag to pas
 
 Evidence Community-reported practice
 
-[Read the record](https://beattheheat.asia/living-knowledge/village-alert-group/)
+[Read the record](https://commonshade.asia/living-knowledge/village-alert-group/)
 
 Neighbourhoods and shared spacesLocal adaptationDry heatHumid heat
 
-### [Trees around homes and shared spaces](https://beattheheat.asia/living-knowledge/trees-shade/)
+### [Trees around homes and shared spaces](https://commonshade.asia/living-knowledge/trees-shade/)
 
 Jodhpur district, Rajasthan; Dalkhola, West Bengal; Angkor temples, Cambodia
 
@@ -304,11 +304,11 @@ In Dalkhola, West Bengal, trees were the primary way people coped with heat, tho
 
 Evidence Measured in a specified settingObserved in the fieldCommunity-reported practicePolicy or plan statement
 
-[Read the record](https://beattheheat.asia/living-knowledge/trees-shade/)
+[Read the record](https://commonshade.asia/living-knowledge/trees-shade/)
 
 Neighbourhoods and shared spacesLocal adaptationHumid heat
 
-### [Shaded streets and covered walkways](https://beattheheat.asia/living-knowledge/street-shade/)
+### [Shaded streets and covered walkways](https://commonshade.asia/living-knowledge/street-shade/)
 
 A high-density district of Singapore
 
@@ -316,11 +316,11 @@ On an extremely hot afternoon in Singapore, shaded spots were on average 0.8 °C
 
 Evidence Measured in a specified settingPolicy or plan statement
 
-[Read the record](https://beattheheat.asia/living-knowledge/street-shade/)
+[Read the record](https://commonshade.asia/living-knowledge/street-shade/)
 
 Care and recoveryLocal adaptationDry heatHumid heat
 
-### [Feeding infants in hot weather: water supplements and exclusive breastfeeding](https://beattheheat.asia/living-knowledge/infant-feeding-heat/)
+### [Feeding infants in hot weather: water supplements and exclusive breastfeeding](https://commonshade.asia/living-knowledge/infant-feeding-heat/)
 
 Low- and middle-income countries, including in Asia
 
@@ -328,11 +328,11 @@ In some places relatives and health workers advise giving water to young infants
 
 Evidence Official health guidance or review
 
-[Read the record](https://beattheheat.asia/living-knowledge/infant-feeding-heat/)
+[Read the record](https://commonshade.asia/living-knowledge/infant-feeding-heat/)
 
 Agriculture and livestockTraditional or inherited practiceDry heat
 
-### [Thatched sheds and water spraying for livestock](https://beattheheat.asia/living-knowledge/livestock-sheds/)
+### [Thatched sheds and water spraying for livestock](https://commonshade.asia/living-knowledge/livestock-sheds/)
 
 Jodhpur district, Rajasthan; Dairy research setting (India; site not stated in the abstract)
 
@@ -340,11 +340,11 @@ Villagers in Jodhpur district build straw sheds (chappra) and spray water on cat
 
 Evidence Measured in a specified settingCommunity-reported practice
 
-[Read the record](https://beattheheat.asia/living-knowledge/livestock-sheds/)
+[Read the record](https://commonshade.asia/living-knowledge/livestock-sheds/)
 
 Agriculture and livestockTraditional or inherited practiceDry heat
 
-### [Earthen pot water for livestock](https://beattheheat.asia/living-knowledge/livestock-pot-water/)
+### [Earthen pot water for livestock](https://commonshade.asia/living-knowledge/livestock-pot-water/)
 
 Experimental flock, India
 
@@ -352,11 +352,11 @@ In a chamber experiment, heat-stressed sheep given cooler earthen-pot water lost
 
 Evidence Measured in a specified setting
 
-[Read the record](https://beattheheat.asia/living-knowledge/livestock-pot-water/)
+[Read the record](https://commonshade.asia/living-knowledge/livestock-pot-water/)
 
 Neighbourhoods and shared spacesLocal adaptationDry heat
 
-### [Chalivendrams: summer drinking-water booths kept by social organisations](https://beattheheat.asia/living-knowledge/chalivendram/)
+### [Chalivendrams: summer drinking-water booths kept by social organisations](https://commonshade.asia/living-knowledge/chalivendram/)
 
 Bus stations and depots across Telangana (state plan)
 
@@ -364,11 +364,11 @@ Telangana's heat wave plan relies on chalivendrams, drinking-water booths organi
 
 Evidence Policy or plan statement
 
-[Read the record](https://beattheheat.asia/living-knowledge/chalivendram/)
+[Read the record](https://commonshade.asia/living-knowledge/chalivendram/)
 
 Food and dietTraditional or inherited practiceDry heatHumid heat
 
-### [Homemade drinks named in state heat advice: lassi, torani, lemon water and buttermilk](https://beattheheat.asia/living-knowledge/plan-homemade-drinks/)
+### [Homemade drinks named in state heat advice: lassi, torani, lemon water and buttermilk](https://commonshade.asia/living-knowledge/plan-homemade-drinks/)
 
 Bhubaneswar, Odisha (city plan); Telangana (state plan); Karnataka (state plan); West Bengal (state plan)
 
@@ -376,11 +376,11 @@ Heat plans for Bhubaneswar, Telangana, Karnataka and West Bengal advise using or
 
 Evidence Official health guidance or review
 
-[Read the record](https://beattheheat.asia/living-knowledge/plan-homemade-drinks/)
+[Read the record](https://commonshade.asia/living-knowledge/plan-homemade-drinks/)
 
 Water and evaporative practicesLocal adaptationDry heatHot nightsAccess described: people in slums and informal settlements
 
-### [Wetting floors with water or mud in a Delhi resettlement colony](https://beattheheat.asia/living-knowledge/floor-wetting/)
+### [Wetting floors with water or mud in a Delhi resettlement colony](https://commonshade.asia/living-knowledge/floor-wetting/)
 
 Savda Ghevra resettlement colony, Delhi
 
@@ -388,11 +388,11 @@ Households in a Delhi resettlement colony described applying water or mud to the
 
 Evidence Community-reported practice
 
-[Read the record](https://beattheheat.asia/living-knowledge/floor-wetting/)
+[Read the record](https://commonshade.asia/living-knowledge/floor-wetting/)
 
 Homes and buildingsLocal adaptationHot nightsHumid heatDry heatAccess described: people in slums and informal settlements
 
-### [Sleeping on the floor or outdoors on hot nights](https://beattheheat.asia/living-knowledge/sleeping-cool/)
+### [Sleeping on the floor or outdoors on hot nights](https://commonshade.asia/living-knowledge/sleeping-cool/)
 
 Savda Ghevra resettlement colony, Delhi; Kolkata; Angul
 
@@ -400,11 +400,11 @@ In a Delhi resettlement colony people slept directly on the ground or outdoors, 
 
 Evidence Modelled performanceObserved in the fieldCommunity-reported practice
 
-[Read the record](https://beattheheat.asia/living-knowledge/sleeping-cool/)
+[Read the record](https://commonshade.asia/living-knowledge/sleeping-cool/)
 
 Food and dietLocal adaptationHumid heatDry heat
 
-### [Avoiding meat during the hottest summers (Kolkata and Angul)](https://beattheheat.asia/living-knowledge/summer-meat-avoidance/)
+### [Avoiding meat during the hottest summers (Kolkata and Angul)](https://commonshade.asia/living-knowledge/summer-meat-avoidance/)
 
 Kolkata; Angul
 
@@ -412,11 +412,11 @@ In Kolkata and Angul, some households avoid meat and other non-vegetarian food d
 
 Evidence Modelled performance
 
-[Read the record](https://beattheheat.asia/living-knowledge/summer-meat-avoidance/)
+[Read the record](https://commonshade.asia/living-knowledge/summer-meat-avoidance/)
 
 Neighbourhoods and shared spacesLocal adaptationDry heatAccess described: people in slums and informal settlements
 
-### [Hearing heat warnings through neighbours in Ahmedabad's slums](https://beattheheat.asia/living-knowledge/neighbour-warnings/)
+### [Hearing heat warnings through neighbours in Ahmedabad's slums](https://commonshade.asia/living-knowledge/neighbour-warnings/)
 
 Slum communities in sampled wards of Ahmedabad
 
@@ -424,11 +424,11 @@ In a survey of 300 slum households in Ahmedabad in summer 2011, most households 
 
 Evidence Observed in the fieldCommunity-reported practice
 
-[Read the record](https://beattheheat.asia/living-knowledge/neighbour-warnings/)
+[Read the record](https://commonshade.asia/living-knowledge/neighbour-warnings/)
 
 Work and restLocal adaptationDry heatHumid heatAccess described: informal and outdoor workers
 
-### [Water on the face and rest in shade on a Gujarat building site](https://beattheheat.asia/living-knowledge/site-water-shade/)
+### [Water on the face and rest in shade on a Gujarat building site](https://commonshade.asia/living-knowledge/site-water-shade/)
 
 A construction site in Gandhinagar, adjacent to Ahmedabad
 
@@ -436,11 +436,11 @@ Construction workers at a site in Gandhinagar described drinking a lot of water,
 
 Evidence Community-reported practice
 
-[Read the record](https://beattheheat.asia/living-knowledge/site-water-shade/)
+[Read the record](https://commonshade.asia/living-knowledge/site-water-shade/)
 
 Homes and buildingsTraditional or inherited practiceDry heatHumid heatAccess described: people in slums and informal settlements
 
-### [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
+### [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://commonshade.asia/living-knowledge/plan-light-roofs/)
 
 Karnataka (state plan); Low-income homes and slums in Ahmedabad (city pilots and a measured study)
 
@@ -448,11 +448,11 @@ Karnataka's heat plan describes light-coloured roofs as a traditional heat manag
 
 Evidence Measured in a specified settingPolicy or plan statementAn author's interpretation, not evidence
 
-[Read the record](https://beattheheat.asia/living-knowledge/plan-light-roofs/)
+[Read the record](https://commonshade.asia/living-knowledge/plan-light-roofs/)
 
 Homes and buildingsLocal adaptationHumid heatAccess described: people in slums and informal settlements
 
-### [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://beattheheat.asia/living-knowledge/straw-roofs/)
+### [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://commonshade.asia/living-knowledge/straw-roofs/)
 
 Slum areas of Bhubaneswar and Cuttack
 
@@ -460,11 +460,11 @@ In a 2017 survey of 766 households in Bhubaneswar and Cuttack, people in slums s
 
 Evidence Community-reported practice
 
-[Read the record](https://beattheheat.asia/living-knowledge/straw-roofs/)
+[Read the record](https://commonshade.asia/living-knowledge/straw-roofs/)
 
 Water and evaporative practicesLocal adaptationHumid heatAccess described: women and girls, older people, people in slums and informal settlements
 
-### [Cooling off in village ponds, south of Kolkata](https://beattheheat.asia/living-knowledge/village-ponds/)
+### [Cooling off in village ponds, south of Kolkata](https://commonshade.asia/living-knowledge/village-ponds/)
 
 Rural villages about 75 km south of Kolkata
 
@@ -472,11 +472,11 @@ In villages about 75 km south of Kolkata, ponds were common and older men often 
 
 Evidence Observed in the field
 
-[Read the record](https://beattheheat.asia/living-knowledge/village-ponds/)
+[Read the record](https://commonshade.asia/living-knowledge/village-ponds/)
 
 Work and restLocal adaptationHumid heatAccess described: informal and outdoor workers, women and girls
 
-### [Carrying water to work, and the toilets that decide whether women drink it](https://beattheheat.asia/living-knowledge/work-water-bottles/)
+### [Carrying water to work, and the toilets that decide whether women drink it](https://commonshade.asia/living-knowledge/work-water-bottles/)
 
 Salt pans in Marakkanam and Vedharanyam; Brick kilns, a steel plant and farms in southern India, including near Chennai
 
@@ -484,11 +484,11 @@ Salt pan workers in Tamil Nadu bring water bottles from home and refill them at 
 
 Evidence Observed in the fieldCommunity-reported practice
 
-[Read the record](https://beattheheat.asia/living-knowledge/work-water-bottles/)
+[Read the record](https://commonshade.asia/living-knowledge/work-water-bottles/)
 
 Work and restLocal adaptationHumid heatAccess described: women and girls, informal and outdoor workers
 
-### [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://beattheheat.asia/living-knowledge/brickfield-rest/)
+### [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://commonshade.asia/living-knowledge/brickfield-rest/)
 
 Three brickfields in West Bengal
 
@@ -496,11 +496,11 @@ Female brick carriers and moulders in West Bengal worked until they were fully e
 
 Evidence Observed in the field
 
-[Read the record](https://beattheheat.asia/living-knowledge/brickfield-rest/)
+[Read the record](https://commonshade.asia/living-knowledge/brickfield-rest/)
 
 Neighbourhoods and shared spacesLocal adaptationCoastal humid heatAccess described: people in slums and informal settlements
 
-### [Trees shading tin-roofed homes in coastal Chakaria](https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/)
+### [Trees shading tin-roofed homes in coastal Chakaria](https://commonshade.asia/living-knowledge/homestead-shade-chakaria/)
 
 Rural villages in Chakaria, a coastal area of Bangladesh
 
@@ -508,11 +508,11 @@ In 490 tin-roofed homes in coastal Chakaria, indoor heat was measured lower in h
 
 Evidence Measured in a specified settingAn author's interpretation, not evidence
 
-[Read the record](https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/)
+[Read the record](https://commonshade.asia/living-knowledge/homestead-shade-chakaria/)
 
 Work and restLocal adaptationHumid heatAccess described: informal and outdoor workers
 
-### [Head cover, wet towels and shade among rickshaw pullers in Chattogram](https://beattheheat.asia/living-knowledge/rickshaw-wet-towels/)
+### [Head cover, wet towels and shade among rickshaw pullers in Chattogram](https://commonshade.asia/living-knowledge/rickshaw-wet-towels/)
 
 Chattogram city
 
@@ -520,11 +520,11 @@ In a survey of 399 rickshaw pullers in Chattogram during a hot spell, about half
 
 Evidence Community-reported practiceAn author's interpretation, not evidence
 
-[Read the record](https://beattheheat.asia/living-knowledge/rickshaw-wet-towels/)
+[Read the record](https://commonshade.asia/living-knowledge/rickshaw-wet-towels/)
 
 Homes and buildingsLocal adaptationHumid heatAccess described: people in slums and informal settlements
 
-### ['West open' houses that catch the sea breeze in Karachi](https://beattheheat.asia/living-knowledge/west-open-karachi/)
+### ['West open' houses that catch the sea breeze in Karachi](https://commonshade.asia/living-knowledge/west-open-karachi/)
 
 Ibrahim Hyderi, Karachi
 
@@ -532,11 +532,11 @@ In Karachi, houses or flats facing west or with west-facing windows are locally 
 
 Evidence Observed in the fieldCommunity-reported practice
 
-[Read the record](https://beattheheat.asia/living-knowledge/west-open-karachi/)
+[Read the record](https://commonshade.asia/living-knowledge/west-open-karachi/)
 
 Food and dietTraditional or inherited practiceHumid heatAccess described: women and girls, people in slums and informal settlements
 
-### [Lemonade and lassi in a Karachi squatter settlement](https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/)
+### [Lemonade and lassi in a Karachi squatter settlement](https://commonshade.asia/living-knowledge/karachi-lemonade-lassi/)
 
 Ibrahim Hyderi, Karachi
 
@@ -544,11 +544,11 @@ Residents of an urban squatter settlement in Karachi described drinking lemonade
 
 Evidence Community-reported practice
 
-[Read the record](https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/)
+[Read the record](https://commonshade.asia/living-knowledge/karachi-lemonade-lassi/)
 
 Homes and buildingsTraditional or inherited practiceDry heatHot nightsAccess described: people in slums and informal settlements
 
-### [Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods](https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/)
+### [Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods](https://commonshade.asia/living-knowledge/faisalabad-rooftop-nights/)
 
 Five low-income communities in Faisalabad
 
@@ -556,11 +556,11 @@ In five low-income communities of Faisalabad, residents described spending summe
 
 Evidence Measured in a specified settingCommunity-reported practice
 
-[Read the record](https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/)
+[Read the record](https://commonshade.asia/living-knowledge/faisalabad-rooftop-nights/)
 
 Homes and buildingsVernacular designDry heatHumid heatAccess described: women and girls
 
-### [Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari](https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/)
+### [Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari](https://commonshade.asia/living-knowledge/sindh-vernacular-retrofit/)
 
 Rural Pakistan (authors' general description); trial planned in Matiari district
 
@@ -568,11 +568,11 @@ A trial protocol from rural Sindh describes how rural communities historically u
 
 Evidence Policy or plan statementAn author's interpretation, not evidence
 
-[Read the record](https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/)
+[Read the record](https://commonshade.asia/living-knowledge/sindh-vernacular-retrofit/)
 
 Work and restLocal adaptationHumid heatDry heatAccess described: informal and outdoor workers, women and girls
 
-### [Shade breaks, water and head cloths among Nepal's outdoor workers](https://beattheheat.asia/living-knowledge/nepal-worker-shade/)
+### [Shade breaks, water and head cloths among Nepal's outdoor workers](https://commonshade.asia/living-knowledge/nepal-worker-shade/)
 
 Eight districts in five provinces
 
@@ -580,11 +580,11 @@ Street vendors, farm workers, rickshaw drivers, labourers and service workers ac
 
 Evidence Modelled performanceCommunity-reported practice
 
-[Read the record](https://beattheheat.asia/living-knowledge/nepal-worker-shade/)
+[Read the record](https://commonshade.asia/living-knowledge/nepal-worker-shade/)
 
 Agriculture and livestockLocal adaptationHumid heatAccess described: informal and outdoor workers
 
-### [Umbrellas, shade and shifted hours among farmers in Nepal's Terai](https://beattheheat.asia/living-knowledge/terai-farm-hours/)
+### [Umbrellas, shade and shifted hours among farmers in Nepal's Terai](https://commonshade.asia/living-knowledge/terai-farm-hours/)
 
 Gulariya municipality and Rapti Sonari rural municipality
 
@@ -592,11 +592,11 @@ Farmers in Bardiya and Banke, in Nepal's Terai, almost all wore broad-brimmed ha
 
 Evidence Community-reported practice
 
-[Read the record](https://beattheheat.asia/living-knowledge/terai-farm-hours/)
+[Read the record](https://commonshade.asia/living-knowledge/terai-farm-hours/)
 
 Water and evaporative practicesLocal adaptationDry heatHeat with drought or floodingAccess described: women and girls, informal and outdoor workers
 
-### [Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://beattheheat.asia/living-knowledge/lk-dryzone-water/)
+### [Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://commonshade.asia/living-knowledge/lk-dryzone-water/)
 
 Farming villages in North Central Province and other rural areas
 
@@ -604,11 +604,11 @@ In farming villages of Sri Lanka's North Central Province, women reported drinki
 
 Evidence Observed in the fieldCommunity-reported practice
 
-[Read the record](https://beattheheat.asia/living-knowledge/lk-dryzone-water/)
+[Read the record](https://commonshade.asia/living-knowledge/lk-dryzone-water/)
 
 Homes and buildingsLocal adaptationHumid heatAccess described: people in slums and informal settlements
 
-### [Light wells and open windows in Colombo's low-income high-rises, closed for privacy](https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/)
+### [Light wells and open windows in Colombo's low-income high-rises, closed for privacy](https://commonshade.asia/living-knowledge/colombo-lightwells-privacy/)
 
 A low-income high-rise housing block, Colombo
 
@@ -616,11 +616,11 @@ In a 14-storey block built to rehouse Colombo's low-income settlements, windows,
 
 Evidence Observed in the fieldCommunity-reported practice
 
-[Read the record](https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/)
+[Read the record](https://commonshade.asia/living-knowledge/colombo-lightwells-privacy/)
 
 Homes and buildingsLocal adaptationHumid heatHot nightsAccess described: people in slums and informal settlements
 
-### [Fans and hot nights indoors in Makassar's informal settlements](https://beattheheat.asia/living-knowledge/makassar-fans-nights/)
+### [Fans and hot nights indoors in Makassar's informal settlements](https://commonshade.asia/living-knowledge/makassar-fans-nights/)
 
 12 informal settlements in Makassar
 
@@ -628,92 +628,92 @@ Sensors inside and outside homes in 12 informal settlements in Makassar found th
 
 Evidence Measured in a specified settingCommunity-reported practiceAn author's interpretation, not evidence
 
-[Read the record](https://beattheheat.asia/living-knowledge/makassar-fans-nights/)
+[Read the record](https://commonshade.asia/living-knowledge/makassar-fans-nights/)
 
 Showing the first 48 practices. Search, filter or to load the rest; every practice is also listed below.
 
 Every practice (80)
 
-- [Light, loose cotton clothing](https://beattheheat.asia/living-knowledge/loose-cotton-clothing/) Clothing and textiles; India, Bangladesh
-- [Rajasthani garments and head coverings (as described in the Churu plan)](https://beattheheat.asia/living-knowledge/rajasthani-garments/) Clothing and textiles; India
-- [Mud, hay and thatch houses, with more openings](https://beattheheat.asia/living-knowledge/kutcha-roofs/) Homes and buildings; India
-- [Lime or alum coating of roofs and floors, and lime plaster](https://beattheheat.asia/living-knowledge/lime-coating/) Homes and buildings; India
-- [Wet sacks or cloths over doors and windows](https://beattheheat.asia/living-knowledge/wet-screens/) Homes and buildings; India
-- [Cooking early and late, and stoves outside](https://beattheheat.asia/living-knowledge/cooking-timing/) Care and recovery; India
-- [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://beattheheat.asia/living-knowledge/courtyards-lanes/) Neighbourhoods and shared spaces; India
-- [Air wells in terraced houses](https://beattheheat.asia/living-knowledge/air-well-terrace/) Homes and buildings; Malaysia
-- [Double-height mud houses](https://beattheheat.asia/living-knowledge/double-height-mud-house/) Homes and buildings; Bangladesh
-- [Vernacular stilt houses](https://beattheheat.asia/living-knowledge/stilt-house/) Homes and buildings; Indonesia
-- [Simalungun traditional houses](https://beattheheat.asia/living-knowledge/simalungun-house/) Homes and buildings; Indonesia
-- [Courtyard houses in Jaffna](https://beattheheat.asia/living-knowledge/jaffna-courtyard/) Homes and buildings; Sri Lanka
-- [Earthen pots (matka) for drinking water](https://beattheheat.asia/living-knowledge/matka/) Water and evaporative practices; India
-- [Water bottles wrapped in wet jute](https://beattheheat.asia/living-knowledge/wet-jute-bottle/) Water and evaporative practices; India
-- [Public water points: pots, taps and reservoirs](https://beattheheat.asia/living-knowledge/public-water/) Neighbourhoods and shared spaces; India
-- [Summer foods and drinks: buttermilk, curd, millet and desert beans](https://beattheheat.asia/living-knowledge/summer-foods/) Food and diet; India
-- [Reported home remedies for heat illness (documented, not recommended)](https://beattheheat.asia/living-knowledge/home-remedies/) Care and recovery; India
-- [Working in cooler hours](https://beattheheat.asia/living-knowledge/work-timing/) Work and rest; India, Bangladesh, Nepal
-- [Regular breaks during work](https://beattheheat.asia/living-knowledge/rest-breaks/) Work and rest; Bangladesh
-- [Village information groups that pass on heat alerts](https://beattheheat.asia/living-knowledge/village-alert-group/) Work and rest; India
-- [Trees around homes and shared spaces](https://beattheheat.asia/living-knowledge/trees-shade/) Neighbourhoods and shared spaces; India, Cambodia
-- [Shaded streets and covered walkways](https://beattheheat.asia/living-knowledge/street-shade/) Neighbourhoods and shared spaces; Singapore
-- [Feeding infants in hot weather: water supplements and exclusive breastfeeding](https://beattheheat.asia/living-knowledge/infant-feeding-heat/) Care and recovery; Several countries
-- [Thatched sheds and water spraying for livestock](https://beattheheat.asia/living-knowledge/livestock-sheds/) Agriculture and livestock; India
-- [Earthen pot water for livestock](https://beattheheat.asia/living-knowledge/livestock-pot-water/) Agriculture and livestock; India
-- [Chalivendrams: summer drinking-water booths kept by social organisations](https://beattheheat.asia/living-knowledge/chalivendram/) Neighbourhoods and shared spaces; India
-- [Homemade drinks named in state heat advice: lassi, torani, lemon water and buttermilk](https://beattheheat.asia/living-knowledge/plan-homemade-drinks/) Food and diet; India
-- [Wetting floors with water or mud in a Delhi resettlement colony](https://beattheheat.asia/living-knowledge/floor-wetting/) Water and evaporative practices; India
-- [Sleeping on the floor or outdoors on hot nights](https://beattheheat.asia/living-knowledge/sleeping-cool/) Homes and buildings; India
-- [Avoiding meat during the hottest summers (Kolkata and Angul)](https://beattheheat.asia/living-knowledge/summer-meat-avoidance/) Food and diet; India
-- [Hearing heat warnings through neighbours in Ahmedabad's slums](https://beattheheat.asia/living-knowledge/neighbour-warnings/) Neighbourhoods and shared spaces; India
-- [Water on the face and rest in shade on a Gujarat building site](https://beattheheat.asia/living-knowledge/site-water-shade/) Work and rest; India
-- [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/) Homes and buildings; India
-- [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://beattheheat.asia/living-knowledge/straw-roofs/) Homes and buildings; India
-- [Cooling off in village ponds, south of Kolkata](https://beattheheat.asia/living-knowledge/village-ponds/) Water and evaporative practices; India
-- [Carrying water to work, and the toilets that decide whether women drink it](https://beattheheat.asia/living-knowledge/work-water-bottles/) Work and rest; India
-- [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://beattheheat.asia/living-knowledge/brickfield-rest/) Work and rest; India
-- [Trees shading tin-roofed homes in coastal Chakaria](https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/) Neighbourhoods and shared spaces; Bangladesh
-- [Head cover, wet towels and shade among rickshaw pullers in Chattogram](https://beattheheat.asia/living-knowledge/rickshaw-wet-towels/) Work and rest; Bangladesh
-- ['West open' houses that catch the sea breeze in Karachi](https://beattheheat.asia/living-knowledge/west-open-karachi/) Homes and buildings; Pakistan
-- [Lemonade and lassi in a Karachi squatter settlement](https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/) Food and diet; Pakistan
-- [Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods](https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/) Homes and buildings; Pakistan
-- [Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari](https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/) Homes and buildings; Pakistan
-- [Shade breaks, water and head cloths among Nepal's outdoor workers](https://beattheheat.asia/living-knowledge/nepal-worker-shade/) Work and rest; Nepal
-- [Umbrellas, shade and shifted hours among farmers in Nepal's Terai](https://beattheheat.asia/living-knowledge/terai-farm-hours/) Agriculture and livestock; Nepal
-- [Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://beattheheat.asia/living-knowledge/lk-dryzone-water/) Water and evaporative practices; Sri Lanka
-- [Light wells and open windows in Colombo's low-income high-rises, closed for privacy](https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/) Homes and buildings; Sri Lanka
-- [Fans and hot nights indoors in Makassar's informal settlements](https://beattheheat.asia/living-knowledge/makassar-fans-nights/) Homes and buildings; Indonesia
-- [Carrying water and covering skin among young people in Yogyakarta](https://beattheheat.asia/living-knowledge/yogya-water-cover/) Care and recovery; Indonesia
-- [Traditional Bugis raised houses in South Sulawesi](https://beattheheat.asia/living-knowledge/bugis-raised-houses/) Homes and buildings; Indonesia
-- [Openings in the Javanese joglo roof](https://beattheheat.asia/living-knowledge/joglo-roof-openings/) Homes and buildings; Indonesia
-- [Slowing down and seeking shade on building sites in East Sumba](https://beattheheat.asia/living-knowledge/sumba-site-pace/) Work and rest; Indonesia
-- [Openings, eaves and stilts of the bahay kubo](https://beattheheat.asia/living-knowledge/bahay-kubo-strategies/) Homes and buildings; Philippines
-- [Water, tree shade and changed class times on a campus in Isabela](https://beattheheat.asia/living-knowledge/isabela-campus/) Care and recovery; Philippines
-- [Cane shade and layered clothing in Thai sugarcane fields](https://beattheheat.asia/living-knowledge/sugarcane-shade-layers/) Work and rest; Thailand
-- [Working at night on farms in Tak, among migrants from Myanmar](https://beattheheat.asia/living-knowledge/tak-night-work/) Work and rest; Thailand
-- [River-breeze alleys and old houses in Hoi An](https://beattheheat.asia/living-knowledge/hoian-alleys-houses/) Neighbourhoods and shared spaces; Viet Nam
-- [Hearing about heat through official channels, social media and local authorities in central Viet Nam](https://beattheheat.asia/living-knowledge/central-vn-heat-info/) Neighbourhoods and shared spaces; Viet Nam
-- [Traditional Malay houses on stilts in Pontian](https://beattheheat.asia/living-knowledge/malay-raised-houses/) Homes and buildings; Malaysia
-- [Students mapping hot and cool spots at a rural school in Segamat](https://beattheheat.asia/living-knowledge/segamat-school-mapping/) Care and recovery; Malaysia
-- [Rest areas, PPE off at breaks and ice slurry for hospital workers in Singapore](https://beattheheat.asia/living-knowledge/sg-rest-ice-ppe/) Work and rest; Singapore, India
-- [Water, fans and water over the head among garment workers in Phnom Penh](https://beattheheat.asia/living-knowledge/phnompenh-garment-relief/) Work and rest; Cambodia
-- [Steep roofs and deep eaves from traditional Khmer houses](https://beattheheat.asia/living-knowledge/khmer-eaves-roofs/) Homes and buildings; Cambodia
-- [Thatched stilt houses of the Tai Dam in Houaphanh, built with mutual help](https://beattheheat.asia/living-knowledge/taidam-thatch-houses/) Homes and buildings; Lao PDR
-- [Banco earth roofs in rural Burkina Faso, and the move to metal sheets](https://beattheheat.asia/living-knowledge/banco-roofs-burkina/) Homes and buildings; Burkina Faso
-- [White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://beattheheat.asia/living-knowledge/cool-roof-views-africa/) Homes and buildings; Burkina Faso, South Africa
-- [Papyrus reed mat ceilings and white-painted roofs in rural western Kenya](https://beattheheat.asia/living-knowledge/siaya-mat-ceilings/) Homes and buildings; Kenya
-- [Tree shade, airflow and water for mothers and newborns in coastal Kilifi](https://beattheheat.asia/living-knowledge/kilifi-mothers-shade/) Care and recovery; Kenya
-- [Moving from shade to shade through the day: pregnancy in the hot season in rural Burkina Faso](https://beattheheat.asia/living-knowledge/delga-shadow-to-shadow/) Care and recovery; Burkina Faso
-- [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/) Work and rest; The Gambia
-- [Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana](https://beattheheat.asia/living-knowledge/bawku-food-cloth/) Food and diet; Ghana
-- [Cold drinking water and rest for women baking injera on clay griddles in Addis Ababa](https://beattheheat.asia/living-knowledge/injera-bakers-rest/) Work and rest; Ethiopia
-- [The malqaf, Egypt's windcatcher, in old Cairene houses](https://beattheheat.asia/living-knowledge/egypt-malqaf/) Homes and buildings; Egypt
-- [Nubian vault earth-brick houses in the Sahel, modelled in Burkina Faso](https://beattheheat.asia/living-knowledge/nubian-vault-burkina/) Homes and buildings; Burkina Faso
-- [Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drink](https://beattheheat.asia/living-knowledge/garment-line-water/) Work and rest; Bangladesh
-- [Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds](https://beattheheat.asia/living-knowledge/kiln-clothing/) Clothing and textiles; India
-- [Rest breaks, lassi and buttermilk among Ahmedabad's traffic police, with no extra breaks in the heat season](https://beattheheat.asia/living-knowledge/traffic-police-rest/) Work and rest; India
-- [Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads](https://beattheheat.asia/living-knowledge/satkhira-water-summer/) Water and evaporative practices; Bangladesh
-- [Hosing and sprinkling dairy buffaloes in Punjab's summers, as wallowing ponds disappear](https://beattheheat.asia/living-knowledge/buffalo-sprinkling/) Agriculture and livestock; Pakistan
-- [Water parades and work-rest cycles in Singapore's military training](https://beattheheat.asia/living-knowledge/sg-work-rest-cycles/) Work and rest; Singapore
+- [Light, loose cotton clothing](https://commonshade.asia/living-knowledge/loose-cotton-clothing/) Clothing and textiles; India, Bangladesh
+- [Rajasthani garments and head coverings (as described in the Churu plan)](https://commonshade.asia/living-knowledge/rajasthani-garments/) Clothing and textiles; India
+- [Mud, hay and thatch houses, with more openings](https://commonshade.asia/living-knowledge/kutcha-roofs/) Homes and buildings; India
+- [Lime or alum coating of roofs and floors, and lime plaster](https://commonshade.asia/living-knowledge/lime-coating/) Homes and buildings; India
+- [Wet sacks or cloths over doors and windows](https://commonshade.asia/living-knowledge/wet-screens/) Homes and buildings; India
+- [Cooking early and late, and stoves outside](https://commonshade.asia/living-knowledge/cooking-timing/) Care and recovery; India
+- [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://commonshade.asia/living-knowledge/courtyards-lanes/) Neighbourhoods and shared spaces; India
+- [Air wells in terraced houses](https://commonshade.asia/living-knowledge/air-well-terrace/) Homes and buildings; Malaysia
+- [Double-height mud houses](https://commonshade.asia/living-knowledge/double-height-mud-house/) Homes and buildings; Bangladesh
+- [Vernacular stilt houses](https://commonshade.asia/living-knowledge/stilt-house/) Homes and buildings; Indonesia
+- [Simalungun traditional houses](https://commonshade.asia/living-knowledge/simalungun-house/) Homes and buildings; Indonesia
+- [Courtyard houses in Jaffna](https://commonshade.asia/living-knowledge/jaffna-courtyard/) Homes and buildings; Sri Lanka
+- [Earthen pots (matka) for drinking water](https://commonshade.asia/living-knowledge/matka/) Water and evaporative practices; India
+- [Water bottles wrapped in wet jute](https://commonshade.asia/living-knowledge/wet-jute-bottle/) Water and evaporative practices; India
+- [Public water points: pots, taps and reservoirs](https://commonshade.asia/living-knowledge/public-water/) Neighbourhoods and shared spaces; India
+- [Summer foods and drinks: buttermilk, curd, millet and desert beans](https://commonshade.asia/living-knowledge/summer-foods/) Food and diet; India
+- [Reported home remedies for heat illness (documented, not recommended)](https://commonshade.asia/living-knowledge/home-remedies/) Care and recovery; India
+- [Working in cooler hours](https://commonshade.asia/living-knowledge/work-timing/) Work and rest; India, Bangladesh, Nepal
+- [Regular breaks during work](https://commonshade.asia/living-knowledge/rest-breaks/) Work and rest; Bangladesh
+- [Village information groups that pass on heat alerts](https://commonshade.asia/living-knowledge/village-alert-group/) Work and rest; India
+- [Trees around homes and shared spaces](https://commonshade.asia/living-knowledge/trees-shade/) Neighbourhoods and shared spaces; India, Cambodia
+- [Shaded streets and covered walkways](https://commonshade.asia/living-knowledge/street-shade/) Neighbourhoods and shared spaces; Singapore
+- [Feeding infants in hot weather: water supplements and exclusive breastfeeding](https://commonshade.asia/living-knowledge/infant-feeding-heat/) Care and recovery; Several countries
+- [Thatched sheds and water spraying for livestock](https://commonshade.asia/living-knowledge/livestock-sheds/) Agriculture and livestock; India
+- [Earthen pot water for livestock](https://commonshade.asia/living-knowledge/livestock-pot-water/) Agriculture and livestock; India
+- [Chalivendrams: summer drinking-water booths kept by social organisations](https://commonshade.asia/living-knowledge/chalivendram/) Neighbourhoods and shared spaces; India
+- [Homemade drinks named in state heat advice: lassi, torani, lemon water and buttermilk](https://commonshade.asia/living-knowledge/plan-homemade-drinks/) Food and diet; India
+- [Wetting floors with water or mud in a Delhi resettlement colony](https://commonshade.asia/living-knowledge/floor-wetting/) Water and evaporative practices; India
+- [Sleeping on the floor or outdoors on hot nights](https://commonshade.asia/living-knowledge/sleeping-cool/) Homes and buildings; India
+- [Avoiding meat during the hottest summers (Kolkata and Angul)](https://commonshade.asia/living-knowledge/summer-meat-avoidance/) Food and diet; India
+- [Hearing heat warnings through neighbours in Ahmedabad's slums](https://commonshade.asia/living-knowledge/neighbour-warnings/) Neighbourhoods and shared spaces; India
+- [Water on the face and rest in shade on a Gujarat building site](https://commonshade.asia/living-knowledge/site-water-shade/) Work and rest; India
+- [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://commonshade.asia/living-knowledge/plan-light-roofs/) Homes and buildings; India
+- [Straw spread on roofs in the slums of Bhubaneswar and Cuttack](https://commonshade.asia/living-knowledge/straw-roofs/) Homes and buildings; India
+- [Cooling off in village ponds, south of Kolkata](https://commonshade.asia/living-knowledge/village-ponds/) Water and evaporative practices; India
+- [Carrying water to work, and the toilets that decide whether women drink it](https://commonshade.asia/living-knowledge/work-water-bottles/) Work and rest; India
+- [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://commonshade.asia/living-knowledge/brickfield-rest/) Work and rest; India
+- [Trees shading tin-roofed homes in coastal Chakaria](https://commonshade.asia/living-knowledge/homestead-shade-chakaria/) Neighbourhoods and shared spaces; Bangladesh
+- [Head cover, wet towels and shade among rickshaw pullers in Chattogram](https://commonshade.asia/living-knowledge/rickshaw-wet-towels/) Work and rest; Bangladesh
+- ['West open' houses that catch the sea breeze in Karachi](https://commonshade.asia/living-knowledge/west-open-karachi/) Homes and buildings; Pakistan
+- [Lemonade and lassi in a Karachi squatter settlement](https://commonshade.asia/living-knowledge/karachi-lemonade-lassi/) Food and diet; Pakistan
+- [Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods](https://commonshade.asia/living-knowledge/faisalabad-rooftop-nights/) Homes and buildings; Pakistan
+- [Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari](https://commonshade.asia/living-knowledge/sindh-vernacular-retrofit/) Homes and buildings; Pakistan
+- [Shade breaks, water and head cloths among Nepal's outdoor workers](https://commonshade.asia/living-knowledge/nepal-worker-shade/) Work and rest; Nepal
+- [Umbrellas, shade and shifted hours among farmers in Nepal's Terai](https://commonshade.asia/living-knowledge/terai-farm-hours/) Agriculture and livestock; Nepal
+- [Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://commonshade.asia/living-knowledge/lk-dryzone-water/) Water and evaporative practices; Sri Lanka
+- [Light wells and open windows in Colombo's low-income high-rises, closed for privacy](https://commonshade.asia/living-knowledge/colombo-lightwells-privacy/) Homes and buildings; Sri Lanka
+- [Fans and hot nights indoors in Makassar's informal settlements](https://commonshade.asia/living-knowledge/makassar-fans-nights/) Homes and buildings; Indonesia
+- [Carrying water and covering skin among young people in Yogyakarta](https://commonshade.asia/living-knowledge/yogya-water-cover/) Care and recovery; Indonesia
+- [Traditional Bugis raised houses in South Sulawesi](https://commonshade.asia/living-knowledge/bugis-raised-houses/) Homes and buildings; Indonesia
+- [Openings in the Javanese joglo roof](https://commonshade.asia/living-knowledge/joglo-roof-openings/) Homes and buildings; Indonesia
+- [Slowing down and seeking shade on building sites in East Sumba](https://commonshade.asia/living-knowledge/sumba-site-pace/) Work and rest; Indonesia
+- [Openings, eaves and stilts of the bahay kubo](https://commonshade.asia/living-knowledge/bahay-kubo-strategies/) Homes and buildings; Philippines
+- [Water, tree shade and changed class times on a campus in Isabela](https://commonshade.asia/living-knowledge/isabela-campus/) Care and recovery; Philippines
+- [Cane shade and layered clothing in Thai sugarcane fields](https://commonshade.asia/living-knowledge/sugarcane-shade-layers/) Work and rest; Thailand
+- [Working at night on farms in Tak, among migrants from Myanmar](https://commonshade.asia/living-knowledge/tak-night-work/) Work and rest; Thailand
+- [River-breeze alleys and old houses in Hoi An](https://commonshade.asia/living-knowledge/hoian-alleys-houses/) Neighbourhoods and shared spaces; Viet Nam
+- [Hearing about heat through official channels, social media and local authorities in central Viet Nam](https://commonshade.asia/living-knowledge/central-vn-heat-info/) Neighbourhoods and shared spaces; Viet Nam
+- [Traditional Malay houses on stilts in Pontian](https://commonshade.asia/living-knowledge/malay-raised-houses/) Homes and buildings; Malaysia
+- [Students mapping hot and cool spots at a rural school in Segamat](https://commonshade.asia/living-knowledge/segamat-school-mapping/) Care and recovery; Malaysia
+- [Rest areas, PPE off at breaks and ice slurry for hospital workers in Singapore](https://commonshade.asia/living-knowledge/sg-rest-ice-ppe/) Work and rest; Singapore, India
+- [Water, fans and water over the head among garment workers in Phnom Penh](https://commonshade.asia/living-knowledge/phnompenh-garment-relief/) Work and rest; Cambodia
+- [Steep roofs and deep eaves from traditional Khmer houses](https://commonshade.asia/living-knowledge/khmer-eaves-roofs/) Homes and buildings; Cambodia
+- [Thatched stilt houses of the Tai Dam in Houaphanh, built with mutual help](https://commonshade.asia/living-knowledge/taidam-thatch-houses/) Homes and buildings; Lao PDR
+- [Banco earth roofs in rural Burkina Faso, and the move to metal sheets](https://commonshade.asia/living-knowledge/banco-roofs-burkina/) Homes and buildings; Burkina Faso
+- [White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://commonshade.asia/living-knowledge/cool-roof-views-africa/) Homes and buildings; Burkina Faso, South Africa
+- [Papyrus reed mat ceilings and white-painted roofs in rural western Kenya](https://commonshade.asia/living-knowledge/siaya-mat-ceilings/) Homes and buildings; Kenya
+- [Tree shade, airflow and water for mothers and newborns in coastal Kilifi](https://commonshade.asia/living-knowledge/kilifi-mothers-shade/) Care and recovery; Kenya
+- [Moving from shade to shade through the day: pregnancy in the hot season in rural Burkina Faso](https://commonshade.asia/living-knowledge/delga-shadow-to-shadow/) Care and recovery; Burkina Faso
+- [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://commonshade.asia/living-knowledge/gambia-farm-shade/) Work and rest; The Gambia
+- [Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana](https://commonshade.asia/living-knowledge/bawku-food-cloth/) Food and diet; Ghana
+- [Cold drinking water and rest for women baking injera on clay griddles in Addis Ababa](https://commonshade.asia/living-knowledge/injera-bakers-rest/) Work and rest; Ethiopia
+- [The malqaf, Egypt's windcatcher, in old Cairene houses](https://commonshade.asia/living-knowledge/egypt-malqaf/) Homes and buildings; Egypt
+- [Nubian vault earth-brick houses in the Sahel, modelled in Burkina Faso](https://commonshade.asia/living-knowledge/nubian-vault-burkina/) Homes and buildings; Burkina Faso
+- [Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drink](https://commonshade.asia/living-knowledge/garment-line-water/) Work and rest; Bangladesh
+- [Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds](https://commonshade.asia/living-knowledge/kiln-clothing/) Clothing and textiles; India
+- [Rest breaks, lassi and buttermilk among Ahmedabad's traffic police, with no extra breaks in the heat season](https://commonshade.asia/living-knowledge/traffic-police-rest/) Work and rest; India
+- [Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads](https://commonshade.asia/living-knowledge/satkhira-water-summer/) Water and evaporative practices; Bangladesh
+- [Hosing and sprinkling dairy buffaloes in Punjab's summers, as wallowing ponds disappear](https://commonshade.asia/living-knowledge/buffalo-sprinkling/) Agriculture and livestock; Pakistan
+- [Water parades and work-rest cycles in Singapore's military training](https://commonshade.asia/living-knowledge/sg-work-rest-cycles/) Work and rest; Singapore
 
 ## Limits of this repository
 
@@ -724,13 +724,13 @@ Every practice (80)
 
 In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment.
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- Turning practice into a local plan?[Plan a response](https://beattheheat.asia/plan/)
+- Turning practice into a local plan?[Plan a response](https://commonshade.asia/plan/)
 
 A documented local practice is described as its sources report it; it is not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

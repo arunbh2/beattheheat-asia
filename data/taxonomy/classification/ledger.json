@@ -194,7 +194,7 @@
      "first": "affordablecool",
      "last": "heatrules",
      "count": 25,
-     "hash": "07ed903dfce35836"
+     "hash": "c696aaf0b9ff1de2"
     },
     {
      "n": 2,
@@ -207,7 +207,7 @@
    "records": {
     "affordablecool": "f23bee674d03c56d",
     "animalcool": "3916a8c632f7529d",
-    "anticipatory": "6cc1dd5d315b2c95",
+    "anticipatory": "890e0dcbaa458407",
     "blackcarbon": "f8649530944b88e4",
     "childwater": "cbb094156a43fbf6",
     "cleancool": "cab00dadf38e7f4a",
@@ -224,7 +224,7 @@
     "farmgatecold": "d913a11760ad1fd6",
     "firesmart": "5c56b5967865161c",
     "freecare": "ecb3beebf2410c40",
-    "greencity": "64a493f4ea284bd5",
+    "greencity": "beab8a7ddfa3a5f5",
     "hap": "2c3564b4d717c1c2",
     "heatbudget": "5c428ea331576c6d",
     "heatcash": "a50b52a36dc11fe5",
@@ -901,55 +901,59 @@
     {
      "n": 1,
      "first": "adra-landscape-2026",
-     "last": "dh-social-media",
+     "last": "dh-pwd-sysreview",
      "count": 25,
-     "hash": "724f063057ff1a39"
+     "hash": "4ec65a29d41e8e2d"
     },
     {
      "n": 2,
-     "first": "dh-spmi-education",
-     "last": "p63-ev-europe",
+     "first": "dh-sci-climate",
+     "last": "p63-cg-bd-school",
      "count": 25,
-     "hash": "0d0489059c62a915"
+     "hash": "de51c7a0165d5b6b"
     },
     {
      "n": 3,
-     "first": "p63-ev-germany",
-     "last": "pf-isb-green",
+     "first": "p63-cg-bihar-wheat",
+     "last": "pf-heat-ed-karachi-10y",
      "count": 25,
-     "hash": "2ec3be316f1f0459"
+     "hash": "bfdf3a1fe28e4f4a"
     },
     {
      "n": 4,
-     "first": "pf-nepal-sanitation",
-     "last": "pf2-nursinghome-power",
+     "first": "pf-home-births",
+     "last": "pf2-hanoi-resp",
      "count": 25,
-     "hash": "ecfc42626b5cbc56"
+     "hash": "e3d43ed92de1d18e"
     },
     {
      "n": 5,
-     "first": "pf2-ph-diarrhoea",
-     "last": "src-lk-wb-brickfields",
+     "first": "pf2-hot-polluted",
+     "last": "se-gca",
      "count": 25,
-     "hash": "b191706d472c9df0"
+     "hash": "f33d1cd3066c3130"
     },
     {
      "n": 6,
-     "first": "st-ahmedabad-deaths",
-     "last": "w3a-pmi-medan",
+     "first": "se-prospectus",
+     "last": "w3a-concern-bd",
      "count": 25,
-     "hash": "02e99bef93cd1b02"
+     "hash": "97b66c3f2cb8310c"
     },
     {
      "n": 7,
-     "first": "w3a-slycan",
+     "first": "w3a-dcj-th",
      "last": "w3f-hera-eval",
-     "count": 4,
-     "hash": "3d2e76cd8d2058ea"
+     "count": 10,
+     "hash": "f93dc4b58cc95149"
     }
    ],
    "records": {
     "adra-landscape-2026": "44814c831fa6df00",
+    "ct-csa": "7bad243d69188125",
+    "ct-hanoi": "1e16c3f6426e307a",
+    "ct-nepalgunj": "8c86934432c50e99",
+    "ct-rajshahi": "c1da52820f54708a",
     "dh-bd-sanitation": "82d511b3f46a3f3e",
     "dh-china-dementia": "12be1a2bcc1a59cd",
     "dh-deaf-israel": "a14d6b4796f6dc5a",
@@ -1084,6 +1088,8 @@
     "st-sleep-review": "9a742cd973ecbca5",
     "st-work-umbrella": "ca3840597348c463",
     "st-working-age": "4dec97d96d2ca618",
+    "uh-fao-unjust": "ce3d659b01cd3ec7",
+    "uh-ghhin-plans": "a1bb87bad8711d6e",
     "url:https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx": "4155d119e3db73e2",
     "url:https://ntrs.nasa.gov/citations/20180003614": "01aa2528983c9a8a",
     "url:https://pmc.ncbi.nlm.nih.gov/articles/PMC10329802/": "ac767a213ee6a279",
@@ -1092,12 +1098,12 @@
     "w3a-adb-th": "c215ecf3cd715f66",
     "w3a-brac-survey": "5f9c5ba9ceda4a30",
     "w3a-cane-th": "3ad2ef3a8fd8c20c",
-    "w3a-concern-bd": "81d40aa9ba3f139b",
+    "w3a-concern-bd": "1a4d39afc064b5e3",
     "w3a-dcj-th": "486ac4a11054b3de",
     "w3a-ghhin-bd": "4e26f726d5b3fd15",
     "w3a-ghhin-np": "9ec79c58910a74a8",
     "w3a-ilo-lk": "c09a16b7162fd06f",
-    "w3a-mc-np": "bbb7f8a53abd94f8",
+    "w3a-mc-np": "9ac20d065a410436",
     "w3a-pmi-medan": "ecd37728ea102662",
     "w3a-slycan": "6876bb4129a8521d",
     "w3c-ieefa-bd": "357613c1c90719f2",
@@ -1485,7 +1491,7 @@
      "first": "clasp",
      "last": "departmentofmeteorologys",
      "count": 25,
-     "hash": "87b609023f44b7e9"
+     "hash": "d2d950dd5d4726f1"
     },
     {
      "n": 5,
@@ -1527,7 +1533,7 @@
      "first": "lbnl",
      "last": "munichre",
      "count": 25,
-     "hash": "a8f99bbe46db0ea6"
+     "hash": "a23bea2bfc74f9aa"
     },
     {
      "n": 11,
@@ -1569,7 +1575,7 @@
      "first": "wmo",
      "last": "zcra",
      "count": 14,
-     "hash": "b627d24afd4a1276"
+     "hash": "b3e3a356e776f3cb"
     }
    ],
    "records": {
@@ -1654,7 +1660,7 @@
     "climategroup": "f1955a55c47b1fba",
     "climateworks": "48a0967df903542a",
     "communityselfreliancecen": "49c4d872d6d850cd",
-    "concernworldwide": "fa9275554871d1eb",
+    "concernworldwide": "bea4cebee614253f",
     "coolcoalition": "61890557eda34117",
     "cornellgli": "74837f290b5562ea",
     "cpi": "5d4f786f97b32b5d",
@@ -1810,7 +1816,7 @@
     "maudtelangana": "d8eceb3546b5d952",
     "mccnetwork": "0415bfe3133e1a3d",
     "mdecinssansfrontiressout": "9503e16af92855d5",
-    "mercycorps": "2ef512b75a779804",
+    "mercycorps": "f8b2420183e127aa",
     "metlife": "76d42f7389d31b6c",
     "mht": "d0f8e97f29624549",
     "microsaveconsulting": "fe1b92990e23dab6",
@@ -1961,7 +1967,7 @@
     "wwa": "8304b92bc45da536",
     "yayasanpetronas": "d2ffbac74fcdbf3f",
     "youthinnovationlab": "9ce3e870d8adf01e",
-    "zcra": "21839d215b269f56"
+    "zcra": "367262a5d56e575e"
    }
   },
   "funding_organisations": {
@@ -2881,8 +2887,8 @@
      "n": 3,
      "first": "q-paid-rest-uptake",
      "last": "q-waste-heat",
-     "count": 14,
-     "hash": "2c31722c82dfc5f8"
+     "count": 15,
+     "hash": "cfb895d3fb2215ad"
     }
    ],
    "records": {
@@ -2949,6 +2955,7 @@
     "q-street-trees": "01042711cdbc5ec8",
     "q-successive-shocks": "c72c57023f146867",
     "q-uncounted": "3b2e4dca8ce86736",
+    "q-warning-results-elsewhere": "9e222bc3fd31a140",
     "q-waste-heat": "3df3f945808b96b3"
    }
   },
@@ -2957,36 +2964,38 @@
     {
      "n": 1,
      "first": "sig-accord-heat-stress-pilot-2026",
-     "last": "sig-emissions-gap-2026",
+     "last": "sig-copernicus-november-2026",
      "count": 25,
-     "hash": "bc6f92b3a4efff11"
+     "hash": "6ecc8e3723818f6c"
     },
     {
      "n": 2,
-     "first": "sig-eu-omnibus-csddd-2026",
-     "last": "sig-my-heat-stress-employer-liability-2026",
+     "first": "sig-delhi-ac-rebate-2025",
+     "last": "sig-india-heatwave-calamity-2026",
      "count": 25,
-     "hash": "c72db8107defcb0a"
+     "hash": "5cec348dc3fe1670"
     },
     {
      "n": 3,
-     "first": "sig-narayanganj-hap",
-     "last": "sig-viet-nam-outdoor-workers-2026",
+     "first": "sig-india-heatwave-notified-disaster-2026",
+     "last": "sig-rbi-vegetable-prices-2025",
      "count": 25,
-     "hash": "edaed470d3d3ac4a"
+     "hash": "362ecd324d19e542"
     },
     {
      "n": 4,
-     "first": "sig-vn-cooling-plan-2025",
+     "first": "sig-sea-heat-health-hub-2026",
      "last": "sig-world-bank-livable-future-2026",
-     "count": 5,
-     "hash": "8e791fdc0401bddf"
+     "count": 20,
+     "hash": "60fc0aecb2f8472c"
     }
    ],
    "records": {
-    "sig-accord-heat-stress-pilot-2026": "87b2ff5d8e634dc1",
+    "sig-accord-heat-stress-pilot-2026": "94ca911d58430bb3",
     "sig-ace-asean-ac-green-procurement-2026": "9cec05ca62c39968",
     "sig-adaptation-gap-2026": "f4392bf30c0344b1",
+    "sig-adb-cambodia-hospitals-heat-2026": "e7ef819af1fa2f80",
+    "sig-adb-kashf-climate-insurance-2026": "1637c3de59a1981d",
     "sig-bangkok-heat-plan-2026": "716872a0d480e81a",
     "sig-bangladesh-climate-budget-2025": "32780dd36257125a",
     "sig-bangladesh-heat-illness-guideline-2024": "d299245c7ed91190",
@@ -2998,40 +3007,51 @@
     "sig-cetex-india-food-inflation-2026": "a4ba05f9a5361bf8",
     "sig-clasp-india-ac-standards-2025": "792b780d4ea483ca",
     "sig-climate-health-funders-coalition-2025": "1c642589dbfca3de",
-    "sig-clinicians-heat-pregnancy-2026": "2938405f9748105c",
+    "sig-clinicians-heat-pregnancy-2026": "36f5d2fdb814be8f",
+    "sig-colombo-outdoor-workers-heat-2026": "52afb9642336e777",
     "sig-cop31-2026": "01d6cc249c48bef2",
     "sig-cop31-adaptation-fund-2026": "36068db1921994dd",
     "sig-cop31-air-2026": "7a5b098bc6062211",
     "sig-cop31-antalya-compact-2026": "bc5565808256fbe8",
     "sig-cop31-cooling-ministerial-2026": "6fefe418ddb81894",
     "sig-cop31-health-theme-2026": "9acd4037e3940523",
+    "sig-copernicus-november-2026": "21c0562d8d0d4856",
     "sig-delhi-ac-rebate-2025": "50bffd51b291215a",
+    "sig-dhaka-south-heat-plan-2026": "3fe7e217589ec50f",
     "sig-eesl-efficient-appliances-2026": "3387b2140936469d",
-    "sig-el-nino-2026-2027": "1961b632d9ed27bf",
+    "sig-el-nino-2026-2027": "4978c4cb4166add1",
     "sig-emissions-gap-2026": "51919c68ecb1e52c",
+    "sig-eti-bangladesh-garment-heat-2026": "f31b6fa14ab537dc",
     "sig-eu-omnibus-csddd-2026": "0377ea8290bdd325",
     "sig-fao-cambodia-drought-advisories-2026": "987c1b10794e0935",
     "sig-fao-wmo-extreme-heat-agriculture-2026": "79cf4d411c0307b6",
     "sig-gfdrr-annual-report-2025": "6d73dc0fc5b9e489",
-    "sig-global-heat-forum-2026": "a1fca10af262e382",
+    "sig-global-heat-forum-2026": "9871f9321e10157f",
     "sig-haryana-cold-chain-policy-2026": "dcbb42ebc93e16e5",
+    "sig-hcmc-el-nino-directive-2026": "7be59f2ec5658d05",
     "sig-heat-governance-pilots-2026": "ae77abd91de0f35f",
     "sig-hera-materna-heat-pregnancy-insurance-2026": "ab77332b06a88950",
     "sig-hera-seadrif-heat-insurance-accelerator-2026": "3a1726cbb93ca940",
+    "sig-hyderabad-heat-mapping-2027": "920b228f74f3d043",
     "sig-iecc-india-ac-peak-2026": "00ad1d4488ec5225",
     "sig-ifrc-heat-warnings-2026": "256dfca165c23f74",
     "sig-iied-heat-wages-kidney-2026": "c686b8fa2d68b61e",
+    "sig-ilo-el-nino-jobs-asia-2026": "1b7e8d6b12b49416",
     "sig-ilo-osh-extreme-weather-2026": "1d2dcfd00b148170",
     "sig-ilo-platform-economy-convention-2026": "40430ec85d9230d2",
+    "sig-india-heat-illness-reporting-2026": "896097dad7c77498",
     "sig-india-heatwave-calamity-2026": "6851265cf0da28bb",
     "sig-india-heatwave-notified-disaster-2026": "6d9b320984097870",
+    "sig-india-humid-heat-study-2026": "e97a4156445f6978",
     "sig-india-labour-heatwave-advisory-2026": "fd3dad29c606454c",
     "sig-indonesia-ac-meps-2023": "ec5a179436d831fb",
     "sig-indonesia-health-climate-action-plan-2025": "cb2075e91e7d305c",
+    "sig-indonesia-heat-warning-dashboard-2026": "5271208eb8bb64ba",
     "sig-irri-heat-tolerant-hybrid-rice-2026": "a2f6d4d1cb26c605",
     "sig-korea-heat-emergency-warning-2026": "3a1eaca1ca962ece",
     "sig-lancet-countdown-2026": "6f8057d831836505",
     "sig-maharashtra-heat-coe": "d8b8555151f84d5c",
+    "sig-makassar-heat-health-plan-2026": "24e3ff4a8acb0fad",
     "sig-mumbai-climate-budget-2026": "5b51b7dbe1ded50c",
     "sig-my-heat-stress-employer-liability-2026": "6ff24d89bca1ccd7",
     "sig-narayanganj-hap": "a3479c8baaed4f08",
@@ -3040,16 +3060,18 @@
     "sig-np-csr-centralise-2026": "c6a3542d11b85ec3",
     "sig-odisha-midday-outdoor-work-2026": "980103995736d1b8",
     "sig-ojk-climate-risk-banking-2026": "2bd2dcedddfe4b09",
+    "sig-pakistan-heat-rain-study-2026": "ff3ab922e2788f52",
     "sig-ph-sec-sustainability-2025": "ef0ad0473daa6eeb",
+    "sig-philippines-class-suspension-heat-2026": "0ec047638ce29d95",
     "sig-philippines-heat-stress-advisories-2026": "6259200742072425",
     "sig-pmfby-pending-claims-2026": "e4b9152427ee8749",
     "sig-rbi-vegetable-prices-2025": "e927473bcb72968d",
-    "sig-sea-heat-health-hub-2026": "587fd48a56e5179d",
+    "sig-sea-heat-health-hub-2026": "bd2149f3412d4383",
     "sig-sebi-brsr-core-value-chain-2025": "0c7d8c9db38b4c3c",
     "sig-singapore-bca-efficiency-2026": "fb19064fb31fa73d",
     "sig-singapore-climate-reporting-timelines-2025": "fd8426c56a5d43d1",
     "sig-singapore-heat-office-2026": "c05846eb9e67cc47",
-    "sig-singapore-mandatory-heat-measures-2026": "2eaa059230d53102",
+    "sig-singapore-mandatory-heat-measures-2026": "d923e4ed690db2f6",
     "sig-singapore-platform-workers-act-2025": "5fde54c6c81c3489",
     "sig-south-asia-climate-health-desk-2026": "7106c581946edcde",
     "sig-south-asia-pre-monsoon-2026": "f835a9777543687a",
@@ -3058,7 +3080,7 @@
     "sig-thailand-label-no5-merged-2026": "da84ba46c533ad1d",
     "sig-uk-climate-security-five-eyes-2026": "e0ba0c861f180488",
     "sig-unep-global-cooling-watch-2025": "9599602ba62950cc",
-    "sig-viet-nam-outdoor-workers-2026": "225771f724612a77",
+    "sig-viet-nam-outdoor-workers-2026": "95c68a20db699a8a",
     "sig-vn-cooling-plan-2025": "7c07074aea83e1ff",
     "sig-wheat-distress-sales-2025": "a189ed343749b46a",
     "sig-who-el-nino-response-2026": "086767d861fb9252",

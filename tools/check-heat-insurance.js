@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Common Shade: checks the heat insurance model and hub (briefs/heat-insurance-brief.md): one canonical record per
+// Common Shade: checks the heat insurance model and hub: one canonical record per
 // product version, no zero for a missing value, no blanket promises, aliases merged, the pages and their anchors, the
 // versioned JSON, the corrected glossary wording and the llms-full.txt twin. Fixtures test the rules.
 "use strict";
@@ -60,7 +60,10 @@ const ev = read("paying-when-heat-strikes/insurance/evidence/index.html");
 ok(["organisations", "regulation", "datasets", "evaluations"].every(id => ev.includes(`id="${id}"`)) && m.organisations.every(o => ev.includes(`id="${o.id}"`)), "the evidence page lists every content-checked organisation, rule, dataset and evaluation");
 ok(H.validate(m.held).length === 0, "records waiting for the source check would also validate");
 ok(P.filter(p => p.earlier_version).every(p => P.some(b => b.id === p.earlier_version && (b.later_versions || []).includes(p.id))), "a later product version and its earlier version link to each other");
-ok(read("docs/mcp/heat-insurance-tools.md").includes("No MCP server exists"), "the MCP contracts say no live service exists");
+const contracts = read("docs/mcp/heat-insurance-tools.md"), served = read("workers/api/src/mcp.ts");
+const named = [...new Set([...contracts.matchAll(/^#+ (?:\d+\. )?`?([a-z]+_[a-z_]+)`?$/gm)].map((m) => m[1]))];
+ok(contracts.includes("it does not serve the tools below"), "the MCP contracts say these tools are not served");
+ok(named.length > 0 && named.every((n) => !served.includes('"' + n + '"')), "and the MCP server registers none of them (" + named.length + " named)");
 
 console.log(fails ? `heat insurance check: ${fails} failing` : `heat insurance check passed: ${P.length} product versions, ${m.held.length} held back`);
 process.exit(fails ? 1 : 0);

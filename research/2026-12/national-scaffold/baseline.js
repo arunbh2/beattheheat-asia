@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Common Shade: Phase 0 baseline for the national heat resilience scaffold (briefs/national-heat-scaffold-prompt.md).
+// Common Shade: Phase 0 baseline for the national heat resilience scaffold.
 // For each country with a snapshot (tools/open-data/regions.json), counts what the site already holds at each of the five
 // stages (Know, See, Protect, Act and fund, Learn), read from the data files, never typed. Writes BASELINE.md beside it.
 // A count of "records naming the country" is a plain text match on the file's records, stated as such.

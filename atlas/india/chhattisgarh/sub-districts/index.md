@@ -1,11 +1,11 @@
 Title: Chhattisgarh: sub-districts, projected change
-Address: https://beattheheat.asia/atlas/india/chhattisgarh/sub-districts/
-Updated: 2026-10-01
+Address: https://commonshade.asia/atlas/india/chhattisgarh/sub-districts/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Chhattisgarh, sub-district by sub-district: projected change in hot days, warm nights and the hottest day by 2041-2060, the median of the models with their spread.
 
-Understand · [India, district by district](https://beattheheat.asia/atlas/india/) · [Chhattisgarh](https://beattheheat.asia/atlas/india/chhattisgarh/)
+Understand · [India, district by district](https://commonshade.asia/atlas/india/) · [Chhattisgarh](https://commonshade.asia/atlas/india/chhattisgarh/)
 
 # Chhattisgarh: sub-districts, projected change
 
@@ -1837,13 +1837,13 @@ Pakhanjur | Uttar Bastar Kanker | **+1.2 °C**
 +0.7 to +2.4; 31 of 31 agree | **+1.1 °C**
 +0.5 to +2.0; 27 of 28 agree |
 
-[Back to Chhattisgarh, district by district](https://beattheheat.asia/atlas/india/chhattisgarh/) · [Method](https://beattheheat.asia/atlas/india/chhattisgarh/#method) · [Limits](https://beattheheat.asia/atlas/india/chhattisgarh/#limits)
+[Back to Chhattisgarh, district by district](https://commonshade.asia/atlas/india/chhattisgarh/) · [Method](https://commonshade.asia/atlas/india/chhattisgarh/#method) · [Limits](https://commonshade.asia/atlas/india/chhattisgarh/#limits)
 
 ## Where to go next
 
-- Using a sub-district figure in a decision?[Prepare a short field visit](https://beattheheat.asia/plan/field-check/)
+- Using a sub-district figure in a decision?[Prepare a short field visit](https://commonshade.asia/plan/field-check/)
 
 These figures are model projections for an area. They do not describe one village, building or street.
 
 ---
-Human edition: https://beattheheat.asia/atlas/india/chhattisgarh/sub-districts/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/atlas/india/chhattisgarh/sub-districts/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 // Stages the documents behind the three Fund lenses (/fund/public-finance/, /fund/banks-regulators/,
-// /fund/private-capital/), from the two source lists and three page drafts the owner shared on 6 December 2026 (the
-// *-as-shared files here). Each record's expected terms are a run of words from the document's title, so a pass says
+// /fund/private-capital/), from the two source lists compiled on 6 December 2026 (the
+// *-as-shared.json files here). Each record's expected terms are a run of words from the document's title, so a pass says
 // the document exists as cited, plus every term a line in tools/fund-lenses-text.js rests on, copied from the
-// document's own text as read from a Claude Code session. Documents that would not open there carry their title run
+// document's own text. Documents that would not open there carry their title run
 // only, and no line rests on them. verify-sources.yml with month 2026-12-fund-lenses checks them; a line shows only when
 // every term it rests on was found. A document already checked in an earlier batch keeps its id (T.ALIAS) and is not
 // staged again.

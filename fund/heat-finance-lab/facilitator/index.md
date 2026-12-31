@@ -1,5 +1,5 @@
 Title: Facilitate the Heat Finance Lab · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/facilitator/
+Address: https://commonshade.asia/fund/heat-finance-lab/facilitator/
 Updated: 2026-12-16
 Licence: CC BY 4.0
 
@@ -13,7 +13,7 @@ Everything a facilitator needs to run the programme with a group, including from
 
 Educational pilot. No independent professional review has taken place yet. Educational material, not financial, tax or legal advice. Illustrative figures are not prices, benchmarks or lender terms. Real decisions need local review.
 
-[Download the facilitator pack (Word)](https://beattheheat.asia/fund/heat-finance-lab/downloads/facilitator-pack.docx) [Programme design pack (Word)](https://beattheheat.asia/fund/heat-finance-lab/downloads/programme-pack.docx)
+[Download the facilitator pack (Word)](https://commonshade.asia/fund/heat-finance-lab/downloads/facilitator-pack.docx) [Programme design pack (Word)](https://commonshade.asia/fund/heat-finance-lab/downloads/programme-pack.docx)
 
 ## Organising the cohort
 
@@ -424,4 +424,4 @@ A domain practitioner challenges each full case: is the setting plausible, is an
 **Record:** Role, Date, Task, Finding, Change made, Status (open, resolved, not accepted with reason).
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/facilitator/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/facilitator/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

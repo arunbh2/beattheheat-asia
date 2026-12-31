@@ -14,7 +14,7 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), G = require("./source-gate.js"), T = require("./urban-heat-risk-text.js");
 const C = require("../research/2026-12/urban-heat-risk/claims.js"), CORE = require("../urban-heat-risk/uhr-core.js");
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 
 // ---- the gate ----
 const shown = k => { const l = C.line(k); if (!l) throw new Error(`urban heat risk: no line ${k}`); return G.found(l.src, l.terms); };

@@ -1,6 +1,6 @@
 Title: A Livable Future, read for action
-Address: https://beattheheat.asia/a-livable-future/
-Updated: 2026-12-22
+Address: https://commonshade.asia/a-livable-future/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > The World Bank's 2026 report A Livable Future, read for action: its findings on heat, jobs and growth in South Asia's cities with their limits, the fifteen interventions mapped to Common Shade, where to start, and the studies behind it.
@@ -13,13 +13,13 @@ The World Bank's July 2026 report on heat, jobs and growth in South Asia's citie
 
 **Watch: Big reports, read for action** · 0:43 · narrated, with captions
 
-The report: [A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities (PDF)](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf) · [publication page](https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities) · The method behind it for cities: [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)
+The report: [A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities (PDF)](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf) · [publication page](https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities) · The method behind it for cities: [Assessing a city's heat risk](https://commonshade.asia/heat-risk-assessment/)
 
 In short
 
 The World Bank's 2026 report on heat, jobs and growth in South Asia's cities, read for action: its findings with their limits, its interventions mapped to where Common Shade covers them, and a one-page meeting sheet with three questions for city teams, health workers, funders or community groups.
 
-[Open in WhatsApp](https://wa.me/?text=The%20World%20Bank's%202026%20report%20on%20heat%2C%20jobs%20and%20growth%20in%20South%20Asia's%20cities%2C%20read%20for%20action%3A%20its%20findings%20with%20their%20limits%2C%20its%20interventions%20mapped%20to%20where%20Common%20Shade%20covers%20them%2C%20and%20a%20one-page%20meeting%20sheet%20with%20three%20questions%20for%20city%20teams%2C%20health%20workers%2C%20funders%20or%20community%20groups.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Fa-livable-future%2F)[Print a two-page sheet](https://beattheheat.asia/print/a-livable-future/)
+[Open in WhatsApp](https://wa.me/?text=The%20World%20Bank's%202026%20report%20on%20heat%2C%20jobs%20and%20growth%20in%20South%20Asia's%20cities%2C%20read%20for%20action%3A%20its%20findings%20with%20their%20limits%2C%20its%20interventions%20mapped%20to%20where%20Common%20Shade%20covers%20them%2C%20and%20a%20one-page%20meeting%20sheet%20with%20three%20questions%20for%20city%20teams%2C%20health%20workers%2C%20funders%20or%20community%20groups.%0A%0Ahttps%3A%2F%2Fcommonshade.asia%2Fa-livable-future%2F)[Print a two-page sheet](https://commonshade.asia/print/a-livable-future/)
 
 ## Use this report in a meeting
 
@@ -90,7 +90,7 @@ What it is not: A regional estimate of informal housing, not a measure of indoor
 - **Bangladesh's producers** sold some 550,000 air conditioners in 2025, three times the figure of five years earlier. (page 15)
 - **Green building certification:** lenders in four of the six countries can already verify building efficiency through the International Finance Corporation's EDGE certification, a ready basis for green mortgages. (page 16)
 
-India's notification of heatwaves as a disaster is followed step by step on [Signals](https://beattheheat.asia/signals/).
+India's notification of heatwaves as a disaster is followed step by step on [Signals](https://commonshade.asia/signals/).
 
 ## Fifteen interventions in three pillars
 
@@ -103,24 +103,24 @@ Protect the vulnerable during heatwaves; invest for cooler cities and working in
 No. | Intervention | On Common Shade |
 
 01 | Save lives through heat early warning and response systems
-Human infrastructure | [Heat action plans](https://beattheheat.asia/actions/#hap)
-[Heat Tool Finder](https://beattheheat.asia/heat-tools/) |
+Human infrastructure | [Heat action plans](https://commonshade.asia/actions/#hap)
+[Heat Tool Finder](https://commonshade.asia/heat-tools/) |
 02 | Strengthen health systems readiness for extreme heat
-Human infrastructure | [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
-[Count every heat death](https://beattheheat.asia/actions/#countdeaths) |
+Human infrastructure | [Heat-ready health services](https://commonshade.asia/actions/#readyclinics)
+[Count every heat death](https://commonshade.asia/actions/#countdeaths) |
 03 | Protect informal workers and vulnerable households
-Human infrastructure | [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)
-[Who could help a household through a hot season](https://beattheheat.asia/social-protection/) |
+Human infrastructure | [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash)
+[Who could help a household through a hot season](https://commonshade.asia/social-protection/) |
 04 | Cool urban spaces through greening, shade and design
-Natural infrastructure | [Green, cool cities](https://beattheheat.asia/actions/#greencity)
-[Living Knowledge](https://beattheheat.asia/living-knowledge/) |
+Natural infrastructure | [Green, cool cities](https://commonshade.asia/actions/#greencity)
+[Living Knowledge](https://commonshade.asia/living-knowledge/) |
 05 | Secure energy continuity during heatwaves
-Physical infrastructure | [Power that doesn't need water](https://beattheheat.asia/actions/#drypower)
-[Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) |
+Physical infrastructure | [Power that doesn't need water](https://commonshade.asia/actions/#drypower)
+[Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) |
 06 | Keep urban transport safe and efficient during hot seasons
 Physical infrastructure | Not covered yet |
 07 | Prevent schools and tourist sites from overheating
-Physical infrastructure | [Keep children in school](https://beattheheat.asia/actions/#keepinschool) |
+Physical infrastructure | [Keep children in school](https://commonshade.asia/actions/#keepinschool) |
 
 ### Policies and regulations
 
@@ -129,16 +129,16 @@ Tackle heat risk through governance and rules
 No. | Intervention | On Common Shade |
 
 08 | Mandates and authority for heat resilience
-Policies and regulations | [Heat action plans](https://beattheheat.asia/actions/#hap)
-[India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) |
+Policies and regulations | [Heat action plans](https://commonshade.asia/actions/#hap)
+[India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/) |
 09 | Building codes and passive design standards
-Policies and regulations | [Cool by design](https://beattheheat.asia/actions/#coolbydesign)
-[Cooling options](https://beattheheat.asia/cooling-options/) |
+Policies and regulations | [Cool by design](https://commonshade.asia/actions/#coolbydesign)
+[Cooling options](https://commonshade.asia/cooling-options/) |
 10 | Shape cooling markets through efficiency standards
-Policies and regulations | [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool) |
+Policies and regulations | [Clean, efficient cooling](https://commonshade.asia/actions/#cleancool) |
 11 | Fiscal transfers and disaster risk financing
-Policies and regulations | [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget)
-[Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) |
+Policies and regulations | [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget)
+[Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/) |
 
 ### Private capital
 
@@ -147,16 +147,16 @@ Turn the heat challenge into jobs and investment
 No. | Intervention | On Common Shade |
 
 12 | Expand household access to cooling devices
-Private capital | [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool)
-[Businesses offering protection](https://beattheheat.asia/heat-economy/businesses/) |
+Private capital | [Affordable cooling for the poorest](https://commonshade.asia/actions/#affordablecool)
+[Businesses offering protection](https://commonshade.asia/heat-economy/businesses/) |
 13 | Deliver cooling to industry, agriculture and healthcare
-Private capital | [Heat from field to factory](https://beattheheat.asia/factory-heat/) |
+Private capital | [Heat from field to factory](https://commonshade.asia/factory-heat/) |
 14 | Mobilise capital for green and resilient buildings
-Private capital | [Heat-smart lending](https://beattheheat.asia/actions/#heatlending)
-[Funding landscape](https://beattheheat.asia/heat-economy/money/) |
+Private capital | [Heat-smart lending](https://commonshade.asia/actions/#heatlending)
+[Funding landscape](https://commonshade.asia/heat-economy/money/) |
 15 | Transfer heat risks to insurance markets
-Private capital | [Heat insurance](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
-[Shared risk pools](https://beattheheat.asia/actions/#riskpools) |
+Private capital | [Heat insurance](https://commonshade.asia/paying-when-heat-strikes/insurance/)
+[Shared risk pools](https://commonshade.asia/actions/#riskpools) |
 
 ## Where to start
 
@@ -215,7 +215,7 @@ Dimension | Examples in the report |
 
 How to read it
 
-These are the examples the report draws from its review of heat action plans, one or two places per dimension. They are not a ranking, and a place left out may well do the same. The report notes the six dimensions are broadly consistent with the global Extreme Heat Risk Governance Framework and Toolkit (GHHIN, UNDRR and WMO, 2025). Read the plans themselves in the [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/).
+These are the examples the report draws from its review of heat action plans, one or two places per dimension. They are not a ranking, and a place left out may well do the same. The report notes the six dimensions are broadly consistent with the global Extreme Heat Risk Governance Framework and Toolkit (GHHIN, UNDRR and WMO, 2025). Read the plans themselves in the [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/).
 
 ## Working within what already exists
 
@@ -275,7 +275,7 @@ The report finds a rough order of difficulty in other countries' experience: adm
 
 ## The studies behind it
 
-Studies and data the two reports cite, each opened and checked before it is listed here. The [Evidence map](https://beattheheat.asia/evidence-map/) reads the wider literature.
+Studies and data the two reports cite, each opened and checked before it is listed here. The [Evidence map](https://commonshade.asia/evidence-map/) reads the wider literature.
 
 - [Heat causes large earnings losses for informal-sector workers in India](https://doi.org/10.1088/1748-9326/ad7da4) Environmental Research Letters, 2024 · The earnings loss for informal workers in heatwaves
 - [Impact of heatwaves on all-cause mortality in India: a comprehensive multi-city study](https://doi.org/10.1016/j.envint.2024.108461) Environment International, 2024 · Heatwave deaths across Indian cities
@@ -355,17 +355,17 @@ Every country's figures are listed below; with JavaScript on, choose one.
 - **Urban population:** 62.8% (2025) World Bank. Each country defines urban in its own way.
 - **Population aged 65 and over:** 16% (2025) World Bank. A national share of the population, not who is at risk in a city.
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/) · [Country snapshots](https://commonshade.asia/countries/)
 
 ## Moving now
 
 Developments Common Shade follows on Signals under Labour and cities, newest step first, each with how far its evidence reaches.
 
-- [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) Adopted, original checked · latest development 1 December 2026
-- [The International Accord pilots heat stress assessments at garment factories](https://beattheheat.asia/signals/#sig-accord-heat-stress-pilot-2026) Delivered, original checked · latest development 18 November 2026
-- [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 12 November 2026
+- [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://commonshade.asia/signals/#sig-colombo-outdoor-workers-heat-2026) Finding · latest development 15 December 2026
+- [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://commonshade.asia/signals/#sig-ilo-el-nino-jobs-asia-2026) Finding · latest development 4 December 2026
+- [Garment workers in Bangladesh describe heat at work, on the way and at home](https://commonshade.asia/signals/#sig-eti-bangladesh-garment-heat-2026) Finding · latest development 2 December 2026
 
-[Labour and cities on Signals](https://beattheheat.asia/signals/?topic=labour)
+[Labour and cities on Signals](https://commonshade.asia/signals/?topic=labour)
 
 ## Limits
 
@@ -375,4 +375,4 @@ Developments Common Shade follows on Signals under Labour and cities, newest ste
 - The words on this page are Common Shade's reading of the report; where it quotes or follows the report closely, the page number is given. The report's own wording decides.
 
 ---
-Human edition: https://beattheheat.asia/a-livable-future/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/a-livable-future/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

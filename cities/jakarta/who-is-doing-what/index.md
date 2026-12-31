@@ -1,6 +1,6 @@
 Title: Jakarta: who is doing what about heat?
-Address: https://beattheheat.asia/cities/jakarta/who-is-doing-what/
-Updated: 2026-12-09
+Address: https://commonshade.asia/cities/jakarta/who-is-doing-what/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Who is working on heat in Jakarta, what they are doing, what can be used and what is still only planned: 9 activities and open questions, each checked against its source.
@@ -25,7 +25,7 @@ A school or education officeOutdoor activities in schools were rearranged in Oct
 
 A researcher or funderThe thermal justice study shows where heat falls hardest. [Thermal justice and green open space](#jk-justice)
 
-Also on Common Shade: [Jakarta: heat today, heat over time and plans](https://beattheheat.asia/cities/jakarta/) · [Organisations working on extreme heat](https://beattheheat.asia/heat-network/) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/) · [Signals](https://beattheheat.asia/signals/)
+Also on Common Shade: [Jakarta: heat today, heat over time and plans](https://commonshade.asia/cities/jakarta/) · [Organisations working on extreme heat](https://commonshade.asia/heat-network/) · [Heat Tool Finder](https://commonshade.asia/heat-tools/) · [Signals](https://commonshade.asia/signals/)
 
 ## Who is doing what
 
@@ -449,7 +449,7 @@ Published a working paper finding an urban heat island in Jakarta and Bandar Lam
 
 Activities: [Earlier background: urban heat island vulnerability study](#jk-uhi)
 
-[Website](https://www.iied.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=International%20Institute%20for%20Environment%20and%20Development%20(IIED))
+[Website](https://www.iied.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=International%20Institute%20for%20Environment%20and%20Development%20(IIED))
 
 Sources: [IIED (Asian Cities Climate Resilience working paper): The impact of urban heat islands: assessing vulnerability in Indonesia, 2015](https://www.iied.org/10721iied)
 
@@ -483,10 +483,10 @@ Sources: [The Star (The Jakarta Post, Asia News Network): Jakarta playgrounds to
 
 Public bodies with responsibilities that touch heat in the city, under their current names. Older names are kept for older records.
 
-- **Jakarta Provincial Government** (Pemprov DKI): Directs the cross-agency response to heat episodes, instructs agencies and issues advice to residents. [In the heat network](https://beattheheat.asia/heat-network/?q=Jakarta%20Provincial%20Government)
+- **Jakarta Provincial Government** (Pemprov DKI): Directs the cross-agency response to heat episodes, instructs agencies and issues advice to residents. [In the heat network](https://commonshade.asia/heat-network/?q=Jakarta%20Provincial%20Government)
 - **Jakarta Health Agency** (Dinkes): Prepares hospitals and health centres, distributes drinking water to vulnerable groups and warns the public.
 - **Jakarta Regional Disaster Management Agency** (BPBD): Runs weather modification operations with BMKG and joins neighbourhood outreach in heat episodes.
-- **Meteorology, Climatology, and Geophysics Agency (BMKG)** (BMKG): Records temperatures and forecasts heat. [In the heat network](https://beattheheat.asia/heat-network/?q=Meteorology%2C%20Climatology%2C%20and%20Geophysics%20Agency)
+- **Meteorology, Climatology, and Geophysics Agency (BMKG)** (BMKG): Records temperatures and forecasts heat. [In the heat network](https://commonshade.asia/heat-network/?q=Meteorology%2C%20Climatology%2C%20and%20Geophysics%20Agency)
 
 Sources: [Indonesian National Police news service: Jakarta Governor Urges Vigilance as Extreme Heat Grips Capital, 2026](https://inp.polri.go.id/artikel/jakarta-governor-urges-vigilance-as-extreme-heat-grips-capital) · [IDN Times: Pemprov DKI Siaga Hadapi Panas Ekstrem, Fokus pada Keselamatan Warga, 2025](https://www.idntimes.com/news/indonesia/pemprov-dki-siaga-hadapi-panas-ekstrem-fokus-pada-keselamatan-warga-00-kb4l4-cwhd4w) · [ANTARA: Pramono instruksikan mitigasi dampak cuaca panas ekstrem di Jakarta, 2025](https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta)
 
@@ -514,15 +514,15 @@ These rest on a claim the source check did not confirm, so they are not shown ab
 
 Organisations and activities identified in public sources, read on 9 December 2026. It is not a complete list of everyone working on heat in Jakarta, and no organisation was contacted.
 
-19 of 21 claims passed the source check, last run 9 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
+19 of 21 claims passed the source check, last run 21 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
 
-Sources were found by web search in English and Bahasa Indonesia, following the research playbook in plan-2026-12.md. The provincial response is read through Indonesian news reports that quote the government; where a source could not be read, nothing rests on it.
+Sources were found by web search in English and Bahasa Indonesia. The provincial response is read through Indonesian news reports that quote the government; where a source could not be read, nothing rests on it.
 
-The research matrix and the claims are published as files: [research matrix](https://beattheheat.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://beattheheat.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://beattheheat.asia/research/2026-11/city-ecosystems/confirmed.json).
+The research matrix and the claims are published as files: [research matrix](https://commonshade.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://commonshade.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://commonshade.asia/research/2026-11/city-ecosystems/confirmed.json).
 
 ### Correct or add to this profile
 
-Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://beattheheat.asia/corrections/) · [Join Common Shade](https://beattheheat.asia/join/)
+Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://commonshade.asia/corrections/) · [Join Common Shade](https://commonshade.asia/join/)
 
 ---
-Human edition: https://beattheheat.asia/cities/jakarta/who-is-doing-what/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/jakarta/who-is-doing-what/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

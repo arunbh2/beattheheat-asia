@@ -51,17 +51,16 @@
   function cities() { try { return LIVE_CITIES; } catch (e) { return []; } }
   function nameOf(id) { var c = cities().filter(function (x) { return x.id === id; })[0]; return c ? c.name : ""; }
   function opening() {
-    var d = load("bth-live-v1", null);
-    if (d && d.cities && Date.now() - d.at < 3 * 3600 * 1000) {
-      var best = null; Object.keys(d.cities).forEach(function (id) { var c = d.cities[id]; if (c && isFinite(c.feels) && (!best || c.feels > d.cities[best].feels)) best = id; });
-      if (best && nameOf(best)) {
-        var c = d.cities[best];
-        live.innerHTML = "Right now in " + nameOf(best) + " it is " + Math.round(c.t) + "°C, and it feels like " + Math.round(c.feels) + "°C. <span>Model estimate, not an official warning.</span>";
-        live.hidden = false; save("cs-live-line", { at: d.at, html: live.innerHTML }); return;
-      }
+    var d = load("bth-live-v1", null), best = null, name = "";
+    // the ticker's own rule (fresh() in tools/build-ticker.js): a real number, no more than an hour old
+    if (d && d.cities && window.CSTicker) Object.keys(d.cities).forEach(function (id) { var c = window.CSTicker.fresh(d.cities[id]); if (c && c.feels !== null && nameOf(id) && (!best || c.feels > best.feels)) { best = c; name = nameOf(id); } });
+    if (best) {
+      live.innerHTML = "Right now in " + name + " it is " + Math.round(best.t) + "°C, and it feels like " + Math.round(best.feels) + "°C. <span>Model estimate, not an official warning.</span>";
+      live.hidden = false; save("cs-live-line", { read: best.at, html: live.innerHTML });
     }
+    live.style.visibility = best ? "" : "hidden";   // an expired line goes but keeps its space, so the page never jumps
   }
-  if (live) opening();
+  if (live) { opening(); setInterval(function () { if (!live.hidden) opening(); }, 60000); document.addEventListener("visibilitychange", function () { if (!live.hidden) opening(); }); }
 
   // the city you choose in Act 3 travels with you into Act 4
   function myCity() {

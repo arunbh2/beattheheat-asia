@@ -5,7 +5,7 @@
 // statement needs evidence, and the time and provenance fields it carries. It is an application profile in JSON, separate
 // from the SKOS vocabulary: no OWL, no inference, every predicate non-transitive, and nothing inferred from navigation.
 // validate() is the one check a statement passes before it can be published; fixtures() tests it.
-const fs = require("fs"), path = require("path");
+const fs = require("fs"), path = require("path"), ID = require("../site-origin.js").ID;
 const ROOT = path.join(__dirname, "..", "..");
 const KIT = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "taxonomy", "predicates.json"), "utf8")).predicates;
 // Common Shade's additive extensions (D-0062: activates); the kit's eighteen stay as they are
@@ -84,8 +84,8 @@ function schema() {
   const miss = P.filter(p => !MEANING[p.id]); if (miss.length) throw new Error(`graph schema: no meaning for ${miss.map(p => p.id).join(", ")}`);
   const bad = P.flatMap(p => [...p.from, ...p.to].filter(c => !CLASSES[c])); if (bad.length) throw new Error(`graph schema: unknown classes ${[...new Set(bad)].join(", ")}`);
   return {
-    "@context": { skos: "http://www.w3.org/2004/02/skos/core#", cs: "https://beattheheat.asia/evidence/heat-taxonomy/schema/#" },
-    id: "https://beattheheat.asia/evidence/heat-taxonomy/connections/application-schema.json", version: VERSION,
+    "@context": { skos: "http://www.w3.org/2004/02/skos/core#", cs: ID + "/evidence/heat-taxonomy/schema/#" },
+    id: ID + "/evidence/heat-taxonomy/connections/application-schema.json", version: VERSION,
     title: "Heat Taxonomy: application schema for connections",
     scope: "How Common Shade records a connection between a record, a term and a source. An application profile in JSON, separate from the SKOS vocabulary. No OWL and no inference: every predicate is non-transitive, a reversed statement is a different statement, and nothing is inferred from navigation links.",
     kinds: [

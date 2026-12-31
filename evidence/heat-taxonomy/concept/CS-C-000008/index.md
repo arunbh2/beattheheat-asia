@@ -1,11 +1,11 @@
 Title: Urban heat island · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000008/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000008/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Urban heat island: The way built-up areas stay hotter than their surroundings, especially at night, because surfaces store heat and green cover is scarce.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of heat
 
@@ -25,7 +25,7 @@ Records classified with this term by a recorded decision: 1 in all. A classifica
 
 ### Other records (1)
 
-- [Urban heat island](https://beattheheat.asia/glossary/#uhi)
+- [Urban heat island](https://commonshade.asia/glossary/#uhi)
 The record's own id field reads "uhi" and "urban heat island", which the lookup maps to Urban heat island. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
@@ -36,16 +36,16 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Heat-amplifying condition](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000007/)
+- [Heat-amplifying condition](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000007/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Air temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000014/)
-- [Dense settlement](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000227/)
-- [Land surface temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000018/)
-- [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/)
+- [Air temperature](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000014/)
+- [Dense settlement](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000227/)
+- [Land surface temperature](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000018/)
+- [Urban setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000224/)
 
 Narrower
 
@@ -62,7 +62,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/#uhi)
+- [The glossary entry](https://commonshade.asia/glossary/#uhi)
 
 ## What this edition does not answer yet
 
@@ -81,7 +81,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -91,7 +91,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000008/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000008/), identifier CS-C-000008
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000008&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000008 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000008&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000008 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000008/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000008/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

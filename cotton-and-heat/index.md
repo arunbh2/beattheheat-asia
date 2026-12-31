@@ -1,6 +1,6 @@
 Title: Heat from field to factory
-Address: https://beattheheat.asia/cotton-and-heat/
-Updated: 2026-12-05
+Address: https://commonshade.asia/cotton-and-heat/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Where heat meets the people who grow, pick, move and process cotton in Asia, how it affects workers, crops and livelihoods by different routes, why some workers have fewer ways to protect themselves, and which arrangements make protection usable: an interactive cotton journey, an intervention library with who acts and who pays, an explorer, and the evidence with its limits.
@@ -19,7 +19,7 @@ The question this page keeps asking
 
 What would have to change for the person doing this work to stay safe without losing the income, security or support they depend on?
 
-[Follow the cotton](#journey) [Find protections](#protections) [Explore heat inside factories](https://beattheheat.asia/factory-heat/)
+[Follow the cotton](#journey) [Find protections](#protections) [Explore heat inside factories](https://commonshade.asia/factory-heat/)
 
 Illustrative map The cotton journey below is an illustrative value-chain map, not a traceability record for any garment, brand or company. Real chains branch, skip stages and cross borders.
 
@@ -160,7 +160,7 @@ Sources (2)
 
 **Evidence and uncertainties**: Covered in more depth on Heat inside factories.
 
-[Spinning and weaving on Heat inside factories](https://beattheheat.asia/factory-heat/#other-factories)
+[Spinning and weaving on Heat inside factories](https://commonshade.asia/factory-heat/#other-factories)
 
 ### Weaving or knitting, and wet processing
 
@@ -184,7 +184,7 @@ Sources (2)
 
 **Evidence and uncertainties**: Covered in more depth on Heat inside factories.
 
-[Dyeing and wet processing on Heat inside factories](https://beattheheat.asia/factory-heat/#other-factories)
+[Dyeing and wet processing on Heat inside factories](https://commonshade.asia/factory-heat/#other-factories)
 
 ### Garment manufacturing
 
@@ -208,13 +208,13 @@ Sources (2)
 
 **Evidence and uncertainties**: Covered in depth on Heat inside factories.
 
-[Walk through a garment factory](https://beattheheat.asia/factory-heat/#explore)
+[Walk through a garment factory](https://commonshade.asia/factory-heat/#explore)
 
 ### The fibre moves indoors. The heat problem changes.
 
 Follow cotton into spinning, fabric production and garment manufacturing.
 
-[Explore heat inside factories](https://beattheheat.asia/factory-heat/) [Spinning, weaving and dyeing](https://beattheheat.asia/factory-heat/#other-factories)
+[Explore heat inside factories](https://commonshade.asia/factory-heat/) [Spinning, weaving and dyeing](https://commonshade.asia/factory-heat/#other-factories)
 
 Three pathways
 
@@ -228,7 +228,7 @@ Documented Women cotton pickers in Pakistani Punjab report health effects during
 
 Plausible pathway, to investigate Long picking days in hot weather, paid by weight, with little shade or water, add up to heat strain; this page found no checked study measuring it in cotton fields in Asia.
 
-[The seven parts, explained on Heat inside factories](https://beattheheat.asia/factory-heat/#understand)
+[The seven parts, explained on Heat inside factories](https://commonshade.asia/factory-heat/#understand)
 
 ### Heat affecting cotton
 
@@ -367,7 +367,7 @@ Drinking water helps only if a safe, private toilet is within reach; the Madhya 
 
 Precautionary occupational guidance and accommodation, not exclusion from work, apply in fields as in factories; India's health ministry has published guidance on heat and pregnancy for health workers.
 
-[Pregnancy at work, on Heat inside factories](https://beattheheat.asia/factory-heat/#women-pregnancy)
+[Pregnancy at work, on Heat inside factories](https://commonshade.asia/factory-heat/#women-pregnancy)
 
 - Transport and shift timing
 
@@ -377,7 +377,7 @@ Moving work to cooler hours can mean travel in the dark; safe transport is part 
 
 Seasonal and migrant workers may lack local identity documents, benefits and health access; a grievance route is only useful if it is reachable and safe.
 
-[Who could help a household through a hot season](https://beattheheat.asia/social-protection/)
+[Who could help a household through a hot season](https://commonshade.asia/social-protection/)
 
 - Expertise and organisation
 
@@ -734,7 +734,7 @@ Who acts, who pays, and what to watch
 **Evidence**:
 - **Programme description.** Small cotton farmers were described as lacking social-protection coverage. [International Labour Organization, 2026](https://www.ilo.org/resource/news/cotton-farming-communities-trained-safe-work-practices-amid-extreme-heat)
 
-[Social protection that could help in a hot season](https://beattheheat.asia/social-protection/)
+[Social protection that could help in a hot season](https://commonshade.asia/social-protection/)
 
 #### Worker representation, reporting and grievance routes
 
@@ -815,7 +815,7 @@ Who acts, who pays, and what to watch
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-[Keep water in the soil, on the actions page](https://beattheheat.asia/actions/#soilwater)
+[Keep water in the soil, on the actions page](https://commonshade.asia/actions/#soilwater)
 
 #### Weather and agricultural advisories
 
@@ -996,7 +996,7 @@ Who acts, who pays, and what to watch
 **Evidence**:
 - **Research finding.** A building simulation for a garment factory; not tested on a gin. [Bach et al., Energy and Buildings, 2023](https://pubmed.ncbi.nlm.nih.gov/37601430/)
 
-[Roof and envelope measures on Heat inside factories](https://beattheheat.asia/factory-heat/#fam-envelope)
+[Roof and envelope measures on Heat inside factories](https://commonshade.asia/factory-heat/#fam-envelope)
 
 #### Engineered ventilation, dust control and heat-source controls
 
@@ -1077,7 +1077,7 @@ Who acts, who pays, and what to watch
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-[India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/)
+[India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/)
 
 #### Trained first aid and emergency referral
 
@@ -1154,7 +1154,7 @@ Who acts, who pays, and what to watch
 **Evidence**:
 - **Programme description.** [International Labour Organization, 2026](https://www.ilo.org/resource/news/cotton-farming-communities-trained-safe-work-practices-amid-extreme-heat)
 
-[Social protection that could help](https://beattheheat.asia/social-protection/)
+[Social protection that could help](https://commonshade.asia/social-protection/)
 
 #### Safe housing and overnight recovery
 
@@ -1286,7 +1286,7 @@ Who acts, who pays, and what to watch
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-[Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/)
+[Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/)
 
 #### Support for small producers, not transferred compliance costs
 
@@ -1379,7 +1379,7 @@ In hot weeks, collecting water and caring for others take more time, leaving les
 
 Mechanism to investigate
 
-People across a chain are connected through production, places and institutions, a community of fate in the sense used on Who shares the heat. But exposure, bargaining power and responsibility are unequal along it: a picker and a brand share a chain, not a burden. [Who shares the heat](https://beattheheat.asia/shared-heat/).
+People across a chain are connected through production, places and institutions, a community of fate in the sense used on Who shares the heat. But exposure, bargaining power and responsibility are unequal along it: a picker and a brand share a chain, not a burden. [Who shares the heat](https://commonshade.asia/shared-heat/).
 
 The evidence
 
@@ -1505,19 +1505,19 @@ Source | Kind | Place | Year | Statements |
 [Current Environmental Health Reports: Trends in occupational heat-health research in low- and middle-income countries: a mapping review](https://pubmed.ncbi.nlm.nih.gov/42905195/) | Mapping review of 210 field reports | Low- and middle-income countries | 2026 | 1 |
 [IIED and AIDMI: Building resilience for cotton farmers in India: evidence from Gujarat and Maharashtra](https://www.iied.org/sites/default/files/pdfs/2024-11/22481IIED.pdf) | | | 2024 | 1 |
 
-Ideas from history and development thinking shaped how this page looks at power, agency and local knowledge; none is used as evidence of present-day conditions. Cotton is the first value chain here; the same structure can hold others once their evidence is checked. Know a source we missed? [Tell us through the join form](https://beattheheat.asia/join/).
+Ideas from history and development thinking shaped how this page looks at power, agency and local knowledge; none is used as evidence of present-day conditions. Cotton is the first value chain here; the same structure can hold others once their evidence is checked. Know a source we missed? [Tell us through the join form](https://commonshade.asia/join/).
 
 ## Related on Common Shade
 
-- [Heat inside factoriesindoor heat, garment factories and an intervention library](https://beattheheat.asia/factory-heat/)
+- [Heat inside factoriesindoor heat, garment factories and an intervention library](https://commonshade.asia/factory-heat/)
 
-- [Who is at risk: farming householdssmallholder and rainfed farming](https://beattheheat.asia/who-is-at-risk/#farmers)
+- [Who is at risk: farming householdssmallholder and rainfed farming](https://commonshade.asia/who-is-at-risk/#farmers)
 
-- [Practical actions at workwater, breaks, warnings and income](https://beattheheat.asia/practical-actions/#work)
+- [Practical actions at workwater, breaks, warnings and income](https://commonshade.asia/practical-actions/#work)
 
-- [Who could help a household through a hot seasonsocial protection, country by country](https://beattheheat.asia/social-protection/)
+- [Who could help a household through a hot seasonsocial protection, country by country](https://commonshade.asia/social-protection/)
 
-- [Who shares the heatshared dependence, unequal power](https://beattheheat.asia/shared-heat/)
+- [Who shares the heatshared dependence, unequal power](https://commonshade.asia/shared-heat/)
 
 ---
-Human edition: https://beattheheat.asia/cotton-and-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cotton-and-heat/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

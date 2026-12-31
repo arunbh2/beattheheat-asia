@@ -18,6 +18,7 @@
 // python3 -m http.server 8765, then  node tools/check-funding-review-ui.js [--base http://localhost:8765]
 // Fails naming the route, the control and what was expected and seen. Never prints plan contents.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const { chromium } = require("playwright");
 const a = process.argv.slice(2), BASE = a.includes("--base") ? a[a.indexOf("--base") + 1] : "http://localhost:8765";
 const APCRDA = "/opportunities/opp-apcrda-district-cooling-seed-road-2026/";
@@ -31,7 +32,7 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
   const page = async (opt = {}) => {
     const ctx = await b.newContext(Object.assign({ viewport: { width: 390, height: 844 } }, opt)); await quiet(ctx);
     // live weather and analytics are other features; keep them out so this runs offline and quietly
-    await ctx.route(BASE.includes("localhost") ? /^https?:\/\/(?!localhost|127\.0\.0\.1)/ : /^https?:\/\/(?!beattheheat\.asia)/, r => { reqs.push(r.request().url() + " " + (r.request().postData() || "")); r.abort(); });
+    await ctx.route(BASE.includes("localhost") ? /^https?:\/\/(?!localhost|127\.0\.0\.1)/ : new RegExp(String.raw`^https?:\/\/(?!${ORIGIN.OWN_RE})`), r => { reqs.push(r.request().url() + " " + (r.request().postData() || "")); r.abort(); });
     const p = await ctx.newPage();
     p.on("pageerror", e => errs.push(`${p.url()}: ${e.message}`));
     p.on("request", r => reqs.push(r.url() + " " + (r.postData() || "")));

@@ -1,6 +1,6 @@
 Title: Extreme heat in Akola: plans, cycles and who is at work | Common Shade
-Address: https://beattheheat.asia/cities/akola/
-Updated: 2026-12-23
+Address: https://commonshade.asia/cities/akola/
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
 > A town in Vidarbha's dry interior, where summer heat above 45 °C brings orange alerts and heat stroke cases. Heat plan: no published city heat plan found.
@@ -13,9 +13,9 @@ City dossier · Maharashtra, India
 
 A town in Vidarbha's dry interior, where summer heat above 45 °C brings orange alerts and heat stroke cases. The evidence read here ties one vicious cycle to Akola: the overwhelmed-clinic loop.
 
-[Explore options for Akola](https://beattheheat.asia/solutions/?city=akola)[Open on interactive map](https://beattheheat.asia/story/#city-akola)[Atlas view](https://beattheheat.asia/atlas/#city-akola)
+[Explore options for Akola](https://commonshade.asia/solutions/?city=akola)[Open on interactive map](https://commonshade.asia/story/#city-akola)[Atlas view](https://commonshade.asia/atlas/#city-akola)
 
-**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://commonshade.asia/glossary/#dryhumid).
 
 ## Heat today and the next three days
 
@@ -33,7 +33,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-akola). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://commonshade.asia/story/#city-akola). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 On this page
 
@@ -47,9 +47,9 @@ Sources: [Maharashtra State Disaster Management Authority, 2024: Heat wave actio
 
 ### Broad actions that could help
 
-Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://commonshade.asia/cooling-options/#measured).
 
-**This hot season:** [Heat action plans](https://beattheheat.asia/actions/#hap) (watch for side effects) · [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
+**This hot season:** [Heat action plans](https://commonshade.asia/actions/#hap) (watch for side effects) · [Heat-ready health services](https://commonshade.asia/actions/#readyclinics)
 
 ## Options linked to the evidence for Akola
 
@@ -57,17 +57,17 @@ Broad planning actions that break the vicious cycles tied to this city, grouped 
 
 What needs checking here These options relate to the issue described here. Local suitability still needs checking.
 
-### [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+### [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic)
 
 In May 2026 more than 350 cases of heatstroke and heat-related illness were reported across Akola and Amravati, with outdoor workers among the worst affected. Source: [NewsX, 2026](https://www.newsx.com/regionals/heatwave-horror-in-vidarbha-over-350-heatstroke-cases-in-akola-amravati-labourer-dies-as-temperatures-cross-45c-217292/)
 
-- [Heat-ready clinic protocols and staff capability](https://beattheheat.asia/solutions/#nonphysical_clinic_readiness)
-- [Heat surge staffing, triage and referral coordination](https://beattheheat.asia/solutions/#nonphysical_surge_referral)
-- [Resilient power for health-facility cooling and cold-chain loads](https://beattheheat.asia/solutions/#system_health_critical_power)
+- [Heat-ready clinic protocols and staff capability](https://commonshade.asia/solutions/#nonphysical_clinic_readiness)
+- [Heat surge staffing, triage and referral coordination](https://commonshade.asia/solutions/#nonphysical_surge_referral)
+- [Resilient power for health-facility cooling and cold-chain loads](https://commonshade.asia/solutions/#system_health_critical_power)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=akola&loop=clinic)
+[Explore 4 options](https://commonshade.asia/solutions/?city=akola&loop=clinic)
 
-[See all 4 options linked to Akola](https://beattheheat.asia/solutions/?city=akola) · [Start a plan for Akola](https://beattheheat.asia/plan/#review-solutions?city=akola) · [Browse all solutions](https://beattheheat.asia/solutions/)
+[See all 4 options linked to Akola](https://commonshade.asia/solutions/?city=akola) · [Start a plan for Akola](https://commonshade.asia/plan/#review-solutions?city=akola) · [Browse all solutions](https://commonshade.asia/solutions/)
 
 ## Akola district in the India heat atlas
 
@@ -90,7 +90,7 @@ the 1991-2020 level; the change by 2041-2060 (median), on the same scale. The ch
 
 Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Not a forecast, a warning or advice.
 
-[Open Akola on the state map, with every measure and its check](https://beattheheat.asia/atlas/india/maharashtra/?district=akola#map) · [How it is made](https://beattheheat.asia/atlas/india/#method)
+[Open Akola on the state map, with every measure and its check](https://commonshade.asia/atlas/india/maharashtra/?district=akola#map) · [How it is made](https://commonshade.asia/atlas/india/#method)
 
 El Niño, 2026 to 2027
 
@@ -104,7 +104,7 @@ What the outlook says, what El Niño has meant for heat in India, what the recor
 - A Pacific probability is not any town's chance of a heatwave, water shortage or flood.
 - The World Meteorological Organization says the strength of an El Niño does not by itself determine how severe its impacts are in any one country. Source: [World Meteorological Organization](https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027)
 
-NOAA Climate Prediction Center, ENSO Diagnostic Discussion, issued 10 December 2026; next scheduled 14 January 2027. [El Niño, explained, with the latest outlook](https://beattheheat.asia/el-nino/).
+NOAA Climate Prediction Center, ENSO Diagnostic Discussion, issued 10 December 2026; next scheduled 14 January 2027. [El Niño, explained, with the latest outlook](https://commonshade.asia/el-nino/).
 
 ### What El Niño has meant in India
 
@@ -136,7 +136,7 @@ Questions drawn from the lines above, for city and district teams, health worker
 - The India Meteorological Department publishes district-wise warnings, and its regional centres in Nagpur and Mumbai publish forecasts for Maharashtra. Sources: [India Meteorological Department](https://mausam.imd.gov.in/responsive/districtWiseWarningGIS.php); [India Meteorological Department (2)](https://mausam.imd.gov.in/nagpur/); [India Meteorological Department (3)](https://mausam.imd.gov.in/mumbai/)
 - IMD releases its seasonal outlooks for the hot season between March and May. Source: [Natural Resources Defense Council (NRDC)](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
 
-El Niño is context for preparing months ahead, never the trigger for local action: act on IMD's district warnings and the local plan. [The full guide for India's smaller cities](https://beattheheat.asia/el-nino-and-cities/).
+El Niño is context for preparing months ahead, never the trigger for local action: act on IMD's district warnings and the local plan. [The full guide for India's smaller cities](https://commonshade.asia/el-nino-and-cities/).
 
 ## Heat and El Niño in the news: Akola
 
@@ -144,7 +144,7 @@ Headlines that name Akola and speak of heat or El Niño, in English or the city'
 
 Not found yet: no headline in the last two weeks names Akola and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
-List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+List last changed 2026-12-06. Checked every six hours. [All heat news](https://commonshade.asia/news/).
 
 How headlines are found
 
@@ -157,12 +157,12 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 ### Modelled figures
 
 - Rain in the last 30 days0 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days26.1 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- Highest vapour pressure deficit, last 7 days3.13 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.407 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- Reference evapotranspiration, last 7 days27 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days3.31 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.402 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
 - River flow at the nearest model river cell0 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 22 December 2026; soil moisture for 22 December 2026 (it is published a few days behind); river flow for 23 December 2026.
+Weather to 30 December 2026; soil moisture for 30 December 2026 (it is published a few days behind); river flow for 31 December 2026.
 
 What these figures are not
 
@@ -174,9 +174,9 @@ Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river b
 
 ### Local reports
 
-No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://beattheheat.asia/join/).
+No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://commonshade.asia/join/).
 
-Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://beattheheat.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/).
+Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://commonshade.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/).
 
 ## What open maps show, and miss, in Akola
 
@@ -185,7 +185,7 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 - Drinking water points0
 - Public toilets1
 - Shelters0
-- Parks5
+- Parks8
 - Hospitals and clinics150
 
 Data source & OpenStreetMap tags
@@ -198,7 +198,7 @@ Data source & OpenStreetMap tags
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses
 
@@ -212,27 +212,27 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/)
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
-[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/#osm-places).
 
 ## Can the water point keep working through summer?
 
 Before choosing a water point, find out who will refill it and whether vendors can reach it during the busiest hour.
 
-[Plan a market visit](https://beattheheat.asia/cities/land-water-and-heat/?city=akola#market-water)
+[Plan a market visit](https://commonshade.asia/cities/land-water-and-heat/?city=akola#market-water)
 
 ## Vicious cycles the evidence ties to Akola
 
-### [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+### [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic)
 
-- Heatstroke and heat exhaustion [Heat action plans](https://beattheheat.asia/actions/#hap) (between Heatstroke and heat exhaustion and Health systems overwhelmed)
+- Heatstroke and heat exhaustion [Heat action plans](https://commonshade.asia/actions/#hap) (between Heatstroke and heat exhaustion and Health systems overwhelmed)
 
 In May 2026 more than 350 cases of heatstroke and heat-related illness were reported across Akola and Amravati, with outdoor workers among the worst affected. Source: [NewsX, 2026](https://www.newsx.com/regionals/heatwave-horror-in-vidarbha-over-350-heatstroke-cases-in-akola-amravati-labourer-dies-as-temperatures-cross-45c-217292/)
 
-Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe. [Follow it on the map](https://beattheheat.asia/story/#loop-clinic).
+Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe. [Follow it on the map](https://commonshade.asia/story/#loop-clinic).
 
 ## Who heat hits hardest here
 
-- [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
+- [Workers in heat-exposed jobs](https://commonshade.asia/who-is-at-risk/#workers)
 
 ## Already at work here
 
@@ -250,7 +250,7 @@ Listing does not imply partnership, affiliation or endorsement.
 
 ## The national picture
 
-Plans and law, warnings, rules for heat at work, cooling, money and other cities in India: [the India country snapshot](https://beattheheat.asia/countries/india/).
+Plans and law, warnings, rules for heat at work, cooling, money and other cities in India: [the India country snapshot](https://commonshade.asia/countries/india/).
 
 ## What to check locally
 
@@ -270,20 +270,20 @@ The district panel on this page describes the whole district. The city sits insi
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=akola)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=akola)
 
 ## Read on the newest pages
 
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 2 of the 14 newest pages name Akola. Each new page is shown, with what it says, or does not yet say, about this city, its region and its state. A line that names the state or the country is about a wider area, not this city.
 
-- [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- [The cooling trap](https://commonshade.asia/understand/cooling-trap/)
 - Amravati, in Maharashtra, turned a cool roof study into rules: its Cool Roof Bye-Laws 2025 require cool roofs on some new buildings and offer property tax rebates. The savings come from an analysis of what wide use could do; the account does not say how many roofs have been built. Source: [c40knowledgehub.org](https://www.c40knowledgehub.org/s/article/Scaling-urban-heat-resilience-Policy-driven-and-community-led-heat-action-in-Amravati-and-Chandrapur?language=en_US)
 
-- [From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
+- [From seed to plate](https://commonshade.asia/understand/food-and-agriculture/)
 - In a field study of weather-based crop insurance in Maharashtra, farmers ranked delay in getting the claim amount (46.66%) among their main constraints, and 73.33% said they lacked trust in the insurance companies. Source: [extensionjournal.com](https://www.extensionjournal.com/article/view/712/7-6-36)
 - Answering in Parliament in July 2026, the agriculture ministry listed Rs. 223.24 crore of PMFBY claims pending in Maharashtra, for crop damage caused by heavy rainfall, drought and hailstorms. Source: [sansad.in](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps)
 
-Not found yet: the checked lines on these pages do not name Akola, Vidarbha or Maharashtra. This describes the pages, not the place. [Heat and security](https://beattheheat.asia/heat-and-security/) · [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/) · [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/) · [Public finance and procurement](https://beattheheat.asia/fund/public-finance/) · [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/) · [Private capital and markets](https://beattheheat.asia/fund/private-capital/) · [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/) · [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/) · [How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/) · [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/) · [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/) · [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
+Not found yet: the checked lines on these pages do not name Akola, Vidarbha or Maharashtra. This describes the pages, not the place. [Heat and security](https://commonshade.asia/heat-and-security/) · [Corporate ESG and supply chains](https://commonshade.asia/understand/corporate-esg/) · [Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/) · [Public finance and procurement](https://commonshade.asia/fund/public-finance/) · [Banks, microfinance and regulators](https://commonshade.asia/fund/banks-regulators/) · [Private capital and markets](https://commonshade.asia/fund/private-capital/) · [A Livable Future, read for action](https://commonshade.asia/a-livable-future/) · [Assessing a city's heat risk](https://commonshade.asia/heat-risk-assessment/) · [How heat harms health, read for action](https://commonshade.asia/heat-health-risks/) · [Cooling India, read for action](https://commonshade.asia/cooling-investment-india/) · [Heat as an economic risk, read for action](https://commonshade.asia/heat-economic-risk/) · [Rising heat across Asia and the Pacific, read for action](https://commonshade.asia/rising-heat-rising-risk/)
 
 ## Company giving rules in India
 
@@ -296,26 +296,26 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** In India, heat protection is eligible through several Schedule VII items rather than one. A State Disaster Management Authority, which often leads the heat action plan, can be a CSR partner.
 
-[Prepare a CSR proposal for heat in India](https://beattheheat.asia/understand/csr/?c=in#prepare) · [Read India's rules](https://beattheheat.asia/understand/csr/#c-in) (9 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in India](https://commonshade.asia/understand/csr/?c=in#prepare) · [Read India's rules](https://commonshade.asia/understand/csr/#c-in) (9 more lines on the page). Not legal, tax or financial advice.
 
-**Find tools for this decision.** Official warnings, heat risk and cooler places in India: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=IN)
+**Find tools for this decision.** Official warnings, heat risk and cooler places in India: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://commonshade.asia/heat-tools/?country=IN)
 
-**Who is already working here.** Organisations whose listed heat work is in India, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=IN)
+**Who is already working here.** Organisations whose listed heat work is in India, by the part each plays. [The heat network](https://commonshade.asia/heat-network/?country=IN)
 
 ## What is moving here
 
 Developments in India tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
-- [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
-- [India lists heatwaves among notified disasters](https://beattheheat.asia/signals/#sig-india-heatwave-notified-disaster-2026) Adopted, original checked · latest development 4 August 2026
-- [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
-- [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
+- [About 61% of India's mapped health facilities sent in heat illness data in 2026](https://commonshade.asia/signals/#sig-india-heat-illness-reporting-2026) Finding · latest development 22 December 2026
+- [Scientists plan to map Hyderabad's hottest localities in summer 2027](https://commonshade.asia/signals/#sig-hyderabad-heat-mapping-2027) Announced, reported · latest development 9 December 2026
+- [A study finds India's humid heat rising faster than dry heat](https://commonshade.asia/signals/#sig-india-humid-heat-study-2026) Finding · latest development 8 December 2026
+- [A heat-tolerant hybrid rice line in IRRI's trials](https://commonshade.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
 
-[All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 29 for India on Signals](https://commonshade.asia/signals/?place=india) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -323,15 +323,15 @@ Gaps in the sources read so far for Akola. Each describes the record, not the ci
 
 - **What a checked study says heat costs here.** No checked estimate found yet for this city.
 - **Heat over time.** No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
-- **Heat action plans on file.** The [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) has no verified document for Akola itself yet. It holds 2 state-level plans for Maharashtra, which cover the city: [see the Maharashtra plans](https://beattheheat.asia/resources/heat-action-plans/india/?state=Maharashtra&level=state).
+- **Heat action plans on file.** The [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/) has no verified document for Akola itself yet. It holds 2 state-level plans for Maharashtra, which cover the city: [see the Maharashtra plans](https://commonshade.asia/resources/heat-action-plans/india/?state=Maharashtra&level=state).
 
-Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+Who is at risk across the region: [who is at risk](https://commonshade.asia/who-is-at-risk/) · the [heat network](https://commonshade.asia/heat-network/).
 
-[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+[Know a verified local study, plan, or dataset? Share it](https://commonshade.asia/join/)
 
 Does this page feel right for Akola?
 
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+If something is missing or not quite right, [please tell us](https://commonshade.asia/corrections/). People who know a place help keep it accurate.
 
 ## Sources & data credits
 
@@ -374,7 +374,7 @@ Show every source and credit
 - [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com
 - [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf) ca2013.com
 
-Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://commonshade.asia/sources/) · [How to cite this page](https://commonshade.asia/cite/)
 
 ---
-Human edition: https://beattheheat.asia/cities/akola/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/akola/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

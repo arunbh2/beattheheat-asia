@@ -1,6 +1,6 @@
 Title: Can people act on a warning?
-Address: https://beattheheat.asia/plan/investment/warnings/
-Updated: 2026-12-23
+Address: https://commonshade.asia/plan/investment/warnings/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Follow one heat warning to one protective action in six steps, find the earliest step not yet arranged, and draft an action protocol for local approval.
@@ -185,9 +185,9 @@ Before summer. Before the hottest day. After a loss.
 
 Picture a vendor at her stall through one hot season. It is an illustrative situation, not a place where all three of these are known to work together. Three kinds of protection could reach her, at three different times, and each is a different question with its own evidence.
 
-- **Before summer.** Prevention: is there shade over the stall when the sun is hottest and people are there? [Where does the shade fall when people need it?](https://beattheheat.asia/plan/field-check/#shade-time)
+- **Before summer.** Prevention: is there shade over the stall when the sun is hottest and people are there? [Where does the shade fall when people need it?](https://commonshade.asia/plan/field-check/#shade-time)
 - **Before the hottest day.** Forecast-based action: once a forecast is out, can anyone authorise, release and deliver help before the heat arrives? (this page)
-- **After a loss.** Financial protection: if the heat costs her a week's takings, would the cover she holds pay, and when? [Would the protection pay when the loss occurs?](https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/#pay-when)
+- **After a loss.** Financial protection: if the heat costs her a week's takings, would the cover she holds pay, and when? [Would the protection pay when the loss occurs?](https://commonshade.asia/paying-when-heat-strikes/insurance/tools/#pay-when)
 
 The three are kept apart on purpose: shade is not a payout, a payout is not early action, and early action is not compensation.
 
@@ -271,7 +271,7 @@ Seven of the nine come from high-income countries. A warning is only the start o
 
 A 2022 review found 11 evaluations worldwide and asked for more in low- and middle-income countries, and for studies that count illness as well as deaths. [International Journal of Biometeorology (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9283094/)
 
-[Open a blank sheet to print](https://beattheheat.asia/print/heat-check-warning-action/) · [An early action plan in Bangladesh, from protocol to activation](https://beattheheat.asia/paying-when-heat-strikes/#early-action-heat)
+[Open a blank sheet to print](https://commonshade.asia/print/heat-check-warning-action/) · [An early action plan in Bangladesh, from protocol to activation](https://commonshade.asia/paying-when-heat-strikes/#early-action-heat)
 
 ## Who was reached
 
@@ -293,7 +293,7 @@ Answer the six steps to see the earliest one not yet arranged.
 
 The protocol is built from the steps above and marked as a draft for local approval.
 
-[How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
+[How this assessment works](https://commonshade.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
 
 ## What the evidence connects
 
@@ -301,29 +301,29 @@ The protocol is built from the steps above and marked as a draft for local appro
 
 **What it does not show.** A record of one activation of a pre-established protocol. It does not establish what was delivered, that people received it, any protective action taken, a measured outcome, the original financing institution, or that the Society runs a standing heat forecasting or warning service.
 
-21 April 2024 (the trigger date in the activation notice). Source: [Bangladesh: Heatwave Early Action Protocol activation (EAP2023BD05, MDRBD032), 21 April 2024](https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa), IFRC and Bangladesh Red Crescent Society, 2024; activation notice: header table (EAP №, Operation №, Trigger date) and the activation overview. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-b02/).
+21 April 2024 (the trigger date in the activation notice). Source: [Bangladesh: Heatwave Early Action Protocol activation (EAP2023BD05, MDRBD032), 21 April 2024](https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa), IFRC and Bangladesh Red Crescent Society, 2024; activation notice: header table (EAP №, Operation №, Trigger date) and the activation overview. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/ev4a-b02/).
 
-What else is recorded about heat in Bangladesh? [Bangladesh country page](https://beattheheat.asia/countries/bangladesh/)
+What else is recorded about heat in Bangladesh? [Bangladesh country page](https://commonshade.asia/countries/bangladesh/)
 
-About [Heat early warning service](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/)
+About [Heat early warning service](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000122/)
 
 ### South Korea's heat warning system was studied against deaths in seven cities.
 
 **What it does not show.** No evidence of fewer deaths overall; results differ by group. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.
 
-2009 to 2014. Source: [The use of a quasi-experimental study on the mortality effect of a heat wave warning system in Korea](https://europepmc.org/article/PMC/PMC6617315), International Journal of Environmental Research and Public Health, 2019; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-05/).
+2009 to 2014. Source: [The use of a quasi-experimental study on the mortality effect of a heat wave warning system in Korea](https://europepmc.org/article/PMC/PMC6617315), International Journal of Environmental Research and Public Health, 2019; abstract. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/h63c-05/).
 
-Some studies found fewer deaths and others found none avoided. How do they compare? [The studies, side by side](https://beattheheat.asia/plan/investment/warnings/#do-warnings-save-lives)
+Some studies found fewer deaths and others found none avoided. How do they compare? [The studies, side by side](https://commonshade.asia/plan/investment/warnings/#do-warnings-save-lives)
 
-About [Heat early warning service](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/)
+About [Heat early warning service](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000122/)
 
 ### Heat alerts in 2,817 United States counties were studied against deaths and hospital stays among older people.
 
 **What it does not show.** An association in one country among older insured people; hospital stays may rise because more people seek care. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.
 
-2006 to 2016. Source: [Effectiveness of heat alerts in 2,817 counties of the United States](https://europepmc.org/article/PMC/PMC11549953), Environment International, 2021; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-01/).
+2006 to 2016. Source: [Effectiveness of heat alerts in 2,817 counties of the United States](https://europepmc.org/article/PMC/PMC11549953), Environment International, 2021; abstract. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/h63c-01/).
 
-Who gets the message, and cannot act on it? [Follow a warning from alert to action](https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when)
+Who gets the message, and cannot act on it? [Follow a warning from alert to action](https://commonshade.asia/plan/investment/warnings/#who-does-what-by-when)
 
 ---
-Human edition: https://beattheheat.asia/plan/investment/warnings/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/plan/investment/warnings/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

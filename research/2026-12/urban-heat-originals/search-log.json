@@ -1,0 +1,47 @@
+{
+ "about": "Second search for evaluations of heat action plans and heat warnings, 29 December 2026. Titles and abstracts only, in English-language records as the service returns them. It shows what this search found, not that no evaluation exists.",
+ "searches": [
+  {
+   "date": "2026-12-29",
+   "where": "Europe PMC",
+   "query": "(TITLE_ABS:\"heat action plan\" OR TITLE_ABS:\"heat health action plan\" OR TITLE_ABS:\"heat-health action plan\" OR TITLE_ABS:\"heat warning system\" OR TITLE_ABS:\"heat early warning\" OR TITLE_ABS:\"heat health warning\") AND (TITLE_ABS:effectiveness OR TITLE_ABS:evaluation OR TITLE_ABS:\"interrupted time series\" OR TITLE_ABS:\"difference-in-differences\" OR TITLE_ABS:avoided) AND FIRST_PDATE:[2015-01-01 TO 2026-12-29]",
+   "hits": 26,
+   "note": "Evaluations of warnings and plans; those new to the site were compared with the evidence map."
+  },
+  {
+   "date": "2026-12-29",
+   "where": "Europe PMC",
+   "query": "(TITLE_ABS:\"heat action plan\" OR TITLE_ABS:\"heat warning\" OR TITLE_ABS:\"heat early warning\" OR TITLE_ABS:\"heat-health\") AND (TITLE_ABS:evaluation OR TITLE_ABS:effectiveness OR TITLE_ABS:\"interrupted time series\") AND (TITLE_ABS:Africa OR TITLE_ABS:\"Middle East\" OR TITLE_ABS:Brazil OR TITLE_ABS:Mexico OR TITLE_ABS:Argentina OR TITLE_ABS:\"Latin America\" OR TITLE_ABS:Pakistan OR TITLE_ABS:Bangladesh OR TITLE_ABS:Nepal OR TITLE_ABS:Vietnam OR TITLE_ABS:Thailand)",
+   "hits": 7,
+   "note": "None evaluates a plan in a low- or middle-income country beyond those already listed."
+  },
+  {
+   "date": "2026-12-29",
+   "where": "Europe PMC",
+   "query": "(TITLE_ABS:\"cooling centre\" OR TITLE_ABS:\"cooling center\" OR TITLE_ABS:\"cooling centers\" OR TITLE_ABS:\"cooling centres\") AND (TITLE_ABS:mortality OR TITLE_ABS:effectiveness OR TITLE_ABS:evaluation)",
+   "hits": 22,
+   "note": "A 2026 evaluation from Japan noted for a later reading."
+  },
+  {
+   "date": "2026-12-29",
+   "where": "Europe PMC",
+   "query": "(TITLE_ABS:\"heat action plan\" OR TITLE_ABS:\"heat-health action plan\" OR TITLE_ABS:\"heat health action plan\" OR TITLE_ABS:\"heat warning\" OR TITLE_ABS:\"heat warnings\" OR TITLE_ABS:\"heat alert\" OR TITLE_ABS:\"heat alerts\" OR TITLE_ABS:\"heatwave early warning\" OR TITLE_ABS:\"heat early warning\") AND (TITLE_ABS:Africa OR TITLE_ABS:Ghana OR TITLE_ABS:Nigeria OR TITLE_ABS:Kenya OR TITLE_ABS:\"South Africa\" OR TITLE_ABS:Morocco OR TITLE_ABS:Tunisia OR TITLE_ABS:Egypt OR TITLE_ABS:Algeria OR TITLE_ABS:Senegal OR TITLE_ABS:\"Burkina Faso\" OR TITLE_ABS:Niger OR TITLE_ABS:Ethiopia) AND FIRST_PDATE:[2010-01-01 TO 2026-12-29]",
+   "hits": 6,
+   "note": "None of these measures what a plan or warning changed in deaths or illness."
+  },
+  {
+   "date": "2026-12-29",
+   "where": "Europe PMC",
+   "query": "(TITLE_ABS:\"heat action plan\" OR TITLE_ABS:\"heat-health action plan\" OR TITLE_ABS:\"heat health action plan\" OR TITLE_ABS:\"heat warning\" OR TITLE_ABS:\"heat warnings\" OR TITLE_ABS:\"heat alert\" OR TITLE_ABS:\"heat alerts\" OR TITLE_ABS:\"heatwave early warning\" OR TITLE_ABS:\"heat early warning\") AND (TITLE_ABS:\"Middle East\" OR TITLE_ABS:Iran OR TITLE_ABS:Iraq OR TITLE_ABS:Kuwait OR TITLE_ABS:\"Saudi Arabia\" OR TITLE_ABS:Qatar OR TITLE_ABS:Jordan OR TITLE_ABS:Israel OR TITLE_ABS:Lebanon OR TITLE_ABS:Turkey OR TITLE_ABS:\"United Arab Emirates\") AND FIRST_PDATE:[2010-01-01 TO 2026-12-29]",
+   "hits": 3,
+   "note": "None of these measures what a plan or warning changed in deaths or illness."
+  },
+  {
+   "date": "2026-12-29",
+   "where": "Europe PMC",
+   "query": "(TITLE_ABS:\"heat action plan\" OR TITLE_ABS:\"heat-health action plan\" OR TITLE_ABS:\"heat health action plan\" OR TITLE_ABS:\"heat warning\" OR TITLE_ABS:\"heat warnings\" OR TITLE_ABS:\"heat alert\" OR TITLE_ABS:\"heat alerts\" OR TITLE_ABS:\"heatwave early warning\" OR TITLE_ABS:\"heat early warning\") AND (TITLE_ABS:\"Latin America\" OR TITLE_ABS:Brazil OR TITLE_ABS:Mexico OR TITLE_ABS:Argentina OR TITLE_ABS:Chile OR TITLE_ABS:Colombia OR TITLE_ABS:Peru OR TITLE_ABS:Paraguay OR TITLE_ABS:Ecuador OR TITLE_ABS:Uruguay OR TITLE_ABS:Bolivia) AND FIRST_PDATE:[2010-01-01 TO 2026-12-29]",
+   "hits": 2,
+   "note": "None of these measures what a plan or warning changed in deaths or illness."
+  }
+ ]
+}

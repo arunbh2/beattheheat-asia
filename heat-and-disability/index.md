@@ -1,6 +1,6 @@
 Title: Disability and extreme heat: pathways, evidence and what can change
-Address: https://beattheheat.asia/heat-and-disability/
-Updated: 2026-11-30
+Address: https://commonshade.asia/heat-and-disability/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > How extreme heat reaches persons with disabilities through the body, warnings, cool places, power, devices, homes, care and income, what the evidence shows and how far it travels, and what each institution can change.
@@ -279,7 +279,7 @@ Questions a city, NGO or care provider can work through before a hot season. The
 - Did persons with disabilities or their organisations help choose and check this place?
 - Is there a way to report a barrier, and does someone fix it?
 
-[Open the printable check](https://beattheheat.asia/heat-and-disability/check/)
+[Open the printable check](https://commonshade.asia/heat-and-disability/check/)
 
 ## Before a hot season: questions to talk through
 
@@ -326,18 +326,18 @@ For a person who relies on power, devices or support, to talk through with a car
 
 ## Across Common Shade
 
-- [Who heat hits hardest: persons with disabilities or long-term illnessthe short profile, with what helps](https://beattheheat.asia/who-is-at-risk/#disability)
-- [Care that continues through heatwhen home support and services close](https://beattheheat.asia/care-through-heat/)
-- [When home is also the workplaceheat indoors, power and recovery](https://beattheheat.asia/home-is-also-the-workplace/)
-- [Rest without losing incomepay, permission and accommodation at work](https://beattheheat.asia/rest-without-losing-income/)
-- [Evidence mapthe studies, with what each measured and how far it travels](https://beattheheat.asia/evidence-map/#ev-clinic)
-- [Plan a response, step 6the equity and accommodation check](https://beattheheat.asia/plan/#plan-step-6)
-- [Who could help a householdallowances and support through a hot season](https://beattheheat.asia/social-protection/)
-- [The wet-bulb wallwhy no single heat limit applies to everyone](https://beattheheat.asia/wet-bulb-wall/)
+- [Who heat hits hardest: persons with disabilities or long-term illnessthe short profile, with what helps](https://commonshade.asia/who-is-at-risk/#disability)
+- [Care that continues through heatwhen home support and services close](https://commonshade.asia/care-through-heat/)
+- [When home is also the workplaceheat indoors, power and recovery](https://commonshade.asia/home-is-also-the-workplace/)
+- [Rest without losing incomepay, permission and accommodation at work](https://commonshade.asia/rest-without-losing-income/)
+- [Evidence mapthe studies, with what each measured and how far it travels](https://commonshade.asia/evidence-map/#ev-clinic)
+- [Plan a response, step 6the equity and accommodation check](https://commonshade.asia/plan/#plan-step-6)
+- [Who could help a householdallowances and support through a hot season](https://commonshade.asia/social-protection/)
+- [The wet-bulb wallwhy no single heat limit applies to everyone](https://commonshade.asia/wet-bulb-wall/)
 
 ## Corrections
 
-Corrections are welcome. If something here is wrong, missing or worded in a way that does not fit, tell us through the join form. [Send a correction](https://beattheheat.asia/join/) · [Corrections](https://beattheheat.asia/corrections/)
+Corrections are welcome. If something here is wrong, missing or worded in a way that does not fit, tell us through the join form. [Send a correction](https://commonshade.asia/join/) · [Corrections](https://commonshade.asia/corrections/)
 
 ---
-Human edition: https://beattheheat.asia/heat-and-disability/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-and-disability/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

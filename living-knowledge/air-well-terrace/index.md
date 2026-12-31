@@ -1,11 +1,11 @@
 Title: Air wells in terraced houses: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/air-well-terrace/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/air-well-terrace/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A six-month field measurement in one single-storey terraced house in Malaysia found air-well and test-room temperatures of roughly 27.5 to 30.9 °C with humidity above 70%. The authors conclude the minimum opening rule is less effective than intended.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Air wells in terraced houses
 
@@ -25,7 +25,7 @@ The house's air well (an open shaft through the house) was monitored with temper
 
 **Heat type**: Humid heat
 
-**Family**: [Courtyards and air wells](https://beattheheat.asia/living-knowledge/family/courtyards-air-wells/)
+**Family**: [Courtyards and air wells](https://commonshade.asia/living-knowledge/family/courtyards-air-wells/)
 
 **Knowledge category**: Local adaptation. A modern terraced house using an air well, a feature with a long history in the region's shophouses; studied as a current design, not as a tradition.
 
@@ -91,29 +91,29 @@ The sources for this practice do not describe who can or cannot use it, such as 
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Ask in procurement for measured indoor temperatures and maintenance plans; involve residents in design.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Ask in procurement for measured indoor temperatures and maintenance plans; involve residents in design.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Keep and pass on local skills; get qualified structural, fire and moisture checks before retrofits.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Keep and pass on local skills; get qualified structural, fire and moisture checks before retrofits.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Not usually the decision-maker.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Not usually the decision-maker.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Ask about home heat at visits, especially for older and ill people.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Ask about home heat at visits, especially for older and ill people.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://beattheheat.asia/living-knowledge/courtyards-lanes/)
+- Analogue [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://commonshade.asia/living-knowledge/courtyards-lanes/)
 **What matches:** Both open the middle of a building or block to the sky so warm air can leave and light can enter.
 
 **What differs:** Dry heat in old Bikaner; humid heat in a Malaysian terrace. Bikaner's effect is described, not measured; the Malaysian air well was measured for six months. The Malaysian study found the minimum opening rule less effective than intended in humid, still air.
@@ -122,7 +122,7 @@ Each link says what matches, what differs, and what to test before learning from
 
 Common Shade's comparison of the two records' own fields and sources.
 
-- Analogue [The malqaf, Egypt's windcatcher, in old Cairene houses](https://beattheheat.asia/living-knowledge/egypt-malqaf/)
+- Analogue [The malqaf, Egypt's windcatcher, in old Cairene houses](https://commonshade.asia/living-knowledge/egypt-malqaf/)
 **What matches:** Both move air through a house by its form, without fans.
 
 **What differs:** The malqaf catches wind above the roof and brings it down in dry heat; an air well in a Malaysian terraced house lets air move through a house in humid heat. The malqaf evidence is airflow in a wind tunnel model; the air well was measured for six months in one house.
@@ -137,7 +137,7 @@ Common Shade's comparison of the two records' own fields and sources.
 
 ## Related on Common Shade
 
-- [Courtyards and open air wells](https://beattheheat.asia/solutions/#passive_courtyard_airwell) (solutions library: performance evidence)
+- [Courtyards and open air wells](https://commonshade.asia/solutions/#passive_courtyard_airwell) (solutions library: performance evidence)
 
 ## Sources
 
@@ -149,17 +149,17 @@ Field measurement in one house over six months. Malaysia (one single-storey terr
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- How do passive cooling and air conditioning compare?[Read the cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- How do passive cooling and air conditioning compare?[Read the cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/air-well-terrace/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/air-well-terrace/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

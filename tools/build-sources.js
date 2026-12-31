@@ -7,8 +7,9 @@
 
    Generated: add sources in data.js, not on the page.
    ========================================================== */
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), vm = require("vm");
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 const src = fs.readFileSync(path.join(ROOT, "data.js"), "utf8");
 const names = [...src.matchAll(/^const ([A-Z][A-Z0-9_]*)\s*=/gm)].map(m => m[1]);
 const ctx = {}; vm.createContext(ctx);
@@ -31,7 +32,7 @@ const KIND = k => /^ORG/.test(k) ? "org" : /^LIVE_/.test(k) ? "data" : "ref";
 const items = new Map();   // normalised url -> { url, label, kinds:Set, where:Set }
 const norm = u => u.replace(/^http:/, "https:").replace(/#.*$/, "").replace(/\/$/, "");
 const domainOf = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
-const SKIP = /creativecommons\.org|opensource\.org\/license|beattheheat\.asia(?!\/resources\/guidance\/)|commonshade\.|forms\.(office|cloud\.microsoft)|goatcounter|fonts\.(googleapis|gstatic)/;
+const SKIP = new RegExp(String.raw`creativecommons\.org|opensource\.org\/license|${ORIGIN.OWN_RE}(?!\/resources\/guidance\/)|commonshade\.|forms\.(office|cloud\.microsoft)|goatcounter|fonts\.(googleapis|gstatic)`);
 function add(url, label, kind, where, order, extra) {
   if (typeof url !== "string" || !/^https?:\/\//.test(url) || SKIP.test(url)) return;
   const k = norm(url); let it = items.get(k);
@@ -74,9 +75,12 @@ const PAGES_HTML = { "index.html": "Home page", "news/index.html": "Heat in the 
   "heat-economy/index.html": "The heat economy", "heat-economy/businesses/index.html": "The heat economy: businesses", "heat-economy/money/index.html": "The heat economy: money and support",
   "heat-economy/opportunities/index.html": "The heat economy: what could come up", "heat-economy/conditions/index.html": "The heat economy: what makes markets work",
   "lancet-countdown-2026/index.html": "Lancet Countdown 2026, in plain language", "how-heat-is-reported/index.html": "How heat is reported" };
+// "What the evidence connects" reaches a page after this list is made, so its links are read from the block itself
+const EC = require("./build-evidence-connects.js"), ecBy = EC.published(), ecOn = EC.plan(EC.manifest(), ecBy);
 for (const [f, where] of Object.entries(PAGES_HTML)) {
   if (!fs.existsSync(path.join(ROOT, f))) continue;
-  const t = fs.readFileSync(path.join(ROOT, f), "utf8").replace(/<!--csn-->[\s\S]*?<!--\/csn-->/g, "");   // the shared header and footer (official channels) are not citations
+  const slug = f.replace(/\/?index\.html$/, "");
+  const t = (fs.readFileSync(path.join(ROOT, f), "utf8").replace(EC.BLOCK, "\n") + (ecOn[slug] ? EC.block(ecOn[slug], ecBy, slug) : "")).replace(/<!--csn-->[\s\S]*?<!--\/csn-->/g, "");   // the shared header and footer (official channels) are not citations
   for (const m of t.matchAll(/<a [^>]*href="(https?:\/\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/g)) add(decodeHtml(m[1]), decodeHtml(m[2].replace(/<[^>]+>/g, "")).replace(/\(opens in a new tab\)|↗/g, ""), "ref", where);
 }
 const DATA_TOOLS = [

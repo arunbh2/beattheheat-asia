@@ -19,8 +19,10 @@ function mapIds() {
     actors: new Set([...D.ORGANISATIONS.map(x => "org-" + x.id), ...D.INSTITUTIONS.map(x => "inst-" + x.id)]),
     cities: new Set(D.LIVE_CITIES.map(x => "city-" + x.id)) };
 }
-const COUNTRIES = ["bangladesh", "bhutan", "cambodia", "india", "indonesia", "lao-pdr", "malaysia", "maldives", "myanmar", "nepal", "pakistan", "philippines", "singapore", "sri-lanka", "thailand", "timor-leste", "viet-nam"];
-const placeOk = p => /^city-/.test(p) ? null : /^country-/.test(p) ? COUNTRIES.includes(p.slice(8)) : /^region-(south-asia|southeast-asia|asia|global)$/.test(p);
+// a record's place is a city with live data, a country the evidence covers, or a region: the list is data/site/coverage.json
+const COVER = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "coverage.json"), "utf8"));
+const COUNTRIES = COVER.regions.flatMap(r => r.countries.map(c => c.slug)), REGIONS = [...COVER.regions, ...COVER.wider].map(r => "region-" + r.id);
+const placeOk = p => /^city-/.test(p) ? null : /^country-/.test(p) ? COUNTRIES.includes(p.slice(8)) : REGIONS.includes(p);
 
 const readDir = d => fs.existsSync(d) ? fs.readdirSync(d).filter(f => f.endsWith(".json") && !f.startsWith("_") && f !== "link-check.json")
   .flatMap(f => { const v = JSON.parse(fs.readFileSync(path.join(d, f), "utf8")); return (Array.isArray(v) ? v : [v]).map(r => ({ ...r, _file: f })); }) : [];
@@ -47,7 +49,7 @@ function check(records, kb, opts = {}) {
     if (r.checked && !/^\d{4}-\d{2}-\d{2}$/.test(r.checked)) hold.push("checked must be YYYY-MM-DD");
     (r.cycles || []).forEach(x => ids.cycles.has(x) || hold.push(`unknown cycle ${x}`));
     (r.levers || []).forEach(x => ids.levers.has(x) || hold.push(`unknown lever ${x}`));
-    (r.places || []).forEach(x => { const ok = placeOk(x); if (ok === null ? !ids.cities.has(x) : !ok) hold.push(`unknown place ${x}`); });
+    (r.places || []).forEach(x => { const ok = placeOk(x); if (ok === null ? !ids.cities.has(x) : !ok) hold.push(`unknown place ${x} (a new country or region is added in data/site/coverage.json)`); });
     if (r.type === "role") { if (!ids.actors.has(r.actor) && !all.has(r.actor)) hold.push(`unknown actor ${r.actor}`); if (!ids.levers.has(r.lever)) hold.push(`unknown lever ${r.lever}`);
       if (T && !T.roles.includes(r.role)) hold.push(`role must be one of ${T.roles.join(", ")}`); }
     if (r.type === "funding" && T) { if (!T.instruments.includes(r.instrument)) hold.push(`instrument must be one of ${T.instruments.join(", ")}`);

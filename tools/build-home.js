@@ -10,7 +10,7 @@
    Run by tools/build-static.js before the shared header and footer go on (tools/build-nav.js), or alone. */
 "use strict";
 const fs = require("fs"), path = require("path"), vm = require("vm");
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 const T = require("./home-text.js");
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -76,8 +76,15 @@ module.exports = function buildHome() {
   // the way on from the opening: jump links to the bands below (the Heat Clock strip, when on, is the day's own shortcut)
   const CLOCK_SW = !!(T.CLOCK && T.CLOCK.on);
   const jump = `<nav class="hp-jump" aria-label="${esc(T.OPEN.jumpK)}"><div class="hp-in"><ul>${T.OPEN.jump(CLOCK_SW).filter(([id]) => !(CLOCK_SW && id === "day")).map(([id, t]) => `<li>${a("#" + id, esc(t), "", "jump")}</li>`).join("")}</ul>
-<p class="hp-intro">${esc(T.OPEN.line)} ${esc(T.OPEN.sub)}</p>
+<p class="hp-intro">${esc(T.OPEN.line)} ${esc(T.OPEN.sub)} ${esc(T.OPEN.cover)} ${a(T.OPEN.coverGo[0], esc(T.OPEN.coverGo[1]), "", "coverage")}</p>
 <ul class="hp-try"><li>${esc(T.OPEN.tryK)}</li>${T.OPEN.tries.map(([t, u]) => `<li>${a(u, esc(t), "", "try")}</li>`).join("")}${T.OPEN.ways.map(([u, t]) => `<li>${a(u, esc(t) + arrow, "hp-arrow", "way")}</li>`).join("")}</ul></div></nav>`;
+
+  // the wider picture: how a warming planet reaches everyday life, then on to the map and the evidence. Every consequence a
+  // strand follows must be on the map; words, sources and the gate are tools/planet-text.js (shared with llms-full.txt)
+  const PT = require("./planet-text.js");
+  PT.W.strands.forEach(s => { s[4].forEach((id, i, ids) => { if (!CNS.get(id)) throw new Error(`build-home: the wider picture follows ${id}, which is not a consequence on the map (tools/planet-text.js)`);
+    if (i && !LINKS.some(l => l[0] === ids[i - 1] && l[1] === id)) throw new Error(`build-home: the wider picture joins ${ids[i - 1]} to ${id}, which the map does not (tools/planet-text.js)`); }); });
+  const wider = PT.html(a);
 
   // a band's head
   const head = (id, B, more) => `<div class="hp-head"><p class="hp-k">${esc(B.k)}</p><h2 class="hp-h" id="${id}-h">${esc(B.h)}</h2>${B.lede ? `<p class="hp-lede">${esc(B.lede)}</p>` : ""}${more || ""}</div>`;
@@ -139,7 +146,8 @@ ${c2c}
 <div class="hp-routes">${routes.map(r => `<section class="hp-route" aria-labelledby="hp-r-${r.id}"><h3 id="hp-r-${r.id}">${esc(r.h)}</h3><p>${esc(r.p)}</p>
 <p class="hp-route__go">${a(r.lead[0], esc(r.lead[1]) + arrow, "hp-arrow", "do-" + r.id)}</p><ul>${r.more.map(([u, t]) => `<li>${a(u, esc(t), "", "do-" + r.id)}</li>`).join("")}</ul></section>`).join("")}</div>
 <p class="hp-my">${a(T.DO.my.href, esc(T.DO.my.t), "", "do-my")}: ${esc(T.DO.my.p)}</p>${(w => w ? `
-<p class="hp-my">${a(w.href, esc(w.t), "", "do-changing")} ${esc(w.p)}</p>` : "")(require("./build-what-is-changing.js").invite())}
+<p class="hp-my">${a(w.href, esc(w.t), "", "do-changing")} ${esc(w.p)}</p>` : "")(require("./build-what-is-changing.js").invite())}${(l => l.length ? `
+<p class="hp-my">${esc(T.DO.village.k)} ${l.map(([u, t]) => a(u, esc(t), "", "do-village")).join(" · ")}</p>` : "")(T.DO.village.links.filter(x => require("./nav-data.js").shows(x[0])))}
 </div></section>`;
 
   // 5. how far the evidence goes: the evidence map's studies by kind, and the word-for-word source check
@@ -214,18 +222,17 @@ ${goRow}
   // machine-readable: the site and the dataset, with counts from the build
   const ld = [
     { "@context": "https://schema.org", "@type": "WebSite", name: "Common Shade", alternateName: "BeatTheHeat.Asia", url: `${SITE}/`, description: T.META.desc, inLanguage: "en" },
-    { "@context": "https://schema.org", "@type": "Dataset", name: "Common Shade: a systems map of extreme heat in Asia",
-      description: `A sourced, open systems map of extreme heat in South and Southeast Asia: ${nums.systems} systems, ${nums.consequences} consequences and the links between them, ${nums.loops} vicious cycles, ${nums.levers} actions that could break them, ${n(C.solutions)} solutions, ${n(C.sources)} sources and ${n(C.studies)} graded studies. Every claim links to its published source.`,
+    { "@context": "https://schema.org", "@type": "Dataset", name: "Common Shade: a systems map of extreme heat",
+      description: `A sourced, open systems map of extreme heat: ${nums.systems} systems, ${nums.consequences} consequences and the links between them, ${nums.loops} vicious cycles, ${nums.levers} actions that could break them, ${n(C.solutions)} solutions, ${n(C.sources)} sources and ${n(C.studies)} graded studies. Every claim links to its published source. ${T.OPEN.cover}`,
       url: `${SITE}/`, keywords: ["extreme heat", "heatwave", "heat action plan", "climate adaptation", "systems map", "urban heat", "heat health", "South Asia", "Southeast Asia"],
       spatialCoverage: { "@type": "Place", name: "South and Southeast Asia" }, isAccessibleForFree: true, license: "https://creativecommons.org/licenses/by/4.0/",
       copyrightNotice: "© Common Shade contributors", inLanguage: "en", creator: { "@type": "Organization", name: "Common Shade", url: `${SITE}/` },
       distribution: [{ "@type": "DataDownload", encodingFormat: "text/plain", contentUrl: `${SITE}/llms-full.txt` }, { "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: `${SITE}/evidence-map/studies.csv` }] }];
 
   // the homepage's ids: anything else in the address belonged to the old single-page homepage and now lives at /story/
-  const IDS = ["main", "scale", "sectors", "do", "heat-finance-lab", "climate-to-capital", "evidence", "day"];
+  const IDS = ["main", PT.W.id, "scale", "sectors", "do", "heat-finance-lab", "climate-to-capital", "evidence", "day"];
   // the saved-work question, written once in tools/home-my.js and inlined as text, so the check runs the same code
   const MYW = require("./home-my.js").work.toString().replace(/\n\s*/g, "");
-  const GC = (D.SITE_ANALYTICS || {}).goatcounter || "";
   const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -249,7 +256,8 @@ ${ld.map(j => `<script type="application/ld+json">${JSON.stringify(j)}</script>`
 <main id="main" class="hp">
 ${open}
 ${jump}
-${strip}${doBand}
+${strip}${wider}
+${doBand}
 ${sectors}
 ${scale}
 ${evidence}
@@ -272,7 +280,6 @@ function mark(){if(a)W(get,function(y){a.classList.toggle("is-back",!!y)},ps)}
 mark();addEventListener("pageshow",function(e){if(e.persisted)mark()});addEventListener("storage",mark);
 var d=document.querySelector("[data-hp-open]");if(d&&matchMedia("(min-width: 960px)").matches)d.open=true;
 })();</script>${clockLoad}${LIV ? LIV.loader : ""}
-${GC ? `<script>addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.dataset.goatcounter="https://${GC}.goatcounter.com/count";document.head.appendChild(s)})</script>` : ""}
 </body>
 </html>
 `;

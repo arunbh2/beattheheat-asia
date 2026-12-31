@@ -1,11 +1,11 @@
 Title: Umbrellas, shade and shifted hours among farmers in Nepal's Terai: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/terai-farm-hours/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/terai-farm-hours/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Farmers in Bardiya and Banke, in Nepal's Terai, almost all wore broad-brimmed hats or used umbrellas in the fields. Most heat-stressed farmers rested in shade and slowed down; about two-thirds had rescheduled working shifts, and over four in five wanted to work early morning and 
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Umbrellas, shade and shifted hours among farmers in Nepal's Terai
 
@@ -25,7 +25,7 @@ A household survey on heat and cold stress, productivity and adaptation. Many ho
 
 **Heat type**: Humid heat
 
-**Family**: [Moving tasks out of the hottest hours](https://beattheheat.asia/living-knowledge/family/shifting-time/)
+**Family**: [Moving tasks out of the hottest hours](https://commonshade.asia/living-knowledge/family/shifting-time/)
 
 **Knowledge category**: Local adaptation. Adaptation measures farmers reported in a household survey; no claim of tradition.
 
@@ -103,29 +103,29 @@ Each line comes from one of this record's checked claims. A group not listed her
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Support shelter and water for livestock in heat without shifting work onto women and children.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Support shelter and water for livestock in heat without shifting work onto women and children.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Provide water points for animals and people in rural areas.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Provide water points for animals and people in rural areas.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Build ventilated sheds with fire safety.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Build ventilated sheds with fire safety.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Protect farm workers' hours and pay in heat.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Protect farm workers' hours and pay in heat.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Reach farm workers with heat advice.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Reach farm workers with heat advice.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Not usually relevant.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Not usually relevant.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Working in cooler hours](https://beattheheat.asia/living-knowledge/work-timing/)
+- Analogue [Working in cooler hours](https://commonshade.asia/living-knowledge/work-timing/)
 **What matches:** Both move outdoor work to early morning and evening on hot days.
 
 **What differs:** Terai farm households set their own hours and hire labourers; the earlier record includes employed and informal workers whose hours others set. Both rest on reports; neither measured heat exposure.
@@ -148,18 +148,18 @@ Household survey of farmers. Wards of Gulariya municipality, Bardiya district, a
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- Where does heat enter food and farming?[Follow food from seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
-- What else is documented for heat in Nepal?[Read the Nepal heat snapshot](https://beattheheat.asia/countries/nepal/)
+- Where does heat enter food and farming?[Follow food from seed to plate](https://commonshade.asia/understand/food-and-agriculture/)
+- What else is documented for heat in Nepal?[Read the Nepal heat snapshot](https://commonshade.asia/countries/nepal/)
 
-Terms used for this record in the Heat Taxonomy: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/terai-farm-hours/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/terai-farm-hours/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// The newest pages, 100x (briefs/new-pages-100x-prompt.md), Phase 2c: the report pages (a-livable-future,
+// The newest pages, 100x, Phase 2c: the report pages (a-livable-future,
 // heat-risk-assessment, heat-health-risks, cooling-investment-india, heat-economic-risk, rising-heat-rising-risk) already
 // read the reports themselves. What this batch adds: the IMF moved both working papers' full texts to new addresses
 // (the addresses first staged now answer "not found"), so the lines held on /heat-economic-risk/ until the full text
@@ -31,5 +31,5 @@ const out = Object.entries(SRC).map(([id, [title, publisher, year, kind, url, do
 });
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(prevF, JSON.stringify(out, null, 1) + "\n");
-fs.writeFileSync(path.join(OUT, "README.md"), `# ${BATCH}\n\nThe IMF working papers read on /heat-economic-risk/, staged again at their current addresses (Phase 2 of briefs/new-pages-100x-prompt.md) by research/2026-12/new-pages-100x/stage-reports.js. Run verify-sources.yml with month ${BATCH}. Not published from the inbox.\n`);
+fs.writeFileSync(path.join(OUT, "README.md"), `# ${BATCH}\n\nThe IMF working papers read on /heat-economic-risk/, staged again at their current addresses by research/2026-12/new-pages-100x/stage-reports.js. Run verify-sources.yml with month ${BATCH}. Not published from the inbox.\n`);
 console.log(`staged ${out.length} sources in data/inbox/${BATCH}/ (${out.reduce((n, r) => n + r.expect.length, 0)} terms)`);

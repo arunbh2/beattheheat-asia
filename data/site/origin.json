@@ -1,0 +1,8 @@
+{
+ "canonical": "https://commonshade.asia",
+ "api": "https://api.commonshade.asia",
+ "identifiers": "https://beattheheat.asia",
+ "contact": "hello@beattheheat.asia",
+ "own": ["beattheheat.asia", "commonshade.asia", "commonshade.org", "beattheheat.in"],
+ "note": "canonical is the one address pages, the sitemap, feeds, share links and the open files are written with; change it here, run the build, and nothing else is edited by hand. identifiers is the namespace of ids already published (heat taxonomy IRIs, feed entry ids, calendar UIDs, dataset ids) and never changes, so nothing cited or downloaded earlier is given a second name. own lists the domains the site answers on, so it is never cited to itself. See docs/site-origin.md."
+}

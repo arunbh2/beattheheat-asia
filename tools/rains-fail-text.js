@@ -8,7 +8,8 @@ const PAGE = {
   title: "When the rains fail", desc: "What changed first: the rain, the water, the crops, or what a family could afford? A guide to following a dry season without assuming that drought explains it all.",
   eyebrow: "Land, water and livelihoods", lede: "The rain has returned. Why is the family still selling animals?",
   open: "Rain can come back in a week. A crop takes a season, a herd takes years, and a loan has its own dates. So it helps to keep three questions apart, and to leave room for the answer to be something other than drought.",
-  go: "Understand what changed", ask: "Ask a better question", field: "Plan a visit"
+  go: "Understand what changed", ask: "Ask a better question", field: "Plan a visit",
+  know: "Already know the problem?", straight: [["/when-the-rains-fail/cluster-plan/", "Plan a village meeting"], ["/when-the-rains-fail/who-can-act/", "Money or feed is late"], ["/plan/will-it-work-here/", "Test a tank, store or pump"], ["/when-the-rains-fail/recovery/", "Check who still goes without"]]
 };
 // ---- three layers ----
 const LAYERS = { h: "Three things that can change at different times", lede: "They often get one name: drought. Each has its own clock, and each is checked in a different way.", items: [
@@ -98,6 +99,8 @@ const ROUTES = { h: "Where to go from here", items: [
   { t: "Will it work here?", p: "A tank, a fodder bank, a women’s food business or a solar pump: what has to be true first?", u: "/plan/will-it-work-here/" },
   { t: "Can the money reach the right people in time?", p: "Follow a made-up family through two dry seasons, and see what one late payment does.", u: URL + "money-in-time/" },
   { t: "Who can act?", p: "Which part is missing, which office to ask, and what paper shows that help arrived.", u: URL + "who-can-act/" },
+  { t: "What can we agree today?", p: "One village problem, one next step, and what to leave out of the plan for now.", u: URL + "cluster-plan/" },
+  { t: "Who is still going without?", p: "The bill is paid and the work is done. Count again, hamlet by hamlet.", u: URL + "recovery/" },
   { t: "A farm between two rains", p: "Prepare a visit about one farm or a shared pond.", u: "/cities/land-water-and-heat/#farm-dry-spell" },
   { t: "Food, seeds and cold chains", p: "How heat moves from the field to the plate.", u: "/understand/food-and-agriculture/" } ] };
 const EV = { h: "What this rests on", lede: "Each line gives where it was studied and what it can’t show. The seasons, village and families on this page are made up, and no source is about them.", limit: "Keep in mind",

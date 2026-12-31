@@ -6,6 +6,7 @@
 // once a deploy is confirmed live. The Worker's own tests (every route, OpenAPI, MCP over POST /mcp) run with
 // `cd workers/api && npm install && npm test`; they need the Worker's dev packages, so they are not part of check-all.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), cp = require("child_process");
 const ROOT = path.join(__dirname, ".."), read = p => fs.readFileSync(path.join(ROOT, p), "utf8");
 let fails = 0; const ok = (c, m) => { console.log(`  ${c ? "ok  " : "FAIL"} ${m}`); if (!c) fails++; };
@@ -19,7 +20,7 @@ for (const [k, c] of [["solutions", "solutions"], ["cycles", "loops"], ["break_p
 
 // every url points at a built page, and its anchor is on that page
 const pages = {}, has = (u) => {
-  const m = u.match(/^https:\/\/beattheheat\.asia(\/[^#]*)(?:#(.+))?$/); if (!m) return false;
+  const m = u.match(new RegExp(String.raw`^https:\/\/${ORIGIN.HOST_RE}(\/[^#]*)(?:#(.+))?$`)); if (!m) return false;
   const f = path.join(ROOT, m[1], "index.html"); if (!fs.existsSync(f)) return false;
   if (!m[2]) return true; const h = pages[f] || (pages[f] = fs.readFileSync(f, "utf8"));
   // /practical/ opens a setting from #practical-<id> in script.js (the links the solutions page already uses)
@@ -30,7 +31,7 @@ for (const key of ["cities", "solutions", "cycles", "levers", "haps", "basis_ris
   const bad = B[key].filter(r => !r.url || !has(r.url));
   ok(!bad.length, `${key}: every url and anchor exists (${B[key].length})${bad.length ? `; missing ${bad.slice(0, 3).map(r => r.url).join(", ")}` : ""}`);
 }
-const sigBad = B.signals.filter(s => !/^https:\/\/beattheheat\.asia\/signals\/#/.test(s.url || ""));
+const sigBad = B.signals.filter(s => !new RegExp(String.raw`^https:\/\/${ORIGIN.HOST_RE}\/signals\/#`).test(s.url || ""));
 ok(!sigBad.length, `signals: every url points at its Signals record (${B.signals.length})`);
 
 // the Worker's tools and routes are the ones /for-ai/ lists
@@ -53,7 +54,8 @@ ok(A.live ? page.includes(A.mcp) && !!rec.api.setup : !page.includes(A.mcp) && !
   A.live ? "/for-ai/ lists the live MCP address and setup lines" : "/for-ai/ says prepared, not yet live, and lists no address until a deploy is confirmed");
 const live = T.api.call(null); ok(live && live.status, "api() record builds");
 const dw = read(".github/workflows/deploy-api.yml");
-ok(/workflow_dispatch:/.test(dw) && !/schedule:|push:|pull_request:/.test(dw) && /contents: read/.test(dw) && (dw.match(/secrets\.\w+/g) || []).every(x => /CLOUDFLARE_(API_TOKEN|ACCOUNT_ID)/.test(x)) && /actions\/checkout@[0-9a-f]{40}/.test(dw) && /actions\/setup-node@[0-9a-f]{40}/.test(dw) && /npm run deploy/.test(dw) && /\/v1\/meta/.test(dw) && /tools\/list/.test(dw), "deploy workflow: runs only when pressed, reads only the two Cloudflare secrets, pins actions, deploys with the bundle and checks /v1/meta and the MCP tool list");
+ok(/workflow_dispatch:/.test(dw) && !/schedule:|push:|pull_request:/.test(dw) && /contents: read/.test(dw) && (dw.match(/secrets\.\w+/g) || []).every(x => /CLOUDFLARE_(API_TOKEN|ACCOUNT_ID)/.test(x)) && /actions\/checkout@[0-9a-f]{40}/.test(dw) && /actions\/setup-node@[0-9a-f]{40}/.test(dw) && /npm run deploy/.test(dw) && /\/v1\/meta/.test(dw) && /tools\/check-api-live\.js/.test(dw), "deploy workflow: runs only when pressed, reads only the two Cloudflare secrets, pins actions, deploys with the bundle and checks /v1/meta and the MCP tool list");
+ok(/^\[observability\]\r?\nenabled = false$/m.test(read("workers/api/wrangler.toml")), "wrangler.toml keeps request logs off ([observability] enabled = false), as the README and /privacy/ describe");
 ok(/Cloudflare Workers/.test(read("privacy/index.html")), "/privacy/ names Cloudflare Workers for the partner API");
 console.log(fails ? `\n${fails} check(s) failed` : "\napi: all checks passed");
 process.exit(fails ? 1 : 0);

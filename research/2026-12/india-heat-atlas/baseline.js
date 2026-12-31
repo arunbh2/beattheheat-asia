@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// India, district by district: the Phase 0 baseline (briefs/india-heat-atlas-prompt.md, section 2), counted from the
+// India, district by district: the Phase 0 baseline, counted from the
 // repository, never typed. Rerun after each phase; once data/atlas-india/ exists it adds the spine's own counts.
 //   node research/2026-12/india-heat-atlas/baseline.js
 "use strict";

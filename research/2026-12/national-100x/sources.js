@@ -1,5 +1,5 @@
 // Common Shade: the primary documents the national workbook's money map, legal basis lines, budget calendars and
-// code mapping rest on (briefs/national-workbook-100x-prompt.md, Phase 1). Each source names the exact words its lines
+// code mapping rest on. Each source names the exact words its lines
 // rest on; stage.js stages them in data/inbox/2026-12-national-100x/ and verify-sources.yml (month 2026-12-national-100x)
 // checks them. A line reaches a page only when every term it names was found (tools/national-money.js).
 // Ids start nw-. Countries are read one at a time and never set side by side. Read on 11 December 2026.

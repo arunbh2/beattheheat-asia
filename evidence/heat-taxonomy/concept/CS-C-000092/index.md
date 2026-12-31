@@ -1,11 +1,11 @@
 Title: Heat feedback loop · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000092/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000092/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Heat feedback loop: A cycle where heat causes a response that later makes heat or harm worse. A reading of mechanisms, each with sources, not a demonstrated causal chain.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Systems heat runs through
 
@@ -25,34 +25,34 @@ Records classified with this term by a recorded decision: 19 in all. A classific
 
 ### Vicious cycles (19)
 
-- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+- [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic)
 Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [The storage gap](https://beattheheat.asia/loops/#coldgap)
+- [The storage gap](https://commonshade.asia/loops/#coldgap)
 Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
+- [The dying-green loop](https://commonshade.asia/loops/#deadgreen)
 Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [The displacement loop](https://beattheheat.asia/loops/#displacement)
+- [The displacement loop](https://commonshade.asia/loops/#displacement)
 Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
+- [The energy-poverty trap](https://commonshade.asia/loops/#energypoverty)
 Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [The energy–water loop](https://beattheheat.asia/loops/#energywater)
+- [The energy–water loop](https://commonshade.asia/loops/#energywater)
 Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [The wildfire loop](https://beattheheat.asia/loops/#fire)
+- [The wildfire loop](https://commonshade.asia/loops/#fire)
 Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [The global cooling loop](https://beattheheat.asia/loops/#global)
+- [The global cooling loop](https://commonshade.asia/loops/#global)
 Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [The green-displacement loop](https://beattheheat.asia/loops/#greendisplace)
+- [The green-displacement loop](https://commonshade.asia/loops/#greendisplace)
 Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [The melting-ice loop](https://beattheheat.asia/loops/#ice)
+- [The melting-ice loop](https://commonshade.asia/loops/#ice)
 Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
+- [The invisible-deaths loop](https://commonshade.asia/loops/#invisible)
 Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
-- [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+- [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
 
 7 more in this group.
 
-Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
+Every record is listed in the [record index](https://commonshade.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -62,7 +62,7 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [System affected by heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000084/)
+- [System affected by heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000084/)
 
 Related
 
@@ -74,8 +74,8 @@ Narrower
 
 A more specific idea inside this term. Use it to move down.
 
-- [Cooling demand feedback](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000093/)
-- [Heat and debt feedback](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000094/)
+- [Cooling demand feedback](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000093/)
+- [Heat and debt feedback](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000094/)
 
 ## Where the term comes from
 
@@ -86,8 +86,8 @@ A more specific idea inside this term. Use it to move down.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/#viciouscycle)
-- [The vicious cycle on the map](https://beattheheat.asia/loops/)
+- [The glossary entry](https://commonshade.asia/glossary/#viciouscycle)
+- [The vicious cycle on the map](https://commonshade.asia/loops/)
 
 ## What this edition does not answer yet
 
@@ -106,7 +106,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -116,7 +116,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000092/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000092/), identifier CS-C-000092
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000092&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000092 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000092&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000092 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000092/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000092/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

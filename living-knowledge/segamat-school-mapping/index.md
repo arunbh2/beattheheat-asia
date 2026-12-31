@@ -1,11 +1,11 @@
 Title: Students mapping hot and cool spots at a rural school in Segamat: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/segamat-school-mapping/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/segamat-school-mapping/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Thirty students at a rural school in Segamat mapped where heat gathers: cool spots were indoor or shaded rooms, hot spots were workshops, canteens, prayer halls, classrooms and fields. Peak heat fell at school dismissal. Students proposed resting in shade, less outdoor activity a
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Students mapping hot and cool spots at a rural school in Segamat
 
@@ -25,7 +25,7 @@ Students worked in groups with temperature readings and dot maps to mark hot and
 
 **Heat type**: Humid heat
 
-**Family**: [Shade in shared spaces](https://beattheheat.asia/living-knowledge/family/shared-shade/)
+**Family**: [Shade in shared spaces](https://commonshade.asia/living-knowledge/family/shared-shade/)
 
 **Knowledge category**: Local adaptation. A participatory workshop at one school; students' own proposals, not a tradition.
 
@@ -101,23 +101,23 @@ Each line comes from one of this record's checked claims. A group not listed her
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Make sure heat plans name pregnant women, infants and carers, with services, not only advice.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Make sure heat plans name pregnant women, infants and carers, with services, not only advice.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Keep clinics and Anganwadi centres cool and staffed in heat.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Keep clinics and Anganwadi centres cool and staffed in heat.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Design kitchens and care spaces that stay cooler.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Design kitchens and care spaces that stay cooler.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Give carers flexibility in heat.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Give carers flexibility in heat.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Follow official guidance (for example exclusive breastfeeding for infants under six months); take reported remedies seriously as a reason to talk, not as treatment.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Follow official guidance (for example exclusive breastfeeding for infants under six months); take reported remedies seriously as a reason to talk, not as treatment.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Teach families heat warning signs with health services.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Teach families heat warning signs with health services.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Questions an evaluation could answer
 
@@ -133,17 +133,17 @@ Participatory mapping workshop with temperature readings. A rural high school in
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- How does care continue through a heatwave?[Read care through heat](https://beattheheat.asia/care-through-heat/)
+- How does care continue through a heatwave?[Read care through heat](https://commonshade.asia/care-through-heat/)
 
-Terms used for this record in the Heat Taxonomy: [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/segamat-school-mapping/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/segamat-school-mapping/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,11 +1,11 @@
 Title: Solar/hybrid pumping with water storage for resilient water service
-Address: https://beattheheat.asia/solutions/system_water_power_resilience/
-Updated: 2026-12-23
+Address: https://commonshade.asia/solutions/system_water_power_resilience/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > PV or hybrid supply powers pumping/treatment and water storage can decouple delivery from immediate electricity availability.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Active cooling
+[Solutions library](https://commonshade.asia/solutions/) · Active cooling
 
 # Solar/hybrid pumping with water storage for resilient water service
 
@@ -122,11 +122,11 @@ Transfer mechanisms rather than copying equipment sizes, tariffs or reported out
 
 **Uncertain:** Heat-specific health effects, sustainable abstraction, actual outage performance, local installed/operating costs and poorest-user affordability remain unverified.
 
-On the map, it can help break: [The energy–water loop](https://beattheheat.asia/story/#loop-energywater)
+On the map, it can help break: [The energy–water loop](https://commonshade.asia/story/#loop-energywater)
 
-Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+Related practical actions: [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods) · [Health facilities](https://commonshade.asia/practical/#practical-clinics) · [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=system_water_power_resilience)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=system_water_power_resilience)
 
 ## What happened elsewhere
 
@@ -136,15 +136,15 @@ Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia
 - Where farmers could sell power to the grid, water use fell in one Gujarat district and showed no clear change in another, where water was already the limit. About: Gujarat, two districts. About 220 to 240 farmers over two seasons. The authors call the effect highly dependent on place. [Energy Nexus (abstract, OpenAlex), 2026](https://doi.org/10.1016/j.nexus.2026.100746)
 - In a survey of 240 farmers, those with solar pumps named weak support after installation as a problem. About: Haryana and Rajasthan. Farmers’ own accounts in two states. [Asian Journal of Agricultural Extension, Economics and Sociology, 2025](https://journalajaees.com/index.php/AJAEES/article/download/2793/5824)
 
-These studies didn’t look at heat. They show what kept this kind of help going, or stopped it. [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/)
+These studies didn’t look at heat. They show what kept this kind of help going, or stopped it. [Will it work here?](https://commonshade.asia/plan/will-it-work-here/)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Health facility](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Health facility](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000041/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/system_water_power_resilience/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/system_water_power_resilience/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

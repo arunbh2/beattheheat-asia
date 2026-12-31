@@ -1,5 +1,5 @@
 Title: Agriculture: heat investment workbook
-Address: https://beattheheat.asia/plan/investment/sectors/agriculture/
+Address: https://commonshade.asia/plan/investment/sectors/agriculture/
 Updated: 2026-12-15
 Licence: CC BY 4.0
 
@@ -107,9 +107,9 @@ The critical issue in this sector: Whether workers keep their income when work s
 
 How sure is this?
 
-The ten questions in [Who can use the investment?](https://beattheheat.asia/plan/investment/gender/) go further, for any sector.
+The ten questions in [Who can use the investment?](https://commonshade.asia/plan/investment/gender/) go further, for any sector.
 
-For the funding case: If the irrigation supply fails during a hot spell, which crop stage and workers are most exposed? [Will it keep working through the heat?](https://beattheheat.asia/plan/investment/review/#risk)
+For the funding case: If the irrigation supply fails during a hot spell, which crop stage and workers are most exposed? [Will it keep working through the heat?](https://commonshade.asia/plan/investment/review/#risk)
 
 ## Delivery, running and upkeep
 
@@ -127,15 +127,15 @@ How sure is this?
 
 ## What could be measured
 
-- [Protected time during risk windows](https://beattheheat.asia/plan/investment/indicators/#ind-exposure-protected-time)
-- [Scheduled work periods with pay retained](https://beattheheat.asia/plan/investment/indicators/#ind-income-pay-retained)
-- [Coverage among an intended subgroup](https://beattheheat.asia/plan/investment/indicators/#ind-distribution-coverage)
+- [Protected time during risk windows](https://commonshade.asia/plan/investment/indicators/#ind-exposure-protected-time)
+- [Scheduled work periods with pay retained](https://commonshade.asia/plan/investment/indicators/#ind-income-pay-retained)
+- [Coverage among an intended subgroup](https://commonshade.asia/plan/investment/indicators/#ind-distribution-coverage)
 
-[How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
+[How this assessment works](https://commonshade.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
 
 **What to check here** Does a forecast arrive before the day's work is fixed?
 
-[What to check on the ground](https://beattheheat.asia/plan/field-check/?sector=agriculture)
+[What to check on the ground](https://commonshade.asia/plan/field-check/?sector=agriculture)
 
 ---
-Human edition: https://beattheheat.asia/plan/investment/sectors/agriculture/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/plan/investment/sectors/agriculture/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

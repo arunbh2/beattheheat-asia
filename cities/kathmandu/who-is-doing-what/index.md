@@ -1,6 +1,6 @@
 Title: Kathmandu: who is doing what about heat?
-Address: https://beattheheat.asia/cities/kathmandu/who-is-doing-what/
-Updated: 2026-12-09
+Address: https://commonshade.asia/cities/kathmandu/who-is-doing-what/
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Who is working on heat in Kathmandu, what they are doing, what can be used and what is still only planned: 4 activities and open questions, each checked against its source.
@@ -21,7 +21,7 @@ Organisations and activities identified in public sources, read on 28 November 2
 
 A city teamThe worker survey and the World Bank analysis are the most specific evidence on Kathmandu found. [Survey of migrant workers in the heat](#ktm-pci-study) · [World Bank analysis of heat in South Asia's cities](#ktm-wb-report)
 
-Also on Common Shade: [Kathmandu: heat today, heat over time and plans](https://beattheheat.asia/cities/kathmandu/) · [Organisations working on extreme heat](https://beattheheat.asia/heat-network/) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/) · [Signals](https://beattheheat.asia/signals/)
+Also on Common Shade: [Kathmandu: heat today, heat over time and plans](https://commonshade.asia/cities/kathmandu/) · [Organisations working on extreme heat](https://commonshade.asia/heat-network/) · [Heat Tool Finder](https://commonshade.asia/heat-tools/) · [Signals](https://commonshade.asia/signals/)
 
 ## Who is doing what
 
@@ -225,7 +225,7 @@ Co-published a survey of 305 migrant workers in Kathmandu on heat and hard work.
 
 Activities: [Survey of migrant workers in the heat](#ktm-pci-study)
 
-[Website](https://peoplescourage.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=People's%20Courage%20International)
+[Website](https://peoplescourage.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=People's%20Courage%20International)
 
 Sources: [The Kathmandu Post: Adverse weather adds to informal workers' stress in Kathmandu, 2026](https://kathmandupost.com/money/2026/05/28/adverse-weather-adds-to-informal-workers-stress-in-kathmandu)
 
@@ -241,7 +241,7 @@ Not known
 
 - Whether any project has followed.
 
-[Website](https://www.worldbank.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=World%20Bank)
+[Website](https://www.worldbank.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=World%20Bank)
 
 Sources: [The Kathmandu Post: Extreme heat threatens Nepal's economy as warming accelerates, 2026](https://kathmandupost.com/money/2026/07/30/extreme-heat-threatens-nepal-s-economy-as-warming-accelerates)
 
@@ -253,7 +253,7 @@ Its staff called for early warning and preparedness in 2025; a heat activity of 
 
 **Outside Kathmandu:** Its school pilot in Dang is outside Kathmandu and not counted here.
 
-[Website](https://unhabitat.org/nepal) · [In the heat network](https://beattheheat.asia/heat-network/?q=UN-Habitat%20Nepal)
+[Website](https://unhabitat.org/nepal) · [In the heat network](https://commonshade.asia/heat-network/?q=UN-Habitat%20Nepal)
 
 Sources: [The Kathmandu Post (column by UN-Habitat Nepal staff): The growing risks of extreme heat, 2025](https://kathmandupost.com/columns/2025/06/17/the-growing-risks-of-extreme-heat)
 
@@ -280,15 +280,15 @@ Open questions, stated as gaps in what the sources show, not as failures of any 
 
 Organisations and activities identified in public sources, read on 28 November 2026. It is not a complete list of everyone working on heat in Kathmandu, and no organisation was contacted.
 
-6 of 6 claims passed the source check, last run 9 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
+6 of 6 claims passed the source check, last run 21 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
 
 Sources were found by web search in English; local-language sources were not searched systematically. Where a source could not be read, nothing rests on it.
 
-The research matrix and the claims are published as files: [research matrix](https://beattheheat.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://beattheheat.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://beattheheat.asia/research/2026-11/city-ecosystems/confirmed.json).
+The research matrix and the claims are published as files: [research matrix](https://commonshade.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://commonshade.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://commonshade.asia/research/2026-11/city-ecosystems/confirmed.json).
 
 ### Correct or add to this profile
 
-Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://beattheheat.asia/corrections/) · [Join Common Shade](https://beattheheat.asia/join/)
+Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://commonshade.asia/corrections/) · [Join Common Shade](https://commonshade.asia/join/)
 
 ---
-Human edition: https://beattheheat.asia/cities/kathmandu/who-is-doing-what/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/kathmandu/who-is-doing-what/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

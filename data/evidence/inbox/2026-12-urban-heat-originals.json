@@ -1,0 +1,47 @@
+{
+ "week": "2026-12-urban-heat-originals",
+ "note": "Reports found while reading original publications on urban heat (research/2026-12/urban-heat-originals/); sources checked in data/inbox/2026-12-urban-heat-originals/; reviewed in a Claude Code session; merging the pull request is the sign-off. No expert has reviewed these entries.",
+ "candidates": [
+  {
+   "id": "uh-ghhin-plans",
+   "decision": "accept",
+   "title": "An assessment of heat action plans: global standards, good practices and partnerships",
+   "url": "https://heathealth.info/wp-content/uploads/Assessment-of-Heat-Action-Plans-3.pdf",
+   "first_author": "Global Heat Health Information Network",
+   "venue": "",
+   "date": "2025",
+   "review": {
+    "cycle": "reactive",
+    "grade": "other",
+    "where": "Australia, Canada, France, India, the United Kingdom and the United States",
+    "sample_size": "plans from six countries; twelve countries were considered",
+    "finding": "Read against nine criteria, the plans were strongest on warnings and short-term response; funding, long-term adaptation and use of health records to improve warnings were less developed.",
+    "limit": "Reads what published plans say, not what was carried out or whether fewer people fell ill. No public plan was identified for the other six countries at the time.",
+    "outcome": "content of heat action plans",
+    "result_kind": "author interpretation",
+    "transfer": "comparable"
+   }
+  },
+  {
+   "id": "uh-fao-unjust",
+   "decision": "accept",
+   "title": "The unjust climate: measuring the impacts of climate change on rural poor, women and youth",
+   "url": "https://www.fao.org/3/cc9680en/cc9680en.pdf",
+   "first_author": "FAO",
+   "venue": "",
+   "date": "2024",
+   "review": {
+    "cycle": "poverty",
+    "grade": "other",
+    "where": "Rural areas of 24 low- and middle-income countries",
+    "sample_size": "109,341 rural households",
+    "effect_size": "5% of income for poor households, relative to better-off ones; 8% for households headed by women, relative to those headed by men",
+    "finding": "In an average year, heat stress was linked to a larger loss of income in poor rural households and in those headed by women.",
+    "limit": "Rural homes only, so it does not describe cities. The figures compare groups; they are not a total loss, and they come from surveys joined to climate records.",
+    "outcome": "household income",
+    "result_kind": "observational association",
+    "transfer": "global"
+   }
+  }
+ ]
+}

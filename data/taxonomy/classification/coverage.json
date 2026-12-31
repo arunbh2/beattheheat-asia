@@ -2,17 +2,17 @@
  "version": "0.1.0",
  "note": "Records and tags are counted apart. Assessment is not classification: an unresolved record was read and holds no tag. direct_share is the proportion of tags that rest directly on an exact controlled value.",
  "totals": {
-  "raw": 2394,
+  "raw": 2416,
   "duplicate_aliases": 31,
-  "unique_entities": 2363,
+  "unique_entities": 2385,
   "excluded": 34,
-  "eligible": 2329,
-  "supported": 1304,
-  "partial": 439,
-  "unresolved": 586,
+  "eligible": 2351,
+  "supported": 1310,
+  "partial": 451,
+  "unresolved": 590,
   "unassessed": 0,
-  "direct_tags": 2546,
-  "inferred_tags": 1594
+  "direct_tags": 2552,
+  "inferred_tags": 1618
  },
  "collections": [
   {
@@ -123,7 +123,7 @@
    "unassessed": 0,
    "direct_tags": 44,
    "inferred_tags": 49,
-   "source_hash": "882e09304e60993d",
+   "source_hash": "fbd65dcdcad4cbf6",
    "direct_share": 0.473,
    "records_with_direct_tag": 32,
    "questions": {
@@ -326,29 +326,29 @@
   },
   {
    "collection": "evidence_studies",
-   "raw": 174,
+   "raw": 180,
    "duplicate_aliases": 2,
-   "unique_entities": 172,
+   "unique_entities": 178,
    "excluded": 18,
-   "eligible": 154,
+   "eligible": 160,
    "supported": 18,
-   "partial": 113,
-   "unresolved": 23,
+   "partial": 117,
+   "unresolved": 25,
    "unassessed": 0,
    "direct_tags": 18,
-   "inferred_tags": 310,
-   "source_hash": "2d9eba827d486bb7",
-   "direct_share": 0.055,
+   "inferred_tags": 322,
+   "source_hash": "b791a16565c49f94",
+   "direct_share": 0.053,
    "records_with_direct_tag": 18,
    "questions": {
     "group": "research",
     "answered": {
-     "studied": 154,
-     "unit": 102,
-     "method": 148,
+     "studied": 160,
+     "unit": 108,
+     "method": 154,
      "population": 0,
-     "place": 154,
-     "endpoint": 154
+     "place": 160,
+     "endpoint": 160
     },
     "not_in_any_record": [
      "population"
@@ -678,7 +678,7 @@
    "unassessed": 0,
    "direct_tags": 148,
    "inferred_tags": 51,
-   "source_hash": "dc1216944d2d6ff1",
+   "source_hash": "d977a37546ebeb83",
    "direct_share": 0.744,
    "records_with_direct_tag": 148,
    "questions": {
@@ -1059,25 +1059,25 @@
   },
   {
    "collection": "learning_questions",
-   "raw": 64,
+   "raw": 65,
    "duplicate_aliases": 0,
-   "unique_entities": 64,
+   "unique_entities": 65,
    "excluded": 0,
-   "eligible": 64,
+   "eligible": 65,
    "supported": 0,
    "partial": 0,
-   "unresolved": 64,
+   "unresolved": 65,
    "unassessed": 0,
    "direct_tags": 0,
    "inferred_tags": 0,
-   "source_hash": "b3e1c9fc2e1b6a70",
+   "source_hash": "f06ca2477dae6cfa",
    "direct_share": null,
    "records_with_direct_tag": 0,
    "questions": {
     "group": "learning",
     "answered": {
-     "intent": 64,
-     "scope": 64
+     "intent": 65,
+     "scope": 65
     },
     "not_in_any_record": []
    },
@@ -1086,27 +1086,27 @@
   },
   {
    "collection": "signals",
-   "raw": 80,
+   "raw": 95,
    "duplicate_aliases": 0,
-   "unique_entities": 80,
+   "unique_entities": 95,
    "excluded": 0,
-   "eligible": 80,
-   "supported": 39,
-   "partial": 9,
-   "unresolved": 32,
+   "eligible": 95,
+   "supported": 45,
+   "partial": 17,
+   "unresolved": 33,
    "unassessed": 0,
-   "direct_tags": 39,
-   "inferred_tags": 21,
-   "source_hash": "2aff6469bf846136",
-   "direct_share": 0.65,
-   "records_with_direct_tag": 39,
+   "direct_tags": 45,
+   "inferred_tags": 33,
+   "source_hash": "77ff0ceea05c7bd0",
+   "direct_share": 0.577,
+   "records_with_direct_tag": 45,
    "questions": {
     "group": "signal",
     "answered": {
-     "event_date": 80,
+     "event_date": 95,
      "publication_date": 0,
-     "claim_status": 80,
-     "source_family": 80
+     "claim_status": 95,
+     "source_family": 95
     },
     "not_in_any_record": [
      "publication_date"

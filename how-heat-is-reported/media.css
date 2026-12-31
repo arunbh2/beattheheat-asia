@@ -48,7 +48,7 @@
 .hr-f { display: grid; gap: 4px; min-width: 0; }
 .hr-f label { font-size: var(--fs-14); font-weight: 700; line-height: 1.4; }
 .hr-f select, .hr-f input { width: 100%; max-width: 100%; min-height: 44px; padding: 0 var(--s-3); border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: var(--white); color: var(--ink); font: inherit; font-size: var(--fs-16); }
-.hr-f select:focus-visible, .hr-f input:focus-visible, .hr-btn:focus-visible, .hr-chip:focus-visible, .hr-mini:focus-visible, .hr-bars a:focus-visible, .hr-more > summary:focus-visible, .hr-trail > summary:focus-visible, .hr-moref > summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.hr-f select:focus-visible, .hr-f input:focus-visible, .hr-chip:focus-visible, .hr-mini:focus-visible, .hr-bars a:focus-visible, .hr-more > summary:focus-visible, .hr-trail > summary:focus-visible, .hr-moref > summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
 .hr-moref { margin: var(--s-3) 0 0; border-top: 1px solid var(--line); }
 .hr-moref > summary { padding-left: 28px; } .hr-moref > summary::before { left: 6px; }
 .hr-status { display: grid; gap: var(--s-2); margin: var(--s-3) 0 0; }
@@ -57,8 +57,7 @@
 .hr-chips:empty { display: none; }
 .hr-chip { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 36px; max-width: 100%; padding: 0 var(--s-3); border: 1px solid var(--ink); border-radius: 999px; background: var(--white); color: var(--ink); font: inherit; font-size: var(--fs-14); line-height: 1.4; text-align: left; cursor: pointer; overflow-wrap: anywhere; }
 .hr-tools { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); margin: var(--s-3) 0 0; }
-.hr-btn { display: inline-flex; align-items: center; min-height: 40px; padding: 0 var(--s-4); border: 1px solid var(--line-strong); border-radius: 999px; background: var(--white); color: var(--ink); font: inherit; font-size: var(--fs-14); font-weight: 700; line-height: 1.4; cursor: pointer; }
-.hr-btn:hover, .hr-chip:hover { border-color: var(--ink); background: var(--sand-50); }
+@media (hover: hover) and (pointer: fine) { .hr-chip:hover { border-color: var(--ink); background: var(--sand-50); } }
 .hr-said { font-size: var(--fs-14); color: var(--grey-700); }
 .hr-said:empty { display: none; }
 .hr-downloads { font-size: var(--fs-14); line-height: 1.5; }

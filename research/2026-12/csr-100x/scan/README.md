@@ -1,4 +1,4 @@
-# Evidence scan: company money and heat protection (Phase D of `briefs/csr-100x-prompt.md`)
+# Evidence scan: company money and heat protection
 
 A targeted scan, not a systematic review. `search.js` runs fixed queries in Europe PMC and Crossref (first 25 records
 each, relevance order) and writes `search-log.json`; `screen.json` records the screening. Run it with

@@ -12,7 +12,6 @@ This is a first pass, run on 30 November 2026. It is a targeted evidence scan, n
 | `apply.js` | Writes the Evidence map batch (`data/evidence/inbox/2026-12-pmc-frontiers.json`) and the learning agenda steps, only for sources that passed |
 | `matrix.md` | Audit of the sections, the update matrix, and the sense-decide-act-sustain table |
 | `gaps.md` | The evidence-gap backlog, ordered by the decisions each gap would improve |
-| `PROGRESS.md` | What is done and what is next, so a later session does not repeat work |
 
 ## Where the findings show on the site
 

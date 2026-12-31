@@ -1,11 +1,11 @@
 Title: River-breeze alleys and old houses in Hoi An: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/hoian-alleys-houses/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/hoian-alleys-houses/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > In Hoi An's old town, narrow alleys run from the river into the houses behind the main street, and the authors describe them bringing a cool breeze deep inside. Yet over a month of measurement, indoor temperatures in two vernacular houses were higher than in two modern terraced h
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # River-breeze alleys and old houses in Hoi An
 
@@ -25,7 +25,7 @@ Sensors were installed in four houses, two in the old town and two in the buffer
 
 **Heat type**: Humid heat
 
-**Family**: [Catching the cooling breeze](https://beattheheat.asia/living-knowledge/family/catching-breeze/)
+**Family**: [Catching the cooling breeze](https://commonshade.asia/living-knowledge/family/catching-breeze/)
 
 **Knowledge category**: Vernacular design. The narrow alleys and vernacular houses of Hoi An's old town, a heritage settlement form.
 
@@ -97,29 +97,29 @@ The sources for this practice do not describe who can or cannot use it, such as 
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Back urban greening and shade with long-term maintenance budgets.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Back urban greening and shade with long-term maintenance budgets.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Map shade and water where people work and wait; plant and maintain trees with residents.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Map shade and water where people work and wait; plant and maintain trees with residents.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Design streets for shade and breeze.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Design streets for shade and breeze.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Provide shaded rest places for outdoor workers.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Provide shaded rest places for outdoor workers.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Point people to cool public places in heatwaves.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Point people to cool public places in heatwaves.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Shade playgrounds and routes to school.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Shade playgrounds and routes to school.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Contrast [Courtyard houses in Jaffna](https://beattheheat.asia/living-knowledge/jaffna-courtyard/)
+- Contrast [Courtyard houses in Jaffna](https://commonshade.asia/living-knowledge/jaffna-courtyard/)
 **What matches:** Both are heritage house forms in dense old towns, studied for how they handle heat.
 
 **What differs:** In Hoi An, two vernacular houses measured warmer indoors than modern terraced houses, in an area with fewer trees; the Jaffna record describes courtyards as a cooling feature without that comparison. Hoi An's breeze comes along alleys from the river; Jaffna's courtyards open each house to the sky.
@@ -142,17 +142,17 @@ In-situ survey, indoor temperature sensors in four houses, and map analysis. Hoi
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- Where can people cool down nearby?[Read about community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)
+- Where can people cool down nearby?[Read about community cooling spaces](https://commonshade.asia/community-cooling-spaces/)
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/hoian-alleys-houses/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/hoian-alleys-houses/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

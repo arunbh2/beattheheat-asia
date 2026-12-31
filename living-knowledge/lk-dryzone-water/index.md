@@ -1,11 +1,11 @@
 Title: Drinking water through the working day in Sri Lanka's dry-zone farming villages: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/lk-dryzone-water/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/lk-dryzone-water/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > In farming villages of Sri Lanka's North Central Province, women reported drinking less water each day than men and carried a greater heat stress and dehydration burden. A second study found that people's use of safer water, such as reverse osmosis filters, was held back by cost,
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Drinking water through the working day in Sri Lanka's dry-zone farming villages
 
@@ -25,7 +25,7 @@ One survey measured heat stress symptoms, water intake and urine at the start of
 
 **Heat type**: Dry heat, Heat with drought or flooding
 
-**Family**: [Keeping hydrated through hot days](https://beattheheat.asia/living-knowledge/family/keeping-hydrated/)
+**Family**: [Keeping hydrated through hot days](https://commonshade.asia/living-knowledge/family/keeping-hydrated/)
 
 **Knowledge category**: Local adaptation. Water intake and water sources described in health studies of farming villages; no claim of tradition.
 
@@ -71,7 +71,7 @@ Where: Abstract; results, drinking water. Source: [BMC Public Health: Environmen
 
 From claim: In farming villages of North Central Province, women reported lower daily water intake than men, and the authors found a greater heat stress and dehydration burden among women.
 
-- Informal and outdoor workers The source names what lets this group use it [Condition: water, toilets and privacy](https://beattheheat.asia/living-knowledge/conditions/#sanitation)Cost, limited supply and travel time decided whether farming households could use safer water.
+- Informal and outdoor workers The source names what lets this group use it [Condition: water, toilets and privacy](https://commonshade.asia/living-knowledge/conditions/#sanitation)Cost, limited supply and travel time decided whether farming households could use safer water.
 
 From claim: Consistent use of improved water sources, such as reverse osmosis filters, was hindered by cost, limited availability and travel time, with RO water ranging from free to 500 Sri Lankan rupees per 20 litres.
 
@@ -97,29 +97,29 @@ Each line comes from one of this record's checked claims. A group not listed her
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Fund safe public drinking water in the hot season.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Fund safe public drinking water in the hot season.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Site, fill and clean public water points; check water quality.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Site, fill and clean public water points; check water quality.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Design shaded, cleanable water points.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Design shaded, cleanable water points.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Provide cool, safe drinking water at work.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Provide cool, safe drinking water at work.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Advise on safe storage; cool water is not treatment for heat illness.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Advise on safe storage; cool water is not treatment for heat illness.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Keep safe drinking water within reach of every classroom.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Keep safe drinking water within reach of every classroom.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Carrying water to work, and the toilets that decide whether women drink it](https://beattheheat.asia/living-knowledge/work-water-bottles/)
+- Analogue [Carrying water to work, and the toilets that decide whether women drink it](https://commonshade.asia/living-knowledge/work-water-bottles/)
 **What matches:** Both find women drinking less than they need during hot work, and point to conditions beyond the water itself.
 
 **What differs:** In Tamil Nadu's salt pans, the sources link women's low intake to missing toilets; in Sri Lanka's dry zone the source does not say why women drank less, and cost and travel time limited safer water. The Sri Lankan studies sit within debated research on kidney disease.
@@ -145,17 +145,17 @@ Field observation and informal conversations with villagers, with village-level 
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- What else is documented for heat in Sri Lanka?[Read the Sri Lanka heat snapshot](https://beattheheat.asia/countries/sri-lanka/)
+- What else is documented for heat in Sri Lanka?[Read the Sri Lanka heat snapshot](https://commonshade.asia/countries/sri-lanka/)
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/lk-dryzone-water/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/lk-dryzone-water/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

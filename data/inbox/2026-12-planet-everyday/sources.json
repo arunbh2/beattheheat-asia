@@ -1,0 +1,71 @@
+[
+ {
+  "type": "source",
+  "id": "pe-ipcc-syr",
+  "title": "Climate Change 2023: Synthesis Report, Summary for Policymakers",
+  "publisher": "IPCC",
+  "year": 2023,
+  "date": "2023-03-20",
+  "kind": "Assessment report",
+  "tier": 1,
+  "url": "https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf",
+  "expect": [
+   "Vulnerable communities who have historically contributed the least to current climate change are disproportionately affected",
+   "Overshoot entails adverse impacts, some irreversible",
+   "increasingly irreversible losses, in terrestrial, freshwater, cryospheric, and coastal and open ocean ecosystems",
+   "escalate with every increment of global warming",
+   "Adaptation does not prevent all losses and damages"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261224085116/https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf"
+ },
+ {
+  "type": "source",
+  "id": "src-hi-ipcc-spm",
+  "title": "Climate Change 2021: The Physical Science Basis, Summary for Policymakers",
+  "publisher": "IPCC Working Group I",
+  "year": 2021,
+  "date": "2021-08-09",
+  "kind": "Assessment report",
+  "tier": 1,
+  "url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf",
+  "expect": [
+   "the ocean and land carbon sinks are projected to be less effective at slowing the accumulation of CO2 in the atmosphere"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261225013714/https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf"
+ },
+ {
+  "type": "source",
+  "id": "pe-overshoot",
+  "title": "Overconfidence in climate overshoot",
+  "publisher": "Nature",
+  "year": 2024,
+  "date": "2024-10-09",
+  "kind": "Peer-reviewed study",
+  "tier": 1,
+  "url": "https://www.nature.com/articles/s41586-024-08020-9",
+  "expect": [
+   "we cannot be confident that temperature decline after overshoot is achievable within the timescales expected today"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261124010454/https://www.nature.com/articles/s41586-024-08020-9"
+ },
+ {
+  "type": "source",
+  "id": "pe-zecmip",
+  "title": "Is there warming in the pipeline? A multi-model analysis of the Zero Emissions Commitment from CO2",
+  "publisher": "Biogeosciences",
+  "year": 2020,
+  "date": "2020-06-15",
+  "kind": "Peer-reviewed study",
+  "tier": 1,
+  "url": "https://bg.copernicus.org/articles/17/2987/2020/",
+  "expect": [
+   "the most likely value of ZEC on multi-decadal timescales is close to zero",
+   "Models exhibit a wide variety of behaviours after emissions cease"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261215072845/https://bg.copernicus.org/articles/17/2987/2020/"
+ }
+]

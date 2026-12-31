@@ -4,6 +4,7 @@
 // tools/csr-text.js, which loads this file; both feed the page (tools/build-csr.js) and llms-full.txt.
 "use strict";
 
+const ORIGIN = require("./site-origin.js");
 const NOT_ADVICE = "This page explains how corporate social responsibility rules are written and where heat protection could sit among them. It is not legal, tax, accounting or financial advice, it does not say whether any spending qualifies under any rule, and it rates no company. Rules change; check the current text, and ask a qualified adviser and the company's own CSR team before acting.";
 
 const PRIMER = [
@@ -87,7 +88,7 @@ const NOTE = {
   who_lines: ["[Name and registration of the implementer.]", "[Who owns and maintains what is built or bought.]"],
   cost_lines: ["Capital cost: [amount and currency].", "Running cost each year: [amount], paid by [whom] from [year].", "What the CSR money covers and what it does not."],
   measure_lines: ["[What will be counted, and how often.]", "[What would show the protection was used in the hottest weeks.]", "[Who reviews the results.]"],
-  end: "Prepared with Common Shade's CSR and heat page (beattheheat.asia/understand/csr/). Fill in the bracketed parts; check every rule against its current text.",
+  end: "Prepared with Common Shade's CSR and heat page (" + ORIGIN.HOST + "/understand/csr/). Fill in the bracketed parts; check every rule against its current text.",
 };
 
 const TOOL = {
@@ -133,7 +134,7 @@ const PLACE = {
   note: "Not legal, tax or financial advice.",
 };
 
-// Phase 2 of briefs/csr-100x-prompt.md: the workbook beside the concept note. All of it is Common Shade's, labelled.
+// Phase 2: the workbook beside the concept note. All of it is Common Shade's, labelled.
 // "Year two, written down": the reader's own figures for capital and running costs and who pays in each of the first
 // three years; no default figures, no conversion, no payback (understand/csr/csr-core.js plan()).
 const PLAN = {
@@ -191,7 +192,7 @@ const COMMITTEE = {
   md: "Reading a heat proposal: questions for a CSR committee",
   btn: { print: "Print the questions", copy: "Copy the questions", save: "Download the questions" },
 };
-// Four questions that recur in every country (Lever 1 of briefs/csr-100x-prompt.md). Each country answers each only
+// Four questions that recur in every country. Each country answers each only
 // from a checked line; otherwise "Not found in the sources read" (the owner's wording, 10 December 2026), which
 // describes the lines read here, never the country's rules.
 const COMMON = [

@@ -1,11 +1,11 @@
 Title: Thatched stilt houses of the Tai Dam in Houaphanh, built with mutual help: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/taidam-thatch-houses/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/taidam-thatch-houses/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Tai Dam houses in a village in Houaphanh are mainly two-level stilt houses with thatched roofs and plank walls. Thatch or tiles are laid to give shade and keep off rain, and houses are built through a tradition of mutual help among villagers.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Thatched stilt houses of the Tai Dam in Houaphanh, built with mutual help
 
@@ -25,7 +25,7 @@ Field surveys, observation and interviews with villagers and house builders docu
 
 **Heat type**: Humid heat
 
-**Family**: [Raised houses](https://beattheheat.asia/living-knowledge/family/raised-houses/)
+**Family**: [Raised houses](https://commonshade.asia/living-knowledge/family/raised-houses/)
 
 **Knowledge category**: Traditional or inherited practice. Traditional houses of the Tai Dam ethnic group, as the source names them, built through community mutual assistance.
 
@@ -97,23 +97,23 @@ The sources for this practice do not describe who can or cannot use it, such as 
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Fit traditional materials and forms into housing scheme guidance with climate-specific technical checks, not blanket prescriptions.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Ask in procurement for measured indoor temperatures and maintenance plans; involve residents in design.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Ask in procurement for measured indoor temperatures and maintenance plans; involve residents in design.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Keep and pass on local skills; get qualified structural, fire and moisture checks before retrofits.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Keep and pass on local skills; get qualified structural, fire and moisture checks before retrofits.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Not usually the decision-maker.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Not usually the decision-maker.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Ask about home heat at visits, especially for older and ill people.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Ask about home heat at visits, especially for older and ill people.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Use local building forms to teach how buildings shape heat, without implying they replace safe classrooms.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Questions an evaluation could answer
 
@@ -129,17 +129,17 @@ Qualitative field survey, observation and interviews with house builders and vil
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- How do passive cooling and air conditioning compare?[Read the cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- How do passive cooling and air conditioning compare?[Read the cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/taidam-thatch-houses/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/taidam-thatch-houses/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

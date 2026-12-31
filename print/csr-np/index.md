@@ -1,6 +1,6 @@
 Title: Nepal: company giving (CSR) and heat | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/csr-np/
-Updated: 2026-12-10
+Address: https://commonshade.asia/print/csr-np/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > What Nepal's CSR rules ask of companies, in checked words, and the questions to settle before a heat proposal reaches a CSR committee.
@@ -60,7 +60,7 @@ What Nepal's CSR rules ask of companies, in checked words, and the questions to 
 - Attach the implementer's registration and the approvals the place requires.
 - Show how the people served are among those the Supreme Court's reading points to: the poor.
 
-This page explains how corporate social responsibility rules are written and where heat protection could sit among them. It is not legal, tax, accounting or financial advice, it does not say whether any spending qualifies under any rule, and it rates no company. Rules change; check the current text, and ask a qualified adviser and the company's own CSR team before acting. No company is named and nothing is scored. Prepare a concept note for Nepal: beattheheat.asia/understand/csr/?c=np#prepare
+This page explains how corporate social responsibility rules are written and where heat protection could sit among them. It is not legal, tax, accounting or financial advice, it does not say whether any spending qualifies under any rule, and it rates no company. Rules change; check the current text, and ask a qualified adviser and the company's own CSR team before acting. No company is named and nothing is scored. Prepare a concept note for Nepal: commonshade.asia/understand/csr/?c=np#prepare
 
 ## Sources
 
@@ -75,13 +75,13 @@ This page explains how corporate social responsibility rules are written and whe
 - Pioneer Law Associates, 2022. [pioneerlaw.com/wp-content/uploads/2022/02/legal-note-csr-iea.pdf](https://pioneerlaw.com/wp-content/uploads/2022/02/legal-note-csr-iea.pdf)
 - Republica, 2023. [myrepublica.nagariknetwork.com/news/banks-now-required-to-spend-5-percent-out-of-total-csr-fund-on-financial-literacy](https://myrepublica.nagariknetwork.com/news/banks-now-required-to-spend-5-percent-out-of-total-csr-fund-on-financial-literacy)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/understand/csr/#c-np
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/understand/csr/#c-np
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/understand/csr/#c-np
+commonshade.asia/understand/csr/#c-np
 
 ---
-Human edition: https://beattheheat.asia/print/csr-np/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/csr-np/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

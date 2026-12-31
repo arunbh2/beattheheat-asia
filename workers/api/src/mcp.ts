@@ -1,4 +1,4 @@
-// Common Shade remote MCP server: twelve read-only tools over the same queries as the REST API (core.ts).
+// Common Shade remote MCP server: read-only tools over the same queries as the REST API (core.ts).
 // Stateless: a fresh McpServer per request, served by createMcpHandler (Streamable HTTP) in index.ts.
 import { McpServer } from "@modelcontextprotocol/server";
 import { z } from "zod";
@@ -25,8 +25,8 @@ async function wrapAsync(fn: () => Promise<ReturnType<typeof reply>>) {
 const take = <T>(rows: T[], n?: number) => ({ total: rows.length, shown: Math.min(rows.length, n ?? 10), results: rows.slice(0, n ?? 10) });
 
 export function createServer() {
-  const s = new McpServer({ name: "common-shade", title: "Common Shade: extreme heat in South and Southeast Asia", version: "1.0.0", websiteUrl: C.SITE },
-    { instructions: `Read-only evidence on extreme heat in South and Southeast Asia from ${C.SOURCE}, licensed ${C.LICENSE}. Cite the 'url' of each record. ${C.CAVEATS.general}` });
+  const s = new McpServer({ name: "common-shade", title: "Common Shade: open evidence on extreme heat", version: "1.0.0", websiteUrl: C.SITE },
+    { instructions: `${C.PLATFORM.descriptor} ${C.PLATFORM.coverage} ${C.PLATFORM.no_record} Read-only, from ${C.SOURCE}, licensed ${C.LICENSE}. Cite the 'url' of each record. ${C.CAVEATS.general}` });
 
   s.registerTool("get_city_heat_profile", {
     title: "City heat profile",
@@ -203,6 +203,45 @@ export function createServer() {
     inputSchema: z.object({ state: z.string().min(2).max(60).optional().describe("A state or union territory, for example 'maharashtra'; leave out for the list of states") }).strict(),
     annotations: RO
   }, async ({ state }) => wrap(() => { const l: any = C.listAtlas(state); return reply(l, l.url || C.ATLAS_URL, [C.CAVEATS.atlas]); }));
+
+  s.registerTool("search_common_shade", {
+    title: "Search every page of Common Shade",
+    description: "Find pages of the site by words in their title, description and keywords: guides, tools, briefs, city pages, sources and more. Use it when no other tool fits, then read_page for the text.",
+    inputSchema: z.object({ query: z.string().min(2).max(120), max_results: z.number().int().min(1).max(25).optional().describe("Default 10") }).strict(),
+    annotations: RO
+  }, async ({ query, max_results }) => wrapAsync(async () => reply(take(await C.searchSite(query), max_results), `${C.SITE}/`)));
+
+  s.registerTool("read_page", {
+    title: "Read one page of Common Shade as text",
+    description: "The text of one page of the site, with its sources and limits, as the site publishes it for AI readers. Up to 40,000 characters at a time; next_from says where to go on.",
+    inputSchema: z.object({ path: z.string().min(1).max(200).describe("A page path or address, for example '/cities/delhi/'"), from: z.number().int().min(0).max(2000000).optional().describe("Character to start from; default 0") }).strict(),
+    annotations: RO
+  }, async ({ path, from }) => wrapAsync(async () => { const r = await C.readPage(path, from ?? 0); return reply(r, r.url); }));
+
+  s.registerTool("search_opportunities", {
+    title: "Heat calls, tenders, fellowships and jobs",
+    description: "Listings from Heat Opportunities, earliest deadline first, each with why it is relevant to heat, its deadline and eligibility as published, the date its source was checked and the official listing. Closed, withdrawn and past listings are left out unless include_past is true.",
+    inputSchema: z.object({
+      query: z.string().max(120).optional(), kind: z.enum(C.OPP_KINDS).optional().describe("rfp is a tender"),
+      for: z.enum(["individual", "organisation"]).optional().describe("Who can apply"), place: z.string().max(60).optional().describe("Country or city as the listing names it, or a two-letter country code"),
+      include_past: z.boolean().optional(), max_results: z.number().int().min(1).max(25).optional()
+    }).strict(),
+    annotations: RO
+  }, async ({ max_results, query, ...f }) => wrapAsync(async () => reply(take(await C.searchOpportunities({ ...f, q: query }), max_results), `${C.SITE}/opportunities/`, [C.CAVEATS.opportunities])));
+
+  s.registerTool("get_heat_terms", {
+    title: "Heat terms and evidence statements",
+    description: "Common Shade's heat taxonomy, a working edition: give a term, its id (for example CS-C-000114) or words for definitions, what a term includes and excludes, broader and related terms, and approved evidence statements with their source and limitation. Nothing given returns the overview.",
+    inputSchema: z.object({ query: z.string().max(120).optional().describe("For example 'cool roof', 'wet-bulb' or 'CS-C-000114'") }).strict(),
+    annotations: RO
+  }, async ({ query }) => wrap(() => { const r: any = C.heatTerms(query); return reply(r, r.url, [C.CAVEATS.taxonomy]); }));
+
+  s.registerTool("get_heat_connections", {
+    title: "How records, terms and statements connect",
+    description: "The published knowledge graph, one step at a time: give a term (its id or label) for the records that carry it, its broader, narrower and related terms and the approved statements about it; give a record id (for example solutions:active_bldc_ceiling_fan) or words for the terms on matching records. Nothing given returns the counts, the collections and the open files. A classification is not evidence that something worked.",
+    inputSchema: z.object({ query: z.string().max(120).optional().describe("For example 'Workplace', 'CS-C-000032' or 'businesses:75f'"), collection: z.string().max(60).optional().describe("One collection, as named in the overview"), limit: z.number().int().min(1).max(25).optional() }).strict(),
+    annotations: RO
+  }, async ({ query, collection, limit }) => wrapAsync(async () => { const { results, total, ...r }: any = await C.heatConnections(query, collection); return reply({ ...r, ...take(results, limit) }, r.term?.url || C.LINKS_URL, [C.CAVEATS.taxonomy, C.CAVEATS.links]); }));
 
   return s;
 }

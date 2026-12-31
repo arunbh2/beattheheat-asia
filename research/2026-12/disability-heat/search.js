@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Common Shade, disability and extreme heat: targeted evidence scan, first pass (briefs/disability-and-heat-prompt.md).
+// Common Shade, disability and extreme heat: targeted evidence scan, first pass.
 // For each of 13 themes: one PMC search limited to South and Southeast Asia, one PMC search without a place limit (for
 // mechanisms and global evidence, labelled as needing local assessment), and one Frontiers search. PMC through NCBI
 // E-utilities (open-access subset, every word limited to title and abstract, first 20 by relevance); Frontiers through

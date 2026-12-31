@@ -1,6 +1,6 @@
 {
  "about": "Living Knowledge (Common Shade): public practice records, each with its claims, sources, licences, limits and review status. Only records whose every claim passed the source check. Common Shade's summaries are CC BY 4.0; sources keep their own licences.",
- "built": "2026-12-23",
+ "built": "2026-12-31",
  "practices": [
   {
    "id": "loose-cotton-clothing",
@@ -76,7 +76,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/loose-cotton-clothing/",
+   "url": "https://commonshade.asia/living-knowledge/loose-cotton-clothing/",
    "description": "The Churu plan describes loose, breathable cotton garments in light shades as a traditional way of dressing for heat in Rajasthan. In a survey of construction and welding workers in Bangladesh, wearing loose clothing was among the adaptive behaviours workers reported.",
    "mechanism": "Loose, breathable fabric lets air move over the skin and sweat evaporate; light colours reflect more sunlight. This is the general basis of the official advice; no study here measured it for these garments.",
    "benefits": "Low cost where clothes are already owned; consistent with WHO and UNICEF advice.",
@@ -239,7 +239,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/rajasthani-garments/",
+   "url": "https://commonshade.asia/living-knowledge/rajasthani-garments/",
    "description": "The plan lists angarkha and lehariya turbans for men and odhnis and lehengas for women. It states that layered clothing, \"paradoxically\", protects against heat by minimising direct exposure.",
    "mechanism": "Covering the head and skin reduces direct sun on the body; the claim that layers insulate against hot air is the plan's, and may hold only in very dry heat with strong sun. Not tested in these sources.",
    "benefits": "Culturally familiar; covers the head from direct sun.",
@@ -360,7 +360,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/kutcha-roofs/",
+   "url": "https://commonshade.asia/living-knowledge/kutcha-roofs/",
    "description": "Participants described thatched roofs that deflect direct sun, mud and hay walls and roofs, and additional windows. Some contrasted these with newer tin-sheet roofs that \"get hot quickly\" and closed concrete houses.",
    "mechanism": "Thatch and earth can limit heat passing through the roof and release it more slowly than thin metal sheets; openings let air move. Plausible, but not measured in this study.",
    "benefits": "Uses local materials; residents describe them as cooler than tin roofs.",
@@ -482,7 +482,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/lime-coating/",
+   "url": "https://commonshade.asia/living-knowledge/lime-coating/",
    "description": "Participants said a house with a thatched roof, open windows and a roof coated with limestone or alum \"remains cool\". A study of Bikaner describes lime plaster inside red brick walls of older buildings, but does not report measurements that isolate its effect.",
    "mechanism": "A pale lime surface reflects more sunlight than a dark one; lime plaster also takes up and releases moisture. Whether either lowers indoor temperature here is untested.",
    "benefits": "Low-cost, familiar materials.",
@@ -608,7 +608,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/wet-screens/",
+   "url": "https://commonshade.asia/living-knowledge/wet-screens/",
    "description": "Respondents described hanging wet sacks or cloths over doors and windows to prevent hot air from entering the house.",
    "mechanism": "Air passing through a wet cloth is cooled by evaporation, as in an evaporative cooler. This works best when the air is dry; it adds humidity indoors. Not measured in this study.",
    "benefits": "Uses materials at hand.",
@@ -744,7 +744,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/cooking-timing/",
+   "url": "https://commonshade.asia/living-knowledge/cooking-timing/",
    "description": "Where kitchens are inside, people cook early in the morning, store food for the afternoon and cook again late in the evening. Some place open stoves in setbacks outside.",
    "mechanism": "Moves the heat of cooking away from the hottest hours and from living spaces.",
    "benefits": "Less heat indoors at midday; less exposure for whoever cooks.",
@@ -887,7 +887,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/courtyards-lanes/",
+   "url": "https://commonshade.asia/living-knowledge/courtyards-lanes/",
    "description": "The Bikaner study compares the old walled city (narrow streets, courtyards, dense fabric) with a planned modern extension (wider roads, exposed façades) and says the older form improves passive cooling through mutual shading. The Churu plan describes courtyards, jaali, verandas and jharokhas in the same terms.",
    "mechanism": "Buildings shade each other and the street; courtyards can hold cooler air at night. Courtyard performance depends heavily on proportions and climate; see the solutions library record.",
    "benefits": "Shade without energy; social space.",
@@ -1001,7 +1001,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/air-well-terrace/",
+   "url": "https://commonshade.asia/living-knowledge/air-well-terrace/",
    "description": "The house's air well (an open shaft through the house) was monitored with temperature, humidity, air-speed and WBGT instruments for six months, alongside a single-sided ventilated test room.",
    "mechanism": "Warm air rises and leaves through the shaft, drawing air through rooms; in humid heat, still air limits comfort.",
    "benefits": "No energy needed; light and air into deep plans.",
@@ -1120,7 +1120,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/double-height-mud-house/",
+   "url": "https://commonshade.asia/living-knowledge/double-height-mud-house/",
    "description": "Three types of naturally ventilated rural dwellings were compared using temperature, humidity and air speed, and residents' responses.",
    "mechanism": "More height lets warm air rise away from occupants; earth walls change how quickly heat reaches the room.",
    "benefits": "Uses local materials.",
@@ -1228,7 +1228,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/stilt-house/",
+   "url": "https://commonshade.asia/living-knowledge/stilt-house/",
    "description": "Indoor and outdoor temperature and humidity were logged in one house and assessed against the Indonesian comfort standard.",
    "mechanism": "Raising the floor lets air move underneath and keeps rooms off hot ground; roof form and openings set how hot upper rooms get.",
    "benefits": "Raised floors also help in floods.",
@@ -1334,7 +1334,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/simalungun-house/",
+   "url": "https://commonshade.asia/living-knowledge/simalungun-house/",
    "description": "Measurements inside and outside the house were compared with simulation results.",
    "mechanism": "Not described in the abstract.",
    "benefits": "Not quantified.",
@@ -1434,7 +1434,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/jaffna-courtyard/",
+   "url": "https://commonshade.asia/living-knowledge/jaffna-courtyard/",
    "description": "The study reviewed literature, identified courtyard house types in Jaffna and compared two houses in the same climate zone.",
    "mechanism": "Courtyards bring light and air into the house and can hold cooler air.",
    "benefits": "Daylight and ventilation.",
@@ -1546,7 +1546,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/matka/",
+   "url": "https://commonshade.asia/living-knowledge/matka/",
    "description": "Water seeps slowly through the clay and evaporates from the outside surface, cooling the water inside. In Jodhpur district, drinking-water pots stood in front of most houses for anyone to use.",
    "mechanism": "Evaporative cooling through porous clay; works best in dry, moving air.",
    "benefits": "Cooler water without electricity; shared pots offer water to passers-by.",
@@ -1674,7 +1674,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/wet-jute-bottle/",
+   "url": "https://commonshade.asia/living-knowledge/wet-jute-bottle/",
    "description": "Carrying water bottles, sometimes covered by wet jute, was observed as a common practice during journeys and at work.",
    "mechanism": "Evaporation from the wet jute cools the bottle.",
    "benefits": "Cooler drinking water on the move.",
@@ -1792,7 +1792,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/public-water/",
+   "url": "https://commonshade.asia/living-knowledge/public-water/",
    "description": "Village councils and rural employment-scheme workers help set up temporary shelters, water reservoirs and huts. In West Bengal, participants named cool water from public taps as a preferred coping mechanism.",
    "mechanism": "Access to cool drinking water away from home.",
    "benefits": "Serves people working or travelling outdoors.",
@@ -1934,7 +1934,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/summer-foods/",
+   "url": "https://commonshade.asia/living-knowledge/summer-foods/",
    "description": "Respondents preferred buttermilk, curd and dairy, ate millet flatbreads and porridge, ate fewer spicy and fried foods, and used desert beans. Some soak screw pine (kevala) flowers in pot water, believed to cool the body.",
    "mechanism": "Fluids such as buttermilk contribute to hydration. Claims that foods \"cool\" the body or regulate core temperature are cultural explanations, not tested here.",
    "benefits": "Familiar, local foods; fluids help hydration.",
@@ -2069,7 +2069,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/home-remedies/",
+   "url": "https://commonshade.asia/living-knowledge/home-remedies/",
    "description": "Participants preferred home remedies for milder illness, including multani mitti on the body, tamarind water and paste, and a decoction of sugar candy, coriander, black pepper and cloves. They seek hospital care if a person does not recover.",
    "mechanism": "None established for heat illness.",
    "benefits": "Not established.",
@@ -2220,7 +2220,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/work-timing/",
+   "url": "https://commonshade.asia/living-knowledge/work-timing/",
    "description": "Many participants schedule work in cooler parts of the day; supervisors halve scheme hours when a heatwave alert arrives. Labourers limit time in direct sun but cannot stop working. In Bangladesh, planning work in cooler hours was one behaviour surveyed among construction workers.",
    "mechanism": "Avoids the hottest hours, as WHO advises.",
    "benefits": "Less exposure at midday.",
@@ -2392,7 +2392,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/rest-breaks/",
+   "url": "https://commonshade.asia/living-knowledge/rest-breaks/",
    "description": "Construction workers were far more likely than welders to report increasing regular breaks (odds ratio 9.49).",
    "mechanism": "Rest lowers the body's heat production.",
    "benefits": "Lowers heat strain.",
@@ -2534,7 +2534,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/village-alert-group/",
+   "url": "https://commonshade.asia/living-knowledge/village-alert-group/",
    "description": "Members are mainly workers, labourers and shopkeepers; messages are meant to reach everyone in the village.",
    "mechanism": "Turns an official warning into a local action (changed hours, reminders).",
    "benefits": "Fast, trusted local reach.",
@@ -2655,7 +2655,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/trees-shade/",
+   "url": "https://commonshade.asia/living-knowledge/trees-shade/",
    "description": "Participants in West Bengal preferred nature-based solutions over infrastructure; in Rajasthan, villagers valued trees, took part in planting drives and recalled the Bishnoi community's protection of trees.",
    "mechanism": "Shade blocks direct and reflected sun; leaves cool by evaporation.",
    "benefits": "Shade for people and animals; shared rest places.",
@@ -2803,7 +2803,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/street-shade/",
+   "url": "https://commonshade.asia/living-knowledge/street-shade/",
    "description": "Measurements at 20 pairs of sunlit and shaded sites compared air temperature, mean radiant temperature and the UTCI heat stress index.",
    "mechanism": "Shade mainly cuts radiant heat from the sun and hot surfaces; air temperature changes less.",
    "benefits": "Less heat stress for people walking, waiting and working outside.",
@@ -2925,7 +2925,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/infant-feeding-heat/",
+   "url": "https://commonshade.asia/living-knowledge/infant-feeding-heat/",
    "description": "The review of 18 studies found that cultural practices and advice continue to encourage water supplementation in hot seasons in some settings.",
    "mechanism": "Breastmilk meets young infants' fluid needs; water supplements can displace breastmilk.",
    "benefits": "Exclusive breastfeeding is recommended even in hot conditions.",
@@ -3054,7 +3054,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/livestock-sheds/",
+   "url": "https://commonshade.asia/living-knowledge/livestock-sheds/",
    "description": "Participants described straw sheds that are easy to water and keep cooler, and spraying water on animals; a controlled study compared a ventilated thatched shed with a single-slope asbestos shed.",
    "mechanism": "Thatch limits radiant heat from the roof; a ridge opening lets hot air escape; water on animals cools by evaporation.",
    "benefits": "Animal welfare and milk yield (in the dairy study).",
@@ -3175,7 +3175,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/livestock-pot-water/",
+   "url": "https://commonshade.asia/living-knowledge/livestock-pot-water/",
    "description": "Eighteen rams were divided into control, heat stress and heat stress with earthen pot water groups for one month.",
    "mechanism": "Cooler drinking water helps animals shed heat.",
    "benefits": "Less weight loss and better intake in heat (in sheep).",
@@ -3292,7 +3292,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/chalivendram/",
+   "url": "https://commonshade.asia/living-knowledge/chalivendram/",
    "description": "Among the measures for the state transport corporation, the plan lists safe drinking water for staff and passengers through purified water plants, municipal supply and chalivendrams organised by social organisations during summer; earthen pots and \"Ranjans\" at offices, workshops, depots and bus stations; and buttermilk at Adilabad, Nizamabad, Kothagudem and Badrachalam, through sponsors.",
    "mechanism": "Drinking water within reach of people travelling or working outdoors; earthen pots cool water by evaporation through the clay.",
    "benefits": "Uses an arrangement people already know, run partly by community and religious groups, at places where travellers wait in the heat.",
@@ -3469,7 +3469,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/plan-homemade-drinks/",
+   "url": "https://commonshade.asia/living-knowledge/plan-homemade-drinks/",
    "description": "The plans' lists of things to do in a heat wave include using oral rehydration solution and homemade drinks like lassi, torani (rice water), lemon water and buttermilk to rehydrate. The same wording recurs across the plans.",
    "mechanism": "Fluids, with some salts in buttermilk and similar drinks, help replace what is lost in sweat. They are not a substitute for oral rehydration solution when someone is dehydrated.",
    "benefits": "Familiar, low-cost drinks made at home.",
@@ -3618,7 +3618,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/floor-wetting/",
+   "url": "https://commonshade.asia/living-knowledge/floor-wetting/",
    "description": "In focus groups, residents of single-storey and multi-storey homes described heat that left them feeling dizzy; to keep cool they applied water or mud to the floor, among other measures.",
    "mechanism": "Water evaporating from the floor takes heat from the room; a fresh mud layer can feel cooler underfoot. Evaporation adds humidity and works less in humid weather.",
    "benefits": "Uses materials at hand.",
@@ -3746,7 +3746,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/sleeping-cool/",
+   "url": "https://commonshade.asia/living-knowledge/sleeping-cool/",
    "description": "Delhi households described sleeping on the ground or outdoors and occupying cooler ground floor spaces. In Kolkata and Angul, the survey recorded where households slept (bed, bare floor, mattress on the floor, terrace) and modelled its link with an index of heat vulnerability.",
    "mechanism": "Floors and ground keep cooler than the air near the ceiling, and outdoors at night can be cooler than a room that held the day's heat.",
    "benefits": "No cost; relief at night, when bodies need to recover from daytime heat.",
@@ -3880,7 +3880,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/summer-meat-avoidance/",
+   "url": "https://commonshade.asia/living-knowledge/summer-meat-avoidance/",
    "description": "The survey asked whether households avoid non-vegetarian food during extreme summers and included it in a model of heat vulnerability.",
    "mechanism": "Not established. The authors treat it as one of several behaviour changes in hot weather.",
    "benefits": "Not established.",
@@ -3994,7 +3994,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/neighbour-warnings/",
+   "url": "https://commonshade.asia/living-knowledge/neighbour-warnings/",
    "description": "The survey measured how warnings reached households and how far households relied on neighbours, including neighbours checking on each other during heat waves.",
    "mechanism": "Neighbours pass on warnings and can notice when someone is unwell.",
    "benefits": "Reaches households without television or phones.",
@@ -4144,7 +4144,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/site-water-shade/",
+   "url": "https://commonshade.asia/living-knowledge/site-water-shade/",
    "description": "In focus groups held in Gujarati and Hindi, workers described their prevention practices and the gaps on site; the study also measured heat stress through the working day in summer 2014 and the following winter.",
    "mechanism": "Water evaporating from the skin and time out of the sun help the body shed heat.",
    "benefits": "Immediate and free where water and shade exist.",
@@ -4287,7 +4287,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/plan-light-roofs/",
+   "url": "https://commonshade.asia/living-knowledge/plan-light-roofs/",
    "description": "The Karnataka plan places light-coloured roofs among traditional techniques and asks the forest department to collate local coping strategies and vernacular building materials. The Ahmedabad plan describes cool roof pilots using white lime wash, with 500 homes in each city zone.",
    "mechanism": "A light surface reflects more sunlight, so less heat passes through the roof into the room below.",
    "benefits": "Low cost; lime is a familiar material.",
@@ -4448,7 +4448,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/straw-roofs/",
+   "url": "https://commonshade.asia/living-knowledge/straw-roofs/",
    "description": "Drinking water, wearing wet clothes, covering the roof and wearing light cotton clothes were the leading practices. Slum households used straw on roofs and water in many ways; non-slum households used light paint and changes to the building.",
    "mechanism": "A layer of straw shades a metal or asbestos sheet from direct sun, so less heat passes into the room below.",
    "benefits": "Cheap, uses available material, and can be added to an existing roof.",
@@ -4588,7 +4588,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/village-ponds/",
+   "url": "https://commonshade.asia/living-knowledge/village-ponds/",
    "description": "Older residents in both places were followed through a hot season. Village men bathed in ponds during the day; women did so far less. Slum residents lacked both ponds and the water and privacy to bathe at home.",
    "mechanism": "Immersion in water draws heat from the body directly; it works in humid heat, unlike cooling by evaporation alone.",
    "benefits": "Free, and effective while in the water.",
@@ -4738,7 +4738,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/work-water-bottles/",
+   "url": "https://commonshade.asia/living-knowledge/work-water-bottles/",
    "description": "At seven salt pans, workers sipped from their own bottles through the day, with no shade to rest in. Toilets were absent, and women limited drinking and waited hours to urinate. Across brick kilns, a steel plant and farms, women without adequate toilets reported frequent genitourinary problems.",
    "mechanism": "Regular drinking replaces water lost in sweat; holding back fluids to avoid needing a toilet leaves the body short of water in heat.",
    "benefits": "Workers control their own water through the day.",
@@ -4911,7 +4911,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/brickfield-rest/",
+   "url": "https://commonshade.asia/living-knowledge/brickfield-rest/",
    "description": "The study followed women at three brickfields through summer and winter, recording heart rate, productivity and how they worked and rested.",
    "mechanism": "Shade and rest let the body shed heat; slowing down lowers the heat the body makes.",
    "benefits": "Tree shade is free and close to the work.",
@@ -5034,7 +5034,7 @@
      "emerging": "Cooling a household can afford"
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/",
+   "url": "https://commonshade.asia/living-knowledge/homestead-shade-chakaria/",
    "description": "Health workers counted the trees and buildings shading each house; loggers recorded indoor temperature and humidity across house types in the pre-monsoon months of 2022. Shade raised indoor humidity but lowered the indoor heat index.",
    "mechanism": "Tree canopy keeps sun off a thin tin roof and walls, so less heat passes into the room.",
    "benefits": "Trees already grow around many homesteads; they cost little once grown and give shade outdoors too.",
@@ -5185,7 +5185,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/rickshaw-wet-towels/",
+   "url": "https://commonshade.asia/living-knowledge/rickshaw-wet-towels/",
    "description": "Reported strategies, from most to least common: drinking water, juice or saline; covering the head; resting in shade or under trees; wet towels; light clothes; working in cooler hours; planting trees nearby.",
    "mechanism": "Head cover cuts direct sun on the head; a wet towel cools the skin as it dries; shade cuts radiant heat during a pause.",
    "benefits": "Costs almost nothing and needs no one's permission.",
@@ -5337,7 +5337,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/west-open-karachi/",
+   "url": "https://commonshade.asia/living-knowledge/west-open-karachi/",
    "description": "The trial's household survey recorded roof material, windows and whether a house was 'west open', alongside water, electricity and appliances. It reports these as covariates, not as protective effects.",
    "mechanism": "Openings facing the prevailing breeze let air move through rooms.",
    "benefits": "Needs no energy; known locally and valued when people choose a home.",
@@ -5492,7 +5492,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/",
+   "url": "https://commonshade.asia/living-knowledge/karachi-lemonade-lassi/",
    "description": "Focus groups with women and men residents, and community health workers, described drinking plenty of water, homemade drinks and lighter food in summer. Remedies described for heat illness are not recorded here.",
    "mechanism": "Drinks replace fluid lost in sweat; lassi adds some salts and nutrients.",
    "benefits": "Familiar and made at home.",
@@ -5643,7 +5643,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/",
+   "url": "https://commonshade.asia/living-knowledge/faisalabad-rooftop-nights/",
    "description": "The study logged indoor and outdoor temperatures through the summer of 2016 and asked residents what they did against heat. Customary measures included showers, plenty of water, sleeping outside and resting in tree shade.",
    "mechanism": "Roofs and yards cool faster at night than rooms with heat stored in brick and tile; tree shade cuts radiant heat by day.",
    "benefits": "Free relief on hot nights, using space households already have.",
@@ -5767,7 +5767,7 @@
      "emerging": "Separate spaces where women can take part"
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/",
+   "url": "https://commonshade.asia/living-knowledge/sindh-vernacular-retrofit/",
    "description": "The protocol plans structural retrofits (roof and wall treatments, shading, ventilation, energy installations and shared outdoor shelters) with community education, delivered in Sindhi, Pashto and Urdu.",
    "mechanism": "Wind catchers and courtyards move air through rooms; thick earth and masonry walls slow the passage of heat into rooms.",
    "benefits": "Builds on construction knowledge already familiar in the region.",
@@ -5915,7 +5915,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/nepal-worker-shade/",
+   "url": "https://commonshade.asia/living-knowledge/nepal-worker-shade/",
    "description": "A survey of 356 outdoor workers and 11 focus groups. Women had higher protective practice scores than men.",
    "mechanism": "Shade and head cover cut direct sun; water replaces sweat.",
    "benefits": "Simple and familiar.",
@@ -6050,7 +6050,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/terai-farm-hours/",
+   "url": "https://commonshade.asia/living-knowledge/terai-farm-hours/",
    "description": "A household survey on heat and cold stress, productivity and adaptation. Many households hired extra labourers on hot days and found them less productive.",
    "mechanism": "Moving heavy work out of the hottest hours and pausing in shade reduce heat gained during work.",
    "benefits": "Farmers who own their land control their hours.",
@@ -6218,7 +6218,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/lk-dryzone-water/",
+   "url": "https://commonshade.asia/living-knowledge/lk-dryzone-water/",
    "description": "One survey measured heat stress symptoms, water intake and urine at the start of the dry season; a field study of villages described how water sources are used and what limits access. Both sit within research on chronic kidney disease of uncertain cause, whose causes remain debated.",
    "mechanism": "Drinking enough through hot work replaces sweat losses; safe water avoids other harms.",
    "benefits": "Water is the most basic protection in heat.",
@@ -6343,7 +6343,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/",
+   "url": "https://commonshade.asia/living-knowledge/colombo-lightwells-privacy/",
    "description": "A pilot survey of 150 residents and interviews with 57 documented how families adapt their homes: curtains, tinted glass and boards for privacy, corridors used as shared space, and windows shut.",
    "mechanism": "Light wells and cross-ventilation let warm air leave and draw breeze through flats.",
    "benefits": "Free cooling where windows can stay open.",
@@ -6481,7 +6481,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/makassar-fans-nights/",
+   "url": "https://commonshade.asia/living-knowledge/makassar-fans-nights/",
    "description": "A sensor network recorded temperature and humidity in and around homes, and a baseline survey, answered mostly by the adult woman heading each household, recorded household assets.",
    "mechanism": "A fan moves air over the skin so sweat can evaporate; in very humid air, little sweat evaporates, so the cooling is small.",
    "benefits": "Fans are already common and cost far less to run than air conditioning.",
@@ -6630,7 +6630,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/yogya-water-cover/",
+   "url": "https://commonshade.asia/living-knowledge/yogya-water-cover/",
    "description": "Interviews covered heat symptoms, eleven possible adaptation practices and the beliefs and habits behind them.",
    "mechanism": "Drinking water replaces fluid lost through sweat; covering skin cuts the sun's heat on the body.",
    "benefits": "Cheap habits young people can carry with them.",
@@ -6777,7 +6777,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/bugis-raised-houses/",
+   "url": "https://commonshade.asia/living-knowledge/bugis-raised-houses/",
    "description": "Measurements were set beside observations of each house's orientation, roof slope, room geometry and materials.",
    "mechanism": "A raised timber floor lets air pass beneath; roof form, orientation and ceiling height change how much sun heat reaches the rooms.",
    "benefits": "Shows which features of a familiar house type go with cooler rooms, which can guide repairs and new houses.",
@@ -6898,7 +6898,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/joglo-roof-openings/",
+   "url": "https://commonshade.asia/living-knowledge/joglo-roof-openings/",
    "description": "Computational fluid dynamics traced air movement through openings in the roof of a Javanese house.",
    "mechanism": "Warm air rises into the tall roof and leaves through openings, drawing cooler air through the rooms below.",
    "benefits": "Uses the shape of an existing house type, with no running cost.",
@@ -7022,7 +7022,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/sumba-site-pace/",
+   "url": "https://commonshade.asia/living-knowledge/sumba-site-pace/",
    "description": "78 workers answered questionnaires and interviews; sites were checked for shade, water and rest practices.",
    "mechanism": "Working more slowly and resting in shade lower the heat the body makes and takes in.",
    "benefits": "Something workers can do themselves, with no equipment.",
@@ -7158,7 +7158,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/bahay-kubo-strategies/",
+   "url": "https://commonshade.asia/living-knowledge/bahay-kubo-strategies/",
    "description": "The bamboo hut rests on stilts under a steep roof; the study tested openings, eaves, stilts, orientation, roof insulation and roof angle in validated energy and airflow models.",
    "mechanism": "Openings on windward and leeward sides let breezes through; eaves shade walls; stilts lift the floor into moving air.",
    "benefits": "Strategies that cost little and suit low-income housing without air conditioning.",
@@ -7297,7 +7297,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/isabela-campus/",
+   "url": "https://commonshade.asia/living-knowledge/isabela-campus/",
    "description": "583 respondents rated the risks and effects of heat, their coping and their satisfaction with the campus's measures; managers described those measures.",
    "mechanism": "Free water and shaded resting places let students drink and cool off; moving classes avoids the hottest hours.",
    "benefits": "Measures a school can run with what it has: water, trees and timetables.",
@@ -7443,7 +7443,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/sugarcane-shade-layers/",
+   "url": "https://commonshade.asia/living-knowledge/sugarcane-shade-layers/",
    "description": "Two studies measured heat in the fields and asked about clothing, breaks and how workers kept cool.",
    "mechanism": "Shade cuts the sun's heat during a pause; layers keep sun and cane off the skin but hold in heat.",
    "benefits": "Shade from the crop itself is free and close at hand.",
@@ -7614,7 +7614,7 @@
      "emerging": "Legal status to change work or seek support"
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/tak-night-work/",
+   "url": "https://commonshade.asia/living-knowledge/tak-night-work/",
    "description": "Focus groups with pregnant women, adolescents, farm workers and health workers discussed climate, daily stresses and coping.",
    "mechanism": "Night hours are cooler, so physical work generates less heat strain.",
    "benefits": "Lets work get done when daytime heat makes it too hard.",
@@ -7770,7 +7770,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/hoian-alleys-houses/",
+   "url": "https://commonshade.asia/living-knowledge/hoian-alleys-houses/",
    "description": "Sensors were installed in four houses, two in the old town and two in the buffer zone, alongside surveys of streets, alleys and trees.",
    "mechanism": "Alleys open to the river channel breezes between dense buildings; trees shade streets and walls.",
    "benefits": "Shows a heritage street pattern that moves air, and its limits.",
@@ -7914,7 +7914,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/central-vn-heat-info/",
+   "url": "https://commonshade.asia/living-knowledge/central-vn-heat-info/",
    "description": "366 questionnaires were analysed with a two-stage model of who uses which sources and what heat illness cost them.",
    "mechanism": "Timely information lets people plan work, water and rest before heat peaks.",
    "benefits": "Reaches people through channels they already use.",
@@ -8061,7 +8061,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/malay-raised-houses/",
+   "url": "https://commonshade.asia/living-knowledge/malay-raised-houses/",
    "description": "Temperature, humidity and air movement were logged in the front living halls, with window opening and fan use recorded hourly.",
    "mechanism": "Raised, lightweight timber houses with large openings cool quickly at night and let breezes through, but gain heat through the day.",
    "benefits": "Shows what a well-known vernacular form does and does not do in today's heat.",
@@ -8185,7 +8185,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/segamat-school-mapping/",
+   "url": "https://commonshade.asia/living-knowledge/segamat-school-mapping/",
    "description": "Students worked in groups with temperature readings and dot maps to mark hot and cool places and propose measures.",
    "mechanism": "Knowing where and when heat peaks lets a school move activities and add shade where they are most needed.",
    "benefits": "Cheap, builds students' understanding and gives the school a map to act on.",
@@ -8332,7 +8332,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/sg-rest-ice-ppe/",
+   "url": "https://commonshade.asia/living-knowledge/sg-rest-ice-ppe/",
    "description": "165 health workers answered a survey and heat was measured at work; 37 in Singapore rated their comfort before and after ice slurry.",
    "mechanism": "Breaks out of PPE let sweat evaporate; a very cold drink takes heat from the body.",
    "benefits": "Arrangements an employer can make with existing space and equipment.",
@@ -8478,7 +8478,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/phnompenh-garment-relief/",
+   "url": "https://commonshade.asia/living-knowledge/phnompenh-garment-relief/",
    "description": "753 responses compared the cool and hot months on symptoms, productivity, clothing and heat relief.",
    "mechanism": "Water replaces sweat; moving air and wet skin help sweat evaporate.",
    "benefits": "Simple measures workers can take during a shift.",
@@ -8618,7 +8618,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/khmer-eaves-roofs/",
+   "url": "https://commonshade.asia/living-knowledge/khmer-eaves-roofs/",
    "description": "Six houses in each region were examined for 17 climate-responsive design features, materials and style.",
    "mechanism": "Wide eaves keep sun off walls and windows; steep roofs shed rain quickly.",
    "benefits": "Shading built into the roof, with no running cost.",
@@ -8745,7 +8745,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/taidam-thatch-houses/",
+   "url": "https://commonshade.asia/living-knowledge/taidam-thatch-houses/",
    "description": "Field surveys, observation and interviews with villagers and house builders documented the whole construction process.",
    "mechanism": "Thatch shades the house and holds little heat; a raised floor lets air move beneath.",
    "benefits": "Local materials and shared labour keep building within villagers' reach.",
@@ -8893,7 +8893,7 @@
    ],
    "region": "Elsewhere",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/banco-roofs-burkina/",
+   "url": "https://commonshade.asia/living-knowledge/banco-roofs-burkina/",
    "description": "Focus groups held before a cool roof trial asked about life under two roof types. Participants said banco roofs kept homes cool and that people used to sleep in peace under them, while metal sheets heat the house. Metal was seen as socially desirable and easier to maintain; banco roofs need upkeep, can fail in heavy rain and depend on wood for support.",
    "mechanism": "A thick earth roof absorbs heat slowly and releases it later, so less of the midday heat reaches the room below; thin metal passes heat straight through.",
    "benefits": "Built from local earth by people who know how; described with affection and as comfortable.",
@@ -9085,7 +9085,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/cool-roof-views-africa/",
+   "url": "https://commonshade.asia/living-knowledge/cool-roof-views-africa/",
    "description": "In Nouna, focus groups judged a cool roof acceptable if it was affordable, effective, long-lasting and locally made; in a village where only 19 of 600 enrolled households had electricity, cost meant the price of the coating and its upkeep. In Umlazi, focus groups with community representatives welcomed the idea, worried about the cost of paint when most people were unemployed, asked whether it would suit informal homes without traditional roofs, and noted beliefs about white roofs among some older people.",
    "mechanism": "A white coating reflects sunlight, so a metal roof heats up less and passes less heat into the room.",
    "benefits": "Can be applied to existing metal roofs; in Umlazi the proposed paint can be applied by homeowners.",
@@ -9252,7 +9252,7 @@
    ],
    "region": "Elsewhere",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/siaya-mat-ceilings/",
+   "url": "https://commonshade.asia/living-knowledge/siaya-mat-ceilings/",
    "description": "Houses were allocated at random to a cool roof, cross-ventilation, a papyrus mat ceiling or no change. Indoor temperature and humidity were logged continuously. Intervention houses had their doors, windows and eaves screened, which cut indoor mosquito numbers.",
    "mechanism": "White paint reflects sunlight off the metal roof; a reed mat under the roof blocks heat radiating down during the day but also holds warmth in at night.",
    "benefits": "Uses local reed mats or paint on houses people already live in; combined with screens, it also kept mosquitoes out.",
@@ -9446,7 +9446,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/kilifi-mothers-shade/",
+   "url": "https://commonshade.asia/living-knowledge/kilifi-mothers-shade/",
    "description": "Women described five strategies: reducing clothing, seeking outdoor shade and fresh air, ventilating rooms, bathing and drinking cold water, and reducing or moving daily tasks. Trees were becoming scarcer, water was short and sometimes unsafe, electricity was unreliable, and expectations about modesty, housework and newborn care limited what women could do.",
    "mechanism": "Shade and moving air outdoors are cooler than rooms that hold the day's heat; water cools the skin as it evaporates.",
    "benefits": "Uses what households have at no cost; older women pass on the practice of keeping babies in the shade.",
@@ -9657,7 +9657,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/delga-shadow-to-shadow/",
+   "url": "https://commonshade.asia/living-knowledge/delga-shadow-to-shadow/",
    "description": "An ethnographic study of pregnancy and the postpartum period in the hot season heard how heat brings exhaustion, thirst and sleepless nights. With little electricity and few cooling options, shade outdoors was what women had during the day.",
    "mechanism": "Shade blocks direct sun; moving with the shade through the day keeps a person out of the sun's heat.",
    "benefits": "Needs nothing but trees or shelters near the home.",
@@ -9825,7 +9825,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/gambia-farm-shade/",
+   "url": "https://commonshade.asia/living-knowledge/gambia-farm-shade/",
    "description": "Interviews with pregnant subsistence farmers described heat in the dry season and humid days in the rice fields, the strategies women used, and how age, marriage, household support and money shaped who could use them.",
    "mechanism": "Rest in shade lets the body shed heat; shorter stretches of work limit the heat the body builds up.",
    "benefits": "Women can do it themselves where work allows; water kept in shade stays cooler.",
@@ -10005,7 +10005,7 @@
    ],
    "region": "Elsewhere",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/bawku-food-cloth/",
+   "url": "https://commonshade.asia/living-knowledge/bawku-food-cloth/",
    "description": "A household survey and focus group asked about impacts of heat and adaptation at home and on the farm. Most said heat made domestic chores difficult and disturbed sleep.",
    "mechanism": "Food that prompts people to drink keeps them drinking through the day; loose, airy cloth lets sweat evaporate; shade cuts direct sun.",
    "benefits": "Uses foods, clothing and habits people already have.",
@@ -10165,7 +10165,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/injera-bakers-rest/",
+   "url": "https://commonshade.asia/living-knowledge/injera-bakers-rest/",
    "description": "A comparative study measured WBGT over shifts at a baking centre and a market and surveyed women workers at both. Lack of cold drinking water, inadequate rest breaks and drinking less than three litres a day were associated with heat-related illness.",
    "mechanism": "Rest away from the griddles and cold water let the body shed the radiant heat it takes in at work.",
    "benefits": "Low-cost changes inside a workplace where the heat comes from the work itself.",
@@ -10300,7 +10300,7 @@
    ],
    "region": "Elsewhere",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/egypt-malqaf/",
+   "url": "https://commonshade.asia/living-knowledge/egypt-malqaf/",
    "description": "A conference paper analysed existing malqaf houses to find their usual position, orientation and size, then tested airflow through a model in a wind tunnel.",
    "mechanism": "Wind pressure at the raised opening pushes air down the shaft and across the room, moving air and cooling the building's mass; air passed over water cools further by evaporation.",
    "benefits": "Ventilates rooms where streets are too dense for windows to catch wind, and reduces sand and dust.",
@@ -10453,7 +10453,7 @@
    ],
    "region": "Elsewhere",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/nubian-vault-burkina/",
+   "url": "https://commonshade.asia/living-knowledge/nubian-vault-burkina/",
    "description": "Dynamic thermal simulation of the mud-brick walls of a Nubian vault, compared with temperature and humidity measured in January, April and July 2018.",
    "mechanism": "Thick earth walls and vault store heat and release it slowly, damping the swing between day and night.",
    "benefits": "Uses raw earth, a local material, and needs no timber for the roof.",
@@ -10601,7 +10601,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/garment-line-water/",
+   "url": "https://commonshade.asia/living-knowledge/garment-line-water/",
    "description": "Focus groups with production-line workers and interviews with managers, doctors, nurses, officials and industry representatives. Factory doctors encouraged drinking and rest when exhausted; workers described heat from irons and machines.",
    "mechanism": "Regular drinking replaces water lost in sweat; a pause away from hot machines lets the body shed heat.",
    "benefits": "Water stations already exist on each floor; the measure needs time to use them more than new equipment.",
@@ -10766,7 +10766,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/kiln-clothing/",
+   "url": "https://commonshade.asia/living-knowledge/kiln-clothing/",
    "description": "A transdisciplinary case study of migrant brick kiln workers, many from Bihar and other poorer states, combining heat measurement, clothing insulation estimates, questionnaires and a reading of the social conditions at the kilns.",
    "mechanism": "A towel or shirt over the sari shields head and skin from sun and dust, but more layers hold heat and slow the evaporation of sweat.",
    "benefits": "Covers skin and hair from sun and kiln dust with clothing workers already own.",
@@ -10933,7 +10933,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/traffic-police-rest/",
+   "url": "https://commonshade.asia/living-knowledge/traffic-police-rest/",
    "description": "A six-week study of 16 officers, all men, with heat monitoring at their junctions, a survey of symptoms, coping, water and toilet access, and their views on uniforms; half suggested breathable cotton uniforms and many a peaked cap to shade the face.",
    "mechanism": "Rest lowers the body's heat production; cold drinks replace water and cool slightly.",
    "benefits": "Uses drinks and pauses officers already know; uniform changes officers themselves suggested could add shade and airflow.",
@@ -11105,7 +11105,7 @@
      "emerging": null
     }
    ],
-   "url": "https://beattheheat.asia/living-knowledge/satkhira-water-summer/",
+   "url": "https://commonshade.asia/living-knowledge/satkhira-water-summer/",
    "description": "Interviews with 25 women of reproductive age and 5 married men, checked against key-informant interviews with health workers and medical officers, on how salinity and heat shape women's health.",
    "mechanism": "Drinking replaces water lost in sweat; bathing in a pond cools the skin.",
    "benefits": "Relies on water sources households already use, where fresh water can be found.",
@@ -11233,7 +11233,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/buffalo-sprinkling/",
+   "url": "https://commonshade.asia/living-knowledge/buffalo-sprinkling/",
    "description": "A trial with 18 Nili Ravi buffaloes over June and July 2022 compared farmers' usual hosing with sprinkler sessions three or five times a day.",
    "mechanism": "Water on the skin evaporates and carries heat away, standing in for the wallowing buffaloes rely on.",
    "benefits": "Keeps milk yield and animal welfare up in summer; hosing uses equipment many farms have.",
@@ -11379,7 +11379,7 @@
    ],
    "region": "Asia",
    "access": [],
-   "url": "https://beattheheat.asia/living-knowledge/sg-work-rest-cycles/",
+   "url": "https://commonshade.asia/living-knowledge/sg-work-rest-cycles/",
    "description": "Rules introduced from the 1980s also limited strenuous activity in the hottest part of the day, grouped recruits by fitness and taught buddy first aid; later came cooling systems and ice slurry.",
    "mechanism": "Fixed rest stops heat building up in the body; drinking before exertion starts the work hydrated.",
    "benefits": "Rest and water do not depend on each person's choice or bargaining power.",

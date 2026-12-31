@@ -6,6 +6,7 @@
 // a fresh build of them (deterministic), page weights under the budget for a new page, and nothing that would read as
 // a programme's branding, endorsement or private correspondence.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 module.exports = function (fail, notes) {
@@ -80,7 +81,7 @@ module.exports = function (fail, notes) {
         if (!h) { fail(`migration: ${e.from} has no hand-over`); return; }
         if (!fs.existsSync(path.join(to, "index.html"))) fail(`migration: ${e.to} does not exist`);
         if (!h.includes(`location.replace(${JSON.stringify(e.to)}+location.search+location.hash)`)) fail(`migration: ${e.from} does not keep the query and fragment`);
-        if (!h.includes(`content="0; url=${e.to}"`) || !h.includes(`href="${e.to}"`) || !h.includes(`rel="canonical" href="https://beattheheat.asia${e.to}"`) || !/noindex/.test(h)) fail(`migration: ${e.from} lacks the refresh, link, canonical or noindex`);
+        if (!h.includes(`content="0; url=${e.to}"`) || !h.includes(`href="${e.to}"`) || !h.includes(`rel="canonical" href="${ORIGIN.SITE}${e.to}"`) || !/noindex/.test(h)) fail(`migration: ${e.from} lacks the refresh, link, canonical or noindex`);
         if (/301|Climate to Capital/i.test(h)) fail(`migration: ${e.from} claims a 301 or names the earlier course`);
         if (MV.isMoved(e.to)) fail(`migration: ${e.to} is itself moved (a chain)`);
       } else {

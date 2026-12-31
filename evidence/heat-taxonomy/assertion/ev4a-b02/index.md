@@ -1,11 +1,11 @@
 Title: The Bangladesh Red Crescent Society activated its Heatwave Early Action… · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-b02/
-Updated: 2026-12-23
+Address: https://commonshade.asia/evidence/heat-taxonomy/assertion/ev4a-b02/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > The Bangladesh Red Crescent Society activated its Heatwave Early Action Protocol EAP2023BD05 for Dhaka city on 21 April 2024 (IFRC operation MDRBD032).
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Evidence statement
 
@@ -25,7 +25,7 @@ One activation of a protocol or plan that was written in advance: who activated 
 
 **Place covered**: Dhaka city, Bangladesh
 
-**When the action happens (classification)**: [Anticipatory action](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000136/) (CS-C-000136)
+**When the action happens (classification)**: [Anticipatory action](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000136/) (CS-C-000136)
 
 ### What this statement does and does not cover
 
@@ -118,21 +118,21 @@ The ID and URI stay the same in every edition. A change to the statement's words
 
 **URI**: https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02
 
-**This page**: [https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-b02/](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-b02/)
+**This page**: [https://commonshade.asia/evidence/heat-taxonomy/assertion/ev4a-b02/](https://commonshade.asia/evidence/heat-taxonomy/assertion/ev4a-b02/)
 
 ## How to cite this statement
 
-Common Shade (2026). Evidence statement ev4a-b02. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-b02/
+Common Shade (2026). Evidence statement ev4a-b02. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://commonshade.asia/evidence/heat-taxonomy/assertion/ev4a-b02/
 
 ## If something here is wrong
 
-Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://beattheheat.asia/corrections/).
+Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://commonshade.asia/corrections/).
 
 ## Where to go next
 
-- What else is recorded for Bangladesh?[Open the Bangladesh snapshot](https://beattheheat.asia/countries/bangladesh/)
+- What else is recorded for Bangladesh?[Open the Bangladesh snapshot](https://commonshade.asia/countries/bangladesh/)
 
 An activation shows that a protocol was set in motion. It does not show who was reached or what changed.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-b02/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/assertion/ev4a-b02/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

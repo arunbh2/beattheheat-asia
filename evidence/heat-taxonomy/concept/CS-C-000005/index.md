@@ -1,11 +1,11 @@
 Title: Dry heat · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Dry heat: Very high air temperature with low humidity, where hot air and sun are the main load on the body.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of heat
 
@@ -25,34 +25,34 @@ Records classified with this term by a recorded decision: 40 in all. A classific
 
 ### Local practices (40)
 
-- [Banco earth roofs in rural Burkina Faso, and the move to metal sheets](https://beattheheat.asia/living-knowledge/banco-roofs-burkina/)
+- [Banco earth roofs in rural Burkina Faso, and the move to metal sheets](https://commonshade.asia/living-knowledge/banco-roofs-burkina/)
 The record's own heat_type field reads "dry", which the lookup maps to Dry heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana](https://beattheheat.asia/living-knowledge/bawku-food-cloth/)
+- [Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana](https://commonshade.asia/living-knowledge/bawku-food-cloth/)
 The record's own heat_type field reads "dry", which the lookup maps to Dry heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Hosing and sprinkling dairy buffaloes in Punjab's summers, as wallowing ponds disappear](https://beattheheat.asia/living-knowledge/buffalo-sprinkling/)
+- [Hosing and sprinkling dairy buffaloes in Punjab's summers, as wallowing ponds disappear](https://commonshade.asia/living-knowledge/buffalo-sprinkling/)
 The record's own heat_type field reads "dry", which the lookup maps to Dry heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Chalivendrams: summer drinking-water booths kept by social organisations](https://beattheheat.asia/living-knowledge/chalivendram/)
+- [Chalivendrams: summer drinking-water booths kept by social organisations](https://commonshade.asia/living-knowledge/chalivendram/)
 The record's own heat_type field reads "dry", which the lookup maps to Dry heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Cooking early and late, and stoves outside](https://beattheheat.asia/living-knowledge/cooking-timing/)
+- [Cooking early and late, and stoves outside](https://commonshade.asia/living-knowledge/cooking-timing/)
 The record's own heat_type field reads "dry", which the lookup maps to Dry heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://beattheheat.asia/living-knowledge/cool-roof-views-africa/)
+- [White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://commonshade.asia/living-knowledge/cool-roof-views-africa/)
 The record's own heat_type field reads "dry", which the lookup maps to Dry heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://beattheheat.asia/living-knowledge/courtyards-lanes/)
+- [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://commonshade.asia/living-knowledge/courtyards-lanes/)
 The record's own heat_type field reads "dry", which the lookup maps to Dry heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Moving from shade to shade through the day: pregnancy in the hot season in rural Burkina Faso](https://beattheheat.asia/living-knowledge/delga-shadow-to-shadow/)
+- [Moving from shade to shade through the day: pregnancy in the hot season in rural Burkina Faso](https://commonshade.asia/living-knowledge/delga-shadow-to-shadow/)
 The record's own heat_type field reads "dry", which the lookup maps to Dry heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [The malqaf, Egypt's windcatcher, in old Cairene houses](https://beattheheat.asia/living-knowledge/egypt-malqaf/)
+- [The malqaf, Egypt's windcatcher, in old Cairene houses](https://commonshade.asia/living-knowledge/egypt-malqaf/)
 The record's own heat_type field reads "dry", which the lookup maps to Dry heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods](https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/)
+- [Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods](https://commonshade.asia/living-knowledge/faisalabad-rooftop-nights/)
 The record's own heat_type field reads "dry", which the lookup maps to Dry heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Wetting floors with water or mud in a Delhi resettlement colony](https://beattheheat.asia/living-knowledge/floor-wetting/)
+- [Wetting floors with water or mud in a Delhi resettlement colony](https://commonshade.asia/living-knowledge/floor-wetting/)
 The record's own heat_type field reads "dry", which the lookup maps to Dry heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/)
+- [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://commonshade.asia/living-knowledge/gambia-farm-shade/)
 The record's own heat_type field reads "dry", which the lookup maps to Dry heat. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 28 more in this group.
 
-Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
+Every record is listed in the [record index](https://commonshade.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -62,14 +62,14 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Ambient extreme heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000001/)
+- [Ambient extreme heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000001/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/)
-- [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/)
+- [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/)
+- [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/)
 
 Narrower
 
@@ -85,7 +85,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The glossary entry](https://beattheheat.asia/glossary/#dryhumid)
+- [The glossary entry](https://commonshade.asia/glossary/#dryhumid)
 
 ## What this edition does not answer yet
 
@@ -104,7 +104,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -114,7 +114,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/), identifier CS-C-000005
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000005&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000005 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000005&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000005 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

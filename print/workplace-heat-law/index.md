@@ -1,6 +1,6 @@
 Title: Workplace heat law in Asia: the two-page sheet | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/workplace-heat-law/
-Updated: 2026-12-11
+Address: https://commonshade.asia/print/workplace-heat-law/
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > What does the law say about working in heat? A general overview of workplace heat stress law in South and Southeast Asia, country by country, in checked sources, with a tool showing which lines speak to your workplace and questions to take to it. Not legal advice; consult local counsel.
@@ -47,9 +47,9 @@ The first lines of the page, each with its source number. The page holds the res
 
 ## Moving now, on Signals
 
-- Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026
-- The International Accord pilots heat stress assessments at garment factories
-- The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders
+- In Colombo, many street cleaners and platform riders pay for their own protection from heat
+- ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks
+- Garment workers in Bangladesh describe heat at work, on the way and at home
 
 ## An open question
 
@@ -78,13 +78,13 @@ Where rest in heat is paid, do workers take more of it than where it is not?
 - The New Indian Express, 2026. [newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm)
 - GIZ India with ADRA India (Integrated Climate Risk Management in India project), 2026. [adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/act/workplace-heat-law
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/act/workplace-heat-law
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/act/workplace-heat-law
+commonshade.asia/act/workplace-heat-law
 
 ---
-Human edition: https://beattheheat.asia/print/workplace-heat-law/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/workplace-heat-law/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

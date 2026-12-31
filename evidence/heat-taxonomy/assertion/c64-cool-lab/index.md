@@ -1,17 +1,17 @@
 Title: Two hours in a cooled room were studied in a laboratory with forty… · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-cool-lab/
+Address: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-cool-lab/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Two hours in a cooled room were studied in a laboratory with forty older adults during a simulated nine-hour heat exposure.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Evidence statement
 
 # Two hours in a cooled room were studied in a laboratory with forty older adults during a simulated nine-hour heat exposure.
 
-[Cooling place](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/) was studied in [Efficacy of Cooling Centers for Mitigating Physiological Strain in Older Adults during Daylong Heat Exposure: A Laboratory-Based Heat Wave Simulation](https://europepmc.org/article/PMC/PMC10234508) (Environmental Health Perspectives, 2023).
+[Cooling place](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000124/) was studied in [Efficacy of Cooling Centers for Mitigating Physiological Strain in Older Adults during Daylong Heat Exposure: A Laboratory-Based Heat Wave Simulation](https://europepmc.org/article/PMC/PMC10234508) (Environmental Health Perspectives, 2023).
 
 **Subject**: CS-C-000124
 
@@ -43,15 +43,15 @@ The ID and URI stay the same in every edition. A change to the statement's words
 
 **URI**: https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-cool-lab
 
-**This page**: [https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-cool-lab/](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-cool-lab/)
+**This page**: [https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-cool-lab/](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-cool-lab/)
 
 ## How to cite this statement
 
-Common Shade (2026). Evidence statement c64-cool-lab. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-cool-lab/
+Common Shade (2026). Evidence statement c64-cool-lab. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-cool-lab/
 
 ## If something here is wrong
 
-Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://beattheheat.asia/corrections/).
+Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://commonshade.asia/corrections/).
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-cool-lab/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-cool-lab/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

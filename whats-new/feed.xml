@@ -1,16 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Common Shade: State of the field</title>
-  <subtitle>A monthly briefing on heat resilience in South and Southeast Asia: one argument about what changed, what the evidence establishes, what it could mean for decisions, and what to watch next.</subtitle>
-  <link rel="alternate" type="text/html" href="https://beattheheat.asia/whats-new/"/>
-  <link rel="self" type="application/atom+xml" href="https://beattheheat.asia/whats-new/feed.xml"/>
+  <subtitle>A monthly briefing on heat resilience, drawing mainly on evidence from South and Southeast Asia: one argument about what changed, what the evidence establishes, what it could mean for decisions, and what to watch next.</subtitle>
+  <link rel="alternate" type="text/html" href="https://commonshade.asia/whats-new/"/>
+  <link rel="self" type="application/atom+xml" href="https://commonshade.asia/whats-new/feed.xml"/>
   <id>https://beattheheat.asia/whats-new/</id>
-  <updated>2026-11-16T00:00:00Z</updated>
-  <author><name>Common Shade</name><uri>https://beattheheat.asia/</uri></author>
+  <updated>2026-12-31T00:00:00Z</updated>
+  <author><name>Common Shade</name><uri>https://commonshade.asia/</uri></author>
   <rights>CC BY 4.0</rights>
   <entry>
+    <title>State of the field, December 2026: More of the response to heat is being counted; the person most exposed is still hard to find in the counts</title>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/whats-new/2026-12/"/>
+    <id>https://beattheheat.asia/whats-new/2026-12/</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>Three counts read this month start from different places. India's health ministry counts the facilities that send in heat illness data. Singapore's manpower ministry counts employers it has taken enforcement action against, and illnesses that employers report. A research brief in Colombo asks workers what they pay to protect themselves. Only the third begins with the person in the heat. Reporting period 1 to 31 December 2026; evidence cut-off 31 December 2026.</summary>
+  </entry>
+  <entry>
     <title>State of the field, November 2026: A heat rule for outdoor work is scheduled to take effect; whether rules reach workers is not yet visible</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/whats-new/2026-11/"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/whats-new/2026-11/"/>
     <id>https://beattheheat.asia/whats-new/2026-11/</id>
     <published>2026-11-16T00:00:00Z</published>
     <updated>2026-11-16T00:00:00Z</updated>
@@ -18,7 +26,7 @@
   </entry>
   <entry>
     <title>State of the field, October 2026: Support announced for the work between institutions, with amounts and delivery still to show</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/whats-new/2026-10/"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/whats-new/2026-10/"/>
     <id>https://beattheheat.asia/whats-new/2026-10/</id>
     <published>2026-10-31T00:00:00Z</published>
     <updated>2026-11-16T00:00:00Z</updated>

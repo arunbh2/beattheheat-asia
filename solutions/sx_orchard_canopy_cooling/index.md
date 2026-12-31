@@ -1,11 +1,11 @@
 Title: Overhead sprinkler or mist cooling of orchard canopies during heatwaves
-Address: https://beattheheat.asia/solutions/sx_orchard_canopy_cooling/
-Updated: 2026-12-22
+Address: https://commonshade.asia/solutions/sx_orchard_canopy_cooling/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Run pulsing sprinklers, sprayers or micro-misters above or within the tree canopy during heatwaves, using the orchard's pressurised irrigation system.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Active cooling
+[Solutions library](https://commonshade.asia/solutions/) · Active cooling
 
 # Overhead sprinkler or mist cooling of orchard canopies during heatwaves
 
@@ -64,7 +64,7 @@ Needs water and a pressurised irrigation system during the hottest days, when wa
 
 #### Nearest alternatives
 
-[Shade-net structures for crop microclimate protection](https://beattheheat.asia/solutions/passive_crop_shade_nets/) · [Organic residue mulch for cooler crop root zones](https://beattheheat.asia/solutions/passive_organic_soil_mulch/)
+[Shade-net structures for crop microclimate protection](https://commonshade.asia/solutions/passive_crop_shade_nets/) · [Organic residue mulch for cooler crop root zones](https://commonshade.asia/solutions/passive_organic_soil_mulch/)
 
 Cools the canopy with evaporating water during a heatwave; shade nets block sun all season and mulch keeps soil moisture.
 
@@ -75,15 +75,15 @@ Cools the canopy with evaporating water during a heatwave; shade nets block sun 
 
 Each line above rests on words the source check found in the source. Area of work: Crops.
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_orchard_canopy_cooling)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=sx_orchard_canopy_cooling)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Farm and field](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Farm and field](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000037/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/sx_orchard_canopy_cooling/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/sx_orchard_canopy_cooling/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

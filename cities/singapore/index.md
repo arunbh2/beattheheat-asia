@@ -1,6 +1,6 @@
 Title: Extreme heat in Singapore: plans, cycles and who is at work | Common Shade
-Address: https://beattheheat.asia/cities/singapore/
-Updated: 2026-12-23
+Address: https://commonshade.asia/cities/singapore/
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
 > A city-state with hot nights, dense towers and an early national heat stress advisory. Heat plan: heat plan in force.
@@ -13,9 +13,9 @@ City dossier · Singapore
 
 A city-state with hot nights, dense towers and an early national heat stress advisory. The evidence read here ties 4 vicious cycles to Singapore: the sleepless-nights loop, the cooling trap, the dying-green loop, the invisible-deaths loop.
 
-[Explore options for Singapore](https://beattheheat.asia/solutions/?city=singapore)[Open on interactive map](https://beattheheat.asia/story/#city-singapore)[Atlas view](https://beattheheat.asia/atlas/#city-singapore)[City deep dive](https://beattheheat.asia/cities/singapore/who-is-doing-what/)
+[Explore options for Singapore](https://commonshade.asia/solutions/?city=singapore)[Open on interactive map](https://commonshade.asia/story/#city-singapore)[Atlas view](https://commonshade.asia/atlas/#city-singapore)[City deep dive](https://commonshade.asia/cities/singapore/who-is-doing-what/)
 
-**Heat type:** Humid heat, all year round. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+**Heat type:** Humid heat, all year round. [Dry heat and humid heat, explained](https://commonshade.asia/glossary/#dryhumid).
 
 **Watch: Heat in Singapore, in 25 seconds** · 0:21 · narrated, with captions
 
@@ -35,7 +35,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-singapore). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://commonshade.asia/story/#city-singapore). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 On this page
 
@@ -120,13 +120,13 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ### Broad actions that could help
 
-Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://commonshade.asia/cooling-options/#measured).
 
-**This hot season:** [Cool nights and support](https://beattheheat.asia/actions/#coolnights) · [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres) (watch for side effects)
+**This hot season:** [Cool nights and support](https://commonshade.asia/actions/#coolnights) · [Cooling centres and check-ins](https://commonshade.asia/actions/#coolingcentres) (watch for side effects)
 
-**Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) · [Count every heat death](https://beattheheat.asia/actions/#countdeaths) · [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac) (watch for side effects)
+**Over the next few years:** [Green, cool cities](https://commonshade.asia/actions/#greencity) · [Keep city trees alive](https://commonshade.asia/actions/#keepgreen) · [Count every heat death](https://commonshade.asia/actions/#countdeaths) · [Efficient air conditioners within reach](https://commonshade.asia/actions/#efficientac) (watch for side effects)
 
-**Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (watch for side effects)
+**Over a decade:** [Cool by design](https://commonshade.asia/actions/#coolbydesign) (watch for side effects)
 
 ## Options linked to the evidence for Singapore
 
@@ -134,47 +134,47 @@ Broad planning actions that break the vicious cycles tied to this city, grouped 
 
 What needs checking here These options relate to the issue described here. Local suitability still needs checking.
 
-### [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
+### [The sleepless-nights loop](https://commonshade.asia/loops/#sleep)
 
 Singapore has averaged 76 warm nights a year over four decades; by 2100 they could come on most nights. Source: [nea.gov.sg](https://www.nea.gov.sg/media/news/news/index/latest-climate-projections-for-singapore-show-intensifying-urban-heat-and-more-wet-dry-extremes)
 
-- [Night flushing / night-purge ventilation](https://beattheheat.asia/solutions/#passive_night_flushing)
-- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
-- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+- [Night flushing / night-purge ventilation](https://commonshade.asia/solutions/#passive_night_flushing)
+- [Solar-reflective roof coatings](https://commonshade.asia/solutions/#passive_cool_roof_coating)
+- [Efficient BLDC ceiling fans](https://commonshade.asia/solutions/#active_bldc_ceiling_fan)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=singapore&loop=sleep)
+[Explore 4 options](https://commonshade.asia/solutions/?city=singapore&loop=sleep)
 
-### [The cooling trap](https://beattheheat.asia/loops/#cooling)
+### [The cooling trap](https://commonshade.asia/loops/#cooling)
 
 The commercial centre has measured up to about 7 °C warmer than the outskirts on calm, clear nights. Source: [thegpsc.org](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf)
 
-- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
-- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees)
-- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+- [Solar-reflective roof coatings](https://commonshade.asia/solutions/#passive_cool_roof_coating)
+- [Street trees and retained mature canopy](https://commonshade.asia/solutions/#passive_street_trees)
+- [Efficient BLDC ceiling fans](https://commonshade.asia/solutions/#active_bldc_ceiling_fan)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=singapore&loop=cooling)
+[Explore 4 options](https://commonshade.asia/solutions/?city=singapore&loop=cooling)
 
-### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
+### [The dying-green loop](https://commonshade.asia/loops/#deadgreen)
 
 Among the cities where the most urban tree species already face temperatures beyond their range. Source: [vibrantcitieslab.com](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf)
 
-- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees)
-- [Community maintenance arrangements backed by public/service support](https://beattheheat.asia/solutions/#nonphysical_community_maintenance)
-- [Blue-green river corridors and naturalised drainage landscapes](https://beattheheat.asia/solutions/#passive_bluegreen_corridors)
+- [Street trees and retained mature canopy](https://commonshade.asia/solutions/#passive_street_trees)
+- [Community maintenance arrangements backed by public/service support](https://commonshade.asia/solutions/#nonphysical_community_maintenance)
+- [Blue-green river corridors and naturalised drainage landscapes](https://commonshade.asia/solutions/#passive_bluegreen_corridors)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=singapore&loop=deadgreen)
+[Explore 4 options](https://commonshade.asia/solutions/?city=singapore&loop=deadgreen)
 
-### [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
+### [The invisible-deaths loop](https://commonshade.asia/loops/#invisible)
 
 Workplace monitors found more heat stress than nearby weather stations reported. Source: [medicine.nus.edu.sg](https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)
 
-- [Timely heat-illness and death surveillance](https://beattheheat.asia/solutions/#nonphysical_heat_illness_surveillance)
-- [All-cause and excess-mortality analysis for heat attribution](https://beattheheat.asia/solutions/#nonphysical_excess_mortality)
-- [Heat-death investigation and consistent certification](https://beattheheat.asia/solutions/#nonphysical_heat_death_certification)
+- [Timely heat-illness and death surveillance](https://commonshade.asia/solutions/#nonphysical_heat_illness_surveillance)
+- [All-cause and excess-mortality analysis for heat attribution](https://commonshade.asia/solutions/#nonphysical_excess_mortality)
+- [Heat-death investigation and consistent certification](https://commonshade.asia/solutions/#nonphysical_heat_death_certification)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=singapore&loop=invisible)
+[Explore 4 options](https://commonshade.asia/solutions/?city=singapore&loop=invisible)
 
-[See all 13 options linked to Singapore](https://beattheheat.asia/solutions/?city=singapore) · [Start a plan for Singapore](https://beattheheat.asia/plan/#review-solutions?city=singapore) · [Browse all solutions](https://beattheheat.asia/solutions/)
+[See all 13 options linked to Singapore](https://commonshade.asia/solutions/?city=singapore) · [Start a plan for Singapore](https://commonshade.asia/plan/#review-solutions?city=singapore) · [Browse all solutions](https://commonshade.asia/solutions/)
 
 ## Heat and El Niño in the news: Singapore
 
@@ -182,7 +182,7 @@ Headlines that name Singapore and speak of heat or El Niño, in English or the c
 
 Not found yet: no headline in the last two weeks names Singapore and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
-List last changed 2026-12-14. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+List last changed 2026-12-14. Checked every six hours. [All heat news](https://commonshade.asia/news/).
 
 How headlines are found
 
@@ -194,13 +194,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- Rain in the last 30 days285.5 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days20.8 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- Highest vapour pressure deficit, last 7 days2.03 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Rain in the last 30 days355.9 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days16.3 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days2.02 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
 - Soil moisture in the top metre0.484 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- River flow at the nearest model river cell8.42 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
+- River flow at the nearest model river cell12.15 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 22 December 2026; soil moisture for 22 December 2026 (it is published a few days behind); river flow for 23 December 2026.
+Weather to 30 December 2026; soil moisture for 30 December 2026 (it is published a few days behind); river flow for 31 December 2026.
 
 What these figures are not
 
@@ -212,9 +212,9 @@ Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river b
 
 ### Local reports
 
-No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://beattheheat.asia/join/).
+No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://commonshade.asia/join/).
 
-Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://beattheheat.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/).
+Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://commonshade.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/).
 
 ## What open maps show, and miss, in Singapore
 
@@ -236,7 +236,7 @@ Data source & OpenStreetMap tags
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 19 December 2026, within 5 km of the centre.
 
 What it misses
 
@@ -250,52 +250,52 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/)
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
-[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/#osm-places).
 
 ## Vicious cycles the evidence ties to Singapore
 
-### [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
+### [The sleepless-nights loop](https://commonshade.asia/loops/#sleep)
 
-- Sleepless hot nights [Cool nights and support](https://beattheheat.asia/actions/#coolnights) (between Sleepless hot nights and Mental health suffers)
+- Sleepless hot nights [Cool nights and support](https://commonshade.asia/actions/#coolnights) (between Sleepless hot nights and Mental health suffers)
 
 Singapore has averaged 76 warm nights a year over four decades; by 2100 they could come on most nights. Source: [nea.gov.sg](https://www.nea.gov.sg/media/news/news/index/latest-climate-projections-for-singapore-show-intensifying-urban-heat-and-more-wet-dry-extremes)
 
-Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still. [Follow it on the map](https://beattheheat.asia/story/#loop-sleep).
+Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still. [Follow it on the map](https://commonshade.asia/story/#loop-sleep).
 
-### [The cooling trap](https://beattheheat.asia/loops/#cooling)
+### [The cooling trap](https://commonshade.asia/loops/#cooling)
 
-- Cooling demand peaks [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (between Cheap, inefficient air conditioners and Urban heat islands)
+- Cooling demand peaks [Cool by design](https://commonshade.asia/actions/#coolbydesign) (between Cheap, inefficient air conditioners and Urban heat islands)
 
 The commercial centre has measured up to about 7 °C warmer than the outskirts on calm, clear nights. Source: [thegpsc.org](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf)
 
-Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://beattheheat.asia/story/#loop-cooling).
+Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://commonshade.asia/story/#loop-cooling).
 
-### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
+### [The dying-green loop](https://commonshade.asia/loops/#deadgreen)
 
-- City trees and parks die [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) (between Urban heat islands and City trees and parks die)
+- City trees and parks die [Keep city trees alive](https://commonshade.asia/actions/#keepgreen) (between Urban heat islands and City trees and parks die)
 
 Among the cities where the most urban tree species already face temperatures beyond their range. Source: [vibrantcitieslab.com](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf)
 
-Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees. [Follow it on the map](https://beattheheat.asia/story/#loop-deadgreen).
+Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees. [Follow it on the map](https://commonshade.asia/story/#loop-deadgreen).
 
-### [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
+### [The invisible-deaths loop](https://commonshade.asia/loops/#invisible)
 
-- Heat deaths [Count every heat death](https://beattheheat.asia/actions/#countdeaths) (between Heat deaths and Heat deaths under-recorded)
+- Heat deaths [Count every heat death](https://commonshade.asia/actions/#countdeaths) (between Heat deaths and Heat deaths under-recorded)
 
 Workplace monitors found more heat stress than nearby weather stations reported. Source: [medicine.nus.edu.sg](https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)
 
-Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted. [Follow it on the map](https://beattheheat.asia/story/#loop-invisible).
+Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted. [Follow it on the map](https://commonshade.asia/story/#loop-invisible).
 
 ## Who heat hits hardest here
 
-- [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
-- [Older people](https://beattheheat.asia/who-is-at-risk/#older)
+- [Workers in heat-exposed jobs](https://commonshade.asia/who-is-at-risk/#workers)
+- [Older people](https://commonshade.asia/who-is-at-risk/#older)
 
 ## A worked plan to learn from
 
-[Singapore’s heat rules for outdoor work](https://beattheheat.asia/worked-plans/#singapore) (Singapore, 2023 onwards)
+[Singapore’s heat rules for outdoor work](https://commonshade.asia/worked-plans/#singapore) (Singapore, 2023 onwards)
 
-City deep dive [Singapore: who is doing what about heat?](https://beattheheat.asia/cities/singapore/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+City deep dive [Singapore: who is doing what about heat?](https://commonshade.asia/cities/singapore/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
 
 ## Already at work here
 
@@ -328,80 +328,80 @@ Listing does not imply partnership, affiliation or endorsement.
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=singapore)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=singapore)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
 Records by part of the economy: Work and earnings (2), Public budgets (1)
 
-- [A Singapore study of 355 workers estimated that reduced productivity on each hot day meant a median income loss of S$21 per worker.](https://beattheheat.asia/heat-economy/where-costs-land/#f-sg-income-loss)
-- [Its S$40 million 'Adapting to Heat Impacts' funding initiative (2026) supports research on heat impacts and community heat resilience.](https://beattheheat.asia/heat-economy/where-costs-land/#f-sg-research-fund)
-- [Singapore's Ministry of Manpower says that for heavy outdoor work at high heat a minimum rest break of 10 minutes is required every hour, and that these rest breaks are considered paid working hours.](https://beattheheat.asia/heat-economy/where-costs-land/#f-a-sg-paid-rest)
+- [A Singapore study of 355 workers estimated that reduced productivity on each hot day meant a median income loss of S$21 per worker.](https://commonshade.asia/heat-economy/where-costs-land/#f-sg-income-loss)
+- [Its S$40 million 'Adapting to Heat Impacts' funding initiative (2026) supports research on heat impacts and community heat resilience.](https://commonshade.asia/heat-economy/where-costs-land/#f-sg-research-fund)
+- [Singapore's Ministry of Manpower says that for heavy outdoor work at high heat a minimum rest break of 10 minutes is required every hour, and that these rest breaks are considered paid working hours.](https://commonshade.asia/heat-economy/where-costs-land/#f-a-sg-paid-rest)
 
-Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://commonshade.asia/heat-economy/work-it-through/)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
 12 businesses work in Singapore
 
-- [A-Gas](https://beattheheat.asia/heat-economy/businesses/a-gas/) Established company
-- [AkzoNobel / Dulux - Singapore roof line](https://beattheheat.asia/heat-economy/businesses/akzonobel/) Established company
-- [Azendian Solutions](https://beattheheat.asia/heat-economy/businesses/azendian/) Small or medium business
-- [Barghest Building Performance (bbp)](https://beattheheat.asia/heat-economy/businesses/bbp/) Small or medium business
-- [ENGIE South East Asia - cooling services](https://beattheheat.asia/heat-economy/businesses/engie/) Established company
-- [Fanco - ceiling fans](https://beattheheat.asia/heat-economy/businesses/fanco-sg/) Small or medium business
-- [Gush](https://beattheheat.asia/heat-economy/businesses/gush/) Small or medium business
-- [Igloo - weather index insurance](https://beattheheat.asia/heat-economy/businesses/igloo/) Start-up
-- [Kaer](https://beattheheat.asia/heat-economy/businesses/kaer/) Small or medium business
-- [SensorFlow](https://beattheheat.asia/heat-economy/businesses/sensorflow/) Small or medium business
-- [SP Group - district/centralised cooling](https://beattheheat.asia/heat-economy/businesses/spgroup/) Established company
-- [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/) Established company
+- [A-Gas](https://commonshade.asia/heat-economy/businesses/a-gas/) Established company
+- [AkzoNobel / Dulux - Singapore roof line](https://commonshade.asia/heat-economy/businesses/akzonobel/) Established company
+- [Azendian Solutions](https://commonshade.asia/heat-economy/businesses/azendian/) Small or medium business
+- [Barghest Building Performance (bbp)](https://commonshade.asia/heat-economy/businesses/bbp/) Small or medium business
+- [ENGIE South East Asia - cooling services](https://commonshade.asia/heat-economy/businesses/engie/) Established company
+- [Fanco - ceiling fans](https://commonshade.asia/heat-economy/businesses/fanco-sg/) Small or medium business
+- [Gush](https://commonshade.asia/heat-economy/businesses/gush/) Small or medium business
+- [Igloo - weather index insurance](https://commonshade.asia/heat-economy/businesses/igloo/) Start-up
+- [Kaer](https://commonshade.asia/heat-economy/businesses/kaer/) Small or medium business
+- [SensorFlow](https://commonshade.asia/heat-economy/businesses/sensorflow/) Small or medium business
+- [SP Group - district/centralised cooling](https://commonshade.asia/heat-economy/businesses/spgroup/) Established company
+- [V-KOOL window films](https://commonshade.asia/heat-economy/businesses/v-kool/) Established company
 
-No record names this city; these are listed for Singapore as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=sg) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+No record names this city; these are listed for Singapore as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://commonshade.asia/heat-economy/businesses/?country=sg) · [What the market has not built yet](https://commonshade.asia/heat-economy/businesses/#not-built)
 
-**Where the food comes from.** Much of a city's food is grown, cooled and carried from beyond its boundary, so heat in farming districts and the markets and vendors between can reach households here through prices and supply. [From seed to plate: heat across the food system](https://beattheheat.asia/understand/food-and-agriculture/) · [From a hot field to a city's prices](https://beattheheat.asia/understand/food-and-agriculture/#prices) · [The household squeeze, on the map](https://beattheheat.asia/story/#route-squeeze4)
+**Where the food comes from.** Much of a city's food is grown, cooled and carried from beyond its boundary, so heat in farming districts and the markets and vendors between can reach households here through prices and supply. [From seed to plate: heat across the food system](https://commonshade.asia/understand/food-and-agriculture/) · [From a hot field to a city's prices](https://commonshade.asia/understand/food-and-agriculture/#prices) · [The household squeeze, on the map](https://commonshade.asia/story/#route-squeeze4)
 
 ## Read on the newest pages
 
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 5 of the 14 newest pages name Singapore.
 
-- [Heat and security](https://beattheheat.asia/heat-and-security/)
+- [Heat and security](https://commonshade.asia/heat-and-security/)
 - Singapore's Ministry of Defence set up a Heat Resilience and Performance Centre with the National University of Singapore and DSO National Laboratories to address what rising ambient temperature means for training and operational readiness, including research on predicting and managing exertional heat injury. Source: [mindef.gov.sg](https://www.mindef.gov.sg/news-and-events/latest-releases/11jan23_fs/)
 
-- [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
+- [Corporate ESG and supply chains](https://commonshade.asia/understand/corporate-esg/)
 - In August 2025, Singapore's company regulator and exchange regulator extended the timelines for most climate reporting requirements: all listed companies continue to report Scope 1 and 2 emissions, while Straits Times Index (STI) constituents continue with ISSB-based climate disclosures. Source: [acra.gov.sg](https://www.acra.gov.sg/news-events/news-announcements/887/)
 
-- [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+- [Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/)
 - Singapore's Ministry of Manpower announced on 28 August 2026 enhanced heat stress measures for outdoor work from 1 December 2026, including training. Source: [mom.gov.sg](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework)
 - The guidance also requires employers to acclimatise workers new to Singapore or back from long leave over at least 7 days, and to monitor WBGT every hour, with meters on site at shipyards and larger construction sites. Source: [mom.gov.sg](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work)
 
-On the page: [1 more line](https://beattheheat.asia/act/workplace-heat-law/)
+On the page: [1 more line](https://commonshade.asia/act/workplace-heat-law/)
 
-- [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
+- [Public finance and procurement](https://commonshade.asia/fund/public-finance/)
 - Singapore, Building energy efficiency: The buildings authority reports that its highest-performing buildings have reached a 72% improvement in energy efficiency from 2005 levels, against an 80% target for 2030, and that more than 40 buildings have adopted alternative cooling technologies. Source: [www1.bca.gov.sg](https://www1.bca.gov.sg/resources/newsroom/new-bca-study-confirms-80--energy-efficiency-target-is-within-reach-for-singapore-s-built-environment-sector/)
 - Singapore's Climate Friendly Households Programme, a joint initiative of the National Environment Agency and PUB, lets eligible households claim a total of $400 (Singapore dollars) in Climate Vouchers towards 12 types of energy- and water-efficient appliances and fittings; the vouchers are valid until 31 December 2027. Source: [climate-friendly-households.gov.sg](https://www.climate-friendly-households.gov.sg/about/)
 
-- [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)
+- [Assessing a city's heat risk](https://commonshade.asia/heat-risk-assessment/)
 - Research partnerships. Local universities played a key role in each city; Cooling Singapore has drawn on university researchers from many disciplines since 2017. Source: [documents.worldbank.org](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf)
 
-**Find tools for this decision.** Official warnings, heat risk and cooler places in Singapore: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=SG)
+**Find tools for this decision.** Official warnings, heat risk and cooler places in Singapore: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://commonshade.asia/heat-tools/?country=SG)
 
-**Who is already working here.** Organisations whose listed heat work is in Singapore, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=SG)
+**Who is already working here.** Organisations whose listed heat work is in Singapore, by the part each plays. [The heat network](https://commonshade.asia/heat-network/?country=SG)
 
 ## What is moving here
 
 Developments in Singapore tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
-- [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) Adopted, original checked · latest development 1 December 2026
-- [Singapore sets up a Heat Resilience Policy Office and funds heat research](https://beattheheat.asia/signals/#sig-singapore-heat-office-2026) Funded, original checked · latest development March 2026
-- [Singapore's buildings and the energy efficiency target](https://beattheheat.asia/signals/#sig-singapore-bca-efficiency-2026) Finding · latest development 2026
-- [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
+- [Singapore's mandatory heat stress measures for outdoor work take effect](https://commonshade.asia/signals/#sig-singapore-mandatory-heat-measures-2026) Adopted, original checked · latest development 1 December 2026
+- [Singapore sets up a Heat Resilience Policy Office and funds heat research](https://commonshade.asia/signals/#sig-singapore-heat-office-2026) Funded, original checked · latest development March 2026
+- [Singapore's buildings and the energy efficiency target](https://commonshade.asia/signals/#sig-singapore-bca-efficiency-2026) Finding · latest development 2026
+- [Singapore extends most climate reporting timelines](https://commonshade.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
 
-[All 5 for Singapore on Signals](https://beattheheat.asia/signals/?place=singapore) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 5 for Singapore on Signals](https://commonshade.asia/signals/?place=singapore) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -409,13 +409,13 @@ Gaps in the sources read so far for Singapore. Each describes the record, not th
 
 - **What a checked study says heat costs here.** No checked estimate found yet for this city.
 
-Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+Who is at risk across the region: [who is at risk](https://commonshade.asia/who-is-at-risk/) · the [heat network](https://commonshade.asia/heat-network/).
 
-[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+[Know a verified local study, plan, or dataset? Share it](https://commonshade.asia/join/)
 
 Does this page feel right for Singapore?
 
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+If something is missing or not quite right, [please tell us](https://commonshade.asia/corrections/). People who know a place help keep it accurate.
 
 ## Sources & data credits
 
@@ -455,7 +455,7 @@ Show every source and credit
 - [National Environment Agency and PUB, Singapore, 2026](https://www.climate-friendly-households.gov.sg/about/) climate-friendly-households.gov.sg
 - [World Bank (City Climate Finance Gap Fund), 2026](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf) documents.worldbank.org
 
-Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://commonshade.asia/sources/) · [How to cite this page](https://commonshade.asia/cite/)
 
 ---
-Human edition: https://beattheheat.asia/cities/singapore/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/singapore/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

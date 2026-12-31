@@ -1,11 +1,11 @@
 Title: Solar-reflective roof coatings
-Address: https://beattheheat.asia/solutions/passive_cool_roof_coating/
-Updated: 2026-12-22
+Address: https://commonshade.asia/solutions/passive_cool_roof_coating/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Reflect more incoming sunlight, reducing absorbed solar heat and heat conducted through the roof.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Passive cooling
+[Solutions library](https://commonshade.asia/solutions/) · Passive cooling
 
 # Solar-reflective roof coatings
 
@@ -55,7 +55,7 @@ Proposed: building owner or public-facility budget; grants/subsidies where occup
 
 Screen who can access the roof and who bears work-at-height risk. Include tenants and women doing home-based work; avoid treating coating as proof a home is safe.
 
-**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://commonshade.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -108,15 +108,17 @@ Check roof assembly, occupation schedule, sun exposure, humidity, night temperat
 
 **Uncertain:** Installed lifecycle costs, long-term performance, health and income effects, and locally equitable access require verification.
 
-On the map, it can help break: [The global cooling loop](https://beattheheat.asia/story/#loop-global) · [The cooling trap](https://beattheheat.asia/story/#loop-cooling) · [The energy-poverty trap](https://beattheheat.asia/story/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/story/#loop-sleep)
+On the map, it can help break: [The global cooling loop](https://commonshade.asia/story/#loop-global) · [The cooling trap](https://commonshade.asia/story/#loop-cooling) · [The energy-poverty trap](https://commonshade.asia/story/#loop-energypoverty) · [The sleepless-nights loop](https://commonshade.asia/story/#loop-sleep)
 
-Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+Related practical actions: [Homes](https://commonshade.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://commonshade.asia/practical/#practical-work) · [Schools and childcare](https://commonshade.asia/practical/#practical-schools) · [Health facilities](https://commonshade.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_cool_roof_coating)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=passive_cool_roof_coating)
+
+**Does it suit this climate and this building?** [When each measure helps, and when it can hold heat in](https://commonshade.asia/cooling-options/#passive-when).
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## What the evidence connects
 
@@ -124,21 +126,21 @@ Related practical actions: [Homes](https://beattheheat.asia/practical/#practical
 
 **What it does not show.** An account by one of the partners. It does not say how many roofs are still coated, who recoats them or what changed indoors.
 
-2017. Source: [New Cool Roof Programs in India: Ahmedabad (Part 2)](https://www.nrdc.org/bio/anjali-jaiswal/new-cool-roof-programs-india-ahmedabad-part-2), NRDC, 2019; paragraph on the 2017 pilot. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-ahm-roofs/).
+2017. Source: [New Cool Roof Programs in India: Ahmedabad (Part 2)](https://www.nrdc.org/bio/anjali-jaiswal/new-cool-roof-programs-india-ahmedabad-part-2), NRDC, 2019; paragraph on the 2017 pilot. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-impl-ahm-roofs/).
 
-Who would recoat the roofs, and who would pay? [See who keeps protections running, and where no one is named](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
+Who would recoat the roofs, and who would pay? [See who keeps protections running, and where no one is named](https://commonshade.asia/heat-economy/who-keeps-it-running/)
 
 ### Greater Hyderabad Municipal Corporation, with partners, carried out a cool roof pilot on 25 roofs in one low-income neighbourhood.
 
 **What it does not show.** An account by one of the partners. It shows the pilot was done, not that the roofs are kept white today; no one is named for upkeep.
 
-2017 pilot, as described in 2018. Source: [Keeping It Cool: Models for City Cool Roof Programs](https://www.nrdc.org/bio/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs), NRDC, 2018; section Hyderabad Cool Roofs Initiative. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-hyd-roofs/).
+2017 pilot, as described in 2018. Source: [Keeping It Cool: Models for City Cool Roof Programs](https://www.nrdc.org/bio/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs), NRDC, 2018; section Hyderabad Cool Roofs Initiative. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-impl-hyd-roofs/).
 
-Who would keep the roofs white, and who would pay? [See who keeps protections running, and where no one is named](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
+Who would keep the roofs white, and who would pay? [See who keeps protections running, and where no one is named](https://commonshade.asia/heat-economy/who-keeps-it-running/)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible); [Health facility](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/) (a setting the record names as possible); [Built-environment measure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [School and childcare](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible); [Health facility](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000041/) (a setting the record names as possible); [Built-environment measure](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000111/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/passive_cool_roof_coating/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/passive_cool_roof_coating/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

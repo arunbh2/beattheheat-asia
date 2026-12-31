@@ -12,11 +12,12 @@
 // TX90p style, as counts) and the hottest day (TXx). Trend: Sen's slope per decade, its 95% range and a tie-corrected
 // Mann-Kendall test, in three tiers of words. Rainfall is left out (the model's tropical rain is unreliable).
 "use strict";
+const ORIGIN = require("../site-origin.js");
 const fs = require("fs"), path = require("path"), vm = require("vm"), S = require("./stats.js");
 const ROOT = path.join(__dirname, "..", ".."), Y0 = 1991, Y1 = 2025, MODEL = "era5_land", MAXKM = 35;
 const ctx = {}; vm.createContext(ctx); vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") + ";this.C=LIVE_CITIES", ctx);
 const arg = process.argv[2] || "bangkok,kolkata", MODE = process.argv[3] || "build", STATIONS = JSON.parse(fs.readFileSync(path.join(__dirname, "stations.json"), "utf8")), ids = arg === "all" ? ctx.C.map(c => c.id) : arg.split(",");
-const UA = "CommonShade-city-history/1.0 (+https://beattheheat.asia/approach/)";
+const UA = "CommonShade-city-history/1.0 (+" + ORIGIN.SITE + "/approach/)";
 async function get(u) { for (let k = 0; k < 5; k++) { try { const r = await fetch(u, { headers: { "User-Agent": UA } }); if (r.ok) return r.json(); console.log(`  ${r.status} ${u}`); } catch (e) { console.log("  " + e.message); } await new Promise(z => setTimeout(z, 15000 * (k + 1))); } throw new Error("no answer from " + u); }
 function summarise(days, years) {
   const keep = days.filter(d => years.includes(+d.date.slice(0, 4)));

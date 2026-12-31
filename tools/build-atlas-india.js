@@ -1,4 +1,4 @@
-// Builds "India, district by district" (the brief: briefs/india-heat-atlas-prompt.md):
+// Builds "India, district by district":
 //   page()     /atlas/india/ (the national district map, the states, the check, method and limits) and one page per
 //              state at /atlas/india/<state>/ (its map, a panel per district, tables that work without JavaScript, the
 //              check against India Meteorological Department's record, its heat action plans, method and limits), with
@@ -12,6 +12,7 @@
 // A development fixture (a file with "fixture": true) stops the build unless IHA_FIXTURE=1 is set, so one can never
 // be published. Nothing is ranked: tables are alphabetical, and colours show a value on one national scale.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const A = require(path.join(ROOT, "atlas", "india", "atlas-core.js"));
@@ -437,7 +438,7 @@ function sheets() {
   <table><thead><tr><th>${S.O && S.O.unit.unit === "district" ? "District" : "State"}</th><th>1991-2020, a year</th><th>Change across the record</th>${pth("By 2041-2060, SSP2-4.5 (10th to 90th percentile)")}</tr></thead><tbody>${rows("hot40")}</tbody></table>
   <h2>Nights above 26 °C</h2><table><thead><tr><th>${S.O && S.O.unit.unit === "district" ? "District" : "State"}</th><th>1991-2020, a year</th><th>Change across the record</th>${pth("By 2041-2060, SSP2-4.5")}</tr></thead><tbody>${rows("night26")}</tbody></table>
   ${ovSheet(S)}
-  <div class="box" style="margin-top:6px;break-inside:avoid">Observed: NOAA CPC Global Unified Temperature${S.O ? `, ${S.O.firstYear}-${S.O.lastYear}` : ""}, checked against India Meteorological Department's gridded record.${S.P ? " Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average." : ""} ${esc(T.INDICATIVE)} ${esc(T.LINE_NOTE)} Not a forecast, a warning or advice. Every measure, district and source: beattheheat.asia/${T.SLUG}/${S.st.id}/</div>`;
+  <div class="box" style="margin-top:6px;break-inside:avoid">Observed: NOAA CPC Global Unified Temperature${S.O ? `, ${S.O.firstYear}-${S.O.lastYear}` : ""}, checked against India Meteorological Department's gridded record.${S.P ? " Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average." : ""} ${esc(T.INDICATIVE)} ${esc(T.LINE_NOTE)} Not a forecast, a warning or advice. Every measure, district and source: ${ORIGIN.HOST}/${T.SLUG}/${S.st.id}/</div>`;
     return { slug: `atlas-india-${S.st.id}`, title: `${S.st.name}: the hot season on two pages`, lede: summary(S).replace(/^./, c => c.toUpperCase()), body, live: `/${T.SLUG}/${S.st.id}/`,
       sources: [G.get("iha-cpc-das"), G.get("iha-imd-tmax"), G.get("iha-nex-registry"), G.get("iha-gb-adm2")].filter(Boolean).map(s => ({ label: `${s.publisher}, ${s.year}`, url: s.url })) };
   });
@@ -485,7 +486,7 @@ function openRecord(S) {
   const ck = condShown();
   return {
     columns: { observed: ["average a year, 1991-2020", "average a year, the last ten years", "change across the record", "clear trend at the 5% level (1 yes, 0 no)"], projected: ["median change across models", "10th percentile", "90th percentile", "models agreeing on the direction", "models"] },
-    state: S.st.id, name: S.st.name, url: `https://beattheheat.asia/${T.SLUG}/${S.st.id}/`,
+    state: S.st.id, name: S.st.name, url: `${ORIGIN.SITE}/${T.SLUG}/${S.st.id}/`,
     observed: S.O ? { source: "NOAA CPC Global Unified Temperature", period: [S.O.firstYear, S.O.lastYear], normal: "1991-2020", recent: S.O.recent, unit: S.O.unit.unit, checked: Object.fromEntries(OBS_IND.map(i => [i, !!(S.O.validation[i] && S.O.validation[i].pass)])) } : null,
     projected: S.P ? { source: "NASA NEX-GDDP-CMIP6", reference: "each model's own 1995-2014 average", unit: S.P.unit.unit === "sub-district" ? "district" : S.P.unit.unit, windows: OPEN_WIN } : null,
     conditions: S.C && ck.length ? { year: 2011, source: "Census of India 2011 (HL-14, C-08, C-14)", measures: Object.fromEntries(ck.map(k => [k, `${T.COND[k].label} (${T.COND[k].unit})`])) } : null,
@@ -500,7 +501,7 @@ function openRecord(S) {
 function openData() {
   const L = load(); if (!L || L.fixture) return;
   fs.mkdirSync(OPEN_DIR, { recursive: true });
-  const meta = { title: T.TITLE, licence: "CC BY 4.0, Common Shade; each source keeps its own terms", page: `https://beattheheat.asia/${T.SLUG}/`, indicators: Object.fromEntries(Object.entries(T.IND).map(([k, v]) => [k, `${v.label} (${v.unit})`])), caveats: [T.INDICATIVE, T.LINE_NOTE, ...T.LIMITS] };
+  const meta = { title: T.TITLE, licence: "CC BY 4.0, Common Shade; each source keeps its own terms", page: `${ORIGIN.SITE}/${T.SLUG}/`, indicators: Object.fromEntries(Object.entries(T.IND).map(([k, v]) => [k, `${v.label} (${v.unit})`])), caveats: [T.INDICATIVE, T.LINE_NOTE, ...T.LIMITS] };
   const index = { _meta: meta, states: [] };
   L.states.forEach(S => { const rec = openRecord(S), txt = JSON.stringify(rec) + "\n";
     fs.writeFileSync(path.join(OPEN_DIR, S.st.id + ".json"), txt); index.states.push({ id: S.st.id, name: S.st.name, file: `${S.st.id}.json`, url: rec.url, districts: rec.districts.map(d => ({ id: d.id, name: d.name })) }); });

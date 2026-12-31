@@ -3,6 +3,7 @@
 // checked as recorded in research/2026-11/health-deepening/. The research questions come from data/site/learning.json,
 // so the brief and the Evidence map stay in step. Called by tools/build-pages.js.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 
 module.exports = function brief({ page, write, esc, D, ROOT }) {
@@ -32,7 +33,7 @@ module.exports = function brief({ page, write, esc, D, ROOT }) {
     <header class="br-head"><p class="eyebrow">Evidence brief · ${DATE}</p>
       <h1 class="pg-h1">Heat and the health of mothers, children and minds</h1>
       <p class="pg-lede">What the evidence shows about extreme heat and pregnancy, newborns and young children, mental health, and violence against women in South and Southeast Asia: what is known, what is inferred, what is still uncertain, and five questions that research could answer.</p>
-      <p class="br-meta">Common Shade · beattheheat.asia · Free to use under CC BY 4.0 · <button type="button" class="br-print" onclick="window.print()">Print or save as PDF</button></p></header>
+      <p class="br-meta">Common Shade · ${ORIGIN.HOST} · Free to use under CC BY 4.0 · <button type="button" class="br-print" onclick="window.print()">Print or save as PDF</button></p></header>
 
     <section class="br-s br-sum" id="summary"><h2>In brief</h2><ul>
       <li>Heat in pregnancy is linked to more preterm births and stillbirths${ref(S.cher)}, and the largest risks fall on poorer women. Women doing heavy work in the heat may carry the most risk${ref(S.rekha)}.</li>
@@ -91,7 +92,7 @@ module.exports = function brief({ page, write, esc, D, ROOT }) {
     <section class="br-s" id="method"><h2>How this brief was made</h2>
       <p>Every figure is one the Common Shade map already cites. Each source was opened and archived, and the terms we rely on were found in its text; for journal articles, in the abstract. Known means measured, official or peer-reviewed; inferred means a reasonable step from the evidence, or a projection; uncertain means a gap, a preprint, or a finding that has been debated. If something here is wrong, or a better source exists, we would be grateful to <a href="/corrections/">hear it</a>.</p></section>
 
-    <section class="br-s" id="cite"><h2>How to cite</h2><blockquote class="cite-box">Common Shade. <i>Heat and the health of mothers, children and minds: what the evidence shows in South and Southeast Asia.</i> Evidence brief, ${DATE}. beattheheat.asia/${SLUG}/. CC BY 4.0.</blockquote></section>
+    <section class="br-s" id="cite"><h2>How to cite</h2><blockquote class="cite-box">Common Shade. <i>Heat and the health of mothers, children and minds: what the evidence shows in South and Southeast Asia.</i> Evidence brief, ${DATE}. ${ORIGIN.HOST}/${SLUG}/. CC BY 4.0.</blockquote></section>
 
     <section class="br-s br-refs" id="sources"><h2>Sources</h2><ol>${REF.map((r, i) => `<li id="ref-${i + 1}"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.label)}<span class="visually-hidden"> (opens in a new tab)</span></a></li>`).join("")}</ol></section>
   </article>`;

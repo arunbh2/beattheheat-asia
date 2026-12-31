@@ -8,9 +8,10 @@
 // own card (tools/sof-card.js), the owner's earlier choice. tools/build-nav.js writes the tags and the share data,
 // share.js builds the links in the browser, tools/check-share.js checks it all.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 const S = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "share.json"), "utf8"));
 const CAT = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "data", "heat-tools", "catalogue.json"), "utf8")); } catch (e) { return { records: [] }; } })();
 const PATHS = require("./site-nav.js").PATHS;
@@ -151,7 +152,7 @@ function resolve(pathname, html) {
   // a State of the field edition keeps its own share card; every other page shows the systems map
   const sof = /\/whats-new\/\d{4}-\d{2}\/card\.png$/.test(o.ogImage);
   const image = sof ? { url: o.ogImage, width: 1200, height: 630, type: "image/png", alt: o.ogImageAlt || title } : IMAGE;
-  const url = /^https:\/\/beattheheat\.asia\//.test(o.canonical) ? o.canonical : SITE + pathname;
+  const url = new RegExp(String.raw`^https:\/\/${ORIGIN.HOST_RE}\/`).test(o.canonical) ? o.canonical : SITE + pathname;
   const print = /^\/print\/./.test(pathname);
   return { pathname, title, description, text, source, url, type: o.ogType || "website", image, print, parent: print ? parentOf(pathname) : "", keep: (S.keep || {})[pathname] || [] };
 }

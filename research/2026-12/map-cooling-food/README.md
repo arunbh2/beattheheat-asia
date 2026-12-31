@@ -1,6 +1,6 @@
 # The map tells the cooling and food stories (December 2026)
 
-The owner's request of 6 December 2026 ("want the map to tell the cooling and food stories itself, with longer loops and new levers"), carried out from the brief `briefs/map-cooling-food-prompt.md`, approved the same day with decisions D1 to D4 as recommended.
+The owner's request of 6 December 2026 ("want the map to tell the cooling and food stories itself, with longer loops and new levers"), approved the same day.
 
 ## A rule superseded, for this work only
 The November 2026 gap-lenses rule (`research/2026-11/gap-lenses/`) was "no new dots or cycles; existing names and lever edges stay as they are". The owner's approval of 6 December 2026 (D1) supersedes it for this work only: two new consequences, one lengthened cycle, one new cycle, new levers and one lever edge moved. Every other part of that rule still holds: no existing name or id changes, and nothing is published without a checked source.

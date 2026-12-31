@@ -25,7 +25,7 @@
       .concat(A.ms.filter(function (e) { return e.year === y; }).map(function (e) { return { k: "ms", e: e, t: e.title }; }));
   }
   function draw() {
-    var y = S.y, html = "";
+    var y = S.y, html = ""; S.held = held();
     if (layer.hw) A.hw.filter(function (e) { return e.y <= y; }).forEach(function (e) {
       var w = e.r / 65 * 100, now = e.y === y;
       html += '<button type="button" class="atl-hw' + (now ? " is-now" : "") + (S.sel === e.id ? " is-sel" : "") + '" style="left:' + X(e.lon) + "%;top:" + Y(e.lat) + "%;width:" + w + '%" data-id="' + e.id + '" aria-label="Heatwave, ' + esc(e.when + ", " + e.place) + '"></button>';
@@ -34,7 +34,7 @@
       html += '<button type="button" class="atl-ms' + (e.year === y ? " is-now" : "") + (S.sel === e.id ? " is-sel" : "") + '" style="left:' + X(e.lon) + "%;top:" + Y(e.lat) + '%" data-id="' + e.id + '" aria-label="' + esc(e.year + ": " + e.title) + '"></button>';
     });
     if (layer.city || layer.live) A.cities.forEach(function (c) {
-      var t = S.live && S.live[c.id];
+      var t = now(c);
       html += '<button type="button" class="atl-city atl-city--' + esc(layer.city ? c.st : "live") + (c.lb ? " atl-city--left" : "") + (S.sel === c.id ? " is-sel" : "") + '" style="left:' + X(c.lon) + "%;top:" + Y(c.lat) + '%" data-id="' + c.id + '" aria-label="' + esc(c.n) + '"><span>' + esc(c.n) + (layer.live && t ? " · " + Math.round(t.t) + "°" : "") + "</span></button>";
     });
     map.querySelectorAll(".atl-hw,.atl-ms,.atl-city").forEach(function (n) { n.remove(); });
@@ -69,10 +69,10 @@
       side.innerHTML = '<p class="atl-k2"><i class="atl-k atl-k--ms"></i>' + esc(KIND[m.kind] || "Milestone") + " · " + esc(m.when || String(m.year)) + "</p><h3>" + esc(m.title) + '</h3><p class="atl-muted">' + esc(m.place) + "</p><p>" + esc(m.text) + '</p><p class="atl-src">Source: ' + ext(m.source) + "</p>" +
         (m.link ? '<p><a href="' + esc(m.link[0]) + '">' + esc(m.link[1]) + ' <span aria-hidden="true">→</span></a></p>' : "");
     } else {
-      var c = f.e, t = S.live && S.live[c.id], o = S.cmp && A.cities.find(function (x) { return x.id === S.cmp; });
+      var c = f.e, t = now(c), o = S.cmp && A.cities.find(function (x) { return x.id === S.cmp; });
       side.innerHTML = '<p class="atl-k2"><i class="atl-k atl-k--city"></i>' + esc(c.c) + "</p><h3>" + esc(c.n) + "</h3>" + (c.tag ? '<p class="atl-muted">' + esc(c.tag) + "</p>" : "") +
         '<p class="atl-st atl-st--' + esc(c.st) + '">' + esc(A.hap[c.st] || "") + "</p><p>" + esc(c.tx) + "</p>" +
-        (t ? '<p class="atl-live"><b>' + Math.round(t.t) + "°C</b> now, feels like " + Math.round(t.a) + '°C. <span class="atl-muted">' + esc(A.note) + "</span></p>" : "") +
+        (t ? '<p class="atl-live"><b>' + Math.round(t.t) + "°C</b> now" + (t.a === null ? "" : ", feels like " + Math.round(t.a) + "°C") + '. <span class="atl-muted">' + esc(A.note) + "</span></p>" : "") +
         (c.loops.length ? '<p><b>Vicious cycles tied to it.</b> ' + c.loops.map(function (l) { return '<a href="/loops/#' + esc(l[0]) + '">' + esc(l[1]) + "</a>"; }).join(" · ") + "</p>" : "") +
         "<p><b>Already at work here.</b> " + (c.orgs ? c.orgs + " organisation" + (c.orgs === 1 ? "" : "s") + ' listed. <a href="/cities/' + c.id + '/story/#orgs">See who</a>' : 'Not found yet in <a href="/heat-network/">the heat network</a>; this describes the list, not the city.') + "</p>" +
         (c.sp ? '<p><a href="/social-protection/">Who could help a household through a hot season in ' + esc(c.c) + ' <span aria-hidden="true">→</span></a></p>' : "") +
@@ -92,7 +92,7 @@
   }
   // two cities side by side, from the same records; the pair is kept in the address so it can be shared
   function compare(a, b) {
-    var row = function (k, f) { return "<tr><th scope=\"row\">" + k + "</th><td>" + f(a) + "</td><td>" + f(b) + "</td></tr>"; }, live = function (c) { var t = S.live && S.live[c.id]; return t ? "feels like " + Math.round(t.a) + "°C" : "–"; };
+    var row = function (k, f) { return "<tr><th scope=\"row\">" + k + "</th><td>" + f(a) + "</td><td>" + f(b) + "</td></tr>"; }, live = function (c) { var t = now(c); return t && t.a !== null ? "feels like " + Math.round(t.a) + "°C" : "–"; };
     return '<table class="atl-cmpt"><caption class="visually-hidden">' + esc(a.n) + " and " + esc(b.n) + ' side by side</caption><thead><tr><td></td><th scope="col">' + esc(a.n) + '</th><th scope="col">' + esc(b.n) + "</th></tr></thead><tbody>" +
       row("Heat plan", function (c) { return esc(A.hap[c.st] || "–"); }) +
       row("Vicious cycles tied to it", function (c) { return c.loops.length ? c.loops.map(function (l) { return esc(l[1]); }).join("<br>") : "–"; }) +
@@ -121,17 +121,24 @@
     S.timer = setInterval(function () { if (S.y >= A.y1) return stop(); setYear(S.y + 1); }, 1100);
   });
   // heat right now: the same model readings as the site's ticker; an estimate, not an official warning
-  function loadLive() {
-    if (S.live) return;
+  function num(v) { return typeof v === "number" && isFinite(v) ? v : null; }
+  // a city's reading while it can still be called "now": no more than an hour old, as in the ticker
+  function now(c) { var t = S.live && S.live[c.id]; return t && Date.now() - t.at <= 36e5 ? t : null; }
+  function held() { return A.cities.filter(now).length; }
+  // asked again after 30 minutes, or ten after a failure; asked: the reader has just pressed the box
+  function loadLive(asked) {
+    if (Date.now() < (S.next || 0) && !(asked && !held())) return;
+    S.next = Date.now() + 18e5;
     var q = "https://api.open-meteo.com/v1/forecast?latitude=" + A.cities.map(function (c) { return c.lat; }).join(",") + "&longitude=" + A.cities.map(function (c) { return c.lon; }).join(",") + "&current=temperature_2m,apparent_temperature&timezone=auto";
     fetch(q).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) {
       j = Array.isArray(j) ? j : [j]; S.live = {};
-      A.cities.forEach(function (c, i) { var cur = j[i] && j[i].current; if (cur) S.live[c.id] = { t: cur.temperature_2m, a: cur.apparent_temperature }; });
+      A.cities.forEach(function (c, i) { var cur = j[i] && j[i].current, off = j[i] && num(j[i].utc_offset_seconds); if (cur && off !== null && num(cur.temperature_2m) !== null) S.live[c.id] = { t: cur.temperature_2m, a: num(cur.apparent_temperature), at: Date.parse(cur.time + ":00Z") - off * 1000 }; });
       draw(); panel();
-    }).catch(function () { lineEl.textContent = "Live readings could not be loaded just now."; });
+    }).catch(function () { S.next = Date.now() + 6e5; if (!held()) lineEl.textContent = "Live readings could not be loaded just now."; });
   }
+  setInterval(function () { if (document.hidden || !S.live) return; if (S.held && !held()) { draw(); panel(); } if (layer.live) loadLive(); }, 60000);
   document.querySelectorAll("[data-layer]").forEach(function (x) {
-    x.addEventListener("change", function () { layer[x.dataset.layer] = x.checked; if (x.dataset.layer === "live" && x.checked) { loadLive(); setYear(A.y1); } draw(); });
+    x.addEventListener("change", function () { layer[x.dataset.layer] = x.checked; if (x.dataset.layer === "live" && x.checked) { loadLive(true); setYear(A.y1); } draw(); });
   });
   // arriving from "Where this happens": #city-<id>, a heatwave or milestone id, or #year-YYYY
   function fromHash() {

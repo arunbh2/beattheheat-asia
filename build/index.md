@@ -1,5 +1,5 @@
 Title: Build protection
-Address: https://beattheheat.asia/build/
+Address: https://commonshade.asia/build/
 Updated: 2026-11-16
 Licence: CC BY 4.0
 
@@ -9,17 +9,17 @@ How could a few grants work together?
 
 Choose Sketch a portfolio: a few grants across places and roles, and see which cycles it reaches, what it leans on and what would make it last.
 
-**Then:** [24 questions to ask before a grant starts](https://beattheheat.asia/heat-economy/conditions/)
+**Then:** [24 questions to ask before a grant starts](https://commonshade.asia/heat-economy/conditions/)
 
-[Last stop: How could you take part?](https://beattheheat.asia/join/)
+[Last stop: How could you take part?](https://commonshade.asia/join/)
 
 Which actions fit together here?
 
 Choose your place, add actions, and see what they could help interrupt, what each depends on and who acts.
 
-**Then:** [Turn it into a six-step plan](https://beattheheat.asia/plan/)
+**Then:** [Turn it into a six-step plan](https://commonshade.asia/plan/)
 
-[Next stop: How do we turn this into a plan?](https://beattheheat.asia/plan/)
+[Next stop: How do we turn this into a plan?](https://commonshade.asia/plan/)
 
 Act
 
@@ -39,9 +39,9 @@ Choose a place, add actions, and see which cycles they could help interrupt, wha
 
 - **Carried into a plan**"Carry these actions into a plan" adds them to Plan a response, which keeps its plan in your browser. Anything already in that plan stays as it is, and each line says which actions it came from.
 
-[Practical actions](https://beattheheat.asia/practical/) · [Who holds it up](https://beattheheat.asia/who-holds-it/) · [Make it work together](https://beattheheat.asia/together/) · [Plan a response](https://beattheheat.asia/plan/)
+[Practical actions](https://commonshade.asia/practical/) · [Who holds it up](https://commonshade.asia/who-holds-it/) · [Make it work together](https://commonshade.asia/together/) · [Plan a response](https://commonshade.asia/plan/)
 
-**Find tools for this decision.** Choosing where and how to cool? Compare modelling tools, assessments and inclusion checks, with their limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?decision=design_cooling,prioritise_places,check_inclusion)
+**Find tools for this decision.** Choosing where and how to cool? Compare modelling tools, assessments and inclusion checks, with their limits. [Heat Tool Finder](https://commonshade.asia/heat-tools/?decision=design_cooling,prioritise_places,check_inclusion)
 
 ---
-Human edition: https://beattheheat.asia/build/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/build/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

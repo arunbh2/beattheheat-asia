@@ -1,11 +1,11 @@
 Title: Cooling off in village ponds, south of Kolkata: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/village-ponds/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/village-ponds/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > In villages about 75 km south of Kolkata, ponds were common and older men often used them to cool off during the day, significantly more than older women. In Kolkata's slums there was no such option, and limited water and privacy meant showers or sponge baths were not generally u
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Cooling off in village ponds, south of Kolkata
 
@@ -25,7 +25,7 @@ Older residents in both places were followed through a hot season. Village men b
 
 **Heat type**: Humid heat
 
-**Family**: [Cooling by evaporation](https://beattheheat.asia/living-knowledge/family/evaporative-cooling/)
+**Family**: [Cooling by evaporation](https://commonshade.asia/living-knowledge/family/evaporative-cooling/)
 
 **Knowledge category**: Local adaptation. Observed and reported among older residents of rural villages in West Bengal.
 
@@ -75,7 +75,7 @@ From claim: In the rural villages, ponds were common and frequently used by men,
 
 From claim: In the rural villages, ponds were common and frequently used by men, significantly more than women, to cool off during the day.
 
-- People in slums and informal settlements The source shows this group left out [Condition: water, toilets and privacy](https://beattheheat.asia/living-knowledge/conditions/#sanitation)Slum residents had no ponds, and limited water and privacy kept them from bathing at home.
+- People in slums and informal settlements The source shows this group left out [Condition: water, toilets and privacy](https://commonshade.asia/living-knowledge/conditions/#sanitation)Slum residents had no ponds, and limited water and privacy kept them from bathing at home.
 
 From claim: No such opportunity existed in the slums, where limited water and privacy meant showers or sponge baths were not generally used.
 
@@ -101,29 +101,29 @@ Each line comes from one of this record's checked claims. A group not listed her
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Fund safe public drinking water in the hot season.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Fund safe public drinking water in the hot season.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Site, fill and clean public water points; check water quality.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Site, fill and clean public water points; check water quality.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Design shaded, cleanable water points.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Design shaded, cleanable water points.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Provide cool, safe drinking water at work.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Provide cool, safe drinking water at work.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Advise on safe storage; cool water is not treatment for heat illness.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Advise on safe storage; cool water is not treatment for heat illness.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Keep safe drinking water within reach of every classroom.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Keep safe drinking water within reach of every classroom.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads](https://beattheheat.asia/living-knowledge/satkhira-water-summer/)
+- Analogue [Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads](https://commonshade.asia/living-knowledge/satkhira-water-summer/)
 **What matches:** Both rely on ponds for bathing to get through hot weather, and both sources show that not everyone can.
 
 **What differs:** In Satkhira, ponds dry up in summer and groundwater is saline; in the villages south of Kolkata, ponds were used, more by older men than older women. Satkhira's source is interviews about women's health; the Kolkata source is a survey of older residents.
@@ -138,7 +138,7 @@ Common Shade's comparison of the two records' own fields and sources.
 
 ## Related on Common Shade
 
-- [Heat, health and equity](https://beattheheat.asia/heat-health-and-equity/)
+- [Heat, health and equity](https://commonshade.asia/heat-health-and-equity/)
 
 ## Sources
 
@@ -150,17 +150,17 @@ Repeated interviews and individual heat exposure monitoring of older residents o
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- What else is documented for heat in India?[Read the India heat snapshot](https://beattheheat.asia/countries/india/)
+- What else is documented for heat in India?[Read the India heat snapshot](https://commonshade.asia/countries/india/)
 
-Terms used for this record in the Heat Taxonomy: [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/village-ponds/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/village-ponds/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

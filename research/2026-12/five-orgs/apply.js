@@ -2,7 +2,7 @@
 // Common Shade: writes the Evidence map batch data/evidence/inbox/2026-12-five-orgs-heat.json from the five
 // organisations' documents on extreme heat, one candidate per document whose source passed the check
 // (tools/source-gate.js passed()). Findings are written from the documents themselves and labelled by kind of result;
-// each organisation's figures stay its own (D4 in briefs/five-organisations-heat-prompt.md), never added up or compared.
+// each organisation's figures stay its own, never added up or compared.
 //   node research/2026-12/five-orgs/apply.js
 "use strict";
 const fs = require("fs"), path = require("path");

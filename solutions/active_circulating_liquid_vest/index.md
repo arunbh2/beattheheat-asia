@@ -1,11 +1,11 @@
 Title: Circulating-liquid personal cooling vest
-Address: https://beattheheat.asia/solutions/active_circulating_liquid_vest/
-Updated: 2026-12-22
+Address: https://commonshade.asia/solutions/active_circulating_liquid_vest/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A pump circulates chilled liquid through garment tubing to carry heat from the body to an ice reservoir or chiller.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Active cooling
+[Solutions library](https://commonshade.asia/solutions/) · Active cooling
 
 # Circulating-liquid personal cooling vest
 
@@ -128,17 +128,17 @@ Protective-suit laboratory evidence cannot establish effectiveness for every inf
 
 **Uncertain:** Actual pump watts, recharge kWh, field downtime, full lifecycle cost and heat-illness reduction are not verified.
 
-Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work)
+Related practical actions: [Outdoor and hot workplaces](https://commonshade.asia/practical/#practical-work)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=active_circulating_liquid_vest)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=active_circulating_liquid_vest)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/active_circulating_liquid_vest/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/active_circulating_liquid_vest/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

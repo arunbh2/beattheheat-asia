@@ -9,12 +9,16 @@
    carry the same content as plain HTML, so it can be found, read
    and cited. They are generated: edit data/core, not the pages or data.js.
    ========================================================== */
+require("./build-ui.js")();   // the shared small button in styles.css (tools/ui-rules.js)
+const ORIGIN = require("./site-origin.js");
+const PLATFORM = require("./platform-text.js");   // what the platform is, and where its evidence is from today
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const COUNTS = () => fs.readFileSync(path.join(__dirname, "../data/site/counts.json"), "utf8"), countsWere = COUNTS();
+require("./site-address.js").run();   // page shells and scripts kept by hand name the address in data/site/origin.json
 require("./nav-data.js").sweep();   // a page that is switched off goes first, so no total or list below still counts it
 // data.js is generated from the knowledge base in data/ (tools/build-data.js); rebuild it first
 require("child_process").execFileSync(process.execPath, [path.join(__dirname, "build-data.js")], { stdio: "inherit" });
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") + `
 ;Object.assign(this, { SYSTEMS, CONSEQUENCES, LINKS, LOOP_GROUPS, LOOPS, INSTITUTIONS, LEVERS, LOOP_PLACES, EVIDENCE, ORG_ROLES,
@@ -43,10 +47,10 @@ const D = ctx, TODAY = new Date().toISOString().slice(0, 10);
 // ---- shared conditions: blocks on the hand-written homepage and plan page, filled between <!--sh:KEY--> markers from
 // tools/shared-heat-text.js, so the homepage, /plan/ and llms-full.txt never differ ----
 {
-  const SH = require("./shared-heat-text.js"), e = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const UH = require("./urban-heat-text.js"), SH = require("./shared-heat-text.js"), e = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const BLOCKS = {
     "story/index.html": { home: `<div class="cs-note sh-home" id="connected"><span class="cs-note__label">${e(SH.INTRO.h)}</span><p>${e(SH.INTRO.scene)}</p><p>${e(SH.INTRO.phrase)}</p><p>${e(SH.INTRO.resilience)} <a href="${SH.INTRO.go[0]}">${e(SH.INTRO.go[1])}&nbsp;<span aria-hidden="true">→</span></a></p></div>` },
-    "plan/index.html": { plan: `<section class="container sh-plan" id="shared-plan" aria-labelledby="shared-plan-h"><h2 class="h3" id="shared-plan-h">${e(SH.PLAN.h)}</h2><p>${e(SH.PLAN.intro)}</p><ol>${SH.PLAN.questions.map(q => `<li><b>${e(q.t)}.</b> ${e(q.d)}</li>`).join("")}</ol><p><a href="${SH.PLAN.go[0]}">${e(SH.PLAN.go[1])}&nbsp;<span aria-hidden="true">→</span></a></p></section>` }
+    "plan/index.html": { plan: `<section class="container sh-plan" id="shared-plan" aria-labelledby="shared-plan-h"><h2 class="h3" id="shared-plan-h">${e(SH.PLAN.h)}</h2><p>${e(SH.PLAN.intro)}</p><ol>${SH.PLAN.questions.map(q => `<li><b>${e(q.t)}.</b> ${e(q.d)}</li>`).join("")}</ol><p><a href="${SH.PLAN.go[0]}">${e(SH.PLAN.go[1])}&nbsp;<span aria-hidden="true">→</span></a></p></section>`, "plan-others": UH.html["plan-others"](), "plan-results": UH.html["plan-results"]() }
   };
   Object.entries(BLOCKS).forEach(([f, keys]) => {
     const file = path.join(ROOT, f), html = fs.readFileSync(file, "utf8");
@@ -95,8 +99,8 @@ const INTERACTIVE = { "the-web": "/story/#explore", loops: "/story/#loops", acti
 const INTERACTIVE_LABEL = { "the-web": "Open the interactive map", loops: "Open the cycles on the interactive map", actions: "See the actions on the interactive map", "who-is-at-risk": "Open the interactive version",
   "cooling-options": "Open the interactive cooling options", "worked-plans": "Open the interactive planner", glossary: "Open the glossary with its films", "heat-network": "Open the interactive network",
   cities: "Open the interactive city view", heatwaves: "Open the Atlas of Asia’s heat", "practical-actions": "Open the interactive practical actions", "paying-for-protection": "Open the interactive version" };
-const LICENCE = "Text, data, films and illustrations © Common Shade contributors, shared under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): you may copy, adapt and translate them, with credit and a link to beattheheat.asia. Code is under the MIT licence. Linked sources, quotations, and organisations’ names and logos remain their owners’ and are not covered.";
-const DISCLAIMER = "Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement. Every claim links to its source; where the evidence is still emerging, the map says so.";
+const LICENCE = "Text, data, films and illustrations © Common Shade contributors, shared under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): you may copy, adapt and translate them, with credit and a link to " + ORIGIN.HOST + ". Code is under the MIT licence. Linked sources, quotations, and organisations’ names and logos remain their owners’ and are not covered.";
+const DISCLAIMER = "Common Shade is " + ORIGIN.BETA + ". A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement. Every claim links to its source; where the evidence is still emerging, the map says so.";
 
 function page(p, intro, body, extraLd) {
   const url = `${SITE}/${p.slug}/`;
@@ -161,7 +165,7 @@ ${p.hero ? p.hero : `    <h1>${esc(p.title)}</h1>
     <a class="cta" href="${INTERACTIVE[p.slug] || "/story/#explore"}">${esc(INTERACTIVE_LABEL[p.slug] || "Open the interactive map")}</a>`}
 ${body}
   </main>
-  <footer><p>${esc(DISCLAIMER)}</p><p>Text, data, films and illustrations © Common Shade contributors, shared under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: copy, adapt and translate them, with credit and a link to beattheheat.asia. Code is under the MIT licence. Linked sources, quotations, and organisations’ names and logos remain their owners’.</p><p>Generated from the map’s data on ${TODAY}. The whole map as plain text: <a href="/llms-full.txt">llms-full.txt</a>.</p></footer>
+  <footer><p>${esc(DISCLAIMER)}</p><p>Text, data, films and illustrations © Common Shade contributors, shared under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: copy, adapt and translate them, with credit and a link to ${ORIGIN.HOST}. Code is under the MIT licence. Linked sources, quotations, and organisations’ names and logos remain their owners’.</p><p>Generated from the map’s data on ${TODAY}. The whole map as plain text: <a href="/llms-full.txt">llms-full.txt</a>.</p></footer>
 </body>
 </html>
 `;
@@ -224,7 +228,7 @@ const checkFor = (key, label) => `<aside class="cs-check" data-check="${key}" da
       m.push(`#### ${l.name}`, l.summary, `The cycle: ${l.path.map(name).join(" → ")} → back to the start.`,
         D.LOOP_STAKES[l.id] ? `${D.STAKES_LABEL[D.LOOP_STAKES[l.id].kind]} (${D.LOOP_STAKES[l.id].where}): ${D.LOOP_STAKES[l.id].n}. ${D.LOOP_STAKES[l.id].text} (${D.LOOP_STAKES[l.id].by}, ${D.LOOP_STAKES[l.id].url})` : `${D.STAKES_LABEL.none}.`,
         D.LOOP_STAKES[l.id] && D.LOOP_STAKES[l.id].sea ? `In Southeast Asia (${D.LOOP_STAKES[l.id].sea.where}): ${D.LOOP_STAKES[l.id].sea.n}. ${D.LOOP_STAKES[l.id].sea.text} (${D.LOOP_STAKES[l.id].sea.by}, ${D.LOOP_STAKES[l.id].sea.url})` : "", D.LOOP_PLACES[l.id] ? `Where it plays out: ${D.LOOP_PLACES[l.id]}` : "",
-        lv.length ? `Where it breaks: ${lv.map(v => v.title).join(", ")}` : "", SH.LOOPS.items[l.id] ? `${SH.LOOPS.label} (${SH.LOOPS.note}) ${Object.keys(SH.LOOPS.heads).map(k => `${SH.LOOPS.heads[k]}: ${SH.LOOPS.items[l.id][k]}`).join(" ")}` : "", (r => r ? `Read the lens: ${r.map(([u, t]) => `${t} (${SITE}${u})`).join("; ")}` : "")(require("./system-lenses-text.js").LOOP_READ[l.id]), D.LOOP_SOLUTIONS[l.id] ? `Solutions to try (a suggested match, not a measured effect): ${D.LOOP_SOLUTIONS[l.id].items.map(i => `${i.name} (https://beattheheat.asia/solutions/#${i.id})`).join("; ")}` : "", ...ev.map(e => `- ${e.finding} (${e.by}, ${e.url})${e.type ? ` Type: ${e.type}. Where: ${e.where}. Scale: ${e.scale}. Limit: ${e.limit}${e.reading ? ` Our reading: ${e.reading}` : ""}` : ""}`));
+        lv.length ? `Where it breaks: ${lv.map(v => v.title).join(", ")}` : "", SH.LOOPS.items[l.id] ? `${SH.LOOPS.label} (${SH.LOOPS.note}) ${Object.keys(SH.LOOPS.heads).map(k => `${SH.LOOPS.heads[k]}: ${SH.LOOPS.items[l.id][k]}`).join(" ")}` : "", (r => r ? `Read the lens: ${r.map(([u, t]) => `${t} (${SITE}${u})`).join("; ")}` : "")(require("./system-lenses-text.js").LOOP_READ[l.id]), D.LOOP_SOLUTIONS[l.id] ? `Solutions to try (a suggested match, not a measured effect): ${D.LOOP_SOLUTIONS[l.id].items.map(i => `${i.name} (${ORIGIN.SITE}/solutions/#${i.id})`).join("; ")}` : "", ...ev.map(e => `- ${e.finding} (${e.by}, ${e.url})${e.type ? ` Type: ${e.type}. Where: ${e.where}. Scale: ${e.scale}. Limit: ${e.limit}${e.reading ? ` Our reading: ${e.reading}` : ""}` : ""}`));
     });
   });
   // routes: chains of consequences that do not return to their start (STORIES in data/core), told on the map beside the cycles
@@ -303,7 +307,7 @@ const leverSols = id => LEVER_SOLS.filter(o => (o.levers || []).includes(id));
   const RISK_SIM = { older: ["/a-night-in-the-heat/", "Live through a hot night"], mothers: ["/a-night-in-the-heat/", "Live through a hot night"], disability: ["/a-night-in-the-heat/", "Live through a hot night"],
     settlements: ["/a-city-under-strain/", "See a city under strain"], workers: ["/a-week-in-the-heat/", "Live through a worker’s week"] };
   D.AT_RISK.forEach(g => {
-    const facts = [g.fact ? g : null, ...(g.more || [])].filter(Boolean);
+    const facts = [g.fact ? g : null, ...(g.more || []), ...require("./urban-heat-text.js").atRisk(g.id)].filter(Boolean);
     h += `<h2 id="${g.id}">${esc(g.name)}</h2><p><strong>Exposed to:</strong> ${esc(g.exposure)}</p><p><strong>Held back by:</strong> ${esc(g.barriers)}</p>
       ${facts.map(f => `<p>${esc(f.fact)} ${ext(f.source.url, f.source.label)}</p>`).join("")}
       <p><strong>What helps:</strong> ${g.levers.map(id => lever[id] ? `<a href="/actions/#${id}">${esc(lever[id].title)}</a>` : "").filter(Boolean).join(", ")}</p>
@@ -342,6 +346,7 @@ const leverSols = id => LEVER_SOLS.filter(o => (o.levers || []).includes(id));
   m.push("### Questions before you choose", ...A.frame.map(f => `- ${f.name}: ${f.text}`), `(${A.frameSource.label}, ${A.frameSource.url})`, ...A.questions.map(q => `- ${q}`), `Keep the outcomes apart. ${A.outcomes}`);
   h += `<h2>Five traps that waste cooling money</h2><ul>${D.COOL_TRAPS.map(t => `<li><strong>${esc(t.name)}.</strong> ${esc(t.what)} Instead: ${esc(t.fix)}</li>`).join("")}</ul>
     <h2>What changes the result</h2>${D.COOL_EVIDENCE.map(e => `<h3>${esc(e.name)}</h3><p>${esc(e.text)} ${ext(e.source.url, e.source.label)}</p>`).join("")}
+    ${require("./urban-heat-text.js").html.cooling()}
     <h2 id="four-heats">Four heats in a home</h2><p>${esc(D.HOME_HEATS.intro)}</p>
     <ol>${D.HOME_HEATS.heats.map(h => `<li><strong>${esc(h.name)}.</strong> ${esc(h.text)}${h.source ? ` ${ext(h.source.url, h.source.label)}` : ""}</li>`).join("")}</ol>
     <p><strong>At night.</strong> ${esc(D.HOME_HEATS.night.text)} ${ext(D.HOME_HEATS.night.source.url, D.HOME_HEATS.night.source.label)}</p>
@@ -376,7 +381,7 @@ const hapState = c => {
   const p = PAGES[5], intro = "How places in Asia have turned heat risk into a plan: what happened, what they decided, what changed, and who leads each action.";
   let h = "", m = [`## ${p.title}`, intro];
   h += `<p>Looking for the documents themselves? The <a href="/resources/heat-action-plans/india/">India heat action plan archive</a> lists ${HAPA.docs.length} verified plans and guidance documents from across India, with a link to each PDF.</p>`;
-  m.push(`The India heat action plan archive lists ${HAPA.docs.length} verified plans and guidance documents from across India, with a link to each PDF: ${"https://beattheheat.asia"}/resources/heat-action-plans/india/`);
+  m.push(`The India heat action plan archive lists ${HAPA.docs.length} verified plans and guidance documents from across India, with a link to each PDF: ${ORIGIN.SITE}/resources/heat-action-plans/india/`);
   D.WORKED_EXAMPLES.forEach(x => {
     h += `<h2 id="${x.id}">${esc(x.title)}</h2><p class="meta">${esc(x.place)} · ${esc(x.year)}</p>
       <p><strong>What happened:</strong> ${esc(x.trigger)}</p><p><strong>What they decided:</strong> ${esc(x.decision)}</p><p><strong>What changed:</strong> ${esc(x.result)}</p>
@@ -406,7 +411,7 @@ const hapState = c => {
 // heat network
 {
   require("./site-counts.js")({ organisations: D.ORGANISATIONS.length, levers: D.LEVERS.length, heatwaves: D.HEATWAVES.length, atRisk: D.AT_RISK.length, cities: D.CITY_PROFILES.length, loops: D.LOOPS.length, glossaryTerms: D.GLOSSARY.length, glossaryFilms: D.GLOSSARY.filter(g => g.video).length });
-  const p = PAGES[7], intro = `${D.ORGANISATIONS.length} organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.`;
+  const p = PAGES[7], intro = `${D.ORGANISATIONS.length} organisations already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.`;
   const sideName = id => (D.ORG_SIDES.find(x => x.id === D.ORG_SIDE[id]) || {}).name || "";
   const missing = D.ORGANISATIONS.filter(o => !D.ORG_SIDE[o.id]).map(o => o.id);
   if (missing.length) throw new Error("ORG_SIDE has no side for: " + missing.join(", "));
@@ -435,7 +440,7 @@ function cityHeat(c) {
       <script>window.CITY_HEAT=${JSON.stringify(data).replace(/</g, "\\u003c")};</script><script src="/city-heat/heat-core.js?v=${CHV}" defer></script><script src="/city-heat/city-heat.js?v=${CHV}" defer></script>`;
 }
 
-// the city heat briefing (step 3 of research/2026-11/city-heat/BUILD_BRIEF.md): what a checked study says heat costs the
+// the city heat briefing (research/2026-11/city-heat/README.md): what a checked study says heat costs the
 // city (only where the profile names a loop whose reason carries a checked figure, "cost"), and the actions that break the
 // city's vicious cycles, grouped by how soon they could act. Words in tools/city-districts/words.js.
 const CD = require("./city-districts/words.js");
@@ -740,6 +745,7 @@ md.push(require("./build-land-water.js").md(SITE));
 { const w = require("./build-rains-fail.js").md(SITE); if (w) md.push(w); }
 { const w = require("./build-will-it-work.js").md(SITE); if (w) md.push(w); }
 { const w = require("./build-money-in-time.js").md(SITE); if (w) md.push(w); }
+{ const w = require("./build-cluster-plan.js").md(SITE); if (w) md.push(w); }
 md.push(require("./build-heat-taxonomy.js").md(SITE));
 md.push(require("./build-heat-finance-lab.js").md(SITE));
 md.push(require("./esg-workplace-text.js").md(SITE));
@@ -749,6 +755,9 @@ md.push(require("./new-reads.js").md(SITE));
 md.push(require("./build-institutional-heat.js").md(SITE));
 md.push(require("./build-urban-heat-risk.js").md(SITE));
 md.push(require("./build-heat-checks.js").md(SITE));
+md.push(require("./urban-heat-text.js").md(SITE));
+md.push(require("./city-heat-levels-text.js").md(SITE));
+md.push(require("./planet-text.js").md(SITE));
 { const FL = require("./fund-lenses-text.js"); md.push(FL.lensesMd(SITE)); FL.PAGES.forEach(p => md.push(FL.md(p, SITE))); }
 { const SL = require("./system-lenses-text.js"); SL.PAGES.forEach(p => md.push(SL.md(p, SITE))); }
 md.push("## Tools on the lens and report pages\n\n" + require("./build-lens-tools.js").md(SITE));   // the same words and items as the pages (tools/lens-tools-text.js)
@@ -772,12 +781,12 @@ md.push(require("./sof-text.js").llms(SITE));
 [...PAGES, ...CITY_PAGES].forEach(p => { const dir = path.join(ROOT, p.slug); fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(path.join(dir, "index.html"), out[p.slug]); });
 
 // ---- llms.txt: a short guide for AI systems; llms-full.txt: the whole map as text ----
-const about = `> An interactive systems map of extreme heat in Asia: how heat ripples through ${D.SYSTEMS.length} systems and ${D.CONSEQUENCES.length} consequences, the ${D.LOOPS.length} vicious cycles that make it worse, the ${D.LEVERS.length} actions that could break them, and the ${D.INSTITUTIONS.length} kinds of institution that hold those levers. Every claim links to its source.`;
+const about = `> ${PLATFORM.DESCRIPTOR} Its interactive systems map shows how heat ripples through ${D.SYSTEMS.length} systems and ${D.CONSEQUENCES.length} consequences, the ${D.LOOPS.length} vicious cycles that make it worse, the ${D.LEVERS.length} actions that could break them, and the ${D.INSTITUTIONS.length} kinds of institution that hold those levers. Every claim links to its source.\n\n${PLATFORM.FOR_MACHINES} ${PLATFORM.NO_RECORD}`;
 fs.writeFileSync(path.join(ROOT, "llms.txt"), `# Common Shade
 
 ${about}
 
-It is moving from beattheheat.asia to commonshade.asia, and was first published as BeatTheHeat.Asia. It is independent of the Beat the Heat initiative that UNEP's Cool Coalition runs with the COP30 Presidency.
+${ORIGIN.HISTORY} It is independent of the Beat the Heat initiative that UNEP's Cool Coalition runs with the COP30 Presidency.
 
 ${DISCLAIMER}
 
@@ -821,6 +830,7 @@ fs.writeFileSync(path.join(ROOT, "sitemap.xml"), `<?xml version="1.0" encoding="
   <url><loc>${SITE}/join/</loc><lastmod>${TODAY}</lastmod><priority>0.7</priority></url>
   <url><loc>${SITE}/news/</loc><lastmod>${TODAY}</lastmod><priority>0.7</priority></url>
 ${[...PAGES, ...CITY_PAGES].map(p => `  <url><loc>${SITE}/${p.slug}/</loc><lastmod>${TODAY}</lastmod><priority>0.8</priority></url>`).join("\n")}
+${require("./signals-edition.js").all().map(e => `  <url><loc>${SITE}/signals/${e.id}/</loc><lastmod>${e.checked}</lastmod><priority>0.7</priority></url>`).join("\n")}
 ${require("./sof-model.js").published().map(e => `  <url><loc>${SITE}/whats-new/${e.id}/</loc><lastmod>${(require("./sof-model.js").revised(e) || e.published)}</lastmod><priority>0.6</priority></url>`).join("\n")}
 </urlset>
 `);
@@ -894,9 +904,6 @@ require("./build-media.js");
 - [Public finance and extreme heat](${SITE}/fund/public-finance/): what budgets, finance commissions and audits in South and Southeast Asia show about heat, in their own checked words, with a labelled reading of who public budgets do not yet reach\n- [Banks, microfinance and regulators](${SITE}/fund/banks-regulators/): how central banks, lenders and insurance rules see heat, in their own checked words, with instruments already working and a labelled reading\n- [Private capital and extreme heat](${SITE}/fund/private-capital/): what investors price and where capital is moving on heat, in their own checked words, with a labelled reading of what markets do not yet see\n- [${require("./system-lenses-text.js").CT.title}](${SITE}/understand/cooling-trap/): how air conditioning markets, efficiency standards, refrigerants, power grids and passive cooling interact, in the documents' own checked words, with three tiers of cooling and a labelled reading of who the market leaves out\n- [${require("./system-lenses-text.js").FA.title}](${SITE}/understand/food-and-agriculture/): how extreme heat moves from seeds, crops, livestock and fish ponds through cold chains, farm debt and food prices to city households, in the documents' own checked words\n- [Institutional and system lenses](${SITE}/understand/#lenses): how defence, treasuries, banks, investors, cooling markets and food systems see extreme heat, one page each\n- [${require("./heat-reports-text.js").ESC.title}](${SITE}/rising-heat-rising-risk/): ESCAP's Asia-Pacific Disaster Report 2025 on extreme heat, read for action: cities, work and health, power, warnings and heat action plans, a regional heat-resilience framework and how to pay for it, limits, and every bibliography entry with its own check\n- [${require("./heat-reports-text.js").COOL.title}](${SITE}/cooling-investment-india/): the World Bank's 2022 report on India's cooling sector: who has cooling, cold chains, the India Cooling Action Plan, eight investment opportunities with figures in the report's frame, and every reference with its own check\n- [${require("./wb-heat-text.js").TN.title}](${SITE}/heat-risk-assessment/): three levels of city heat risk assessment from a World Bank technical note, with the questions and methods for heat hazard, health, work and infrastructure, and where to start on Common Shade\n- [The Lancet Countdown 2026, for extreme heat in Asia](${SITE}/lancet-countdown-2026/): the 2026 report's heat findings in plain language, what they mean for cities, health workers, employers, communities, funders and governments, the gaps in the evidence, and all 397 references\n- [How heat is reported](${SITE}/how-heat-is-reported/): how ${require("./media-model.js").stats().unique} news articles on extreme heat in South and Southeast Asia (2018–2026), in two collections, follow protection: an explorer with each reviewed article's reporting trail, examples, comparisons and a question kit; records as CSV and JSON\n- [Sources and references](${SITE}/sources/): every source the site cites, including every headline from Heat in the news\n- [${require("./aidmi-corpus-text.js").TITLE}](${SITE}/sources/#aidmi): an index of the All India Disaster Mitigation Institute's issues on extreme heat, each with AIDMI's description, short quotes with their page and aidmi.org links; JSON data (also in llms-full.txt)\n`);
 }
 
-// ---- /sources/: every source the site cites ----
-require("./build-sources.js");
-
 // ---- "Funding and opportunities" on topic pages (tools/build-funding.js), once those pages are written ----
 require("./build-funding.js").inject();
 // ---- "Open heat opportunities" on city, country and topic pages (tools/build-opportunities.js) ----
@@ -916,3 +923,6 @@ require("./build-will-it-work.js").context();   // "What happened elsewhere" on 
 require("./build-atlas-india.js").openData();  // data/static/atlas-india/: the figures the pages show, for the partner API
 require("./build-heat-economy.js").exportData(ROOT);
 require("./build-institutional-heat.js").build();   // "Check a heat investment" in Plan a response, the ADB card on the money page, open data (tools/institutional-heat-text.js)
+// ---- /sources/: every source the site cites, read from the pages once every block above is on them; the news workflow
+// runs the same script on the finished pages, so both give the same list (tools/check-sources-list.js) ----
+require("./build-sources.js");

@@ -1,6 +1,6 @@
 # Five organisations' heat work: where it went
 
-The owner asked (10 December 2026) to learn what SEEDS, CEEW, WRI with WRI India, C40 Cities and Socratus have done on extreme heat, and to read it into the pages it strengthens, with no page for any organisation. The brief is `briefs/five-organisations-heat-prompt.md`; the decisions are its section 8. Baseline before the work: `BASELINE.md` (`baseline.js`, counted). Discovery: `search-log.json`. Left out: `dropped.md`.
+A reading (10 December 2026) of what SEEDS, CEEW, WRI with WRI India, C40 Cities and Socratus have done on extreme heat, read into the pages it strengthens, with no page for any organisation. Baseline before the work: `BASELINE.md` (`baseline.js`, counted). Discovery: `search-log.json`. Left out: `dropped.md`.
 
 Every line lives in `claims.js` and joins a list a page already has. A line shows only when `found()` in `tools/source-gate.js` confirms every term it names in batch `2026-12-five-orgs-heat` (`stage.js`, then `verify-sources.yml`, then `gate.js`, which writes `confirmed.json` and `dropped-after-check.json`). No new section was needed (D5): each kind of evidence had a place.
 

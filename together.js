@@ -11,8 +11,6 @@
   const extLink = (url, text) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}<span class="visually-hidden"> (opens in a new tab)</span>&nbsp;<span aria-hidden="true">↗</span></a>`;
   const plural = (n, one, many) => `${n} ${n === 1 ? one : (many || one + "s")}`;
   const track = name => { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: name, title: name, event: true }); } catch (e) {} };
-  const GC = typeof SITE_ANALYTICS !== "undefined" && /^[a-z0-9-]+$/.test(SITE_ANALYTICS.goatcounter || "") ? SITE_ANALYTICS.goatcounter : "";
-  if (GC) { const sc = document.createElement("script"); sc.async = true; sc.src = "https://gc.zgo.at/count.js"; sc.dataset.goatcounter = `https://${GC}.goatcounter.com/count`; document.head.appendChild(sc); }
   const days = n => { const r = Math.round(n * 10) / 10; return `${r.toLocaleString()} day${r === 1 ? "" : "s"}’ pay`; };
   const money = n => "US$" + Math.round(n).toLocaleString("en-US");
 

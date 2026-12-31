@@ -3,11 +3,12 @@
 // /v1/water/pulse.json). Figures only: no tier, score or ranking (the owner's decision, 6 December 2026). null always
 // reads "Not available", never 0. A licence is named only once the source check found it (batch 2026-12-water-pulse).
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const FILE = path.join(__dirname, "..", "v1", "water", "pulse.json");
 let G; try { G = require("./source-gate.js"); } catch (e) { G = { found: () => false }; }
 
-const CITATION = "Common Shade (beattheheat.asia), water pulse, CC BY 4.0";
+const CITATION = "Common Shade (" + ORIGIN.HOST + "), water pulse, CC BY 4.0";
 const W = {
   title: "Common Shade water pulse: modelled water figures for covered cities",
   h: n => `Compound heat and water stress in ${n}`,
@@ -85,7 +86,7 @@ function md(c, P) {
     ...(lp ? [...FIELDS.map(f => `- ${f.label}: ${num(lp[f.id]) == null ? W.na : `${num(lp[f.id])} ${f.unit}`} (${f.note})`), W.asOf(day(lp.weather.as_of), day(lp.soil.as_of), day(lp.river.as_of))] : [W.na + "."]),
     `${W.notLabel}: ${W.not}`, `${W.baseH}: ${m.r && m.r.structural_baseline ? "see /v1/water/pulse.json" : W.baseNone}`,
     `${W.localH}: ${m.local.state === "no_report" ? W.localNone : m.local.state === "active" ? W.active(day(m.local.last_verified), m.local.ttl_days) : W.historical(day(m.local.last_verified), m.local.ttl_days)}`,
-    `${W.credit}: ${m.attribution.map(a => `${a.text} (${a.licence || "terms: " + a.terms})`).join("; ")}. Data: https://beattheheat.asia/v1/water/pulse.json`];
+    `${W.credit}: ${m.attribution.map(a => `${a.text} (${a.licence || "terms: " + a.terms})`).join("; ")}. Data: ${ORIGIN.SITE}/v1/water/pulse.json`];
 }
 
 module.exports = { W, FIELDS, ATTRIBUTION, CITATION, LOCAL, load, model, report, html, md };

@@ -1,0 +1,72 @@
+[
+ {
+  "type": "source",
+  "id": "se-mom-reply-2026-04",
+  "title": "Steps taken to mitigate exposure risks for outdoor workers",
+  "publisher": "Ministry of Manpower, Singapore",
+  "year": 2026,
+  "date": "2026-04-07",
+  "kind": "Press reply",
+  "tier": 1,
+  "url": "https://www.mom.gov.sg/newsroom/press-replies/2026/0408-steps-taken-to-mitigate-exposure-risks-for-outdoor-workers",
+  "expect": [
+   "has taken enforcement action against 213 non-compliant employers to date",
+   "conducting checks on outdoor work sites to ensure compliance"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260710194512/https://www.mom.gov.sg/newsroom/press-replies/2026/0408-steps-taken-to-mitigate-exposure-risks-for-outdoor-workers"
+ },
+ {
+  "type": "source",
+  "id": "se-mom-answer-2026-02",
+  "title": "Written answer to a parliamentary question on heat stress measures",
+  "publisher": "Ministry of Manpower, Singapore",
+  "year": 2026,
+  "date": "2026-02-26",
+  "kind": "Written answer to parliament",
+  "tier": 1,
+  "url": "https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/0226-written-answer-to-pq-on-heat-stress-measures",
+  "expect": [
+   "a total of 24 non-fatal cases were reported",
+   "mandatory for employers to report work-related heat illnesses to MOM",
+   "22 cases relate to outdoor work"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260708031432/https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/0226-written-answer-to-pq-on-heat-stress-measures"
+ },
+ {
+  "type": "source",
+  "id": "se-ifrc-ocha-page",
+  "title": "Extreme heat: Preparing for the heatwaves of the future (library page)",
+  "publisher": "UNCCD library, for OCHA and the IFRC",
+  "year": 2022,
+  "date": "2022-10",
+  "kind": "Library page for a report",
+  "tier": 2,
+  "url": "https://www.unccd.int/resources/unccd-library/extreme-heat-preparing-heatwaves-future",
+  "expect": [
+   "Extreme heat: Preparing for the heatwaves of the future",
+   "International Federation of Red Cross and Red Crescent Societies",
+   "South and South-West Asia"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "se-ifrc-ocha-report",
+  "title": "Extreme heat: Preparing for the heatwaves of the future",
+  "publisher": "OCHA, IFRC and the Red Cross Red Crescent Climate Centre",
+  "year": 2022,
+  "date": "2022-10",
+  "kind": "Report",
+  "tier": 1,
+  "url": "https://www.ifrc.org/sites/default/files/2022-10/Extreme-Heat-Report-IFRC-OCHA-2022.pdf",
+  "expect": [
+   "A joint publication of the United Nations Office for the Coordination",
+   "undermining the systems that keep people healthy and alive",
+   "expand anticipatory action for heatwaves"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261207103603/https://www.ifrc.org/sites/default/files/2022-10/Extreme-Heat-Report-IFRC-OCHA-2022.pdf"
+ }
+]

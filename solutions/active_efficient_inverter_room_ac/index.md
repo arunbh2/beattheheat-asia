@@ -1,11 +1,11 @@
 Title: Efficient variable-speed/inverter room air conditioner
-Address: https://beattheheat.asia/solutions/active_efficient_inverter_room_ac/
-Updated: 2026-12-22
+Address: https://commonshade.asia/solutions/active_efficient_inverter_room_ac/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A compressor-driven refrigerant circuit moves indoor heat outdoors.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Active cooling
+[Solutions library](https://commonshade.asia/solutions/) · Active cooling
 
 # Efficient variable-speed/inverter room air conditioner
 
@@ -75,7 +75,7 @@ Proposed: owner/employer/public-facility budget; targeted public support or gran
 
 Screen landlord permission, inability to pay operating bills, noise, outdoor heat rejection and unequal access. Cooling capacity in kW is not electric demand.
 
-**Cooling tier: High-energy active.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
+**Cooling tier: High-energy active.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://commonshade.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -132,17 +132,17 @@ Recheck hourly climate, building load, ventilation, occupancy, water/power suppl
 
 **Uncertain:** Long-term thermal/health impacts, installed lifecycle cost and access for the poorest require place-specific evidence.
 
-Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+Related practical actions: [Homes](https://commonshade.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://commonshade.asia/practical/#practical-work) · [Schools and childcare](https://commonshade.asia/practical/#practical-schools) · [Health facilities](https://commonshade.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=active_efficient_inverter_room_ac)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=active_efficient_inverter_room_ac)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible); [Health facility](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/) (a setting the record names as possible); [Air conditioning and mechanical cooling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [School and childcare](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible); [Health facility](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000041/) (a setting the record names as possible); [Air conditioning and mechanical cooling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000117/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/active_efficient_inverter_room_ac/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/active_efficient_inverter_room_ac/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

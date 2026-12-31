@@ -38,7 +38,7 @@
   },
   {
    "record": "levers:anticipatory",
-   "sourceHash": "6cc1dd5d315b2c95",
+   "sourceHash": "890e0dcbaa458407",
    "state": "supported",
    "answers": {
     "drivers": true,
@@ -334,7 +334,7 @@
   },
   {
    "record": "levers:greencity",
-   "sourceHash": "64a493f4ea284bd5",
+   "sourceHash": "beab8a7ddfa3a5f5",
    "state": "supported",
    "answers": {
     "drivers": true,

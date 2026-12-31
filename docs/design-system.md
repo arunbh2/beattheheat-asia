@@ -58,7 +58,7 @@ The systems map is the image a reader keeps, so everything else borrows from it:
 
 ## Colour and interaction
 
-No new colours. A 3px ink focus ring with a canvas halo on every template page (`[data-cs-template] :focus-visible`, and `.dz-main` on city pages). Tap targets of at least 44px where the template sets them (24px is the site floor). Motion is 120-160ms on one ease-out curve and stops under reduced motion.
+No new colours. A 3px ink focus ring with a canvas halo on every template page (`[data-cs-template] :focus-visible`, and `.dz-main` on city pages). Tap targets of at least 44px where the template sets them (24px is the site floor). Movement follows "Buttons, copying and motion" below and stops under reduced motion.
 
 ## Shared opening pieces
 
@@ -85,8 +85,22 @@ All in `styles.css` (the Phase 2 block at the end):
 
 **Hubs.** The section, the chapter question the menu asks (read from `data/site/menu.json`, so the two never differ), the primary destination, the four core pages, then the groups.
 
+## Buttons, copying and motion
+
+`tools/ui-rules.js` holds the rules, and the names of what is left out with the reason for each. No library is loaded for any of this: the patterns are plain CSS and one short script.
+
+**Two buttons.** `.btn` is the large one, for a page's opening. `.cs-btn` is the small one, for everything else; add `cs-btn--go` to the one action that moves the task forward. A new button uses `cs-btn`. The older names (`my-btn`, `dz-btn`, `wic-btn` and the rest of `BUTTONS`) draw the same button and stay because scripts and checks read them.
+
+- 44px high at least, a 22px corner, white with an ink hairline; orange with ink words when it is the go button; ink when `aria-pressed="true"`. So a chosen answer never looks like the next step.
+- The build writes the button into `styles.css`, and into `cities/dossier.css` and `heat-network/network.css`, whose pages do not load `styles.css`. Edit `tools/ui-rules.js`, never the block between the markers. A page sheet may set a button's place and text size, and nothing else.
+
+**Copying.** A page script calls `CSCopy(text)`, which `/menu.js` provides. It resolves only when the text is on the clipboard and rejects when it is not, so give both answers in words: `CSCopy(text).then(() => say("Copied."), () => say("Select the text and copy it."))`. Many in-app browsers have no clipboard; it then copies from a hidden field and gives focus back.
+
+**Movement.** One curve, `var(--ease-out)`, and three lengths: `--t-press` for a press, `--t-quick` for a change of colour, `--t-open` for something that opens. Name what changes, never `transition: all`. Anything that moves on hover sits inside `@media (hover: hover) and (pointer: fine)`, or a tap on a phone leaves it moved. Drawn scenes, films and the systems map keep their own timing.
+
 ## Checks
 
+- `node tools/check-ui.js` (fast) and `node tools/check-ui-browser.js` (browser, local): the rules of the section above, in the code and as a phone gets them.
 - `node tools/check-page-templates.js` (fast, in check-all and on GitHub): the registry and the built pages. `--demo-fail` runs its rules on a broken fixture page and exits 1.
 - `node tools/check-design-ui.js` (browser, local): the first screens, edges, measure, focus, reduced motion, storage and the scan order on the reference routes. `BASE=https://beattheheat.asia` checks production.
 - `node tools/preview-design-system.js` writes a local review page (tokens, type, the five templates with screenshots of their references) to a temporary folder and prints its path. It is never published.

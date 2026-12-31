@@ -1,6 +1,6 @@
 {
  "about": "Common Shade's national heat resilience scaffold: each covered country's checked records, stage by stage. Countries are listed alphabetically and never compared, scored or ranked. CC BY 4.0.",
- "site": "https://beattheheat.asia/plan/national/",
+ "site": "https://commonshade.asia/plan/national/",
  "stages": [
   {
    "id": "know",
@@ -1694,7 +1694,7 @@
      ]
     }
    ],
-   "unit_costs": "https://beattheheat.asia/data/static/heat-unit-costs-india.json"
+   "unit_costs": "https://commonshade.asia/data/static/heat-unit-costs-india.json"
   },
   {
    "slug": "indonesia",
@@ -2003,7 +2003,7 @@
      ]
     }
    ],
-   "unit_costs": "https://beattheheat.asia/data/static/heat-unit-costs-indonesia.json"
+   "unit_costs": "https://commonshade.asia/data/static/heat-unit-costs-indonesia.json"
   },
   {
    "slug": "nepal",

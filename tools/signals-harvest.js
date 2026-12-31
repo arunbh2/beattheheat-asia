@@ -13,6 +13,7 @@
 // the run carries on. ReliefWeb's API needs an app name it has approved, given to the job as the RELIEFWEB_APPNAME
 // secret; without it ReliefWeb is skipped with "waiting for an approved app name". The name is never written to a file.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), OUT = path.join(ROOT, "data", "signals-candidates");
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > -1 ? process.argv[i + 1] : d; };
@@ -40,7 +41,7 @@ const KIND = [["commitment", /\b(plan|policy|law|rule|regulation|guideline|advis
 // going where people live (season context: alerts, closures, people affected, situation reports). ReliefWeb mostly reports
 // the second. Season context is never a Signals record: marked "context", it goes to the editor of the monthly briefing.
 const SEASON = /\b(alert|warning|advisory|red alert|orange alert|situation report|sitrep|flash update|dref|appeal|affected|deaths?|died|casualt(?:y|ies)|hospitali[sz]|admitted|heatstroke cases|school(?:s)? (?:closed|closure)|closures?|water shortage|power cuts?|outages?|record (?:high|temperature)|°c|degrees)\b/i;
-const UA = { "User-Agent": "Mozilla/5.0 (compatible; Common Shade signals; +https://beattheheat.asia/signals/)", "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, */*;q=0.5" };
+const UA = { "User-Agent": "Mozilla/5.0 (compatible; Common Shade signals; +" + ORIGIN.SITE + "/signals/)", "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, */*;q=0.5" };
 const clean = t => String(t || "").replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").replace(/<[^>]+>/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&amp;/g, "&").replace(/&#(\d+);/g, (m, n) => String.fromCharCode(+n)).replace(/\s+/g, " ").trim();
 const tag = (x, t) => { const m = x.match(new RegExp(`<${t}(?:\\s[^>]*)?>([\\s\\S]*?)</${t}>`, "i")); return m ? clean(m[1]) : ""; };
 const linkOf = x => { const a = x.match(/<link[^>]*href="([^"]+)"/i); return a ? a[1] : tag(x, "link"); };

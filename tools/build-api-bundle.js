@@ -4,8 +4,9 @@
 // Worker imports. Every record carries its canonical page URL on beattheheat.asia, so an answer can always be cited.
 // Run by `npm run bundle` in workers/api (and before dev, test and deploy). Fails if the bundle passes 2 MB.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 const read = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8"));
 const list = x => Array.isArray(x) ? x : (x && typeof x === "object" ? Object.values(x).find(Array.isArray) || [] : []);
 const urlOf = (s) => (s && typeof s === "object" ? s.url : s) || null;
@@ -163,20 +164,36 @@ const AID = path.join(ROOT, "data/static/atlas-india");
 // The index (states and their districts by name) is bundled; of the state files only Maharashtra, the pilot, is, so the
 // bundle stays under the Worker's limit as the atlas grows. The Worker reads any other state from the site when asked.
 const ATLAS_HELD = ["maharashtra"];
-const atlas_india = fs.existsSync(path.join(AID, "index.json")) ? (I => ({ _meta: I._meta, base: "https://beattheheat.asia/data/static/atlas-india/", states: I.states,
+const atlas_india = fs.existsSync(path.join(AID, "index.json")) ? (I => ({ _meta: I._meta, base: ORIGIN.SITE + "/data/static/atlas-india/", states: I.states,
   full: Object.fromEntries(I.states.filter(s => ATLAS_HELD.includes(s.id)).map(s => [s.id, read(`data/static/atlas-india/${s.file}`)])) }))(read("data/static/atlas-india/index.json")) : null;
+
+// ---- the heat taxonomy's published edition: approved terms and evidence statements, word for word from its own download ----
+// Addresses inside it are published ids (tools/site-origin.js, ID), so they stay as printed; "page" is where to read it now.
+const TXS = path.join(ROOT, "evidence/heat-taxonomy/downloads/snapshot.json");
+const taxonomy = fs.existsSync(TXS) ? (S => {
+  const src = Object.fromEntries(S.sources.map(x => [x.id, { title: x.title, publisher: x.publisher, year: x.year, url: x.url }])), facet = Object.fromEntries(S.facets.map(f => [f.id, f.label]));
+  const up = {}, near = {}; S.hierarchy.forEach(h => { (up[h.narrower] = up[h.narrower] || []).push(h.broader); }); (S.related || []).forEach(r => { const [a, b] = [r.a || r.from || r.subject, r.b || r.to || r.object]; if (a && b) { (near[a] = near[a] || []).push(b); } });
+  const page = u => SITE + "/" + String(u).replace(/^https?:\/\/[^/]+\//, "");
+  return { edition: S.scheme.version, status: S.scheme.status, facets: S.facets.map(f => ({ id: f.id, label: f.label, terms: f.members.length })),
+    terms: S.concepts.map(c => ({ id: c.id, label: c.prefLabel, also: c.altLabels, facet: facet[c.facet] || c.facet, definition: c.definition, includes: c.include || null, excludes: c.exclude || null, broader: up[c.id] || [], related: near[c.id] || [], uri: c.uri, url: page(c.uri) })),
+    statements: S.assertions.map(a => ({ id: a.id, claim: a.claim, scope: a.scope || null, period: a.period || null, limitation: a.limitation || null, relation: a.predicate, subject: a.subject, object: a.object, sources: a.refs.map(r => Object.assign({ at: r.locator || null }, src[r.sourceId] || { id: r.sourceId })), uri: a.uri, url: `${SITE}/evidence/heat-taxonomy/assertion/${a.id.replace(/^assertion:/, "")}/` })) };
+})(JSON.parse(fs.readFileSync(TXS, "utf8"))) : null;
 
 const counts = read("data/site/counts.json");
 const git = (() => { try { return require("child_process").execSync("git log -1 --format=%cI", { cwd: ROOT }).toString().trim(); } catch { return new Date().toISOString(); } })();
 const bundle = {
   updated_at: git.slice(0, 10),
+  platform: (p => ({ descriptor: p.DESCRIPTOR, coverage: p.FOR_MACHINES, no_record: p.NO_RECORD, regions: p.REGIONS }))(require("./platform-text.js")),   // what the platform is and where its evidence is from
+  site: ORIGIN.SITE, api: ORIGIN.API,   // the addresses in data/site/origin.json, so the Worker never types one
+  // the page the earlier address keeps after a move, for work saved in a reader's browser there (tools/saved-work-page.js)
+  earlier: ORIGIN.MOVED ? { host: ORIGIN.ID_HOST, page: require("./saved-work-page.js").html() } : null,
   counts: {
     cities: cities.length, solutions: solutions.length, cycles: cycles.length, consequences: consequences.length,
     break_points: levers.length, institutional_levers: institutions.length, haps: haps.length, signals: signals.length,
     basis_risk_cities: basis_risk.length, action_settings: actions.length, aidmi_issues: aidmi.issues.length, finance_sources: finance_sources.length, lens_sources: lens_sources.length, water_pulse_cities: water_pulse ? water_pulse.cities.length : 0, scaffold_countries: country_scaffold ? country_scaffold.countries.length : 0, unit_cost_countries: unit_costs.length, csr_countries: csr_rules ? csr_rules.countries.length : 0, atlas_india_states: atlas_india ? atlas_india.states.length : 0,
     site: { solutions: counts.solutions, loops: counts.loops, levers: counts.levers, hapVerified: counts.hapVerified, cities: counts.cities }
   },
-  cities, solutions, cycles, consequences, levers, institutions, links, haps, signals, signal_kinds: SG.kinds, basis_risk, basis_meta, actions, aidmi, finance_sources, lens_sources, water_pulse, country_scaffold, unit_costs, csr_rules, atlas_india
+  cities, solutions, cycles, consequences, levers, institutions, links, haps, signals, signal_kinds: SG.kinds, basis_risk, basis_meta, actions, aidmi, finance_sources, lens_sources, water_pulse, country_scaffold, unit_costs, csr_rules, atlas_india, taxonomy
 };
 const OUT = path.join(ROOT, "workers/api/src/data/bundle.json");
 fs.mkdirSync(path.dirname(OUT), { recursive: true });

@@ -1,6 +1,6 @@
 Title: Global Downscaled Projections for Climate Impacts Research (GDPCIR): Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/cil_gdpcir/
-Updated: 2026-12-22
+Address: https://commonshade.asia/heat-tools/cil_gdpcir/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Global Downscaled Projections for Climate Impacts Research (GDPCIR) (Climate Impact Lab) helps you understand future heat. Important limit: Needs programming skills and computing to use; there is no ready-made view for a city.
@@ -16,7 +16,7 @@ Climate Impact Lab. Daily minimum and maximum air temperature and daily precipit
 **Important limit:** Needs programming skills and computing to use; there is no ready-made view for a city.
 
 [View source / access information](https://planetarycomputer.microsoft.com/dataset/group/cil-gdpcir)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=cil_gdpcir#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=cil_gdpcir#compare)
 
 ## What decision it helps with
 
@@ -91,11 +91,11 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [Heat futures: 2035–2050](https://beattheheat.asia/heat-futures/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Heat futures: 2035–2050](https://commonshade.asia/heat-futures/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Air temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000014/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Air temperature](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000014/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/cil_gdpcir/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/cil_gdpcir/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

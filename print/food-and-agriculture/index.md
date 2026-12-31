@@ -1,6 +1,6 @@
 Title: From seed to plate: the two-page sheet | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/food-and-agriculture/
-Updated: 2026-12-07
+Address: https://commonshade.asia/print/food-and-agriculture/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Heat reaches the plate long before the market. This page follows extreme heat from seeds, crops, livestock and fish ponds through cold chains, farm debt and food prices to city households, in the documents' own checked words, with a tool to follow one food stage by stage.
@@ -70,13 +70,13 @@ The first lines of the page, each with its source number. The page holds the res
 - FAO & World Meteorological Organization (WMO), 2026. [un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf](https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf)
 - International Institute for Environment and Development (IIED), 2026. [iied.org/sites/default/files/pdfs/2026-07/22750iied.pdf](https://www.iied.org/sites/default/files/pdfs/2026-07/22750iied.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/understand/food-and-agriculture
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/understand/food-and-agriculture
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/understand/food-and-agriculture
+commonshade.asia/understand/food-and-agriculture
 
 ---
-Human edition: https://beattheheat.asia/print/food-and-agriculture/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/food-and-agriculture/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

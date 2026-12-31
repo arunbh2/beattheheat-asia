@@ -1,11 +1,11 @@
 Title: Shaded thermal mass with a heat-rejection strategy
-Address: https://beattheheat.asia/solutions/passive_thermal_mass/
-Updated: 2026-12-22
+Address: https://commonshade.asia/solutions/passive_thermal_mass/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Dense materials absorb and release heat slowly, reducing or delaying temperature swings.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Passive cooling
+[Solutions library](https://commonshade.asia/solutions/) · Passive cooling
 
 # Shaded thermal mass with a heat-rejection strategy
 
@@ -53,7 +53,7 @@ Proposed: building owner or public facility budget, with grant support where nee
 
 Do not recommend costly heavy reconstruction as a low-cost retrofit. Check night heat burden, displacement during works, accessible space and who bears embodied-carbon/capital costs. No intrinsic refrigerant/water, but coupled systems may use both.
 
-**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://commonshade.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -108,17 +108,19 @@ Transfer storage/discharge logic rather than Australian design costs. The Jodhpu
 
 **Uncertain:** Isolated real-world health/income benefits, comparable lifecycle cost, service life, and effectiveness in extreme hot nights remain unverified in this collection.
 
-Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
+Related practical actions: [Homes](https://commonshade.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://commonshade.asia/practical/#practical-work) · [Schools and childcare](https://commonshade.asia/practical/#practical-schools)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_thermal_mass)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=passive_thermal_mass)
+
+**Does it suit this climate and this building?** [When each measure helps, and when it can hold heat in](https://commonshade.asia/cooling-options/#passive-when).
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [School and childcare](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/passive_thermal_mass/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/passive_thermal_mass/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

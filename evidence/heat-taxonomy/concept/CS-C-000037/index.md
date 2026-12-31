@@ -1,11 +1,11 @@
 Title: Farm and field · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/
+Address: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000037/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Farm and field: Fields, orchards, pastures and farmyards where crops and animals are raised.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Places where people meet heat
 
@@ -25,21 +25,21 @@ Records classified with this term by a recorded decision: 8 in all. A classifica
 
 ### Other records (8)
 
-- [Reflective mineral particle films (such as kaolin) on fruit crops](https://beattheheat.asia/solutions/sx_crop_particle_film/)
+- [Reflective mineral particle films (such as kaolin) on fruit crops](https://commonshade.asia/solutions/sx_crop_particle_film/)
 The record's own setting field reads "farms", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Rumen bolus sensors to detect heat stress in individual dairy cows](https://beattheheat.asia/solutions/sx_dairy_rumen_bolus_monitoring/)
+- [Rumen bolus sensors to detect heat stress in individual dairy cows](https://commonshade.asia/solutions/sx_dairy_rumen_bolus_monitoring/)
 The record's own setting field reads "farms", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Sprinklers or soakers with fans for dairy cattle](https://beattheheat.asia/solutions/sx_dairy_sprinkler_fan_cooling/)
+- [Sprinklers or soakers with fans for dairy cattle](https://commonshade.asia/solutions/sx_dairy_sprinkler_fan_cooling/)
 The record's own setting field reads "farms", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Move livestock feeding to the cool hours](https://beattheheat.asia/solutions/sx_livestock_feeding_time/)
+- [Move livestock feeding to the cool hours](https://commonshade.asia/solutions/sx_livestock_feeding_time/)
 The record's own setting field reads "farms", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Overhead sprinkler or mist cooling of orchard canopies during heatwaves](https://beattheheat.asia/solutions/sx_orchard_canopy_cooling/)
+- [Overhead sprinkler or mist cooling of orchard canopies during heatwaves](https://commonshade.asia/solutions/sx_orchard_canopy_cooling/)
 The record's own setting field reads "farms", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Betaine in the feed of heat-stressed poultry](https://beattheheat.asia/solutions/sx_poultry_betaine_feed/)
+- [Betaine in the feed of heat-stressed poultry](https://commonshade.asia/solutions/sx_poultry_betaine_feed/)
 The record's own setting field reads "farms", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Seed priming for crops that will meet heat at grain filling](https://beattheheat.asia/solutions/sx_seed_priming_heat_stage/)
+- [Seed priming for crops that will meet heat at grain filling](https://commonshade.asia/solutions/sx_seed_priming_heat_stage/)
 The record's own setting field reads "farms", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
-- [Shift sowing dates so the crop's sensitive stage avoids the hottest weeks](https://beattheheat.asia/solutions/sx_sowing_date_shift/)
+- [Shift sowing dates so the crop's sensitive stage avoids the hottest weeks](https://commonshade.asia/solutions/sx_sowing_date_shift/)
 The record's own setting field reads "farms", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
@@ -50,13 +50,13 @@ Broader
 
 A wider idea this term sits inside. Use it to move up.
 
-- [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/)
+- [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/)
 
 Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-- [Smallholder farmers and farm workers](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000054/)
+- [Smallholder farmers and farm workers](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000054/)
 
 Narrower
 
@@ -72,7 +72,7 @@ None recorded.
 
 Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
 
-- [The page this term comes from](https://beattheheat.asia/cotton-and-heat/)
+- [The page this term comes from](https://commonshade.asia/cotton-and-heat/)
 
 ## What this edition does not answer yet
 
@@ -91,7 +91,7 @@ The 10 open questions
 - What remains unknown?
 - What would change our understanding?
 
-Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+Working on one of these for a project? [Name what you still need to know](https://commonshade.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
 
 ## Cite this term
 
@@ -101,7 +101,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/), identifier CS-C-000037
 
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000037&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000037 and term version 0.1.0.
+**Corrections**: Something wrong? The [corrections page](https://commonshade.asia/corrections/?concept=CS-C-000037&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000037 and term version 0.1.0.
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000037/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

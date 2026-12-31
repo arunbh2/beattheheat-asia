@@ -1,6 +1,6 @@
 Title: Heat as an economic risk, read for action
-Address: https://beattheheat.asia/heat-economic-risk/
-Updated: 2026-12-11
+Address: https://commonshade.asia/heat-economic-risk/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Heat as an economic risk, read for action: a World Economic Forum report on insuring against extreme heat, two IMF working papers on heat and growth, an Asia-Pacific story with the Asian Development Bank, and two McKinsey studies of India's heat and adaptation costs, with each figure in its own frame and every endnote checked.
@@ -15,7 +15,7 @@ In short
 
 Heat is becoming an economic risk. A World Economic Forum report on insurance, IMF working papers on heat and growth, an Asia-Pacific story with the Asian Development Bank and McKinsey studies of India, read for action: each figure in its own frame, every endnote checked, and a meeting sheet.
 
-[Open in WhatsApp](https://wa.me/?text=Heat%20is%20becoming%20an%20economic%20risk.%20A%20World%20Economic%20Forum%20report%20on%20insurance%2C%20IMF%20working%20papers%20on%20heat%20and%20growth%2C%20an%20Asia-Pacific%20story%20with%20the%20Asian%20Development%20Bank%20and%20McKinsey%20studies%20of%20India%2C%20read%20for%20action%3A%20each%20figure%20in%20its%20own%20frame%2C%20every%20endnote%20checked%2C%20and%20a%20meeting%20sheet.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Fheat-economic-risk%2F)[Print a two-page sheet](https://beattheheat.asia/print/heat-economic-risk/)
+[Open in WhatsApp](https://wa.me/?text=Heat%20is%20becoming%20an%20economic%20risk.%20A%20World%20Economic%20Forum%20report%20on%20insurance%2C%20IMF%20working%20papers%20on%20heat%20and%20growth%2C%20an%20Asia-Pacific%20story%20with%20the%20Asian%20Development%20Bank%20and%20McKinsey%20studies%20of%20India%2C%20read%20for%20action%3A%20each%20figure%20in%20its%20own%20frame%2C%20every%20endnote%20checked%2C%20and%20a%20meeting%20sheet.%0A%0Ahttps%3A%2F%2Fcommonshade.asia%2Fheat-economic-risk%2F)[Print a two-page sheet](https://commonshade.asia/print/heat-economic-risk/)
 
 ## The documents
 
@@ -88,9 +88,22 @@ Security institutions are another audience reading the same warming. These docum
 
 [Army University Press (2022, PDF)](https://www.govinfo.gov/content/pkg/GOVPUB-D110-PURL-gpo216189/pdf/GOVPUB-D110-PURL-gpo216189.pdf)
 
+## How to read a benefit figure
+
+"Every 1 spent returns 10" can be true and still mislead. Six questions to ask before a figure goes into a budget note.
+
+- **How wide is the range?** A World Bank rapid review of more than 60 case studies found warning systems returning from 11 to over 1,800 for each 1 spent. The report ties the spread to assumptions and to how benefits are valued. [World Bank, Europe and Central Asia, PDF p. 103](https://documents1.worldbank.org/curated/en/099062325172010940/pdf/P500641-44dd85ad-548c-4043-acf4-abcd02a81147.pdf)
+- **What is being valued?** A 2026 review of 17 economic evaluations found returns of about 2 to 3 when only illness was counted, and from tens to thousands when lives saved were given a money value. Where lives were valued, they made up most of the benefit. [Health Economics Review, 2026](https://doi.org/10.1186/s13561-026-00840-x)
+- **Over how many years?** In the same review, workplace measures returned less than they cost in the first years, and more than they cost over longer periods. [Health Economics Review, 2026](https://doi.org/10.1186/s13561-026-00840-x)
+- **Whose saving is it?** The review notes that studies written for society as a whole often count work, energy or the environment, while studies written for a health service leave these out. [Health Economics Review, 2026, full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13846328/)
+- **What came out below 1?** Four of its six studies of greening, reflective or planted surfaces had at least one central estimate where costs were higher than benefits. [Health Economics Review, 2026](https://doi.org/10.1186/s13561-026-00840-x) In the World Bank review, heat-proofing power lines or railways often returned less than it cost. A service that keeps running can still matter for reasons the sum leaves out. [World Bank, Europe and Central Asia, PDF p. 103](https://documents1.worldbank.org/curated/en/099062325172010940/pdf/P500641-44dd85ad-548c-4043-acf4-abcd02a81147.pdf)
+- **Was it measured or modelled?** Most of these figures come from models and simulations, not from money counted after a hot season. [Health Economics Review, 2026](https://doi.org/10.1186/s13561-026-00840-x)
+
+A ratio above 1 means the study counted more benefit than cost. It is not a return that a city or an investor can expect, and figures from different studies cannot be ranked against each other.
+
 ## Where to go from here
 
-[Heat insurance and financial protection](https://beattheheat.asia/paying-when-heat-strikes/insurance/) · [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/) · [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/) · [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/) · [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/) · [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+[Heat insurance and financial protection](https://commonshade.asia/paying-when-heat-strikes/insurance/) · [Where heat's costs land](https://commonshade.asia/heat-economy/where-costs-land/) · [A Livable Future, read for action](https://commonshade.asia/a-livable-future/) · [Cooling India, read for action](https://commonshade.asia/cooling-investment-india/) · [The wet-bulb wall](https://commonshade.asia/wet-bulb-wall/) · [Rest without losing income](https://commonshade.asia/rest-without-losing-income/)
 
 ## In numbers, for your country
 
@@ -133,21 +146,21 @@ Every country's figures are listed below; with JavaScript on, choose one.
 - **Informal employment, share of all employment:** 63.2% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
 - **Population aged 65 and over:** 16% (2025) World Bank. A national share of the population, not who is at risk in a city.
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/) · [Country snapshots](https://commonshade.asia/countries/)
 
 ## Moving now
 
 Developments Common Shade follows on Signals under Corporate ESG and reporting and Labour and cities, newest step first, each with how far its evidence reaches.
 
-- [The EU narrows its corporate due diligence directive](https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026) Adopted, reported · latest development February 2026
-- [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
-- [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
+- [The EU narrows its corporate due diligence directive](https://commonshade.asia/signals/#sig-eu-omnibus-csddd-2026) Adopted, reported · latest development February 2026
+- [Indonesia's bank climate risk assessment](https://commonshade.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
+- [Singapore extends most climate reporting timelines](https://commonshade.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
 
-- [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) Adopted, original checked · latest development 1 December 2026
-- [The International Accord pilots heat stress assessments at garment factories](https://beattheheat.asia/signals/#sig-accord-heat-stress-pilot-2026) Delivered, original checked · latest development 18 November 2026
-- [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 12 November 2026
+- [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://commonshade.asia/signals/#sig-colombo-outdoor-workers-heat-2026) Finding · latest development 15 December 2026
+- [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://commonshade.asia/signals/#sig-ilo-el-nino-jobs-asia-2026) Finding · latest development 4 December 2026
+- [Garment workers in Bangladesh describe heat at work, on the way and at home](https://commonshade.asia/signals/#sig-eti-bangladesh-garment-heat-2026) Finding · latest development 2 December 2026
 
-[Corporate ESG and reporting on Signals](https://beattheheat.asia/signals/?topic=esg) · [Labour and cities on Signals](https://beattheheat.asia/signals/?topic=labour)
+[Corporate ESG and reporting on Signals](https://commonshade.asia/signals/?topic=esg) · [Labour and cities on Signals](https://commonshade.asia/signals/?topic=labour)
 
 ## Limits
 
@@ -298,4 +311,4 @@ Opened and checked: 6 · Not yet confirmed: 37 · No link found: 8
 - For the Poorest Countries, Climate Action is Development in Action 2023 · No link found
 
 ---
-Human edition: https://beattheheat.asia/heat-economic-risk/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-economic-risk/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

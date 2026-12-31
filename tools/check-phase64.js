@@ -124,7 +124,7 @@ for (const [k, list] of Object.entries(dry.plan)) { const s = fs.readFileSync(pa
 }
 // ---- 5. nothing private is served ----
 { // a proposal keeps its short name once a decision publishes it; any other short name in a served file is a leak
-  const r = spawnSync("git", ["grep", "-noE", "[\">]c64-[a-z0-9-]+|phase6-state", "--", "*.html", "*.json", "*.txt", "*.md", "*.csv", ":!docs/", ":!tools/", ":!CLAUDE.md", ":!PHASE-6-*", ":!workers/"], { cwd: ROOT, encoding: "utf8", maxBuffer: 1 << 26 });
+  const r = spawnSync("git", ["grep", "-noE", "[\">]c64-[a-z0-9-]+|phase6-state", "--", "*.html", "*.json", "*.txt", "*.md", "*.csv", ":!docs/", ":!tools/", ":!CLAUDE.md", ":!workers/"], { cwd: ROOT, encoding: "utf8", maxBuffer: 1 << 26 });
   const isPublic = x => by.has("assertion:" + x.slice(1)), leaks = r.stdout.trim().split("\n").filter(Boolean).filter(l => !isPublic(l.split(":").slice(2).join(":")));
   ok(!isPublic('"c64-never-decided'), "private: an undecided short name would pass"); n++;
   ok(!leaks.length, "private: a served file names a private proposal or its folder: " + leaks.slice(0, 4).join(", ")); }

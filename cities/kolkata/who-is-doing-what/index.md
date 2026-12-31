@@ -1,6 +1,6 @@
 Title: Kolkata: who is doing what about heat?
-Address: https://beattheheat.asia/cities/kolkata/who-is-doing-what/
-Updated: 2026-12-09
+Address: https://commonshade.asia/cities/kolkata/who-is-doing-what/
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Who is working on heat in Kolkata, what they are doing, what can be used and what is still only planned: 2 activities and open questions, each checked against its source.
@@ -21,7 +21,7 @@ Organisations and activities identified in public sources, read on 28 November 2
 
 A city teamThe heat zone assessment is a ready starting map. [Heat zone and land cover assessment](#kol-cse-zones)
 
-Also on Common Shade: [Kolkata: heat today, heat over time and plans](https://beattheheat.asia/cities/kolkata/) · [Organisations working on extreme heat](https://beattheheat.asia/heat-network/) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/) · [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/?q=Kolkata) · [Signals](https://beattheheat.asia/signals/)
+Also on Common Shade: [Kolkata: heat today, heat over time and plans](https://commonshade.asia/cities/kolkata/) · [Organisations working on extreme heat](https://commonshade.asia/heat-network/) · [Heat Tool Finder](https://commonshade.asia/heat-tools/) · [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/?q=Kolkata) · [Signals](https://commonshade.asia/signals/)
 
 ## Who is doing what
 
@@ -156,7 +156,7 @@ Not known
 
 - Whether the city has used the assessment.
 
-[Website](https://www.cseindia.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Centre%20for%20Science%20and%20Environment)
+[Website](https://www.cseindia.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=Centre%20for%20Science%20and%20Environment)
 
 Sources: [Centre for Science and Environment: Kolkata heat vulnerability assessment](https://cdn.cseindia.org/attachments/0.91719500_1772510583_kolkata-va.pdf) · [Down To Earth: It has been a sizzling April for Kolkata; combination of climate change, urbanisation pushing city beyond tipping point, 2024](https://www.downtoearth.org.in/news/climate-change/it-has-been-a-sizzling-april-for-kolkata-combination-of-climate-change-urbanisation-pushing-city-beyond-tipping-point-95939)
 
@@ -164,7 +164,7 @@ Sources: [Centre for Science and Environment: Kolkata heat vulnerability assessm
 
 Public bodies with responsibilities that touch heat in the city, under their current names. Older names are kept for older records.
 
-- **Kolkata Municipal Corporation** (KMC): The city corporation; the area of the heat zone assessment. [In the heat network](https://beattheheat.asia/heat-network/?q=Kolkata%20Municipal%20Corporation)
+- **Kolkata Municipal Corporation** (KMC): The city corporation; the area of the heat zone assessment. [In the heat network](https://commonshade.asia/heat-network/?q=Kolkata%20Municipal%20Corporation)
 - **Disaster Management department, Government of West Bengal**: Prepared the state Heat Wave Action Plan.
 
 Sources: [Centre for Science and Environment: Kolkata heat vulnerability assessment](https://cdn.cseindia.org/attachments/0.91719500_1772510583_kolkata-va.pdf) · [Government of West Bengal, on the Global Heat Health Information Network: Heat Wave Action Plan, West Bengal, 2023](https://heathealth.info/wp-content/uploads/Action-plan-heat-Wave-West-Bengal-.pdf)
@@ -184,15 +184,15 @@ Open questions, stated as gaps in what the sources show, not as failures of any 
 
 Organisations and activities identified in public sources, read on 28 November 2026. It is not a complete list of everyone working on heat in Kolkata, and no organisation was contacted.
 
-5 of 5 claims passed the source check, last run 9 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
+5 of 5 claims passed the source check, last run 21 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
 
 Sources were found by web search in English; local-language sources were not searched systematically. Where a source could not be read, nothing rests on it.
 
-The research matrix and the claims are published as files: [research matrix](https://beattheheat.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://beattheheat.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://beattheheat.asia/research/2026-11/city-ecosystems/confirmed.json).
+The research matrix and the claims are published as files: [research matrix](https://commonshade.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://commonshade.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://commonshade.asia/research/2026-11/city-ecosystems/confirmed.json).
 
 ### Correct or add to this profile
 
-Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://beattheheat.asia/corrections/) · [Join Common Shade](https://beattheheat.asia/join/)
+Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://commonshade.asia/corrections/) · [Join Common Shade](https://commonshade.asia/join/)
 
 ---
-Human edition: https://beattheheat.asia/cities/kolkata/who-is-doing-what/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/kolkata/who-is-doing-what/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

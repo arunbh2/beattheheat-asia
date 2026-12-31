@@ -6,6 +6,7 @@
 // it reads without JavaScript; heat-futures/hf.js redraws on each choice. Called by build-pages.js; checked by
 // tools/check-heat-futures.js.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), SLUG = "heat-futures";
 const F = require("../heat-futures/futures-core.js"), HS = require("./heat-interactives-sources.js");
@@ -120,7 +121,7 @@ module.exports = function heatFutures({ page, write, esc, hero, V }) {
     </section>
 
     <div class="hf-tools" data-hf-tools hidden><button type="button" class="hf-btn" data-hf-link>Copy link to this view</button><button type="button" class="hf-btn" data-hf-png>Download comparison image</button><button type="button" class="hf-btn" data-hf-print>Print this view</button></div>
-    <div class="hf-printhead" aria-hidden="true"><p><b>Common Shade · Heat futures</b> · beattheheat.asia/heat-futures/</p><p data-hf-printsel></p><p>Climate panel: PROJECTED (World Bank CCKP, CMIP6 0.25° ensemble, grid cell near the city). Protection panel: ILLUSTRATIVE (editorial assumptions, not predictions). Neither panel changes the other.</p></div>
+    <div class="hf-printhead" aria-hidden="true"><p><b>Common Shade · Heat futures</b> · ${ORIGIN.HOST}/heat-futures/</p><p data-hf-printsel></p><p>Climate panel: PROJECTED (World Bank CCKP, CMIP6 0.25° ensemble, grid cell near the city). Protection panel: ILLUSTRATIVE (editorial assumptions, not predictions). Neither panel changes the other.</p></div>
 
     <section class="hf-sec" id="daily-life" aria-labelledby="hf-dl-h">
       <h2 class="hub-h" id="hf-dl-h">What could these conditions mean for daily life?</h2>

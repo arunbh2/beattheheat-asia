@@ -1,11 +1,11 @@
 Title: Hosing and sprinkling dairy buffaloes in Punjab's summers, as wallowing ponds disappear: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/buffalo-sprinkling/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/buffalo-sprinkling/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > In Pakistan, farmers spray buffaloes with handheld hoses in summer, partly because the ponds and potholes buffaloes once wallowed in are disappearing. At a research station in Punjab, buffaloes sprinkled five times a day gave 1.6 and 3.2 kg more milk daily than those sprinkled th
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Hosing and sprinkling dairy buffaloes in Punjab's summers, as wallowing ponds disappear
 
@@ -25,7 +25,7 @@ A trial with 18 Nili Ravi buffaloes over June and July 2022 compared farmers' us
 
 **Heat type**: Dry heat
 
-**Family**: [Shelter and cooling for livestock](https://beattheheat.asia/living-knowledge/family/animal-shelter/)
+**Family**: [Shelter and cooling for livestock](https://commonshade.asia/living-knowledge/family/animal-shelter/)
 
 **Knowledge category**: Local adaptation. Farmers' common way of cooling buffaloes with handheld hoses, as the source describes it, tested against more frequent sprinkling.
 
@@ -99,29 +99,29 @@ The sources for this practice do not describe who can or cannot use it, such as 
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Support shelter and water for livestock in heat without shifting work onto women and children.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Support shelter and water for livestock in heat without shifting work onto women and children.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Provide water points for animals and people in rural areas.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Provide water points for animals and people in rural areas.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Build ventilated sheds with fire safety.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Build ventilated sheds with fire safety.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Protect farm workers' hours and pay in heat.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Protect farm workers' hours and pay in heat.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Reach farm workers with heat advice.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Reach farm workers with heat advice.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Not usually relevant.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Not usually relevant.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Thatched sheds and water spraying for livestock](https://beattheheat.asia/living-knowledge/livestock-sheds/)
+- Analogue [Thatched sheds and water spraying for livestock](https://commonshade.asia/living-knowledge/livestock-sheds/)
 **What matches:** Both cool livestock with water sprayed on the animals in hot, dry summers.
 
 **What differs:** The Punjab trial measured milk yield and body temperature under hosing and sprinklers; the earlier record describes thatched sheds and spraying in India. The Punjab source notes sprinklers need investment and running costs.
@@ -145,17 +145,17 @@ Randomised trial of three cooling routines (handheld hose twice daily, sprinkler
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- Where does heat enter food and farming?[Follow food from seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
+- Where does heat enter food and farming?[Follow food from seed to plate](https://commonshade.asia/understand/food-and-agriculture/)
 
-Terms used for this record in the Heat Taxonomy: [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/buffalo-sprinkling/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/buffalo-sprinkling/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

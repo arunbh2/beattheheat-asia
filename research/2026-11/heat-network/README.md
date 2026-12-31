@@ -1,6 +1,6 @@
 # Heat network: research and build files
 
-The plan is in `BUILD_BRIEF.md`. This is where it stands on 14 November 2026.
+Where the work stood on 14 November 2026.
 
 ## Done
 - **Step 1, facets.** `facets-draft.js` reads each record's own words and link; `facets-edits.json` holds reviewed

@@ -135,7 +135,7 @@
   }
 
   function tools() {
-    var c = app.querySelector("[data-copy]"); if (c) c.addEventListener("click", function () { (navigator.clipboard ? navigator.clipboard.writeText(location.href) : Promise.reject()).then(function () { c.textContent = "Link copied"; }, function () { c.textContent = "Copy the page address to share"; }); });
+    var c = app.querySelector("[data-copy]"); if (c) c.addEventListener("click", function () { (window.CSCopy ? CSCopy(location.href) : Promise.reject()).then(function () { c.textContent = "Link copied"; }, function () { c.textContent = "Copy the page address to share"; }); });
     var p = app.querySelector("[data-print]"); if (p) p.addEventListener("click", function () { window.print(); });
     var x = app.querySelector("[data-clear]"); if (x) x.addEventListener("click", function () { if (S.mode === "place") S.picks = []; else S.folio = {}; render(); });
   }

@@ -3,6 +3,7 @@
 // each line shown only when tools/source-gate.js finds its source passed verify-sources.yml. Called by build-pages.js;
 // tools/check-disability.js checks it.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const { SLUG, T, md } = require("./disability-heat-text.js");
 const G = require("./source-gate.js");
 const { S, REUSED } = require("../research/2026-12/disability-heat/studies.js");
@@ -64,7 +65,7 @@ module.exports = function build({ page, write, esc, hero, V }) {
     <p>Place checked: ______________________ &nbsp; Date: __________ &nbsp; Checked with: ______________________</p>
     ${T.check.groups.map(([g, qs]) => `<section><h2>${esc(g)}</h2><ul class="dh-boxes">${qs.map(q => `<li><span class="dh-box" aria-hidden="true"></span><span>${esc(q)} <span class="visually-hidden">(yes, no or not sure)</span></span></li>`).join("")}</ul></section>`).join("")}
     <section><h2>Barriers found, and who will fix them</h2><p>______________________________________________________________</p><p>______________________________________________________________</p></section>
-    <p class="dh-note">From Common Shade, ${esc("beattheheat.asia/" + SLUG + "/")}. Questions drawn from the barriers these sources describe: ${cite.join("; ")}. No score; passing certifies nothing. Free to use under CC BY 4.0.</p>
+    <p class="dh-note">From Common Shade, ${esc(ORIGIN.HOST + "/" + SLUG + "/")}. Questions drawn from the barriers these sources describe: ${cite.join("; ")}. No score; passing certifies nothing. Free to use under CC BY 4.0.</p>
   </section>`;
   write(`${SLUG}/check`, page(`${SLUG}/check`, "Accessibility check for cooling places and warnings", "A printable check of cooling places and heat warnings for persons with disabilities: getting there, getting in, knowing about it, and who decided. No score.", chk, css));
   console.log(`disability and heat: 2 pages, ${all.length} evidence lines shown (${local} from South or Southeast Asia), ${S.length - S.filter(s => G.passed(s.id)).length} staged sources not passed`);

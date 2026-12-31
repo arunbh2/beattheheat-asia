@@ -1,11 +1,11 @@
 Title: Churu worked example: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/churu/
-Updated: 2026-11-29
+Address: https://commonshade.asia/living-knowledge/churu/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > How Churu's heat action plan documents traditional clothing, food and architecture and turns some of it into measures with named responsibilities, and what is not yet known.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Worked example: how Churu's heat action plan connects local practice to public action
 
@@ -23,12 +23,12 @@ Churu, a desert city in Rajasthan, wrote traditional clothing, food and architec
 
 ## Practices the plan names
 
-- [Light, loose cotton clothing](https://beattheheat.asia/living-knowledge/loose-cotton-clothing/)
-- [Rajasthani garments and head coverings (as described in the Churu plan)](https://beattheheat.asia/living-knowledge/rajasthani-garments/)
-- [Lime or alum coating of roofs and floors, and lime plaster](https://beattheheat.asia/living-knowledge/lime-coating/)
-- [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://beattheheat.asia/living-knowledge/courtyards-lanes/)
-- [Earthen pots (matka) for drinking water](https://beattheheat.asia/living-knowledge/matka/)
-- [Public water points: pots, taps and reservoirs](https://beattheheat.asia/living-knowledge/public-water/)
+- [Light, loose cotton clothing](https://commonshade.asia/living-knowledge/loose-cotton-clothing/)
+- [Rajasthani garments and head coverings (as described in the Churu plan)](https://commonshade.asia/living-knowledge/rajasthani-garments/)
+- [Lime or alum coating of roofs and floors, and lime plaster](https://commonshade.asia/living-knowledge/lime-coating/)
+- [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://commonshade.asia/living-knowledge/courtyards-lanes/)
+- [Earthen pots (matka) for drinking water](https://commonshade.asia/living-knowledge/matka/)
+- [Public water points: pots, taps and reservoirs](https://commonshade.asia/living-knowledge/public-water/)
 
 ## Possible roles beyond the plan
 
@@ -45,7 +45,7 @@ Source: Churu Heat Action Plan (Municipal Council Churu with NRDC India and Mahi
 
 ## Where to go next
 
-- How is heat changing around Churu?[Open Rajasthan, district by district](https://beattheheat.asia/atlas/india/rajasthan/)
+- How is heat changing around Churu?[Open Rajasthan, district by district](https://commonshade.asia/atlas/india/rajasthan/)
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/churu/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/churu/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

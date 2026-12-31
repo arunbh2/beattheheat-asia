@@ -1,11 +1,11 @@
 Title: Shelter and cooling for livestock: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/family/animal-shelter/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/family/animal-shelter/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Sheds, shade, water and cooling for animals in heat; animal outcomes say nothing about the people who care for them.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/) · Family
+[Living Knowledge](https://commonshade.asia/living-knowledge/) · Family
 
 # Shelter and cooling for livestock
 
@@ -15,7 +15,7 @@ One idea, many placesA family groups local versions of one idea so places can le
 
 ## Compared across places
 
-- Analogue [Hosing and sprinkling dairy buffaloes in Punjab's summers, as wallowing ponds disappear](https://beattheheat.asia/living-knowledge/buffalo-sprinkling/) and [Thatched sheds and water spraying for livestock](https://beattheheat.asia/living-knowledge/livestock-sheds/)**What matches:** Both cool livestock with water sprayed on the animals in hot, dry summers.
+- Analogue [Hosing and sprinkling dairy buffaloes in Punjab's summers, as wallowing ponds disappear](https://commonshade.asia/living-knowledge/buffalo-sprinkling/) and [Thatched sheds and water spraying for livestock](https://commonshade.asia/living-knowledge/livestock-sheds/)**What matches:** Both cool livestock with water sprayed on the animals in hot, dry summers.
 
 **What differs:** The Punjab trial measured milk yield and body temperature under hosing and sprinklers; the earlier record describes thatched sheds and spraying in India. The Punjab source notes sprinklers need investment and running costs.
 
@@ -25,9 +25,9 @@ Common Shade's comparison of the two records' own fields and sources.
 
 ## Where to go next
 
-- Where does heat enter food and farming?[Follow food from seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
+- Where does heat enter food and farming?[Follow food from seed to plate](https://commonshade.asia/understand/food-and-agriculture/)
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/family/animal-shelter/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/family/animal-shelter/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

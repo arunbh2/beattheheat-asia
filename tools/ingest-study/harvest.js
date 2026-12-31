@@ -9,6 +9,7 @@
 // failed request or an empty text is an error with a reason, never an empty result. Robots rules in the manifest
 // (`disallow`) are applied before any request.
 "use strict";
+const ORIGIN = require("../site-origin.js");
 const fs = require("fs"), path = require("path"), crypto = require("crypto"), cp = require("child_process");
 const [mf, step] = process.argv.slice(2), args = process.argv.slice(4), flag = f => { const i = args.indexOf(f); return i < 0 ? null : args[i + 1]; }, has = f => args.includes(f);
 if (!mf || !step) { console.error("usage: node tools/ingest-study/harvest.js <manifest.json> seed|fetch|files|extract|screen|status"); process.exit(2); }
@@ -19,7 +20,7 @@ const QF = path.join(DIR, "queue.json"), Q = fs.existsSync(QF) ? JSON.parse(fs.r
 const save = () => { fs.writeFileSync(QF + ".tmp", JSON.stringify(Q, null, 1)); fs.renameSync(QF + ".tmp", QF); };
 const now = () => new Date().toISOString(), sha = s => crypto.createHash("sha256").update(s).digest("hex").slice(0, 16);
 const log = o => fs.appendFileSync(path.join(DIR, "log.jsonl"), JSON.stringify(Object.assign({ at: now() }, o)) + "\n");
-const UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36 CommonShadeStudyImport/1.0 (+https://beattheheat.asia/for-ai/)";
+const UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36 CommonShadeStudyImport/1.0 (+" + ORIGIN.SITE + "/for-ai/)";
 const id = u => M.phase + "-" + sha(u.replace(/[?#].*$/, "").replace(/\/$/, "").toLowerCase()).slice(0, 10);
 const allowed = u => !(M.disallow || []).some(d => new RegExp(d).test(u));
 const pick = f => { const only = (flag("--only") || "").split(",").filter(Boolean), lim = Number(flag("--limit") || 1e9); return Object.values(Q.items).filter(i => (!only.length || only.includes(i.id)) && f(i)).sort((a, b) => (new RegExp(M.first || "$^", "i").test(b.url) ? 1 : 0) - (new RegExp(M.first || "$^", "i").test(a.url) ? 1 : 0)).slice(0, lim); };

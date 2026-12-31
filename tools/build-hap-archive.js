@@ -3,6 +3,7 @@
 // tools/hap-archive.js; replacing the catalogue and rebuilding updates the page. Called by tools/build-pages.js.
 // Client: /resources/heat-action-plans/india/hap.js (search and filters). With no JavaScript, every document is listed.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const HAP = require("./hap-archive.js");
 
@@ -89,10 +90,10 @@ module.exports = function hapArchive({ page, write, esc, V, ROOT }) {
   const gap = d => `<li class="hap-gap" id="lead-${esc(d.id)}"><b>${esc(d.title)}</b><span class="hap-gap__where">${esc(/^(district|city)$/.test(d.level) && d.district_or_city ? `${d.district_or_city}, ${d.state}` : d.state === "India" ? "India (national)" : d.state)} · ${esc(HAP.LEVELS[d.level] || d.level)}</span>
       ${d.note ? `<span class="hap-gap__why">${esc(d.note)}</span>` : ""}${d.landing_page ? `<span class="hap-gap__src">${ext(d.landing_page, "Where it was found")}</span>` : ""}</li>`;
 
-  const LD = { "@context": "https://schema.org", "@type": "Dataset", name: "India heat action plan archive", url: `https://beattheheat.asia/${SLUG}/`,
+  const LD = { "@context": "https://schema.org", "@type": "Dataset", name: "India heat action plan archive", url: `${ORIGIN.SITE}/${SLUG}/`,
     description: `A catalogue of ${C.total} verified Indian heat action plans, heat-health plans and guidance documents, with links to the source PDFs. Verified ${verifiedOn}.`,
     license: "https://creativecommons.org/licenses/by/4.0/", isAccessibleForFree: true, spatialCoverage: "India", dateModified: C.checked[C.checked.length - 1] || undefined,
-    distribution: [{ "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: `https://beattheheat.asia/${SLUG}/${A.files.catalogueCsv}` }, { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `https://beattheheat.asia/${SLUG}/${A.files.catalogue}` }] };
+    distribution: [{ "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: `${ORIGIN.SITE}/${SLUG}/${A.files.catalogueCsv}` }, { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${ORIGIN.SITE}/${SLUG}/${A.files.catalogue}` }] };
 
   write(SLUG, page(SLUG, "India heat action plan archive", `A searchable archive of ${C.total} verified Indian heat action plans, heat-health plans and guidance documents, with links to each PDF. Verified ${verifiedOn}; a growing archive, not a complete collection.`,
     `<header class="pg-hero"><div class="container"><p class="eyebrow">Resources · Heat action plans</p><h1 class="pg-h1">India heat action plan archive</h1>

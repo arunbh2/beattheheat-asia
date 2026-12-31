@@ -1,11 +1,11 @@
 Title: Trees shading tin-roofed homes in coastal Chakaria: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/homestead-shade-chakaria/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > In 490 tin-roofed homes in coastal Chakaria, indoor heat was measured lower in houses with shade from trees or plants, and lower again with three or more trees. Bamboo-walled homes ran hotter than cement ones, and a false ceiling showed no clear effect. About two-thirds of househ
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Trees shading tin-roofed homes in coastal Chakaria
 
@@ -25,7 +25,7 @@ Health workers counted the trees and buildings shading each house; loggers recor
 
 **Heat type**: Coastal humid heat
 
-**Family**: [Shade in shared spaces](https://beattheheat.asia/living-knowledge/family/shared-shade/)
+**Family**: [Shade in shared spaces](https://commonshade.asia/living-knowledge/family/shared-shade/)
 
 **Knowledge category**: Local adaptation. Trees and plants around rural homes, counted by health workers in a household survey; the study does not describe them as planted for heat.
 
@@ -75,7 +75,7 @@ Where: Background. Source: [BMC Public Health: High indoor temperatures increase
 
 ## Who can use it, as the sources show
 
-- People in slums and informal settlements The source names what lets this group use it [Named in one place so far: cooling a household can afford](https://beattheheat.asia/living-knowledge/coverage/#emerging)The study measured homes whose occupants cannot afford fans or air conditioning; shade was one of the few things that lowered indoor heat there.
+- People in slums and informal settlements The source names what lets this group use it [Named in one place so far: cooling a household can afford](https://commonshade.asia/living-knowledge/coverage/#emerging)The study measured homes whose occupants cannot afford fans or air conditioning; shade was one of the few things that lowered indoor heat there.
 
 From claim: The study focused on people who cannot afford indoor heat mitigation in the form of fans or air conditioning.
 
@@ -101,29 +101,29 @@ Each line comes from one of this record's checked claims. A group not listed her
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Back urban greening and shade with long-term maintenance budgets.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Back urban greening and shade with long-term maintenance budgets.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Map shade and water where people work and wait; plant and maintain trees with residents.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Map shade and water where people work and wait; plant and maintain trees with residents.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Design streets for shade and breeze.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Design streets for shade and breeze.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Provide shaded rest places for outdoor workers.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Provide shaded rest places for outdoor workers.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Point people to cool public places in heatwaves.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Point people to cool public places in heatwaves.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Shade playgrounds and routes to school.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Shade playgrounds and routes to school.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Trees around homes and shared spaces](https://beattheheat.asia/living-knowledge/trees-shade/)
+- Analogue [Trees around homes and shared spaces](https://commonshade.asia/living-knowledge/trees-shade/)
 **What matches:** Both keep sun off homes and outdoor resting places with trees that households or villages already have.
 
 **What differs:** Chakaria's homes are tin-roofed and coastal, and indoor heat was measured lower with shade; the earlier record rests on reports and observation in Rajasthan, West Bengal and Cambodia. In humid coastal Bangladesh, shade also raised indoor humidity; the drier places in the earlier record do not report this.
@@ -147,18 +147,18 @@ Cross-sectional household survey with 49 indoor temperature and humidity loggers
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- Where can people cool down nearby?[Read about community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)
-- What else is documented for heat in Bangladesh?[Read the Bangladesh heat snapshot](https://beattheheat.asia/countries/bangladesh/)
+- Where can people cool down nearby?[Read about community cooling spaces](https://commonshade.asia/community-cooling-spaces/)
+- What else is documented for heat in Bangladesh?[Read the Bangladesh heat snapshot](https://commonshade.asia/countries/bangladesh/)
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes); [Coastal setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000223/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes); [Coastal setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000223/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/homestead-shade-chakaria/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,4 +1,4 @@
-// Common Shade: the choosing behind the remaining Phase 3 tools of briefs/new-pages-100x-prompt.md ("Find heat in a
+// Common Shade: the choosing behind the remaining Phase 3 tools ("Find heat in a
 // budget", "Where heat enters a loan or an investment", "Choose a cooling tier for a place", "Follow one crop from seed
 // to plate", "What a continuity plan for people would add" and "Use this report in a meeting"). Pure functions shared by
 // the page script (lens-tool.js), the builder (tools/build-lens-tools.js) and tools/check-lens-tools.js. It reads only the

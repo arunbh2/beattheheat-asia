@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Common Shade: POS-3 draft. A landing page with the real map as its hero, the five doors from docs/positioning.md,
+// Common Shade: POS-3 draft. A landing page with the real map as its hero, five doors,
 // the scale of what sits behind the map, and every page of the platform in one searchable index. A draft for the
 // owner to review: it is written to research/2026-12/launchpad/preview.html (kept off the served site by _config.yml)
 // and is not part of the build. Nothing on it is typed: the wheel is laid out here from data/core (the same systems,

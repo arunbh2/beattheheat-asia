@@ -1,11 +1,11 @@
 Title: Carrying water to work, and the toilets that decide whether women drink it: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/work-water-bottles/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/work-water-bottles/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Salt pan workers in Tamil Nadu bring water bottles from home and refill them at work, yet median intake was about a litre a day and there were no toilets. Women usually waited 5 to 6 hours before going to find a place to urinate, and about 23% said they would drink more with bett
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Carrying water to work, and the toilets that decide whether women drink it
 
@@ -25,7 +25,7 @@ At seven salt pans, workers sipped from their own bottles through the day, with 
 
 **Heat type**: Humid heat
 
-**Family**: [Keeping hydrated through hot days](https://beattheheat.asia/living-knowledge/family/keeping-hydrated/)
+**Family**: [Keeping hydrated through hot days](https://commonshade.asia/living-knowledge/family/keeping-hydrated/)
 
 **Knowledge category**: Local adaptation. Workers' own practice observed at salt pans in Tamil Nadu; women's toilet access documented there and at other southern Indian workplaces.
 
@@ -83,11 +83,11 @@ Where: Abstract, results. Source: [Global Health Action (Taylor & Francis): Heat
 
 From claim: At seven salt pans in Marakkanam and Vedharanyam, workers brought water bottles from home and could refill them at the workplace; there were no shaded areas to rest.
 
-- Women and girls The source shows limits for this group [Condition: water, toilets and privacy](https://beattheheat.asia/living-knowledge/conditions/#sanitation)With no toilets, women usually waited 5 to 6 hours before going to find a place to urinate.
+- Women and girls The source shows limits for this group [Condition: water, toilets and privacy](https://commonshade.asia/living-knowledge/conditions/#sanitation)With no toilets, women usually waited 5 to 6 hours before going to find a place to urinate.
 
 From claim: Women usually waited 5 to 6 hours before going in search of a place to urinate, because there were no toilets.
 
-- Women and girls The source names what lets this group use it [Condition: water, toilets and privacy](https://beattheheat.asia/living-knowledge/conditions/#sanitation)About 23% of women said they would drink more if toilet access improved.
+- Women and girls The source names what lets this group use it [Condition: water, toilets and privacy](https://commonshade.asia/living-knowledge/conditions/#sanitation)About 23% of women said they would drink more if toilet access improved.
 
 From claim: About 23% of women said they would drink more if toilet access improved.
 
@@ -113,29 +113,29 @@ Each line comes from one of this record's checked claims. A group not listed her
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Back changed hours with rules that protect earnings and paid rest.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Back changed hours with rules that protect earnings and paid rest.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Shift public works hours on heat alerts, as some villages already do; keep transport running early and late.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Shift public works hours on heat alerts, as some villages already do; keep transport running early and late.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Plan sites with shaded rest areas.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Plan sites with shaded rest areas.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Change hours only with pay protected; give paid breaks, shade and water; let workers report heat safely.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Change hours only with pay protected; give paid breaks, shade and water; let workers report heat safely.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Use alerts to reach outdoor workers.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Use alerts to reach outdoor workers.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Move outdoor activities out of the hottest hours.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Move outdoor activities out of the hottest hours.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://beattheheat.asia/living-knowledge/lk-dryzone-water/)
+- Analogue [Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://commonshade.asia/living-knowledge/lk-dryzone-water/)
 **What matches:** Both find women drinking less than they need during hot work, and point to conditions beyond the water itself.
 
 **What differs:** In Tamil Nadu's salt pans, the sources link women's low intake to missing toilets; in Sri Lanka's dry zone the source does not say why women drank less, and cost and travel time limited safer water. The Sri Lankan studies sit within debated research on kidney disease.
@@ -144,7 +144,7 @@ Each link says what matches, what differs, and what to test before learning from
 
 Common Shade's comparison of the two records' own fields and sources.
 
-- Analogue [Water, fans and water over the head among garment workers in Phnom Penh](https://beattheheat.asia/living-knowledge/phnompenh-garment-relief/)
+- Analogue [Water, fans and water over the head among garment workers in Phnom Penh](https://commonshade.asia/living-knowledge/phnompenh-garment-relief/)
 **What matches:** Both are women workers whose main heat relief is drinking water at work.
 
 **What differs:** Phnom Penh's garment workers are in factories with fans and piece-rate pay; Tamil Nadu's salt pan workers are outdoors, and missing toilets kept women from drinking. The Cambodian study does not report on toilets.
@@ -153,7 +153,7 @@ Common Shade's comparison of the two records' own fields and sources.
 
 Common Shade's comparison of the two records' own fields and sources.
 
-- Analogue [Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drink](https://beattheheat.asia/living-knowledge/garment-line-water/)
+- Analogue [Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drink](https://commonshade.asia/living-knowledge/garment-line-water/)
 **What matches:** In both, water is close to the work, and something else decides whether workers drink it.
 
 **What differs:** In Bangladesh's garment factories, workers name quota pressure and supervisors; at Tamil Nadu's salt pans, women name the lack of toilets. The garment workers are employed indoors on production lines; the salt pan workers carry their own bottles outdoors.
@@ -168,8 +168,8 @@ Common Shade's comparison of the two records' own fields and sources.
 
 ## Related on Common Shade
 
-- [Heat, health and equity](https://beattheheat.asia/heat-health-and-equity/)
-- [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+- [Heat, health and equity](https://commonshade.asia/heat-health-and-equity/)
+- [Rest without losing income](https://commonshade.asia/rest-without-losing-income/)
 
 ## Sources
 
@@ -184,18 +184,18 @@ Cross-sectional survey of women workers in three sectors. Brick kilns in two dis
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- What applies to a workplace in heat?[Read the workplace heat law guide](https://beattheheat.asia/act/workplace-heat-law/)
-- What else is documented for heat in India?[Read the India heat snapshot](https://beattheheat.asia/countries/india/)
+- What applies to a workplace in heat?[Read the workplace heat law guide](https://commonshade.asia/act/workplace-heat-law/)
+- What else is documented for heat in India?[Read the India heat snapshot](https://commonshade.asia/countries/india/)
 
-Terms used for this record in the Heat Taxonomy: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/work-water-bottles/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/work-water-bottles/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

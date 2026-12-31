@@ -1,4 +1,4 @@
-// Delhi, deepened: sources and claims researched 9 December 2026 (plan-2026-12.md). Adds to the November claims c-del-*.
+// Delhi, deepened: sources and claims researched 9 December 2026. Adds to the November claims c-del-*.
 module.exports = {
  where: "Delhi",
  sources: [

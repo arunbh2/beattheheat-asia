@@ -1,11 +1,11 @@
 Title: Heat Opportunities: coverage of the heat network
-Address: https://beattheheat.asia/opportunities/coverage/
-Updated: 2026-12-22
+Address: https://commonshade.asia/opportunities/coverage/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Which of the 389 heat network organisations had their opportunity pages read in the latest review cycle, and what was found.
 
-[Heat Opportunities](https://beattheheat.asia/opportunities/)
+[Heat Opportunities](https://commonshade.asia/opportunities/)
 
 # Coverage of the heat network
 
@@ -21,7 +21,7 @@ An organisation's coverage status says whether its pages were read in this revie
 - **52** Login or access blocked
 - **41** Source unavailable
 
-[All heat opportunities](https://beattheheat.asia/opportunities/) · [Coverage as data (JSON)](https://beattheheat.asia/opportunities/coverage.json)
+[All heat opportunities](https://commonshade.asia/opportunities/) · [Coverage as data (JSON)](https://commonshade.asia/opportunities/coverage.json)
 
 ---
-Human edition: https://beattheheat.asia/opportunities/coverage/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/opportunities/coverage/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

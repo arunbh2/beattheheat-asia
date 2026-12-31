@@ -1,4 +1,4 @@
-# Heat insurance: audit of the existing content (briefs/heat-insurance-brief.md, section 1)
+# Heat insurance: audit of the existing content
 
 29 November 2026. Read from code and data: every mention of parametric, index or heat insurance, basis risk, risk pools, SEWA, VimoSEWA, MHT, Swiss Re, Blue Marble, CelsiusPro and Global Parametrics across `tools/`, `data/` and the research folders.
 

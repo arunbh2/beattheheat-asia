@@ -58,6 +58,150 @@
    "collection": "evidence_studies"
   },
   {
+   "id": "assignment:evidence_studies:ct-hanoi/CS-C-000136",
+   "record": "evidence_studies:ct-hanoi",
+   "concept": "CS-C-000136",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'anticipatory action'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-city-heat-levels.json",
+     "locator": "candidates[id=ct-hanoi] title=\"anticipatory action\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:ct-hanoi/CS-C-000187",
+   "record": "evidence_studies:ct-hanoi",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-city-heat-levels.json",
+     "locator": "candidates[id=ct-hanoi] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:ct-nepalgunj/CS-C-000191",
+   "record": "evidence_studies:ct-nepalgunj",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-city-heat-levels.json",
+     "locator": "candidates[id=ct-nepalgunj] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:ct-nepalgunj/CS-C-000192",
+   "record": "evidence_studies:ct-nepalgunj",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-city-heat-levels.json",
+     "locator": "candidates[id=ct-nepalgunj] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:ct-nepalgunj/CS-C-000240",
+   "record": "evidence_studies:ct-nepalgunj",
+   "concept": "CS-C-000240",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat threshold'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-city-heat-levels.json",
+     "locator": "candidates[id=ct-nepalgunj] title=\"heat threshold\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:ct-rajshahi/CS-C-000191",
+   "record": "evidence_studies:ct-rajshahi",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-city-heat-levels.json",
+     "locator": "candidates[id=ct-rajshahi] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:ct-rajshahi/CS-C-000192",
+   "record": "evidence_studies:ct-rajshahi",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-city-heat-levels.json",
+     "locator": "candidates[id=ct-rajshahi] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:ct-rajshahi/CS-C-000240",
+   "record": "evidence_studies:ct-rajshahi",
+   "concept": "CS-C-000240",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat threshold'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-city-heat-levels.json",
+     "locator": "candidates[id=ct-rajshahi] title=\"heat threshold\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
    "id": "assignment:evidence_studies:dh-bd-sanitation/CS-C-000187",
    "record": "evidence_studies:dh-bd-sanitation",
    "concept": "CS-C-000187",
@@ -5149,6 +5293,78 @@
     {
      "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
      "locator": "candidates[id=st-working-age] title=\"systematic review\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:uh-fao-unjust/CS-C-000056",
+   "record": "evidence_studies:uh-fao-unjust",
+   "concept": "CS-C-000056",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'women'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-urban-heat-originals.json",
+     "locator": "candidates[id=uh-fao-unjust] title=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:uh-fao-unjust/CS-C-000187",
+   "record": "evidence_studies:uh-fao-unjust",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-urban-heat-originals.json",
+     "locator": "candidates[id=uh-fao-unjust] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:uh-fao-unjust/CS-C-000189",
+   "record": "evidence_studies:uh-fao-unjust",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-urban-heat-originals.json",
+     "locator": "candidates[id=uh-fao-unjust] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:uh-fao-unjust/CS-C-000192",
+   "record": "evidence_studies:uh-fao-unjust",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-urban-heat-originals.json",
+     "locator": "candidates[id=uh-fao-unjust] review.result_kind=\"observational association\""
     }
    ],
    "version": "0.1.0",

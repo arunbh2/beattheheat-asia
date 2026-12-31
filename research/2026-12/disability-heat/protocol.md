@@ -1,6 +1,6 @@
 # Disability and extreme heat: a targeted evidence scan (first pass)
 
-This is a targeted evidence scan, not a systematic review, and it does not claim to be exhaustive. It was run for `briefs/disability-and-heat-prompt.md`. One person screened the records with help from an AI assistant, with no second screener. No disabled reviewer, organisation of persons with disabilities (OPD) or expert has reviewed the records yet; the review route is in `review-route.md`.
+This is a targeted evidence scan, not a systematic review, and it does not claim to be exhaustive. One person screened the records with help from an AI assistant, with no second screener. No disabled reviewer, organisation of persons with disabilities (OPD) or expert has reviewed the records yet.
 
 - **Searched:** 30 November 2026.
 - **Coverage:** all publication years, no date filter. Results are English-language records as each service returned them.

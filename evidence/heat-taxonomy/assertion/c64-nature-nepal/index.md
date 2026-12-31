@@ -1,17 +1,17 @@
 Title: Green spaces and water bodies were studied for their cooling effect in… · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-nature-nepal/
+Address: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-nature-nepal/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Green spaces and water bodies were studied for their cooling effect in Kathmandu Valley.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Evidence statement
 
 # Green spaces and water bodies were studied for their cooling effect in Kathmandu Valley.
 
-[Nature-based measure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000109/) was studied in [Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal](https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/) (Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme), 2025).
+[Nature-based measure](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000109/) was studied in [Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal](https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/) (Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme), 2025).
 
 **Subject**: CS-C-000109
 
@@ -43,15 +43,15 @@ The ID and URI stay the same in every edition. A change to the statement's words
 
 **URI**: https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-nature-nepal
 
-**This page**: [https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-nature-nepal/](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-nature-nepal/)
+**This page**: [https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-nature-nepal/](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-nature-nepal/)
 
 ## How to cite this statement
 
-Common Shade (2026). Evidence statement c64-nature-nepal. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-nature-nepal/
+Common Shade (2026). Evidence statement c64-nature-nepal. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-nature-nepal/
 
 ## If something here is wrong
 
-Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://beattheheat.asia/corrections/).
+Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://commonshade.asia/corrections/).
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-nature-nepal/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-nature-nepal/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

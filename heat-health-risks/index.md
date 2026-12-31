@@ -1,6 +1,6 @@
 Title: How heat harms health, read for action
-Address: https://beattheheat.asia/heat-health-risks/
-Updated: 2026-12-21
+Address: https://commonshade.asia/heat-health-risks/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > The Lancet's 2021 review of heat and health risks, read for action: how heat harms the body, who is at higher risk, work, sport, cities and the future, with a reading for South and Southeast Asia and every reference it cites, each checked.
@@ -17,7 +17,7 @@ In short
 
 How does heat harm the body, and who carries more risk? The Lancet's 2021 review in plain language: work, sport, cities and the future, with a reading for South and Southeast Asia, every reference checked, and three questions to bring to a meeting for your role.
 
-[Open in WhatsApp](https://wa.me/?text=How%20does%20heat%20harm%20the%20body%2C%20and%20who%20carries%20more%20risk%3F%20The%20Lancet's%202021%20review%20in%20plain%20language%3A%20work%2C%20sport%2C%20cities%20and%20the%20future%2C%20with%20a%20reading%20for%20South%20and%20Southeast%20Asia%2C%20every%20reference%20checked%2C%20and%20three%20questions%20to%20bring%20to%20a%20meeting%20for%20your%20role.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Fheat-health-risks%2F)[Print a two-page sheet](https://beattheheat.asia/print/heat-health-risks/)
+[Open in WhatsApp](https://wa.me/?text=How%20does%20heat%20harm%20the%20body%2C%20and%20who%20carries%20more%20risk%3F%20The%20Lancet's%202021%20review%20in%20plain%20language%3A%20work%2C%20sport%2C%20cities%20and%20the%20future%2C%20with%20a%20reading%20for%20South%20and%20Southeast%20Asia%2C%20every%20reference%20checked%2C%20and%20three%20questions%20to%20bring%20to%20a%20meeting%20for%20your%20role.%0A%0Ahttps%3A%2F%2Fcommonshade.asia%2Fheat-health-risks%2F)[Print a two-page sheet](https://commonshade.asia/print/heat-health-risks/)
 
 [Image: People wait outside a clinic. Most sit in the shade, one in a wheelchair, where a board shows the next number. One person stands in the sun by the door.]A number on a board lets people wait in the shade without losing their turn. Illustrative drawing.
 
@@ -95,18 +95,18 @@ What measured evidence says so far
 
 - Measured evidence on build-up is thin, and so far points the other way for one narrow question. A 2025 systematic review found only five studies that kept work and heat the same from day to day; none saw body temperature or heart rate climb over consecutive days. They measured the body during repeated work days, not sleep, care work, illness or income. [Applied Physiology, Nutrition, and Metabolism, 2025](https://doi.org/10.1139/apnm-2024-0391)
 
-[Can people act on a warning?](https://beattheheat.asia/plan/investment/warnings/) · [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+[Can people act on a warning?](https://commonshade.asia/plan/investment/warnings/) · [Rest without losing income](https://commonshade.asia/rest-without-losing-income/)
 
 ## A reading for South and Southeast Asia
 
 Common Shade's reading, not the paper's
 
-- The paper's gap in Asian data is the region's own gap: counting heat deaths and illness where they happen is a first step. [Count every heat death](https://beattheheat.asia/actions/#countdeaths) · [Evidence map](https://beattheheat.asia/evidence-map/)
-- Work set by someone else's pace, paid by the piece, is common across the region's farms, kilns, factories and building sites. [Heat inside factories](https://beattheheat.asia/factory-heat/) · [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
-- The night-time heat island and dense pockets of urban heat point to the neighbourhood, not the city average. [City pages](https://beattheheat.asia/cities/) · [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)
-- Risk that rises with living alone, being confined to bed or living with a disability depends on care and on barriers around a person, which others can change. [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/) · [Care through heat](https://beattheheat.asia/care-through-heat/)
-- Whether or not strain builds up in the body from day to day, recovery depends on the hours after work: a cooler room, a full night, and who does the cooking, water and care. [Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/) · [What to check on the ground](https://beattheheat.asia/plan/field-check/)
-- An estimated heat index that leaves out the sun reads low for people in the open; local measurements and their limits matter. [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/)
+- The paper's gap in Asian data is the region's own gap: counting heat deaths and illness where they happen is a first step. [Count every heat death](https://commonshade.asia/actions/#countdeaths) · [Evidence map](https://commonshade.asia/evidence-map/)
+- Work set by someone else's pace, paid by the piece, is common across the region's farms, kilns, factories and building sites. [Heat inside factories](https://commonshade.asia/factory-heat/) · [Rest without losing income](https://commonshade.asia/rest-without-losing-income/)
+- The night-time heat island and dense pockets of urban heat point to the neighbourhood, not the city average. [City pages](https://commonshade.asia/cities/) · [Assessing a city's heat risk](https://commonshade.asia/heat-risk-assessment/)
+- Risk that rises with living alone, being confined to bed or living with a disability depends on care and on barriers around a person, which others can change. [Disability and extreme heat](https://commonshade.asia/heat-and-disability/) · [Care through heat](https://commonshade.asia/care-through-heat/)
+- Whether or not strain builds up in the body from day to day, recovery depends on the hours after work: a cooler room, a full night, and who does the cooking, water and care. [Home is also the workplace](https://commonshade.asia/home-is-also-the-workplace/) · [What to check on the ground](https://commonshade.asia/plan/field-check/)
+- An estimated heat index that leaves out the sun reads low for people in the open; local measurements and their limits matter. [The wet-bulb wall](https://commonshade.asia/wet-bulb-wall/) · [Heat Tool Finder](https://commonshade.asia/heat-tools/)
 
 ## In numbers, for your country
 
@@ -156,17 +156,17 @@ Every country's figures are listed below; with JavaScript on, choose one.
 - **Under-five mortality rate:** 9 per 1,000 live births (2024) World Health Organization. Deaths from all causes, not deaths from heat.
 - **Probability of dying between 30 and 70 from the four main noncommunicable diseases:** 14.2% (2023) World Health Organization. From all four main noncommunicable diseases, not from heat.
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/) · [Country snapshots](https://commonshade.asia/countries/)
 
 ## Moving now
 
 Developments Common Shade follows on Signals under Labour and cities, newest step first, each with how far its evidence reaches.
 
-- [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) Adopted, original checked · latest development 1 December 2026
-- [The International Accord pilots heat stress assessments at garment factories](https://beattheheat.asia/signals/#sig-accord-heat-stress-pilot-2026) Delivered, original checked · latest development 18 November 2026
-- [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 12 November 2026
+- [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://commonshade.asia/signals/#sig-colombo-outdoor-workers-heat-2026) Finding · latest development 15 December 2026
+- [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://commonshade.asia/signals/#sig-ilo-el-nino-jobs-asia-2026) Finding · latest development 4 December 2026
+- [Garment workers in Bangladesh describe heat at work, on the way and at home](https://commonshade.asia/signals/#sig-eti-bangladesh-garment-heat-2026) Finding · latest development 2 December 2026
 
-[Labour and cities on Signals](https://beattheheat.asia/signals/?topic=labour)
+[Labour and cities on Signals](https://commonshade.asia/signals/?topic=labour)
 
 ## Limits
 
@@ -321,4 +321,4 @@ Opened and checked: 119 · Not yet confirmed: 14 · No link found: 5
 - [68% of the world population projected to live in urban areas by 2050](https://www.un.org/development/desa/en/news/population/2018-revision-of-world-urbanization-prospects.html) 2050 · Opened and checked
 
 ---
-Human edition: https://beattheheat.asia/heat-health-risks/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-health-risks/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

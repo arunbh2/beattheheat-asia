@@ -1,6 +1,6 @@
 Title: A 90-minute heat meeting for your community or workplace | Common Shade one-pager
-Address: https://beattheheat.asia/print/community-workshop-guide/
-Updated: 2026-12-23
+Address: https://commonshade.asia/print/community-workshop-guide/
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
 > Start from what people know, follow one worker’s week, find what you can do yourselves, and agree what to ask of partners, written as invitations to work together.
@@ -50,19 +50,19 @@ Write each request as an invitation to work together: what would help, why it ma
 - Open the worker exercise, practical actions and the coordinator’s simulation in three tabs. No screen? Print the action cards.
 - Ask who will write down what is agreed.
 
-**The tools:** beattheheat.asia/a-week-in-the-heat/ · /practical/ · /together/ · **Action cards to print:** /print/actions-work/ · /print/actions-homes/ · /print/actions-neighbourhoods/
+**The tools:** commonshade.asia/a-week-in-the-heat/ · /practical/ · /together/ · **Action cards to print:** /print/actions-work/ · /print/actions-homes/ · /print/actions-neighbourhoods/
 
 ## Sources
 
-- Common Shade: how to use this site. [beattheheat.asia/guide](https://beattheheat.asia/guide/)
+- Common Shade: how to use this site. [commonshade.asia/guide](https://commonshade.asia/guide/)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/guide
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/guide
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-23; check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-31; check the live page for updates.
 
-beattheheat.asia/guide
+commonshade.asia/guide
 
 ---
-Human edition: https://beattheheat.asia/print/community-workshop-guide/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/community-workshop-guide/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

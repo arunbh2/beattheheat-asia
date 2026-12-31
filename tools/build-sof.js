@@ -8,8 +8,9 @@
 // Model: tools/sof-model.js. Words shared with the briefing and llms-full.txt: tools/sof-text.js. Called by build-pages.js.
 // whats-new/sof.js adds the copy, print and share buttons; without it, the download link and the browser's print work.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), M = require("./sof-model.js"), T = require("./sof-text.js");
-const ROOT = M.ROOT, SITE = "https://beattheheat.asia";
+const ROOT = M.ROOT, SITE = require("./site-origin.js").SITE;
 
 function render(esc, ctx) {
   const d8 = M.date, links = ls => (ls || []).length ? `<p class="sof-links">${ls.map(([u, t]) => `<a href="${esc(u)}">${esc(t)}</a>`).join("")}</p>` : "";
@@ -120,14 +121,14 @@ function feed(P) {
   <subtitle>${x(T.LEDE)}</subtitle>
   <link rel="alternate" type="text/html" href="${SITE}/whats-new/"/>
   <link rel="self" type="application/atom+xml" href="${SITE}/whats-new/feed.xml"/>
-  <id>${SITE}/whats-new/</id>
+  <id>${ORIGIN.ID}/whats-new/</id>
   <updated>${P.length ? P.map(up).sort().pop() : "2026-10-31"}T00:00:00Z</updated>
   <author><name>Common Shade</name><uri>${SITE}/</uri></author>
   <rights>CC BY 4.0</rights>
 ${P.map(e => `  <entry>
     <title>${x(`${T.TITLE}, ${M.label(e)}: ${e.argument.headline}`)}</title>
     <link rel="alternate" type="text/html" href="${SITE}${M.url(e)}"/>
-    <id>${SITE}${M.url(e)}</id>
+    <id>${ORIGIN.ID}${M.url(e)}</id>
     <published>${e.published}T00:00:00Z</published>
     <updated>${up(e)}T00:00:00Z</updated>
     <summary>${x(e.argument.claim)} Reporting period ${x(M.range(e.period))}; evidence cut-off ${x(M.date(e.cutoff))}.${M.corrections(e).length ? " This edition has been corrected; see its revisions." : ""}</summary>
@@ -142,7 +143,8 @@ module.exports = function sof({ page, write, esc, hero, V }) {
   fs.writeFileSync(path.join(ROOT, "whats-new", "feed.xml"), feed(P));
   const nextF = path.join(M.DIR, "_next.json"), N = fs.existsSync(nextF) ? JSON.parse(fs.readFileSync(nextF, "utf8")) : null;
   const next = N && (!last || N.month > last.id) ? `<p class="sof-next">${esc(T.NEXT(N))} <span class="sof-follow"><span class="sof-k">${esc(T.FOLLOW)}</span><a href="/whats-new/feed.xml" type="application/atom+xml">Editions feed (Atom)</a><a href="/signals/calendar.ics" type="text/calendar">Calendar of scheduled dates</a><a href="/signals/feed.xml" type="application/atom+xml">Signals feed</a></span></p>` : "";
-  const switcher = cur => P.length > 1 ? `<form class="sof-switch" data-sof-switch hidden onsubmit="return false"><label><span class="sof-k">${esc(T.SWITCH.label)}</span> <select>${P.map(x => `<option value="${M.url(x)}"${x === cur ? " selected" : ""}>${esc(M.label(x))}${x === last ? " (latest)" : ""}</option>`).join("")}</select></label> <button type="button" class="sof-btn">${esc(T.SWITCH.go)}</button></form>` : "";
+  // "Read another edition": the one on the page is left out, so Open always leads somewhere new
+  const switcher = cur => P.length > 1 ? `<form class="sof-switch" data-sof-switch hidden onsubmit="return false"><label><span class="sof-k">${esc(T.SWITCH.label)}</span> <select>${P.filter(x => x !== cur).map(x => `<option value="${M.url(x)}">${esc(M.label(x))}${x === last ? " (latest)" : ""}</option>`).join("")}</select></label> <button type="button" class="sof-btn">${esc(T.SWITCH.go)}</button></form>` : "";
   const distinct = `<p class="sof-role">${esc(T.ROLE)} ${T.DISTINCT.map(([u, t, d]) => `<a href="${u}">${esc(t)}</a> ${esc(d)}.`).join(" ")}</p>`;
   const archive = `<section class="sof-archive" id="editions" aria-labelledby="editions-h"><h2 class="hub-h" id="editions-h">All editions</h2>
     ${P.length ? `<ol class="sof-arch">${P.map(e => `<li><a href="${M.url(e)}"><b>${esc(M.label(e))}</b><span>${esc(e.argument.headline)}</span></a><p class="sof-src">Reporting period ${esc(M.range(e.period))} · Evidence cut-off ${esc(M.date(e.cutoff))} · Published ${esc(M.date(e.published))}${M.revised(e) ? ` · Revised ${esc(M.date(M.revised(e)))}` : ""}${M.corrections(e).length ? ` · <span class="sof-flag">Corrected</span>` : ""}</p></li>`).join("")}</ol>` : `<p class="hub-p">No edition has been published yet.</p>`}
@@ -153,7 +155,7 @@ module.exports = function sof({ page, write, esc, hero, V }) {
   const method = `<details class="sof-ev sof-method" id="method"><summary>How an edition is made</summary><ul>${T.METHOD.map(x => `<li>${esc(x)}</li>`).join("")}</ul></details>`;
   const changesF = path.join(ROOT, "data", "kb", "_changes.json"), changes = fs.existsSync(changesF) ? JSON.parse(fs.readFileSync(changesF, "utf8")) : [];
   const log = `<h2 class="hub-h" id="kb-log">What changed in the knowledge base</h2>${changes.length ? `<p class="hub-p">Monthly updates to the records behind the site, newest first. The latest covers ${esc(M.date(changes[0].month))}; each month's update follows its review.</p><ul class="sof-log">${changes.map(c => `<li><b>${esc(M.date(c.month))}</b>: ${c.published.length} new or updated ${c.published.length === 1 ? "record" : "records"}${c.held ? `, ${c.held} held back for checking` : ""}. ${c.published.slice(0, 6).map(r => esc(r.title)).join("; ")}${c.published.length > 6 ? "…" : ""}</li>`).join("")}</ul>` : `<p class="hub-p">No monthly updates yet.</p>`}`;
-  write("whats-new", withCard(page("whats-new", T.TITLE, last ? `${T.TITLE}, ${M.label(last)}: ${last.argument.headline}. A monthly briefing on extreme heat in South and Southeast Asia, with its sources and dates.` : T.LEDE,
+  write("whats-new", withCard(page("whats-new", T.TITLE, last ? `${T.TITLE}, ${M.label(last)}: ${last.argument.headline}. A monthly briefing on extreme heat, with its sources and dates.` : T.LEDE,
     `${hero("News and evidence", T.TITLE, esc(T.LEDE))}
     <div class="container sof-wrap">
       ${next}${switcher(last)}${last ? ed(last, { latest: true, base: "", stale: staleNote(last, today), since: sinceSignals(last, today) }) : `<div class="cs-card"><p>No edition has been published yet.</p></div>`}

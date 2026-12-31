@@ -63,7 +63,7 @@ for (const id of E.cities()) {
  ok(P.activities.every(a => llms.includes(`[${a.id}]`)), `${id}: llms-full.txt carries every activity`);
  ok(!/—/.test(text), `${id}: no em dashes`);
  ok(!/\b(should|must)\b/i.test(text.replace(/<[^>]+>/g, " ")), `${id}: no "should" or "must" in the page's own voice`);
- ok(/<meta property="og:image" content="[^"]*share-systems-map\.jpg"/.test(html), `${id}: the page previews with the systems-map image`);
+ ok(/<meta property="og:image" content="[^"]*share-systems-map-3\.jpg"/.test(html), `${id}: the page previews with the systems-map image`);
  ok(read("sitemap.xml").includes(url), `${id}: the page is in the sitemap`);
  // Bengaluru: the Collective's founding members
  if (id === "bengaluru") {

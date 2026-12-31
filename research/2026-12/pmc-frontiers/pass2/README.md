@@ -1,6 +1,6 @@
 # PMC and Frontiers scan: second pass (1 December 2026)
 
-A targeted evidence scan, not a systematic review, and not exhaustive. One screener (a person with an AI assistant), no second screener, no expert review. It follows the first pass's next steps (`../PROGRESS.md`, `../gaps.md` items 1, 9 and 12).
+A targeted evidence scan, not a systematic review, and not exhaustive. One screener (a person with an AI assistant), no second screener, no expert review. It follows the first pass's next steps (`../gaps.md`, items 1, 9 and 12).
 
 ## What it searched
 

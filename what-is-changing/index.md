@@ -1,11 +1,11 @@
 Title: What is changing for you?
-Address: https://beattheheat.asia/what-is-changing/
-Updated: 2026-12-23
+Address: https://commonshade.asia/what-is-changing/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Start with something you’ve noticed: water, work, sleep, study, food or a bill. Leave with one good question to ask. Nothing you write is saved or sent.
 
-[Act](https://beattheheat.asia/act/) · A conversation, not a form
+[Act](https://commonshade.asia/act/) · A conversation, not a form
 
 # What is changing for you?
 
@@ -13,7 +13,7 @@ Maybe water takes longer to collect. Work feels harder. Or your child has less t
 
 This page can also be read aloud, with nothing to fill in. [Open the conversation guide](#talk)
 
-[Someone needs help now](#urgent) [Print a blank sheet](https://beattheheat.asia/print/what-i-want-to-understand/) [See a made-up example](https://beattheheat.asia/print/what-i-want-to-understand-example/)
+[Someone needs help now](#urgent) [Print a blank sheet](https://commonshade.asia/print/what-i-want-to-understand/) [See a made-up example](https://commonshade.asia/print/what-i-want-to-understand-example/)
 
 What you choose and write stays on this page. It goes when you clear it, close the page or leave. [What happens to what I write?](#privacy)
 
@@ -307,7 +307,7 @@ For after a dry season, or during one. Start with the one thing the person notic
 
 The answer may have nothing to do with drought or heat. A bus, a buyer, a wedding or a locked gate can explain it just as well.
 
-[Print the conversation guide](https://beattheheat.asia/print/what-is-changing-conversation-guide/)
+[Print the conversation guide](https://commonshade.asia/print/what-is-changing-conversation-guide/)
 
 ## Six made-up conversations
 
@@ -504,8 +504,9 @@ Not found in the sources read: electricity charges when several homes share a me
 
 ## Where to go next
 
-- Planning for a group or a place?[Prepare a short field visit](https://beattheheat.asia/plan/field-check/)
-- What do people already do in the heat?[Read local practices, with their limits](https://beattheheat.asia/living-knowledge/)
+- Planning for a group or a place?[Prepare a short field visit](https://commonshade.asia/plan/field-check/)
+- What do people already do in the heat?[Read local practices, with their limits](https://commonshade.asia/living-knowledge/)
+- Is it the dry season, or something else?[Follow one dry season, link by link](https://commonshade.asia/when-the-rains-fail/)
 
 ---
-Human edition: https://beattheheat.asia/what-is-changing/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/what-is-changing/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

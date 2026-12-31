@@ -9,6 +9,7 @@
 //   5. the shared footer: the channels and the Brand & Media link appear exactly once on every page that has a footer
 //   node tools/check-brand.js
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), zlib = require("zlib");
 const ROOT = path.join(__dirname, "..");
 const B = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "brand.json"), "utf8"));
@@ -50,15 +51,15 @@ const html = has("brand/index.html") ? read("brand/index.html") : "";
 ok(!!html, "brand/index.html exists");
 const C = BR.catalogue();
 ok(/<title>Brand &amp; Media · Common Shade<\/title>/.test(html), "the page title is “Brand & Media”");
-ok(/<link rel="canonical" href="https:\/\/beattheheat\.asia\/brand\/">/.test(html), "canonical URL is https://beattheheat.asia/brand/");
-ok(/<meta property="og:url" content="https:\/\/beattheheat\.asia\/brand\/">/.test(html) && (html.match(/property="og:image"/g) || []).length === 1, "one set of social tags, og:url equal to the canonical URL");
-ok(has("sitemap.xml") && read("sitemap.xml").includes("<loc>https://beattheheat.asia/brand/</loc>"), "the sitemap lists /brand/");
+ok(new RegExp(String.raw`<link rel="canonical" href="https:\/\/${ORIGIN.HOST_RE}\/brand\/">`).test(html), "canonical URL is " + ORIGIN.SITE + "/brand/");
+ok(new RegExp(String.raw`<meta property="og:url" content="https:\/\/${ORIGIN.HOST_RE}\/brand\/">`).test(html) && (html.match(/property="og:image"/g) || []).length === 1, "one set of social tags, og:url equal to the canonical URL");
+ok(has("sitemap.xml") && read("sitemap.xml").includes("<loc>" + ORIGIN.SITE + "/brand/</loc>"), "the sitemap lists /brand/");
 for (const id of ["logos", "colours", "assets", "videos", "social", "usage"]) ok(html.includes(`id="${id}"`) && html.includes(`href="#${id}"`), `section #${id} exists and the in-page menu links to it`);
 const hrefs = [...html.matchAll(/(?:href|src)="(\/[^"#?]*\.(?:svg|png|jpg|webp|zip|mp4|vtt|json))"/g)].map(m => m[1]);
 const missing = [...new Set(hrefs)].filter(h => !has(h.slice(1)));
 ok(missing.length === 0, `every file the page links exists${missing.length ? ": missing " + missing.slice(0, 5).join(", ") : ""}`);
 const copies = [...html.matchAll(/data-bm-copy="([^"]*)"/g)].map(m => m[1]);
-ok(copies.length > 0 && copies.every(u => /^https:\/\/beattheheat\.asia\/|^https:\/\/www\.(instagram|facebook|linkedin)\.com\/|^#[0-9A-F]{6}$/i.test(u)), `every copy button carries a public URL or a hex code (${copies.length} buttons)`);
+ok(copies.length > 0 && copies.every(u => new RegExp(String.raw`^https:\/\/${ORIGIN.HOST_RE}\/|^https:\/\/www\.(instagram|facebook|linkedin)\.com\/|^#[0-9A-F]{6}$`, "i").test(u)), `every copy button carries a public URL or a hex code (${copies.length} buttons)`);
 ok(!/file:\/\/|localhost|\/home\//.test(html), "no local paths on the page");
 ok((html.match(/class="bm-card bm-logo"/g) || []).length === C.logos.length, `one card per logo version (${C.logos.length})`);
 ok((html.match(/class="bm-vid"/g) || []).length === C.videos.length, `one card per film (${C.videos.length})`);
@@ -74,7 +75,7 @@ ok(C.videos.every(v => v.seconds > 0 && v.sound), "every film has a duration and
 const pageOk = u => { const p = u.replace(/#.*$/, "").replace(/^\//, ""); return has(p ? p + "index.html" : "index.html"); };
 const badPages = C.videos.filter(v => !v.pages.every(p => pageOk(p.url)));
 ok(badPages.length === 0, `every film's related page exists${badPages.length ? ": " + badPages.slice(0, 3).map(v => v.id).join(", ") : ""}`);
-ok(C.videos.every(v => !v.captionsUrl || has(v.captionsUrl.replace("https://beattheheat.asia/", ""))), "every captions link points to a file that exists");
+ok(C.videos.every(v => !v.captionsUrl || has(v.captionsUrl.replace(ORIGIN.SITE + "/", ""))), "every captions link points to a file that exists");
 ok(C.videos.every(v => !/^media\/(hero|launch|reels|social)\//.test(v.file)), "background loops, the launch film and unplaced reels stay out of the library");
 ok(C.assets.every(a => !/social-share-cs/.test(a.file)), "the superseded preview image is not offered");
 

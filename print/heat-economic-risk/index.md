@@ -1,6 +1,6 @@
 Title: Heat as an economic risk, read for action: the two-page sheet | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/heat-economic-risk/
-Updated: 2026-12-07
+Address: https://commonshade.asia/print/heat-economic-risk/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Heat is becoming an economic risk. A World Economic Forum report on insurance, IMF working papers on heat and growth, an Asia-Pacific story with the Asian Development Bank and McKinsey studies of India, read for action: each figure in its own frame, every endnote checked, and a meeting sheet.
@@ -62,13 +62,13 @@ The first lines of the page, each with its source number. The page holds the res
 - McKinsey Global Institute, 2020. [mckinsey.com/~/media/mckinsey/business%20functions/sustainability/our%20insights/will%20india%20get%20too%20hot%20to%20work/will-india-get%20too-hot-to-work-vf.pdf](https://www.mckinsey.com/~/media/mckinsey/business%20functions/sustainability/our%20insights/will%20india%20get%20too%20hot%20to%20work/will-india-get%20too-hot-to-work-vf.pdf)
 - McKinsey Global Institute, 2026. [mckinsey.com/mgi/media-center/addressing-indias-climate-adaptation-gap](https://www.mckinsey.com/mgi/media-center/addressing-indias-climate-adaptation-gap)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/heat-economic-risk
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/heat-economic-risk
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/heat-economic-risk
+commonshade.asia/heat-economic-risk
 
 ---
-Human edition: https://beattheheat.asia/print/heat-economic-risk/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/heat-economic-risk/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

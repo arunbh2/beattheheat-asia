@@ -1,6 +1,6 @@
 Title: Public finance and procurement: the two-page sheet | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/public-finance/
-Updated: 2026-12-11
+Address: https://commonshade.asia/print/public-finance/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Where does heat sit in a public budget? This page reads what finance ministries, finance commissions, cities and audits say about heat, in their own checked words, with a tool to find heat in a national, state or city budget and to tell a budget line from money spent.
@@ -47,9 +47,9 @@ The first lines of the page, each with its source number. The page holds the res
 
 ## Moving now, on Signals
 
-- Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026
-- The International Accord pilots heat stress assessments at garment factories
-- The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders
+- In Colombo, many street cleaners and platform riders pay for their own protection from heat
+- ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks
+- Garment workers in Bangladesh describe heat at work, on the way and at home
 
 ## An open question
 
@@ -74,13 +74,13 @@ How much heat-related public spending reaches informal and outdoor workers and t
 - Transparency International Bangladesh (TIB), 2025. [ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf](https://www.ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf)
 - Sustainable Energy for All (SEforALL), 2026. [seforall.org/system/files/2026-11/SEforALL-Investment%20Prospectus%20Guide%20for%20Heat%20and%20Cooling%20Action%20Plans.pdf](https://www.seforall.org/system/files/2026-11/SEforALL-Investment%20Prospectus%20Guide%20for%20Heat%20and%20Cooling%20Action%20Plans.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/fund/public-finance
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/fund/public-finance
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/fund/public-finance
+commonshade.asia/fund/public-finance
 
 ---
-Human edition: https://beattheheat.asia/print/public-finance/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/public-finance/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

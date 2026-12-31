@@ -9,8 +9,8 @@ The homepage (`/`) is built by `tools/build-home.js` from `tools/home-text.js`, 
 ### Phase 5A (December 2026): the opening as a working surface
 
 The opening (`OPEN` and `MAP` in `tools/home-text.js`) holds, in reading order (the visual brief, 22 December 2026: the map leads):
-- the regional label "South & Southeast Asia", with a link to `/my/` beside it
-- one h1, "Extreme heat in Asia", and the question "How can one hot day lead to lost wages, power cuts or crowded clinics?"
+- the label "Open evidence" (it names no region: `docs/platform-scope.md`), with a link to `/my/` beside it
+- one h1, "Understanding extreme heat", and the question "How can one hot day lead to lost wages, power cuts or crowded clinics?"
 - the map, the largest object on the screen, with one example path drawn on it from the heat to a consequence, the path in words under it, and "Open the interactive map", the opening's one filled action
 - three named consequences (Lost wages, Power cuts, Crowded clinics); pointing at or focusing one draws its path and shows its sentence, with CSS alone. Lost wages is drawn at rest, so a phone and a page without a script always show one whole path
 - the search box, which hands what is typed to the header's search dialog and takes focus back when that dialog closes
@@ -53,14 +53,22 @@ The link always goes to `/my/`, carries the same counted name either way, shows 
 
 The bands as first published (12 December 2026):
 
-1. **Extreme heat in Asia**: the title (retitled from "wicked"; the story keeps that word one tap away), search, and the map itself, captured from the interactive map by `tools/home-map/render.js` (since 22 December 2026 as positions, `geometry.json`, drawn by `draw.js`) and inlined, every dot a link into `/story/`. The page loads no `data.js` or `script.js`.
+1. **Understanding extreme heat**: the title (retitled from "wicked"; the story keeps that word one tap away), search, and the map itself, captured from the interactive map by `tools/home-map/render.js` (since 22 December 2026 as positions, `geometry.json`, drawn by `draw.js`) and inlined, every dot a link into `/story/`. The page loads no `data.js` or `script.js`.
 2. **The scale of Common Shade**: the collections and their counts, the same list as the exit card (`tools/collections.js`).
 3. **Explore heat by sector**: the six lenses (`LENSES`), each with the wedge of the map it sits closest to (an editorial reading, drawn, not stated).
 4. **What can you do with it?**: Plan, Fund, Brief.
 5. **How far does the evidence go?**: the evidence map's studies by kind and the word-for-word source check, as charts with conclusion titles, sources and downloads; kinds of evidence are told apart by tints of ink, never ranked by colour.
 6. **Spend a day in the heat**: the eight hours, each opening its film in the story, then the whole story.
 
-Every number is read from data at build time. Presses on the homepage's doors are counted by GoatCounter under `home-…` names (`/privacy/` says so). `tools/check-home.js` fails when the map snapshot no longer matches the map's data (rerun the render script), a link has no page, or old addresses stop forwarding. The map's look is the brand: the same wedges, colours and dots everywhere it appears.
+Every number is read from data at build time. Presses on the homepage's doors are counted under `home-…` names ([visit counting](analytics.md); `/privacy/` says so). `tools/check-home.js` fails when the map snapshot no longer matches the map's data (rerun the render script), a link has no page, or old addresses stop forwarding. The map's look is the brand: the same wedges, colours and dots everywhere it appears.
+
+### The wider picture (29 December 2026)
+
+`#wider-picture`, the first band after the opening and its jump links, says how a warming planet reaches everyday life and hands the reader to the map and the evidence. It is not a second map or a second opening: no orange button, no motion, no script, no number.
+
+- **Words and gate.** `tools/planet-text.js` holds the words for the page and for `llms-full.txt`. Sourced lines are in `research/2026-12/planet-everyday/claims.js`; a line shows only when its terms were found (`data/inbox/2026-12-planet-everyday/`).
+- **The picture.** Five strands of HTML text under one drawn horizon, so the text is its own alternative. Each strand names the map consequences it follows, and the build stops when one of them, or a link between them, leaves the map. Joining them to the planet is the site's own synthesis, and the section says so.
+- **What it leaves out.** Temperature thresholds, dates and sensitivity figures; `research/2026-12/planet-everyday/dropped.md` says why. `tools/check-home.js` fails if a threshold is stated as settled, or if the own-synthesis line goes.
 
 ### Extending the homepage for Phase 5.3 (heat investment assessment and resilience finance)
 
@@ -86,7 +94,7 @@ When Phase 5.3 ships, update these, in this order, once each capability is live 
 4. **The menu**: place new pages in Act or Fund through `data/site/nav.json` (tier 2 on the hub page unless it replaces a tier 1 page) and `data/site/menu.json`; no new top-level section. `tools/check-nav-coverage.js` fails on a page in neither.
 5. **A new count**: only if a new collection has a figure the build records in `counts.json`; add it to `OPEN.counts`.
 6. **Checks**: extend `tools/check-heat-investment.js` and its UI check for the new parts. `tools/check-home.js` and `tools/check-home-opening-ui.js` read the registries, so they need no change unless the opening's shape changes.
-7. **Weight**: the homepage limit is 225,280 bytes (about 200 bytes to spare in December 2026), so new homepage words cost bytes. Prefer linking a capability through the existing task list to adding sentences.
+7. **Weight**: `tools/check-home.js` holds the page itself to 225,280 bytes, and `tools/check-weight.js` holds the page with its stylesheets and scripts to a compressed limit. The second is the tight one, so new homepage words cost bytes. Prefer linking a capability through the existing task list to adding sentences.
 
 ## December 2026: the story around the map
 
@@ -100,7 +108,7 @@ The owner's request, 22 December 2026. It replaces the five-colour opening descr
 
 ## November 2026: the opening (now the story's opening)
 
-The owner's request, November 2026. Moved here from CLAUDE.md word for word; CLAUDE.md keeps a short pointer. The styles are the last two blocks of `styles.css`, and the header fitting is in `tools/site-nav.js`.
+The styles are the last two blocks of `styles.css`, and the header fitting is in `tools/site-nav.js`.
 
 the homepage opening uses five colours only (`--ink`, `--canvas`, `--orange`, `--grey-500`, `--line`; secondary text on ink is canvas at 78%), the spacing scale `--s-1` to `--s-8` (4 to 64px) and the house type roles, with no gradients, glows or grain (the last block of styles.css). Its order puts the title, what "wicked" means, the promise and the two ways in on the first phone screen. In the header Signals is green (the owner's choice), the map is an ink outline and Start here is filled orange; the header fits itself to the space it has (`csn--f1` to `csn--f9` in `tools/site-nav.js`): a small script steps controls to icons and then into the menu sheet, in a fixed order, until the brand and the controls share one row, and the bar wraps to a second row rather than overlapping. The brand, Start here and Menu are never hidden; the brand box never shrinks below its words. Em-based media queries set the first-paint guess before the script runs; without JavaScript the header shows the section links (wrapping onto their own row on narrow screens). Below the opening, the display face is kept for the head of each story (`h2.story__h`) and the epilogue; folded-row, panel and text-version heads are Hanken bold 22, headings inside a section Hanken bold 18 in sentence case, and figures in the display face stay. Every homepage band is canvas except the opening, the role door and "happening today" (ink); each act opens with a 1px `--line-strong` rule and 64px of space, other bands with a hairline; stories have 48px of padding on phones and 64px wider (the second block from the end of styles.css).
 

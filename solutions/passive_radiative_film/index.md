@@ -1,11 +1,11 @@
 Title: Passive radiative-cooling film or laminate (emerging)
-Address: https://beattheheat.asia/solutions/passive_radiative_film/
-Updated: 2026-12-22
+Address: https://commonshade.asia/solutions/passive_radiative_film/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A solar-reflective, infrared-emitting film reduces solar absorption and radiates heat through the atmospheric window.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Passive cooling
+[Solutions library](https://commonshade.asia/solutions/) · Passive cooling
 
 # Passive radiative-cooling film or laminate (emerging)
 
@@ -53,7 +53,7 @@ Proposed, not committed: household or building owner for private installation; e
 
 Assess glare, product toxicity/disposal, worker access and tenant cost recovery. Direct coating operation needs no refrigerant, pump or water; manufacturing burdens still require assessment.
 
-**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://commonshade.asia/understand/cooling-trap/#tiers)
 
 Can people actually use this?
 
@@ -102,17 +102,17 @@ Use US case only as a materials/durability learning route; do not import its cos
 
 **Uncertain:** Independent occupied-house effectiveness, multi-season humid performance, lifecycle cost and complete programme evaluation are not verified.
 
-Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
+Related practical actions: [Homes](https://commonshade.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://commonshade.asia/practical/#practical-work) · [Schools and childcare](https://commonshade.asia/practical/#practical-schools)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_radiative_film)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=passive_radiative_film)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [School and childcare](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/passive_radiative_film/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/passive_radiative_film/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

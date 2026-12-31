@@ -1,11 +1,11 @@
 Title: Night-time and round-the-clock outreach with heat escalation
-Address: https://beattheheat.asia/solutions/nonphysical_night_outreach/
-Updated: 2026-12-22
+Address: https://commonshade.asia/solutions/nonphysical_night_outreach/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Extend outreach beyond daytime openings and connect people to an accessible overnight protection route.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Plans, work and money
+[Solutions library](https://commonshade.asia/solutions/) · Plans, work and money
 
 # Night-time and round-the-clock outreach with heat escalation
 
@@ -131,19 +131,19 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The sleepless-nights loop](https://beattheheat.asia/story/#loop-sleep)
+On the map, it can help break: [The sleepless-nights loop](https://commonshade.asia/story/#loop-sleep)
 
-Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Homes](https://beattheheat.asia/practical/#practical-homes)
+Related practical actions: [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods) · [Homes](https://commonshade.asia/practical/#practical-homes)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=nonphysical_night_outreach)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=nonphysical_night_outreach)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/nonphysical_night_outreach/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/nonphysical_night_outreach/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

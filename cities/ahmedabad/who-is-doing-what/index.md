@@ -1,6 +1,6 @@
 Title: Ahmedabad: who is doing what about heat?
-Address: https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/
-Updated: 2026-12-22
+Address: https://commonshade.asia/cities/ahmedabad/who-is-doing-what/
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Who is working on heat in Ahmedabad, what they are doing, what can be used and what is still only planned: 5 activities, announced money and open questions, each checked against its source.
@@ -23,7 +23,7 @@ A city teamThe 2017 pilot shows what a first cool roof season involved: who pain
 
 A worker organisationThe heat insurance is a working example of paying for a lost day of work without a claim form. [Heat insurance for women in informal work](#ahm-insurance)
 
-Also on Common Shade: [Ahmedabad: heat today, heat over time and plans](https://beattheheat.asia/cities/ahmedabad/) · [Organisations working on extreme heat](https://beattheheat.asia/heat-network/) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/) · [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/?q=Ahmedabad) · [Signals](https://beattheheat.asia/signals/)
+Also on Common Shade: [Ahmedabad: heat today, heat over time and plans](https://commonshade.asia/cities/ahmedabad/) · [Organisations working on extreme heat](https://commonshade.asia/heat-network/) · [Heat Tool Finder](https://commonshade.asia/heat-tools/) · [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/?q=Ahmedabad) · [Signals](https://commonshade.asia/signals/)
 
 ## Who is doing what
 
@@ -295,7 +295,7 @@ Not known
 - How many roofs the initiative has coated since 2019, when NRDC gave a figure of over 100.
 - How many women hold the heat insurance, and the total paid out.
 
-[Website](https://www.mahilahousingtrust.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Mahila%20Housing%20Trust)
+[Website](https://www.mahilahousingtrust.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=Mahila%20Housing%20Trust)
 
 Sources: [WHO Foundation: In India, a Plan to Beat the Heat Is Saving Lives, 2024](https://www.who.foundation/post/in-india-a-plan-to-beat-the-heat-is-saving-lives) · [Down To Earth: Beyond the thermometer: Ahmedabad uses cool roofs, misting bus stops and heat insurance for climate resilience, 2025](https://www.downtoearth.org.in/climate-change/beyond-the-thermometer-ahmedabad-uses-cool-roofs-misting-bus-stops-heat-insurance-for-climate-resilience)
 
@@ -315,7 +315,7 @@ Not known
 
 - Its current role in the city's plan.
 
-[Website](https://www.nrdc.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Natural%20Resources%20Defense%20Council%20(NRDC)%2C%20India%20programme)
+[Website](https://www.nrdc.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=Natural%20Resources%20Defense%20Council%20(NRDC)%2C%20India%20programme)
 
 Sources: [NRDC: New Cool Roof Programs in India: Ahmedabad (Part 2), 2019](https://www.nrdc.org/bio/anjali-jaiswal/new-cool-roof-programs-india-ahmedabad-part-2)
 
@@ -333,7 +333,7 @@ Not known
 
 - Its current role in the plan and in evaluating it was not read for this profile.
 
-[Website](https://iiphg.edu.in/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Indian%20Institute%20of%20Public%20Health%20Gandhinagar)
+[Website](https://iiphg.edu.in/) · [In the heat network](https://commonshade.asia/heat-network/?q=Indian%20Institute%20of%20Public%20Health%20Gandhinagar)
 
 Sources: [NRDC: New Cool Roof Programs in India: Ahmedabad (Part 2), 2019](https://www.nrdc.org/bio/anjali-jaiswal/new-cool-roof-programs-india-ahmedabad-part-2)
 
@@ -341,7 +341,7 @@ Sources: [NRDC: New Cool Roof Programs in India: Ahmedabad (Part 2), 2019](https
 
 Public bodies with responsibilities that touch heat in the city, under their current names. Older names are kept for older records.
 
-- **Ahmedabad Municipal Corporation** (AMC): Leads the Heat Action Plan, first launched in 2013, and the city's cool roof programme. [In the heat network](https://beattheheat.asia/heat-network/?q=Ahmedabad%20Municipal%20Corporation)
+- **Ahmedabad Municipal Corporation** (AMC): Leads the Heat Action Plan, first launched in 2013, and the city's cool roof programme. [In the heat network](https://commonshade.asia/heat-network/?q=Ahmedabad%20Municipal%20Corporation)
 
 Sources: [WHO Foundation: In India, a Plan to Beat the Heat Is Saving Lives, 2024](https://www.who.foundation/post/in-india-a-plan-to-beat-the-heat-is-saving-lives) · [NRDC: New Cool Roof Programs in India: Ahmedabad (Part 2), 2019](https://www.nrdc.org/bio/anjali-jaiswal/new-cool-roof-programs-india-ahmedabad-part-2)
 
@@ -362,15 +362,15 @@ Open questions, stated as gaps in what the sources show, not as failures of any 
 
 Organisations and activities identified in public sources, read on 28 November 2026. It is not a complete list of everyone working on heat in Ahmedabad, and no organisation was contacted.
 
-12 of 12 claims passed the source check, last run 9 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
+12 of 12 claims passed the source check, last run 21 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
 
 Sources were found by web search in English; local-language sources were not searched systematically. Where a source could not be read, nothing rests on it.
 
-The research matrix and the claims are published as files: [research matrix](https://beattheheat.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://beattheheat.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://beattheheat.asia/research/2026-11/city-ecosystems/confirmed.json).
+The research matrix and the claims are published as files: [research matrix](https://commonshade.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://commonshade.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://commonshade.asia/research/2026-11/city-ecosystems/confirmed.json).
 
 ### Correct or add to this profile
 
-Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://beattheheat.asia/corrections/) · [Join Common Shade](https://beattheheat.asia/join/)
+Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://commonshade.asia/corrections/) · [Join Common Shade](https://commonshade.asia/join/)
 
 ---
-Human edition: https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/ahmedabad/who-is-doing-what/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

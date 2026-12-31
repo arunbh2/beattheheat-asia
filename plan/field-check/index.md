@@ -1,11 +1,11 @@
 Title: What to check on the ground
-Address: https://beattheheat.asia/plan/field-check/
-Updated: 2026-12-22
+Address: https://commonshade.asia/plan/field-check/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Prepare a short field visit for a place, a group of people and a decision: what the map tells you, what it cannot, three questions to take, a printable field sheet and a record of what changed after the visit.
 
-[Act](https://beattheheat.asia/act/) · [Plan a response](https://beattheheat.asia/plan/)
+[Act](https://commonshade.asia/act/) · [Plan a response](https://commonshade.asia/plan/)
 
 # What to check on the ground
 
@@ -237,8 +237,8 @@ Before summer. Before the hottest day. After a loss.
 Picture a vendor at her stall through one hot season. It is an illustrative situation, not a place where all three of these are known to work together. Three kinds of protection could reach her, at three different times, and each is a different question with its own evidence.
 
 - **Before summer.** Prevention: is there shade over the stall when the sun is hottest and people are there? (this page)
-- **Before the hottest day.** Forecast-based action: once a forecast is out, can anyone authorise, release and deliver help before the heat arrives? [Can anyone act before the heat arrives?](https://beattheheat.asia/plan/investment/warnings/#act-in-time)
-- **After a loss.** Financial protection: if the heat costs her a week's takings, would the cover she holds pay, and when? [Would the protection pay when the loss occurs?](https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/#pay-when)
+- **Before the hottest day.** Forecast-based action: once a forecast is out, can anyone authorise, release and deliver help before the heat arrives? [Can anyone act before the heat arrives?](https://commonshade.asia/plan/investment/warnings/#act-in-time)
+- **After a loss.** Financial protection: if the heat costs her a week's takings, would the cover she holds pay, and when? [Would the protection pay when the loss occurs?](https://commonshade.asia/paying-when-heat-strikes/insurance/tools/#pay-when)
 
 The three are kept apart on purpose: shade is not a payout, a payout is not early action, and early action is not compensation.
 
@@ -326,7 +326,7 @@ Responsible body | Market office or city? | Hospital or city? | School or educat
 Maintenance | Who mends it after the wind? | Whose budget line? | Who waters the trees in the holidays? |
 Recheck | Same hour, next hot week? | Same hour, next hot week? | Same hour, next hot week? |
 
-[Open a blank sheet to print](https://beattheheat.asia/print/heat-check-waiting-in-the-sun/) · [Work out how much of a space is in shade](#shade-time)
+[Open a blank sheet to print](https://commonshade.asia/print/heat-check-waiting-in-the-sun/) · [Work out how much of a space is in shade](#shade-time)
 
 ## After the visit
 
@@ -336,7 +336,7 @@ Prepare a field sheet above to record what you saw, heard, measured or read.
 
 ## Six questions for the investment note
 
-These travel to [the note](https://beattheheat.asia/plan/investment/note/) in Assess a heat investment when you send the field sheet there.
+These travel to [the note](https://commonshade.asia/plan/investment/note/) in Assess a heat investment when you send the field sheet there.
 
 - What evidence justifies investigating this place, and who may be missing?
 
@@ -384,7 +384,7 @@ This tool prepares a visit; it does not assess a place, rate a plan, certify any
 
 ## What the evidence connects
 
-About [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/)
+About [Public shade structures, sails and market/queue canopies](https://commonshade.asia/solutions/passive_public_shade_structures/)
 
 ### The record's evidence rests on one field trial in Pathum Thani, Thailand, comparing trial shade structures built to imitate street market shelters with tree canopies.
 
@@ -392,14 +392,14 @@ Compared with the unshaded condition, the reduction in mean radiant temperature 
 
 **What it does not show.** One place, two seasons, 2 m by 2 m trial canopies on a parking lot (the record's own limitation), not a working market; not a general result.
 
-Two seasons of the field trial, as the study reports. Source: [A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate](https://www.mdpi.com/2071-1050/14/8/4653), Sustainability (MDPI), 2022; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-m01/).
+Two seasons of the field trial, as the study reports. Source: [A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate](https://www.mdpi.com/2071-1050/14/8/4653), Sustainability (MDPI), 2022; abstract. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/ev4a-m01/).
 
-Which kinds of shade have been tried, and with what limits? [Public shade structures in the solutions library](https://beattheheat.asia/solutions/passive_public_shade_structures/)
+Which kinds of shade have been tried, and with what limits? [Public shade structures in the solutions library](https://commonshade.asia/solutions/passive_public_shade_structures/)
 
 ## Where to go next
 
-- Is the plan a tank, a fodder bank, a food business or a pump?[Ask whether it would work here](https://beattheheat.asia/plan/will-it-work-here/)
-- Did someone on the visit describe a change?[Talk through what has changed](https://beattheheat.asia/what-is-changing/)
+- Is the plan a tank, a fodder bank, a food business or a pump?[Ask whether it would work here](https://commonshade.asia/plan/will-it-work-here/)
+- Did someone on the visit describe a change?[Talk through what has changed](https://commonshade.asia/what-is-changing/)
 
 ---
-Human edition: https://beattheheat.asia/plan/field-check/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/plan/field-check/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

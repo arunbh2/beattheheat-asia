@@ -1,7 +1,4 @@
-/* Common Shade: refreshes "Heat and El Niño in the news" on a city page (words: tools/city-news-text.js). The page
-   already shows the copy saved at build time; when a reader nears the section, this asks raw.githubusercontent.com for
-   the latest file (feeds/cities/<id>.json, refreshed every six hours), then the copy on the site, and keeps the saved
-   copy with a note if neither answers. Titles are shown as published, never translated. */
+// Common Shade: city news (docs/maintaining/places.md, "Script notes")
 (function () {
   "use strict";
   var box = document.querySelector("[data-city-news]"), W = window.CN_WORDS;
@@ -26,7 +23,6 @@
       .then(function (f) { if (!f || !Array.isArray(f.items)) throw new Error("empty"); show(f); })
       .catch(function () { status.innerHTML = esc(W.failed.replace("{date}", saved)) + tail; });
   }
-  // ask only when the reader nears the section, to spare data on slow connections
   if ("IntersectionObserver" in window) {
     var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); refresh(); } }, { rootMargin: "400px" });
     io.observe(box);

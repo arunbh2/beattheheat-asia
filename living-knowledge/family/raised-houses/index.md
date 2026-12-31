@@ -1,11 +1,11 @@
 Title: Raised houses: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/family/raised-houses/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/family/raised-houses/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Houses lifted on posts or stilts, with air moving underneath. Common across humid and flood-prone places; roof form and openings decide how hot upper rooms get.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/) · Family
+[Living Knowledge](https://commonshade.asia/living-knowledge/) · Family
 
 # Raised houses
 
@@ -15,7 +15,7 @@ One idea, many placesA family groups local versions of one idea so places can le
 
 ## Compared across places
 
-- Analogue [Vernacular stilt houses](https://beattheheat.asia/living-knowledge/stilt-house/) and [Simalungun traditional houses](https://beattheheat.asia/living-knowledge/simalungun-house/)**What matches:** Both are traditional or vernacular raised timber houses in Indonesia, measured indoors and outdoors.
+- Analogue [Vernacular stilt houses](https://commonshade.asia/living-knowledge/stilt-house/) and [Simalungun traditional houses](https://commonshade.asia/living-knowledge/simalungun-house/)**What matches:** Both are traditional or vernacular raised timber houses in Indonesia, measured indoors and outdoors.
 
 **What differs:** Palu's study reports peak temperatures by room; the Simalungun abstract reports comfort without numbers. Central Sulawesi versus North Sumatra; climates and house forms differ.
 
@@ -23,7 +23,7 @@ One idea, many placesA family groups local versions of one idea so places can le
 
 Common Shade's comparison of the two records' own fields and sources.
 
-- Analogue [Traditional Bugis raised houses in South Sulawesi](https://beattheheat.asia/living-knowledge/bugis-raised-houses/) and [Vernacular stilt houses](https://beattheheat.asia/living-knowledge/stilt-house/)**What matches:** Both are raised timber houses in Sulawesi, measured indoors in hot and humid weather.
+- Analogue [Traditional Bugis raised houses in South Sulawesi](https://commonshade.asia/living-knowledge/bugis-raised-houses/) and [Vernacular stilt houses](https://commonshade.asia/living-knowledge/stilt-house/)**What matches:** Both are raised timber houses in Sulawesi, measured indoors in hot and humid weather.
 
 **What differs:** The Bugis study measured 18 houses and found roof form, orientation and ceiling height mattered; the Palu record rests on one vernacular stilt house. Neither compares the houses with brick or concrete homes built nearby.
 
@@ -31,7 +31,7 @@ Common Shade's comparison of the two records' own fields and sources.
 
 Common Shade's comparison of the two records' own fields and sources.
 
-- Analogue [Traditional Malay houses on stilts in Pontian](https://beattheheat.asia/living-knowledge/malay-raised-houses/) and [Openings, eaves and stilts of the bahay kubo](https://beattheheat.asia/living-knowledge/bahay-kubo-strategies/)**What matches:** Both lift lightweight homes off the ground and rely on large openings and eaves for air and shade.
+- Analogue [Traditional Malay houses on stilts in Pontian](https://commonshade.asia/living-knowledge/malay-raised-houses/) and [Openings, eaves and stilts of the bahay kubo](https://commonshade.asia/living-knowledge/bahay-kubo-strategies/)**What matches:** Both lift lightweight homes off the ground and rely on large openings and eaves for air and shade.
 
 **What differs:** In Pontian, two traditional houses were measured and indoor air was warmer than outdoors most of the day; the bahay kubo results are mostly simulated, for low-income housing. The Malay study points to open windows or fans for air movement; the bahay kubo study finds openings matter most of all the strategies.
 
@@ -41,9 +41,9 @@ Common Shade's comparison of the two records' own fields and sources.
 
 ## Where to go next
 
-- How do passive cooling and air conditioning compare?[Read the cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- How do passive cooling and air conditioning compare?[Read the cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/family/raised-houses/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/family/raised-houses/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

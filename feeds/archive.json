@@ -2,6 +2,13 @@
  "note": "Every item that has appeared on /news/. Built by tools/archive-news.js.",
  "news": [
   {
+   "title": "HCMC's brief year-end chill to give way to another heatwave",
+   "url": "https://e.vnexpress.net/news/news/environment/hcmc-s-brief-year-end-chill-to-give-way-to-another-heatwave-5161408.html",
+   "via": "VnExpress International",
+   "date": "2026-12-29T05:58:07Z",
+   "place": "Vietnam"
+  },
+  {
    "title": "Hot weather persists in Ho Chi Minh City as Xmas around the corner",
    "url": "https://e.vnexpress.net/news/news/environment/hot-weather-persists-in-ho-chi-minh-city-as-xmas-around-the-corner-5156063.html",
    "via": "VnExpress International",
@@ -242,6 +249,38 @@
  ],
  "research": [
   {
+   "title": "Effects of heat stress on physiological responses, sport-specific performance, and cognition in basketball players: a narrative review",
+   "url": "https://europepmc.org/article/PMC/PMC13918355",
+   "journal": "Frontiers in physiology",
+   "date": "2026-12-30",
+   "firstAuthor": "Li Z",
+   "preprint": false
+  },
+  {
+   "title": "Interactive and joint associations of ambient temperature and PM₂.₅ with daily stroke counts: a 12-year time-series study in Heze, China",
+   "url": "https://europepmc.org/article/PMC/PMC13917586",
+   "journal": "Frontiers in public health",
+   "date": "2026-12-30",
+   "firstAuthor": "Ren X",
+   "preprint": false
+  },
+  {
+   "title": "Detection and Attribution of Anthropogenic and Natural Influences on Compound Heatwave–Drought Events Over Bangladesh",
+   "url": "https://doi.org/10.21203/rs.3.rs-11777328/v1",
+   "journal": "Preprint",
+   "date": "2026-12-24",
+   "firstAuthor": "Laskor MAH",
+   "preprint": true
+  },
+  {
+   "title": "Effects of mild heat stress on the levels of Sirt1, HSP70 and Caspase-9 in primary cultures of mouse cerebrocortical neurons.",
+   "url": "https://doi.org/10.1016/j.jtherbio.2026.104664",
+   "journal": "Journal of thermal biology",
+   "date": "2026-12-23",
+   "firstAuthor": "Shivsharan DY",
+   "preprint": false
+  },
+  {
    "title": "When Water Is Medicine: Time-to-Harm and Preparedness for Rehabilitation Patients in Conflict and Extreme Heat.",
    "url": "https://doi.org/10.1017/dmp.2026.10526",
    "journal": "Disaster medicine and public health preparedness",
@@ -264,6 +303,14 @@
    "date": "2026-12-22",
    "firstAuthor": "Sohail R",
    "preprint": true
+  },
+  {
+   "title": "Heat stress-induced male reproductive impairment: Protective role of resveratrol through NF-κB/Nrf2 regulation.",
+   "url": "https://doi.org/10.1016/j.jtherbio.2026.104663",
+   "journal": "Journal of thermal biology",
+   "date": "2026-12-22",
+   "firstAuthor": "Roy P",
+   "preprint": false
   },
   {
    "title": "Nondirected Para-Selective C─H Olefination of Phenol Derivatives Promoted by N-Ac-Gly-OH Ligand at Ambient Temperature.",
@@ -471,6 +518,14 @@
    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
    "date": "2026-12-11",
    "firstAuthor": "Soundarya Soundararajan",
+   "preprint": false
+  },
+  {
+   "title": "Characterization of the Apis cerana cerana heat shock protein DnaJC2 and its responses following heat stress exposure.",
+   "url": "https://doi.org/10.3389/fphys.2026.2024993",
+   "journal": "Frontiers in physiology",
+   "date": "2026-12-11",
+   "firstAuthor": "Li G",
    "preprint": false
   },
   {
@@ -882,11 +937,27 @@
    "preprint": false
   },
   {
+   "title": "Supplementation of N-Carbamylglutamate Enhances Semen Quality, Supra-, Marginal, and Intra-Testicular Hemodynamics, Seminal Plasma Markers, and Hormonal Profile in Male Camels (Camelus dromedarius) Under Heat Stress Conditions",
+   "url": "https://europepmc.org/article/PMC/PMC13910524",
+   "journal": "Veterinary sciences",
+   "date": "2026-12-01",
+   "firstAuthor": "Abdelnaby E",
+   "preprint": false
+  },
+  {
    "title": "Unequal exposure to sustained extreme heat amplifies life-related urban CO&lt;sub&gt;2&lt;/sub&gt; emissions worldwide.",
    "url": "https://doi.org/10.1016/j.ese.2026.100791",
    "journal": "Environmental science and ecotechnology",
    "date": "2026-11-28",
    "firstAuthor": "Wu T",
+   "preprint": false
+  },
+  {
+   "title": "Rice Chloroplast Genome Diversity and Transcriptional Responses to Heat Stress",
+   "url": "https://europepmc.org/article/PMC/PMC13904314",
+   "journal": "Genes",
+   "date": "2026-11-28",
+   "firstAuthor": "Zhang W",
    "preprint": false
   },
   {
@@ -2227,5 +2298,5 @@
    "preprint": false
   }
  ],
- "updated": "2026-12-23T06:18:34.376Z"
+ "updated": "2026-12-30T23:39:35.403Z"
 }

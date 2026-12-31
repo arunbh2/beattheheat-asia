@@ -10,10 +10,11 @@
    only when its headlines change, so the job commits nothing on a quiet run. If GDELT fails, the last
    headlines stay. Plain fetch, no key, no package.   node tools/fetch-city-news.js [--dry-run] */
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), OUT = path.join(ROOT, "feeds", "cities");
 const { names } = require("./city-names.js");
-const UA = "CommonShade-city-news/1.0 (+https://beattheheat.asia/news/)";
+const UA = "CommonShade-city-news/1.0 (+" + ORIGIN.SITE + "/news/)";
 const KEEP_DAYS = 14, MAX = 12, GROUPS = 5;
 
 // heat or El Niño, in English and in the covered cities' languages (words the main newspapers use in headlines)

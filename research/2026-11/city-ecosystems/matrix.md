@@ -1,8 +1,8 @@
 # City heat ecosystems (nine cities): research matrix
 
 Researched 28 November 2026 from public sources only, found by web search in English; no organisation was contacted.
-On 9 December 2026 Singapore, Bangkok and Jakarta were added and Delhi and Mumbai deepened, following `plan-2026-12.md`
-(the research playbook); their claims came from the modules in `add-2026-12/`, merged into `claims.json`.
+On 9 December 2026 Singapore, Bangkok and Jakarta were added and Delhi and Mumbai deepened;
+their claims came from the modules in `add-2026-12/`, merged into `claims.json`.
 Every claim the pages use is in `claims.json`; `confirmed.json` lists those whose words were all found on their
 source by `verify-sources.yml` (batch `2026-11-city-ecosystems`); `dropped-after-check.json` lists the rest.
 

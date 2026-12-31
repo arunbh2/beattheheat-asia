@@ -12,7 +12,7 @@
 const fs = require("fs");
 const path = require("path");
 const ROOT = path.join(__dirname, "..");
-const M = require("../my/core.js");
+const M = require("../my/core.js"), ORIGIN = require("./site-origin.js");
 const J = f => JSON.parse(fs.readFileSync(path.join(ROOT, f), "utf8"));
 
 function data() {
@@ -65,6 +65,9 @@ module.exports = function buildMy({ page, write, V }) {
         <li><a href="/opportunities/">Find a call or tender</a><span>Keep listings and searches, and see their deadlines here.</span></li>
       </ul>
       <p class="my-quiet"><a href="/plan/">Open or start a plan</a></p>`;
+  // while the site moves, the words say which way the file goes; a browser keeps each address's saves apart
+  const MOVE = ORIGIN.MOVED ? `<p class="my-note"><strong>Saved something at ${ORIGIN.ID_HOST}?</strong> Common Shade moved to ${ORIGIN.HOST}, and a browser keeps what you saved at each address apart. <a href="${ORIGIN.ID}/saved-work/">Get your backup from the earlier address</a>, then restore it here.</p>`
+    : `<p class="my-note"><strong>Common Shade is moving to commonshade.asia.</strong> A browser keeps what you saved at each address apart, so what is here will not follow by itself. Download a backup before the move, then restore it on this page at the new address.</p>`;
   const sec = (id, h, inner, extra = "") => `<section class="my-sec" id="${id}" aria-labelledby="${id}-h"${extra}><h2 class="my-h" id="${id}-h">${h}</h2>${inner}</section>`;
   const body = `<div class="my">
   <header class="pg-hero"><div class="container"><p class="eyebrow">Your workspace</p><h1 class="pg-h1">My Common Shade</h1>
@@ -90,6 +93,11 @@ module.exports = function buildMy({ page, write, V }) {
         <p class="my-status" role="status" data-my-week-status></p>
       </div>`, " hidden data-js")}
     ${sec("manage", "Manage what is saved", `<div data-my-manage></div>`, " hidden data-js")}
+    ${sec("backup", "Back up everything saved here", `<p class="my-muted">One file with all of it: your plan, workbooks, shortlists and saved items. Use it to move to another browser or device, or to keep a copy. It holds what you wrote, so treat it as private. It is made and opened in this browser and sent nowhere.</p>
+      ${MOVE}<div data-backup data-core="/my/backup-core.js?v=${V}" data-ui="/my/backup-ui.js?v=${V}"><div data-backup-found></div>
+      <p class="my-acts"><button type="button" class="my-btn my-btn--go" data-backup-make disabled>Download a backup</button><label class="my-btn my-file">Restore from a backup<input type="file" accept="application/json,.json" data-backup-open></label></p>
+      <div data-backup-preview hidden></div><p class="my-status" role="status" data-backup-status></p></div>
+      <p class="my-quiet">Choices kept for one tab only, such as the solutions you are comparing, are not in the file.</p>`, " hidden data-js")}
     ${sec("transfer", "Move saved references", `<p class="my-muted">A file of references only: the kind and the name of each saved item and search. It holds no plan, no notes and nothing you typed.</p>
       <p class="my-acts"><button type="button" class="my-btn" data-my-export>Download saved references</button><label class="my-btn my-file">Open saved references<input type="file" accept="application/json,.json" data-my-import></label></p>
       <div data-my-preview hidden></div><p class="my-status" role="status" data-my-transfer-status></p>`, " hidden data-js")}

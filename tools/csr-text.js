@@ -9,7 +9,7 @@
 // Common Shade's reading of the line's own words, used by the tool to pick lines for a proposal.
 "use strict";
 const G = require("./source-gate.js");
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 
 // a source already checked in an earlier batch keeps that id
 const ALIAS = {};

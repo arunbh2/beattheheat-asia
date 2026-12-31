@@ -11,7 +11,7 @@
           ["Vicious cycles", "/story/#loops", "Find where cycles can break"],
           ["City profiles", "/cities/", "Explore heat in your city", "cities"],
           ["The wet-bulb wall", "/wet-bulb-wall/", "See how humidity changes risk"],
-          ["Heat futures", "/heat-futures/", "Explore possible futures for Asia"]
+          ["Heat futures", "/heat-futures/", "Explore possible futures, city by city"]
         ] },
         { "h": "Who and what is affected", "rows": [
           ["Who heat hits hardest", "/who-is-at-risk/", "See who has fewer choices"],
@@ -41,7 +41,7 @@
           ["Markets and street vendors", "/market-heat/", "Protect workers without losing earnings"],
           ["Construction sites", "/construction-heat/", "Examine exposure on building sites"],
           ["Brick kilns", "/kiln-heat/", "Understand heat around kiln work"],
-          ["Workplace heat law", "/act/workplace-heat-law/", "Compare worker protections across Asia"]
+          ["Workplace heat law", "/act/workplace-heat-law/", "Compare worker protections by country"]
         ] }
       ],
       "situations": { "h": "Try a situation", "rows": [

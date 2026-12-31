@@ -950,6 +950,21 @@
    "notes": []
   },
   {
+   "record": "learning_questions:q-warning-results-elsewhere",
+   "sourceHash": "9e222bc3fd31a140",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
    "record": "learning_questions:q-waste-heat",
    "sourceHash": "3df3f945808b96b3",
    "state": "unresolved",

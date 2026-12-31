@@ -1,6 +1,6 @@
 Title: Solar-powered agricultural cold storage · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/cases/storage/
-Updated: 2026-12-22
+Address: https://commonshade.asia/fund/heat-finance-lab/cases/storage/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > How will the cold room be paid for? An illustrative teaching case with invented figures: the setting, the model, stress tests, ways to pay and who carries the cost.
@@ -15,7 +15,7 @@ Educational pilot. No independent professional review has taken place yet. Educa
 
 Illustrative practice · Fictional setting. Every figure is an invented exercise.
 
-[Open this case in the workspace](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=storage) [Download its files](https://beattheheat.asia/fund/heat-finance-lab/downloads/#storage)
+[Open this case in the workspace](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=storage) [Download its files](https://commonshade.asia/fund/heat-finance-lab/downloads/#storage)
 
 ## The case in brief
 
@@ -193,7 +193,7 @@ Move the case to a village solar mini-grid. Households and shops replace farmers
 
 ## Where to go next
 
-- Where does heat enter a crop's journey to market?[Follow food from seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
+- Where does heat enter a crop's journey to market?[Follow food from seed to plate](https://commonshade.asia/understand/food-and-agriculture/)
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/cases/storage/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/cases/storage/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

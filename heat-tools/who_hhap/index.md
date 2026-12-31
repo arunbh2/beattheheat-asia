@@ -1,5 +1,5 @@
 Title: WHO Heat–Health Action Plans Guidance (2026): Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/who_hhap/
+Address: https://commonshade.asia/heat-tools/who_hhap/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ Public documentation reviewed
 **Important limit:** Developed for WHO Europe and adaptable elsewhere; local law, climate and institutional roles need checking.
 
 [View source / access information](https://www.who.int/kazakhstan/publications/i/item/9789289062930)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=who_hhap#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=who_hhap#compare)
 
 ## What decision it helps with
 
@@ -89,12 +89,12 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## Illustrative workflows it appears in
 
-- [An Indian city preparing its heat plan](https://beattheheat.asia/heat-tools/#path-india-city)
-- [I need to prepare for El Niño-related seasonal risk](https://beattheheat.asia/heat-tools/#path-enso-season)
+- [An Indian city preparing its heat plan](https://commonshade.asia/heat-tools/#path-india-city)
+- [I need to prepare for El Niño-related seasonal risk](https://commonshade.asia/heat-tools/#path-enso-season)
 
 ## What to do next
 
-Carry what you learn into [Plan a response](https://beattheheat.asia/plan/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Plan a response](https://commonshade.asia/plan/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/who_hhap/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/who_hhap/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

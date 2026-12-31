@@ -1,11 +1,11 @@
 Title: Walk the kiln together
-Address: https://beattheheat.asia/kiln-heat/worksheet/
-Updated: 2026-12-22
+Address: https://commonshade.asia/kiln-heat/worksheet/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A one-page printable heat check for kiln workers, families, owners and local services: six quick checks, a protection check before any change, and three steps for the next 30 days.
 
-[← Back to Heat at brick kilns](https://beattheheat.asia/kiln-heat/#worksheet) ·
+[← Back to Heat at brick kilns](https://commonshade.asia/kiln-heat/#worksheet) ·
 
 # Walk the kiln together: a heat check for kiln workers, families, owners and local services
 
@@ -38,11 +38,11 @@ Action we want to try | Who at the kiln leads | Who else needs to agree or help 
 2. | | | |
 3. | | | |
 
-Adapted from Common Shade, Heat at brick kilns. Free to copy, translate and print with your own organisation's name, under CC BY 4.0. Source: beattheheat.asia/kiln-heat/
+Adapted from Common Shade, Heat at brick kilns. Free to copy, translate and print with your own organisation's name, under CC BY 4.0. Source: commonshade.asia/kiln-heat/
 
 ## Where to go next
 
-- Planning a visit before money is committed?[Prepare a short field visit](https://beattheheat.asia/plan/field-check/)
+- Planning a visit before money is committed?[Prepare a short field visit](https://commonshade.asia/plan/field-check/)
 
 ---
-Human edition: https://beattheheat.asia/kiln-heat/worksheet/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/kiln-heat/worksheet/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

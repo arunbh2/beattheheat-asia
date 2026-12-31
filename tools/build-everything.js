@@ -7,7 +7,7 @@
    Run by tools/build-static.js, or alone: node tools/build-everything.js */
 "use strict";
 const fs = require("fs"), path = require("path"), vm = require("vm");
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE;
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") +
   ";Object.assign(this,{CONSEQUENCES,LOOPS,LEVERS,ORGANISATIONS,HEATWAVES,GUIDE})", ctx);
@@ -30,7 +30,7 @@ const TOP = `<form method="dialog" class="csx__x-form"><button class="csx__x" ar
 const HTML = `<div class="csx__side">
 <div class="csx__art"><img data-src="/images/common-shade-banner.svg" alt="" width="1200" height="300"></div>
 <div class="csx__side-in"><p class="csx__k">Before you go</p><h2 class="csx__h" id="csx-h">Everything Common Shade covers</h2>
-<p class="csx__p">One free, open evidence base on extreme heat in South and Southeast Asia. All of it, in one place.</p>
+<p class="csx__p">One free, open evidence platform on extreme heat, with every collection in one place.</p>
 <a class="csx__map" href="/story/#explore" data-csx-map><picture><source type="image/webp" data-srcset="/images/map-preview.webp"><img data-src="/images/map-preview.jpg" alt="" width="520" height="500"></picture><span><b>Open the map <span aria-hidden="true">→</span></b><small>${n(D.CONSEQUENCES.length)} consequences of heat, and how one leads to the next</small></span></a>
 <div class="csx__ways"><a class="csx__sig" href="/signals/?from=exit">Signals: which way heat policy is moving</a><a class="csx__grow" href="/growing/?from=exit#canopy" data-csx-grow><svg class="csx__grow-i" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 12c2-6 16-6 18 0" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 12v8M12 16l-4 4M12 16l4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span data-csx-grow-l>Watch Common Shade grow</span></a><a class="csx__join" href="/join/">Help build Common Shade</a></div></div></div>
 <div class="csx__groups">${GROUPS.map(g => `<section class="csx__g csx__g--${g.id}" aria-labelledby="csx-${g.id}"><h3 class="csx__gh" id="csx-${g.id}">${esc(g.name)}</h3><ul>${g.items.map(([num, what, rest, href]) =>

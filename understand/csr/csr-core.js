@@ -57,7 +57,7 @@
     return [`${D.words.checklist.title}: ${r.action}, ${r.country}`, "", D.note, "", ...r.checks.map(box)].join("\n");
   }
 
-  // ---------- Phase 2 of briefs/csr-100x-prompt.md: the workbook ----------
+  // ---------- Phase 2: the workbook ----------
   // the reader's own figures: a number of zero or more, or null (empty or not a number); no defaults, no conversion
   // fill a word template: "Year {n}" with { n: 2 }; the words travel to the page as data, so they hold no functions
   const fill = (t, o) => String(t).replace(/\{(\w+)\}/g, (m, k) => k in o ? o[k] : m);

@@ -1,11 +1,11 @@
 Title: Tree shade, airflow and water for mothers and newborns in coastal Kilifi: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/kilifi-mothers-shade/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/kilifi-mothers-shade/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > In a hot, dry season on Kenya's coast, pregnant and postpartum women rested on mats under trees, took their babies into shade on the advice of mothers-in-law, opened windows, bathed and drank cold water. Some slept outdoors at night, where mosquito nets cannot be used. Women coul
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Tree shade, airflow and water for mothers and newborns in coastal Kilifi
 
@@ -25,7 +25,7 @@ Women described five strategies: reducing clothing, seeking outdoor shade and fr
 
 **Heat type**: Coastal humid heat, Heat with drought or flooding
 
-**Family**: [Shade in shared spaces](https://beattheheat.asia/living-knowledge/family/shared-shade/)
+**Family**: [Shade in shared spaces](https://commonshade.asia/living-knowledge/family/shared-shade/)
 
 **Knowledge category**: Local adaptation. Everyday practices women describe, some taught by mothers-in-law; the source does not call them traditional.
 
@@ -95,11 +95,11 @@ Where: Discussion, 4.4. Source: [Frontiers in Global Women's Health: Left to cop
 
 From claim: A woman said she takes her mat and rests under a tree because inside the house the body feels as if it is burning.
 
-- Women and girls The source shows limits for this group [Condition: who does the household work and care](https://beattheheat.asia/living-knowledge/conditions/#household)Expectations about modesty, women's domestic workloads and newborn care limited how women could cool themselves.
+- Women and girls The source shows limits for this group [Condition: who does the household work and care](https://commonshade.asia/living-knowledge/conditions/#household)Expectations about modesty, women's domestic workloads and newborn care limited how women could cool themselves.
 
 From claim: Expectations about modesty, women's domestic workloads and appropriate newborn care constrained women's coping.
 
-- Women and girls The source names what lets this group use it [Condition: who does the household work and care](https://beattheheat.asia/living-knowledge/conditions/#household) [Condition: water, toilets and privacy](https://beattheheat.asia/living-knowledge/conditions/#sanitation)Women could protect themselves and their babies better when partners and mothers-in-law shared water collection, housework and childcare.
+- Women and girls The source names what lets this group use it [Condition: who does the household work and care](https://commonshade.asia/living-knowledge/conditions/#household) [Condition: water, toilets and privacy](https://commonshade.asia/living-knowledge/conditions/#sanitation)Women could protect themselves and their babies better when partners and mothers-in-law shared water collection, housework and childcare.
 
 From claim: Women were better able to protect themselves and their infants when male partners and mothers-in-law shared water collection, household work and childcare.
 
@@ -129,29 +129,29 @@ Each line comes from one of this record's checked claims. A group not listed her
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Make sure heat plans name pregnant women, infants and carers, with services, not only advice.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Make sure heat plans name pregnant women, infants and carers, with services, not only advice.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Keep clinics and Anganwadi centres cool and staffed in heat.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Keep clinics and Anganwadi centres cool and staffed in heat.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Design kitchens and care spaces that stay cooler.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Design kitchens and care spaces that stay cooler.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Give carers flexibility in heat.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Give carers flexibility in heat.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Follow official guidance (for example exclusive breastfeeding for infants under six months); take reported remedies seriously as a reason to talk, not as treatment.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Follow official guidance (for example exclusive breastfeeding for infants under six months); take reported remedies seriously as a reason to talk, not as treatment.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Teach families heat warning signs with health services.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Teach families heat warning signs with health services.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Trees around homes and shared spaces](https://beattheheat.asia/living-knowledge/trees-shade/)
+- Analogue [Trees around homes and shared spaces](https://commonshade.asia/living-knowledge/trees-shade/)
 **What matches:** Both rest on shade from trees near the home as one of the few cooling options households have.
 
 **What differs:** In coastal Kilifi, the source follows pregnant and postpartum women and newborns; the Asian record concerns trees and shade more generally. Kilifi's sources name scarce trees, short water and malaria risk when people move outdoors at night.
@@ -160,7 +160,7 @@ Each link says what matches, what differs, and what to test before learning from
 
 Common Shade's comparison of the two records' own fields and sources.
 
-- Contrast [Sleeping on the floor or outdoors on hot nights](https://beattheheat.asia/living-knowledge/sleeping-cool/)
+- Contrast [Sleeping on the floor or outdoors on hot nights](https://commonshade.asia/living-knowledge/sleeping-cool/)
 **What matches:** Both describe people moving to sleep outdoors or on the ground when rooms are too hot at night.
 
 **What differs:** In Kilifi, sleeping outdoors meant mosquito nets could not be used, and health workers advised against it; the Indian sources record sleeping outdoors or on the floor without a malaria risk being reported. Kilifi's source also names night-time safety for women.
@@ -176,8 +176,8 @@ Common Shade's comparison of the two records' own fields and sources.
 
 ## Related on Common Shade
 
-- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees) (solutions library: performance evidence)
-- [Care through heat](https://beattheheat.asia/care-through-heat/)
+- [Street trees and retained mature canopy](https://commonshade.asia/solutions/#passive_street_trees) (solutions library: performance evidence)
+- [Care through heat](https://commonshade.asia/care-through-heat/)
 
 ## Sources
 
@@ -189,13 +189,13 @@ Qualitative study with interviews, focus groups and key informants. Rabai and Ka
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes); [Coastal setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000223/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes); [Coastal setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000223/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/kilifi-mothers-shade/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/kilifi-mothers-shade/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,6 +1,6 @@
 # Assess a heat investment: maintainer spec
 
-`/plan/investment/` (Phase 5.2, December 2026; Act, tier 2). Five connected capabilities that help a team check a proposed heat investment before it is built. The visitor-facing method is `/plan/investment/method/`; the capability manifest for Phase 5A is `docs/phase-5a-capabilities.md`. Research log and milestones: `research/2026-12/heat-investment/LOG.md`.
+`/plan/investment/` (Phase 5.2, December 2026; Act, tier 2). Five connected capabilities that help a team check a proposed heat investment before it is built. The visitor-facing method is `/plan/investment/method/`.
 
 ## Files
 

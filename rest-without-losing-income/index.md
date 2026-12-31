@@ -1,6 +1,6 @@
 Title: Rest without losing income
-Address: https://beattheheat.asia/rest-without-losing-income/
-Updated: 2026-12-21
+Address: https://commonshade.asia/rest-without-losing-income/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > What would make advice to stop working possible to follow? Pay, permission, targets, care and travel for vendors, day-wage, home-based and agricultural workers, with water, toilets and dignity at work.
@@ -44,7 +44,7 @@ What would make advice to stop working possible to follow?
 - Implementer or industry report In a rapid survey in May 2024, BRAC found rickshaw pullers, electric rickshaw drivers and street vendors in urban Bangladesh unable to work their usual hours in the heat; pedal rickshaw pullers worked an average of two hours less a day, a 22% loss in income. (What participants reported) [BRAC (BRAC USA)](https://www.bracusa.org/news/life-in-a-heatwave-what-its-like-and-what-we-need-to-do/), 2024
 - Implementer or industry report Workplace heat stress cost Sri Lanka the equivalent of over 120,000 more full-time jobs in 2023 than in an average year of the reference period, the ILO estimates, nearly half of them in agriculture; the brief points to regulated work-rest cycles and access to cooling. These are modelled estimates. (Modelled result) [International Labour Organization](https://www.ilo.org/sites/default/files/2026-10/SriLanka_Factsheet.pdf), 2026
 - Implementer or industry report Sugarcane workers measured over the 2023 harvest in Thailand's Nakhon Sawan Province worked in unsafe heat, against international occupational guidelines, for 73% of working time in the cooler months and 91% in the hottest period, Naresuan University and the University of Manchester report; fewer stalks were cut per hour as heat rose, which means lower income for workers paid by output. (Measured result) [Naresuan University and The University of Manchester](https://www.bmh.manchester.ac.uk/stories/protecting-thailand-sugarcane-workers/)
-- Implementer or industry report In Gaibandha and Lalmonirhat, farmers working outdoors with little shade or cooling lose productivity and labour capacity in the heat, and with them crop yields, a 2025 study for Concern Worldwide found from a survey of 576 people, focus groups and interviews. (What participants reported) [Concern Worldwide (study by Associates for Innovative Research and Development)](https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf), 2025
+- Implementer or industry report In Gaibandha and Lalmonirhat, farmers working outdoors with little shade or cooling lose productivity and labour capacity in the heat, and with them crop yields, a 2025 study for Concern Worldwide found from a survey of 576 people, focus groups and interviews. (What participants reported) [Concern Worldwide (study by Associates for Innovative Research and Development, funded by the Z Zurich Foundation as part of the Zurich Climate Resilience Alliance)](https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf), 2025
 - Implementer or industry report In Gandhinagar, 59% of construction workers reported heat-related symptoms in summer against 41% in winter, and salt-pan workers in Tamil Nadu exposed to high heat had 2.3 times the odds of reporting ill health, India Water Portal reports from a landscape review of heat and health in India; for daily-wage workers, a break can mean lost income. (What participants reported) [India Water Portal](https://www.indiawaterportal.org/climate-change/rethinking-indias-heat-action-plans-protect-people-workers-and-livestock), 2026
 - Implementer or industry report HERA (Heat Resilience Action, formerly Climate Resilience for All) built the Women's Climate Shock Insurance and Livelihood Initiative with the Self-Employed Women's Association (SEWA) and the All India Disaster Mitigation Institute: when heat passes a set threshold, insurance pays out directly to enrolled women, and at lower but still dangerous temperatures small cash transfers help cover lost income. HERA reports that record heat in May 2024 triggered the first insurance payments, to 92% of participants, and that every member received a one-time cash payment. HERA's own figures. (What participants reported) [HERA (Heat Resilience Action)](https://heranow.org/case-studies/india/), 2026
 - Implementer or industry report CGAP's case study of SEWA's heat insurance describes the 2024-25 season as covering 50,000 women across 22 districts in Gujarat, Rajasthan and Maharashtra, co-designed and funded by SEWA and HERA, with payouts after two consecutive days of extreme heat at district thresholds between 41.6°C and 46.1°C; payouts came in 17 of the 22 districts and reached around 92 percent of insured women. CGAP credits HERA with a catalytic role in turning early pilot learning into more responsive protection, and says SEWA's Climate Welfare Facility draws on that collaboration. (What participants reported) [CGAP](https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf), 2026
@@ -105,14 +105,14 @@ Source: [C40 Cities, How cities can support workers in extreme heat (2026)](http
 
 Source: [International Labour Organization, Addressing the impacts of extreme heat through social protection (2026)](https://www.ilo.org/resource/article/addressing-impacts-extreme-heat-through-social-protection)
 
-[Open a blank sheet to print](https://beattheheat.asia/print/heat-check-paid-break/) · [What the law says where you work](https://beattheheat.asia/act/workplace-heat-law/)
+[Open a blank sheet to print](https://commonshade.asia/print/heat-check-paid-break/) · [What the law says where you work](https://commonshade.asia/act/workplace-heat-law/)
 
 ## Arrangements that make rest possible
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules) Paid rest, adjusted targets and schedules negotiated with workers, with shade, water and sanitation.**Watch for:** Protections work only when workers can use them. In Hong Kong, some outdoor cleaners given cooling vests were stopped from wearing them because the vests covered a company logo; in Cambodia, researchers found workers whose unions had bargained over heat exposure better protected, as Oxfam America reports.
-- [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) Income support or cash when heat stops work; forecast-triggered help arrives before the heat.**Watch for:** A payout trigger set too high can pay nothing: the first year of a heat insurance scheme for informal women workers in India paid nothing for that reason, until the threshold was redesigned.
-- [Social protection floors](https://beattheheat.asia/actions/#socialprotection) Basic income security that keeps households above the line between one hot season and the next.
-- [Anticipatory action](https://beattheheat.asia/actions/#anticipatory) Release money and act on the forecast, before the heatwave peaks, instead of paying for the emergency afterwards.
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules) Paid rest, adjusted targets and schedules negotiated with workers, with shade, water and sanitation.**Watch for:** Protections work only when workers can use them. In Hong Kong, some outdoor cleaners given cooling vests were stopped from wearing them because the vests covered a company logo; in Cambodia, researchers found workers whose unions had bargained over heat exposure better protected, as Oxfam America reports.
+- [Income protection in heatwaves](https://commonshade.asia/actions/#heatcash) Income support or cash when heat stops work; forecast-triggered help arrives before the heat.**Watch for:** A payout trigger set too high can pay nothing: the first year of a heat insurance scheme for informal women workers in India paid nothing for that reason, until the threshold was redesigned.
+- [Social protection floors](https://commonshade.asia/actions/#socialprotection) Basic income security that keeps households above the line between one hot season and the next.
+- [Anticipatory action](https://commonshade.asia/actions/#anticipatory) Release money and act on the forecast, before the heatwave peaks, instead of paying for the emergency afterwards.
 
 Read carefully
 
@@ -120,7 +120,7 @@ Read carefully
 - Proposed payment schemes are not entitlements until they exist in law or contract.
 - Employers and, in supply chains, buyers carry responsibilities that community solidarity does not replace.
 
-Solutions that include earnings protection: [Solutions library, filtered](https://beattheheat.asia/solutions/?eq=v-earnings&eqs=any#passive). Confidential reporting: [filtered](https://beattheheat.asia/solutions/?eq=v-reporting&eqs=any#passive).
+Solutions that include earnings protection: [Solutions library, filtered](https://commonshade.asia/solutions/?eq=v-earnings&eqs=any#passive). Confidential reporting: [filtered](https://commonshade.asia/solutions/?eq=v-reporting&eqs=any#passive).
 
 ## Water, toilets and dignity
 
@@ -146,7 +146,7 @@ Walking, waiting at stops, queues and crowded transport, often with children or 
 
 ## Agricultural work and the cotton value chain
 
-From growing and harvesting to sorting, loading, ginning and processing, tasks are shared out unevenly, and so is control over pay. Taking part in the work is not the same as owning or controlling the income from it. [Heat from field to factory](https://beattheheat.asia/cotton-and-heat/) follows cotton task by task, and [Heat inside factories](https://beattheheat.asia/factory-heat/) picks up the story indoors.
+From growing and harvesting to sorting, loading, ginning and processing, tasks are shared out unevenly, and so is control over pay. Taking part in the work is not the same as owning or controlling the income from it. [Heat from field to factory](https://commonshade.asia/cotton-and-heat/) follows cotton task by task, and [Heat inside factories](https://commonshade.asia/factory-heat/) picks up the story indoors.
 
 ### What we know, and what we do not
 
@@ -170,4 +170,4 @@ From growing and harvesting to sorting, loading, ginning and processing, tasks a
 Not the same thing: a cooler room and better health; a service being open and people being able to use it; a warning sent and protective action taken; a committee seat and a say in decisions; reported symptoms and a diagnosis; an association and a cause.
 
 ---
-Human edition: https://beattheheat.asia/rest-without-losing-income/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/rest-without-losing-income/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

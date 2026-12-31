@@ -11,7 +11,7 @@
 (function () {
   "use strict";
   var P = function () { return window.CS_PLAN; };
-  var ID = /^[A-Za-z0-9_-]{1,80}$/, MAX = 3, SITE = "https://beattheheat.asia";
+  var ID = /^[A-Za-z0-9_-]{1,80}$/, MAX = 3, SITE = "https://commonshade.asia";
   var esc = function (t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var stop = function (t) { return String(t || "").trim().replace(/[.?!:;,]+$/, ""); };
   var dot = function (t) { var s = String(t || "").trim(); return /[.?!]$/.test(s) ? s : s + "."; };
@@ -312,8 +312,7 @@
     var b = nb(), st4 = b && b.querySelector(".cp-brief__st");
     if (t.hasAttribute("data-fr-copy")) {
       var txt = noteText(model());
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { if (st4) st4.textContent = "Decision note copied."; }, function () { if (st4) st4.textContent = "Could not copy. Use “Print or save PDF” instead."; });
-      else if (st4) st4.textContent = "Could not copy. Use “Print or save PDF” instead.";
+      (window.CSCopy ? CSCopy(txt) : Promise.reject()).then(function () { if (st4) st4.textContent = "Decision note copied."; }, function () { if (st4) st4.textContent = "Could not copy. Use “Print or save PDF” instead."; });
       return;
     }
     if (t.hasAttribute("data-fr-print")) {

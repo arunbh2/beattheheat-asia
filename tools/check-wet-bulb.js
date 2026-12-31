@@ -9,6 +9,7 @@
 //      no survival times or safe-line wording; canonical without parameters; links to and from the Heat Tool Finder
 //   node tools/check-wet-bulb.js
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const W = require("../wet-bulb-wall/wetbulb-core.js"), A = require("../wet-bulb-wall/weather-adapter.js"), HS = require("./heat-interactives-sources.js");
@@ -51,7 +52,7 @@ ok(/latitude=10,-5&longitude=70,100/.test(A.url(CITIES)) && !/key=|apikey/i.test
 
 // ---- 3. the page ----
 const html = fs.readFileSync(path.join(ROOT, "wet-bulb-wall", "index.html"), "utf8"), text = html.replace(/<!--csn-->[\s\S]*?<!--\/csn-->/g, "").replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, "").replace(/<[^>]+>/g, " ");
-ok(/<title>The wet-bulb wall · Common Shade<\/title>/.test(html) && /<link rel="canonical" href="https:\/\/beattheheat\.asia\/wet-bulb-wall\/">/.test(html), "title and a canonical URL without parameters");
+ok(/<title>The wet-bulb wall · Common Shade<\/title>/.test(html) && new RegExp(String.raw`<link rel="canonical" href="https:\/\/${ORIGIN.HOST_RE}\/wet-bulb-wall\/">`).test(html), "title and a canonical URL without parameters");
 ok(/<svg class="wbw-svg"[\s\S]*?<path class="wbw-c"/.test(html), "the chart and its contours are in the HTML, without JavaScript");
 ok(/It does not predict an individual’s survival or establish safe working conditions/.test(text), "the qualification is visible near the top");
 ok(!/\bWBGT\b[^.]*\b(is|=)\s*\d/.test(text) && /cannot be calculated from temperature and humidity alone/.test(text), "no WBGT is calculated, and the page says why");
@@ -62,7 +63,7 @@ ok(HS.passed("wolf2023") === /data-ov="young-minact"/.test(html), "the Wolf et a
 ok((html.match(/data-ov="[a-z-]+" hidden/g) || []).length >= 1, "overlays are off by default");
 const ht = fs.readFileSync(path.join(ROOT, "heat-tools", "index.html"), "utf8");
 ok(ht.includes('href="/wet-bulb-wall/"') && ht.includes('href="/heat-futures/"'), "the Heat Tool Finder links to both interactives");
-ok(fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8").includes("<loc>https://beattheheat.asia/wet-bulb-wall/</loc>"), "the sitemap lists the page");
+ok(fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8").includes("<loc>" + ORIGIN.SITE + "/wet-bulb-wall/</loc>"), "the sitemap lists the page");
 ok(/wet-bulb wall ask Open-Meteo/.test(fs.readFileSync(path.join(ROOT, "privacy", "index.html"), "utf8")), "the privacy page names this page's Open-Meteo request");
 console.log(bad ? `wet-bulb check: ${bad} failing` : "wet-bulb check passed: calculation against CoolProp, physics, synthetic weather records, page wording and sources");
 process.exit(bad ? 1 : 0);

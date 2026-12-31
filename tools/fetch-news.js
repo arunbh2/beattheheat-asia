@@ -10,7 +10,9 @@
    Keeps only headlines about heat, leaves out ones framed around politics or conflict, and merges with the
    last run so the feed holds about two weeks. Each source's outcome is written into the file. If every
    source fails, the file is left as it was and a warning is raised in the Actions log. */
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
+const { strip } = require("./contact-details.js"); // a source's error message can quote a contact address, and feeds/news.json is public
 const OUT = path.join(__dirname, "..", "feeds", "news.json");
 const SOUTH = ["India", "Bangladesh", "Nepal", "Sri Lanka", "Pakistan", "Bhutan", "Maldives"];
 const SOUTHEAST = ["Cambodia", "Indonesia", "Philippines", "Singapore", "Thailand", "Vietnam", "Malaysia", "Myanmar", "Laos", "Timor-Leste"];
@@ -45,7 +47,7 @@ const FEEDS = [
   { name: "UN News, climate", url: "https://news.un.org/feed/subscribe/en/news/topic/climate-change/feed/rss.xml", country: null },
   { name: "ReliefWeb", url: "https://reliefweb.int/updates/rss.xml?search=heat%20wave", country: null },
 ];
-const KEEP_DAYS = 14, MAX = 60, UA = "Mozilla/5.0 (compatible; Common Shade news feed; +https://beattheheat.asia/)";
+const KEEP_DAYS = 14, MAX = 60, UA = "Mozilla/5.0 (compatible; Common Shade news feed; +" + ORIGIN.SITE + "/)";
 
 const key = t => t.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().slice(0, 70);
 const clean = t => String(t || "").replace(/\s+/g, " ").trim();
@@ -61,8 +63,8 @@ function fromGdelt(articles) {
 async function gdelt() {
   const url = "https://api.gdeltproject.org/api/v2/doc/doc?" + new URLSearchParams({ query: QUERY, mode: "ArtList", maxrecords: "150", timespan: "7d", format: "json", sort: "DateDesc" });
   const r = await fetch(url, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(25000) });
-  const text = await r.text(); if (!r.ok) throw new Error(`HTTP ${r.status}: ${text.slice(0, 120)}`);
-  let j; try { j = JSON.parse(text); } catch (e) { throw new Error(`GDELT replied: ${text.slice(0, 200).replace(/\s+/g, " ")}`); }
+  const text = await r.text(); if (!r.ok) throw new Error(`HTTP ${r.status}: ${strip(text).slice(0, 120)}`);
+  let j; try { j = JSON.parse(text); } catch (e) { throw new Error(`GDELT replied: ${strip(text).slice(0, 200).replace(/\s+/g, " ")}`); }
   return fromGdelt(j.articles);
 }
 
@@ -140,4 +142,4 @@ async function main() {
 }
 
 if (require.main === module) main();
-module.exports = { build, fromGdelt, fromFeed, FEEDS, QUERY };
+module.exports = { build, attempt, gdelt, fromGdelt, fromFeed, FEEDS, QUERY };

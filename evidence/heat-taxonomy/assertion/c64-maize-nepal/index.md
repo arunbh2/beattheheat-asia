@@ -1,17 +1,17 @@
 Title: Heat-tolerant maize was studied in a survey of 404 farm households in… · Heat Taxonomy
-Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-maize-nepal/
+Address: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-maize-nepal/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Heat-tolerant maize was studied in a survey of 404 farm households in Nepal's Terai, comparing growers with non-growers.
 
-[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://commonshade.asia/evidence/heat-taxonomy/#edition)
 
 Evidence statement
 
 # Heat-tolerant maize was studied in a survey of 404 farm households in Nepal's Terai, comparing growers with non-growers.
 
-[Heat-tolerant crop variety](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000232/) was studied in [Impact of adoption of heat-stress tolerant maize hybrid on yield and profitability: evidence from Terai region of Nepal](https://doi.org/10.3389/fsufs.2023.1101717) (Frontiers in Sustainable Food Systems, 2023).
+[Heat-tolerant crop variety](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000232/) was studied in [Impact of adoption of heat-stress tolerant maize hybrid on yield and profitability: evidence from Terai region of Nepal](https://doi.org/10.3389/fsufs.2023.1101717) (Frontiers in Sustainable Food Systems, 2023).
 
 **Subject**: CS-C-000232
 
@@ -43,15 +43,15 @@ The ID and URI stay the same in every edition. A change to the statement's words
 
 **URI**: https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-maize-nepal
 
-**This page**: [https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-maize-nepal/](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-maize-nepal/)
+**This page**: [https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-maize-nepal/](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-maize-nepal/)
 
 ## How to cite this statement
 
-Common Shade (2026). Evidence statement c64-maize-nepal. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-maize-nepal/
+Common Shade (2026). Evidence statement c64-maize-nepal. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-maize-nepal/
 
 ## If something here is wrong
 
-Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://beattheheat.asia/corrections/).
+Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://commonshade.asia/corrections/).
 
 ---
-Human edition: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-maize-nepal/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-maize-nepal/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

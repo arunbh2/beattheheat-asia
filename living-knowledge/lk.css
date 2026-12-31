@@ -2,13 +2,13 @@
    colour tokens in styles.css; only layout specific to this section lives here. Motion: press feedback only (scale 0.97,
    160ms ease-out), hover only on fine pointers, the comparison tray fades in; nothing moves under reduced motion. Evidence
    chips use neutral fills so no kind of evidence looks like a grade; an author's interpretation carries a caution tint. */
-.lk { --lk-ease: cubic-bezier(0.23, 1, 0.32, 1); padding-block: var(--s-5, 24px) var(--s-7, 48px); }
+.lk { padding-block: var(--s-5, 24px) var(--s-7, 48px); }
 .lk-intro { max-width: 70ch; font-size: var(--fs-18); line-height: 1.55; }
 .lk-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 0 var(--s-5, 24px); }
 .lk-nav a { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; font-size: var(--fs-14); line-height: 1.4; }
 .lk-nav a[aria-current="page"] { background: var(--ink); color: #fff; border-color: var(--ink); }
 .lk-ways { list-style: none; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
-.lk-ways a { display: flex; flex-direction: column; gap: 4px; padding: var(--pad-compact); border: 1px solid var(--line); border-radius: var(--r-md); background: #fff; color: var(--ink); text-decoration: none; min-height: 44px; transition: transform 160ms var(--lk-ease), border-color 160ms var(--lk-ease); }
+.lk-ways a { display: flex; flex-direction: column; gap: 4px; padding: var(--pad-compact); border: 1px solid var(--line); border-radius: var(--r-md); background: #fff; color: var(--ink); text-decoration: none; min-height: 44px; transition: transform 160ms var(--ease-out), border-color 160ms var(--ease-out); }
 .lk-ways a span { color: var(--grey-700); font-size: var(--fs-14); line-height: 1.5; }
 .lk-more { font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
 .lk-filters { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); margin-block: var(--s-4, 16px); padding: var(--pad-std); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--sand-50); }
@@ -38,15 +38,7 @@
 .lk-chip--cond::after { content: ""; position: absolute; inset: -6px -2px; }
 ul.lk-chips { list-style: none; padding: 0; }
 .lk-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 8px; }
-.lk-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border: 1px solid var(--line-strong); border-radius: 999px; background: #fff; color: var(--ink); font: inherit; font-size: var(--fs-14); line-height: 1.4; font-weight: 700; text-decoration: none; cursor: pointer;
-  transition: transform 160ms var(--lk-ease), background-color 160ms var(--lk-ease); -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
-.lk-btn:active { transform: scale(0.97); }
-.lk-btn[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
-.lk-btn:disabled { opacity: .5; cursor: not-allowed; transform: none; }
-.lk-btn--go { background: var(--orange); border-color: var(--orange); color: var(--ink); }
 @media (hover: hover) and (pointer: fine) {
-  .lk-btn:hover:not(:disabled) { background: var(--canvas); }
-  .lk-btn--go:hover { background: var(--orange); filter: brightness(1.05); }
   .lk-ways a:hover { border-color: var(--line-strong); transform: translateY(-1px); }
 }
 .lk-none { padding: var(--pad-std); border: 1px dashed var(--line-strong); border-radius: var(--r-md); }
@@ -85,12 +77,12 @@ ul.lk-chips { list-style: none; padding: 0; }
 .lk-why, .lk-limit { font-size: var(--fs-14); line-height: 1.5; }
 .lk-stakelist { padding-left: 1.2em; display: grid; gap: 14px; }
 .lk-tray { position: sticky; bottom: 12px; z-index: 5; margin-top: var(--s-5, 24px); padding: var(--pad-compact); border: 1px solid var(--line-strong); border-radius: var(--r-lg); background: #fff; box-shadow: 0 6px 24px rgba(22, 32, 43, .14);
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; transition: opacity 200ms var(--lk-ease), transform 200ms var(--lk-ease); }
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out); }
 .lk-tray p { margin: 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 @starting-style { .lk-tray:not([hidden]) { opacity: 0; transform: translateY(8px); } }
 @media (prefers-reduced-motion: reduce) {
-  .lk-btn, .lk-ways a, .lk-tray { transition: opacity 120ms linear; }
-  .lk-btn:active, .lk-ways a:hover { transform: none; }
+  .lk-ways a, .lk-tray { transition: opacity 120ms linear; }
+  .lk-ways a:hover { transform: none; }
   @starting-style { .lk-tray:not([hidden]) { transform: none; } }
 }
 @media print {

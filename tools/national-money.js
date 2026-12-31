@@ -1,6 +1,5 @@
 // Common Shade: how public money can reach a heat action, for the national workbook (/plan/national/), the country
-// pages' "Heat resilience, stage by stage", the print sheets, llms-full.txt and the partner API. The brief is
-// briefs/national-workbook-100x-prompt.md (Phases 1 and 2).
+// pages' "Heat resilience, stage by stage", the print sheets, llms-full.txt and the partner API.
 //   country(slug)  the country's lines from data/national/money.json, each gated through tools/source-gate.js found():
 //                  a line shows only when every term it names was found; the rest are held and named
 //   cofog()        Common Shade's COFOG reading per lever, shown only once Eurostat's manual passed with its names

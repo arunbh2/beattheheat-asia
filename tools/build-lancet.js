@@ -10,7 +10,7 @@
    ========================================================== */
 "use strict";
 const fs = require("fs"), path = require("path");
-const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia", SLUG = "lancet-countdown-2026";
+const ROOT = path.join(__dirname, ".."), SITE = require("./site-origin.js").SITE, SLUG = "lancet-countdown-2026";
 const REFS = JSON.parse(fs.readFileSync(path.join(ROOT, "research", "2026-10", SLUG, "references.json"), "utf8"));
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const ext = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${t}<span class="visually-hidden"> (opens in a new tab)</span></a>`;

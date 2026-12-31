@@ -1,6 +1,6 @@
 Title: Copernicus ERA5-HEAT: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/era5/
-Updated: 2026-12-22
+Address: https://commonshade.asia/heat-tools/era5/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Copernicus ERA5-HEAT (Copernicus / ECMWF) helps you analyse heat exposure. Important limit: Reanalysis is not a local measurement; outdoor grid estimates do not describe indoor rooms or specific workloads.
@@ -16,7 +16,7 @@ Public documentation reviewed
 **Important limit:** Reanalysis is not a local measurement; outdoor grid estimates do not describe indoor rooms or specific workloads.
 
 [View source / access information](https://cds.climate.copernicus.eu/datasets/derived-utci-historical?tab=overview)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=era5#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=era5#compare)
 
 ## What decision it helps with
 
@@ -89,11 +89,11 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [Build protection](https://beattheheat.asia/build/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Build protection](https://commonshade.asia/build/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Universal Thermal Climate Index (UTCI)](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000024/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Universal Thermal Climate Index (UTCI)](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000024/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/era5/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/era5/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

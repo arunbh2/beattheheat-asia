@@ -1,6 +1,6 @@
 Title: How heat insurance works: Heat insurance
-Address: https://beattheheat.asia/paying-when-heat-strikes/insurance/how-it-works/
-Updated: 2026-12-22
+Address: https://commonshade.asia/paying-when-heat-strikes/insurance/how-it-works/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > The terms, the people involved, how money moves, where it fails, and what a funder, a regulator or a community organisation can ask. Beginner explanations first; the technical detail sits in the folds.
@@ -76,7 +76,7 @@ A teaching example
 
 Imagine a cover that pays 500 (in a fictional currency) when the daily maximum temperature at one named station reaches 42 °C or more on 3 consecutive days, with 100 more for each extra day, up to 1,000 a season. A run of 4 such days pays 600. A run of 2 days pays nothing, however hard those days were. A heatwave that reaches 43 °C in town but 41 °C at the station pays nothing. A woman who worked indoors under a tin roof at 45 °C is not measured at all.
 
-Teaching example: invented numbers to show how a rule works. Not a product, a threshold anyone uses, or a price. [Try the rules in the trigger explorer](https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/#trigger)
+Teaching example: invented numbers to show how a rule works. Not a product, a threshold anyone uses, or a price. [Try the rules in the trigger explorer](https://commonshade.asia/paying-when-heat-strikes/insurance/tools/#trigger)
 
 ## Basis risk: when payments and losses do not match
 
@@ -109,7 +109,7 @@ Basis risk is the gap between what the index measures and what people lose. It c
 - Run a complaints process that can review a missed event
 - Choose a different instrument where basis risk stays high
 
-[See basis risk in a teaching example](https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/#basis)
+[See basis risk in a teaching example](https://commonshade.asia/paying-when-heat-strikes/insurance/tools/#basis)
 
 ## Is a dataset fit to settle a contract?
 
@@ -161,7 +161,7 @@ Physical adaptation and paid rest | Shade, cooling, water, paid breaks | People 
 
 When a two- or three-year grant ends, someone has to pay: the people insured, an employer or buyer, a government through long-term subsidy, or a blend. Each choice changes who can afford to stay covered. Grants, premium subsidies, insured limits, capital and actual payouts are different kinds of money and are never added into one total.
 
-[Compare financing routes](https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/#financing)
+[Compare financing routes](https://commonshade.asia/paying-when-heat-strikes/insurance/tools/#financing)
 
 ## Equity and consumer protection
 
@@ -199,9 +199,9 @@ Common Shade's summary of the documented record, not a recommendation of any pro
 
 ## Where to go next
 
-- What has to be in place before rest during heat is an option?[Read about rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+- What has to be in place before rest during heat is an option?[Read about rest without losing income](https://commonshade.asia/rest-without-losing-income/)
 
 A payout is a contract term being met, not evidence of health or welfare results.
 
 ---
-Human edition: https://beattheheat.asia/paying-when-heat-strikes/insurance/how-it-works/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/paying-when-heat-strikes/insurance/how-it-works/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

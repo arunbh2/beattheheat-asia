@@ -22,8 +22,7 @@
   }
   function say(t) { const el = out.querySelector("[data-csr-said]"); if (el) el.textContent = t; }
   function copy(text, done) {
-    if (!navigator.clipboard) { say(W.nocopy); return; }
-    navigator.clipboard.writeText(text).then(() => say(done), () => say(W.nocopy));
+    (window.CSCopy ? CSCopy(text) : Promise.reject()).then(() => say(done), () => say(W.nocopy));
   }
   function save(name, text) {
     try {

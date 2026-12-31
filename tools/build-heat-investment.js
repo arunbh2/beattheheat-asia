@@ -7,14 +7,14 @@
 // source only once found() confirms the terms; a row whose source did not pass shows as Common Shade's design choice.
 //   page({ page, write })   all routes, called by tools/build-pages.js
 //   md(SITE)                the llms-full.txt section
-//   capabilities()          the capability manifest (also written to docs/phase-5a-capabilities.md by this builder)
+//   capabilities()          the capability manifest
 "use strict";
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const T = require("./heat-investment-text.js"), H = require("../plan/investment/review-core.js"), G = require("./source-gate.js");
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const V = () => (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 
 // ---------- method gate ----------
 function trace(list) {

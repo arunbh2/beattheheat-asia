@@ -1,17 +1,18 @@
 #!/usr/bin/env node
-// Common Shade: renders the one link-preview image every page shares, images/share-systems-map.jpg (1200 x 630).
+// Common Shade: renders the one link-preview image every page shares, images/share-systems-map-3.jpg (1200 x 630).
 // It is a capture of the real systems map from the built homepage, never a redrawing: the same dots, links, rings and
 // break markers, with the small consequence labels hidden (they cannot be read at preview size) and the whole circle
 // in view. card.html holds the words and layout around it. Deterministic: the map's own fixed layout, a fixed viewport,
 // no live data on the map. Re-run only as a deliberate change (platforms cache previews, and the file name is the cache
 // key: change the name in data/site/share.json "image" if the picture changes a lot).
 //   python3 -m http.server 8765 &   then   node tools/share-image/render.js [http://localhost:8765/]
-// Needs the network for the card's Google Fonts (Anton, Hanken Grotesk), the fonts the site itself uses.
+// The card uses the site's own fonts (/fonts/), from the same local server. images/share-systems-map.jpg and images/share-systems-map-2.jpg are the earlier
+// pictures, kept because platforms and older posts still ask for it.
 "use strict";
 const { chromium } = require(process.env.PW || "playwright");
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..", ".."), BASE = process.argv[2] || "http://localhost:8765/";
-const OUT = path.join(ROOT, "images", "share-systems-map.jpg");
+const OUT = path.join(ROOT, "images", "share-systems-map-3.jpg");
 (async () => {
   const b = await chromium.launch();
   // 1. the map, from the homepage, at twice the size it is shown on the card
@@ -30,6 +31,7 @@ const OUT = path.join(ROOT, "images", "share-systems-map.jpg");
   // 2. the card around it
   const c = await b.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
   const html = fs.readFileSync(path.join(__dirname, "card.html"), "utf8").replace('src="MAP_SRC"', 'src="data:image/png;base64,' + map.toString("base64") + '"');
+  await c.goto(BASE.replace(/\/?$/, "/") + "robots.txt");   // on the site's address, so its fonts load
   await c.setContent(html, { waitUntil: "networkidle" }); await c.evaluate(() => document.fonts.ready);
   // the smallest file that keeps the map's lines clean, and well under the platforms' limits (WhatsApp is the strictest)
   let q = 86, buf;

@@ -10,13 +10,13 @@
 // ranked, no person is named, and nothing here is financial, legal, regulatory or investment advice.
 "use strict";
 const G = require("./source-gate.js");
-const SITE = "https://beattheheat.asia";
+const SITE = require("./site-origin.js").SITE;
 
 // a document on the owner's lists already checked in an earlier batch keeps that id
 const ALIAS = { "fin-2024-swissre-sewa-payout": "hi-a-sr-women-workers" };
 const id = s => ALIAS[s] || s;
 // o.key names a line; o.over names the line a primary-text line replaces, once its own terms are found (the pattern of
-// tools/esg-workplace-text.js, Phase 2 of briefs/new-pages-100x-prompt.md); until then the earlier line stays
+// tools/esg-workplace-text.js, Phase 2); until then the earlier line stays
 const C = (text, terms, src, o = {}) => ({ text, terms, src: [].concat(src).map(id), key: o.key || null, over: o.over || null });
 // a table row: cells the site writes, then the line (the last cell) with its gate
 const R = (cells, text, terms, src, o) => Object.assign(C(text, terms, src, o), { cells });
@@ -100,7 +100,7 @@ PF.SECTIONS = [
     C("The same study examined 891 projects under the Bangladesh Climate Change Trust.",
       ["Data on 891 projects under the Bangladesh Climate Change Trust"], "pub-2025-tib-bd-climate-governance"),
     ...SE_AT("public-finance", "flows"),
-  ] },
+  ], go: [["/heat-economic-risk/#benefit-figure", "How to read a benefit figure before it goes into a budget note"], ["/plan/#money-to-people", "From money spent to people protected"]] },
   { id: "procurement", h: "Buying cooling at public scale", lede: "Where subsidies meet budget limits, public buyers shape markets through concessions, codes and their own buildings.", list: [
     C("Andhra Pradesh tendered district cooling for its government complex in 2018 as a 32-year public-private concession for 20,000 RT; Tabreed was selected and the concession was signed in 2019.",
       ["32-year public-private partnership (PPP) concession, targeting a capacity of 20,000 RT", "concession was signed in 2019"], "pub-2024-iki-amaravati-dcs"),

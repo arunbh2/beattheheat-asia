@@ -1,11 +1,11 @@
 Title: Can the money reach the right people in time?
-Address: https://beattheheat.asia/when-the-rains-fail/money-in-time/
-Updated: 2026-12-23
+Address: https://commonshade.asia/when-the-rains-fail/money-in-time/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A made-up family’s money, month by month, through two dry seasons: what came in, what was owed on which day, and what help changes when it’s late.
 
-[Act](https://beattheheat.asia/act/) · [When the rains fail](https://beattheheat.asia/when-the-rains-fail/)
+[Act](https://commonshade.asia/act/) · [When the rains fail](https://commonshade.asia/when-the-rains-fail/)
 
 # Can the money reach the right people in time?
 
@@ -25,7 +25,7 @@ Follow one made-up family through two dry seasons and the planting between them.
 
 A committee has a leaking tank, a feed order, a food business or a pump to pay for. Which part is missing, and who could provide it?
 
-[Find out who can act](https://beattheheat.asia/when-the-rains-fail/who-can-act/)
+[Find out who can act](https://commonshade.asia/when-the-rains-fail/who-can-act/)
 
 ## One bill, one late payment
 
@@ -134,7 +134,7 @@ None of the four is paid again in the second dry season, so look at April and Ma
 
 No plan here is given credit for working. Help changes only the money or feed that arrives; it never raises what the family earns.
 
-[Print a blank month-by-month page](https://beattheheat.asia/print/money-by-the-month/)
+[Print a blank month-by-month page](https://commonshade.asia/print/money-by-the-month/)
 
 ## What each word means here
 
@@ -188,8 +188,8 @@ Whole rupees. A blank stops the sum; it’s never read as zero.
 
 ## Where to go next
 
-- Is one income leaning on another?[Look at how a household makes a living](https://beattheheat.asia/when-the-rains-fail/making-a-living/)
-- Would a payment come when a season goes wrong?[Read how heat insurance and financial protection work](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
+- Is one income leaning on another?[Look at how a household makes a living](https://commonshade.asia/when-the-rains-fail/making-a-living/)
+- Would a payment come when a season goes wrong?[Read how heat insurance and financial protection work](https://commonshade.asia/paying-when-heat-strikes/insurance/)
 
 ---
-Human edition: https://beattheheat.asia/when-the-rains-fail/money-in-time/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/when-the-rains-fail/money-in-time/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

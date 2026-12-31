@@ -11,12 +11,13 @@
 // the World Bank Documents and Reports API, WHO IRIS, and every paper listed on /news/ (feeds/archive.json). A source
 // that does not answer is noted in the queue and the harvest carries on.
 "use strict";
+const ORIGIN = require("../site-origin.js");
 const fs = require("fs"), path = require("path");
 const { extract, screen, suggestCycles } = require("./extract.js");
 const ROOT = path.join(__dirname, "..", ".."), DIR = path.join(ROOT, "data", "evidence"), INBOX = path.join(DIR, "inbox"), SEEN = path.join(DIR, "seen.json");
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > -1 ? process.argv[i + 1] : d; };
 const DAYS = +arg("--days", 8), MAX = 60;
-const UA = { "User-Agent": "CommonShade-LivingEvidence/1.0 (https://beattheheat.asia; mailto:hello@beattheheat.asia)", "Accept": "application/json, application/atom+xml;q=0.9, */*;q=0.5" };
+const UA = { "User-Agent": "CommonShade-LivingEvidence/1.0 (" + ORIGIN.SITE + "; mailto:" + ORIGIN.CONTACT + ")", "Accept": "application/json, application/atom+xml;q=0.9, */*;q=0.5" };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const STARTED = Date.now(), NEWS_MINUTES = 5, STOP_MINUTES = 13;   // the queue is written well inside the workflow's 20 minutes, whatever a service does
 const NOABS = [];   // news-page papers left unscreened this week because no abstract could be found
@@ -68,7 +69,7 @@ const SOURCES = {
     const out = [];
     // general journals, then the DOI prefixes of SSRN (10.2139), the World Bank (10.1596) and ADB (10.22617)
     for (const [label, extra] of [["Crossref", ""], ["SSRN via Crossref", ",prefix:10.2139"], ["World Bank via Crossref", ",prefix:10.1596"], ["ADB via Crossref", ",prefix:10.22617"]]) {
-      const j = await get(`https://api.crossref.org/works?rows=100&query=${encodeURIComponent("heatwave \"heat stress\" \"extreme heat\" \"heat exposure\" \"urban heat\" \"thermal comfort\" \"cool roof\" Asia India Bangladesh")}&filter=${encodeURIComponent(`from-created-date:${from},until-created-date:${to}${extra}`)}&select=DOI,title,abstract,container-title,published,type,author,publisher&mailto=hello@beattheheat.asia`);
+      const j = await get(`https://api.crossref.org/works?rows=100&query=${encodeURIComponent("heatwave \"heat stress\" \"extreme heat\" \"heat exposure\" \"urban heat\" \"thermal comfort\" \"cool roof\" Asia India Bangladesh")}&filter=${encodeURIComponent(`from-created-date:${from},until-created-date:${to}${extra}`)}&select=DOI,title,abstract,container-title,published,type,author,publisher&mailto=${ORIGIN.CONTACT}`);
       for (const x of (j.message && j.message.items) || []) out.push({ title: clean((x.title || [])[0]), abstract: clean(x.abstract), doi: (x.DOI || "").toLowerCase(), url: "https://doi.org/" + x.DOI,
         date: ((x.published && x.published["date-parts"] && x.published["date-parts"][0]) || []).map(n => String(n).padStart(2, "0")).join("-"),
         venue: (x["container-title"] || [])[0] || x.publisher || "", kind: /posted-content/.test(x.type) || /^10\.2139/.test(x.DOI) ? "preprint" : x.type === "report" ? "report" : "article",
@@ -87,7 +88,7 @@ const SOURCES = {
   async openalex(from, to) {
     const abs = inv => { if (!inv) return ""; const w = []; for (const [k, ps] of Object.entries(inv)) ps.forEach(p => { w[p] = k; }); return w.join(" "); };
     const j = await get("https://api.openalex.org/works?per-page=100&sort=publication_date:desc&filter=" + encodeURIComponent(`from_publication_date:${from},to_publication_date:${to},title_and_abstract.search:${TERMS.slice(0, 9).map(t => t.replace(/[^a-z -]/gi, "")).join("|")}`) + "&select=" + ["title", "abstract_inverted_index", "publication_date", "doi", "primary_location", "type", "authorships"].join(",") +
-      "&mailto=hello@beattheheat.asia" + (process.env.OPENALEX_API_KEY ? "&api_key=" + encodeURIComponent(process.env.OPENALEX_API_KEY) : ""));
+      "&mailto=" + ORIGIN.CONTACT + (process.env.OPENALEX_API_KEY ? "&api_key=" + encodeURIComponent(process.env.OPENALEX_API_KEY) : ""));
     return (j.results || []).map(x => ({ title: clean(x.title), abstract: clean(abs(x.abstract_inverted_index)), date: x.publication_date || "", doi: (x.doi || "").replace("https://doi.org/", "").toLowerCase(),
       url: x.doi || (x.primary_location && x.primary_location.landing_page_url) || x.id, venue: (x.primary_location && x.primary_location.source && x.primary_location.source.display_name) || "",
       kind: x.type === "preprint" ? "preprint" : x.type === "report" ? "report" : "article", by: ((x.authorships || [])[0] && x.authorships[0].author.display_name.split(" ").slice(-1)[0]) || "",

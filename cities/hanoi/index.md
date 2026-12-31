@@ -1,6 +1,6 @@
 Title: Extreme heat in Hanoi: plans, cycles and who is at work | Common Shade
-Address: https://beattheheat.asia/cities/hanoi/
-Updated: 2026-12-23
+Address: https://commonshade.asia/cities/hanoi/
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
 > A fast-growing northern capital whose power and water strain together in the heat. Heat plan: no published city heat plan found.
@@ -13,9 +13,9 @@ City dossier · Vietnam
 
 A fast-growing northern capital whose power and water strain together in the heat. The evidence read here ties 2 vicious cycles to Hanoi: the energy–water loop, the global cooling loop.
 
-[Explore options for Hanoi](https://beattheheat.asia/solutions/?city=hanoi)[Open on interactive map](https://beattheheat.asia/story/#city-hanoi)[Atlas view](https://beattheheat.asia/atlas/#city-hanoi)
+[Explore options for Hanoi](https://commonshade.asia/solutions/?city=hanoi)[Open on interactive map](https://commonshade.asia/story/#city-hanoi)[Atlas view](https://commonshade.asia/atlas/#city-hanoi)
 
-**Heat type:** Mostly humid heat, in a hot, wet summer. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+**Heat type:** Mostly humid heat, in a hot, wet summer. [Dry heat and humid heat, explained](https://commonshade.asia/glossary/#dryhumid).
 
 **Watch: Heat in Hanoi, in 25 seconds** · 0:24 · narrated, with captions
 
@@ -35,7 +35,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-hanoi). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://commonshade.asia/story/#city-hanoi). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 On this page
 
@@ -118,11 +118,11 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ### Broad actions that could help
 
-Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://commonshade.asia/cooling-options/#measured).
 
-**Over the next few years:** [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool) · [Backup power for water](https://beattheheat.asia/actions/#pumpbackup)
+**Over the next few years:** [Clean, efficient cooling](https://commonshade.asia/actions/#cleancool) · [Backup power for water](https://commonshade.asia/actions/#pumpbackup)
 
-**Over a decade:** [Power that doesn’t need water](https://beattheheat.asia/actions/#drypower)
+**Over a decade:** [Power that doesn’t need water](https://commonshade.asia/actions/#drypower)
 
 ## Options linked to the evidence for Hanoi
 
@@ -130,27 +130,27 @@ Broad planning actions that break the vicious cycles tied to this city, grouped 
 
 What needs checking here These options relate to the issue described here. Local suitability still needs checking.
 
-### [The energy–water loop](https://beattheheat.asia/loops/#energywater)
+### [The energy–water loop](https://commonshade.asia/loops/#energywater)
 
 In May and June 2023 heat drove demand up as hydropower reservoirs ran low; blackouts in the north cost about US$1.4 billion. Source: [manilatimes.net](https://manilatimes.net/2023/08/12/business/foreign-business/power-crisis-cost-vietnam-14b-wb/1904920/amp)
 
-- [Solar/hybrid pumping with water storage for resilient water service](https://beattheheat.asia/solutions/#system_water_power_resilience)
-- [Heatwave grid-readiness planning and emergency resource coordination](https://beattheheat.asia/solutions/#system_heatwave_grid_readiness)
-- [Demand response and scheduled flexible loads to relieve heat-period peaks](https://beattheheat.asia/solutions/#system_demand_flexibility)
+- [Solar/hybrid pumping with water storage for resilient water service](https://commonshade.asia/solutions/#system_water_power_resilience)
+- [Heatwave grid-readiness planning and emergency resource coordination](https://commonshade.asia/solutions/#system_heatwave_grid_readiness)
+- [Demand response and scheduled flexible loads to relieve heat-period peaks](https://commonshade.asia/solutions/#system_demand_flexibility)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=hanoi&loop=energywater)
+[Explore 4 options](https://commonshade.asia/solutions/?city=hanoi&loop=energywater)
 
-### [The global cooling loop](https://beattheheat.asia/loops/#global)
+### [The global cooling loop](https://commonshade.asia/loops/#global)
 
 Southeast Asia’s air conditioners could rise from 40 million to 300 million by 2040. Source: [iea.org](https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia)
 
-- [Minimum energy performance standards for cooling appliances](https://beattheheat.asia/solutions/#system_minimum_energy_performance_standards)
-- [Transition to purpose-designed low-GWP room AC](https://beattheheat.asia/solutions/#system_low_gwp_room_ac_transition)
-- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
+- [Minimum energy performance standards for cooling appliances](https://commonshade.asia/solutions/#system_minimum_energy_performance_standards)
+- [Transition to purpose-designed low-GWP room AC](https://commonshade.asia/solutions/#system_low_gwp_room_ac_transition)
+- [Solar-reflective roof coatings](https://commonshade.asia/solutions/#passive_cool_roof_coating)
 
-[Explore 4 options](https://beattheheat.asia/solutions/?city=hanoi&loop=global)
+[Explore 4 options](https://commonshade.asia/solutions/?city=hanoi&loop=global)
 
-[See all 7 options linked to Hanoi](https://beattheheat.asia/solutions/?city=hanoi) · [Start a plan for Hanoi](https://beattheheat.asia/plan/#review-solutions?city=hanoi) · [Browse all solutions](https://beattheheat.asia/solutions/)
+[See all 7 options linked to Hanoi](https://commonshade.asia/solutions/?city=hanoi) · [Start a plan for Hanoi](https://commonshade.asia/plan/#review-solutions?city=hanoi) · [Browse all solutions](https://commonshade.asia/solutions/)
 
 ## Heat and El Niño in the news: Hanoi
 
@@ -158,7 +158,7 @@ Headlines that name Hanoi and speak of heat or El Niño, in English or the city'
 
 Not found yet: no headline in the last two weeks names Hanoi and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
-List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+List last changed 2026-12-06. Checked every six hours. [All heat news](https://commonshade.asia/news/).
 
 How headlines are found
 
@@ -170,13 +170,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- Rain in the last 30 days40.1 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days13.1 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- Highest vapour pressure deficit, last 7 days1.02 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.357 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- River flow at the nearest model river cell0.51 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days28.1 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days17 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days1.21 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.338 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell0.3 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 22 December 2026; soil moisture for 22 December 2026 (it is published a few days behind); river flow for 23 December 2026.
+Weather to 30 December 2026; soil moisture for 30 December 2026 (it is published a few days behind); river flow for 31 December 2026.
 
 What these figures are not
 
@@ -188,9 +188,9 @@ Not yet added. The planned sources are WRI Aqueduct 4.0 (water stress by river b
 
 ### Local reports
 
-No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://beattheheat.asia/join/).
+No local report yet. Groups and offices that track water supply hours, tanker prices or clinic water alerts during heat can send a report through the join form; a report is shown once its source is confirmed. [Join Common Shade](https://commonshade.asia/join/).
 
-Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://beattheheat.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/).
+Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms](https://open-meteo.com/en/license)); [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) ([terms](https://open-meteo.com/en/license)); [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) ([terms](https://open-meteo.com/en/license)). [The figures as JSON](https://commonshade.asia/v1/water/pulse.json) · [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/).
 
 ## What open maps show, and miss, in Hanoi
 
@@ -198,9 +198,9 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 
 - Drinking water points19
 - Public toilets122
-- Shelters31
+- Shelters32
 - Parks136
-- Hospitals and clinics127
+- Hospitals and clinics128
 
 Data source & OpenStreetMap tags
 
@@ -212,7 +212,7 @@ Data source & OpenStreetMap tags
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses
 
@@ -226,29 +226,29 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/)
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
-[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://commonshade.asia/sources/open-data/#osm-places).
 
 ## Vicious cycles the evidence ties to Hanoi
 
-### [The energy–water loop](https://beattheheat.asia/loops/#energywater)
+### [The energy–water loop](https://commonshade.asia/loops/#energywater)
 
-- Power cuts and grid stress [Power that doesn’t need water](https://beattheheat.asia/actions/#drypower) (between Water shortages and Power plants cut output)
+- Power cuts and grid stress [Power that doesn’t need water](https://commonshade.asia/actions/#drypower) (between Water shortages and Power plants cut output)
 
 In May and June 2023 heat drove demand up as hydropower reservoirs ran low; blackouts in the north cost about US$1.4 billion. Source: [manilatimes.net](https://manilatimes.net/2023/08/12/business/foreign-business/power-crisis-cost-vietnam-14b-wb/1904920/amp)
 
-Water systems need power and power plants need water. In a heatwave, each failure deepens the other. [Follow it on the map](https://beattheheat.asia/story/#loop-energywater).
+Water systems need power and power plants need water. In a heatwave, each failure deepens the other. [Follow it on the map](https://commonshade.asia/story/#loop-energywater).
 
-### [The global cooling loop](https://beattheheat.asia/loops/#global)
+### [The global cooling loop](https://commonshade.asia/loops/#global)
 
-- Extreme heat [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool) (between Cooling demand peaks and Emissions from cooling rise)
+- Extreme heat [Clean, efficient cooling](https://commonshade.asia/actions/#cleancool) (between Cooling demand peaks and Emissions from cooling rise)
 
 Southeast Asia’s air conditioners could rise from 40 million to 300 million by 2040. Source: [iea.org](https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia)
 
-Cooling powered by fossil fuels adds to the warming that makes us need more cooling. [Follow it on the map](https://beattheheat.asia/story/#loop-global).
+Cooling powered by fossil fuels adds to the warming that makes us need more cooling. [Follow it on the map](https://commonshade.asia/story/#loop-global).
 
 ## Who heat hits hardest here
 
-- [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
+- [Workers in heat-exposed jobs](https://commonshade.asia/who-is-at-risk/#workers)
 
 ## Already at work here
 
@@ -274,44 +274,46 @@ Listing does not imply partnership, affiliation or endorsement.
 
 ### Sources
 
-[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=hanoi)
+[Prepare a visit: What to check on the ground](https://commonshade.asia/plan/field-check/?place=hanoi)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
 10 businesses work in Vietnam
 
-- [Daikin Air Conditioning (Vietnam)](https://beattheheat.asia/heat-economy/businesses/daikin-vn/) Established company
-- [Dien Quang - fans](https://beattheheat.asia/heat-economy/businesses/dien-quang/) Established company
-- [Funiki - air conditioning](https://beattheheat.asia/heat-economy/businesses/funiki/) Established company
-- [Igloo - weather index insurance](https://beattheheat.asia/heat-economy/businesses/igloo/) Start-up
-- [Kangaroo - air coolers](https://beattheheat.asia/heat-economy/businesses/kangaroo/) Established company
-- [Nagakawa - air conditioning](https://beattheheat.asia/heat-economy/businesses/nagakawa/) Established company
-- [Reetech - Vietnam air conditioning](https://beattheheat.asia/heat-economy/businesses/reetech/) Established company
-- [Sunhouse - fans and air coolers](https://beattheheat.asia/heat-economy/businesses/sunhouse/) Established company
-- [Transimex - cold storage](https://beattheheat.asia/heat-economy/businesses/transimex/) Established company
-- [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/) Established company
+- [Daikin Air Conditioning (Vietnam)](https://commonshade.asia/heat-economy/businesses/daikin-vn/) Established company
+- [Dien Quang - fans](https://commonshade.asia/heat-economy/businesses/dien-quang/) Established company
+- [Funiki - air conditioning](https://commonshade.asia/heat-economy/businesses/funiki/) Established company
+- [Igloo - weather index insurance](https://commonshade.asia/heat-economy/businesses/igloo/) Start-up
+- [Kangaroo - air coolers](https://commonshade.asia/heat-economy/businesses/kangaroo/) Established company
+- [Nagakawa - air conditioning](https://commonshade.asia/heat-economy/businesses/nagakawa/) Established company
+- [Reetech - Vietnam air conditioning](https://commonshade.asia/heat-economy/businesses/reetech/) Established company
+- [Sunhouse - fans and air coolers](https://commonshade.asia/heat-economy/businesses/sunhouse/) Established company
+- [Transimex - cold storage](https://commonshade.asia/heat-economy/businesses/transimex/) Established company
+- [V-KOOL window films](https://commonshade.asia/heat-economy/businesses/v-kool/) Established company
 
-No record names this city; these are listed for Vietnam as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=vn) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+No record names this city; these are listed for Vietnam as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://commonshade.asia/heat-economy/businesses/?country=vn) · [What the market has not built yet](https://commonshade.asia/heat-economy/businesses/#not-built)
 
 ## Read on the newest pages
 
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. None of the 14 newest pages names Hanoi yet.
 
-**Find tools for this decision.** Official warnings, heat risk and cooler places in Vietnam: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=VN)
+**Find tools for this decision.** Official warnings, heat risk and cooler places in Vietnam: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://commonshade.asia/heat-tools/?country=VN)
 
-**Who is already working here.** Organisations whose listed heat work is in Viet Nam, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=VN)
+**Who is already working here.** Organisations whose listed heat work is in Viet Nam, by the part each plays. [The heat network](https://commonshade.asia/heat-network/?country=VN)
 
 ## What is moving here
 
 Developments in Viet Nam tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
-- [Viet Nam's National Cooling Action Plan](https://beattheheat.asia/signals/#sig-vn-cooling-plan-2025) Announced, original checked · latest development August 2025
+- [Ho Chi Minh City tells its agencies to prepare water and power for El Niño](https://commonshade.asia/signals/#sig-hcmc-el-nino-directive-2026) Adopted, reported · latest development 15 December 2026
+- [Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems](https://commonshade.asia/signals/#sig-viet-nam-outdoor-workers-2026) Finding · latest development June 2026
+- [Viet Nam's National Cooling Action Plan](https://commonshade.asia/signals/#sig-vn-cooling-plan-2025) Announced, original checked · latest development August 2025
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=viet-nam) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[On Signals, with the evidence](https://commonshade.asia/signals/?place=viet-nam) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -319,13 +321,13 @@ Gaps in the sources read so far for Hanoi. Each describes the record, not the ci
 
 - **What a checked study says heat costs here.** No checked estimate found yet for this city.
 
-Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+Who is at risk across the region: [who is at risk](https://commonshade.asia/who-is-at-risk/) · the [heat network](https://commonshade.asia/heat-network/).
 
-[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+[Know a verified local study, plan, or dataset? Share it](https://commonshade.asia/join/)
 
 Does this page feel right for Hanoi?
 
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+If something is missing or not quite right, [please tell us](https://commonshade.asia/corrections/). People who know a place help keep it accurate.
 
 ## Sources & data credits
 
@@ -349,7 +351,7 @@ Show every source and credit
 - [How Extreme Heat is Impacting India: Assessing District-level Heat Risk](https://www.ceew.in/sites/default/files/ceew-madrehow-extreme-heat-is-impacting-india-final-web-file.pdf) ceew.in
 - [Critical Perspectives on Extreme Heat in India](https://clje.law.harvard.edu/app/uploads/2026/04/April-2026-Critical-Perspectives-on-Extreme-Heat-in-India_web.pdf) clje.law.harvard.edu
 
-Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://commonshade.asia/sources/) · [How to cite this page](https://commonshade.asia/cite/)
 
 ---
-Human edition: https://beattheheat.asia/cities/hanoi/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/hanoi/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -3,9 +3,9 @@
 One Cloudflare Worker that serves the site's own data, read-only:
 
 - REST at `/v1/*`, described by OpenAPI 3.1 at `/v1/openapi.json`
-- a stateless remote MCP server at `/mcp` (Streamable HTTP, `createMcpHandler` from `agents/mcp/server`), with fifteen read-only tools
+- a stateless remote MCP server at `/mcp` (Streamable HTTP, `createMcpHandler` from `agents/mcp/server`), with read-only tools (`src/mcp.ts` registers them, and /for-ai/ lists each one)
 
-The Worker has no database, accounts, keys, Durable Objects or logs of what is asked. The site owner approved this exception to the "GitHub Pages only" and "no new dependencies" rules in December 2026. The exception covers this folder only, the free Workers plan, and the packages pinned in `package.json`.
+The Worker has no database, accounts, keys, Durable Objects or logs of what is asked. It is the one exception to the "GitHub Pages only" and "no new dependencies" rules, and covers this folder only, the free Workers plan, and the packages pinned in `package.json`.
 
 ## Data
 
@@ -37,7 +37,7 @@ cd workers/api
 npm install --legacy-peer-deps   # first time only
 npm test                          # every /v1 route, the OpenAPI document, MCP initialize, tools/list and tools/call
 npm run dev                       # http://127.0.0.1:8787/v1/meta and /mcp
-npm run deploy                    # rebuilds the bundle, then deploys; needs a free Cloudflare account (npx wrangler login first)
+npm run deploy                    # rebuilds the bundle, then deploys; needs access to the hosting account
 ```
 
 From the repository root, `node tools/check-api.js` (part of `check-all`) checks several things:
@@ -48,25 +48,20 @@ From the repository root, `node tools/check-api.js` (part of `check-all`) checks
 - the headers
 - /for-ai/ shows the address only once the API is live
 
-## Going live
+## Deploying
 
-The simplest route needs nothing installed: the **Deploy partner API** workflow (`.github/workflows/deploy-api.yml`).
+The **Deploy partner API** workflow (`.github/workflows/deploy-api.yml`) runs only when a maintainer starts it. It rebuilds the bundle, runs the tests, deploys, runs `tools/check-api-live.js` at the public address, and writes the result in the run summary. It reads two repository secrets, `CLOUDFLARE_API_TOKEN` (Workers Scripts: edit, and Account Settings: read, on one account) and `CLOUDFLARE_ACCOUNT_ID`; their values are never written in this repository.
 
-1. Make a free Cloudflare account. Open Workers & Pages once; if it asks you to choose a workers.dev subdomain, choose one.
-2. Copy the Account ID shown under Workers & Pages. Make a token: profile, My Profile, API Tokens, Create Token, the "Edit Cloudflare Workers" template.
-3. In the GitHub repository, Settings, Secrets and variables, Actions, add `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
-4. Actions, Deploy partner API, Run workflow. It tests, deploys, checks `/v1/meta` and the MCP tool list, and writes the address in the run summary.
+From a computer signed in to the hosting account, `npm run deploy` does the same. Please do not use `npx wrangler deploy`: it skips building the data bundle.
 
-From your own computer instead: `npm install --legacy-peer-deps`, `npx wrangler login`, `npm run deploy` (not `npx wrangler deploy`, which skips building the data bundle). The Worker answers at `common-shade-api.<subdomain>.workers.dev`, and every answer names the address it was reached at, so no second deploy is needed.
+`node tools/check-api-live.js <address>` tests any running copy from the outside: the MCP protocol, one question to every tool, cited pages, taxonomy ids, the published connections, and what is refused. With `npm run dev` the address is `http://127.0.0.1:8787`.
 
-Optional: to serve it at `api.beattheheat.asia`, the domain's DNS has to be on Cloudflare (it is with another registrar today). Then uncomment `routes` in `wrangler.toml` and deploy again. Until then, set the workers.dev address in `data/site/api.json`.
-3. Check that `/v1/meta` and an MCP `tools/list` answer at the address.
-4. Set `"live": true` and `"confirmed": "YYYY-MM-DD"` in `data/site/api.json`, then rebuild. /for-ai/ and /privacy/ then show the address and the setup lines.
+Once it passes at the custom address, set `"live": true` and `"confirmed": "YYYY-MM-DD"` in `data/site/api.json` and rebuild: /for-ai/ and /privacy/ show the address and the setup lines only then. The custom address is attached in Cloudflare (this Worker, Settings, Domains & Routes), so the deploy token needs no access to the domain.
 
 ## Connecting, once live
 
-- Claude Code: `claude mcp add --transport http common-shade https://api.beattheheat.asia/mcp`
+- Claude Code: `claude mcp add --transport http common-shade https://api.commonshade.asia/mcp`
 - Claude Desktop: Settings, Connectors, Add custom connector, with the `/mcp` address.
-- Any HTTP client: `curl -s "https://api.beattheheat.asia/v1/solutions?setting=work&evidence=measured&limit=5"`
+- Any HTTP client: `curl -s "https://api.commonshade.asia/v1/solutions?setting=work&evidence=measured&limit=5"`
 
-Please keep to a few requests a second and reuse answers for an hour. Credit "Common Shade (beattheheat.asia)", CC BY 4.0, and link each record's `url`.
+Please keep to a few requests a second and reuse answers for an hour. Credit "Common Shade (commonshade.asia)", CC BY 4.0, and link each record's `url`.

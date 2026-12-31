@@ -7,12 +7,13 @@
 // the Overpass API (hospitals and clinics, park area). Only package: geotiff (pinned in the workflow, installed for the job only).
 // Method notes and limits are written into the output, and tools/check-city-districts.js checks it.
 "use strict";
+const ORIGIN = require("../site-origin.js");
 const fs = require("fs"), path = require("path"), G = require("./geo.js");
 const ROOT = path.join(__dirname, "..", ".."), [LIST, MODE = "discover"] = process.argv.slice(2), ALL = JSON.parse(fs.readFileSync(path.join(__dirname, "cities.json"), "utf8"));
 const CITIES = String(LIST || "").split(",").filter(Boolean); let CITY = "", CFG = null;
 for (const c of CITIES) if (!ALL[c] || c === "about") { console.error(`no city "${c}" in tools/city-districts/cities.json`); process.exit(2); }
 const norm = x => String(x || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/gi, "d").toLowerCase();
-const UA = "CommonShade-district-job/1.0 (+https://beattheheat.asia/approach/)";
+const UA = "CommonShade-district-job/1.0 (+" + ORIGIN.SITE + "/approach/)";
 const log = (...a) => console.log(...a);
 async function getJSON(u, opt = {}) { for (let k = 0; k < 4; k++) { try { const r = await fetch(u, { headers: { "User-Agent": UA }, ...opt }); if (r.ok) return await r.json(); log(`  ${r.status} ${u}`); } catch (e) { log(`  ${e.message} ${u}`); } await new Promise(z => setTimeout(z, 4000 * (k + 1))); } throw new Error("could not fetch " + u); }
 

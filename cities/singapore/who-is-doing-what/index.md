@@ -1,6 +1,6 @@
 Title: Singapore: who is doing what about heat?
-Address: https://beattheheat.asia/cities/singapore/who-is-doing-what/
-Updated: 2026-12-22
+Address: https://commonshade.asia/cities/singapore/who-is-doing-what/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Who is working on heat in Singapore, what they are doing, what can be used and what is still only planned: 7 activities, tools and open questions, each checked against its source.
@@ -23,7 +23,7 @@ A city team elsewhereThe way one advisory feeds rules for schools, health care a
 
 A researcherThe digital twin and the heat performance centre are two very different ways of studying the same heat. [Cooling Singapore and the Digital Urban Climate Twin](#sg-duct) · [Research on living, working and training in heat](#sg-hrpc)
 
-Also on Common Shade: [Singapore: heat today, heat over time and plans](https://beattheheat.asia/cities/singapore/) · [Organisations working on extreme heat](https://beattheheat.asia/heat-network/) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/) · [Signals](https://beattheheat.asia/signals/)
+Also on Common Shade: [Singapore: heat today, heat over time and plans](https://commonshade.asia/cities/singapore/) · [Organisations working on extreme heat](https://commonshade.asia/heat-network/) · [Heat Tool Finder](https://commonshade.asia/heat-tools/) · [Signals](https://commonshade.asia/signals/)
 
 ## Who is doing what
 
@@ -402,7 +402,7 @@ Formed by the Singapore Armed Forces, NUS and DSO National Laboratories to study
 
 Activities: [Research on living, working and training in heat](#sg-hrpc)
 
-[Website](https://medicine.nus.edu.sg/hrpc/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Heat%20Resilience%20and%20Performance%20Centre%2C%20NUS%20Medicine)
+[Website](https://medicine.nus.edu.sg/hrpc/) · [In the heat network](https://commonshade.asia/heat-network/?q=Heat%20Resilience%20and%20Performance%20Centre%2C%20NUS%20Medicine)
 
 Sources: [Ministry of Defence: Fact sheet: Heat Resilience and Performance Centre, 2023](https://www.mindef.gov.sg/news-and-events/latest-releases/11jan23_fs/)
 
@@ -420,7 +420,7 @@ Not known
 
 - Which agencies use the twin in decisions, and how.
 
-[Website](https://sec.ethz.ch/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Singapore-ETH%20Centre%20(Cooling%20Singapore))
+[Website](https://sec.ethz.ch/) · [In the heat network](https://commonshade.asia/heat-network/?q=Singapore-ETH%20Centre%20(Cooling%20Singapore))
 
 Sources: [Centre for Liveable Cities: Box story: Cooling Singapore, 2024](https://knowledgehub.clc.gov.sg/liveability-in-action/box-story--cooling-singapore/)
 
@@ -454,12 +454,12 @@ Activities:
 
 Public bodies with responsibilities that touch heat in the city, under their current names. Older names are kept for older records.
 
-- **Ministry of Sustainability and the Environment** (MSE): Hosts the Heat Resilience Policy Office, which coordinates the National Heat Resilience Strategy; launched the Heat Stress Advisory with NEA. [In the heat network](https://beattheheat.asia/heat-network/?q=Ministry%20of%20Sustainability%20and%20the%20Environment)
-- **National Environment Agency (with the Meteorological Service Singapore)** (NEA, MSS): Issues the Heat Stress Advisory and the heatwave forecasts that activate the response plan. [In the heat network](https://beattheheat.asia/heat-network/?q=National%20Environment%20Agency)
-- **Ministry of Manpower** (MOM): Sets the heat stress measures employers apply by WBGT band. [In the heat network](https://beattheheat.asia/heat-network/?q=Ministry%20of%20Manpower)
-- **Workplace Safety and Health Council** (WSH Council): Reports high heat stress days and reminds employers to report heat illness. [In the heat network](https://beattheheat.asia/heat-network/?q=Workplace%20Safety%20and%20Health%20Council)
-- **Urban Redevelopment Authority** (URA): Uses wind and ventilation modelling in the Master Plan 2025. [In the heat network](https://beattheheat.asia/heat-network/?q=Urban%20Redevelopment%20Authority)
-- **Housing & Development Board** (HDB): Its Green Towns Programme studies cool coatings and greener car park roofs. [In the heat network](https://beattheheat.asia/heat-network/?q=Housing%20%26%20Development%20Board)
+- **Ministry of Sustainability and the Environment** (MSE): Hosts the Heat Resilience Policy Office, which coordinates the National Heat Resilience Strategy; launched the Heat Stress Advisory with NEA. [In the heat network](https://commonshade.asia/heat-network/?q=Ministry%20of%20Sustainability%20and%20the%20Environment)
+- **National Environment Agency (with the Meteorological Service Singapore)** (NEA, MSS): Issues the Heat Stress Advisory and the heatwave forecasts that activate the response plan. [In the heat network](https://commonshade.asia/heat-network/?q=National%20Environment%20Agency)
+- **Ministry of Manpower** (MOM): Sets the heat stress measures employers apply by WBGT band. [In the heat network](https://commonshade.asia/heat-network/?q=Ministry%20of%20Manpower)
+- **Workplace Safety and Health Council** (WSH Council): Reports high heat stress days and reminds employers to report heat illness. [In the heat network](https://commonshade.asia/heat-network/?q=Workplace%20Safety%20and%20Health%20Council)
+- **Urban Redevelopment Authority** (URA): Uses wind and ventilation modelling in the Master Plan 2025. [In the heat network](https://commonshade.asia/heat-network/?q=Urban%20Redevelopment%20Authority)
+- **Housing & Development Board** (HDB): Its Green Towns Programme studies cool coatings and greener car park roofs. [In the heat network](https://commonshade.asia/heat-network/?q=Housing%20%26%20Development%20Board)
 
 Sources: [Ministry of Sustainability and the Environment: Written reply to parliamentary question on heat preparedness, 2026](https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-heat-preparedness/) · [Ministry of Sustainability and the Environment: New Heat Stress Advisory launched to guide public on minimising risk of heat-related illnesses, 2023](https://www.mse.gov.sg/latest-news/press-release-heat-stress-advisory/) · [Ministry of Sustainability and the Environment: Written reply to parliamentary question on the Mercury Task Force, 2026](https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-mercury-task-force-to-tackle-heatwave/) · [Ministry of Manpower: Heat stress measures for outdoor work, 2026](https://www.mom.gov.sg/maintenance/heat-stress-measures-for-outdoor-work/) · [Workplace Safety and Health Council: Strengthening workplace preparedness for heat stress, 2026](https://www.tal.sg/wshc/media/announcements/2026/strengthening-workplace-preparedness-for-heat-stress) · [Urban Redevelopment Authority: A cool city in a warming world (Master Plan 2025), 2026](https://www.ura.gov.sg/land-planning/master-plan/master-plan-2025/themes/strengthening-urban-resilience/a-cool-city-in-a-warming-world/) · [Ministry of Sustainability and the Environment: Adjournment motion on building a heat-resilient Singapore, 2024](https://mse.gov.sg/latest-news/adjournment-motion-on-building-a-heat-resilient-singapore)
 
@@ -485,15 +485,15 @@ These rest on a claim the source check did not confirm, so they are not shown ab
 
 Organisations and activities identified in public sources, read on 9 December 2026. It is not a complete list of everyone working on heat in Singapore, and no organisation was contacted.
 
-16 of 17 claims passed the source check, last run 9 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
+16 of 17 claims passed the source check, last run 21 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
 
-Sources were found by web search in English, following the research playbook in plan-2026-12.md; local-language sources were searched only in part. Where a source could not be read, nothing rests on it.
+Sources were found by web search in English; local-language sources were searched only in part. Where a source could not be read, nothing rests on it.
 
-The research matrix and the claims are published as files: [research matrix](https://beattheheat.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://beattheheat.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://beattheheat.asia/research/2026-11/city-ecosystems/confirmed.json).
+The research matrix and the claims are published as files: [research matrix](https://commonshade.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://commonshade.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://commonshade.asia/research/2026-11/city-ecosystems/confirmed.json).
 
 ### Correct or add to this profile
 
-Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://beattheheat.asia/corrections/) · [Join Common Shade](https://beattheheat.asia/join/)
+Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://commonshade.asia/corrections/) · [Join Common Shade](https://commonshade.asia/join/)
 
 ---
-Human edition: https://beattheheat.asia/cities/singapore/who-is-doing-what/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/singapore/who-is-doing-what/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

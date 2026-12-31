@@ -1,5 +1,5 @@
 Title: WHO–WMO Workplace Heat Stress Guidance (2025): Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/who_work/
+Address: https://commonshade.asia/heat-tools/who_work/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ WHO / WMO. Develop locally appropriate occupational heat-protection plans.
 **Important limit:** Only the official announcement was reviewed here. The full technical report is the basis for operational use; a press summary gives no universal productivity or safety thresholds.
 
 [View source / access information](https://www.who.int/news/item/22-08-2025-who-wmo-issue-new-report-and-guidance-to-protect-workers-from-increasing-heat-stress)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=who_work#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=who_work#compare)
 
 ## What decision it helps with
 
@@ -89,7 +89,7 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [Plan a response](https://beattheheat.asia/plan/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Plan a response](https://commonshade.asia/plan/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/who_work/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/who_work/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

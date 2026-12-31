@@ -10,6 +10,7 @@
 //   4. the preview image itself: a JPEG of 1200 x 630, small enough for WhatsApp, reachable by crawlers
 //   node tools/check-share.js
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), ND = require("./nav-data.js");
 const C = require("../share.js"), T = require("./share-text.js");
@@ -20,19 +21,19 @@ const read = f => fs.readFileSync(path.join(ROOT, f), "utf8");
 const dec = s => s.replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
 
 // ---- 1. the link-building code ----
-const U = "https://beattheheat.asia/el-nino/";
+const U = ORIGIN.SITE + "/el-nino/";
 const m1 = C.message("El Niño & heat: 100% #ready?\nSecond line", U);
 ok(m1 === "El Niño & heat: 100% #ready?\nSecond line\n\n" + U, "the message is the text, a blank line, then the link");
 const wa = C.whatsapp("El Niño & heat: 100% #ready?\nSecond line", U);
 ok(wa.startsWith("https://wa.me/?text=") && !/wa\.me\/\d/.test(wa), "WhatsApp link has no phone number, so the visitor chooses the contact");
-ok(/El%20Ni%C3%B1o%20%26%20heat%3A%20100%25%20%23ready%3F%0ASecond%20line%0A%0Ahttps%3A%2F%2Fbeattheheat\.asia%2Fel-nino%2F$/.test(wa), "WhatsApp text is fully percent-encoded: ñ, &, %, #, ?, line breaks and the URL");
+ok(new RegExp(String.raw`El%20Ni%C3%B1o%20%26%20heat%3A%20100%25%20%23ready%3F%0ASecond%20line%0A%0Ahttps%3A%2F%2F${ORIGIN.HOST_RE}%2Fel-nino%2F$`).test(wa), "WhatsApp text is fully percent-encoded: ñ, &, %, #, ?, line breaks and the URL");
 ok(decodeURIComponent(wa.slice(20)) === m1, "decoding the WhatsApp link gives back the exact message");
 ok(C.message("See " + U + " now", U) === "See " + U + " now", "a link the visitor already typed into the message is not added twice");
 ok(C.message("   ", U) === U, "an emptied message still shares the link");
-ok(C.linkedin(U) === "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fbeattheheat.asia%2Fel-nino%2F", "LinkedIn link carries only the encoded page URL (no unsupported title or summary)");
+ok(C.linkedin(U) === "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2F" + ORIGIN.HOST + "%2Fel-nino%2F", "LinkedIn link carries only the encoded page URL (no unsupported title or summary)");
 ok(C.shareUrl(U, "http://localhost:8765/el-nino/?utm_source=x&fbclid=y#faq") === U, "the shared link is the production address, without tracking parameters or an unrequested #section");
 ok(C.shareUrl(U, "https://preview.example/el-nino/#faq", { hash: "#faq" }) === U + "#faq", "a #section is kept only when the visitor asks for it");
-ok(C.shareUrl("https://beattheheat.asia/whats-new/", "https://beattheheat.asia/whats-new/?role=funder&utm_medium=x", { keep: ["role"] }) === "https://beattheheat.asia/whats-new/?role=funder", "a deliberate view parameter the page keeps survives; others are dropped");
+ok(C.shareUrl(ORIGIN.SITE + "/whats-new/", ORIGIN.SITE + "/whats-new/?role=funder&utm_medium=x", { keep: ["role"] }) === ORIGIN.SITE + "/whats-new/?role=funder", "a deliberate view parameter the page keeps survives; others are dropped");
 ok(C.shareUrl(U, U, { hash: "#\"><script>" }) === U, "a malformed #fragment is refused");
 
 // ---- 2. the messages ----
@@ -67,10 +68,10 @@ for (const f of list) {
   for (const k of ["og:type", "og:site_name", "og:url", "og:title", "og:description", "og:image", "og:image:type", "og:image:width", "og:image:height", "og:image:alt"]) if (!one(new RegExp(`<meta property="${k}" content="[^"]*">`, "g"))) probs.push(`${k} not exactly once`);
   for (const k of ["twitter:card", "twitter:title", "twitter:description", "twitter:image", "twitter:image:alt"]) if (!one(new RegExp(`<meta name="${k}" content="[^"]*">`, "g"))) probs.push(`${k} not exactly once`);
   const ogUrl = get(/<meta property="og:url" content="([^"]*)"/), canon = get(/<link rel="canonical" href="([^"]*)"/), img = get(/<meta property="og:image" content="([^"]*)"/);
-  if (!/^https:\/\/beattheheat\.asia\//.test(ogUrl)) probs.push(`og:url is not an absolute production URL (${ogUrl})`);
+  if (!new RegExp(String.raw`^https:\/\/${ORIGIN.HOST_RE}\/`).test(ogUrl)) probs.push(`og:url is not an absolute production URL (${ogUrl})`);
   if (canon && canon !== ogUrl) probs.push(`og:url (${ogUrl}) differs from the canonical URL (${canon})`);
-  if (!/^https:\/\/beattheheat\.asia\/\S+\.(jpg|png)$/.test(img)) probs.push(`og:image is not an absolute https image URL (${img})`);
-  else if (!fs.existsSync(path.join(ROOT, img.replace("https://beattheheat.asia/", "")))) probs.push(`og:image points to a missing file (${img})`);
+  if (!new RegExp(String.raw`^https:\/\/${ORIGIN.HOST_RE}\/\S+\.(jpg|png)$`).test(img)) probs.push(`og:image is not an absolute https image URL (${img})`);
+  else if (!fs.existsSync(path.join(ROOT, img.replace(ORIGIN.SITE + "/", "")))) probs.push(`og:image points to a missing file (${img})`);
   if (/localhost|127\.0\.0\.1|github\.io|preview/.test(get(/<meta property="og:url" content="([^"]*)"/) + img)) probs.push("a local or preview host in the tags");
   if (!/<meta name="twitter:card" content="summary_large_image">/.test(head)) probs.push("twitter:card is not summary_large_image");
   // the tags sit only in the one block the navigation build writes
@@ -102,7 +103,7 @@ for (const r of recs) { if (titles.has(r.title)) dupT.push(`${r.pathname} and ${
 ok(!dupT.length, "every page shares its own title" + (dupT.length ? ` (same title: ${dupT.join("; ")})` : ""));
 const sys = recs.filter(r => r.image.url === T.IMAGE.url).length, sof = recs.filter(r => /whats-new\/\d{4}-\d{2}\/card\.png$/.test(r.image.url)).length;
 ok(sys + sof === recs.length, `every page previews with the systems map (${sys}), except State of the field editions, which keep their own card (${sof})`);
-ok(recs.every(r => !r.url.includes("#") && (r.pathname === "/" || r.url !== "https://beattheheat.asia/")), "the shared image never redirects a page's link to the homepage or the map");
+ok(recs.every(r => !r.url.includes("#") && (r.pathname === "/" || r.url !== ORIGIN.SITE + "/")), "the shared image never redirects a page's link to the homepage or the map");
 if (sitemap) ok(recs.filter(r => !r.print).every(r => sitemap.includes(`<loc>${r.url}</loc>`) || r.pathname === "/signals/all/"), "each page's shared URL is the URL the sitemap lists");
 
 // ---- 4. the image ----

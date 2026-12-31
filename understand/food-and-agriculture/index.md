@@ -1,11 +1,11 @@
 Title: From seed to plate: extreme heat across South and Southeast Asia's food system
-Address: https://beattheheat.asia/understand/food-and-agriculture/
-Updated: 2026-12-21
+Address: https://commonshade.asia/understand/food-and-agriculture/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > How extreme heat moves through South and Southeast Asia's food system, from seeds, crops, livestock and fish ponds to cold chains, farm debt, food prices and city households, line by line in the documents' own checked words, with Common Shade's reading, labelled proposals, open questions and every document with its check.
 
-[Understand Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
+[Understand Institutional and system lenses](https://commonshade.asia/understand/#lenses)
 
 # From seed to plate: extreme heat across South and Southeast Asia's food system
 
@@ -13,7 +13,7 @@ Heat reaches a city's plate long before the city's own heatwave: in a wheat fiel
 
 [Image: Two people work a field under the sun. A third rests in the shade of a tree with water.]Heat reaches the crop and the people who grow it on the same afternoon. Illustrative drawing.
 
-**The cycle this page follows:** The storage gap, where Farmers fall into debt → Harvests sold in distress, and round again. [See it on the systems map](https://beattheheat.asia/story/#loop-coldgap) · [Every cycle and route this page touches](#on-the-map)
+**The cycle this page follows:** The storage gap, where Farmers fall into debt → Harvests sold in distress, and round again. [See it on the systems map](https://commonshade.asia/story/#loop-coldgap) · [Every cycle and route this page touches](#on-the-map)
 
 **What the documents state:** [The food system](#parts). **Common Shade's reading, kept apart:** [What these documents do not yet see](#reading).
 
@@ -23,7 +23,7 @@ In short
 
 Heat reaches the plate long before the market. This page follows extreme heat from seeds, crops, livestock and fish ponds through cold chains, farm debt and food prices to city households, in the documents' own checked words, with a tool to follow one food stage by stage.
 
-[Open in WhatsApp](https://wa.me/?text=Heat%20reaches%20the%20plate%20long%20before%20the%20market.%20This%20page%20follows%20extreme%20heat%20from%20seeds%2C%20crops%2C%20livestock%20and%20fish%20ponds%20through%20cold%20chains%2C%20farm%20debt%20and%20food%20prices%20to%20city%20households%2C%20in%20the%20documents'%20own%20checked%20words%2C%20with%20a%20tool%20to%20follow%20one%20food%20stage%20by%20stage.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Funderstand%2Ffood-and-agriculture%2F)[Print a two-page sheet](https://beattheheat.asia/print/food-and-agriculture/)
+[Open in WhatsApp](https://wa.me/?text=Heat%20reaches%20the%20plate%20long%20before%20the%20market.%20This%20page%20follows%20extreme%20heat%20from%20seeds%2C%20crops%2C%20livestock%20and%20fish%20ponds%20through%20cold%20chains%2C%20farm%20debt%20and%20food%20prices%20to%20city%20households%2C%20in%20the%20documents'%20own%20checked%20words%2C%20with%20a%20tool%20to%20follow%20one%20food%20stage%20by%20stage.%0A%0Ahttps%3A%2F%2Fcommonshade.asia%2Funderstand%2Ffood-and-agriculture%2F)[Print a two-page sheet](https://commonshade.asia/print/food-and-agriculture/)
 
 On this page
 
@@ -62,7 +62,7 @@ Each row is one document and what it shows about one part of the food system. Pa
 **Cold chains** | Food lost after harvest | India loses about Rs. 1.53 trillion (USD 18.5 billion) of food after harvest every year, a national survey cited by ICRIER estimates. [ICRIER, 2024](https://icrier.org/pdf/Policy_Brief_20.pdf) · Independent |
 **Cold chains** | Packhouses near farms | India recorded 249 packhouses in 2015, the National Centre for Cold Chain Development notes, against far larger bulk storage built for a few crops. [National Centre for Cold Chain Development (NCCD), India, 2025](https://nccd.gov.in/uploads/ET_in_cold_chain_sector_in_India_v8_3bfe3b8148.pdf) · Official |
 
-Where Common Shade covers it: [Shade shelters for livestock](https://beattheheat.asia/solutions/#passive_livestock_shade_structures) · [Shaded rest for farm workers](https://beattheheat.asia/solutions/#passive_mobile_farmworker_shade) · [Shade nets for crops](https://beattheheat.asia/solutions/#passive_crop_shade_nets) · [Mulch for cooler root zones](https://beattheheat.asia/solutions/#passive_organic_soil_mulch) · [Shade-tree agroforestry](https://beattheheat.asia/solutions/#passive_crop_agroforestry) · [Local practices for heat](https://beattheheat.asia/living-knowledge/)
+Where Common Shade covers it: [Shade shelters for livestock](https://commonshade.asia/solutions/#passive_livestock_shade_structures) · [Shaded rest for farm workers](https://commonshade.asia/solutions/#passive_mobile_farmworker_shade) · [Shade nets for crops](https://commonshade.asia/solutions/#passive_crop_shade_nets) · [Mulch for cooler root zones](https://commonshade.asia/solutions/#passive_organic_soil_mulch) · [Shade-tree agroforestry](https://commonshade.asia/solutions/#passive_crop_agroforestry) · [Local practices for heat](https://commonshade.asia/living-knowledge/)
 
 ## What heat takes from farms
 
@@ -77,6 +77,7 @@ The losses are measured across whole farm systems, and they fall on the people w
 - Heat stress may cost India 1.8 million tonnes of milk a year, almost 2% of production, an estimate from earlier research cited in a landscape review of heat and human and animal health, India Water Portal reports; the review finds research on livestock and heat in India limited. [India Water Portal, 2026](https://www.indiawaterportal.org/climate-change/rethinking-indias-heat-action-plans-protect-people-workers-and-livestock)
 - In Nepal's Terai, a survey of 404 households links heat-tolerant maize with 16% higher yield and 44% higher income in the hot spring season. It asks how the crop did, not how the people working that season did. [Frontiers in Sustainable Food Systems, 2023](https://doi.org/10.3389/fsufs.2023.1101717)
 - In Ganjam district, Odisha, three workshops in 2024 with women farmers covered heat in the field and in work at home. The account describes the training; what changed after it is not reported. [CGIAR, 2024](https://cgspace.cgiar.org/server/api/core/items/d0511fde-077e-41dd-9bff-d00397c4d0aa)
+- Across rural areas of 24 countries, FAO finds that heat stress costs poor households 5% of their income in an average year, relative to better-off ones. The survey covers rural homes only, so it does not describe cities. [FAO, 2024](https://www.fao.org/3/cc9680en/cc9680en.pdf)
 
 ## One decision, through one hot season
 
@@ -122,7 +123,7 @@ Who paid, and what was left over? | Sometimes, as average income | Seldom | Seld
 
 Common Shade's reading of the documents on this page. It describes what was written down, not what happened.
 
-[Open a blank sheet to print](https://beattheheat.asia/print/heat-check-season/) · [Follow one crop from seed to plate](#follow-a-crop)
+[Open a blank sheet to print](https://commonshade.asia/print/heat-check-season/) · [Follow one crop from seed to plate](#follow-a-crop)
 
 ## Seeds, and why a good variety is not enough
 
@@ -140,7 +141,7 @@ Cooling near the farm decides whether a harvest is sold or spoiled, and who can 
 - A net zero packhouse planned with the Mithila dairy union in Bihar is designed to handle 40 MT a day in two 8-hour shifts. [UNEP Cool Coalition, 2026](https://coolcoalition.org/download/file/394b93ab-35d8-4603-a4c8-d7cc461aa870%3Ffilename%3DUNEP-Project%20Brief-29042026%20%282%29.pdf) · Multilateral or industry
 - Solar cold rooms piloted with apple growers in Himachal Pradesh use thermal storage of at least 100 MJ, enough to precool a tonne of fruit from 30 to 10 °C, GIZ describes. [GIZ / SNRD Asia, 2025](https://snrd-asia.org/wp-content/uploads/2025/07/Affordable-Access-to-Solar-Powered-Cold-Storages.pdf) · Multilateral or industry
 
-Where Common Shade covers it: [Shared solar cold rooms](https://beattheheat.asia/solutions/#active_solar_community_cold_room) · [Zero-energy brick chambers](https://beattheheat.asia/solutions/#passive_brick_evaporative_chamber) · [Clay pot coolers](https://beattheheat.asia/solutions/#passive_clay_pot_produce)
+Where Common Shade covers it: [Shared solar cold rooms](https://commonshade.asia/solutions/#active_solar_community_cold_room) · [Zero-energy brick chambers](https://commonshade.asia/solutions/#passive_brick_evaporative_chamber) · [Clay pot coolers](https://commonshade.asia/solutions/#passive_clay_pot_produce)
 
 ## From a hot field to a city's prices
 
@@ -164,43 +165,43 @@ Where this lens meets the systems map: the cycles it feeds, the routes heat trav
 
 ### Cycles
 
-- [The storage gap](https://beattheheat.asia/story/#loop-coldgap) A cycle, evidence emerging: Farmers fall into debt → Harvests sold in distress, and round again. With no store to wait in and debts to repay, growers sell at harvest below the going price; selling low leaves less to repay, so the next harvest is sold in a hurry too.
-- [The farm-debt loop](https://beattheheat.asia/story/#loop-farmdebt) A cycle, evidence emerging: Failing harvests → Farmers fall into debt, and round again. A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily.
-- [The groundwater loop](https://beattheheat.asia/story/#loop-pumping) A cycle: Water shortages → Irrigation demand soars → Groundwater over-pumped, and round again. Dry fields need more water, so farmers pump harder, aquifers fall and the shortage deepens.
+- [The storage gap](https://commonshade.asia/story/#loop-coldgap) A cycle, evidence emerging: Farmers fall into debt → Harvests sold in distress, and round again. With no store to wait in and debts to repay, growers sell at harvest below the going price; selling low leaves less to repay, so the next harvest is sold in a hurry too.
+- [The farm-debt loop](https://commonshade.asia/story/#loop-farmdebt) A cycle, evidence emerging: Failing harvests → Farmers fall into debt, and round again. A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily.
+- [The groundwater loop](https://commonshade.asia/story/#loop-pumping) A cycle: Water shortages → Irrigation demand soars → Groundwater over-pumped, and round again. Dry fields need more water, so farmers pump harder, aquifers fall and the shortage deepens.
 
 ### Routes, not cycles
 
-- [From field to family](https://beattheheat.asia/story/#route-field) A route across systems, 6 steps. Working through the hottest hours, without rest, water or shade, can kill. From a dry field to a death that may never be counted as heat.
-- [The household squeeze](https://beattheheat.asia/story/#route-squeeze4) A route, not a cycle, 5 steps. Four pressures arrive in the same hot weeks; a household that can absorb one may not absorb four. That is why protection that reaches the household, not just one of its costs, matters.
+- [From field to family](https://commonshade.asia/story/#route-field) A route across systems, 6 steps. Working through the hottest hours, without rest, water or shade, can kill. From a dry field to a death that may never be counted as heat.
+- [The household squeeze](https://commonshade.asia/story/#route-squeeze4) A route, not a cycle, 5 steps. Four pressures arrive in the same hot weeks; a household that can absorb one may not absorb four. That is why protection that reaches the household, not just one of its costs, matters.
 
 ### Where it can break
 
-- [Heat-tolerant seed that farmers can get and want](https://beattheheat.asia/actions/#heatseed) Breaks Farmers fall into debt → Failing harvests Watch for: Tolerance is not enough on its own: late-sown wheat was likely hit hardest in 2022 even though many varieties carry heat tolerance.
-- [Shared cold rooms and storage at the farm gate](https://beattheheat.asia/actions/#farmgatecold) Breaks Farmers fall into debt → Harvests sold in distress Watch for: Some off-grid cold-chain technologies are still emerging and unproven in many markets, and larger solar refrigerators cost about US$1,240–3,800.
-- [Shade, water and cooling for animals](https://beattheheat.asia/actions/#animalcool) Breaks Livestock losses → Hunger and malnutrition Watch for: Yield alone hides part of the loss: in Murrah buffaloes, milk fat, protein and solids-not-fat also fell as the temperature-humidity index rose.
-- [Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit) Breaks Failing harvests → Farmers fall into debt
+- [Heat-tolerant seed that farmers can get and want](https://commonshade.asia/actions/#heatseed) Breaks Farmers fall into debt → Failing harvests Watch for: Tolerance is not enough on its own: late-sown wheat was likely hit hardest in 2022 even though many varieties carry heat tolerance.
+- [Shared cold rooms and storage at the farm gate](https://commonshade.asia/actions/#farmgatecold) Breaks Farmers fall into debt → Harvests sold in distress Watch for: Some off-grid cold-chain technologies are still emerging and unproven in many markets, and larger solar refrigerators cost about US$1,240–3,800.
+- [Shade, water and cooling for animals](https://commonshade.asia/actions/#animalcool) Breaks Livestock losses → Hunger and malnutrition Watch for: Yield alone hides part of the loss: in Murrah buffaloes, milk fat, protein and solids-not-fat also fell as the temperature-humidity index rose.
+- [Crop insurance and fair credit](https://commonshade.asia/actions/#farmcredit) Breaks Failing harvests → Farmers fall into debt
 
 ## Moving now in this field
 
 Developments on Signals that bear on this lens, newest first, with the furthest step each has evidence for. A finding is not a commitment, and a scheduled date is not delivery.
 
-- [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
-- [Heat, lost wages and kidney symptoms among informal workers in India](https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026) Finding · latest development July 2026
-- [Crop insurance claims still pending](https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026) Finding · latest development July 2026
-- [Heat and food prices in India: effects that last for months](https://beattheheat.asia/signals/#sig-cetex-india-food-inflation-2026) Finding · latest development June 2026
-- [Extreme heat and agriculture: the FAO-WMO joint report](https://beattheheat.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026) Finding · latest development May 2026
-- [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
+- [A heat-tolerant hybrid rice line in IRRI's trials](https://commonshade.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
+- [Heat, lost wages and kidney symptoms among informal workers in India](https://commonshade.asia/signals/#sig-iied-heat-wages-kidney-2026) Finding · latest development July 2026
+- [Crop insurance claims still pending](https://commonshade.asia/signals/#sig-pmfby-pending-claims-2026) Finding · latest development July 2026
+- [Heat and food prices in India: effects that last for months](https://commonshade.asia/signals/#sig-cetex-india-food-inflation-2026) Finding · latest development June 2026
+- [Extreme heat and agriculture: the FAO-WMO joint report](https://commonshade.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026) Finding · latest development May 2026
+- [Haryana's first cold-chain development policy](https://commonshade.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
 
-[All 9 on Signals](https://beattheheat.asia/signals/?topic=food)
+[All 9 on Signals](https://commonshade.asia/signals/?topic=food)
 
 ## What these documents do not yet see
 
 Common Shade's reading, not the documents'
 
-- A city's heat plan usually stops at its boundary, but its food does not. The heat that raises vegetable prices in a city may have struck a farming district weeks earlier, and a plan for a city's own heat may miss what its households pay for food. [The farm-debt loop](https://beattheheat.asia/loops/#farmdebt) · [Cities](https://beattheheat.asia/cities/)
-- A heat-tolerant seed is one part of a system: it needs water, a market that buys its grain, and a seed supply that reaches small farmers. Where those are missing, the variety stays in the trial plot. [Living Knowledge: local practices](https://beattheheat.asia/living-knowledge/) · [Solutions library](https://beattheheat.asia/solutions/)
-- Livestock, poultry and fish are often in the care of women and smallholders, and losses there rarely appear in crop insurance or disaster counts. [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/) · [Heat insurance](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
-- Cold storage built for a few bulk crops does not help a vegetable grower without a packhouse nearby. Who owns farm-gate cooling, and who keeps it running, decides who it serves. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/)
+- A city's heat plan usually stops at its boundary, but its food does not. The heat that raises vegetable prices in a city may have struck a farming district weeks earlier, and a plan for a city's own heat may miss what its households pay for food. [The farm-debt loop](https://commonshade.asia/loops/#farmdebt) · [Cities](https://commonshade.asia/cities/)
+- A heat-tolerant seed is one part of a system: it needs water, a market that buys its grain, and a seed supply that reaches small farmers. Where those are missing, the variety stays in the trial plot. [Living Knowledge: local practices](https://commonshade.asia/living-knowledge/) · [Solutions library](https://commonshade.asia/solutions/)
+- Livestock, poultry and fish are often in the care of women and smallholders, and losses there rarely appear in crop insurance or disaster counts. [Heat, health and the ability to act](https://commonshade.asia/heat-health-and-equity/) · [Heat insurance](https://commonshade.asia/paying-when-heat-strikes/insurance/)
+- Cold storage built for a few bulk crops does not help a vegetable grower without a packhouse nearby. Who owns farm-gate cooling, and who keeps it running, decides who it serves. [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) · [Banks, microfinance and regulators](https://commonshade.asia/fund/banks-regulators/)
 
 ## Proposals, not findings
 
@@ -213,7 +214,7 @@ Options the documents point to. None is tested here, and none is a recommendatio
 
 ## Open questions
 
-What the documents read here do not yet measure. Each question is also on the [learning agenda](https://beattheheat.asia/evidence-map/#learning), with what could answer it.
+What the documents read here do not yet measure. Each question is also on the [learning agenda](https://commonshade.asia/evidence-map/#learning), with what could answer it.
 
 - Are smallholders in Southeast Asia growing heat-tolerant rice, and what helps or holds back adoption? What there is: Breeding trials and variety releases; few records of what smallholders actually plant, or why.
 
@@ -258,7 +259,7 @@ Every country's figures are listed below; with JavaScript on, choose one.
 - **Informal employment, share of all employment:** 63.2% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
 - **Urban population:** 62.8% (2025) World Bank. Each country defines urban in its own way.
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/) · [Country snapshots](https://commonshade.asia/countries/)
 
 ## Limits
 
@@ -267,11 +268,11 @@ Every country's figures are listed below; with JavaScript on, choose one.
 - Figures stay in their source's frame: a trial is not a programme, a projection is not a measurement, a planned capacity is not capacity in use, and none is added to another or converted.
 - Countries, companies, varieties and technologies are not compared or ranked, and no document is a measure of a country's preparedness.
 
-The other system lenses: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/) · Read beside this: [Heat and security](https://beattheheat.asia/heat-and-security/) · [Public finance and procurement](https://beattheheat.asia/fund/public-finance/) · [Private capital and markets](https://beattheheat.asia/fund/private-capital/) · [Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
+The other system lenses: [The cooling trap](https://commonshade.asia/understand/cooling-trap/) · Read beside this: [Heat and security](https://commonshade.asia/heat-and-security/) · [Public finance and procurement](https://commonshade.asia/fund/public-finance/) · [Private capital and markets](https://commonshade.asia/fund/private-capital/) · [Institutional and system lenses](https://commonshade.asia/understand/#lenses)
 
 ## The documents, checked one by one
 
-Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 30 of 34 are checked so far; the list is also [open data](https://beattheheat.asia/data/static/food-and-agriculture-sources.json).
+Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 30 of 34 are checked so far; the list is also [open data](https://commonshade.asia/data/static/food-and-agriculture-sources.json).
 
 - [Wheat Versus Heat](https://www.cimmyt.org/blogs/wheat-versus-heat/) CIMMYT · 2022 · Official · Opened and checked
 - [Heat Wave 2022: Causes, Impacts and Way Forward for Indian Agriculture (Technical Bulletin No. 01/2022)](https://www.icar-crida.res.in/assets/img/Technicalblletins/Heat%20wave%202022%20-%20Causes%20Impacts%20and%20way%20forward%20for%20Indian%20Agriculture.pdf) ICAR-CRIDA · 2022 · Official · Opened and checked
@@ -310,23 +311,23 @@ Every document behind this page, with its kind. A document is linked once it ope
 
 A teaching case
 
-Solar-powered agricultural cold storage: How will the cold room be paid for? [Practise financing this intervention in the Heat Finance Lab](https://beattheheat.asia/fund/heat-finance-lab/cases/storage/)
+Solar-powered agricultural cold storage: How will the cold room be paid for? [Practise financing this intervention in the Heat Finance Lab](https://commonshade.asia/fund/heat-finance-lab/cases/storage/)
 
 ## What the evidence connects
 
-About [Heat-tolerant crop variety](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000232/)
+About [Heat-tolerant crop variety](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000232/)
 
 ### Heat-tolerant maize was studied in a survey of 404 farm households in Nepal's Terai, comparing growers with non-growers.
 
 **What it does not show.** Growers chose the seed, so other differences may remain; it measured the crop and income, not the heat people met in the field. This says where the measure was studied; it is not a statement that the measure works.
 
-One survey, as the study reports. Source: [Impact of adoption of heat-stress tolerant maize hybrid on yield and profitability: evidence from Terai region of Nepal](https://doi.org/10.3389/fsufs.2023.1101717), Frontiers in Sustainable Food Systems, 2023; abstract and methods. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-maize-nepal/).
+One survey, as the study reports. Source: [Impact of adoption of heat-stress tolerant maize hybrid on yield and profitability: evidence from Terai region of Nepal](https://doi.org/10.3389/fsufs.2023.1101717), Frontiers in Sustainable Food Systems, 2023; abstract and methods. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-maize-nepal/).
 
-What else is recorded about heat in Nepal? [Nepal country page](https://beattheheat.asia/countries/nepal/)
+What else is recorded about heat in Nepal? [Nepal country page](https://commonshade.asia/countries/nepal/)
 
 ## Where to go next
 
-- The rain came back. Why are families still short?[Follow one season, link by link](https://beattheheat.asia/when-the-rains-fail/)
+- The rain came back. Why are families still short?[Follow one season, link by link](https://commonshade.asia/when-the-rains-fail/)
 
 ---
-Human edition: https://beattheheat.asia/understand/food-and-agriculture/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/understand/food-and-agriculture/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

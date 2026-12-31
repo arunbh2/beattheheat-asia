@@ -8,7 +8,7 @@
    Loaded by the small loader in tools/site-nav.js on the first press of a share button. */
 (function (root) {
   "use strict";
-  var SITE = "https://beattheheat.asia";
+  var SITE = "https://commonshade.asia";
 
   /* ---------- core: pure functions, shared with tools/check-share.js ---------- */
   // the link to share: always the production address of this page (never localhost or a preview host), with only the
@@ -44,7 +44,7 @@
   D.title = D.title || doc.title;
   D.text = D.text || D.title;
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
-  var track = function (what) { try { if (root.goatcounter && root.goatcounter.count) root.goatcounter.count({ path: "share-" + what, title: root.location.pathname, event: true }); } catch (e) {} };
+  var track = function (what) { try { if (root.goatcounter && root.goatcounter.count) root.goatcounter.count({ path: "share-" + what, title: what, event: true }); } catch (e) {} };
   var I = {
     wa: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 7.8c-.4 0-.9.4-.9 1.3 0 2.6 3.3 6 6.1 6.1.9 0 1.4-.6 1.4-1.1l-1.7-1-1 .8c-1-.4-2.1-1.5-2.5-2.5l.8-1-.9-1.6Z" fill="currentColor"/></svg>',
     li: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7.5 10.2v6.3M7.5 7.4v.1M11 16.5v-6.3m0 2.8c0-1.6 1-2.9 2.6-2.9 1.4 0 2.2 1 2.2 2.6v3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>',

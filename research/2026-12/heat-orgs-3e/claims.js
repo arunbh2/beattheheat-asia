@@ -1,4 +1,4 @@
-// Common Shade: wave E of the organisation waves (briefs/heat-organisations-wave-3-prompt.md), the heat work of IBM,
+// Common Shade: wave E of the organisation waves, the heat work of IBM,
 // read on the owner's request of 10 December 2026 ("IBM's checked heat work is global (with C40 and the Group on Earth
 // Observations) or in Africa ... to feature", and "look for CSR funded work too") and the wave decisions of the same day:
 // no page for any organisation, a heat network record only where checked heat work is in a covered country,

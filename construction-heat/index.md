@@ -1,6 +1,6 @@
 Title: Heat on construction sites
-Address: https://beattheheat.asia/construction-heat/
-Updated: 2026-12-19
+Address: https://commonshade.asia/construction-heat/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Heat on construction sites in South and Southeast Asia: an illustrative site plan from slab to labour camp, the seven things that set a construction worker's heat load, health and equity for migrant, women and contract workers, an intervention library with comparison and shortlist, worked examples, evidence gaps and a printable site walk worksheet.
@@ -346,7 +346,7 @@ Protection without lost pay or lost jobs
 
 A rest rule that docks the day's wage, a midday stop that pushes work into longer hours, or a health check that sends people home without pay is not protection.
 
-More on who heat reaches, and why: [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/) · [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/) · [Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/).
+More on who heat reaches, and why: [Heat, health and the ability to act](https://commonshade.asia/heat-health-and-equity/) · [Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/) · [Who heat hits hardest](https://commonshade.asia/who-is-at-risk/).
 
 Sources for this section (3)
 
@@ -424,11 +424,11 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** A survey of 320 construction and welding workers in Bangladesh found taking regular breaks, wearing loose clothing and planning work during cooler hours among the ways workers adapted. [Scientific Reports, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13381582/)
 - Workers report planning work during cooler hours; no evaluation of a site-wide schedule change on health or pay was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Share of heavy work done before 11:00 and after 15:00; total hours per day; reported heat symptoms.
 
-**Cycles it touches**: [The poverty–heat trap](https://beattheheat.asia/loops/#poverty) · [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
+**Cycles it touches**: [The poverty–heat trap](https://commonshade.asia/loops/#poverty) · [The sleepless-nights loop](https://commonshade.asia/loops/#sleep)
 
 **Pairs with**: [Paid rest breaks that grow with the heat](#rec-rest-breaks) · [Cooler labour camps for recovery at night](#rec-camp-cooling)
 
@@ -464,11 +464,11 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** Construction workers in Delhi said they keep working through heat illness because rest costs the day's earnings, and asked for wage support on extreme heat days. [GIZ India with ADRA India (Integrated Climate Risk Management in India project), 2026](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)
 - Rules set rest breaks; how fully they are taken on sites, and their effect on illness, is little measured in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Breaks taken per hour on hot days; whether pay changed; reported symptoms.
 
-**Cycles it touches**: [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+**Cycles it touches**: [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 
 **Pairs with**: [Shaded, ventilated rest areas](#rec-shaded-rest) · [Cool drinking water close to every working level](#rec-water-at-height)
 
@@ -508,11 +508,11 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** In Delhi, construction workers described paying for each use of a public toilet, with a further charge to bathe, and women workers drinking less to avoid the cost of toilet visits. [GIZ India with ADRA India (Integrated Climate Risk Management in India project), 2026](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)
 - Water is required in rules and its absence is documented; its effect on illness on Asian sites was not found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Minutes from each level to water; water temperature in the afternoon; how much workers drink.
 
-**Cycles it touches**: [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+**Cycles it touches**: [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic)
 
 **Pairs with**: [Clean, safe toilets for women and men, close to the work](#rec-toilets-site) · [Paid rest breaks that grow with the heat](#rec-rest-breaks)
 
@@ -546,11 +546,11 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** A study of Indian women workers linked poor or missing toilets at work to genitourinary problems, alongside heat strain and dehydration. [Global Health Action, 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025522/)
 - The harm of poor toilets is documented; no evaluation of toilet upgrades on Asian sites was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Toilets per worker and for women; cleaning records; whether women say they drink less.
 
-**Cycles it touches**: [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+**Cycles it touches**: [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic)
 
 **Pairs with**: [Cool drinking water close to every working level](#rec-water-at-height) · [A shaded crèche for workers' children](#rec-creche-site)
 
@@ -585,11 +585,11 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** At labour chowks in north Delhi, construction workers said there were no shaded rest areas with drinking water. [GIZ India with ADRA India (Integrated Climate Risk Management in India project), 2026](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)
 - Workers report resting in the shade to cope; no evaluation of rest areas on sites was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Temperature in the rest area against the site; how many use it on hot days.
 
-**Cycles it touches**: [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+**Cycles it touches**: [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 
 **Pairs with**: [Paid rest breaks that grow with the heat](#rec-rest-breaks) · [Cool drinking water close to every working level](#rec-water-at-height)
 
@@ -628,11 +628,11 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** In the same study, local workers showed higher acclimatisation and heat tolerance than workers from elsewhere. [Journal of Innovation in Civil Engineering, 2026](https://riset.unisma.ac.id/index.php/JICE/article/download/24468/17730)
 - Acclimatisation is in guidance and differences between local and non-local workers are documented; its practice on Asian sites is little studied in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Share of new workers on a graded first week; heat symptoms in the first weeks.
 
-**Cycles it touches**: [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+**Cycles it touches**: [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic)
 
 **Pairs with**: [Buddy checks and heat warnings in workers' own languages](#rec-buddy-checks) · [A heat illness plan: cooling, first aid and a way to hospital](#rec-first-aid-heat)
 
@@ -665,11 +665,11 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Share of workers who can name the signs of heat illness; buddy pairs in place.
 
-**Cycles it touches**: [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
+**Cycles it touches**: [The invisible-deaths loop](https://commonshade.asia/loops/#invisible)
 
 **Pairs with**: [A heat illness plan: cooling, first aid and a way to hospital](#rec-first-aid-heat) · [A gradual first week for new and returning workers](#rec-acclimatise)
 
@@ -703,11 +703,11 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** The same review reports that workers who collapsed from heat illness often faced termination without medical care or compensation. [Review article (PMC), 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13249586/)
 - How often sites are ready to start cooling at once, and what happens to workers who fall ill, is little documented in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Equipment checked each week; trained people per shift; what happened after each case.
 
-**Cycles it touches**: [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible) · [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic) · [The medical-debt trap](https://beattheheat.asia/loops/#debt)
+**Cycles it touches**: [The invisible-deaths loop](https://commonshade.asia/loops/#invisible) · [The overwhelmed-clinic loop](https://commonshade.asia/loops/#clinic) · [The medical-debt trap](https://commonshade.asia/loops/#debt)
 
 **Pairs with**: [Buddy checks and heat warnings in workers' own languages](#rec-buddy-checks) · [Registration with construction welfare boards](#rec-welfare-registration)
 
@@ -744,7 +744,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Shaded rest points per working level; globe temperature in and out of shade.
 
@@ -782,7 +782,7 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** The same study observed that welding tasks are often tied to fixed locations, equipment and safety requirements that may limit movement and ways to adapt. [Scientific Reports, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13381582/)
 - Welders' limited ways to adapt are documented; no evaluation of shading their stations was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Temperature at the station; breaks taken; symptoms reported.
 
@@ -820,11 +820,11 @@ How it works, when it fits, and its evidence
 - **Review of studies.** A systematic review of heat stress prevention in construction found cooling vests, work-rest schedules and hydration among the most studied controls. [International Journal of Environmental Research and Public Health, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11675740/)
 - Reviews find cooling vests among the most studied controls; trials on South and Southeast Asian sites are few in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Vests in use; worker reports; core or skin temperature where measured.
 
-**Cycles it touches**: [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+**Cycles it touches**: [The poverty–heat trap](https://commonshade.asia/loops/#poverty)
 
 **Pairs with**: [Paid rest breaks that grow with the heat](#rec-rest-breaks) · [Shade and air movement at fixed workstations](#rec-shade-workstation)
 
@@ -857,7 +857,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Loads carried by hand per day; carriers' jobs kept; reported strain.
 
@@ -898,11 +898,11 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Room temperature at midnight and 05:00; hours of power; reported sleep.
 
-**Cycles it touches**: [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep) · [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
+**Cycles it touches**: [The sleepless-nights loop](https://commonshade.asia/loops/#sleep) · [The energy-poverty trap](https://commonshade.asia/loops/#energypoverty)
 
 **Pairs with**: [Heavy work moved to cooler hours in the hot season](#rec-shift-hours) · [A shaded crèche for workers' children](#rec-creche-site)
 
@@ -935,11 +935,11 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Children in the crèche on hot days; temperature in the room; parents' reports.
 
-**Cycles it touches**: [The lost-schooling loop](https://beattheheat.asia/loops/#school)
+**Cycles it touches**: [The lost-schooling loop](https://commonshade.asia/loops/#school)
 
 **Pairs with**: [Cooler labour camps for recovery at night](#rec-camp-cooling) · [Clean, safe toilets for women and men, close to the work](#rec-toilets-site)
 
@@ -978,11 +978,11 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** Many construction workers in Delhi had no labour card, and few women held one; applying or renewing could cost a daily wage earner far more than the official fees. [GIZ India with ADRA India (Integrated Climate Risk Management in India project), 2026](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)
 - Reporting shows cess funds unused; whether boards fund heat protection was not found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Workers registered; benefits paid in hot months.
 
-**Cycles it touches**: [The protection-gap loop](https://beattheheat.asia/loops/#protection) · [The medical-debt trap](https://beattheheat.asia/loops/#debt)
+**Cycles it touches**: [The protection-gap loop](https://commonshade.asia/loops/#protection) · [The medical-debt trap](https://commonshade.asia/loops/#debt)
 
 **Pairs with**: [Heat protection written into contracts and tenders](#rec-heat-contract) · [A heat illness plan: cooling, first aid and a way to hospital](#rec-first-aid-heat)
 
@@ -1015,11 +1015,11 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://commonshade.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Tenders with heat clauses; sites checked; days of heat delay paid.
 
-**Cycles it touches**: [The protection-gap loop](https://beattheheat.asia/loops/#protection)
+**Cycles it touches**: [The protection-gap loop](https://commonshade.asia/loops/#protection)
 
 **Pairs with**: [Registration with construction welfare boards](#rec-welfare-registration) · [Heavy work moved to cooler hours in the hot season](#rec-shift-hours)
 
@@ -1091,7 +1091,7 @@ Walk the site together
 
 Walk the site in the hottest hours, around 12:00 to 15:00, with workers from each crew, including women and the newest arrivals, and someone from the main contractor. Note what people face, what stands in the way of a fix, and three steps to agree before the next hot spell.
 
-[Open the worksheet to print](https://beattheheat.asia/construction-heat/worksheet/)
+[Open the worksheet to print](https://commonshade.asia/construction-heat/worksheet/)
 
 What is not known
 
@@ -1111,7 +1111,7 @@ Sources for the reviews (2)
 - [Meta-analysis (PMC): Heat exposure and productivity loss among construction workers: a meta-analysis (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11583663/) review · Global
 - [International Journal of Environmental Research and Public Health: Heat Stress Prevention in Construction: A Systematic Review and Meta-Analysis of Risk Factors and Control Strategies (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11675740/) review · Global
 
-Where studies stand cycle by cycle: [the evidence map](https://beattheheat.asia/evidence-map/).
+Where studies stand cycle by cycle: [the evidence map](https://commonshade.asia/evidence-map/).
 
 ### The evidence behind this page
 
@@ -1133,23 +1133,23 @@ Source | Kind | Geography | Statements |
 [International Journal of Environmental Research and Public Health: Heat Stress Prevention in Construction: A Systematic Review and Meta-Analysis of Risk Factors and Control Strategies (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11675740/) | review | Global | 1 |
 [GIZ India with ADRA India (Integrated Climate Risk Management in India project): Landscape Assessment and Gap Analysis for Heatwave Management (2026)](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf) | field | India | 4 |
 
-Found something we missed, or tried one of these measures on a site? [Tell us through the join form](https://beattheheat.asia/join/).
+Found something we missed, or tried one of these measures on a site? [Tell us through the join form](https://commonshade.asia/join/).
 
 ## Related on Common Shade
 
-- [Workplace heat law in Asiawhat rules say about heat at work, country by country](https://beattheheat.asia/act/workplace-heat-law/)
+- [Workplace heat law in Asiawhat rules say about heat at work, country by country](https://commonshade.asia/act/workplace-heat-law/)
 
-- [Heat inside factoriesthe same approach for indoor work](https://beattheheat.asia/factory-heat/)
+- [Heat inside factoriesthe same approach for indoor work](https://commonshade.asia/factory-heat/)
 
-- [Heat in markets and street vendingthe same approach for open markets](https://beattheheat.asia/market-heat/)
+- [Heat in markets and street vendingthe same approach for open markets](https://commonshade.asia/market-heat/)
 
-- [Practical actions at workwater, breaks, warnings and income in heat](https://beattheheat.asia/practical-actions/#work)
+- [Practical actions at workwater, breaks, warnings and income in heat](https://commonshade.asia/practical-actions/#work)
 
-- [Heat Tool Finder: plan worker protectionapps and guidance, each with its limits](https://beattheheat.asia/heat-tools/?decision=protect_workers)
+- [Heat Tool Finder: plan worker protectionapps and guidance, each with its limits](https://commonshade.asia/heat-tools/?decision=protect_workers)
 
-- [Who could help a household through a hot seasonincome protection when heat stops work](https://beattheheat.asia/social-protection/)
+- [Who could help a household through a hot seasonincome protection when heat stops work](https://commonshade.asia/social-protection/)
 
-- [Plan a responsethe planning workbook](https://beattheheat.asia/plan/)
+- [Plan a responsethe planning workbook](https://commonshade.asia/plan/)
 
 ---
-Human edition: https://beattheheat.asia/construction-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/construction-heat/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

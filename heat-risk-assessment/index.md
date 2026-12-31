@@ -1,6 +1,6 @@
 Title: Assessing a city's heat risk
-Address: https://beattheheat.asia/heat-risk-assessment/
-Updated: 2026-12-21
+Address: https://commonshade.asia/heat-risk-assessment/
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Three levels of city heat risk assessment from a World Bank technical note (2026): the questions to ask about heat hazard, health, work and infrastructure, the methods that answer them, and where to start on Common Shade.
@@ -11,13 +11,13 @@ A guide for city teams · from a World Bank technical note, March 2026
 
 A guide for city teams, from a World Bank technical note (March 2026): three levels of heat risk assessment, the questions each part of the risk raises, the methods that answer them, and where Common Shade can help a team start.
 
-The note: [Urban Heat: Assessing Risks and Identifying Interventions (PDF)](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf) · What the region's agenda looks like: [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
+The note: [Urban Heat: Assessing Risks and Identifying Interventions (PDF)](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf) · What the region's agenda looks like: [A Livable Future, read for action](https://commonshade.asia/a-livable-future/)
 
 In short
 
 How can a city team assess its heat risk? Three levels of assessment from a World Bank technical note, with the questions to ask about hazard, health, work and infrastructure, the methods that answer them, where to start on Common Shade, and a meeting sheet for each kind of reader.
 
-[Open in WhatsApp](https://wa.me/?text=How%20can%20a%20city%20team%20assess%20its%20heat%20risk%3F%20Three%20levels%20of%20assessment%20from%20a%20World%20Bank%20technical%20note%2C%20with%20the%20questions%20to%20ask%20about%20hazard%2C%20health%2C%20work%20and%20infrastructure%2C%20the%20methods%20that%20answer%20them%2C%20where%20to%20start%20on%20Common%20Shade%2C%20and%20a%20meeting%20sheet%20for%20each%20kind%20of%20reader.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Fheat-risk-assessment%2F)[Print a two-page sheet](https://beattheheat.asia/print/heat-risk-assessment/)
+[Open in WhatsApp](https://wa.me/?text=How%20can%20a%20city%20team%20assess%20its%20heat%20risk%3F%20Three%20levels%20of%20assessment%20from%20a%20World%20Bank%20technical%20note%2C%20with%20the%20questions%20to%20ask%20about%20hazard%2C%20health%2C%20work%20and%20infrastructure%2C%20the%20methods%20that%20answer%20them%2C%20where%20to%20start%20on%20Common%20Shade%2C%20and%20a%20meeting%20sheet%20for%20each%20kind%20of%20reader.%0A%0Ahttps%3A%2F%2Fcommonshade.asia%2Fheat-risk-assessment%2F)[Print a two-page sheet](https://commonshade.asia/print/heat-risk-assessment/)
 
 ## Use this report in a meeting
 
@@ -50,7 +50,7 @@ The hazard assessment can be selective; participatory and consultative methods c
 - How will the severity and likelihood of heat-related harm change in coming decades?
 - With that knowledge, which options could reduce harm cost-effectively?
 
-Start on Common Shade: [Plan a response](https://beattheheat.asia/plan/) · [Who is at risk](https://beattheheat.asia/who-is-at-risk/)
+Start on Common Shade: [Plan a response](https://commonshade.asia/plan/) · [Who is at risk](https://commonshade.asia/who-is-at-risk/)
 
 - Level 2 · One city
 
@@ -66,7 +66,7 @@ Start on Common Shade: [Plan a response](https://beattheheat.asia/plan/) · [Who
 
 A comprehensive hazard assessment; stronger quantitative and qualitative methods; more groups and settings covered.
 
-Start on Common Shade: [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) · [Heat futures](https://beattheheat.asia/heat-futures/)
+Start on Common Shade: [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/) · [Heat futures](https://commonshade.asia/heat-futures/)
 
 - Level 3 · A project
 
@@ -83,7 +83,7 @@ Start on Common Shade: [India heat action plan archive](https://beattheheat.asia
 
 May include micro-climate modelling, detailed exposure and impact work for priority settings, and quantitative methods for design, appraisal and evaluation.
 
-Start on Common Shade: [City trigger records](https://beattheheat.asia/paying-when-heat-strikes/insurance/city-records/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+Start on Common Shade: [City trigger records](https://commonshade.asia/paying-when-heat-strikes/insurance/city-records/) · [Work it through](https://commonshade.asia/heat-economy/work-it-through/)
 
 ## Three ways heat does harm
 
@@ -107,39 +107,39 @@ The note's questions for each part of the risk and the methods that answer them,
 
 Question to ask | Methods | Start on Common Shade |
 
-How much of the year do outdoor temperatures exceed hazardous levels now? | Review of meteorological data | [Heat over time on each city page](https://beattheheat.asia/cities/)
-[The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/) |
-Have heatwaves become more frequent and intense over past decades? | Review of local weather station or climate reanalysis data | [Heat over time (NOAA stations, ERA5-Land as background)](https://beattheheat.asia/cities/)
-[City trigger records](https://beattheheat.asia/paying-when-heat-strikes/insurance/city-records/) |
-Are some parts of the city systematically hotter? | Satellite land surface temperature mapping; urban climate models; measurements on the ground; citizen science; micro-climate modelling | [Districts table on city pages](https://beattheheat.asia/cities/)
-[Heat Tool Finder](https://beattheheat.asia/heat-tools/) |
-Will heat stress become more frequent and intense in future? | Urban climate models | [Heat futures (a 0.25° grid cell, not an urban climate model)](https://beattheheat.asia/heat-futures/) |
-Are residents and workers exposed to too much heat indoors because of how buildings are made? | Indoor heat stress measurements; architectural thermal comfort modelling; urban climate models | [Cooling options](https://beattheheat.asia/cooling-options/)
-[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/) |
+How much of the year do outdoor temperatures exceed hazardous levels now? | Review of meteorological data | [Heat over time on each city page](https://commonshade.asia/cities/)
+[The wet-bulb wall](https://commonshade.asia/wet-bulb-wall/) |
+Have heatwaves become more frequent and intense over past decades? | Review of local weather station or climate reanalysis data | [Heat over time (NOAA stations, ERA5-Land as background)](https://commonshade.asia/cities/)
+[City trigger records](https://commonshade.asia/paying-when-heat-strikes/insurance/city-records/) |
+Are some parts of the city systematically hotter? | Satellite land surface temperature mapping; urban climate models; measurements on the ground; citizen science; micro-climate modelling | [Districts table on city pages](https://commonshade.asia/cities/)
+[Heat Tool Finder](https://commonshade.asia/heat-tools/) |
+Will heat stress become more frequent and intense in future? | Urban climate models | [Heat futures (a 0.25° grid cell, not an urban climate model)](https://commonshade.asia/heat-futures/) |
+Are residents and workers exposed to too much heat indoors because of how buildings are made? | Indoor heat stress measurements; architectural thermal comfort modelling; urban climate models | [Cooling options](https://commonshade.asia/cooling-options/)
+[Home is also the workplace](https://commonshade.asia/home-is-also-the-workplace/) |
 
 ### Health
 
 Question to ask | Methods | Start on Common Shade |
 
-During past heatwaves, did daily deaths from all causes rise above their usual level, and how many excess deaths were there? | Review of daily all-cause mortality data | [Count every heat death](https://beattheheat.asia/actions/#countdeaths) |
-Do some residents face a higher chance of dying from heat because of risk factors the city could address? | Public health analysis: environmental epidemiology | [Who is at risk](https://beattheheat.asia/who-is-at-risk/)
-[Disability and extreme heat](https://beattheheat.asia/heat-and-disability/) |
-What added burden of death and illness can be expected in future decades? | Climate health impact assessment | [Evidence map](https://beattheheat.asia/evidence-map/) |
+During past heatwaves, did daily deaths from all causes rise above their usual level, and how many excess deaths were there? | Review of daily all-cause mortality data | [Count every heat death](https://commonshade.asia/actions/#countdeaths) |
+Do some residents face a higher chance of dying from heat because of risk factors the city could address? | Public health analysis: environmental epidemiology | [Who is at risk](https://commonshade.asia/who-is-at-risk/)
+[Disability and extreme heat](https://commonshade.asia/heat-and-disability/) |
+What added burden of death and illness can be expected in future decades? | Climate health impact assessment | [Evidence map](https://commonshade.asia/evidence-map/) |
 
 ### Work
 
 Question to ask | Methods | Start on Common Shade |
 
-Which parts of the workforce are most exposed to outdoor conditions? | Consultations, occupational health and safety surveys, focus groups with workers' organisations | [Heat from field to factory](https://beattheheat.asia/factory-heat/)
-[Heat in markets](https://beattheheat.asia/market-heat/) |
-For what share of working hours do temperatures exceed safety-at-work thresholds, now and in future? | Review of meteorological data; global or urban climate models | [Work it through (on your own figures)](https://beattheheat.asia/heat-economy/work-it-through/) |
-How much might the city's economic output fall because of heat-related productivity loss? | Economic modelling | [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/) |
+Which parts of the workforce are most exposed to outdoor conditions? | Consultations, occupational health and safety surveys, focus groups with workers' organisations | [Heat from field to factory](https://commonshade.asia/factory-heat/)
+[Heat in markets](https://commonshade.asia/market-heat/) |
+For what share of working hours do temperatures exceed safety-at-work thresholds, now and in future? | Review of meteorological data; global or urban climate models | [Work it through (on your own figures)](https://commonshade.asia/heat-economy/work-it-through/) |
+How much might the city's economic output fall because of heat-related productivity loss? | Economic modelling | [Where heat's costs land](https://commonshade.asia/heat-economy/where-costs-land/) |
 
 ### Infrastructure
 
 Question to ask | Methods | Start on Common Shade |
 
-How were key infrastructure assets affected in past heatwaves? | Review of infrastructure operator data; key informant interviews | [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) |
+How were key infrastructure assets affected in past heatwaves? | Review of infrastructure operator data; key informant interviews | [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) |
 What is the impact and likelihood of heat damage to the city's infrastructure in future? | Infrastructure risk assessment (the relevant fields of engineering) | Not covered on Common Shade yet. |
 
 Questions and methods: the note, pages 12 and 13.
@@ -233,17 +233,17 @@ Every country's figures are listed below; with JavaScript on, choose one.
 - **Population aged 65 and over:** 16% (2025) World Bank. A national share of the population, not who is at risk in a city.
 - **Probability of dying between 30 and 70 from the four main noncommunicable diseases:** 14.2% (2023) World Health Organization. From all four main noncommunicable diseases, not from heat.
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/) · [Country snapshots](https://commonshade.asia/countries/)
 
 ## Moving now
 
 Developments Common Shade follows on Signals under Labour and cities, newest step first, each with how far its evidence reaches.
 
-- [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) Adopted, original checked · latest development 1 December 2026
-- [The International Accord pilots heat stress assessments at garment factories](https://beattheheat.asia/signals/#sig-accord-heat-stress-pilot-2026) Delivered, original checked · latest development 18 November 2026
-- [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 12 November 2026
+- [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://commonshade.asia/signals/#sig-colombo-outdoor-workers-heat-2026) Finding · latest development 15 December 2026
+- [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://commonshade.asia/signals/#sig-ilo-el-nino-jobs-asia-2026) Finding · latest development 4 December 2026
+- [Garment workers in Bangladesh describe heat at work, on the way and at home](https://commonshade.asia/signals/#sig-eti-bangladesh-garment-heat-2026) Finding · latest development 2 December 2026
 
-[Labour and cities on Signals](https://beattheheat.asia/signals/?topic=labour)
+[Labour and cities on Signals](https://commonshade.asia/signals/?topic=labour)
 
 ## Limits
 
@@ -252,4 +252,4 @@ How to read it
 The note offers methods, not a standard, and describes cities as examples. Where Common Shade suggests a starting point, that is the site's own reading: its data are city-wide or modelled and do not replace a local assessment.
 
 ---
-Human edition: https://beattheheat.asia/heat-risk-assessment/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-risk-assessment/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

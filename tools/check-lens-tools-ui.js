@@ -5,6 +5,7 @@
 // the page's lines stay listed; nothing scrolls sideways and there are no script errors. Needs the local server on 8765
 // (check-all starts one).
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const { chromium } = require("playwright");
 const B = process.env.BASE || "http://localhost:8765";
 let fails = 0; const ok = (c, m) => { console.log(`  ${c ? "ok  " : "FAIL"} ${m}`); if (!c) fails++; };
@@ -56,7 +57,7 @@ const CASES = [
     ok(await p.isVisible("[data-pf-copy] button"), "in short: Copy for WhatsApp shows with JavaScript");
     await p.click("[data-pf-copy] button"); await p.waitForTimeout(200);
     const said = await p.textContent("[data-pf-said]"), got = await p.evaluate(() => navigator.clipboard.readText()).catch(() => "");
-    ok(/^Copied/.test(said) && got.includes("https://beattheheat.asia/a-livable-future/") && got.startsWith(await p.textContent("[data-pf-text]")), "in short: copying puts the text and the address on the clipboard, then says so");
+    ok(/^Copied/.test(said) && got.includes(ORIGIN.SITE + "/a-livable-future/") && got.startsWith(await p.textContent("[data-pf-text]")), "in short: copying puts the text and the address on the clipboard, then says so");
     await p.evaluate(() => { Object.defineProperty(navigator, "clipboard", { value: { writeText: () => Promise.reject(new Error("blocked")) }, configurable: true }); });
     await p.click("[data-pf-copy] button"); await p.waitForTimeout(200);
     ok(/did not work/.test(await p.textContent("[data-pf-said]")), "in short: a refused copy says so, and never says Copied");

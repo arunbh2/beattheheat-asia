@@ -1,6 +1,6 @@
 Common Shade evidence pack: Anticipatory action
-Action · https://beattheheat.asia/actions/#anticipatory · built 2026-12-23
-Licence: CC BY 4.0. Credit Common Shade and link to beattheheat.asia; cite each figure's original source too.
+Action · https://commonshade.asia/actions/#anticipatory · built 2026-12-31
+Licence: CC BY 4.0. Credit Common Shade and link to commonshade.asia; cite each figure's original source too.
 
 HOW TO USE THIS PACK
 Load it into a notebook tool, or give it to an assistant and ask it to answer only from this pack and to name the source behind each point. An assistant can be wrong, even with a good pack in front of it. The sources in each pack are the authority: check any answer you rely on against them.
@@ -30,11 +30,11 @@ VICIOUS CYCLES IT COULD HELP INTERRUPT
 
 GUIDES
 - IFRC, Practical Action and the Red Cross Red Crescent Climate Centre, for the Zurich Climate Resilience Alliance, 2026: Understanding the global landscape of heat early warning systems (with case studies from Bangladesh, Nepal, Pakistan, the Philippines and Vietnam) [https://www.preventionweb.net/publication/documents-and-publications/understanding-global-landscape-heat-early-warning-systems]
-- Zurich Climate Resilience Alliance: Early warning systems: resources [https://zcralliance.org/resources-ews/]
+- Red Cross Red Crescent Climate Centre, 2022: Early warning early action in secondary cities in South Asia: guidance note [https://cdkn.org/sites/default/files/2022-04/RCCC%20Guidance%20Note-EWEA.pdf]
 - Council on Energy, Environment and Water (CEEW), 2026: Thriving in a Warming World: climate intelligence for extreme heat [https://www.ceew.in/sites/default/files/ceew-thriving-warming-world-climate-intelligence-extreme-heat.pdf]
 
 SOURCES
 - Red Cross Red Crescent Climate Centre, 2024: https://www.climatecentre.org/13733/red-crescent-activates-early-action-protocol-for-heatwaves-in-dhaka/
 - IFRC, Practical Action and the Red Cross Red Crescent Climate Centre, for the Zurich Climate Resilience Alliance, 2026: Understanding the global landscape of heat early warning systems (with case studies from Bangladesh, Nepal, Pakistan, the Philippines and Vietnam): https://www.preventionweb.net/publication/documents-and-publications/understanding-global-landscape-heat-early-warning-systems
-- Zurich Climate Resilience Alliance: Early warning systems: resources: https://zcralliance.org/resources-ews/
+- Red Cross Red Crescent Climate Centre, 2022: Early warning early action in secondary cities in South Asia: guidance note: https://cdkn.org/sites/default/files/2022-04/RCCC%20Guidance%20Note-EWEA.pdf
 - Council on Energy, Environment and Water (CEEW), 2026: Thriving in a Warming World: climate intelligence for extreme heat: https://www.ceew.in/sites/default/files/ceew-thriving-warming-world-climate-intelligence-extreme-heat.pdf

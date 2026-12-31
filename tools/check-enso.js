@@ -12,6 +12,7 @@
 //   6. an overdue bulletin is reported as due, never as newly checked
 //   node tools/check-enso.js
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 let bad = 0; const ok = (c, m) => { if (c) console.log("  ok  ", m); else { bad++; console.log("  FAIL", m); } };
@@ -71,7 +72,7 @@ const anchors = { "el-nino/index.html": ["outlook", "prepare", "regions", "faq",
 for (const [f, ids] of Object.entries(anchors)) for (const id of ids) ok(read(f).includes(`id="${id}"`), `${f} keeps the anchor #${id}`);
 ok(/href="\/el-nino-and-cities\/"/.test(read("el-nino/index.html")) && /href="\/heat-tools\/#el-nino"/.test(read("el-nino/index.html")) && /href="\/print\/el-nino-briefing\/"/.test(read("el-nino/index.html")), "the explainer leads on to the cities guide, the tools route and the briefing");
 ok(/href="\/el-nino\/"/.test(read("signals/index.html")) && /href="\/print\/el-nino-briefing\/"/.test(read("signals/index.html")), "the watch leads to the explainer and the briefing");
-ok(/beattheheat\.asia\/el-nino/.test(read("print/el-nino-briefing/index.html")), "the briefing points back to the online explainer");
+ok(new RegExp(String.raw`${ORIGIN.HOST_RE}\/el-nino`).test(read("print/el-nino-briefing/index.html")), "the briefing points back to the online explainer");
 ok(/href="\/heat-tools\/#el-nino"/.test(read("el-nino-and-cities/index.html")), "the cities guide leads to the tools route");
 const CAT = JSON.parse(read("data/heat-tools/catalogue.json"));
 const route = CAT.records.filter(r => r.seasonal && r.seasonal.route);

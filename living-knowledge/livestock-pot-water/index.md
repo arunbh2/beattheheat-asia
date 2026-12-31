@@ -1,11 +1,11 @@
 Title: Earthen pot water for livestock: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/livestock-pot-water/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/livestock-pot-water/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > In a chamber experiment, heat-stressed sheep given cooler earthen-pot water lost less body weight and ate more than heat-stressed sheep given water at ambient temperature.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Earthen pot water for livestock
 
@@ -27,7 +27,7 @@ Eighteen rams were divided into control, heat stress and heat stress with earthe
 
 **Heat type**: Dry heat
 
-**Family**: [Cooling by evaporation](https://beattheheat.asia/living-knowledge/family/evaporative-cooling/)
+**Family**: [Cooling by evaporation](https://commonshade.asia/living-knowledge/family/evaporative-cooling/)
 
 **Knowledge category**: Traditional or inherited practice. The study builds on the village practice of cooling drinking water in earthen pots.
 
@@ -87,29 +87,29 @@ The sources for this practice do not describe who can or cannot use it, such as 
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Support shelter and water for livestock in heat without shifting work onto women and children.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Support shelter and water for livestock in heat without shifting work onto women and children.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Provide water points for animals and people in rural areas.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Provide water points for animals and people in rural areas.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Build ventilated sheds with fire safety.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Build ventilated sheds with fire safety.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Protect farm workers' hours and pay in heat.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Protect farm workers' hours and pay in heat.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Reach farm workers with heat advice.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Reach farm workers with heat advice.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Not usually relevant.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Not usually relevant.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Earthen pots (matka) for drinking water](https://beattheheat.asia/living-knowledge/matka/)
+- Analogue [Earthen pots (matka) for drinking water](https://commonshade.asia/living-knowledge/matka/)
 **What matches:** Both keep drinking water in unglazed earthen pots, cooled by evaporation.
 
 **What differs:** For people, use is observed and described; for animals, effects were measured in a chamber with sheep. Animal results do not show any effect for people.
@@ -124,7 +124,7 @@ Common Shade's comparison of the two records' own fields and sources.
 
 ## Related on Common Shade
 
-- [Clay pot-in-pot or pot-in-dish produce cooler](https://beattheheat.asia/solutions/#passive_clay_pot_produce) (solutions library: performance evidence)
+- [Clay pot-in-pot or pot-in-dish produce cooler](https://commonshade.asia/solutions/#passive_clay_pot_produce) (solutions library: performance evidence)
 
 ## Sources
 
@@ -136,18 +136,18 @@ Controlled chamber experiment (18 rams, three groups, one month). India (experim
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- Where does heat enter food and farming?[Follow food from seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
-- What else is documented for heat in India?[Read the India heat snapshot](https://beattheheat.asia/countries/india/)
+- Where does heat enter food and farming?[Follow food from seed to plate](https://commonshade.asia/understand/food-and-agriculture/)
+- What else is documented for heat in India?[Read the India heat snapshot](https://commonshade.asia/countries/india/)
 
-Terms used for this record in the Heat Taxonomy: [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/livestock-pot-water/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/livestock-pot-water/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

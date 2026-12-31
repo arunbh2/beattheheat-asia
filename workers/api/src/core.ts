@@ -3,14 +3,20 @@
 // from the site's own files. Nothing here fetches, stores or logs anything.
 import B from "./data/bundle.json";
 
-export const SITE = "https://beattheheat.asia";
+// the site's address comes from data/site/origin.json through the bundle
+export const SITE: string = (B as any).site;
 // the planned custom address; answers use the address they were reached at (index.ts), so a workers.dev deploy is right too
-export const API = "https://api.beattheheat.asia";
-export const SOURCE = "Common Shade (beattheheat.asia)";
+export const API: string = (B as any).api;
+export const SOURCE = `Common Shade (${SITE.slice(8)})`;
 export const LICENSE = "CC BY 4.0";
+// what the platform is, and where its evidence is from today (tools/platform-text.js, through the bundle)
+export const PLATFORM: { descriptor: string; coverage: string; no_record: string; regions: string[] } = (B as any).platform;
 export const data: any = B;
 
 export const CAVEATS = {
+  opportunities: "Read the official listing before applying. A deadline still ahead does not prove that a call is open, no deadline does not mean rolling, and eligibility is only what the listing states.",
+  taxonomy: "A working edition: definitions are Common Shade's words, not a standard. A statement says what one checked source shows, within its limitation; none says that a measure works, and a missing statement does not mean nothing was studied.",
+  links: "A classification says what a record describes, in the record's own words; it is not evidence that anything was delivered or worked. A collection not yet classified has not been reviewed, which is not the same as no match.",
   general: "Evidence summaries for awareness and planning. Not financial, insurance, legal or medical advice.",
   signals: "A step shows only what its sources show. A step without checked evidence reads 'not verified', never 'failed' or 'delivered'; a scheduled date passing is not proof of delivery or compliance.",
   basis: "Exploratory open-data figures only: not actuarial pricing, not insurance or financial advice, and not an offer or a quote.",
@@ -73,6 +79,7 @@ export function cityProfile(id: string) {
 }
 
 // ---- solutions ----
+// Records added since December 2026 carry claims instead of the earlier fields, and are not mapped to cycles or places.
 export const EVIDENCE = ["evaluated", "measured", "guidance", "reported", "test", "concept"] as const;
 export const SETTINGS: string[] = [...new Set<string>(data.solutions.flatMap((s: any) => s.settings))].sort();
 export function searchSolutions(f: { q?: string; setting?: string; evidence?: string; cost?: string; cycle?: string }) {
@@ -86,11 +93,11 @@ export function searchSolutions(f: { q?: string; setting?: string; evidence?: st
   if (f.setting && !SETTINGS.includes(f.setting)) throw new ApiError(400, `setting must be one of ${SETTINGS.join(", ")}`);
   if (f.cycle && !data.cycles.some((l: any) => l.id === f.cycle)) throw new ApiError(400, `cycle must be a cycle id: ${data.cycles.map((l: any) => l.id).join(", ")}`);
   return data.solutions.filter((s: any) =>
-    (!f.setting || s.settings.includes(f.setting) || s.places.includes(f.setting)) &&
+    (!f.setting || s.settings.includes(f.setting) || (s.places || []).includes(f.setting)) &&
     (min < 0 || (s.strongest_evidence && EVIDENCE.indexOf(s.strongest_evidence) <= min)) &&
-    (!f.cycle || s.loops.includes(f.cycle)) &&
+    (!f.cycle || (s.loops || []).includes(f.cycle)) &&
     (!f.cost || (f.cost === "known" ? !!s.cost : f.cost === "unknown" ? !s.cost : (s.cost?.usd?.value != null && s.cost.usd.value <= (maxUsd as number)))) &&
-    matches(f.q, s.name, s.family, s.how_it_works, s.systems, s.levers));
+    matches(f.q, s.name, s.family, s.how_it_works, s.systems, s.levers, s.action, s.protects_against, s.people));
 }
 export function solutionById(id: string) {
   const s = data.solutions.find((x: any) => x.id === String(id || "").trim());
@@ -115,7 +122,7 @@ export function cycleById(id: string) {
     consequences: data.consequences.filter((c: any) => nodes.has(c.id)),
     links: data.links.filter((k: any) => nodes.has(k.from) && nodes.has(k.to)),
     break_points: data.levers.filter((v: any) => l.levers.includes(v.id)),
-    solutions: data.solutions.filter((s: any) => s.loops.includes(l.id)).map((s: any) => ({ id: s.id, name: s.name, strongest_evidence: s.strongest_evidence, url: s.url }))
+    solutions: data.solutions.filter((s: any) => (s.loops || []).includes(l.id)).map((s: any) => ({ id: s.id, name: s.name, strongest_evidence: s.strongest_evidence, url: s.url }))
   };
 }
 export function searchCycles(q?: string) {
@@ -218,7 +225,7 @@ export function searchAidmi(f: { q?: string; theme?: string; intervention?: stri
 // ---- the water pulse: /v1/water/pulse.json, written daily on GitHub by tools/water-pulse/run.js ----
 // Answers come from memory with no wait: the bundled copy, or a newer copy read from the site, refreshed at most hourly
 // in the background (refreshPulse, called with ctx.waitUntil in index.ts). Figures only, alphabetical, no tier or rank.
-export const CITATION = "Common Shade (beattheheat.asia), water pulse, CC BY 4.0";
+export const CITATION = `${SOURCE}, water pulse, CC BY 4.0`;
 export const PULSE_URL = `${SITE}/v1/water/pulse.json`;
 let LIVE: { at: number; data: any } | null = null;
 export const pulse = (): any => (LIVE ? LIVE.data : data.water_pulse);
@@ -368,4 +375,99 @@ export async function districtHeat(district: string, state?: string) {
   if (!d) throw new ApiError(503, `${rec.name}'s file does not hold '${district}' yet`, `See ${rec.url}`);
   const S = rec;
   return { state: S.state, state_name: S.name, ...d, url: `${S.url}?district=${d.id}#map`, columns: S.columns, observed_source: S.observed, projected_source: S.projected, conditions_source: S.conditions, overlap_lines: S.overlap_lines, state_figures: S.state_figures, indicators: R._meta.indicators };
+}
+
+// ---- the site's own files, read when asked and kept an hour in memory (never bundled, so an answer is never older than the site) ----
+const FILES = new Map<string, { at: number; body: any }>();
+// a read that stalls, before or during the body, is left after its time and asked once more: a caller never waits on it
+const STALLED = Symbol("stalled");
+async function within<T>(work: (signal: AbortSignal) => Promise<T>, ms: number): Promise<T | typeof STALLED> {
+  const stop = new AbortController(); let timer: any;
+  const late = new Promise<typeof STALLED>(done => { timer = setTimeout(() => { done(STALLED); stop.abort(); }, ms); });
+  const job = work(stop.signal); job.catch(() => { /* a stopped read is not an error of its own */ });
+  try { return await Promise.race([job, late]); } finally { clearTimeout(timer); }
+}
+async function siteFile(path: string, kind: "json" | "text", ms = 3600e3): Promise<any> {
+  const hit = FILES.get(path);
+  if (hit && Date.now() - hit.at < ms) return hit.body;
+  try {
+    const read = async (signal: AbortSignal) => { const r = await fetch(SITE + path, { signal, cf: { cacheTtl: 3600 } } as RequestInit); return { status: r.status, ok: r.ok, body: r.ok ? (kind === "json" ? await r.json() : await r.text()) : null }; };
+    let r = await within(read, 2500); if (r === STALLED) r = await within(read, 4000);
+    if (r !== STALLED && r.status === 404) throw new ApiError(404, `No page at ${path}`, "Find pages with search_common_shade.");
+    if (r !== STALLED && r.ok) { const body = r.body; if (FILES.size > 40) FILES.clear(); FILES.set(path, { at: Date.now(), body }); return body; }
+  } catch (e) { if (e instanceof ApiError) throw e; /* otherwise the answer below */ }
+  if (hit) return hit.body;
+  throw new ApiError(503, "The site could not be read just now", `Try again shortly, or open ${SITE}${path}`);
+}
+
+// every page, by title, description and keywords: the same index the site's own search reads
+export async function searchSite(q: string) {
+  const w = words(q); if (!w.length) throw new ApiError(400, "Give at least one word to look for");
+  const idx: any[] = await siteFile("/search-index.json", "json");
+  return idx.map(r => { const t = hay(r.t), h = hay(r.t, r.d, r.k, r.g); return { r, n: w.every(x => h.includes(x)) ? w.filter(x => t.includes(x)).length : -1 }; })
+    .filter(x => x.n >= 0).sort((a, b) => b.n - a.n).map(({ r }) => ({ title: r.t, description: r.d || null, section: r.g || null, path: r.u, url: SITE + r.u }));
+}
+// one page as text: the Markdown copy the site publishes beside every page. Only this site's own paths, never another address
+export async function readPage(path: string, from = 0) {
+  let p = String(path || "").trim();
+  if (p.startsWith(SITE + "/")) p = p.slice(SITE.length);
+  p = p.replace(/[?#].*$/, "").replace(/index\.(html|md)$/, "");
+  if (!/^\/([a-z0-9][A-Za-z0-9_-]*\/)*$/.test(p)) throw new ApiError(400, "path must be a page of this site, for example /cities/delhi/", "Find pages with search_common_shade.");
+  const t: string = await siteFile(p + "index.md", "text"), MAX = 40000;
+  if (/^\s*<(!doctype|html)/i.test(t)) throw new ApiError(404, `No text copy of ${p}`, "Find pages with search_common_shade.");
+  if (from >= t.length && from > 0) throw new ApiError(400, `This page has ${t.length} characters`, "Start from a smaller number.");
+  const end = Math.min(t.length, from + MAX);
+  return { path: p, characters: t.length, from, to: end, next_from: end < t.length ? end : null, text: t.slice(from, end), url: SITE + p };
+}
+
+// calls, tenders and jobs: the hub's own file. Withdrawn listings and passed deadlines are left out unless asked for
+export const OPP_KINDS = ["employment", "consultancy", "fellowship", "studentship", "research-post", "grant", "challenge", "rfp", "partnership"] as const;
+export const pick = (i: any, today: string) => ({
+  id: i.id, title: i.title, organisation: i.org_name, kind: i.cat, for: i.who, summary: i.summary, heat_relevance: i.rel, why_relevant: i.rel_why,
+  places: i.countries, location: i.location || null, eligibility_as_stated: i.elig_text || i.eligibility_geo || null, amount_or_pay_as_published: i.comp_text || (i.amount && (i.amount.text || i.amount)) || null,
+  deadline: i.deadline ? { date: i.deadline.date, wording: i.deadline.wording } : null, deadline_passed: i.deadline?.date ? i.deadline.date < today : null,
+  status_stated_by_the_listing: i.stated_status || "not stated", withdrawn: !!i.withdrawn, source_checked: i.check?.checked || null, official_listing: i.official_url, url: `${SITE}/opportunities/${i.id}/`
+});
+export async function searchOpportunities(f: { q?: string; kind?: string; for?: string; place?: string; include_past?: boolean }, today = new Date().toISOString().slice(0, 10)) {
+  const file: any = await siteFile("/opportunities/opportunities.json", "json");
+  return file.items.filter((i: any) => (!f.kind || i.cat === f.kind) && (!f.for || i.who === f.for) &&
+    (f.include_past || (!i.withdrawn && i.stated_status !== "closed" && !(i.deadline?.date && i.deadline.date < today))) &&
+    (!f.place || hay(i.countries, i.cities, i.location, i.geo_text).includes(norm(f.place))) && matches(f.q, i.title, i.org_name, i.summary, i.themes, i.cat))
+    .sort((a: any, b: any) => (a.deadline?.date || "9999").localeCompare(b.deadline?.date || "9999")).map((i: any) => pick(i, today));
+}
+
+// the heat taxonomy: approved terms and evidence statements of the published edition
+export const TAXONOMY_URL = `${SITE}/evidence/heat-taxonomy/`;
+export function heatTerms(q?: string) {
+  const T = data.taxonomy;
+  if (!T) throw new ApiError(503, "The heat taxonomy is not published just now", TAXONOMY_URL);
+  const id = norm(q).toUpperCase(), about = (t: any) => T.statements.filter((s: any) => s.subject === t.id || s.object === t.id);
+  const name = (x: string) => { const t = T.terms.find((y: any) => y.id === x); return t ? { id: x, label: t.label } : { id: x }; };
+  const full = (t: any) => ({ ...t, broader: t.broader.map(name), related: t.related.map(name), statements: about(t) });
+  if (!words(q).length) return { edition: T.edition, status: T.status, facets: T.facets, terms: T.terms.length, statements: T.statements.length, url: TAXONOMY_URL };
+  const one = T.terms.find((t: any) => t.id === id || norm(t.label) === norm(q) || t.also.some((a: string) => norm(a) === norm(q)));
+  if (one) return { edition: T.edition, term: full(one), url: one.url };
+  const terms = T.terms.filter((t: any) => matches(q, t.label, t.also, t.definition)), statements = T.statements.filter((s: any) => matches(q, s.id, s.claim, s.scope));
+  return { edition: T.edition, terms: terms.slice(0, 15).map((t: any) => ({ id: t.id, label: t.label, facet: t.facet, definition: t.definition, uri: t.uri, url: t.url })), terms_found: terms.length, statements: statements.slice(0, 10), statements_found: statements.length, url: TAXONOMY_URL };
+}
+
+// the knowledge graph as published: which records carry which terms, and back. Read from the taxonomy's own open file.
+export const LINKS_URL = `${SITE}/evidence/heat-taxonomy/connections/`;
+export async function heatConnections(q?: string, collection?: string) {
+  const R: any = await siteFile("/evidence/heat-taxonomy/connections/record-index.json", "json");
+  if (collection && !R.collections.some((c: any) => c.collection === collection)) throw new ApiError(400, `Unknown collection '${collection}'`, `Collections: ${R.collections.map((c: any) => c.collection).join(", ")}`);
+  const head = { edition: R.edition, release_date: R.releaseDate, meaning: R.meaning };
+  if (!words(q).length && !collection) return { ...head, counts: R.counts, collections: R.collections, open_files: ["snapshot.json", "scheme.jsonld", "scheme.ttl"].map(f => `${TAXONOMY_URL}downloads/${f}`), total: 0, results: [] as any[] };
+  const pick = (r: any) => ({ record: r.record, collection: r.collection, label: r.label, url: r.page ? SITE + r.page : null,
+    terms: r.concepts.map((c: any) => ({ id: c.id, label: c.label, uri: c.uri, from_field: c.field, records_own_words: c.quote })) });
+  const rows = R.records.filter((r: any) => !collection || r.collection === collection), T = data.taxonomy, id = String(q ?? "").trim().toUpperCase();
+  const term = T && words(q).length ? T.terms.find((t: any) => t.id === id || norm(t.label) === norm(q) || t.also.some((a: string) => norm(a) === norm(q))) : null;
+  if (term) {
+    const name = (x: string) => { const t = T.terms.find((y: any) => y.id === x); return { id: x, label: t ? t.label : null, url: t ? t.url : null }; };
+    const results = rows.filter((r: any) => r.concepts.some((c: any) => c.id === term.id)).map(pick);
+    return { ...head, term: { id: term.id, label: term.label, uri: term.uri, url: term.url, broader: term.broader.map(name), narrower: T.terms.filter((t: any) => t.broader.includes(term.id)).map((t: any) => name(t.id)), related: term.related.map(name) },
+      statements: T.statements.filter((x: any) => x.subject === term.id || x.object === term.id).map((x: any) => ({ id: x.id, relation: x.relation, subject: x.subject, object: x.object, claim: x.claim, limitation: x.limitation, sources: x.sources, uri: x.uri, url: x.url })), total: results.length, results };
+  }
+  const one = rows.find((r: any) => norm(r.record) === norm(q)), results = (one ? [one] : rows.filter((r: any) => matches(q, r.record, r.label, r.concepts.map((c: any) => c.label)))).map(pick);
+  return { ...head, total: results.length, results };
 }

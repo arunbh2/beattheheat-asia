@@ -1,6 +1,6 @@
 Title: Brand & Media
-Address: https://beattheheat.asia/brand/
-Updated: 2026-12-22
+Address: https://commonshade.asia/brand/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Common Shade’s logo files, colours and fonts, shareable images, every film on the site with its captions, and the official social channels, with notes on using them.
@@ -15,7 +15,7 @@ Find Common Shade’s logos, visual assets, videos and official channels in one 
 
 The canopy and two posts: shade held up together. These are the versions the site and its films use, drawn from the site’s own code.
 
-[Download logo pack](https://beattheheat.asia/brand/common-shade-logo-pack.zip) ZIP · 8 files and a README · 133 KB
+[Download logo pack](https://commonshade.asia/brand/common-shade-logo-pack.zip) ZIP · 8 files and a README · 133 KB
 
 - [Image: Symbol, for light backgrounds: the Common Shade logo in ink and orange]
 
@@ -25,8 +25,8 @@ The canopy and two posts, as in the site header. For avatars, favicons and small
 
 Transparent background · for light backgrounds
 
-- [Download SVG](https://beattheheat.asia/brand/files/common-shade-symbol-light-bg.svg) vector, scales to any size · 290 B
-- [Download PNG](https://beattheheat.asia/brand/files/common-shade-symbol-light-bg.png) 1040 × 800 px · 41 KB
+- [Download SVG](https://commonshade.asia/brand/files/common-shade-symbol-light-bg.svg) vector, scales to any size · 290 B
+- [Download PNG](https://commonshade.asia/brand/files/common-shade-symbol-light-bg.png) 1040 × 800 px · 41 KB
 
 - [Image: Symbol, for dark backgrounds: the Common Shade logo in cream and orange]
 
@@ -36,8 +36,8 @@ The same mark with cream posts, as on the dark scenes of the site’s films. For
 
 Transparent background · for dark backgrounds
 
-- [Download SVG](https://beattheheat.asia/brand/files/common-shade-symbol-dark-bg.svg) vector, scales to any size · 290 B
-- [Download PNG](https://beattheheat.asia/brand/files/common-shade-symbol-dark-bg.png) 1040 × 800 px · 41 KB
+- [Download SVG](https://commonshade.asia/brand/files/common-shade-symbol-dark-bg.svg) vector, scales to any size · 290 B
+- [Download PNG](https://commonshade.asia/brand/files/common-shade-symbol-dark-bg.png) 1040 × 800 px · 41 KB
 
 - [Image: App icon: the Common Shade logo]
 
@@ -47,8 +47,8 @@ The mark on its dark rounded tile, as in the browser tab. For profile pictures a
 
 Solid tile with rounded corners
 
-- [Download SVG](https://beattheheat.asia/brand/files/common-shade-app-icon.svg) vector, scales to any size · 335 B
-- [Download PNG](https://beattheheat.asia/brand/files/common-shade-app-icon.png) 512 × 512 px · 21 KB
+- [Download SVG](https://commonshade.asia/brand/files/common-shade-app-icon.svg) vector, scales to any size · 335 B
+- [Download PNG](https://commonshade.asia/brand/files/common-shade-app-icon.png) 512 × 512 px · 21 KB
 
 - [Image: Logo with name, for light backgrounds: the Common Shade logo in ink and orange]
 
@@ -58,7 +58,7 @@ The mark and COMMON SHADE in Anton, as in the site header. For documents, slides
 
 Transparent background · for light backgrounds
 
-- [Download PNG](https://beattheheat.asia/brand/files/common-shade-logo-light-bg.png) 1085 × 190 px · 23 KB
+- [Download PNG](https://commonshade.asia/brand/files/common-shade-logo-light-bg.png) 1085 × 190 px · 23 KB
 
 - [Image: Logo with name, for dark backgrounds: the Common Shade logo in cream and orange]
 
@@ -68,7 +68,7 @@ The mark and name in cream, as on the films’ dark scenes. For dark slides and 
 
 Transparent background · for dark backgrounds
 
-- [Download PNG](https://beattheheat.asia/brand/files/common-shade-logo-dark-bg.png) 1085 × 190 px · 23 KB
+- [Download PNG](https://commonshade.asia/brand/files/common-shade-logo-dark-bg.png) 1085 × 190 px · 23 KB
 
 Not available: A vector (SVG) file of the logo with its name: on the site the name is live text in Anton, so no outlined vector exists. The logo-with-name files are PNG only. A one-colour (monochrome) version: none is used on the site.
 
@@ -120,9 +120,9 @@ All three are free under the [SIL Open Font License 1.1](https://openfontlicense
 
 The image every page shows when its link is shared: a capture of the real systems map with the line “How heat connects our lives”. It carries the Common Shade logo.
 
-JPEG · 1200 × 630 px · 96 KB · CC BY 4.0, credit Common Shade
+JPEG · 1200 × 630 px · 94 KB · CC BY 4.0, credit Common Shade
 
-[Download JPEG](https://beattheheat.asia/images/share-systems-map.jpg)
+[Download JPEG](https://commonshade.asia/images/share-systems-map-3.jpg)
 
 - [Image: Preview of Dusk banner illustration]
 
@@ -132,7 +132,7 @@ A wide drawn skyline at dusk, used at the top of the “Everything Common Shade 
 
 SVG · 1200 × 300 px · 17 KB · CC BY 4.0, credit Common Shade
 
-[Download SVG](https://beattheheat.asia/images/common-shade-banner.svg)
+[Download SVG](https://commonshade.asia/images/common-shade-banner.svg)
 
 - [Image: Preview of Map preview]
 
@@ -142,23 +142,23 @@ A small square view of the systems map, used as the “Open the map” thumbnail
 
 JPEG · 520 × 500 px · 41 KB · CC BY 4.0, credit Common Shade
 
-[Download JPEG](https://beattheheat.asia/images/map-preview.jpg)
+[Download JPEG](https://commonshade.asia/images/map-preview.jpg)
 
 - State of the field share cards
 
 Each monthly briefing has its own preview card, shown when the edition’s link is shared.
 
-[See the editions](https://beattheheat.asia/whats-new/)
+[See the editions](https://commonshade.asia/whats-new/)
 - Printable one-pagers
 
 Single A4 briefs for officials, planners, partners and journalists, ready to print or save as PDF.
 
-[Browse the one-pagers](https://beattheheat.asia/print/)
+[Browse the one-pagers](https://commonshade.asia/print/)
 - Open data and citations
 
 The map’s data as plain JSON files, and ready citations for the site and each page.
 
-[Cite and reuse](https://beattheheat.asia/cite/)
+[Cite and reuse](https://commonshade.asia/cite/)
 
 ## Video library
 
@@ -174,7 +174,7 @@ The site’s opening film: why extreme heat is a wicked problem, with harms that
 
 1:41 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/extreme-heat-wicked-problem.mp4) [Read the related page](https://beattheheat.asia/story/) [Captions file](https://beattheheat.asia/media/extreme-heat-wicked-problem.en.vtt)
+[Watch video](https://commonshade.asia/media/extreme-heat-wicked-problem.mp4) [Read the related page](https://commonshade.asia/story/) [Captions file](https://commonshade.asia/media/extreme-heat-wicked-problem.en.vtt)
 
 - 0:48
 
@@ -186,7 +186,7 @@ Two neighbours in a farming village face the same heatwave: a woman farming rain
 
 0:48 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/films/same-heatwave-different-barriers.mp4) [Read the related page](https://beattheheat.asia/story/#at-risk)
+[Watch video](https://commonshade.asia/media/films/same-heatwave-different-barriers.mp4) [Read the related page](https://commonshade.asia/story/#at-risk)
 
 - 0:47
 
@@ -198,7 +198,7 @@ When this film was made, 136 organisations on our list worked on heat, crowding 
 
 0:47 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/films/heat-network-gaps.mp4) [Read the related page](https://beattheheat.asia/story/#network)
+[Watch video](https://commonshade.asia/media/films/heat-network-gaps.mp4) [Read the related page](https://commonshade.asia/story/#network)
 
 - 0:52
 
@@ -210,7 +210,7 @@ An illustrative systems map: switching an action on shows which cycles it could 
 
 0:52 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/films/how-this-map-works.mp4) [Read the related page](https://beattheheat.asia/story/#method)
+[Watch video](https://commonshade.asia/media/films/how-this-map-works.mp4) [Read the related page](https://commonshade.asia/story/#method)
 
 - 1:25
 
@@ -222,7 +222,7 @@ Outdoor air, the roof, radiant heat from the ceiling and the air inside: why a t
 
 1:25 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/films/four-heats-in-a-home.mp4) [Read the related page](https://beattheheat.asia/story/#four-heats)
+[Watch video](https://commonshade.asia/media/films/four-heats-in-a-home.mp4) [Read the related page](https://commonshade.asia/story/#four-heats)
 
 - 1:30
 
@@ -234,7 +234,7 @@ Two people stand in the same heat. Heat strain is where the weather, the work an
 
 1:30 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/films/weather-work-and-the-person.mp4) [Read the related page](https://beattheheat.asia/story/#strain)
+[Watch video](https://commonshade.asia/media/films/weather-work-and-the-person.mp4) [Read the related page](https://commonshade.asia/story/#strain)
 
 - 1:19
 
@@ -246,7 +246,7 @@ A drawn guide walks through the map: extreme heat at the centre, the systems aro
 
 1:19 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/mapguide/map-guide-16x9.mp4) [Read the related page](https://beattheheat.asia/story/#explore) [Captions file](https://beattheheat.asia/media/mapguide/map-guide.en.vtt)
+[Watch video](https://commonshade.asia/media/mapguide/map-guide-16x9.mp4) [Read the related page](https://commonshade.asia/story/#explore) [Captions file](https://commonshade.asia/media/mapguide/map-guide.en.vtt)
 
 - 1:35
 
@@ -258,7 +258,7 @@ Heat does not stop at the household. When people earn less in a heatwave, loan r
 
 1:35 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/films/heat-and-lenders.mp4) [Read the related page](https://beattheheat.asia/paying-for-protection/) [Captions file](https://beattheheat.asia/media/films/heat-and-lenders.en.vtt)
+[Watch video](https://commonshade.asia/media/films/heat-and-lenders.mp4) [Read the related page](https://commonshade.asia/paying-for-protection/) [Captions file](https://commonshade.asia/media/films/heat-and-lenders.en.vtt)
 
 - 0:44
 
@@ -270,7 +270,7 @@ How is Bangladesh getting ready for heat?
 
 0:44 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/country-bangladesh.mp4) [Read the related page](https://beattheheat.asia/countries/bangladesh/)
+[Watch video](https://commonshade.asia/media/explainers/country-bangladesh.mp4) [Read the related page](https://commonshade.asia/countries/bangladesh/)
 
 - 0:47
 
@@ -282,7 +282,7 @@ One country. Three kinds of heat.
 
 0:47 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/country-india.mp4) [Read the related page](https://beattheheat.asia/countries/india/)
+[Watch video](https://commonshade.asia/media/explainers/country-india.mp4) [Read the related page](https://commonshade.asia/countries/india/)
 
 - 0:49
 
@@ -294,7 +294,7 @@ Humid heat, all year round.
 
 0:49 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/country-indonesia.mp4) [Read the related page](https://beattheheat.asia/countries/indonesia/)
+[Watch video](https://commonshade.asia/media/explainers/country-indonesia.mp4) [Read the related page](https://commonshade.asia/countries/indonesia/)
 
 - 0:41
 
@@ -306,7 +306,7 @@ Heat in the plains below the mountains.
 
 0:41 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/country-nepal.mp4) [Read the related page](https://beattheheat.asia/countries/nepal/)
+[Watch video](https://commonshade.asia/media/explainers/country-nepal.mp4) [Read the related page](https://commonshade.asia/countries/nepal/)
 
 - 0:40
 
@@ -318,7 +318,7 @@ A humid country, with a hot dry season.
 
 0:40 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/country-philippines.mp4) [Read the related page](https://beattheheat.asia/countries/philippines/)
+[Watch video](https://commonshade.asia/media/explainers/country-philippines.mp4) [Read the related page](https://commonshade.asia/countries/philippines/)
 
 - 0:39
 
@@ -330,7 +330,7 @@ Humid heat, and warmer nights.
 
 0:39 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/country-srilanka.mp4) [Read the related page](https://beattheheat.asia/countries/sri-lanka/)
+[Watch video](https://commonshade.asia/media/explainers/country-srilanka.mp4) [Read the related page](https://commonshade.asia/countries/sri-lanka/)
 
 - 0:42
 
@@ -342,7 +342,7 @@ How much hotter is Thailand getting?
 
 0:42 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/country-thailand.mp4) [Read the related page](https://beattheheat.asia/countries/thailand/)
+[Watch video](https://commonshade.asia/media/explainers/country-thailand.mp4) [Read the related page](https://commonshade.asia/countries/thailand/)
 
 - 0:33
 
@@ -354,7 +354,7 @@ Twelve cities. Twelve different summers.
 
 0:33 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/cities.mp4) [Read the related page](https://beattheheat.asia/cities/)
+[Watch video](https://commonshade.asia/media/explainers/cities.mp4) [Read the related page](https://commonshade.asia/cities/)
 
 - 0:36
 
@@ -366,7 +366,7 @@ Who sells protection from heat?
 
 0:36 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/he-businesses.mp4) [Read the related page](https://beattheheat.asia/heat-economy/businesses/)
+[Watch video](https://commonshade.asia/media/explainers/he-businesses.mp4) [Read the related page](https://commonshade.asia/heat-economy/businesses/)
 
 - 0:27
 
@@ -378,7 +378,7 @@ Before you buy, fund or start: ask four questions.
 
 0:27 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/he-conditions.mp4) [Read the related page](https://beattheheat.asia/heat-economy/conditions/)
+[Watch video](https://commonshade.asia/media/explainers/he-conditions.mp4) [Read the related page](https://commonshade.asia/heat-economy/conditions/)
 
 - 0:31
 
@@ -390,7 +390,7 @@ Where does the money for heat protection come from?
 
 0:31 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/he-money.mp4) [Read the related page](https://beattheheat.asia/heat-economy/money/)
+[Watch video](https://commonshade.asia/media/explainers/he-money.mp4) [Read the related page](https://commonshade.asia/heat-economy/money/)
 
 - 0:30
 
@@ -402,7 +402,7 @@ Can protecting people from heat be a business?
 
 0:30 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/he-opportunities.mp4) [Read the related page](https://beattheheat.asia/heat-economy/opportunities/)
+[Watch video](https://commonshade.asia/media/explainers/he-opportunities.mp4) [Read the related page](https://commonshade.asia/heat-economy/opportunities/)
 
 - 0:32
 
@@ -414,7 +414,7 @@ Who is already working on heat?
 
 0:32 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/heat-network.mp4) [Read the related page](https://beattheheat.asia/heat-network/)
+[Watch video](https://commonshade.asia/media/explainers/heat-network.mp4) [Read the related page](https://commonshade.asia/heat-network/)
 
 - 0:37
 
@@ -426,7 +426,7 @@ A big site. A short path.
 
 0:37 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/guide.mp4) [Read the related page](https://beattheheat.asia/guide/)
+[Watch video](https://commonshade.asia/media/explainers/guide.mp4) [Read the related page](https://commonshade.asia/guide/)
 
 - 0:29
 
@@ -438,7 +438,7 @@ Shade is something we hold up together.
 
 0:29 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/join.mp4) [Read the related page](https://beattheheat.asia/join/)
+[Watch video](https://commonshade.asia/media/explainers/join.mp4) [Read the related page](https://commonshade.asia/join/)
 
 - 0:33
 
@@ -450,7 +450,7 @@ How to read a heat headline.
 
 0:33 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/news.mp4) [Read the related page](https://beattheheat.asia/news/)
+[Watch video](https://commonshade.asia/media/explainers/news.mp4) [Read the related page](https://commonshade.asia/news/)
 
 - 0:25
 
@@ -462,7 +462,7 @@ What could a heat-resilient market look like?
 
 0:25 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/practical.mp4) [Read the related page](https://beattheheat.asia/practical/)
+[Watch video](https://commonshade.asia/media/explainers/practical.mp4) [Read the related page](https://commonshade.asia/practical/)
 
 - 0:26
 
@@ -474,7 +474,7 @@ Where does every claim come from?
 
 0:26 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/sources.mp4) [Read the related page](https://beattheheat.asia/sources/)
+[Watch video](https://commonshade.asia/media/explainers/sources.mp4) [Read the related page](https://commonshade.asia/sources/)
 
 - 0:28
 
@@ -486,7 +486,7 @@ What does a rest point need?
 
 0:28 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/together.mp4) [Read the related page](https://beattheheat.asia/together/)
+[Watch video](https://commonshade.asia/media/explainers/together.mp4) [Read the related page](https://commonshade.asia/together/)
 
 - 0:51
 
@@ -498,7 +498,7 @@ Ten years of evidence, in eight numbers.
 
 0:51 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/lancet-numbers.mp4) [Read the related page](https://beattheheat.asia/lancet-countdown-2026/)
+[Watch video](https://commonshade.asia/media/explainers/lancet-numbers.mp4) [Read the related page](https://commonshade.asia/lancet-countdown-2026/)
 
 - 0:48
 
@@ -510,7 +510,7 @@ Ten heatwaves that changed what came next.
 
 0:48 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/heatwaves-timeline.mp4) [Read the related page](https://beattheheat.asia/heatwaves/)
+[Watch video](https://commonshade.asia/media/explainers/heatwaves-timeline.mp4) [Read the related page](https://commonshade.asia/heatwaves/)
 
 - 0:52
 
@@ -522,7 +522,7 @@ What did a city learn from one deadly week?
 
 0:52 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/ahmedabad-story.mp4) [Read the related page](https://beattheheat.asia/worked-plans/)
+[Watch video](https://commonshade.asia/media/explainers/ahmedabad-story.mp4) [Read the related page](https://commonshade.asia/worked-plans/)
 
 - 0:32
 
@@ -534,7 +534,7 @@ How far does one heatwave reach?
 
 0:32 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/web-systems.mp4) [Read the related page](https://beattheheat.asia/the-web/)
+[Watch video](https://commonshade.asia/media/explainers/web-systems.mp4) [Read the related page](https://commonshade.asia/the-web/)
 
 - 0:35
 
@@ -546,7 +546,7 @@ Is there one fix for heat?
 
 0:35 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/solutions-mix.mp4) [Read the related page](https://beattheheat.asia/solutions/)
+[Watch video](https://commonshade.asia/media/explainers/solutions-mix.mp4) [Read the related page](https://commonshade.asia/solutions/)
 
 - 0:30
 
@@ -558,7 +558,7 @@ Will it actually work here?
 
 0:30 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/explainers/eight-questions.mp4) [Read the related page](https://beattheheat.asia/practical-actions/)
+[Watch video](https://commonshade.asia/media/explainers/eight-questions.mp4) [Read the related page](https://commonshade.asia/practical-actions/)
 
 - 0:23
 
@@ -570,7 +570,7 @@ Fierce heat before the monsoon, street trade, and falling groundwater.
 
 0:23 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/city-delhi.mp4) [Read the related page](https://beattheheat.asia/cities/delhi/) [Captions file](https://beattheheat.asia/media/shorts/city-delhi.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/city-delhi.mp4) [Read the related page](https://commonshade.asia/cities/delhi/) [Captions file](https://commonshade.asia/media/shorts/city-delhi.en.vtt)
 
 - 0:21
 
@@ -582,7 +582,7 @@ One of the world’s densest cities, where heat fills tin-roofed homes.
 
 0:21 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/city-dhaka.mp4) [Read the related page](https://beattheheat.asia/cities/dhaka/) [Captions file](https://beattheheat.asia/media/shorts/city-dhaka.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/city-dhaka.mp4) [Read the related page](https://commonshade.asia/cities/dhaka/) [Captions file](https://commonshade.asia/media/shorts/city-dhaka.en.vtt)
 
 - 0:21
 
@@ -594,7 +594,7 @@ A tropical megacity where heat costs lives, livelihoods and a share of the econo
 
 0:21 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/city-bangkok.mp4) [Read the related page](https://beattheheat.asia/cities/bangkok/) [Captions file](https://beattheheat.asia/media/shorts/city-bangkok.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/city-bangkok.mp4) [Read the related page](https://commonshade.asia/cities/bangkok/) [Captions file](https://commonshade.asia/media/shorts/city-bangkok.en.vtt)
 
 - 0:21
 
@@ -606,7 +606,7 @@ A city-state of hot nights, dense towers and an early heat stress advisory.
 
 0:21 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/city-singapore.mp4) [Read the related page](https://beattheheat.asia/cities/singapore/) [Captions file](https://beattheheat.asia/media/shorts/city-singapore.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/city-singapore.mp4) [Read the related page](https://commonshade.asia/cities/singapore/) [Captions file](https://commonshade.asia/media/shorts/city-singapore.en.vtt)
 
 - 0:22
 
@@ -618,7 +618,7 @@ A dense, humid metropolis where heat can close schools.
 
 0:22 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/city-manila.mp4) [Read the related page](https://beattheheat.asia/cities/manila/) [Captions file](https://beattheheat.asia/media/shorts/city-manila.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/city-manila.mp4) [Read the related page](https://commonshade.asia/cities/manila/) [Captions file](https://commonshade.asia/media/shorts/city-manila.en.vtt)
 
 - 0:22
 
@@ -630,7 +630,7 @@ A sprawling capital where the heat is humid all year round.
 
 0:22 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/city-jakarta.mp4) [Read the related page](https://beattheheat.asia/cities/jakarta/) [Captions file](https://beattheheat.asia/media/shorts/city-jakarta.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/city-jakarta.mp4) [Read the related page](https://commonshade.asia/cities/jakarta/) [Captions file](https://commonshade.asia/media/shorts/city-jakarta.en.vtt)
 
 - 0:24
 
@@ -642,7 +642,7 @@ A fast-growing capital whose power and water strain together in the heat.
 
 0:24 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/city-hanoi.mp4) [Read the related page](https://beattheheat.asia/cities/hanoi/) [Captions file](https://beattheheat.asia/media/shorts/city-hanoi.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/city-hanoi.mp4) [Read the related page](https://commonshade.asia/cities/hanoi/) [Captions file](https://commonshade.asia/media/shorts/city-hanoi.en.vtt)
 
 - 0:19
 
@@ -654,7 +654,7 @@ A coastal megacity where the nights are heating faster than the days.
 
 0:19 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/city-mumbai.mp4) [Read the related page](https://beattheheat.asia/cities/mumbai/) [Captions file](https://beattheheat.asia/media/shorts/city-mumbai.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/city-mumbai.mp4) [Read the related page](https://commonshade.asia/cities/mumbai/) [Captions file](https://commonshade.asia/media/shorts/city-mumbai.en.vtt)
 
 - 0:24
 
@@ -666,7 +666,7 @@ Where South Asia’s first heat action plan began, and where a first study count
 
 0:24 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/city-ahmedabad.mp4) [Read the related page](https://beattheheat.asia/cities/ahmedabad/) [Captions file](https://beattheheat.asia/media/shorts/city-ahmedabad.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/city-ahmedabad.mp4) [Read the related page](https://commonshade.asia/cities/ahmedabad/) [Captions file](https://commonshade.asia/media/shorts/city-ahmedabad.en.vtt)
 
 - 0:21
 
@@ -678,7 +678,7 @@ A valley city warming fast, below the Himalayan ice.
 
 0:21 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/city-kathmandu.mp4) [Read the related page](https://beattheheat.asia/cities/kathmandu/) [Captions file](https://beattheheat.asia/media/shorts/city-kathmandu.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/city-kathmandu.mp4) [Read the related page](https://commonshade.asia/cities/kathmandu/) [Captions file](https://commonshade.asia/media/shorts/city-kathmandu.en.vtt)
 
 - 0:21
 
@@ -690,7 +690,7 @@ A coastal capital where humid heat meets markets and harbours.
 
 0:21 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/city-colombo.mp4) [Read the related page](https://beattheheat.asia/cities/colombo/) [Captions file](https://beattheheat.asia/media/shorts/city-colombo.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/city-colombo.mp4) [Read the related page](https://commonshade.asia/cities/colombo/) [Captions file](https://commonshade.asia/media/shorts/city-colombo.en.vtt)
 
 - 0:21
 
@@ -702,7 +702,7 @@ A capital of garment factories and metal roofs, hottest before the rains.
 
 0:21 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/city-phnompenh.mp4) [Read the related page](https://beattheheat.asia/cities/phnompenh/) [Captions file](https://beattheheat.asia/media/shorts/city-phnompenh.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/city-phnompenh.mp4) [Read the related page](https://commonshade.asia/cities/phnompenh/) [Captions file](https://commonshade.asia/media/shorts/city-phnompenh.en.vtt)
 
 - 0:20
 
@@ -714,7 +714,7 @@ It is not only the temperature.
 
 0:20 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/heatwaves.mp4) [Read the related page](https://beattheheat.asia/heatwaves/) [Captions file](https://beattheheat.asia/media/shorts/heatwaves.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/heatwaves.mp4) [Read the related page](https://commonshade.asia/heatwaves/) [Captions file](https://commonshade.asia/media/shorts/heatwaves.en.vtt)
 
 - 0:22
 
@@ -726,7 +726,7 @@ Heat sets off chains. One action can ease many.
 
 0:22 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/actions.mp4) [Read the related page](https://beattheheat.asia/actions/) [Captions file](https://beattheheat.asia/media/shorts/actions.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/actions.mp4) [Read the related page](https://commonshade.asia/actions/) [Captions file](https://commonshade.asia/media/shorts/actions.en.vtt)
 
 - 0:19
 
@@ -738,7 +738,7 @@ Simple steps, in the places people spend the day.
 
 0:19 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/practical-actions.mp4) [Read the related page](https://beattheheat.asia/practical-actions/) [Captions file](https://beattheheat.asia/media/shorts/practical-actions.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/practical-actions.mp4) [Read the related page](https://commonshade.asia/practical-actions/) [Captions file](https://commonshade.asia/media/shorts/practical-actions.en.vtt)
 
 - 0:21
 
@@ -750,7 +750,7 @@ Some cool a place. Some cool a person. Some make it last.
 
 0:21 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/solutions.mp4) [Read the related page](https://beattheheat.asia/solutions/) [Captions file](https://beattheheat.asia/media/shorts/solutions.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/solutions.mp4) [Read the related page](https://commonshade.asia/solutions/) [Captions file](https://commonshade.asia/media/shorts/solutions.en.vtt)
 
 - 0:20
 
@@ -762,7 +762,7 @@ Who pays to protect people from heat?
 
 0:20 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/heat-economy.mp4) [Read the related page](https://beattheheat.asia/heat-economy/) [Captions file](https://beattheheat.asia/media/shorts/heat-economy.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/heat-economy.mp4) [Read the related page](https://commonshade.asia/heat-economy/) [Captions file](https://commonshade.asia/media/shorts/heat-economy.en.vtt)
 
 - 0:22
 
@@ -774,7 +774,7 @@ Paying for heat protection is about timing.
 
 0:22 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/finance.mp4) [Read the related page](https://beattheheat.asia/finance/) [Captions file](https://beattheheat.asia/media/shorts/finance.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/finance.mp4) [Read the related page](https://commonshade.asia/finance/) [Captions file](https://commonshade.asia/media/shorts/finance.en.vtt)
 
 - 0:20
 
@@ -786,7 +786,7 @@ A workbook for your team.
 
 0:20 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/plan.mp4) [Read the related page](https://beattheheat.asia/plan/) [Captions file](https://beattheheat.asia/media/shorts/plan.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/plan.mp4) [Read the related page](https://commonshade.asia/plan/) [Captions file](https://commonshade.asia/media/shorts/plan.en.vtt)
 
 - 0:21
 
@@ -798,7 +798,7 @@ How places in Asia turned heat risk into a plan.
 
 0:21 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/worked-plans.mp4) [Read the related page](https://beattheheat.asia/worked-plans/) [Captions file](https://beattheheat.asia/media/shorts/worked-plans.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/worked-plans.mp4) [Read the related page](https://commonshade.asia/worked-plans/) [Captions file](https://commonshade.asia/media/shorts/worked-plans.en.vtt)
 
 - 0:23
 
@@ -810,7 +810,7 @@ Read for South and Southeast Asia.
 
 0:23 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/lancet.mp4) [Read the related page](https://beattheheat.asia/lancet-countdown-2026/) [Captions file](https://beattheheat.asia/media/shorts/lancet.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/lancet.mp4) [Read the related page](https://commonshade.asia/lancet-countdown-2026/) [Captions file](https://commonshade.asia/media/shorts/lancet.en.vtt)
 
 - 0:20
 
@@ -822,7 +822,7 @@ How is heat reported?
 
 0:20 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/how-heat-is-reported.mp4) [Read the related page](https://beattheheat.asia/how-heat-is-reported/) [Captions file](https://beattheheat.asia/media/shorts/how-heat-is-reported.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/how-heat-is-reported.mp4) [Read the related page](https://commonshade.asia/how-heat-is-reported/) [Captions file](https://commonshade.asia/media/shorts/how-heat-is-reported.en.vtt)
 
 - 0:18
 
@@ -834,7 +834,7 @@ Extreme heat is never one problem.
 
 0:18 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/the-web.mp4) [Read the related page](https://beattheheat.asia/the-web/) [Captions file](https://beattheheat.asia/media/shorts/the-web.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/the-web.mp4) [Read the related page](https://commonshade.asia/the-web/) [Captions file](https://commonshade.asia/media/shorts/the-web.en.vtt)
 
 - 0:16
 
@@ -846,7 +846,7 @@ A week in the heat.
 
 0:16 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/a-week-in-the-heat.mp4) [Read the related page](https://beattheheat.asia/a-week-in-the-heat/) [Captions file](https://beattheheat.asia/media/shorts/a-week-in-the-heat.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/a-week-in-the-heat.mp4) [Read the related page](https://commonshade.asia/a-week-in-the-heat/) [Captions file](https://commonshade.asia/media/shorts/a-week-in-the-heat.en.vtt)
 
 - 0:18
 
@@ -858,7 +858,7 @@ One hot season, seven ways of meeting it.
 
 0:18 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/countries.mp4) [Read the related page](https://beattheheat.asia/countries/) [Captions file](https://beattheheat.asia/media/shorts/countries.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/countries.mp4) [Read the related page](https://commonshade.asia/countries/) [Captions file](https://commonshade.asia/media/shorts/countries.en.vtt)
 
 - 0:47
 
@@ -870,7 +870,7 @@ Laws, guidance and reporting, read in their own words.
 
 0:47 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/heat-at-work.mp4) [Read the related page](https://beattheheat.asia/act/workplace-heat-law/) [Captions file](https://beattheheat.asia/media/shorts/heat-at-work.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/heat-at-work.mp4) [Read the related page](https://commonshade.asia/act/workplace-heat-law/) [Captions file](https://commonshade.asia/media/shorts/heat-at-work.en.vtt)
 
 - 0:49
 
@@ -882,7 +882,7 @@ Treasuries, banks and investors, in their own words.
 
 0:49 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/heat-and-money.mp4) [Read the related page](https://beattheheat.asia/fund/public-finance/) [Captions file](https://beattheheat.asia/media/shorts/heat-and-money.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/heat-and-money.mp4) [Read the related page](https://commonshade.asia/fund/public-finance/) [Captions file](https://commonshade.asia/media/shorts/heat-and-money.en.vtt)
 
 - 0:46
 
@@ -894,7 +894,7 @@ How heat moves through markets, grids and harvests.
 
 0:46 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/heat-through-systems.mp4) [Read the related page](https://beattheheat.asia/understand/cooling-trap/) [Captions file](https://beattheheat.asia/media/shorts/heat-through-systems.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/heat-through-systems.mp4) [Read the related page](https://commonshade.asia/understand/cooling-trap/) [Captions file](https://commonshade.asia/media/shorts/heat-through-systems.en.vtt)
 
 - 0:43
 
@@ -906,7 +906,7 @@ Findings in their own frame, and questions for your meeting.
 
 0:43 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/shorts/reports-for-action.mp4) [Read the related page](https://beattheheat.asia/a-livable-future/) [Captions file](https://beattheheat.asia/media/shorts/reports-for-action.en.vtt)
+[Watch video](https://commonshade.asia/media/shorts/reports-for-action.mp4) [Read the related page](https://commonshade.asia/a-livable-future/) [Captions file](https://commonshade.asia/media/shorts/reports-for-action.en.vtt)
 
 - 0:32
 
@@ -918,7 +918,7 @@ A medical emergency. The body’s core temperature rises above about 40 °C and
 
 0:32 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/heatstroke.mp4) [Read the related page](https://beattheheat.asia/glossary/#heatstroke)
+[Watch video](https://commonshade.asia/media/glossary/heatstroke.mp4) [Read the related page](https://commonshade.asia/glossary/#heatstroke)
 
 - 0:34
 
@@ -930,7 +930,7 @@ The warning stage before heatstroke: heavy sweating, weakness, dizziness and nau
 
 0:34 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/heatexhaustion.mp4) [Read the related page](https://beattheheat.asia/glossary/#heatexhaustion)
+[Watch video](https://commonshade.asia/media/glossary/heatexhaustion.mp4) [Read the related page](https://commonshade.asia/glossary/#heatexhaustion)
 
 - 0:36
 
@@ -942,7 +942,7 @@ When the body takes in or makes more heat than it can shed, from hot air, humidi
 
 0:36 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/heatstress.mp4) [Read the related page](https://beattheheat.asia/glossary/#heatstress)
+[Watch video](https://commonshade.asia/media/glossary/heatstress.mp4) [Read the related page](https://commonshade.asia/glossary/#heatstress)
 
 - 0:30
 
@@ -954,7 +954,7 @@ The point beyond which adjusting no longer prevents harm. Places used to heat co
 
 0:30 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/adaptlimits.mp4) [Read the related page](https://beattheheat.asia/glossary/#adaptlimits)
+[Watch video](https://commonshade.asia/media/glossary/adaptlimits.mp4) [Read the related page](https://commonshade.asia/glossary/#adaptlimits)
 
 - 0:34
 
@@ -966,7 +966,7 @@ The body slowly adjusting to heat over one to two weeks. New and returning worke
 
 0:34 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/acclimatisation.mp4) [Read the related page](https://beattheheat.asia/glossary/#acclimatisation)
+[Watch video](https://commonshade.asia/media/glossary/acclimatisation.mp4) [Read the related page](https://commonshade.asia/glossary/#acclimatisation)
 
 - 0:34
 
@@ -978,7 +978,7 @@ Deaths above the normal number for that place and time of year. Because death ce
 
 0:34 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/excessdeaths.mp4) [Read the related page](https://beattheheat.asia/glossary/#excessdeaths)
+[Watch video](https://commonshade.asia/media/glossary/excessdeaths.mp4) [Read the related page](https://commonshade.asia/glossary/#excessdeaths)
 
 - 0:36
 
@@ -990,7 +990,7 @@ Heat and humidity combined into one number, read from a thermometer wrapped in a
 
 0:36 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/wetbulb.mp4) [Read the related page](https://beattheheat.asia/glossary/#wetbulb)
+[Watch video](https://commonshade.asia/media/glossary/wetbulb.mp4) [Read the related page](https://commonshade.asia/glossary/#wetbulb)
 
 - 2:03
 
@@ -1002,7 +1002,7 @@ Dry heat is high temperature with low humidity: sweat still evaporates, but the 
 
 2:03 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/dryhumid.mp4) [Read the related page](https://beattheheat.asia/glossary/#dryhumid)
+[Watch video](https://commonshade.asia/media/glossary/dryhumid.mp4) [Read the related page](https://commonshade.asia/glossary/#dryhumid)
 
 - 0:36
 
@@ -1014,7 +1014,7 @@ The workplace measure of heat. It adds sun and wind to heat and humidity, and is
 
 0:36 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/wbgt.mp4) [Read the related page](https://beattheheat.asia/glossary/#wbgt)
+[Watch video](https://commonshade.asia/media/glossary/wbgt.mp4) [Read the related page](https://commonshade.asia/glossary/#wbgt)
 
 - 0:41
 
@@ -1026,7 +1026,7 @@ The “feels-like” temperature in the shade, combining air temperature and hum
 
 0:41 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/heatindex.mp4) [Read the related page](https://beattheheat.asia/glossary/#heatindex)
+[Watch video](https://commonshade.asia/media/glossary/heatindex.mp4) [Read the related page](https://commonshade.asia/glossary/#heatindex)
 
 - 0:36
 
@@ -1038,7 +1038,7 @@ A spell of unusually hot weather for that place. There is no single global defin
 
 0:36 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/heatwave.mp4) [Read the related page](https://beattheheat.asia/glossary/#heatwave)
+[Watch video](https://commonshade.asia/media/glossary/heatwave.mp4) [Read the related page](https://commonshade.asia/glossary/#heatwave)
 
 - 0:35
 
@@ -1050,7 +1050,7 @@ Nights that stay too hot for the body to recover from the day. They are often mo
 
 0:35 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/hotnights.mp4) [Read the related page](https://beattheheat.asia/glossary/#hotnights)
+[Watch video](https://commonshade.asia/media/glossary/hotnights.mp4) [Read the related page](https://commonshade.asia/glossary/#hotnights)
 
 - 0:35
 
@@ -1062,7 +1062,7 @@ Cities running several degrees hotter than the countryside around them, especial
 
 0:35 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/uhi.mp4) [Read the related page](https://beattheheat.asia/glossary/#uhi)
+[Watch video](https://commonshade.asia/media/glossary/uhi.mp4) [Read the related page](https://commonshade.asia/glossary/#uhi)
 
 - 0:36
 
@@ -1074,7 +1074,7 @@ A city’s or country’s plan for the heat season: who issues warnings, at what
 
 0:36 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/hap.mp4) [Read the related page](https://beattheheat.asia/glossary/#hap)
+[Watch video](https://commonshade.asia/media/glossary/hap.mp4) [Read the related page](https://commonshade.asia/glossary/#hap)
 
 - 0:33
 
@@ -1086,7 +1086,7 @@ A forecast that reaches people in time, in a form they understand, with clear ad
 
 0:33 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/ews.mp4) [Read the related page](https://beattheheat.asia/glossary/#ews)
+[Watch video](https://commonshade.asia/media/glossary/ews.mp4) [Read the related page](https://commonshade.asia/glossary/#ews)
 
 - 0:37
 
@@ -1098,7 +1098,7 @@ Acting on a forecast, before a disaster peaks, by releasing pre-agreed money and
 
 0:37 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/anticipatory.mp4) [Read the related page](https://beattheheat.asia/glossary/#anticipatory)
+[Watch video](https://commonshade.asia/media/glossary/anticipatory.mp4) [Read the related page](https://commonshade.asia/glossary/#anticipatory)
 
 - 0:33
 
@@ -1110,7 +1110,7 @@ A public place, such as a library, school or community hall, kept cool during he
 
 0:33 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/coolingcentre.mp4) [Read the related page](https://beattheheat.asia/glossary/#coolingcentre)
+[Watch video](https://commonshade.asia/media/glossary/coolingcentre.mp4) [Read the related page](https://commonshade.asia/glossary/#coolingcentre)
 
 - 0:36
 
@@ -1122,7 +1122,7 @@ Insurance that pays an agreed amount when a measured index, such as a temperatur
 
 0:36 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/parametric.mp4) [Read the related page](https://beattheheat.asia/glossary/#parametric)
+[Watch video](https://commonshade.asia/media/glossary/parametric.mp4) [Read the related page](https://commonshade.asia/glossary/#parametric)
 
 - 0:36
 
@@ -1134,7 +1134,7 @@ When the trigger and the real loss don’t match: people suffer from the heat, b
 
 0:36 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/basisrisk.mp4) [Read the related page](https://beattheheat.asia/glossary/#basisrisk)
+[Watch video](https://commonshade.asia/media/glossary/basisrisk.mp4) [Read the related page](https://commonshade.asia/glossary/#basisrisk)
 
 - 0:35
 
@@ -1146,7 +1146,7 @@ A group of countries, cities or insurers that share the cost of disasters, so no
 
 0:35 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/riskpool.mp4) [Read the related page](https://beattheheat.asia/glossary/#riskpool)
+[Watch video](https://commonshade.asia/media/glossary/riskpool.mp4) [Read the related page](https://commonshade.asia/glossary/#riskpool)
 
 - 0:35
 
@@ -1158,7 +1158,7 @@ Public support such as pensions, cash transfers and unemployment benefits that k
 
 0:35 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/socialprotection.mp4) [Read the related page](https://beattheheat.asia/glossary/#socialprotection)
+[Watch video](https://commonshade.asia/media/glossary/socialprotection.mp4) [Read the related page](https://commonshade.asia/glossary/#socialprotection)
 
 - 0:34
 
@@ -1170,7 +1170,7 @@ Cooling a building without using power: shade, airflow, insulation, orientation 
 
 0:34 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/passivecooling.mp4) [Read the related page](https://beattheheat.asia/glossary/#passivecooling)
+[Watch video](https://commonshade.asia/media/glossary/passivecooling.mp4) [Read the related page](https://commonshade.asia/glossary/#passivecooling)
 
 - 0:33
 
@@ -1182,7 +1182,7 @@ A roof painted or built to reflect sunlight, so less heat reaches the room below
 
 0:33 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/coolroof.mp4) [Read the related page](https://beattheheat.asia/glossary/#coolroof)
+[Watch video](https://commonshade.asia/media/glossary/coolroof.mp4) [Read the related page](https://commonshade.asia/glossary/#coolroof)
 
 - 0:35
 
@@ -1194,7 +1194,7 @@ The fluid inside air conditioners and fridges that carries heat away. Many commo
 
 0:35 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/refrigerant.mp4) [Read the related page](https://beattheheat.asia/glossary/#refrigerant)
+[Watch video](https://commonshade.asia/media/glossary/refrigerant.mp4) [Read the related page](https://commonshade.asia/glossary/#refrigerant)
 
 - 0:36
 
@@ -1206,7 +1206,7 @@ Soot from diesel, wood, coal and brick kilns. It warms the air, and when it sett
 
 0:36 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/blackcarbon.mp4) [Read the related page](https://beattheheat.asia/glossary/#blackcarbon)
+[Watch video](https://commonshade.asia/media/glossary/blackcarbon.mp4) [Read the related page](https://commonshade.asia/glossary/#blackcarbon)
 
 - 0:35
 
@@ -1218,7 +1218,7 @@ A harm that feeds itself: each turn of the loop makes the next one worse. This m
 
 0:35 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/viciouscycle.mp4) [Read the related page](https://beattheheat.asia/glossary/#viciouscycle)
+[Watch video](https://commonshade.asia/media/glossary/viciouscycle.mp4) [Read the related page](https://commonshade.asia/glossary/#viciouscycle)
 
 - 0:30
 
@@ -1230,7 +1230,7 @@ A response to heat that makes things worse elsewhere or later, such as air condi
 
 0:30 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/maladaptation.mp4) [Read the related page](https://beattheheat.asia/glossary/#maladaptation)
+[Watch video](https://commonshade.asia/media/glossary/maladaptation.mp4) [Read the related page](https://commonshade.asia/glossary/#maladaptation)
 
 - 0:29
 
@@ -1242,7 +1242,7 @@ The heat your body takes in from the sun and from hot surfaces around it: roads,
 
 0:29 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/mrt.mp4) [Read the related page](https://beattheheat.asia/glossary/#mrt)
+[Watch video](https://commonshade.asia/media/glossary/mrt.mp4) [Read the related page](https://commonshade.asia/glossary/#mrt)
 
 - 0:27
 
@@ -1254,7 +1254,7 @@ How hot or cold a person feels. It depends on air temperature, humidity, wind, s
 
 0:27 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/thermalcomfort.mp4) [Read the related page](https://beattheheat.asia/glossary/#thermalcomfort)
+[Watch video](https://commonshade.asia/media/glossary/thermalcomfort.mp4) [Read the related page](https://commonshade.asia/glossary/#thermalcomfort)
 
 - 0:29
 
@@ -1266,7 +1266,7 @@ How much sunlight a surface reflects. A white roof has a high albedo and stays c
 
 0:29 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/albedo.mp4) [Read the related page](https://beattheheat.asia/glossary/#albedo)
+[Watch video](https://commonshade.asia/media/glossary/albedo.mp4) [Read the related page](https://commonshade.asia/glossary/#albedo)
 
 - 0:32
 
@@ -1278,7 +1278,7 @@ Water evaporating from soil and leaves. It draws heat out of the air, so well-wa
 
 0:32 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/evapotranspiration.mp4) [Read the related page](https://beattheheat.asia/glossary/#evapotranspiration)
+[Watch video](https://commonshade.asia/media/glossary/evapotranspiration.mp4) [Read the related page](https://commonshade.asia/glossary/#evapotranspiration)
 
 - 0:27
 
@@ -1290,7 +1290,7 @@ Using living systems such as trees, wetlands, soils and water to tackle problems
 
 0:27 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/nbs.mp4) [Read the related page](https://beattheheat.asia/glossary/#nbs)
+[Watch video](https://commonshade.asia/media/glossary/nbs.mp4) [Read the related page](https://commonshade.asia/glossary/#nbs)
 
 - 0:29
 
@@ -1302,7 +1302,7 @@ The benefits people get from nature: shade and cooling, cleaner air and water, r
 
 0:29 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/ecosystemservices.mp4) [Read the related page](https://beattheheat.asia/glossary/#ecosystemservices)
+[Watch video](https://commonshade.asia/media/glossary/ecosystemservices.mp4) [Read the related page](https://commonshade.asia/glossary/#ecosystemservices)
 
 - 0:27
 
@@ -1314,7 +1314,7 @@ A network of water (blue) and plants and soil (green), such as rivers, ponds, we
 
 0:27 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/bluegreen.mp4) [Read the related page](https://beattheheat.asia/glossary/#bluegreen)
+[Watch video](https://commonshade.asia/media/glossary/bluegreen.mp4) [Read the related page](https://commonshade.asia/glossary/#bluegreen)
 
 - 0:27
 
@@ -1326,7 +1326,7 @@ Engineered, mostly concrete systems such as pipes, drains, embankments and pumps
 
 0:27 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/greyinfra.mp4) [Read the related page](https://beattheheat.asia/glossary/#greyinfra)
+[Watch video](https://commonshade.asia/media/glossary/greyinfra.mp4) [Read the related page](https://commonshade.asia/glossary/#greyinfra)
 
 - 0:28
 
@@ -1338,7 +1338,7 @@ A city designed to soak up, store, clean and slowly release rainwater through pa
 
 0:28 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/spongecity.mp4) [Read the related page](https://beattheheat.asia/glossary/#spongecity)
+[Watch video](https://commonshade.asia/media/glossary/spongecity.mp4) [Read the related page](https://commonshade.asia/glossary/#spongecity)
 
 - 0:29
 
@@ -1350,7 +1350,7 @@ The extra gains a measure brings beyond its main aim, such as a park built to ho
 
 0:29 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/cobenefits.mp4) [Read the related page](https://beattheheat.asia/glossary/#cobenefits)
+[Watch video](https://commonshade.asia/media/glossary/cobenefits.mp4) [Read the related page](https://commonshade.asia/glossary/#cobenefits)
 
 - 0:28
 
@@ -1362,7 +1362,7 @@ Using nature to help people adapt to climate change, such as mangroves against s
 
 0:28 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/eba.mp4) [Read the related page](https://beattheheat.asia/glossary/#eba)
+[Watch video](https://commonshade.asia/media/glossary/eba.mp4) [Read the related page](https://commonshade.asia/glossary/#eba)
 
 - 0:29
 
@@ -1374,7 +1374,7 @@ When a new park or greening raises rents and land prices so much that the poorer
 
 0:29 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/greengentrification.mp4) [Read the related page](https://beattheheat.asia/glossary/#greengentrification)
+[Watch video](https://commonshade.asia/media/glossary/greengentrification.mp4) [Read the related page](https://commonshade.asia/glossary/#greengentrification)
 
 - 0:30
 
@@ -1386,7 +1386,7 @@ A fair share of environmental benefits and harms, and a fair say in decisions ab
 
 0:30 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/glossary/envjustice.mp4) [Read the related page](https://beattheheat.asia/glossary/#envjustice)
+[Watch video](https://commonshade.asia/media/glossary/envjustice.mp4) [Read the related page](https://commonshade.asia/glossary/#envjustice)
 
 - 0:33
 
@@ -1398,7 +1398,7 @@ Underground layers of rock or sand that hold groundwater, the water that wells a
 
 0:33 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/aquifer.mp4) [Read the related page](https://beattheheat.asia/glossary/#aquifer)
+[Watch video](https://commonshade.asia/media/glossary/aquifer.mp4) [Read the related page](https://commonshade.asia/glossary/#aquifer)
 
 - 0:24
 
@@ -1410,7 +1410,7 @@ Growing trees alongside crops or livestock. The trees shade the soil, help it ho
 
 0:24 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/agroforestry.mp4) [Read the related page](https://beattheheat.asia/glossary/#agroforestry)
+[Watch video](https://commonshade.asia/media/glossary/agroforestry.mp4) [Read the related page](https://commonshade.asia/glossary/#agroforestry)
 
 - 0:30
 
@@ -1422,7 +1422,7 @@ A city official whose job is heat: joining up health, water, power, schools and 
 
 0:30 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/chiefheatofficer.mp4) [Read the related page](https://beattheheat.asia/glossary/#chiefheatofficer)
+[Watch video](https://commonshade.asia/media/glossary/chiefheatofficer.mp4) [Read the related page](https://commonshade.asia/glossary/#chiefheatofficer)
 
 - 0:29
 
@@ -1434,7 +1434,7 @@ Graded warnings, such as caution, danger and extreme danger, set at levels of he
 
 0:29 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/heatalert.mp4) [Read the related page](https://beattheheat.asia/glossary/#heatalert)
+[Watch video](https://commonshade.asia/media/glossary/heatalert.mp4) [Read the related page](https://commonshade.asia/glossary/#heatalert)
 
 - 0:35
 
@@ -1446,7 +1446,7 @@ Building shaded rest into each hour of hot, heavy work. In Singapore, employers 
 
 0:35 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/workrest.mp4) [Read the related page](https://beattheheat.asia/glossary/#workrest)
+[Watch video](https://commonshade.asia/media/glossary/workrest.mp4) [Read the related page](https://commonshade.asia/glossary/#workrest)
 
 - 0:30
 
@@ -1458,7 +1458,7 @@ A heat action plan that maps risk neighbourhood by neighbourhood, using felt hea
 
 0:30 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/wardplan.mp4) [Read the related page](https://beattheheat.asia/glossary/#wardplan)
+[Watch video](https://commonshade.asia/media/glossary/wardplan.mp4) [Read the related page](https://commonshade.asia/glossary/#wardplan)
 
 - 0:34
 
@@ -1470,7 +1470,7 @@ WHO/Europe’s checklist for a complete heat–health action plan: governance, a
 
 0:34 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/whoelements.mp4) [Read the related page](https://beattheheat.asia/glossary/#whoelements)
+[Watch video](https://commonshade.asia/media/glossary/whoelements.mp4) [Read the related page](https://commonshade.asia/glossary/#whoelements)
 
 - 0:34
 
@@ -1482,7 +1482,7 @@ Working out how much climate change has added to an event or its harm. The 2026 
 
 0:34 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/attribution.mp4) [Read the related page](https://beattheheat.asia/glossary/#attribution)
+[Watch video](https://commonshade.asia/media/glossary/attribution.mp4) [Read the related page](https://commonshade.asia/glossary/#attribution)
 
 - 0:41
 
@@ -1494,7 +1494,7 @@ Heat deaths that are never recorded as heat deaths, because certificates name th
 
 0:41 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/undercount.mp4) [Read the related page](https://beattheheat.asia/glossary/#undercount)
+[Watch video](https://commonshade.asia/media/glossary/undercount.mp4) [Read the related page](https://commonshade.asia/glossary/#undercount)
 
 - 0:41
 
@@ -1506,7 +1506,7 @@ Work that heat makes unsafe or impossible. The 2026 Lancet Countdown estimates 5
 
 0:41 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/labourloss.mp4) [Read the related page](https://beattheheat.asia/glossary/#labourloss)
+[Watch video](https://commonshade.asia/media/glossary/labourloss.mp4) [Read the related page](https://commonshade.asia/glossary/#labourloss)
 
 - 0:33
 
@@ -1518,7 +1518,7 @@ Work without a formal contract, sick pay or social insurance, often outdoors: st
 
 0:33 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/informalwork.mp4) [Read the related page](https://beattheheat.asia/glossary/#informalwork)
+[Watch video](https://commonshade.asia/media/glossary/informalwork.mp4) [Read the related page](https://commonshade.asia/glossary/#informalwork)
 
 - 0:33
 
@@ -1530,7 +1530,7 @@ Lost schooling when heat closes schools or makes classrooms too hot to learn in.
 
 0:33 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/learningloss.mp4) [Read the related page](https://beattheheat.asia/glossary/#learningloss)
+[Watch video](https://commonshade.asia/media/glossary/learningloss.mp4) [Read the related page](https://commonshade.asia/glossary/#learningloss)
 
 - 0:34
 
@@ -1542,7 +1542,7 @@ The difference between people who can stay cool and those who can’t. Air condi
 
 0:34 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/coolinggap.mp4) [Read the related page](https://beattheheat.asia/glossary/#coolinggap)
+[Watch video](https://commonshade.asia/media/glossary/coolinggap.mp4) [Read the related page](https://commonshade.asia/glossary/#coolinggap)
 
 - 0:33
 
@@ -1554,7 +1554,7 @@ How much cooling people need, and the energy it takes. Southeast Asia’s air co
 
 0:33 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/coolingdemand.mp4) [Read the related page](https://beattheheat.asia/glossary/#coolingdemand)
+[Watch video](https://commonshade.asia/media/glossary/coolingdemand.mp4) [Read the related page](https://commonshade.asia/glossary/#coolingdemand)
 
 - 0:31
 
@@ -1566,7 +1566,7 @@ The highest electricity load of the day or year, which in hot countries comes wi
 
 0:31 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/peakdemand.mp4) [Read the related page](https://beattheheat.asia/glossary/#peakdemand)
+[Watch video](https://commonshade.asia/media/glossary/peakdemand.mp4) [Read the related page](https://commonshade.asia/glossary/#peakdemand)
 
 - 0:34
 
@@ -1578,7 +1578,7 @@ Mountain ice shrinking faster than snow can replace it. In the Hindu Kush Himala
 
 0:34 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/glacierloss.mp4) [Read the related page](https://beattheheat.asia/glossary/#glacierloss)
+[Watch video](https://commonshade.asia/media/glossary/glacierloss.mp4) [Read the related page](https://commonshade.asia/glossary/#glacierloss)
 
 - 0:32
 
@@ -1590,7 +1590,7 @@ Fires that smoulder in drained peatland, the thick, wet soil of tropical swamps.
 
 0:32 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/peatfire.mp4) [Read the related page](https://beattheheat.asia/glossary/#peatfire)
+[Watch video](https://commonshade.asia/media/glossary/peatfire.mp4) [Read the related page](https://commonshade.asia/glossary/#peatfire)
 
 - 0:34
 
@@ -1602,7 +1602,7 @@ Crops need cool nights too. At the International Rice Research Institute in the 
 
 0:34 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/nightcrops.mp4) [Read the related page](https://beattheheat.asia/glossary/#nightcrops)
+[Watch video](https://commonshade.asia/media/glossary/nightcrops.mp4) [Read the related page](https://commonshade.asia/glossary/#nightcrops)
 
 - 0:30
 
@@ -1614,7 +1614,7 @@ The difference between what countries say they need to adapt to climate change a
 
 0:30 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/adaptfinance.mp4) [Read the related page](https://beattheheat.asia/glossary/#adaptfinance)
+[Watch video](https://commonshade.asia/media/glossary/adaptfinance.mp4) [Read the related page](https://commonshade.asia/glossary/#adaptfinance)
 
 - 0:32
 
@@ -1626,7 +1626,7 @@ How heat travels from wages to lenders: lost working hours mean missed repayment
 
 0:32 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/heatcredit.mp4) [Read the related page](https://beattheheat.asia/glossary/#heatcredit)
+[Watch video](https://commonshade.asia/media/glossary/heatcredit.mp4) [Read the related page](https://commonshade.asia/glossary/#heatcredit)
 
 - 0:42
 
@@ -1638,7 +1638,7 @@ With age, thirst fades and the body sweats less, so it cools more slowly and the
 
 0:42 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/olderheat.mp4) [Read the related page](https://beattheheat.asia/glossary/#olderheat)
+[Watch video](https://commonshade.asia/media/glossary/olderheat.mp4) [Read the related page](https://commonshade.asia/glossary/#olderheat)
 
 - 0:37
 
@@ -1650,7 +1650,7 @@ A pregnant body runs warm and has less room to cool. Each 1 °C rise raises the 
 
 0:37 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/pregnancyheat.mp4) [Read the related page](https://beattheheat.asia/glossary/#pregnancyheat)
+[Watch video](https://commonshade.asia/media/glossary/pregnancyheat.mp4) [Read the related page](https://commonshade.asia/glossary/#pregnancyheat)
 
 - 0:37
 
@@ -1662,7 +1662,7 @@ Babies and small children overheat and lose water faster than adults, and depend
 
 0:37 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/babyheat.mp4) [Read the related page](https://beattheheat.asia/glossary/#babyheat)
+[Watch video](https://commonshade.asia/media/glossary/babyheat.mp4) [Read the related page](https://commonshade.asia/glossary/#babyheat)
 
 - 0:36
 
@@ -1674,7 +1674,7 @@ Sweating and dehydration make the heart work harder and can damage the kidneys, 
 
 0:36 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/kidneyheat.mp4) [Read the related page](https://beattheheat.asia/glossary/#kidneyheat)
+[Watch video](https://commonshade.asia/media/glossary/kidneyheat.mp4) [Read the related page](https://commonshade.asia/glossary/#kidneyheat)
 
 - 0:36
 
@@ -1686,7 +1686,7 @@ To fall asleep, the body needs to cool. On hot nights sleep comes later and ends
 
 0:36 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/sleepheat.mp4) [Read the related page](https://beattheheat.asia/glossary/#sleepheat)
+[Watch video](https://commonshade.asia/media/glossary/sleepheat.mp4) [Read the related page](https://commonshade.asia/glossary/#sleepheat)
 
 - 0:31
 
@@ -1698,7 +1698,7 @@ Heat is linked to more anxiety, distress and suicide, and to worse outcomes for 
 
 0:31 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/mindheat.mp4) [Read the related page](https://beattheheat.asia/glossary/#mindheat)
+[Watch video](https://commonshade.asia/media/glossary/mindheat.mp4) [Read the related page](https://commonshade.asia/glossary/#mindheat)
 
 - 0:38
 
@@ -1710,7 +1710,7 @@ Thin metal roofs, small windows and crowded rooms can make a home hotter inside 
 
 0:38 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/homeheat.mp4) [Read the related page](https://beattheheat.asia/glossary/#homeheat)
+[Watch video](https://commonshade.asia/media/glossary/homeheat.mp4) [Read the related page](https://commonshade.asia/glossary/#homeheat)
 
 - 0:39
 
@@ -1722,7 +1722,7 @@ Cooking over a fire in a small, smoky kitchen during a heatwave: a daily ‘ther
 
 0:39 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/kitchenheat.mp4) [Read the related page](https://beattheheat.asia/glossary/#kitchenheat)
+[Watch video](https://commonshade.asia/media/glossary/kitchenheat.mp4) [Read the related page](https://commonshade.asia/glossary/#kitchenheat)
 
 - 0:36
 
@@ -1734,7 +1734,7 @@ Heatstroke is an emergency, and cooling buys time: move the person to shade, coo
 
 0:36 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/firstaid.mp4) [Read the related page](https://beattheheat.asia/glossary/#firstaid)
+[Watch video](https://commonshade.asia/media/glossary/firstaid.mp4) [Read the related page](https://commonshade.asia/glossary/#firstaid)
 
 - 0:37
 
@@ -1746,7 +1746,7 @@ A call or a knock for people who live alone or can’t easily leave home. In Chi
 
 0:37 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/checkins.mp4) [Read the related page](https://beattheheat.asia/glossary/#checkins)
+[Watch video](https://commonshade.asia/media/glossary/checkins.mp4) [Read the related page](https://commonshade.asia/glossary/#checkins)
 
 - 0:35
 
@@ -1758,7 +1758,7 @@ Prisons, hostels, care homes and crowded shelters, where people can’t leave fo
 
 0:35 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/closedplaces.mp4) [Read the related page](https://beattheheat.asia/glossary/#closedplaces)
+[Watch video](https://commonshade.asia/media/glossary/closedplaces.mp4) [Read the related page](https://commonshade.asia/glossary/#closedplaces)
 
 - 0:33
 
@@ -1770,7 +1770,7 @@ Heatwaves bring surges of patients just as staff, power and supplies are under s
 
 0:33 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/clinicheat.mp4) [Read the related page](https://beattheheat.asia/glossary/#clinicheat)
+[Watch video](https://commonshade.asia/media/glossary/clinicheat.mp4) [Read the related page](https://commonshade.asia/glossary/#clinicheat)
 
 - 0:31
 
@@ -1782,7 +1782,7 @@ A heat warning that reaches clinics a day or two early, so they can add staff, s
 
 0:31 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/healthalert.mp4) [Read the related page](https://beattheheat.asia/glossary/#healthalert)
+[Watch video](https://commonshade.asia/media/glossary/healthalert.mp4) [Read the related page](https://commonshade.asia/glossary/#healthalert)
 
 - 0:34
 
@@ -1794,7 +1794,7 @@ Every fridge and cool box from the factory to the patient or the plate. Without 
 
 0:34 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/coldchainheat.mp4) [Read the related page](https://beattheheat.asia/glossary/#coldchainheat)
+[Watch video](https://commonshade.asia/media/glossary/coldchainheat.mp4) [Read the related page](https://commonshade.asia/glossary/#coldchainheat)
 
 - 0:34
 
@@ -1806,7 +1806,7 @@ Phone masts and networks need power and cooling too. In Bangladesh in 2026, mobi
 
 0:34 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/telecomheat.mp4) [Read the related page](https://beattheheat.asia/glossary/#telecomheat)
+[Watch video](https://commonshade.asia/media/glossary/telecomheat.mp4) [Read the related page](https://commonshade.asia/glossary/#telecomheat)
 
 - 0:41
 
@@ -1818,7 +1818,7 @@ Demand peaks as everyone switches on cooling, just as hot lines and transformers
 
 0:41 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/gridheat.mp4) [Read the related page](https://beattheheat.asia/glossary/#gridheat)
+[Watch video](https://commonshade.asia/media/glossary/gridheat.mp4) [Read the related page](https://commonshade.asia/glossary/#gridheat)
 
 - 0:29
 
@@ -1830,7 +1830,7 @@ Many power plants need water to cool, and water pumps need power to run, so in a
 
 0:29 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/waterpower.mp4) [Read the related page](https://beattheheat.asia/glossary/#waterpower)
+[Watch video](https://commonshade.asia/media/glossary/waterpower.mp4) [Read the related page](https://commonshade.asia/glossary/#waterpower)
 
 - 0:32
 
@@ -1842,7 +1842,7 @@ When the grid fails, homes, shops and hospitals that can afford it switch to die
 
 0:32 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/dieselheat.mp4) [Read the related page](https://beattheheat.asia/glossary/#dieselheat)
+[Watch video](https://commonshade.asia/media/glossary/dieselheat.mp4) [Read the related page](https://commonshade.asia/glossary/#dieselheat)
 
 - 0:40
 
@@ -1854,7 +1854,7 @@ Heat, drought and missing upkeep can kill street trees just when their shade is 
 
 0:40 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/urbantrees.mp4) [Read the related page](https://beattheheat.asia/glossary/#urbantrees)
+[Watch video](https://commonshade.asia/media/glossary/urbantrees.mp4) [Read the related page](https://commonshade.asia/glossary/#urbantrees)
 
 - 0:36
 
@@ -1866,7 +1866,7 @@ Trees and parks cluster in better-off neighbourhoods, which can pay for them and
 
 0:36 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/shadegap.mp4) [Read the related page](https://beattheheat.asia/glossary/#shadegap)
+[Watch video](https://commonshade.asia/media/glossary/shadegap.mp4) [Read the related page](https://commonshade.asia/glossary/#shadegap)
 
 - 0:38
 
@@ -1878,7 +1878,7 @@ A hot classroom is hard to learn in, and when it becomes unsafe, schools close. 
 
 0:38 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/coolschools.mp4) [Read the related page](https://beattheheat.asia/glossary/#coolschools)
+[Watch video](https://commonshade.asia/media/glossary/coolschools.mp4) [Read the related page](https://commonshade.asia/glossary/#coolschools)
 
 - 0:31
 
@@ -1890,7 +1890,7 @@ Steel rails expand and can buckle, so trains slow; roads soften; hot, thin air m
 
 0:31 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/railsheat.mp4) [Read the related page](https://beattheheat.asia/glossary/#railsheat)
+[Watch video](https://commonshade.asia/media/glossary/railsheat.mp4) [Read the related page](https://commonshade.asia/glossary/#railsheat)
 
 - 0:29
 
@@ -1902,7 +1902,7 @@ Moist soil cools the air as its water evaporates. When soil dries, that cooling 
 
 0:29 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/drysoilloop.mp4) [Read the related page](https://beattheheat.asia/glossary/#drysoilloop)
+[Watch video](https://commonshade.asia/media/glossary/drysoilloop.mp4) [Read the related page](https://commonshade.asia/glossary/#drysoilloop)
 
 - 0:31
 
@@ -1914,7 +1914,7 @@ On Puncak Jaya in Papua, Indonesia, 99% of the glacier area has gone since 1850.
 
 0:31 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/tropicalice.mp4) [Read the related page](https://beattheheat.asia/glossary/#tropicalice)
+[Watch video](https://commonshade.asia/media/glossary/tropicalice.mp4) [Read the related page](https://commonshade.asia/glossary/#tropicalice)
 
 - 0:31
 
@@ -1926,7 +1926,7 @@ Heat and drought lower rivers and canals, and the sea pushes inland. In Viet Nam
 
 0:31 · English · Captions in the picture
 
-[Watch video](https://beattheheat.asia/media/glossary/saltwater.mp4) [Read the related page](https://beattheheat.asia/glossary/#saltwater)
+[Watch video](https://commonshade.asia/media/glossary/saltwater.mp4) [Read the related page](https://commonshade.asia/glossary/#saltwater)
 
 - 0:45
 
@@ -1938,7 +1938,7 @@ Cooling powered by fossil fuels adds to the warming that makes us need more cool
 
 0:45 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/global.mp4) [Read the related page](https://beattheheat.asia/loops/#global)
+[Watch video](https://commonshade.asia/media/loops/global.mp4) [Read the related page](https://commonshade.asia/loops/#global)
 
 - 0:46
 
@@ -1950,7 +1950,7 @@ Heat dries the soil. Dry soil can’t cool itself, so the land heats up faster.
 
 0:46 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/soil.mp4) [Read the related page](https://beattheheat.asia/loops/#soil)
+[Watch video](https://commonshade.asia/media/loops/soil.mp4) [Read the related page](https://commonshade.asia/loops/#soil)
 
 - 0:48
 
@@ -1962,7 +1962,7 @@ Heat melts ice. Darker ground and water absorb more sunlight, and the melting sp
 
 0:48 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/ice.mp4) [Read the related page](https://beattheheat.asia/loops/#ice)
+[Watch video](https://commonshade.asia/media/loops/ice.mp4) [Read the related page](https://commonshade.asia/loops/#ice)
 
 - 0:47
 
@@ -1974,7 +1974,7 @@ Heat dries forests into fuel. Fires release carbon and strip away the trees that
 
 0:47 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/fire.mp4) [Read the related page](https://beattheheat.asia/loops/#fire)
+[Watch video](https://commonshade.asia/media/loops/fire.mp4) [Read the related page](https://commonshade.asia/loops/#fire)
 
 - 0:41
 
@@ -1986,7 +1986,7 @@ Heat sells cheap air conditioners; cheap units pour more heat into the street; a
 
 0:41 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/cooling.mp4) [Read the related page](https://beattheheat.asia/loops/#cooling)
+[Watch video](https://commonshade.asia/media/loops/cooling.mp4) [Read the related page](https://commonshade.asia/loops/#cooling)
 
 - 0:46
 
@@ -1998,7 +1998,7 @@ Water systems need power and power plants need water. In a heatwave, each failur
 
 0:46 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/energywater.mp4) [Read the related page](https://beattheheat.asia/loops/#energywater)
+[Watch video](https://commonshade.asia/media/loops/energywater.mp4) [Read the related page](https://commonshade.asia/loops/#energywater)
 
 - 0:49
 
@@ -2010,7 +2010,7 @@ Dry fields need more water, so farmers pump harder, aquifers fall and the shorta
 
 0:49 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/pumping.mp4) [Read the related page](https://beattheheat.asia/loops/#pumping)
+[Watch video](https://commonshade.asia/media/loops/pumping.mp4) [Read the related page](https://commonshade.asia/loops/#pumping)
 
 - 0:53
 
@@ -2022,7 +2022,7 @@ Heat and drought kill city trees. Without their shade the streets get hotter, an
 
 0:53 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/deadgreen.mp4) [Read the related page](https://beattheheat.asia/loops/#deadgreen)
+[Watch video](https://commonshade.asia/media/loops/deadgreen.mp4) [Read the related page](https://commonshade.asia/loops/#deadgreen)
 
 - 0:45
 
@@ -2034,7 +2034,7 @@ Heat illness floods clinics. Overwhelmed clinics treat people later, and more ca
 
 0:45 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/clinic.mp4) [Read the related page](https://beattheheat.asia/loops/#clinic)
+[Watch video](https://commonshade.asia/media/loops/clinic.mp4) [Read the related page](https://commonshade.asia/loops/#clinic)
 
 - 0:50
 
@@ -2046,7 +2046,7 @@ People who can’t afford to stop working fall ill. Illness costs income, and lo
 
 0:50 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/poverty.mp4) [Read the related page](https://beattheheat.asia/loops/#poverty)
+[Watch video](https://commonshade.asia/media/loops/poverty.mp4) [Read the related page](https://commonshade.asia/loops/#poverty)
 
 - 0:43
 
@@ -2058,7 +2058,7 @@ Treatment costs push families into debt. Debt removes any option to rest, and wo
 
 0:43 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/debt.mp4) [Read the related page](https://beattheheat.asia/loops/#debt)
+[Watch video](https://commonshade.asia/media/loops/debt.mp4) [Read the related page](https://commonshade.asia/loops/#debt)
 
 - 0:40
 
@@ -2070,7 +2070,7 @@ People who can’t afford to cool fall ill. Illness brings debt, and debt puts c
 
 0:40 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/energypoverty.mp4) [Read the related page](https://beattheheat.asia/loops/#energypoverty)
+[Watch video](https://commonshade.asia/media/loops/energypoverty.mp4) [Read the related page](https://commonshade.asia/loops/#energypoverty)
 
 - 0:46
 
@@ -2082,7 +2082,7 @@ People forced to move often land in heat-trapping housing, fall ill, lose income
 
 0:46 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/displacement.mp4) [Read the related page](https://beattheheat.asia/loops/#displacement)
+[Watch video](https://commonshade.asia/media/loops/displacement.mp4) [Read the related page](https://commonshade.asia/loops/#displacement)
 
 - 0:45
 
@@ -2094,7 +2094,7 @@ Children pulled out of school earn less as adults, and poorer families pull more
 
 0:45 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/school.mp4) [Read the related page](https://beattheheat.asia/loops/#school)
+[Watch video](https://commonshade.asia/media/loops/school.mp4) [Read the related page](https://commonshade.asia/loops/#school)
 
 - 0:45
 
@@ -2106,7 +2106,7 @@ Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep h
 
 0:45 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/sleep.mp4) [Read the related page](https://beattheheat.asia/loops/#sleep)
+[Watch video](https://commonshade.asia/media/loops/sleep.mp4) [Read the related page](https://commonshade.asia/loops/#sleep)
 
 - 0:49
 
@@ -2118,7 +2118,7 @@ Green space follows wealth. When greening reaches poorer districts without prote
 
 0:49 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/greendisplace.mp4) [Read the related page](https://beattheheat.asia/loops/#greendisplace)
+[Watch video](https://commonshade.asia/media/loops/greendisplace.mp4) [Read the related page](https://commonshade.asia/loops/#greendisplace)
 
 - 0:53
 
@@ -2130,7 +2130,7 @@ Heat empties shops and small firms miss repayments. Banks tighten credit, so fir
 
 0:53 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/squeeze.mp4) [Read the related page](https://beattheheat.asia/loops/#squeeze)
+[Watch video](https://commonshade.asia/media/loops/squeeze.mp4) [Read the related page](https://commonshade.asia/loops/#squeeze)
 
 - 0:47
 
@@ -2142,7 +2142,7 @@ A failed harvest pushes farmers into debt. Debt leaves less for seed, water and 
 
 0:47 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/farmdebt.mp4) [Read the related page](https://beattheheat.asia/loops/#farmdebt)
+[Watch video](https://commonshade.asia/media/loops/farmdebt.mp4) [Read the related page](https://commonshade.asia/loops/#farmdebt)
 
 - 0:46
 
@@ -2154,7 +2154,7 @@ Heat deaths go uncounted, so heat protection goes unfunded, so more people die u
 
 0:46 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/invisible.mp4) [Read the related page](https://beattheheat.asia/loops/#invisible)
+[Watch video](https://commonshade.asia/media/loops/invisible.mp4) [Read the related page](https://commonshade.asia/loops/#invisible)
 
 - 0:44
 
@@ -2166,7 +2166,7 @@ Stretched budgets skimp on prevention. Emergencies multiply, and costly emergenc
 
 0:44 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/reactive.mp4) [Read the related page](https://beattheheat.asia/loops/#reactive)
+[Watch video](https://commonshade.asia/media/loops/reactive.mp4) [Read the related page](https://commonshade.asia/loops/#reactive)
 
 - 0:52
 
@@ -2178,7 +2178,7 @@ As insurers retreat, public budgets absorb the losses, protection is cut, and th
 
 0:52 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/loops/protection.mp4) [Read the related page](https://beattheheat.asia/loops/#protection)
+[Watch video](https://commonshade.asia/media/loops/protection.mp4) [Read the related page](https://commonshade.asia/loops/#protection)
 
 - 0:31
 
@@ -2190,7 +2190,7 @@ A garment worker in Dhaka. It is two in the morning and her tin-roofed room is s
 
 0:31 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/day/0200.mp4) [Read the related page](https://beattheheat.asia/story/#day)
+[Watch video](https://commonshade.asia/media/day/0200.mp4) [Read the related page](https://commonshade.asia/story/#day)
 
 - 0:29
 
@@ -2202,7 +2202,7 @@ A rice farmer in Viet Nam’s Mekong Delta. Before dawn he checks the canal besi
 
 0:29 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/day/0600.mp4) [Read the related page](https://beattheheat.asia/story/#day)
+[Watch video](https://commonshade.asia/media/day/0600.mp4) [Read the related page](https://commonshade.asia/story/#day)
 
 - 0:26
 
@@ -2214,7 +2214,7 @@ A woman farming rainfed land in Nepal’s Madhesh plains. The monsoon is late, a
 
 0:26 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/day/0900.mp4) [Read the related page](https://beattheheat.asia/story/#day)
+[Watch video](https://commonshade.asia/media/day/0900.mp4) [Read the related page](https://commonshade.asia/story/#day)
 
 - 0:27
 
@@ -2226,7 +2226,7 @@ A girl in rural Bangladesh. Her school shuts for the heat again. At home she fet
 
 0:27 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/day/1200.mp4) [Read the related page](https://beattheheat.asia/story/#day)
+[Watch video](https://commonshade.asia/media/day/1200.mp4) [Read the related page](https://commonshade.asia/story/#day)
 
 - 0:26
 
@@ -2238,7 +2238,7 @@ A delivery rider in Jakarta. At midday the road shimmers and the delivery app ke
 
 0:26 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/day/1300.mp4) [Read the related page](https://beattheheat.asia/story/#day)
+[Watch video](https://commonshade.asia/media/day/1300.mp4) [Read the related page](https://commonshade.asia/story/#day)
 
 - 0:30
 
@@ -2250,7 +2250,7 @@ A city at its peak. Every air conditioner is running. The grid fails, water pump
 
 0:30 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/day/1500.mp4) [Read the related page](https://beattheheat.asia/story/#day)
+[Watch video](https://commonshade.asia/media/day/1500.mp4) [Read the related page](https://commonshade.asia/story/#day)
 
 - 0:28
 
@@ -2262,7 +2262,7 @@ A street food vendor in Bangkok. Her stock spoiled in the heat, and her husband�
 
 0:28 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/day/1800.mp4) [Read the related page](https://beattheheat.asia/story/#day)
+[Watch video](https://commonshade.asia/media/day/1800.mp4) [Read the related page](https://commonshade.asia/story/#day)
 
 - 0:27
 
@@ -2274,7 +2274,7 @@ An older man living alone in Chennai. He dies at home in a room that stayed hot 
 
 0:27 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/day/2200.mp4) [Read the related page](https://beattheheat.asia/story/#day)
+[Watch video](https://commonshade.asia/media/day/2200.mp4) [Read the related page](https://commonshade.asia/story/#day)
 
 - 0:23
 
@@ -2286,7 +2286,7 @@ Heat sits between health, disaster, labour and urban departments, so no single d
 
 0:23 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/stalls/owner.mp4) [Read the related page](https://beattheheat.asia/story/#stalls)
+[Watch video](https://commonshade.asia/media/stalls/owner.mp4) [Read the related page](https://commonshade.asia/story/#stalls)
 
 - 0:21
 
@@ -2298,7 +2298,7 @@ Budgets are drawn up for relief, not prevention, and short political cycles rewa
 
 0:21 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/stalls/money.mp4) [Read the related page](https://beattheheat.asia/story/#stalls)
+[Watch video](https://commonshade.asia/media/stalls/money.mp4) [Read the related page](https://commonshade.asia/story/#stalls)
 
 - 0:19
 
@@ -2310,7 +2310,7 @@ Deaths are recorded as heart or kidney failure, local risk is not mapped, and he
 
 0:19 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/stalls/invisible.mp4) [Read the related page](https://beattheheat.asia/story/#stalls)
+[Watch video](https://commonshade.asia/media/stalls/invisible.mp4) [Read the related page](https://commonshade.asia/story/#stalls)
 
 - 0:20
 
@@ -2322,7 +2322,7 @@ Plans are often prepared with outside experts, and district teams may not get th
 
 0:20 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/stalls/skills.mp4) [Read the related page](https://beattheheat.asia/story/#stalls)
+[Watch video](https://commonshade.asia/media/stalls/skills.mp4) [Read the related page](https://commonshade.asia/story/#stalls)
 
 - 0:20
 
@@ -2334,7 +2334,7 @@ Advice exists, but rest breaks, building codes and cooling standards are often v
 
 0:20 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/stalls/rules.mp4) [Read the related page](https://beattheheat.asia/story/#stalls)
+[Watch video](https://commonshade.asia/media/stalls/rules.mp4) [Read the related page](https://commonshade.asia/story/#stalls)
 
 - 0:24
 
@@ -2346,7 +2346,7 @@ Plans are often made without hearing from women, outdoor workers, older people, 
 
 0:24 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/stalls/room.mp4) [Read the related page](https://beattheheat.asia/story/#stalls)
+[Watch video](https://commonshade.asia/media/stalls/room.mp4) [Read the related page](https://commonshade.asia/story/#stalls)
 
 - 0:22
 
@@ -2358,215 +2358,215 @@ Cool roofs, efficient cooling and heat insurance work in pilots, but prices stay
 
 0:22 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/stalls/scale.mp4) [Read the related page](https://beattheheat.asia/story/#stalls)
+[Watch video](https://commonshade.asia/media/stalls/scale.mp4) [Read the related page](https://commonshade.asia/story/#stalls)
 
 All video links (183)
 
 ### Films about the map
 
-- [Extreme heat is a wicked problem](https://beattheheat.asia/media/extreme-heat-wicked-problem.mp4) · 1:41 · https://beattheheat.asia/media/extreme-heat-wicked-problem.mp4
-- [Same heatwave, different barriers](https://beattheheat.asia/media/films/same-heatwave-different-barriers.mp4) · 0:48 · https://beattheheat.asia/media/films/same-heatwave-different-barriers.mp4
-- [Where the gaps may be](https://beattheheat.asia/media/films/heat-network-gaps.mp4) · 0:47 · https://beattheheat.asia/media/films/heat-network-gaps.mp4
-- [How this map works](https://beattheheat.asia/media/films/how-this-map-works.mp4) · 0:52 · https://beattheheat.asia/media/films/how-this-map-works.mp4
-- [Four heats in a home](https://beattheheat.asia/media/films/four-heats-in-a-home.mp4) · 1:25 · https://beattheheat.asia/media/films/four-heats-in-a-home.mp4
-- [Weather, work and the person](https://beattheheat.asia/media/films/weather-work-and-the-person.mp4) · 1:30 · https://beattheheat.asia/media/films/weather-work-and-the-person.mp4
-- [How to read the heat map](https://beattheheat.asia/media/mapguide/map-guide-16x9.mp4) · 1:19 · https://beattheheat.asia/media/mapguide/map-guide-16x9.mp4
-- [When heat reaches lenders](https://beattheheat.asia/media/films/heat-and-lenders.mp4) · 1:35 · https://beattheheat.asia/media/films/heat-and-lenders.mp4
+- [Extreme heat is a wicked problem](https://commonshade.asia/media/extreme-heat-wicked-problem.mp4) · 1:41 · https://commonshade.asia/media/extreme-heat-wicked-problem.mp4
+- [Same heatwave, different barriers](https://commonshade.asia/media/films/same-heatwave-different-barriers.mp4) · 0:48 · https://commonshade.asia/media/films/same-heatwave-different-barriers.mp4
+- [Where the gaps may be](https://commonshade.asia/media/films/heat-network-gaps.mp4) · 0:47 · https://commonshade.asia/media/films/heat-network-gaps.mp4
+- [How this map works](https://commonshade.asia/media/films/how-this-map-works.mp4) · 0:52 · https://commonshade.asia/media/films/how-this-map-works.mp4
+- [Four heats in a home](https://commonshade.asia/media/films/four-heats-in-a-home.mp4) · 1:25 · https://commonshade.asia/media/films/four-heats-in-a-home.mp4
+- [Weather, work and the person](https://commonshade.asia/media/films/weather-work-and-the-person.mp4) · 1:30 · https://commonshade.asia/media/films/weather-work-and-the-person.mp4
+- [How to read the heat map](https://commonshade.asia/media/mapguide/map-guide-16x9.mp4) · 1:19 · https://commonshade.asia/media/mapguide/map-guide-16x9.mp4
+- [When heat reaches lenders](https://commonshade.asia/media/films/heat-and-lenders.mp4) · 1:35 · https://commonshade.asia/media/films/heat-and-lenders.mp4
 
 ### Page explainers
 
-- [Bangladesh and heat](https://beattheheat.asia/media/explainers/country-bangladesh.mp4) · 0:44 · https://beattheheat.asia/media/explainers/country-bangladesh.mp4
-- [India and heat](https://beattheheat.asia/media/explainers/country-india.mp4) · 0:47 · https://beattheheat.asia/media/explainers/country-india.mp4
-- [Indonesia and heat](https://beattheheat.asia/media/explainers/country-indonesia.mp4) · 0:49 · https://beattheheat.asia/media/explainers/country-indonesia.mp4
-- [Nepal and heat](https://beattheheat.asia/media/explainers/country-nepal.mp4) · 0:41 · https://beattheheat.asia/media/explainers/country-nepal.mp4
-- [The Philippines and heat](https://beattheheat.asia/media/explainers/country-philippines.mp4) · 0:40 · https://beattheheat.asia/media/explainers/country-philippines.mp4
-- [Sri Lanka and heat](https://beattheheat.asia/media/explainers/country-srilanka.mp4) · 0:39 · https://beattheheat.asia/media/explainers/country-srilanka.mp4
-- [Thailand and heat](https://beattheheat.asia/media/explainers/country-thailand.mp4) · 0:42 · https://beattheheat.asia/media/explainers/country-thailand.mp4
-- [The first twelve cities](https://beattheheat.asia/media/explainers/cities.mp4) · 0:33 · https://beattheheat.asia/media/explainers/cities.mp4
-- [Businesses that protect from heat](https://beattheheat.asia/media/explainers/he-businesses.mp4) · 0:36 · https://beattheheat.asia/media/explainers/he-businesses.mp4
-- [Four questions before you buy](https://beattheheat.asia/media/explainers/he-conditions.mp4) · 0:27 · https://beattheheat.asia/media/explainers/he-conditions.mp4
-- [Money for heat protection](https://beattheheat.asia/media/explainers/he-money.mp4) · 0:31 · https://beattheheat.asia/media/explainers/he-money.mp4
-- [Business ideas for heat](https://beattheheat.asia/media/explainers/he-opportunities.mp4) · 0:30 · https://beattheheat.asia/media/explainers/he-opportunities.mp4
-- [The heat network](https://beattheheat.asia/media/explainers/heat-network.mp4) · 0:32 · https://beattheheat.asia/media/explainers/heat-network.mp4
-- [How to use Common Shade](https://beattheheat.asia/media/explainers/guide.mp4) · 0:37 · https://beattheheat.asia/media/explainers/guide.mp4
-- [Help build Common Shade](https://beattheheat.asia/media/explainers/join.mp4) · 0:29 · https://beattheheat.asia/media/explainers/join.mp4
-- [Reading a heat headline](https://beattheheat.asia/media/explainers/news.mp4) · 0:33 · https://beattheheat.asia/media/explainers/news.mp4
-- [A heat-resilient market](https://beattheheat.asia/media/explainers/practical.mp4) · 0:25 · https://beattheheat.asia/media/explainers/practical.mp4
-- [Every claim, linked](https://beattheheat.asia/media/explainers/sources.mp4) · 0:26 · https://beattheheat.asia/media/explainers/sources.mp4
-- [Make it work together](https://beattheheat.asia/media/explainers/together.mp4) · 0:28 · https://beattheheat.asia/media/explainers/together.mp4
-- [Eight numbers on heat](https://beattheheat.asia/media/explainers/lancet-numbers.mp4) · 0:51 · https://beattheheat.asia/media/explainers/lancet-numbers.mp4
-- [Ten heatwaves, 1998 to 2026](https://beattheheat.asia/media/explainers/heatwaves-timeline.mp4) · 0:48 · https://beattheheat.asia/media/explainers/heatwaves-timeline.mp4
-- [How Ahmedabad planned for heat](https://beattheheat.asia/media/explainers/ahmedabad-story.mp4) · 0:52 · https://beattheheat.asia/media/explainers/ahmedabad-story.mp4
-- [Ten systems, 90 consequences](https://beattheheat.asia/media/explainers/web-systems.mp4) · 0:32 · https://beattheheat.asia/media/explainers/web-systems.mp4
-- [131 ways to protect people](https://beattheheat.asia/media/explainers/solutions-mix.mp4) · 0:35 · https://beattheheat.asia/media/explainers/solutions-mix.mp4
-- [Eight questions every action answers](https://beattheheat.asia/media/explainers/eight-questions.mp4) · 0:30 · https://beattheheat.asia/media/explainers/eight-questions.mp4
+- [Bangladesh and heat](https://commonshade.asia/media/explainers/country-bangladesh.mp4) · 0:44 · https://commonshade.asia/media/explainers/country-bangladesh.mp4
+- [India and heat](https://commonshade.asia/media/explainers/country-india.mp4) · 0:47 · https://commonshade.asia/media/explainers/country-india.mp4
+- [Indonesia and heat](https://commonshade.asia/media/explainers/country-indonesia.mp4) · 0:49 · https://commonshade.asia/media/explainers/country-indonesia.mp4
+- [Nepal and heat](https://commonshade.asia/media/explainers/country-nepal.mp4) · 0:41 · https://commonshade.asia/media/explainers/country-nepal.mp4
+- [The Philippines and heat](https://commonshade.asia/media/explainers/country-philippines.mp4) · 0:40 · https://commonshade.asia/media/explainers/country-philippines.mp4
+- [Sri Lanka and heat](https://commonshade.asia/media/explainers/country-srilanka.mp4) · 0:39 · https://commonshade.asia/media/explainers/country-srilanka.mp4
+- [Thailand and heat](https://commonshade.asia/media/explainers/country-thailand.mp4) · 0:42 · https://commonshade.asia/media/explainers/country-thailand.mp4
+- [The first twelve cities](https://commonshade.asia/media/explainers/cities.mp4) · 0:33 · https://commonshade.asia/media/explainers/cities.mp4
+- [Businesses that protect from heat](https://commonshade.asia/media/explainers/he-businesses.mp4) · 0:36 · https://commonshade.asia/media/explainers/he-businesses.mp4
+- [Four questions before you buy](https://commonshade.asia/media/explainers/he-conditions.mp4) · 0:27 · https://commonshade.asia/media/explainers/he-conditions.mp4
+- [Money for heat protection](https://commonshade.asia/media/explainers/he-money.mp4) · 0:31 · https://commonshade.asia/media/explainers/he-money.mp4
+- [Business ideas for heat](https://commonshade.asia/media/explainers/he-opportunities.mp4) · 0:30 · https://commonshade.asia/media/explainers/he-opportunities.mp4
+- [The heat network](https://commonshade.asia/media/explainers/heat-network.mp4) · 0:32 · https://commonshade.asia/media/explainers/heat-network.mp4
+- [How to use Common Shade](https://commonshade.asia/media/explainers/guide.mp4) · 0:37 · https://commonshade.asia/media/explainers/guide.mp4
+- [Help build Common Shade](https://commonshade.asia/media/explainers/join.mp4) · 0:29 · https://commonshade.asia/media/explainers/join.mp4
+- [Reading a heat headline](https://commonshade.asia/media/explainers/news.mp4) · 0:33 · https://commonshade.asia/media/explainers/news.mp4
+- [A heat-resilient market](https://commonshade.asia/media/explainers/practical.mp4) · 0:25 · https://commonshade.asia/media/explainers/practical.mp4
+- [Every claim, linked](https://commonshade.asia/media/explainers/sources.mp4) · 0:26 · https://commonshade.asia/media/explainers/sources.mp4
+- [Make it work together](https://commonshade.asia/media/explainers/together.mp4) · 0:28 · https://commonshade.asia/media/explainers/together.mp4
+- [Eight numbers on heat](https://commonshade.asia/media/explainers/lancet-numbers.mp4) · 0:51 · https://commonshade.asia/media/explainers/lancet-numbers.mp4
+- [Ten heatwaves, 1998 to 2026](https://commonshade.asia/media/explainers/heatwaves-timeline.mp4) · 0:48 · https://commonshade.asia/media/explainers/heatwaves-timeline.mp4
+- [How Ahmedabad planned for heat](https://commonshade.asia/media/explainers/ahmedabad-story.mp4) · 0:52 · https://commonshade.asia/media/explainers/ahmedabad-story.mp4
+- [Ten systems, 90 consequences](https://commonshade.asia/media/explainers/web-systems.mp4) · 0:32 · https://commonshade.asia/media/explainers/web-systems.mp4
+- [131 ways to protect people](https://commonshade.asia/media/explainers/solutions-mix.mp4) · 0:35 · https://commonshade.asia/media/explainers/solutions-mix.mp4
+- [Eight questions every action answers](https://commonshade.asia/media/explainers/eight-questions.mp4) · 0:30 · https://commonshade.asia/media/explainers/eight-questions.mp4
 
 ### Page shorts
 
-- [Heat in Delhi, in 25 seconds](https://beattheheat.asia/media/shorts/city-delhi.mp4) · 0:23 · https://beattheheat.asia/media/shorts/city-delhi.mp4
-- [Heat in Dhaka, in 25 seconds](https://beattheheat.asia/media/shorts/city-dhaka.mp4) · 0:21 · https://beattheheat.asia/media/shorts/city-dhaka.mp4
-- [Heat in Bangkok, in 25 seconds](https://beattheheat.asia/media/shorts/city-bangkok.mp4) · 0:21 · https://beattheheat.asia/media/shorts/city-bangkok.mp4
-- [Heat in Singapore, in 25 seconds](https://beattheheat.asia/media/shorts/city-singapore.mp4) · 0:21 · https://beattheheat.asia/media/shorts/city-singapore.mp4
-- [Heat in Manila, in 25 seconds](https://beattheheat.asia/media/shorts/city-manila.mp4) · 0:22 · https://beattheheat.asia/media/shorts/city-manila.mp4
-- [Heat in Jakarta, in 25 seconds](https://beattheheat.asia/media/shorts/city-jakarta.mp4) · 0:22 · https://beattheheat.asia/media/shorts/city-jakarta.mp4
-- [Heat in Hanoi, in 25 seconds](https://beattheheat.asia/media/shorts/city-hanoi.mp4) · 0:24 · https://beattheheat.asia/media/shorts/city-hanoi.mp4
-- [Heat in Mumbai, in 25 seconds](https://beattheheat.asia/media/shorts/city-mumbai.mp4) · 0:19 · https://beattheheat.asia/media/shorts/city-mumbai.mp4
-- [Heat in Ahmedabad, in 25 seconds](https://beattheheat.asia/media/shorts/city-ahmedabad.mp4) · 0:24 · https://beattheheat.asia/media/shorts/city-ahmedabad.mp4
-- [Heat in Kathmandu, in 25 seconds](https://beattheheat.asia/media/shorts/city-kathmandu.mp4) · 0:21 · https://beattheheat.asia/media/shorts/city-kathmandu.mp4
-- [Heat in Colombo, in 25 seconds](https://beattheheat.asia/media/shorts/city-colombo.mp4) · 0:21 · https://beattheheat.asia/media/shorts/city-colombo.mp4
-- [Heat in Phnom Penh, in 25 seconds](https://beattheheat.asia/media/shorts/city-phnompenh.mp4) · 0:21 · https://beattheheat.asia/media/shorts/city-phnompenh.mp4
-- [What makes heat deadly](https://beattheheat.asia/media/shorts/heatwaves.mp4) · 0:20 · https://beattheheat.asia/media/shorts/heatwaves.mp4
-- [Cut one link, ease many cycles](https://beattheheat.asia/media/shorts/actions.mp4) · 0:22 · https://beattheheat.asia/media/shorts/actions.mp4
-- [What you can do this season](https://beattheheat.asia/media/shorts/practical-actions.mp4) · 0:19 · https://beattheheat.asia/media/shorts/practical-actions.mp4
-- [Not all cooling is equal](https://beattheheat.asia/media/shorts/solutions.mp4) · 0:21 · https://beattheheat.asia/media/shorts/solutions.mp4
-- [Who pays for protection?](https://beattheheat.asia/media/shorts/heat-economy.mp4) · 0:20 · https://beattheheat.asia/media/shorts/heat-economy.mp4
-- [Money that arrives in time](https://beattheheat.asia/media/shorts/finance.mp4) · 0:22 · https://beattheheat.asia/media/shorts/finance.mp4
-- [Plan a heat response in six steps](https://beattheheat.asia/media/shorts/plan.mp4) · 0:20 · https://beattheheat.asia/media/shorts/plan.mp4
-- [Heat plans that worked](https://beattheheat.asia/media/shorts/worked-plans.mp4) · 0:21 · https://beattheheat.asia/media/shorts/worked-plans.mp4
-- [The Lancet Countdown 2026, in 25 seconds](https://beattheheat.asia/media/shorts/lancet.mp4) · 0:23 · https://beattheheat.asia/media/shorts/lancet.mp4
-- [Follow the protection](https://beattheheat.asia/media/shorts/how-heat-is-reported.mp4) · 0:20 · https://beattheheat.asia/media/shorts/how-heat-is-reported.mp4
-- [Heat is never one problem](https://beattheheat.asia/media/shorts/the-web.mp4) · 0:18 · https://beattheheat.asia/media/shorts/the-web.mp4
-- [A week in the heat](https://beattheheat.asia/media/shorts/a-week-in-the-heat.mp4) · 0:16 · https://beattheheat.asia/media/shorts/a-week-in-the-heat.mp4
-- [Seven countries, one hot season](https://beattheheat.asia/media/shorts/countries.mp4) · 0:18 · https://beattheheat.asia/media/shorts/countries.mp4
-- [Heat at work: what the rules say](https://beattheheat.asia/media/shorts/heat-at-work.mp4) · 0:47 · https://beattheheat.asia/media/shorts/heat-at-work.mp4
-- [Heat and money: follow it through](https://beattheheat.asia/media/shorts/heat-and-money.mp4) · 0:49 · https://beattheheat.asia/media/shorts/heat-and-money.mp4
-- [Heat through cooling and food](https://beattheheat.asia/media/shorts/heat-through-systems.mp4) · 0:46 · https://beattheheat.asia/media/shorts/heat-through-systems.mp4
-- [Big reports, read for action](https://beattheheat.asia/media/shorts/reports-for-action.mp4) · 0:43 · https://beattheheat.asia/media/shorts/reports-for-action.mp4
+- [Heat in Delhi, in 25 seconds](https://commonshade.asia/media/shorts/city-delhi.mp4) · 0:23 · https://commonshade.asia/media/shorts/city-delhi.mp4
+- [Heat in Dhaka, in 25 seconds](https://commonshade.asia/media/shorts/city-dhaka.mp4) · 0:21 · https://commonshade.asia/media/shorts/city-dhaka.mp4
+- [Heat in Bangkok, in 25 seconds](https://commonshade.asia/media/shorts/city-bangkok.mp4) · 0:21 · https://commonshade.asia/media/shorts/city-bangkok.mp4
+- [Heat in Singapore, in 25 seconds](https://commonshade.asia/media/shorts/city-singapore.mp4) · 0:21 · https://commonshade.asia/media/shorts/city-singapore.mp4
+- [Heat in Manila, in 25 seconds](https://commonshade.asia/media/shorts/city-manila.mp4) · 0:22 · https://commonshade.asia/media/shorts/city-manila.mp4
+- [Heat in Jakarta, in 25 seconds](https://commonshade.asia/media/shorts/city-jakarta.mp4) · 0:22 · https://commonshade.asia/media/shorts/city-jakarta.mp4
+- [Heat in Hanoi, in 25 seconds](https://commonshade.asia/media/shorts/city-hanoi.mp4) · 0:24 · https://commonshade.asia/media/shorts/city-hanoi.mp4
+- [Heat in Mumbai, in 25 seconds](https://commonshade.asia/media/shorts/city-mumbai.mp4) · 0:19 · https://commonshade.asia/media/shorts/city-mumbai.mp4
+- [Heat in Ahmedabad, in 25 seconds](https://commonshade.asia/media/shorts/city-ahmedabad.mp4) · 0:24 · https://commonshade.asia/media/shorts/city-ahmedabad.mp4
+- [Heat in Kathmandu, in 25 seconds](https://commonshade.asia/media/shorts/city-kathmandu.mp4) · 0:21 · https://commonshade.asia/media/shorts/city-kathmandu.mp4
+- [Heat in Colombo, in 25 seconds](https://commonshade.asia/media/shorts/city-colombo.mp4) · 0:21 · https://commonshade.asia/media/shorts/city-colombo.mp4
+- [Heat in Phnom Penh, in 25 seconds](https://commonshade.asia/media/shorts/city-phnompenh.mp4) · 0:21 · https://commonshade.asia/media/shorts/city-phnompenh.mp4
+- [What makes heat deadly](https://commonshade.asia/media/shorts/heatwaves.mp4) · 0:20 · https://commonshade.asia/media/shorts/heatwaves.mp4
+- [Cut one link, ease many cycles](https://commonshade.asia/media/shorts/actions.mp4) · 0:22 · https://commonshade.asia/media/shorts/actions.mp4
+- [What you can do this season](https://commonshade.asia/media/shorts/practical-actions.mp4) · 0:19 · https://commonshade.asia/media/shorts/practical-actions.mp4
+- [Not all cooling is equal](https://commonshade.asia/media/shorts/solutions.mp4) · 0:21 · https://commonshade.asia/media/shorts/solutions.mp4
+- [Who pays for protection?](https://commonshade.asia/media/shorts/heat-economy.mp4) · 0:20 · https://commonshade.asia/media/shorts/heat-economy.mp4
+- [Money that arrives in time](https://commonshade.asia/media/shorts/finance.mp4) · 0:22 · https://commonshade.asia/media/shorts/finance.mp4
+- [Plan a heat response in six steps](https://commonshade.asia/media/shorts/plan.mp4) · 0:20 · https://commonshade.asia/media/shorts/plan.mp4
+- [Heat plans that worked](https://commonshade.asia/media/shorts/worked-plans.mp4) · 0:21 · https://commonshade.asia/media/shorts/worked-plans.mp4
+- [The Lancet Countdown 2026, in 25 seconds](https://commonshade.asia/media/shorts/lancet.mp4) · 0:23 · https://commonshade.asia/media/shorts/lancet.mp4
+- [Follow the protection](https://commonshade.asia/media/shorts/how-heat-is-reported.mp4) · 0:20 · https://commonshade.asia/media/shorts/how-heat-is-reported.mp4
+- [Heat is never one problem](https://commonshade.asia/media/shorts/the-web.mp4) · 0:18 · https://commonshade.asia/media/shorts/the-web.mp4
+- [A week in the heat](https://commonshade.asia/media/shorts/a-week-in-the-heat.mp4) · 0:16 · https://commonshade.asia/media/shorts/a-week-in-the-heat.mp4
+- [Seven countries, one hot season](https://commonshade.asia/media/shorts/countries.mp4) · 0:18 · https://commonshade.asia/media/shorts/countries.mp4
+- [Heat at work: what the rules say](https://commonshade.asia/media/shorts/heat-at-work.mp4) · 0:47 · https://commonshade.asia/media/shorts/heat-at-work.mp4
+- [Heat and money: follow it through](https://commonshade.asia/media/shorts/heat-and-money.mp4) · 0:49 · https://commonshade.asia/media/shorts/heat-and-money.mp4
+- [Heat through cooling and food](https://commonshade.asia/media/shorts/heat-through-systems.mp4) · 0:46 · https://commonshade.asia/media/shorts/heat-through-systems.mp4
+- [Big reports, read for action](https://commonshade.asia/media/shorts/reports-for-action.mp4) · 0:43 · https://commonshade.asia/media/shorts/reports-for-action.mp4
 
 ### Glossary explainers
 
-- [Heatstroke](https://beattheheat.asia/media/glossary/heatstroke.mp4) · 0:32 · https://beattheheat.asia/media/glossary/heatstroke.mp4
-- [Heat exhaustion](https://beattheheat.asia/media/glossary/heatexhaustion.mp4) · 0:34 · https://beattheheat.asia/media/glossary/heatexhaustion.mp4
-- [Heat stress](https://beattheheat.asia/media/glossary/heatstress.mp4) · 0:36 · https://beattheheat.asia/media/glossary/heatstress.mp4
-- [Limits to adaptation](https://beattheheat.asia/media/glossary/adaptlimits.mp4) · 0:30 · https://beattheheat.asia/media/glossary/adaptlimits.mp4
-- [Acclimatisation](https://beattheheat.asia/media/glossary/acclimatisation.mp4) · 0:34 · https://beattheheat.asia/media/glossary/acclimatisation.mp4
-- [Excess deaths](https://beattheheat.asia/media/glossary/excessdeaths.mp4) · 0:34 · https://beattheheat.asia/media/glossary/excessdeaths.mp4
-- [Wet-bulb temperature](https://beattheheat.asia/media/glossary/wetbulb.mp4) · 0:36 · https://beattheheat.asia/media/glossary/wetbulb.mp4
-- [Dry heat and humid heat](https://beattheheat.asia/media/glossary/dryhumid.mp4) · 2:03 · https://beattheheat.asia/media/glossary/dryhumid.mp4
-- [WBGT (wet-bulb globe temperature)](https://beattheheat.asia/media/glossary/wbgt.mp4) · 0:36 · https://beattheheat.asia/media/glossary/wbgt.mp4
-- [Heat index](https://beattheheat.asia/media/glossary/heatindex.mp4) · 0:41 · https://beattheheat.asia/media/glossary/heatindex.mp4
-- [Heatwave](https://beattheheat.asia/media/glossary/heatwave.mp4) · 0:36 · https://beattheheat.asia/media/glossary/heatwave.mp4
-- [Hot nights](https://beattheheat.asia/media/glossary/hotnights.mp4) · 0:35 · https://beattheheat.asia/media/glossary/hotnights.mp4
-- [Urban heat island](https://beattheheat.asia/media/glossary/uhi.mp4) · 0:35 · https://beattheheat.asia/media/glossary/uhi.mp4
-- [Heat action plan](https://beattheheat.asia/media/glossary/hap.mp4) · 0:36 · https://beattheheat.asia/media/glossary/hap.mp4
-- [Early warning system](https://beattheheat.asia/media/glossary/ews.mp4) · 0:33 · https://beattheheat.asia/media/glossary/ews.mp4
-- [Anticipatory action](https://beattheheat.asia/media/glossary/anticipatory.mp4) · 0:37 · https://beattheheat.asia/media/glossary/anticipatory.mp4
-- [Cooling centre](https://beattheheat.asia/media/glossary/coolingcentre.mp4) · 0:33 · https://beattheheat.asia/media/glossary/coolingcentre.mp4
-- [Parametric insurance](https://beattheheat.asia/media/glossary/parametric.mp4) · 0:36 · https://beattheheat.asia/media/glossary/parametric.mp4
-- [Basis risk](https://beattheheat.asia/media/glossary/basisrisk.mp4) · 0:36 · https://beattheheat.asia/media/glossary/basisrisk.mp4
-- [Risk pool](https://beattheheat.asia/media/glossary/riskpool.mp4) · 0:35 · https://beattheheat.asia/media/glossary/riskpool.mp4
-- [Social protection](https://beattheheat.asia/media/glossary/socialprotection.mp4) · 0:35 · https://beattheheat.asia/media/glossary/socialprotection.mp4
-- [Passive cooling](https://beattheheat.asia/media/glossary/passivecooling.mp4) · 0:34 · https://beattheheat.asia/media/glossary/passivecooling.mp4
-- [Cool roof](https://beattheheat.asia/media/glossary/coolroof.mp4) · 0:33 · https://beattheheat.asia/media/glossary/coolroof.mp4
-- [Refrigerant](https://beattheheat.asia/media/glossary/refrigerant.mp4) · 0:35 · https://beattheheat.asia/media/glossary/refrigerant.mp4
-- [Black carbon](https://beattheheat.asia/media/glossary/blackcarbon.mp4) · 0:36 · https://beattheheat.asia/media/glossary/blackcarbon.mp4
-- [Vicious cycle](https://beattheheat.asia/media/glossary/viciouscycle.mp4) · 0:35 · https://beattheheat.asia/media/glossary/viciouscycle.mp4
-- [Maladaptation](https://beattheheat.asia/media/glossary/maladaptation.mp4) · 0:30 · https://beattheheat.asia/media/glossary/maladaptation.mp4
-- [Mean radiant temperature](https://beattheheat.asia/media/glossary/mrt.mp4) · 0:29 · https://beattheheat.asia/media/glossary/mrt.mp4
-- [Thermal comfort](https://beattheheat.asia/media/glossary/thermalcomfort.mp4) · 0:27 · https://beattheheat.asia/media/glossary/thermalcomfort.mp4
-- [Albedo](https://beattheheat.asia/media/glossary/albedo.mp4) · 0:29 · https://beattheheat.asia/media/glossary/albedo.mp4
-- [Evapotranspiration](https://beattheheat.asia/media/glossary/evapotranspiration.mp4) · 0:32 · https://beattheheat.asia/media/glossary/evapotranspiration.mp4
-- [Nature-based solutions](https://beattheheat.asia/media/glossary/nbs.mp4) · 0:27 · https://beattheheat.asia/media/glossary/nbs.mp4
-- [Ecosystem services](https://beattheheat.asia/media/glossary/ecosystemservices.mp4) · 0:29 · https://beattheheat.asia/media/glossary/ecosystemservices.mp4
-- [Blue-green infrastructure](https://beattheheat.asia/media/glossary/bluegreen.mp4) · 0:27 · https://beattheheat.asia/media/glossary/bluegreen.mp4
-- [Grey infrastructure](https://beattheheat.asia/media/glossary/greyinfra.mp4) · 0:27 · https://beattheheat.asia/media/glossary/greyinfra.mp4
-- [Sponge city](https://beattheheat.asia/media/glossary/spongecity.mp4) · 0:28 · https://beattheheat.asia/media/glossary/spongecity.mp4
-- [Co-benefits](https://beattheheat.asia/media/glossary/cobenefits.mp4) · 0:29 · https://beattheheat.asia/media/glossary/cobenefits.mp4
-- [Ecosystem-based adaptation](https://beattheheat.asia/media/glossary/eba.mp4) · 0:28 · https://beattheheat.asia/media/glossary/eba.mp4
-- [Green gentrification](https://beattheheat.asia/media/glossary/greengentrification.mp4) · 0:29 · https://beattheheat.asia/media/glossary/greengentrification.mp4
-- [Environmental justice](https://beattheheat.asia/media/glossary/envjustice.mp4) · 0:30 · https://beattheheat.asia/media/glossary/envjustice.mp4
-- [Aquifer](https://beattheheat.asia/media/glossary/aquifer.mp4) · 0:33 · https://beattheheat.asia/media/glossary/aquifer.mp4
-- [Agroforestry](https://beattheheat.asia/media/glossary/agroforestry.mp4) · 0:24 · https://beattheheat.asia/media/glossary/agroforestry.mp4
-- [Chief heat officer](https://beattheheat.asia/media/glossary/chiefheatofficer.mp4) · 0:30 · https://beattheheat.asia/media/glossary/chiefheatofficer.mp4
-- [Heat alert levels](https://beattheheat.asia/media/glossary/heatalert.mp4) · 0:29 · https://beattheheat.asia/media/glossary/heatalert.mp4
-- [Work–rest cycle](https://beattheheat.asia/media/glossary/workrest.mp4) · 0:35 · https://beattheheat.asia/media/glossary/workrest.mp4
-- [Ward-level heat plan](https://beattheheat.asia/media/glossary/wardplan.mp4) · 0:30 · https://beattheheat.asia/media/glossary/wardplan.mp4
-- [Core elements of a heat plan](https://beattheheat.asia/media/glossary/whoelements.mp4) · 0:34 · https://beattheheat.asia/media/glossary/whoelements.mp4
-- [Climate attribution](https://beattheheat.asia/media/glossary/attribution.mp4) · 0:34 · https://beattheheat.asia/media/glossary/attribution.mp4
-- [Undercounted heat deaths](https://beattheheat.asia/media/glossary/undercount.mp4) · 0:41 · https://beattheheat.asia/media/glossary/undercount.mp4
-- [Lost work hours](https://beattheheat.asia/media/glossary/labourloss.mp4) · 0:41 · https://beattheheat.asia/media/glossary/labourloss.mp4
-- [Informal work](https://beattheheat.asia/media/glossary/informalwork.mp4) · 0:33 · https://beattheheat.asia/media/glossary/informalwork.mp4
-- [Heat and learning](https://beattheheat.asia/media/glossary/learningloss.mp4) · 0:33 · https://beattheheat.asia/media/glossary/learningloss.mp4
-- [The cooling gap](https://beattheheat.asia/media/glossary/coolinggap.mp4) · 0:34 · https://beattheheat.asia/media/glossary/coolinggap.mp4
-- [Cooling demand](https://beattheheat.asia/media/glossary/coolingdemand.mp4) · 0:33 · https://beattheheat.asia/media/glossary/coolingdemand.mp4
-- [Peak power demand](https://beattheheat.asia/media/glossary/peakdemand.mp4) · 0:31 · https://beattheheat.asia/media/glossary/peakdemand.mp4
-- [Glacier loss](https://beattheheat.asia/media/glossary/glacierloss.mp4) · 0:34 · https://beattheheat.asia/media/glossary/glacierloss.mp4
-- [Peat fires](https://beattheheat.asia/media/glossary/peatfire.mp4) · 0:32 · https://beattheheat.asia/media/glossary/peatfire.mp4
-- [Hot nights and crops](https://beattheheat.asia/media/glossary/nightcrops.mp4) · 0:34 · https://beattheheat.asia/media/glossary/nightcrops.mp4
-- [Adaptation finance gap](https://beattheheat.asia/media/glossary/adaptfinance.mp4) · 0:30 · https://beattheheat.asia/media/glossary/adaptfinance.mp4
-- [Heat and credit](https://beattheheat.asia/media/glossary/heatcredit.mp4) · 0:32 · https://beattheheat.asia/media/glossary/heatcredit.mp4
-- [Older people and heat](https://beattheheat.asia/media/glossary/olderheat.mp4) · 0:42 · https://beattheheat.asia/media/glossary/olderheat.mp4
-- [Heat in pregnancy](https://beattheheat.asia/media/glossary/pregnancyheat.mp4) · 0:37 · https://beattheheat.asia/media/glossary/pregnancyheat.mp4
-- [Babies and young children in heat](https://beattheheat.asia/media/glossary/babyheat.mp4) · 0:37 · https://beattheheat.asia/media/glossary/babyheat.mp4
-- [Heat, kidneys and the heart](https://beattheheat.asia/media/glossary/kidneyheat.mp4) · 0:36 · https://beattheheat.asia/media/glossary/kidneyheat.mp4
-- [Sleep in the heat](https://beattheheat.asia/media/glossary/sleepheat.mp4) · 0:36 · https://beattheheat.asia/media/glossary/sleepheat.mp4
-- [Heat and the mind](https://beattheheat.asia/media/glossary/mindheat.mp4) · 0:31 · https://beattheheat.asia/media/glossary/mindheat.mp4
-- [When home is hotter than outside](https://beattheheat.asia/media/glossary/homeheat.mp4) · 0:38 · https://beattheheat.asia/media/glossary/homeheat.mp4
-- [Kitchen heat](https://beattheheat.asia/media/glossary/kitchenheat.mp4) · 0:39 · https://beattheheat.asia/media/glossary/kitchenheat.mp4
-- [Heat illness first aid](https://beattheheat.asia/media/glossary/firstaid.mp4) · 0:36 · https://beattheheat.asia/media/glossary/firstaid.mp4
-- [Heat check-ins](https://beattheheat.asia/media/glossary/checkins.mp4) · 0:37 · https://beattheheat.asia/media/glossary/checkins.mp4
-- [Heat in closed places](https://beattheheat.asia/media/glossary/closedplaces.mp4) · 0:35 · https://beattheheat.asia/media/glossary/closedplaces.mp4
-- [Clinics in a heatwave](https://beattheheat.asia/media/glossary/clinicheat.mp4) · 0:33 · https://beattheheat.asia/media/glossary/clinicheat.mp4
-- [Warning the hospitals first](https://beattheheat.asia/media/glossary/healthalert.mp4) · 0:31 · https://beattheheat.asia/media/glossary/healthalert.mp4
-- [Cold chains in the heat](https://beattheheat.asia/media/glossary/coldchainheat.mp4) · 0:34 · https://beattheheat.asia/media/glossary/coldchainheat.mp4
-- [When phones go quiet](https://beattheheat.asia/media/glossary/telecomheat.mp4) · 0:34 · https://beattheheat.asia/media/glossary/telecomheat.mp4
-- [Power grids in a heatwave](https://beattheheat.asia/media/glossary/gridheat.mp4) · 0:41 · https://beattheheat.asia/media/glossary/gridheat.mp4
-- [Water for power, power for water](https://beattheheat.asia/media/glossary/waterpower.mp4) · 0:29 · https://beattheheat.asia/media/glossary/waterpower.mp4
-- [The diesel fallback](https://beattheheat.asia/media/glossary/dieselheat.mp4) · 0:32 · https://beattheheat.asia/media/glossary/dieselheat.mp4
-- [City trees under heat](https://beattheheat.asia/media/glossary/urbantrees.mp4) · 0:40 · https://beattheheat.asia/media/glossary/urbantrees.mp4
-- [Shade follows wealth](https://beattheheat.asia/media/glossary/shadegap.mp4) · 0:36 · https://beattheheat.asia/media/glossary/shadegap.mp4
-- [Cool classrooms](https://beattheheat.asia/media/glossary/coolschools.mp4) · 0:38 · https://beattheheat.asia/media/glossary/coolschools.mp4
-- [Roads and rails in the heat](https://beattheheat.asia/media/glossary/railsheat.mp4) · 0:31 · https://beattheheat.asia/media/glossary/railsheat.mp4
-- [When dry soil heats the air](https://beattheheat.asia/media/glossary/drysoilloop.mp4) · 0:29 · https://beattheheat.asia/media/glossary/drysoilloop.mp4
-- [Asia’s last tropical ice](https://beattheheat.asia/media/glossary/tropicalice.mp4) · 0:31 · https://beattheheat.asia/media/glossary/tropicalice.mp4
-- [Heat, drought and salt water](https://beattheheat.asia/media/glossary/saltwater.mp4) · 0:31 · https://beattheheat.asia/media/glossary/saltwater.mp4
+- [Heatstroke](https://commonshade.asia/media/glossary/heatstroke.mp4) · 0:32 · https://commonshade.asia/media/glossary/heatstroke.mp4
+- [Heat exhaustion](https://commonshade.asia/media/glossary/heatexhaustion.mp4) · 0:34 · https://commonshade.asia/media/glossary/heatexhaustion.mp4
+- [Heat stress](https://commonshade.asia/media/glossary/heatstress.mp4) · 0:36 · https://commonshade.asia/media/glossary/heatstress.mp4
+- [Limits to adaptation](https://commonshade.asia/media/glossary/adaptlimits.mp4) · 0:30 · https://commonshade.asia/media/glossary/adaptlimits.mp4
+- [Acclimatisation](https://commonshade.asia/media/glossary/acclimatisation.mp4) · 0:34 · https://commonshade.asia/media/glossary/acclimatisation.mp4
+- [Excess deaths](https://commonshade.asia/media/glossary/excessdeaths.mp4) · 0:34 · https://commonshade.asia/media/glossary/excessdeaths.mp4
+- [Wet-bulb temperature](https://commonshade.asia/media/glossary/wetbulb.mp4) · 0:36 · https://commonshade.asia/media/glossary/wetbulb.mp4
+- [Dry heat and humid heat](https://commonshade.asia/media/glossary/dryhumid.mp4) · 2:03 · https://commonshade.asia/media/glossary/dryhumid.mp4
+- [WBGT (wet-bulb globe temperature)](https://commonshade.asia/media/glossary/wbgt.mp4) · 0:36 · https://commonshade.asia/media/glossary/wbgt.mp4
+- [Heat index](https://commonshade.asia/media/glossary/heatindex.mp4) · 0:41 · https://commonshade.asia/media/glossary/heatindex.mp4
+- [Heatwave](https://commonshade.asia/media/glossary/heatwave.mp4) · 0:36 · https://commonshade.asia/media/glossary/heatwave.mp4
+- [Hot nights](https://commonshade.asia/media/glossary/hotnights.mp4) · 0:35 · https://commonshade.asia/media/glossary/hotnights.mp4
+- [Urban heat island](https://commonshade.asia/media/glossary/uhi.mp4) · 0:35 · https://commonshade.asia/media/glossary/uhi.mp4
+- [Heat action plan](https://commonshade.asia/media/glossary/hap.mp4) · 0:36 · https://commonshade.asia/media/glossary/hap.mp4
+- [Early warning system](https://commonshade.asia/media/glossary/ews.mp4) · 0:33 · https://commonshade.asia/media/glossary/ews.mp4
+- [Anticipatory action](https://commonshade.asia/media/glossary/anticipatory.mp4) · 0:37 · https://commonshade.asia/media/glossary/anticipatory.mp4
+- [Cooling centre](https://commonshade.asia/media/glossary/coolingcentre.mp4) · 0:33 · https://commonshade.asia/media/glossary/coolingcentre.mp4
+- [Parametric insurance](https://commonshade.asia/media/glossary/parametric.mp4) · 0:36 · https://commonshade.asia/media/glossary/parametric.mp4
+- [Basis risk](https://commonshade.asia/media/glossary/basisrisk.mp4) · 0:36 · https://commonshade.asia/media/glossary/basisrisk.mp4
+- [Risk pool](https://commonshade.asia/media/glossary/riskpool.mp4) · 0:35 · https://commonshade.asia/media/glossary/riskpool.mp4
+- [Social protection](https://commonshade.asia/media/glossary/socialprotection.mp4) · 0:35 · https://commonshade.asia/media/glossary/socialprotection.mp4
+- [Passive cooling](https://commonshade.asia/media/glossary/passivecooling.mp4) · 0:34 · https://commonshade.asia/media/glossary/passivecooling.mp4
+- [Cool roof](https://commonshade.asia/media/glossary/coolroof.mp4) · 0:33 · https://commonshade.asia/media/glossary/coolroof.mp4
+- [Refrigerant](https://commonshade.asia/media/glossary/refrigerant.mp4) · 0:35 · https://commonshade.asia/media/glossary/refrigerant.mp4
+- [Black carbon](https://commonshade.asia/media/glossary/blackcarbon.mp4) · 0:36 · https://commonshade.asia/media/glossary/blackcarbon.mp4
+- [Vicious cycle](https://commonshade.asia/media/glossary/viciouscycle.mp4) · 0:35 · https://commonshade.asia/media/glossary/viciouscycle.mp4
+- [Maladaptation](https://commonshade.asia/media/glossary/maladaptation.mp4) · 0:30 · https://commonshade.asia/media/glossary/maladaptation.mp4
+- [Mean radiant temperature](https://commonshade.asia/media/glossary/mrt.mp4) · 0:29 · https://commonshade.asia/media/glossary/mrt.mp4
+- [Thermal comfort](https://commonshade.asia/media/glossary/thermalcomfort.mp4) · 0:27 · https://commonshade.asia/media/glossary/thermalcomfort.mp4
+- [Albedo](https://commonshade.asia/media/glossary/albedo.mp4) · 0:29 · https://commonshade.asia/media/glossary/albedo.mp4
+- [Evapotranspiration](https://commonshade.asia/media/glossary/evapotranspiration.mp4) · 0:32 · https://commonshade.asia/media/glossary/evapotranspiration.mp4
+- [Nature-based solutions](https://commonshade.asia/media/glossary/nbs.mp4) · 0:27 · https://commonshade.asia/media/glossary/nbs.mp4
+- [Ecosystem services](https://commonshade.asia/media/glossary/ecosystemservices.mp4) · 0:29 · https://commonshade.asia/media/glossary/ecosystemservices.mp4
+- [Blue-green infrastructure](https://commonshade.asia/media/glossary/bluegreen.mp4) · 0:27 · https://commonshade.asia/media/glossary/bluegreen.mp4
+- [Grey infrastructure](https://commonshade.asia/media/glossary/greyinfra.mp4) · 0:27 · https://commonshade.asia/media/glossary/greyinfra.mp4
+- [Sponge city](https://commonshade.asia/media/glossary/spongecity.mp4) · 0:28 · https://commonshade.asia/media/glossary/spongecity.mp4
+- [Co-benefits](https://commonshade.asia/media/glossary/cobenefits.mp4) · 0:29 · https://commonshade.asia/media/glossary/cobenefits.mp4
+- [Ecosystem-based adaptation](https://commonshade.asia/media/glossary/eba.mp4) · 0:28 · https://commonshade.asia/media/glossary/eba.mp4
+- [Green gentrification](https://commonshade.asia/media/glossary/greengentrification.mp4) · 0:29 · https://commonshade.asia/media/glossary/greengentrification.mp4
+- [Environmental justice](https://commonshade.asia/media/glossary/envjustice.mp4) · 0:30 · https://commonshade.asia/media/glossary/envjustice.mp4
+- [Aquifer](https://commonshade.asia/media/glossary/aquifer.mp4) · 0:33 · https://commonshade.asia/media/glossary/aquifer.mp4
+- [Agroforestry](https://commonshade.asia/media/glossary/agroforestry.mp4) · 0:24 · https://commonshade.asia/media/glossary/agroforestry.mp4
+- [Chief heat officer](https://commonshade.asia/media/glossary/chiefheatofficer.mp4) · 0:30 · https://commonshade.asia/media/glossary/chiefheatofficer.mp4
+- [Heat alert levels](https://commonshade.asia/media/glossary/heatalert.mp4) · 0:29 · https://commonshade.asia/media/glossary/heatalert.mp4
+- [Work–rest cycle](https://commonshade.asia/media/glossary/workrest.mp4) · 0:35 · https://commonshade.asia/media/glossary/workrest.mp4
+- [Ward-level heat plan](https://commonshade.asia/media/glossary/wardplan.mp4) · 0:30 · https://commonshade.asia/media/glossary/wardplan.mp4
+- [Core elements of a heat plan](https://commonshade.asia/media/glossary/whoelements.mp4) · 0:34 · https://commonshade.asia/media/glossary/whoelements.mp4
+- [Climate attribution](https://commonshade.asia/media/glossary/attribution.mp4) · 0:34 · https://commonshade.asia/media/glossary/attribution.mp4
+- [Undercounted heat deaths](https://commonshade.asia/media/glossary/undercount.mp4) · 0:41 · https://commonshade.asia/media/glossary/undercount.mp4
+- [Lost work hours](https://commonshade.asia/media/glossary/labourloss.mp4) · 0:41 · https://commonshade.asia/media/glossary/labourloss.mp4
+- [Informal work](https://commonshade.asia/media/glossary/informalwork.mp4) · 0:33 · https://commonshade.asia/media/glossary/informalwork.mp4
+- [Heat and learning](https://commonshade.asia/media/glossary/learningloss.mp4) · 0:33 · https://commonshade.asia/media/glossary/learningloss.mp4
+- [The cooling gap](https://commonshade.asia/media/glossary/coolinggap.mp4) · 0:34 · https://commonshade.asia/media/glossary/coolinggap.mp4
+- [Cooling demand](https://commonshade.asia/media/glossary/coolingdemand.mp4) · 0:33 · https://commonshade.asia/media/glossary/coolingdemand.mp4
+- [Peak power demand](https://commonshade.asia/media/glossary/peakdemand.mp4) · 0:31 · https://commonshade.asia/media/glossary/peakdemand.mp4
+- [Glacier loss](https://commonshade.asia/media/glossary/glacierloss.mp4) · 0:34 · https://commonshade.asia/media/glossary/glacierloss.mp4
+- [Peat fires](https://commonshade.asia/media/glossary/peatfire.mp4) · 0:32 · https://commonshade.asia/media/glossary/peatfire.mp4
+- [Hot nights and crops](https://commonshade.asia/media/glossary/nightcrops.mp4) · 0:34 · https://commonshade.asia/media/glossary/nightcrops.mp4
+- [Adaptation finance gap](https://commonshade.asia/media/glossary/adaptfinance.mp4) · 0:30 · https://commonshade.asia/media/glossary/adaptfinance.mp4
+- [Heat and credit](https://commonshade.asia/media/glossary/heatcredit.mp4) · 0:32 · https://commonshade.asia/media/glossary/heatcredit.mp4
+- [Older people and heat](https://commonshade.asia/media/glossary/olderheat.mp4) · 0:42 · https://commonshade.asia/media/glossary/olderheat.mp4
+- [Heat in pregnancy](https://commonshade.asia/media/glossary/pregnancyheat.mp4) · 0:37 · https://commonshade.asia/media/glossary/pregnancyheat.mp4
+- [Babies and young children in heat](https://commonshade.asia/media/glossary/babyheat.mp4) · 0:37 · https://commonshade.asia/media/glossary/babyheat.mp4
+- [Heat, kidneys and the heart](https://commonshade.asia/media/glossary/kidneyheat.mp4) · 0:36 · https://commonshade.asia/media/glossary/kidneyheat.mp4
+- [Sleep in the heat](https://commonshade.asia/media/glossary/sleepheat.mp4) · 0:36 · https://commonshade.asia/media/glossary/sleepheat.mp4
+- [Heat and the mind](https://commonshade.asia/media/glossary/mindheat.mp4) · 0:31 · https://commonshade.asia/media/glossary/mindheat.mp4
+- [When home is hotter than outside](https://commonshade.asia/media/glossary/homeheat.mp4) · 0:38 · https://commonshade.asia/media/glossary/homeheat.mp4
+- [Kitchen heat](https://commonshade.asia/media/glossary/kitchenheat.mp4) · 0:39 · https://commonshade.asia/media/glossary/kitchenheat.mp4
+- [Heat illness first aid](https://commonshade.asia/media/glossary/firstaid.mp4) · 0:36 · https://commonshade.asia/media/glossary/firstaid.mp4
+- [Heat check-ins](https://commonshade.asia/media/glossary/checkins.mp4) · 0:37 · https://commonshade.asia/media/glossary/checkins.mp4
+- [Heat in closed places](https://commonshade.asia/media/glossary/closedplaces.mp4) · 0:35 · https://commonshade.asia/media/glossary/closedplaces.mp4
+- [Clinics in a heatwave](https://commonshade.asia/media/glossary/clinicheat.mp4) · 0:33 · https://commonshade.asia/media/glossary/clinicheat.mp4
+- [Warning the hospitals first](https://commonshade.asia/media/glossary/healthalert.mp4) · 0:31 · https://commonshade.asia/media/glossary/healthalert.mp4
+- [Cold chains in the heat](https://commonshade.asia/media/glossary/coldchainheat.mp4) · 0:34 · https://commonshade.asia/media/glossary/coldchainheat.mp4
+- [When phones go quiet](https://commonshade.asia/media/glossary/telecomheat.mp4) · 0:34 · https://commonshade.asia/media/glossary/telecomheat.mp4
+- [Power grids in a heatwave](https://commonshade.asia/media/glossary/gridheat.mp4) · 0:41 · https://commonshade.asia/media/glossary/gridheat.mp4
+- [Water for power, power for water](https://commonshade.asia/media/glossary/waterpower.mp4) · 0:29 · https://commonshade.asia/media/glossary/waterpower.mp4
+- [The diesel fallback](https://commonshade.asia/media/glossary/dieselheat.mp4) · 0:32 · https://commonshade.asia/media/glossary/dieselheat.mp4
+- [City trees under heat](https://commonshade.asia/media/glossary/urbantrees.mp4) · 0:40 · https://commonshade.asia/media/glossary/urbantrees.mp4
+- [Shade follows wealth](https://commonshade.asia/media/glossary/shadegap.mp4) · 0:36 · https://commonshade.asia/media/glossary/shadegap.mp4
+- [Cool classrooms](https://commonshade.asia/media/glossary/coolschools.mp4) · 0:38 · https://commonshade.asia/media/glossary/coolschools.mp4
+- [Roads and rails in the heat](https://commonshade.asia/media/glossary/railsheat.mp4) · 0:31 · https://commonshade.asia/media/glossary/railsheat.mp4
+- [When dry soil heats the air](https://commonshade.asia/media/glossary/drysoilloop.mp4) · 0:29 · https://commonshade.asia/media/glossary/drysoilloop.mp4
+- [Asia’s last tropical ice](https://commonshade.asia/media/glossary/tropicalice.mp4) · 0:31 · https://commonshade.asia/media/glossary/tropicalice.mp4
+- [Heat, drought and salt water](https://commonshade.asia/media/glossary/saltwater.mp4) · 0:31 · https://commonshade.asia/media/glossary/saltwater.mp4
 
 ### Vicious cycles
 
-- [The global cooling loop](https://beattheheat.asia/media/loops/global.mp4) · 0:45 · https://beattheheat.asia/media/loops/global.mp4
-- [The dry-soil loop](https://beattheheat.asia/media/loops/soil.mp4) · 0:46 · https://beattheheat.asia/media/loops/soil.mp4
-- [The melting-ice loop](https://beattheheat.asia/media/loops/ice.mp4) · 0:48 · https://beattheheat.asia/media/loops/ice.mp4
-- [The wildfire loop](https://beattheheat.asia/media/loops/fire.mp4) · 0:47 · https://beattheheat.asia/media/loops/fire.mp4
-- [The cooling trap](https://beattheheat.asia/media/loops/cooling.mp4) · 0:41 · https://beattheheat.asia/media/loops/cooling.mp4
-- [The energy–water loop](https://beattheheat.asia/media/loops/energywater.mp4) · 0:46 · https://beattheheat.asia/media/loops/energywater.mp4
-- [The groundwater loop](https://beattheheat.asia/media/loops/pumping.mp4) · 0:49 · https://beattheheat.asia/media/loops/pumping.mp4
-- [The dying-green loop](https://beattheheat.asia/media/loops/deadgreen.mp4) · 0:53 · https://beattheheat.asia/media/loops/deadgreen.mp4
-- [The overwhelmed-clinic loop](https://beattheheat.asia/media/loops/clinic.mp4) · 0:45 · https://beattheheat.asia/media/loops/clinic.mp4
-- [The poverty–heat trap](https://beattheheat.asia/media/loops/poverty.mp4) · 0:50 · https://beattheheat.asia/media/loops/poverty.mp4
-- [The medical-debt trap](https://beattheheat.asia/media/loops/debt.mp4) · 0:43 · https://beattheheat.asia/media/loops/debt.mp4
-- [The energy-poverty trap](https://beattheheat.asia/media/loops/energypoverty.mp4) · 0:40 · https://beattheheat.asia/media/loops/energypoverty.mp4
-- [The displacement loop](https://beattheheat.asia/media/loops/displacement.mp4) · 0:46 · https://beattheheat.asia/media/loops/displacement.mp4
-- [The lost-schooling loop](https://beattheheat.asia/media/loops/school.mp4) · 0:45 · https://beattheheat.asia/media/loops/school.mp4
-- [The sleepless-nights loop](https://beattheheat.asia/media/loops/sleep.mp4) · 0:45 · https://beattheheat.asia/media/loops/sleep.mp4
-- [The green-displacement loop](https://beattheheat.asia/media/loops/greendisplace.mp4) · 0:49 · https://beattheheat.asia/media/loops/greendisplace.mp4
-- [The heat credit squeeze](https://beattheheat.asia/media/loops/squeeze.mp4) · 0:53 · https://beattheheat.asia/media/loops/squeeze.mp4
-- [The farm-debt loop](https://beattheheat.asia/media/loops/farmdebt.mp4) · 0:47 · https://beattheheat.asia/media/loops/farmdebt.mp4
-- [The invisible-deaths loop](https://beattheheat.asia/media/loops/invisible.mp4) · 0:46 · https://beattheheat.asia/media/loops/invisible.mp4
-- [The reactive-spending loop](https://beattheheat.asia/media/loops/reactive.mp4) · 0:44 · https://beattheheat.asia/media/loops/reactive.mp4
-- [The protection-gap loop](https://beattheheat.asia/media/loops/protection.mp4) · 0:52 · https://beattheheat.asia/media/loops/protection.mp4
+- [The global cooling loop](https://commonshade.asia/media/loops/global.mp4) · 0:45 · https://commonshade.asia/media/loops/global.mp4
+- [The dry-soil loop](https://commonshade.asia/media/loops/soil.mp4) · 0:46 · https://commonshade.asia/media/loops/soil.mp4
+- [The melting-ice loop](https://commonshade.asia/media/loops/ice.mp4) · 0:48 · https://commonshade.asia/media/loops/ice.mp4
+- [The wildfire loop](https://commonshade.asia/media/loops/fire.mp4) · 0:47 · https://commonshade.asia/media/loops/fire.mp4
+- [The cooling trap](https://commonshade.asia/media/loops/cooling.mp4) · 0:41 · https://commonshade.asia/media/loops/cooling.mp4
+- [The energy–water loop](https://commonshade.asia/media/loops/energywater.mp4) · 0:46 · https://commonshade.asia/media/loops/energywater.mp4
+- [The groundwater loop](https://commonshade.asia/media/loops/pumping.mp4) · 0:49 · https://commonshade.asia/media/loops/pumping.mp4
+- [The dying-green loop](https://commonshade.asia/media/loops/deadgreen.mp4) · 0:53 · https://commonshade.asia/media/loops/deadgreen.mp4
+- [The overwhelmed-clinic loop](https://commonshade.asia/media/loops/clinic.mp4) · 0:45 · https://commonshade.asia/media/loops/clinic.mp4
+- [The poverty–heat trap](https://commonshade.asia/media/loops/poverty.mp4) · 0:50 · https://commonshade.asia/media/loops/poverty.mp4
+- [The medical-debt trap](https://commonshade.asia/media/loops/debt.mp4) · 0:43 · https://commonshade.asia/media/loops/debt.mp4
+- [The energy-poverty trap](https://commonshade.asia/media/loops/energypoverty.mp4) · 0:40 · https://commonshade.asia/media/loops/energypoverty.mp4
+- [The displacement loop](https://commonshade.asia/media/loops/displacement.mp4) · 0:46 · https://commonshade.asia/media/loops/displacement.mp4
+- [The lost-schooling loop](https://commonshade.asia/media/loops/school.mp4) · 0:45 · https://commonshade.asia/media/loops/school.mp4
+- [The sleepless-nights loop](https://commonshade.asia/media/loops/sleep.mp4) · 0:45 · https://commonshade.asia/media/loops/sleep.mp4
+- [The green-displacement loop](https://commonshade.asia/media/loops/greendisplace.mp4) · 0:49 · https://commonshade.asia/media/loops/greendisplace.mp4
+- [The heat credit squeeze](https://commonshade.asia/media/loops/squeeze.mp4) · 0:53 · https://commonshade.asia/media/loops/squeeze.mp4
+- [The farm-debt loop](https://commonshade.asia/media/loops/farmdebt.mp4) · 0:47 · https://commonshade.asia/media/loops/farmdebt.mp4
+- [The invisible-deaths loop](https://commonshade.asia/media/loops/invisible.mp4) · 0:46 · https://commonshade.asia/media/loops/invisible.mp4
+- [The reactive-spending loop](https://commonshade.asia/media/loops/reactive.mp4) · 0:44 · https://commonshade.asia/media/loops/reactive.mp4
+- [The protection-gap loop](https://commonshade.asia/media/loops/protection.mp4) · 0:52 · https://commonshade.asia/media/loops/protection.mp4
 
 ### A heatwave day
 
-- [02:00: The night that never cools](https://beattheheat.asia/media/day/0200.mp4) · 0:31 · https://beattheheat.asia/media/day/0200.mp4
-- [06:00: Salt in the canal](https://beattheheat.asia/media/day/0600.mp4) · 0:29 · https://beattheheat.asia/media/day/0600.mp4
-- [09:00: The field can’t wait](https://beattheheat.asia/media/day/0900.mp4) · 0:26 · https://beattheheat.asia/media/day/0900.mp4
-- [12:00: School closes](https://beattheheat.asia/media/day/1200.mp4) · 0:27 · https://beattheheat.asia/media/day/1200.mp4
-- [13:00: No shade between orders](https://beattheheat.asia/media/day/1300.mp4) · 0:26 · https://beattheheat.asia/media/day/1300.mp4
-- [15:00: The grid gives way](https://beattheheat.asia/media/day/1500.mp4) · 0:30 · https://beattheheat.asia/media/day/1500.mp4
-- [18:00: The bill arrives](https://beattheheat.asia/media/day/1800.mp4) · 0:28 · https://beattheheat.asia/media/day/1800.mp4
-- [22:00: A death no one counts](https://beattheheat.asia/media/day/2200.mp4) · 0:27 · https://beattheheat.asia/media/day/2200.mp4
+- [02:00: The night that never cools](https://commonshade.asia/media/day/0200.mp4) · 0:31 · https://commonshade.asia/media/day/0200.mp4
+- [06:00: Salt in the canal](https://commonshade.asia/media/day/0600.mp4) · 0:29 · https://commonshade.asia/media/day/0600.mp4
+- [09:00: The field can’t wait](https://commonshade.asia/media/day/0900.mp4) · 0:26 · https://commonshade.asia/media/day/0900.mp4
+- [12:00: School closes](https://commonshade.asia/media/day/1200.mp4) · 0:27 · https://commonshade.asia/media/day/1200.mp4
+- [13:00: No shade between orders](https://commonshade.asia/media/day/1300.mp4) · 0:26 · https://commonshade.asia/media/day/1300.mp4
+- [15:00: The grid gives way](https://commonshade.asia/media/day/1500.mp4) · 0:30 · https://commonshade.asia/media/day/1500.mp4
+- [18:00: The bill arrives](https://commonshade.asia/media/day/1800.mp4) · 0:28 · https://commonshade.asia/media/day/1800.mp4
+- [22:00: A death no one counts](https://commonshade.asia/media/day/2200.mp4) · 0:27 · https://commonshade.asia/media/day/2200.mp4
 
 ### Why protection stalls
 
-- [Heat has no single owner](https://beattheheat.asia/media/stalls/owner.mp4) · 0:23 · https://beattheheat.asia/media/stalls/owner.mp4
-- [Money arrives after the emergency](https://beattheheat.asia/media/stalls/money.mp4) · 0:21 · https://beattheheat.asia/media/stalls/money.mp4
-- [Heat stays invisible](https://beattheheat.asia/media/stalls/invisible.mp4) · 0:19 · https://beattheheat.asia/media/stalls/invisible.mp4
-- [Too few people know how](https://beattheheat.asia/media/stalls/skills.mp4) · 0:20 · https://beattheheat.asia/media/stalls/skills.mp4
-- [Guidance not yet binding](https://beattheheat.asia/media/stalls/rules.mp4) · 0:20 · https://beattheheat.asia/media/stalls/rules.mp4
-- [The people at risk aren’t in the room](https://beattheheat.asia/media/stalls/room.mp4) · 0:24 · https://beattheheat.asia/media/stalls/room.mp4
-- [Good solutions stay small](https://beattheheat.asia/media/stalls/scale.mp4) · 0:22 · https://beattheheat.asia/media/stalls/scale.mp4
+- [Heat has no single owner](https://commonshade.asia/media/stalls/owner.mp4) · 0:23 · https://commonshade.asia/media/stalls/owner.mp4
+- [Money arrives after the emergency](https://commonshade.asia/media/stalls/money.mp4) · 0:21 · https://commonshade.asia/media/stalls/money.mp4
+- [Heat stays invisible](https://commonshade.asia/media/stalls/invisible.mp4) · 0:19 · https://commonshade.asia/media/stalls/invisible.mp4
+- [Too few people know how](https://commonshade.asia/media/stalls/skills.mp4) · 0:20 · https://commonshade.asia/media/stalls/skills.mp4
+- [Guidance not yet binding](https://commonshade.asia/media/stalls/rules.mp4) · 0:20 · https://commonshade.asia/media/stalls/rules.mp4
+- [The people at risk aren’t in the room](https://commonshade.asia/media/stalls/room.mp4) · 0:24 · https://commonshade.asia/media/stalls/room.mp4
+- [Good solutions stay small](https://commonshade.asia/media/stalls/scale.mp4) · 0:22 · https://commonshade.asia/media/stalls/scale.mp4
 
-The whole list, with sizes, captions and related pages, is also a file: [catalogue.json](https://beattheheat.asia/brand/catalogue.json).
+The whole list, with sizes, captions and related pages, is also a file: [catalogue.json](https://commonshade.asia/brand/catalogue.json).
 
 ## Official channels
 
@@ -2593,17 +2593,17 @@ These are practical notes, not formal brand guidelines. No minimum size, clear s
 - Do not crop, recolour, outline, rotate or add effects to the logo.
 - Choose the version that stays legible: the light-background files on white or cream, the dark-background files on dark colours.
 - Do not use the logo in a way that suggests Common Shade endorses, funds or partners with an organisation, product or event, unless that has been agreed.
-- When you show a film or an image, credit Common Shade and link to beattheheat.asia.
+- When you show a film or an image, credit Common Shade and link to commonshade.asia.
 
 ### Rights and credit
 
-The site’s text, data, films and illustrations are shared under CC BY 4.0: credit “Common Shade” with a link to https://beattheheat.asia, and say if you made changes. The narration voice in the films is LibriTTS (CC BY 4.0), via Piper.
+The site’s text, data, films and illustrations are shared under CC BY 4.0: credit “Common Shade” with a link to https://commonshade.asia, and say if you made changes. The narration voice in the films is LibriTTS (CC BY 4.0), via Piper.
 
 No licence for the Common Shade name and logo has been published, and the site’s licence file lists names, logos and trademarks among what CC BY 4.0 does not cover. Use the logo to refer or link to Common Shade.
 
-Linking to an organisation implies no partnership or endorsement. See [Cite and reuse](https://beattheheat.asia/cite/) for ready citations and [Privacy and terms](https://beattheheat.asia/privacy/) for the full terms.
+Linking to an organisation implies no partnership or endorsement. See [Cite and reuse](https://commonshade.asia/cite/) for ready citations and [Privacy and terms](https://commonshade.asia/privacy/) for the full terms.
 
-For questions about using the logo or a film, write to Common Shade through the form on [Help build Common Shade](https://beattheheat.asia/join/).
+For questions about using the logo or a film, write to Common Shade through the form on [Help build Common Shade](https://commonshade.asia/join/).
 
 ---
-Human edition: https://beattheheat.asia/brand/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/brand/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Common Shade: Phase 1 discovery for briefs/heat-organisations-wave-2-prompt.md. Reads each organisation's sitemaps
+// Common Shade: Phase 1 discovery. Reads each organisation's sitemaps
 // (robots.txt respected; named user agent) and lists addresses whose path names heat or cooling, then appends each run
 // to search-log.json so it can be repeated. Leads only: nothing here is evidence.
 //   NODE_USE_ENV_PROXY=1 node research/2026-12/heat-orgs-2/discover.js
@@ -20,7 +20,7 @@ const SITES = [
 const RX = /heat|cool|temperat|thermal|hot-|warming|el-nino|wbgt/i;
 const get = async u => { try { const r = await fetch(u, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(30000) }); return r.ok ? await r.text() : ""; } catch { return ""; } };
 (async () => {
-  const log = fs.existsSync(path.join(__dirname, "search-log.json")) ? JSON.parse(fs.readFileSync(path.join(__dirname, "search-log.json"), "utf8")) : { about: "Every search for briefs/heat-organisations-wave-2-prompt.md, with where, query, date and results, so it can be repeated.", searches: [] };
+  const log = fs.existsSync(path.join(__dirname, "search-log.json")) ? JSON.parse(fs.readFileSync(path.join(__dirname, "search-log.json"), "utf8")) : { about: "Every search, with where, query, date and results, so it can be repeated.", searches: [] };
   const leads = {};
   for (const [org, root] of SITES) {
     const seen = new Set(), urls = new Set(), queue = [root];

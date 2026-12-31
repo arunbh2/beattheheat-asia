@@ -1,5 +1,5 @@
 Title: CEEW District Heat Risk Assessment: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/ceew/
+Address: https://commonshade.asia/heat-tools/ceew/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ Public documentation reviewed
 **Important limit:** District ranking does not measure street-level or individual risk. Climate and social inputs have different reference years.
 
 [View source / access information](https://www.ceew.in/publications/mapping-climate-risks-and-impacts-of-extreme-heatwave-disaster-in-indian-districts)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=ceew#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=ceew#compare)
 
 ## What decision it helps with
 
@@ -89,11 +89,11 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## Illustrative workflows it appears in
 
-- [An Indian city preparing its heat plan](https://beattheheat.asia/heat-tools/#path-india-city)
+- [An Indian city preparing its heat plan](https://commonshade.asia/heat-tools/#path-india-city)
 
 ## What to do next
 
-Carry what you learn into [Build protection](https://beattheheat.asia/build/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Build protection](https://commonshade.asia/build/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/ceew/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/ceew/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,6 +1,6 @@
 Title: Workplace heat law in Asia: a practical guide
-Address: https://beattheheat.asia/act/workplace-heat-law/
-Updated: 2026-12-22
+Address: https://commonshade.asia/act/workplace-heat-law/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A general overview of workplace heat stress law in South and Southeast Asia: binding heat limits, general duties and advisories, how heat is measured (WBGT and the heat index), platform and contract workers, compensation and pay, in checked sources. Not legal advice.
@@ -21,7 +21,7 @@ In short
 
 What does the law say about working in heat? A general overview of workplace heat stress law in South and Southeast Asia, country by country, in checked sources, with a tool showing which lines speak to your workplace and questions to take to it. Not legal advice; consult local counsel.
 
-[Open in WhatsApp](https://wa.me/?text=What%20does%20the%20law%20say%20about%20working%20in%20heat%3F%20A%20general%20overview%20of%20workplace%20heat%20stress%20law%20in%20South%20and%20Southeast%20Asia%2C%20country%20by%20country%2C%20in%20checked%20sources%2C%20with%20a%20tool%20showing%20which%20lines%20speak%20to%20your%20workplace%20and%20questions%20to%20take%20to%20it.%20Not%20legal%20advice%3B%20consult%20local%20counsel.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Fact%2Fworkplace-heat-law%2F)[Print a two-page sheet](https://beattheheat.asia/print/workplace-heat-law/)
+[Open in WhatsApp](https://wa.me/?text=What%20does%20the%20law%20say%20about%20working%20in%20heat%3F%20A%20general%20overview%20of%20workplace%20heat%20stress%20law%20in%20South%20and%20Southeast%20Asia%2C%20country%20by%20country%2C%20in%20checked%20sources%2C%20with%20a%20tool%20showing%20which%20lines%20speak%20to%20your%20workplace%20and%20questions%20to%20take%20to%20it.%20Not%20legal%20advice%3B%20consult%20local%20counsel.%0A%0Ahttps%3A%2F%2Fcommonshade.asia%2Fact%2Fworkplace-heat-law%2F)[Print a two-page sheet](https://commonshade.asia/print/workplace-heat-law/)
 
 ## What applies to my workplace
 
@@ -29,7 +29,7 @@ Choose a country, where the work happens and how it is arranged. The tool picks 
 
 This tool needs JavaScript. Every line it draws on is listed below, country by country.
 
-A rule on paper and a break that is paid are two questions. Check the second with [Can workers take a safe break without losing pay?](https://beattheheat.asia/rest-without-losing-income/#a-break-without-losing-pay)
+A rule on paper and a break that is paid are two questions. Check the second with [Can workers take a safe break without losing pay?](https://commonshade.asia/rest-without-losing-income/#a-break-without-losing-pay)
 
 ## Four kinds of rule
 
@@ -53,7 +53,7 @@ A city or state order in a heatwave, such as moving outdoor working hours away f
 
 Heat index or WBGT
 
-The heat index and WBGT are different numbers. The heat index combines air temperature and humidity in the shade. WBGT also counts sun, radiant heat and wind, which is why workplace standards use it. A rule tied to the heat index can read lower than the heat a worker in the sun is under. [How wet-bulb and WBGT differ](https://beattheheat.asia/heat-and-security/) · [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/)
+The heat index and WBGT are different numbers. The heat index combines air temperature and humidity in the shade. WBGT also counts sun, radiant heat and wind, which is why workplace standards use it. A rule tied to the heat index can read lower than the heat a worker in the sun is under. [How wet-bulb and WBGT differ](https://commonshade.asia/heat-and-security/) · [The wet-bulb wall](https://commonshade.asia/wet-bulb-wall/)
 
 ## Singapore
 
@@ -128,10 +128,10 @@ A break that costs a day's pay is a break many workers cannot take.
 
 Common Shade's reading, not the sources'
 
-- Most rules protect people with an employer. Platform, contract, home-based and informal workers, who are most of the workforce in much of South Asia, are often reached only by advisories. [Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/) · [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
-- A rest break protects health; pay during the break decides whether people take it. [Heat insurance and financial protection](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
-- Limits are set for healthy adults doing standard work. Older workers, pregnant women and persons with disabilities may need protection at lower levels. [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/) · [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/)
-- Heat illness that is not recorded as work-related does not reach compensation, and does not show in company reports either. [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
+- Most rules protect people with an employer. Platform, contract, home-based and informal workers, who are most of the workforce in much of South Asia, are often reached only by advisories. [Home is also the workplace](https://commonshade.asia/home-is-also-the-workplace/) · [Rest without losing income](https://commonshade.asia/rest-without-losing-income/)
+- A rest break protects health; pay during the break decides whether people take it. [Heat insurance and financial protection](https://commonshade.asia/paying-when-heat-strikes/insurance/)
+- Limits are set for healthy adults doing standard work. Older workers, pregnant women and persons with disabilities may need protection at lower levels. [Disability and extreme heat](https://commonshade.asia/heat-and-disability/) · [The wet-bulb wall](https://commonshade.asia/wet-bulb-wall/)
+- Heat illness that is not recorded as work-related does not reach compensation, and does not show in company reports either. [Corporate ESG and supply chains](https://commonshade.asia/understand/corporate-esg/)
 
 ## Proposals under discussion
 
@@ -182,23 +182,23 @@ Every country's figures are listed below; with JavaScript on, choose one.
 - **Informal employment, share of all employment:** 63.2% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
 - **Population aged 65 and over:** 16% (2025) World Bank. A national share of the population, not who is at risk in a city.
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/) · [Country snapshots](https://commonshade.asia/countries/)
 
 ## Moving now
 
 Developments Common Shade follows on Signals under Labour and cities, newest step first, each with how far its evidence reaches.
 
-- [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) Adopted, original checked · latest development 1 December 2026
-- [The International Accord pilots heat stress assessments at garment factories](https://beattheheat.asia/signals/#sig-accord-heat-stress-pilot-2026) Delivered, original checked · latest development 18 November 2026
-- [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 12 November 2026
+- [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://commonshade.asia/signals/#sig-colombo-outdoor-workers-heat-2026) Finding · latest development 15 December 2026
+- [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://commonshade.asia/signals/#sig-ilo-el-nino-jobs-asia-2026) Finding · latest development 4 December 2026
+- [Garment workers in Bangladesh describe heat at work, on the way and at home](https://commonshade.asia/signals/#sig-eti-bangladesh-garment-heat-2026) Finding · latest development 2 December 2026
 
-[Labour and cities on Signals](https://beattheheat.asia/signals/?topic=labour)
+[Labour and cities on Signals](https://commonshade.asia/signals/?topic=labour)
 
 ## Open questions
 
 What the documents read here do not yet measure. Each question is also on the learning agenda, dated, with what could answer it.
 
-- Where rest in heat is paid, do workers take more of it than where it is not? What there is: Laws and guidance; few studies of the rest workers actually take. · [On the learning agenda](https://beattheheat.asia/evidence-map/#q-paid-rest-uptake)
+- Where rest in heat is paid, do workers take more of it than where it is not? What there is: Laws and guidance; few studies of the rest workers actually take. · [On the learning agenda](https://commonshade.asia/evidence-map/#q-paid-rest-uptake)
 
 ## Limits
 
@@ -206,7 +206,7 @@ What the documents read here do not yet measure. Each question is also on the le
 - Some lines rest on summaries by law firms or news outlets rather than the legal text itself; each names its source.
 - Countries are not compared or ranked, and no rule here is a measure of a country's protection in practice.
 
-Read beside this: [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/) · [Heat and security (wet-bulb and WBGT)](https://beattheheat.asia/heat-and-security/) · [Practical actions](https://beattheheat.asia/actions/) · [Solutions library](https://beattheheat.asia/solutions/) · [Signals](https://beattheheat.asia/signals/)
+Read beside this: [Corporate ESG and supply chains](https://commonshade.asia/understand/corporate-esg/) · [Heat and security (wet-bulb and WBGT)](https://commonshade.asia/heat-and-security/) · [Practical actions](https://commonshade.asia/actions/) · [Solutions library](https://commonshade.asia/solutions/) · [Signals](https://commonshade.asia/signals/)
 
 ## The sources, checked one by one
 
@@ -250,7 +250,7 @@ A source is linked once it opened and the words its lines rest on were found the
 - [Too Hot to Handle? Legal Realities of Workplace Heat Stress](https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/) Rajah & Tann Asia · 2026 · Opened and checked
 - [Odisha heatwave: state government bars outdoor labour work from 11 am to 3 pm](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm) The New Indian Express · 2026 · Opened and checked
 
-Measures [Same afternoon, different work](https://beattheheat.asia/wet-bulb-wall/#same-afternoon): the same weather read for light and heavy work, in shade and sun, and seven measures of heat side by side.
+Measures [Same afternoon, different work](https://commonshade.asia/wet-bulb-wall/#same-afternoon): the same weather read for light and heavy work, in shade and sun, and seven measures of heat side by side.
 
 ---
-Human edition: https://beattheheat.asia/act/workplace-heat-law/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/act/workplace-heat-law/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

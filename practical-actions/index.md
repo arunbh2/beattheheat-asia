@@ -1,6 +1,6 @@
 Title: Practical actions against extreme heat, by setting | Common Shade
-Address: https://beattheheat.asia/practical-actions/
-Updated: 2026-12-22
+Address: https://commonshade.asia/practical-actions/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > 35 practical actions against extreme heat in workplaces, homes, schools, health facilities, markets and neighbourhoods, and what municipalities can do before summer. Each answers eight questions: what to do, who it protects, where it suits, who acts, what it takes to run, the evidence, what could stop it, and what it only works with.
@@ -11,9 +11,9 @@ Practical actions for health facilities, with what keeps them working.
 
 **Read first:** [Health facilities](#clinics)
 
-**Then:** [Plan your season](https://beattheheat.asia/plan/)
+**Then:** [Plan your season](https://commonshade.asia/plan/)
 
-[Next stop: How do we plan the season?](https://beattheheat.asia/plan/)
+[Next stop: How do we plan the season?](https://commonshade.asia/plan/)
 
 What protects people at work?
 
@@ -21,9 +21,9 @@ Water, shade, rest and cooler hours, with what each depends on.
 
 **Read first:** [Outdoor and hot workplaces](#work)
 
-**Then:** [See Singapore’s rules for outdoor work](https://beattheheat.asia/worked-plans/#singapore)
+**Then:** [See Singapore’s rules for outdoor work](https://commonshade.asia/worked-plans/#singapore)
 
-[Next stop: What could we build?](https://beattheheat.asia/cooling-options/)
+[Next stop: What could we build?](https://commonshade.asia/cooling-options/)
 
 # Practical actions against extreme heat, by setting
 
@@ -31,13 +31,13 @@ Water, shade, rest and cooler hours, with what each depends on.
 
 **Watch: What you can do this season** · 0:19 · narrated, with captions
 
-[Open the interactive practical actions](https://beattheheat.asia/practical/)
+[Open the interactive practical actions](https://commonshade.asia/practical/)
 Before summer 2027
 El Niño and India's smaller cities
 
 A practical guide for municipal teams and community organisations in Tier 2 and Tier 3 cities: choose where people already have to be in the hottest hours (a school, a market, a clinic or a waiting space), agree who keeps it working, and decide what changes when a local warning arrives.
 
-[Open the guide](https://beattheheat.asia/el-nino-and-cities/)
+[Open the guide](https://commonshade.asia/el-nino-and-cities/)
 
 **Watch: Eight questions every action answers** · 0:30 · narrated, captions in the picture
 
@@ -51,17 +51,17 @@ A shade, a water point or a rest break protects people only while it keeps worki
 - **A say for workers and residents:** The people who use it help decide where it goes and when it opens, and can raise a problem without risk to their work.
 - **Monitoring, and a way to fix failures:** A way to report a failure, someone who fixes it, and a record of how long it took.
 
-Each card below says what it takes to run. [See who authorises, pays, runs and fixes each part in one worked example](https://beattheheat.asia/shared-heat/#resources).
+Each card below says what it takes to run. [See who authorises, pays, runs and fixes each part in one worked example](https://commonshade.asia/shared-heat/#resources).
 
 Evidence labels: **Design concept**: Designed, but not yet tried by the people it is for. **Simulation or test**: Tried in a drill, simulation or small trial. **Reported, not evaluated**: Described by those running it or in the news; nobody independent has checked the results. **Official guidance or data**: What a government or UN agency advises or counts. It shows what is expected, not what works. **Measured in a study**: A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix. **Independently evaluated**: Someone outside the programme measured whether the action worked.
 
-**Start from a question:** [How do I protect outdoor workers?](#work) · [How do I cool homes or classrooms?](#homes) · [What could our municipality do before summer?](#summer) · [Why are our interventions failing?](https://beattheheat.asia/story/#stalls) · [What would this mean for one worker?](#heatweek) · [How do we pay for protection?](https://beattheheat.asia/paying-for-protection/)
+**Start from a question:** [How do I protect outdoor workers?](#work) · [How do I cool homes or classrooms?](#homes) · [What could our municipality do before summer?](#summer) · [Why are our interventions failing?](https://commonshade.asia/story/#stalls) · [What would this mean for one worker?](#heatweek) · [How do we pay for protection?](https://commonshade.asia/paying-for-protection/)
 
-Guides by setting, in depth: [Factories](https://beattheheat.asia/factory-heat/) · [Markets and street vending](https://beattheheat.asia/market-heat/) · [Cotton, from field to gin](https://beattheheat.asia/cotton-and-heat/) · [Construction sites](https://beattheheat.asia/construction-heat/) · [Brick kilns](https://beattheheat.asia/kiln-heat/).
+Guides by setting, in depth: [Factories](https://commonshade.asia/factory-heat/) · [Markets and street vending](https://commonshade.asia/market-heat/) · [Cotton, from field to gin](https://commonshade.asia/cotton-and-heat/) · [Construction sites](https://commonshade.asia/construction-heat/) · [Brick kilns](https://commonshade.asia/kiln-heat/).
 
 ## Outdoor and hot workplaces
 
-People who cannot stop working when it is hot: builders, vendors, riders, farm, factory and sanitation workers. [Print these cards](https://beattheheat.asia/print/actions-work/) · [Open them in the interactive version](https://beattheheat.asia/practical/#practical-work) · [Options, costs and traps](https://beattheheat.asia/cooling-options/#work) · [Heat inside factories: sources, measures and a worksheet](https://beattheheat.asia/factory-heat/)
+People who cannot stop working when it is hot: builders, vendors, riders, farm, factory and sanitation workers. [Print these cards](https://commonshade.asia/print/actions-work/) · [Open them in the interactive version](https://commonshade.asia/practical/#practical-work) · [Options, costs and traps](https://commonshade.asia/cooling-options/#work) · [Heat inside factories: sources, measures and a worksheet](https://commonshade.asia/factory-heat/)
 
 **What workers told researchers:** Stopping work means losing income · There is nowhere to recover · Safe drinking water costs too much · Home stays hot after the shift · Warnings don’t reach us in a useful way · No one local to install or fix it. [People’s Courage International: Hot Cities Make Hard Work Harder, a study with workers in Delhi, Kathmandu, Dhaka, Jakarta and Quezon City](https://www.ccacoalition.org/events/hot-cities-make-hard-work-harder-strengthening-health-and-livelihood-resilience-informal-workers-south-and-southeast-asian-cities)
 
@@ -228,7 +228,7 @@ Evidence: Measured in a study · Over years
 
 ## Homes
 
-Where people sleep, cook and care for others, often under thin roofs that stay hot after dark. [Print these cards](https://beattheheat.asia/print/actions-homes/) · [Open them in the interactive version](https://beattheheat.asia/practical/#practical-homes) · [Options, costs and traps](https://beattheheat.asia/cooling-options/#homes)
+Where people sleep, cook and care for others, often under thin roofs that stay hot after dark. [Print these cards](https://commonshade.asia/print/actions-homes/) · [Open them in the interactive version](https://commonshade.asia/practical/#practical-homes) · [Options, costs and traps](https://commonshade.asia/cooling-options/#homes)
 
 ### Cool roofs
 
@@ -301,7 +301,7 @@ Evidence: Measured in a study · During the heat
 
 ## Schools and childcare
 
-Children in hot classrooms learn less and fall ill more easily. Most fixes are small and seasonal. [Print these cards](https://beattheheat.asia/print/actions-schools/) · [Open them in the interactive version](https://beattheheat.asia/practical/#practical-schools) · [Options, costs and traps](https://beattheheat.asia/cooling-options/#schools)
+Children in hot classrooms learn less and fall ill more easily. Most fixes are small and seasonal. [Print these cards](https://commonshade.asia/print/actions-schools/) · [Open them in the interactive version](https://commonshade.asia/practical/#practical-schools) · [Options, costs and traps](https://commonshade.asia/cooling-options/#schools)
 
 ### Cool the hottest classrooms first
 
@@ -370,7 +370,7 @@ Evidence: Measured in a study · Over years
 
 ## Health facilities
 
-Clinics and hospitals fill up in a heatwave just as power, water and staff come under strain. [Print these cards](https://beattheheat.asia/print/actions-clinics/) · [Open them in the interactive version](https://beattheheat.asia/practical/#practical-clinics)
+Clinics and hospitals fill up in a heatwave just as power, water and staff come under strain. [Print these cards](https://commonshade.asia/print/actions-clinics/) · [Open them in the interactive version](https://commonshade.asia/practical/#practical-clinics)
 
 ### Ready to cool heatstroke patients fast
 
@@ -439,7 +439,7 @@ Evidence: Official guidance or data · Before the season
 
 ## Markets and neighbourhoods
 
-The streets, markets, stops and public spaces where people spend the hottest hours. [Print these cards](https://beattheheat.asia/print/actions-neighbourhoods/) · [Open them in the interactive version](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Options, costs and traps](https://beattheheat.asia/cooling-options/#markets)
+The streets, markets, stops and public spaces where people spend the hottest hours. [Print these cards](https://commonshade.asia/print/actions-neighbourhoods/) · [Open them in the interactive version](https://commonshade.asia/practical/#practical-neighbourhoods) · [Options, costs and traps](https://commonshade.asia/cooling-options/#markets)
 
 ### Shade and water in markets, designed with vendors
 
@@ -499,7 +499,7 @@ Evidence: Measured in a study · Over years
 
 ## Before summer: for municipalities
 
-The decisions a city or district makes before the first heatwave decide what happens during it. [Print these cards](https://beattheheat.asia/print/actions-summer/) · [Open them in the interactive version](https://beattheheat.asia/practical/#practical-summer) · [El Niño and India's smaller cities: preparing for summer 2027](https://beattheheat.asia/el-nino-and-cities/)
+The decisions a city or district makes before the first heatwave decide what happens during it. [Print these cards](https://commonshade.asia/print/actions-summer/) · [Open them in the interactive version](https://commonshade.asia/practical/#practical-summer) · [El Niño and India's smaller cities: preparing for summer 2027](https://commonshade.asia/el-nino-and-cities/)
 
 ### Name an owner and set aside the money
 
@@ -585,14 +585,14 @@ Evidence: Measured in a study · Before the season
 
 ## What could a heat-resilient market look like?
 
-Illustrative setting, not a survey of a specific place. These are possibilities to explore, not a guarantee of protection. What works depends on local conditions and the people using the space. [Explore it as a drawing](https://beattheheat.asia/practical/#market) · [Heat in markets and street vending: a market plan, measures and a worksheet](https://beattheheat.asia/market-heat/)
+Illustrative setting, not a survey of a specific place. These are possibilities to explore, not a guarantee of protection. What works depends on local conditions and the people using the space. [Explore it as a drawing](https://commonshade.asia/practical/#market) · [Heat in markets and street vending: a market plan, measures and a worksheet](https://commonshade.asia/market-heat/)
 
 ### Stall canopy: Shade where people trade and wait
 
 - **What could help:** Coverings over stalls, and over the walkways between them, can keep direct sun off vendors and shoppers. The right kind depends on the space: fixed or movable, one stall or shared along a row, and how air moves underneath.
 - **What makes it work:** Agree where it can go, and keep walkways and fire access clear. It works best when vendors help design it, nobody loses their pitch to make room, and someone is named to repair, replace and storm-proof it.
 - **People to involve (suggested roles):** Vendors and their association; The market manager or municipal authority; Whoever installs and maintains it.
-- **Look closer:** [Shade and water in markets, designed with vendors](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Shade options for markets, with rough costs](https://beattheheat.asia/#cool-markets)
+- **Look closer:** [Shade and water in markets, designed with vendors](https://commonshade.asia/practical/#practical-neighbourhoods) · [Shade options for markets, with rough costs](https://commonshade.asia/#cool-markets)
 
 **Evidence** (Measured in a study): Of 721 Delhi street vendors surveyed in April and May 2024, 80% saw fewer customers during heatwaves and 49% lost income. [Greenpeace India and National Hawkers Federation, 2024](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/)
 
@@ -605,7 +605,7 @@ Limits: The survey describes the problem shade responds to in one city; it does 
 - **What could help:** A drinking-water point close to where people trade means vendors need not leave their stall, or spend their earnings, to drink. A tap stand, a refill point or a cooler topped up through the day can all play this role.
 - **What makes it work:** Someone has to keep it supplied, clean and tested, and fix it quickly when it breaks. It works best when it is free or cheap, reachable by people using wheelchairs, and open during trading hours.
 - **People to involve (suggested roles):** The water utility or municipality; The market committee; A named caretaker; Vendors, who know where it is needed.
-- **Look closer:** [Safe water people do not have to buy](https://beattheheat.asia/practical/#practical-work)
+- **Look closer:** [Safe water people do not have to buy](https://commonshade.asia/practical/#practical-work)
 
 **Evidence** (Reported, not evaluated): In Dhaka, the city water utility worked with local NGOs to bring 3,000 water connections into informal settlements through mini-networks joined to the city system. [Agence Française de Développement: improving access to drinking water in Dhaka’s informal settlements](https://www.afd.fr/en/projects/improve-access-drinking-water-dhakas-informal-settlements)
 
@@ -616,7 +616,7 @@ Limits: These are household connections in informal settlements, not a market wa
 - **What could help:** A shaded bench or rest point, with water nearby, gives people somewhere to cool down in the hottest hours. In a market it can serve vendors, porters and shoppers, including older people and people out with children.
 - **What makes it work:** A rest place only helps if people can afford to use it. Vendors may need someone to mind the stall, and porters paid by the load lose money when they stop: breaks and income protection matter as much as the bench.
 - **People to involve (suggested roles):** Market management; Vendor and worker associations; Employers of porters and loaders; Local health services.
-- **Look closer:** [Worker cooling stations](https://beattheheat.asia/practical/#practical-work) · [Income protection when it is too hot to work](https://beattheheat.asia/practical/#practical-work)
+- **Look closer:** [Worker cooling stations](https://commonshade.asia/practical/#practical-work) · [Income protection when it is too hot to work](https://commonshade.asia/practical/#practical-work)
 
 **Evidence** (Reported, not evaluated): The Migrants Resilience Collaborative reported that more than 27,000 workers used its cooling stations in India, Nepal and Bangladesh in one summer. These are the programme’s own figures. [People’s Courage International, 2025](https://www.peoplescourageinternational.org/pdfs/Emergency%20response%20to%20heat%20wave%20crisis%20in%20South%20and%20Southeast%20Asia.pdf)
 
@@ -629,7 +629,7 @@ Limits: These are worker cooling stations and a survey of working hours, not mar
 - **What could help:** Vendors often store goods, eat or live in the buildings around a market. A reflective roof coating, or shade above the roof, can reduce how much heat passes into the rooms below.
 - **What makes it work:** Check the roof type, fire safety, ventilation and who owns the building first. It is fairer when tenants do not face higher rent for the improvement; someone has to pay to recoat it, and heat also comes in through walls and windows.
 - **People to involve (suggested roles):** Building owners and tenants; The municipality; Community groups or contractors who apply and maintain coatings; Funders.
-- **Look closer:** [Cool roofs](https://beattheheat.asia/practical/#practical-homes) · [Roof options for homes, with rough costs](https://beattheheat.asia/#cool-homes)
+- **Look closer:** [Cool roofs](https://commonshade.asia/practical/#practical-homes) · [Roof options for homes, with rough costs](https://commonshade.asia/#cool-homes)
 
 **Evidence** (Measured in a study): In a two-year trial in Burkina Faso, cool roofs lowered indoor temperatures by 1.2–1.7 °C and residents’ heart rates fell; a trial in about 400 Ahmedabad homes began in 2025. [Reuters, via South China Morning Post, 2025](https://www.scmp.com/news/asia/south-asia/article/3301810/indian-slums-get-cool-roofs-beat-summer-heat)
 
@@ -640,7 +640,7 @@ Limits: These are homes, not shops or storerooms, and results may not transfer; 
 - **What could help:** Trees can shade a market’s edges and resting places for decades. A young tree gives little shade at first, so planting now is part of a longer plan, alongside shade people can use this season.
 - **What makes it work:** Secure water and growing space before planting, and pay someone to care for the trees. Plan who benefits: greening works best when it does not push vendors or residents out of the place it improves.
 - **People to involve (suggested roles):** The municipality’s parks or horticulture team; The water department; Market users; Local groups who can care for trees.
-- **Look closer:** [Trees that survive](https://beattheheat.asia/practical/#practical-neighbourhoods)
+- **Look closer:** [Trees that survive](https://commonshade.asia/practical/#practical-neighbourhoods)
 
 **Evidence** (Measured in a study): In one Berlin park more than 500 of 870 new trees died within ten years despite watering: count trees that survive, not saplings planted. [Hansen et al., chapter 10 in Nature-Based Solutions for Cities, 2023](https://doi.org/10.4337/9781800376762)
 
@@ -651,7 +651,7 @@ Limits: A European park, not an Asian market: it shows why water and care decide
 - **What could help:** Vendors already adapt: many trade early and late and rest at midday. Support can build on that, with trading hours that allow it, a small grant for shade or water storage, and cash that arrives when heat makes trading impossible.
 - **What makes it work:** Ask vendors first. Their hours, earnings, transport and care for children shape what they can use. Support works when money arrives quickly and vendors have a say through their associations.
 - **People to involve (suggested roles):** Vendors and their associations; The municipality and market management; Microfinance groups or insurers; Social protection agencies.
-- **Look closer:** [Paying for protection](https://beattheheat.asia/finance/) · [Income protection when it is too hot to work](https://beattheheat.asia/practical/#practical-work)
+- **Look closer:** [Paying for protection](https://commonshade.asia/finance/) · [Income protection when it is too hot to work](https://commonshade.asia/practical/#practical-work)
 
 **Evidence** (Reported, not evaluated): In Rewa, Madhya Pradesh, a ₹5,000 grant let a fruit and vegetable seller buy a large umbrella for himself and his produce, and a way to keep drinking water on his cart. [AIDMI, southasiadisasters.net Issue 228, 2026](https://www.preventionweb.net/publication/documents-and-publications/small-heat-resilience-measures-big-impact-small-towns-and)
 
@@ -661,7 +661,7 @@ Limits: Individual accounts gathered by one organisation in Indian towns and cit
 
 ## A week in the heat: an exercise
 
-On its own page, follow one worker’s money through a heatwave week, build a package of protection, then test it: money arriving late, insurance that does not trigger, falling ill without being admitted, water or power failing, missing ID, donor money ending. A measure counts only when the person can actually use it. [Open the exercise](https://beattheheat.asia/a-week-in-the-heat/)
+On its own page, follow one worker’s money through a heatwave week, build a package of protection, then test it: money arriving late, insurance that does not trigger, falling ill without being admitted, water or power failing, missing ID, donor money ending. A measure counts only when the person can actually use it. [Open the exercise](https://commonshade.asia/a-week-in-the-heat/)
 
 ### India
 
@@ -784,4 +784,4 @@ Every worker here is a composite, not a real person. The numbers are examples in
 - A heat insurance pilot for construction workers paid hospital cash only after a minimum stay of 48 hours. [People’s Courage International, 2025](https://www.peoplescourageinternational.org/pdfs/Emergency%20response%20to%20heat%20wave%20crisis%20in%20South%20and%20Southeast%20Asia.pdf)
 
 ---
-Human edition: https://beattheheat.asia/practical-actions/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/practical-actions/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

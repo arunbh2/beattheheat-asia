@@ -1,5 +1,5 @@
 Title: W12 What are we asking for? · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w12/
+Address: https://commonshade.asia/fund/heat-finance-lab/weeks/w12/
 Updated: 2026-12-16
 Licence: CC BY 4.0
 
@@ -13,7 +13,7 @@ Present a proposition, model, memo, pitch, risk register, delivery plan and veri
 
 Educational pilot. No independent professional review has taken place yet. Educational material, not financial, tax or legal advice. Illustrative figures are not prices, benchmarks or lender terms. Real decisions need local review.
 
-In person · 90 minutes of instruction and 210 of application · Practice case: [Heat-resilient municipal markets](https://beattheheat.asia/fund/heat-finance-lab/cases/market/) · Gate 4
+In person · 90 minutes of instruction and 210 of application · Practice case: [Heat-resilient municipal markets](https://commonshade.asia/fund/heat-finance-lab/cases/market/) · Gate 4
 
 ## Understand it
 
@@ -41,13 +41,13 @@ The measure is a defended decision. Stopping a project that cannot keep working 
 
 **Predict first:** Predict which section of your memo a practitioner reads first.
 
-**Then run it:** Open Downloads and preview the proposition for your project. [Open the market case](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=market)
+**Then run it:** Open Downloads and preview the proposition for your project. [Open the market case](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=market)
 
 **Reverse one assumption:** Remove one section and see what the preview marks as missing.
 
 ## Apply it elsewhere
 
-Prepare the full set for your own project. [Open a clean project](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
+Prepare the full set for your own project. [Open a clean project](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
 
 What changes:
 
@@ -107,4 +107,4 @@ Independent work: Memo, proposition and pitch | application | 90 | Gate 4 set | 
 Reflection and follow-up: Which decision changed; 30 and 90 day follow-up plan; optional clean air extension | application | 60 | Reflection | L, F |
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/weeks/w12/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/weeks/w12/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -6,15 +6,16 @@
    Every outside link is checked first on GitHub (tools/check-links.js); research/2026-10/link-status.json records the
    result, and links that failed are left out. Amounts of different kinds are never added together.
    Run by tools/build-static.js, or alone: node tools/build-economy.js */
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path"), vm = require("vm");
-const ROOT = path.join(__dirname, ".."), R = path.join(ROOT, "research", "2026-10"), E = path.join(R, "economy"), SITE = "https://beattheheat.asia";
+const ROOT = path.join(__dirname, ".."), R = path.join(ROOT, "research", "2026-10"), E = path.join(R, "economy"), SITE = require("./site-origin.js").SITE;
 const INC = require("./economy-inclusion-text.js");   // who carries the cost: gender, disability and inclusion
 const PL = require("./economy-plain.js");
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") + ";Object.assign(this,{EVIDENCE_STATUS,INSTITUTIONS,LEVERS,LOOPS,LOOP_GROUPS,ACTION_SETTINGS})", ctx);
 const D = ctx, J = f => JSON.parse(fs.readFileSync(path.join(E, f), "utf8"));
 const STATUS = fs.existsSync(path.join(R, "link-status.json")) ? JSON.parse(fs.readFileSync(path.join(R, "link-status.json"), "utf8")) : {};
-const live = u => !!u && /^https?:/.test(u) && STATUS[u] !== "FAIL" && !/^https?:\/\/(www\.)?beattheheat\.asia/.test(u);
+const live = u => !!u && /^https?:/.test(u) && STATUS[u] !== "FAIL" && !new RegExp(String.raw`^https?:\/\/(www\.)?${ORIGIN.OWN_RE}`).test(u);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const ext = (u, l) => live(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l || u)}<span class="visually-hidden"> (opens in a new tab)</span>&nbsp;<span aria-hidden="true">↗</span></a>` : "";
 const loopById = Object.fromEntries(D.LOOPS.map(l => [l.id, l]));
@@ -417,11 +418,11 @@ const FLOW_JS = `<script>window.FL=${JSON.stringify({ d: FDATA, m: FMETA }).repl
 
 // ---- write the pages ----
 const write = (slug, title, desc, body, script = "") => { const dir = path.join(ROOT, slug); fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(path.join(dir, "index.html"), page({ slug, title, desc, body, script })); };
-write("heat-economy", "The heat economy", "Businesses, funding and ideas that protect people from heat in Asia, and what to ask before you buy, fund or start something.", overview);
+write("heat-economy", "The heat economy", "Businesses, funding and ideas that protect people from heat, and what to ask before you buy, fund or start something.", overview);
 write("heat-economy/flows", "Follow the money", `Where funding for heat protection comes from and where it reaches: ${FDATA.length} pieces of traced funding, followed from who gave them to the cycles they could help break.`, flows, FLOW_JS);
 write("heat-economy/money", "Funding and support for protection from heat", `The funding landscape and access routes, open calls and careers, plus ${N.inv} funders and investors, ${N.traced} pieces of funding traced and ${N.prog} accelerators, prizes and challenges in protection from extreme heat.`, money, FILTER("he-count", "funders and programmes") + FUND.LAND_JS);
 write("heat-economy/opportunities", "Ideas for businesses and services that protect people from heat", `${N.opp} ideas for businesses and services, one or more for each vicious cycle of extreme heat: who could pay, who it helps, what needs to be in place.`, opportunities, FILTER("he-count", "ideas"));
-// "Where heat's costs land": the heat economy model (tools/heat-economy.js), Phase 1 of briefs/heat-economy-1000x-prompt.md
+// "Where heat's costs land": the heat economy model (tools/heat-economy.js), Phase 1
 const HXT = require("./heat-economy-text.js"), HXN = require("./heat-economy.js").load().public.length;
 const costsLand = shell("where-costs-land", "The heat economy · " + HXT.short, "Where heat's costs <br>land.", HXT.lede, require("./build-heat-economy.js").body(esc), "");
 write("heat-economy/where-costs-land", HXT.title, `${HXT.lede.split(". ")[0]}. ${HXN} checked records, each read for where a cost first falls, where it ends up and whether anyone counts it.`, costsLand);

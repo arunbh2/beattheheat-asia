@@ -1,11 +1,11 @@
 Title: Local ways of passing on heat warnings: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/family/local-warning/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/family/local-warning/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Village and community channels that turn an official warning into local action. Reach depends on who has phones and who is in the group.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/) · Family
+[Living Knowledge](https://commonshade.asia/living-knowledge/) · Family
 
 # Local ways of passing on heat warnings
 
@@ -15,7 +15,7 @@ One idea, many placesA family groups local versions of one idea so places can le
 
 ## Compared across places
 
-- Analogue [Hearing heat warnings through neighbours in Ahmedabad's slums](https://beattheheat.asia/living-knowledge/neighbour-warnings/) and [Village information groups that pass on heat alerts](https://beattheheat.asia/living-knowledge/village-alert-group/)**What matches:** Both carry an official heat warning the last step to households through local relationships.
+- Analogue [Hearing heat warnings through neighbours in Ahmedabad's slums](https://commonshade.asia/living-knowledge/neighbour-warnings/) and [Village information groups that pass on heat alerts](https://commonshade.asia/living-knowledge/village-alert-group/)**What matches:** Both carry an official heat warning the last step to households through local relationships.
 
 **What differs:** Word of mouth among neighbours in Ahmedabad's slums, measured in a survey; a village council's phone group in Jodhpur district, described in interviews. The phone group misses people without smartphones; word of mouth can miss isolated or newly arrived households.
 
@@ -23,7 +23,7 @@ One idea, many placesA family groups local versions of one idea so places can le
 
 Common Shade's comparison of the two records' own fields and sources.
 
-- Analogue [Hearing about heat through official channels, social media and local authorities in central Viet Nam](https://beattheheat.asia/living-knowledge/central-vn-heat-info/) and [Hearing heat warnings through neighbours in Ahmedabad's slums](https://beattheheat.asia/living-knowledge/neighbour-warnings/)**What matches:** Both describe how people hear about heat through more than one channel, official and informal.
+- Analogue [Hearing about heat through official channels, social media and local authorities in central Viet Nam](https://commonshade.asia/living-knowledge/central-vn-heat-info/) and [Hearing heat warnings through neighbours in Ahmedabad's slums](https://commonshade.asia/living-knowledge/neighbour-warnings/)**What matches:** Both describe how people hear about heat through more than one channel, official and informal.
 
 **What differs:** Central Viet Nam's respondents used official agencies, social media and local authorities, and many lacked access; in Ahmedabad's slums, more households heard warnings from other people than from the media. The Vietnamese study links several channels to lower costs of illness; the Ahmedabad study counts channels only.
 
@@ -33,9 +33,9 @@ Common Shade's comparison of the two records' own fields and sources.
 
 ## Where to go next
 
-- What applies to a workplace in heat?[Read the workplace heat law guide](https://beattheheat.asia/act/workplace-heat-law/)
+- What applies to a workplace in heat?[Read the workplace heat law guide](https://commonshade.asia/act/workplace-heat-law/)
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/family/local-warning/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/family/local-warning/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

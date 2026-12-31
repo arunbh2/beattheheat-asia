@@ -1,5 +1,5 @@
 // Common Shade: the lines every organisation wave reads into existing pages, in wave order, so each page module asks
-// one place for them (briefs/heat-organisations-wave-3-prompt.md, section 2). Each wave's claims.js exports `on(page)`;
+// one place for them. Each wave's claims.js exports `on(page)`;
 // a line joins a list a page already has, by `page` and `at`, and shows only when found() in tools/source-gate.js
 // confirms every term it names. A new wave adds its claims file to WAVES and touches no page module.
 //   wave 1: research/2026-12/five-orgs (batch 2026-12-five-orgs-heat)
@@ -11,6 +11,10 @@
 //   st: research/2026-12/study-updates (batch 2026-12-study-updates), studies read through /ingest-study
 //   p6: research/2026-12/phase-63 (batch 2026-12-phase-63), the C40 Knowledge Hub and seven groups of institutions;
 //       its "check-<id>" lines stand inside the printable checks (tools/build-heat-checks.js), not in a page's list
+//   uh: research/2026-12/urban-heat-originals (batch 2026-12-urban-heat-originals), original publications on urban heat;
+//       only its "home" and "food-and-agriculture" lines join a list here, the rest are blocks in tools/urban-heat-text.js
+//   ct: research/2026-12/city-heat-levels (batch 2026-12-city-heat-levels), Red Cross and Red Crescent publications on acting
+//       early in cities; only its "cooling-spaces" lines join a list here, the rest are blocks in tools/city-heat-levels-text.js
 "use strict";
 // `typed`: the wave's health-equity keys are already written into tools/build-health-equity.js by hand; later waves
 // are added there from `later()`, which keeps only lines whose terms were found, so a held line never enters a page's
@@ -26,6 +30,8 @@ const WAVES = [
   { id: "f3", claims: require("../research/2026-12/heat-orgs-3f/claims.js") },
   { id: "st", claims: require("../research/2026-12/study-updates/claims.js") },
   { id: "p6", claims: require("../research/2026-12/phase-63/claims.js") },
+  { id: "uh", claims: require("../research/2026-12/urban-heat-originals/claims.js") },
+  { id: "ct", claims: require("../research/2026-12/city-heat-levels/claims.js") },
 ];
 const on = page => WAVES.flatMap(w => w.claims.on(page));
 const later = page => WAVES.filter(w => !w.typed).flatMap(w => w.claims.on(page)).filter(l => G.found(l.src, l.terms));

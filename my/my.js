@@ -217,11 +217,11 @@
   // ---- the week ----
   function weekModel(m) {
     var items = [];
-    m.followups.forEach(function (f) { if (f.group) items.push({ group: f.group, date: f.date, private: true, plain: "A funding follow-up from your plan", text: "Funding follow-up: " + (f.decision || "no decision written yet"), href: "https://beattheheat.asia/plan/#plan-fin" }); });
+    m.followups.forEach(function (f) { if (f.group) items.push({ group: f.group, date: f.date, private: true, plain: "A funding follow-up from your plan", text: "Funding follow-up: " + (f.decision || "no decision written yet"), href: "https://commonshade.asia/plan/#plan-fin" }); });
     m.items.forEach(function (i) {
       if (i.state !== "ok") return;
-      if (i.type === "opportunity" && i.rec.deadline && M.civil(i.rec.deadline.date)) { var g = M.group(i.rec.deadline.date, TODAY); if (g && g !== "overdue") items.push({ group: g, date: i.rec.deadline.date, text: "Deadline: " + i.title, plain: "Deadline: " + i.title, href: "https://beattheheat.asia" + i.href }); }
-      if (i.type === "signal" && M.civil(i.rec.review_due)) { var g2 = M.group(i.rec.review_due, TODAY); if (g2 && g2 !== "overdue") items.push({ group: g2, date: i.rec.review_due, text: "Common Shade's next check: " + i.title, plain: "Common Shade's next check: " + i.title, href: "https://beattheheat.asia" + i.href }); }
+      if (i.type === "opportunity" && i.rec.deadline && M.civil(i.rec.deadline.date)) { var g = M.group(i.rec.deadline.date, TODAY); if (g && g !== "overdue") items.push({ group: g, date: i.rec.deadline.date, text: "Deadline: " + i.title, plain: "Deadline: " + i.title, href: "https://commonshade.asia" + i.href }); }
+      if (i.type === "signal" && M.civil(i.rec.review_due)) { var g2 = M.group(i.rec.review_due, TODAY); if (g2 && g2 !== "overdue") items.push({ group: g2, date: i.rec.review_due, text: "Common Shade's next check: " + i.title, plain: "Common Shade's next check: " + i.title, href: "https://commonshade.asia" + i.href }); }
     });
     items.sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
     return { from: TODAY, to: M.plus(TODAY, 6), items: items, changes: m.changes.length, unchecked: m.unchecked };
@@ -244,7 +244,7 @@
   // ---- run ----
   function render() {
     var saved = read();
-    ["#work", "#changes", "#saved", "#week", "#manage", "#transfer"].forEach(function (s) { show(s, true); });
+    ["#work", "#changes", "#saved", "#week", "#manage", "#backup", "#transfer"].forEach(function (s) { show(s, true); });
     if (!canStore) { $("[data-my-work]").innerHTML = '<p class="my-row my-row--warn">This browser is not letting the page read what was saved (storage is blocked, for example in some private windows). Nothing is lost on Common Shade\'s side, since nothing is kept there. ' + retry() + "</p>"; show("[data-my-first]", true); return Promise.resolve(); }
     src = {}; loads = { projection: null, opps: null, signals: null };
     renderWork({ followups: (ps.due || []).map(function (d) { return { date: d.reviewOn, group: M.group(d.reviewOn, TODAY), decision: d.decision }; }) });
@@ -297,8 +297,8 @@
     if (t.hasAttribute("data-my-week-go")) { openWeek(true); history.replaceState(null, "", "#week"); return; }
     if (t.hasAttribute("data-my-print")) { document.documentElement.classList.add("my-printing"); window.print(); setTimeout(function () { document.documentElement.classList.remove("my-printing"); }, 500); return; }
     if (t.hasAttribute("data-my-copy")) { var txt = $("[data-my-week-out]").getAttribute("data-text") || "", ws = $("[data-my-week-status]");
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { ws.textContent = "Copied."; }, function () { ws.textContent = "This browser did not allow copying. Select the note and copy it by hand."; });
-      else ws.textContent = "This browser did not allow copying. Select the note and copy it by hand."; return; }
+      (window.CSCopy ? CSCopy(txt) : Promise.reject()).then(function () { ws.textContent = "Copied."; }, function () { ws.textContent = "This browser did not allow copying. Select the note and copy it by hand."; });
+      return; }
     if (t.hasAttribute("data-my-export")) { exportRefs(); return; }
     if (t.hasAttribute("data-my-add")) { mergeImport(); return; }
     if (t.hasAttribute("data-my-cancel")) { pending = null; show("[data-my-preview]", false); $("[data-my-transfer-status]").textContent = "Nothing was added."; return; }
@@ -341,6 +341,16 @@
     render().then(function () { $("[data-my-transfer-status]").textContent = "Added " + (n === 1 ? "one reference." : n + " references.") + (full ? " " + (full === 1 ? "One search was" : full + " searches were") + " not added: the opportunities page keeps ten saved searches at most." : ""); });
   }
 
+  // the backup's two scripts load only as a reader nears that part, so the page stays light for everyone else
+  (function () {
+    var box = document.querySelector("[data-backup]"), begun = false; if (!box) return;
+    function add(src, then) { var s = document.createElement("script"); s.src = src; if (then) s.onload = then; s.onerror = function () { begun = false; var t = box.querySelector("[data-backup-status]"); if (t) t.textContent = "The backup did not load. Check the connection, then reload this page."; }; document.head.appendChild(s); }
+    function load() { if (begun) return; begun = true; add(box.getAttribute("data-core"), function () { add(box.getAttribute("data-ui")); }); }
+    if (location.hash === "#backup" || !("IntersectionObserver" in window)) return load();
+    var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); load(); } }, { rootMargin: "800px 0px" });
+    io.observe(box.parentNode);
+  })();
+  window.addEventListener("cs-restored", function () { render(); });   // a backup was put back (my/backup-ui.js)
   window.addEventListener("storage", function (e) { if (!e.key || /^(cs-my-v1|bth-plan-v1|cs-opp-saved|cs-opp-searches|cs-signals-saved|cs-path|cs-national-workbook|cs-heat-assessment-v1)$/.test(e.key)) render(); });
   // the week is read afresh each time it is asked for, so it never shows what was saved before another change in this tab
   window.addEventListener("hashchange", function () { if (location.hash === "#week") render().then(function () { openWeek(true); }); });

@@ -1,6 +1,6 @@
 Title: Bangkok: who is doing what about heat?
-Address: https://beattheheat.asia/cities/bangkok/who-is-doing-what/
-Updated: 2026-10-01
+Address: https://commonshade.asia/cities/bangkok/who-is-doing-what/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Who is working on heat in Bangkok, what they are doing, what can be used and what is still only planned: 7 activities and open questions, each checked against its source.
@@ -23,7 +23,7 @@ A city teamThe worker survey lists what the warnings and centres miss for people
 
 A funderThe joint report notes measures the city has started (a Heat Action Plan, alerts and greening) and suggests further short-term steps. [Shaping a Cooler Bangkok (World Bank and city report)](#bk-wb)
 
-Also on Common Shade: [Bangkok: heat today, heat over time and plans](https://beattheheat.asia/cities/bangkok/) · [Organisations working on extreme heat](https://beattheheat.asia/heat-network/) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/) · [Signals](https://beattheheat.asia/signals/)
+Also on Common Shade: [Bangkok: heat today, heat over time and plans](https://commonshade.asia/cities/bangkok/) · [Organisations working on extreme heat](https://commonshade.asia/heat-network/) · [Heat Tool Finder](https://commonshade.asia/heat-tools/) · [Signals](https://commonshade.asia/signals/)
 
 ## Who is doing what
 
@@ -359,7 +359,7 @@ Published Shaping a Cooler Bangkok with the city in March 2025.
 
 Activities: [Shaping a Cooler Bangkok (World Bank and city report)](#bk-wb)
 
-[Website](https://www.worldbank.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=World%20Bank)
+[Website](https://www.worldbank.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=World%20Bank)
 
 Sources: [World Bank: World Bank and Bangkok Metropolitan Administration highlight ways to strengthen resilience amid rising heat crisis, 2025](https://www.worldbank.org/en/news/press-release/2025/03/26/world-bank-and-bangkok-metropolitan-administration-highlight-ways-to-strengthen-resilience-amid-rising-heat-crisis) · [World Bank: Shaping a Cooler Bangkok: Tackling Urban Heat for a More Livable City, 2025](https://www.worldbank.org/en/country/thailand/publication/shaping-a-cooler-bangkok-tackling-urban-heat-for-a-more-livable-city)
 
@@ -373,7 +373,7 @@ Partner in the 2026 Integrated and Evidence-Based Heat Health Action Plan.
 
 Activities: [Heat health action plan, to be developed](#bk-hhap)
 
-[Website](https://www.ait.ac.th/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Asian%20Institute%20of%20Technology)
+[Website](https://www.ait.ac.th/) · [In the heat network](https://commonshade.asia/heat-network/?q=Asian%20Institute%20of%20Technology)
 
 Sources: [The Nation (Thailand), press release: Bangkok heat health action plan with the Asian Institute of Technology, 2026](https://www.nationthailand.com/pr-news/40071201)
 
@@ -387,7 +387,7 @@ Its Partnership for Healthy Cities supports the heat health action plan.
 
 Activities: [Heat health action plan, to be developed](#bk-hhap)
 
-[Website](https://www.vitalstrategies.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Vital%20Strategies%20(Partnership%20for%20Healthy%20Cities))
+[Website](https://www.vitalstrategies.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=Vital%20Strategies%20(Partnership%20for%20Healthy%20Cities))
 
 Sources: [The Nation (Thailand), press release: Bangkok heat health action plan with the Asian Institute of Technology, 2026](https://www.nationthailand.com/pr-news/40071201)
 
@@ -401,7 +401,7 @@ Surveyed home-based workers and street vendors with WIEGO and developed heat-hea
 
 Activities: [Heat and informal workers: survey and guidelines](#bk-workers)
 
-[Website](https://homenetthailand.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=HomeNet%20Thailand)
+[Website](https://homenetthailand.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=HomeNet%20Thailand)
 
 Sources: [WIEGO: Climate Change and Heat Stress: Impacts on Home-Based Workers and Street Vendors in Bangkok, Thailand, 2025](https://www.wiego.org/research-library-publications/climate-change-and-heat-stress-impacts-bangkok-thailand/) · [WIEGO and HomeNet Thailand: Too Hot to Work: Heat Impacts on Home-Based Workers and Street Vendors in Bangkok, 2025](https://www.wiego.org/wp-content/uploads/2025/11/Too-Hot-to-Work-Heat-Impacts-on-Home-Based-Workers-and-Street-Vendors-in-Bangkok.pdf)
 
@@ -415,7 +415,7 @@ Research partner on the Bangkok worker survey and policy brief.
 
 Activities: [Heat and informal workers: survey and guidelines](#bk-workers)
 
-[Website](https://www.wiego.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Women%20in%20Informal%20Employment%3A%20Globalizing%20and%20Organizing%20(WIEGO))
+[Website](https://www.wiego.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=Women%20in%20Informal%20Employment%3A%20Globalizing%20and%20Organizing%20(WIEGO))
 
 Sources: [WIEGO: Climate Change and Heat Stress: Impacts on Home-Based Workers and Street Vendors in Bangkok, Thailand, 2025](https://www.wiego.org/research-library-publications/climate-change-and-heat-stress-impacts-bangkok-thailand/) · [WIEGO and HomeNet Thailand: Too Hot to Work: Heat Impacts on Home-Based Workers and Street Vendors in Bangkok, 2025](https://www.wiego.org/wp-content/uploads/2025/11/Too-Hot-to-Work-Heat-Impacts-on-Home-Based-Workers-and-Street-Vendors-in-Bangkok.pdf)
 
@@ -433,7 +433,7 @@ Not known
 
 - Whether an insurance product has been offered to Bangkok workers.
 
-[Website](https://www.undp.org/thailand) · [In the heat network](https://beattheheat.asia/heat-network/?q=United%20Nations%20Development%20Programme%20(UNDP))
+[Website](https://www.undp.org/thailand) · [In the heat network](https://commonshade.asia/heat-network/?q=United%20Nations%20Development%20Programme%20(UNDP))
 
 ### Atlantic Council Climate Resilience Center (formerly Arsht-Rock)
 
@@ -445,7 +445,7 @@ Estimated heat's cost to Bangkok's labour productivity in a 2022 report.
 
 Activities: [Estimate of heat's cost to labour](#bk-cost)
 
-[Website](https://onebillionresilient.org/) · [In the heat network](https://beattheheat.asia/heat-network/?q=Atlantic%20Council%20Climate%20Resilience%20Center%20(formerly%20Arsht-Rock))
+[Website](https://onebillionresilient.org/) · [In the heat network](https://commonshade.asia/heat-network/?q=Atlantic%20Council%20Climate%20Resilience%20Center%20(formerly%20Arsht-Rock))
 
 Sources: [Arsht-Rockefeller Foundation Resilience Center: Hot Cities, Chilled Economies: Bangkok, Thailand, 2022](https://onebillionresilient.org/hot-cities-chilled-economies-bangkok/)
 
@@ -453,7 +453,7 @@ Sources: [Arsht-Rockefeller Foundation Resilience Center: Hot Cities, Chilled Ec
 
 Public bodies with responsibilities that touch heat in the city, under their current names. Older names are kept for older records.
 
-- **Bangkok Metropolitan Administration** (BMA): Runs the 2026 heat plan, the four-level warning, cooling centres, relief points and tree planting. [In the heat network](https://beattheheat.asia/heat-network/?q=Bangkok%20Metropolitan%20Administration)
+- **Bangkok Metropolitan Administration** (BMA): Runs the 2026 heat plan, the four-level warning, cooling centres, relief points and tree planting. [In the heat network](https://commonshade.asia/heat-network/?q=Bangkok%20Metropolitan%20Administration)
 - **Department of Disease Control, Ministry of Public Health** (DDC): Records heat-related deaths nationally; the city's warning follows the health ministry's guidelines.
 
 Sources: [The Nation (Thailand): Bangkok launches heat management plan for 2026 with 379 risk zones, 2026](https://www.nationthailand.com/thailand/bangkok/40062234) · [The Star (Asia News Network): Bangkok's cooling centres draw 59,000 visitors in two weeks amid extreme heat, 2026](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/07/bangkoks-cooling-centres-draw-59000-visitors-in-two-weeks-amid-extreme-heat) · [Mongabay: As tree planting gathers pace in Bangkok, urban green spaces still under threat, 2025](https://news.mongabay.com/2025/06/as-tree-planting-gathers-pace-in-bangkok-urban-green-spaces-still-under-threat/) · [The Star (Asia News Network): Thailand warns of heatstroke risk amid hot season after 21 deaths recorded in 2025, 2026](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/16/thailand-warns-of-heatstroke-risk-amid-hot-season-after-21-deaths-recorded-in-2025)
@@ -483,15 +483,15 @@ These rest on a claim the source check did not confirm, so they are not shown ab
 
 Organisations and activities identified in public sources, read on 9 December 2026. It is not a complete list of everyone working on heat in Bangkok, and no organisation was contacted.
 
-19 of 20 claims passed the source check, last run 9 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
+19 of 20 claims passed the source check, last run 21 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
 
-Sources were found by web search in English, following the research playbook in plan-2026-12.md; local-language sources were searched only in part. Where a source could not be read, nothing rests on it. Thailand's national count of heat-related deaths is shown as context, not as a Bangkok figure.
+Sources were found by web search in English; local-language sources were searched only in part. Where a source could not be read, nothing rests on it. Thailand's national count of heat-related deaths is shown as context, not as a Bangkok figure.
 
-The research matrix and the claims are published as files: [research matrix](https://beattheheat.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://beattheheat.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://beattheheat.asia/research/2026-11/city-ecosystems/confirmed.json).
+The research matrix and the claims are published as files: [research matrix](https://commonshade.asia/research/2026-11/city-ecosystems/matrix.md) · [claims](https://commonshade.asia/research/2026-11/city-ecosystems/claims.json) · [confirmed claims](https://commonshade.asia/research/2026-11/city-ecosystems/confirmed.json).
 
 ### Correct or add to this profile
 
-Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://beattheheat.asia/corrections/) · [Join Common Shade](https://beattheheat.asia/join/)
+Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://commonshade.asia/corrections/) · [Join Common Shade](https://commonshade.asia/join/)
 
 ---
-Human edition: https://beattheheat.asia/cities/bangkok/who-is-doing-what/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/bangkok/who-is-doing-what/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

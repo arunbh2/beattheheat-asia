@@ -18,6 +18,7 @@
 //   8. no request for the library index, the capabilities file or the story on a normal visit
 // python3 -m http.server 8765, then  node tools/check-home-opening-ui.js [--base http://localhost:8765]
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const { chromium } = require("playwright");
 const a = process.argv.slice(2), BASE = (a.includes("--base") ? a[a.indexOf("--base") + 1] : "http://localhost:8765").replace(/\/$/, "");
 const SECRET = "QZXW synthetic saved place 7731";
@@ -30,7 +31,7 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
   const page = async (w, h, init) => {
     const ctx = await b.newContext({ viewport: { width: w, height: h }, hasTouch: w < 960 });
     await quiet(ctx); if (init) await ctx.addInitScript(init);
-    await ctx.route(BASE.includes("localhost") ? /^https?:\/\/(?!localhost|127\.0\.0\.1)/ : /^https?:\/\/(?!beattheheat\.asia)/, r => r.abort());
+    await ctx.route(BASE.includes("localhost") ? /^https?:\/\/(?!localhost|127\.0\.0\.1)/ : new RegExp(String.raw`^https?:\/\/(?!${ORIGIN.OWN_RE})`), r => r.abort());
     const p = await ctx.newPage();
     p.on("pageerror", e => errs.push(`${p.url()}: ${e.message}`));
     p.on("request", r => reqs.push(r.url() + " " + (r.postData() || "")));

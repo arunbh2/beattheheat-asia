@@ -1,6 +1,6 @@
 Title: Bangladesh: heat resilience, stage by stage | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/stage-by-stage-bangladesh/
-Updated: 2026-12-09
+Address: https://commonshade.asia/print/stage-by-stage-bangladesh/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > Five questions a national heat plan answers, read from Common Shade's checked records for Bangladesh. Nothing here scores or ranks a country. Where a line reads "Not found in the sources read", it describes the records read, not the country.
@@ -53,7 +53,7 @@ The 2024 nationwide heatwave early actions reached 4,000 households with BDT 500
 **Which external sources are open, and on what conditions?** | Found | The Red Crescent's heatwave early action protocol carried 499,930 Swiss francs when it was activated in April 2024. [6] |
 **Which planning and budget steps come before public money is committed?** | Not found in the sources read | |
 
-**What was read** (2026-12-09): Sources Common Shade had already checked that name Bangladesh (health, labour, anticipatory action, city records and public finance), the Bangladesh Meteorological Department's heat wave warnings page, the National Cooling Plan and the national building code's energy chapter. Not a full review of laws, rules or budgets. Nothing here compares, scores or ranks countries, and nothing is advice. Turn this into budget lines: the national workbook: beattheheat.asia/plan/national/
+**What was read** (2026-12-09): Sources Common Shade had already checked that name Bangladesh (health, labour, anticipatory action, city records and public finance), the Bangladesh Meteorological Department's heat wave warnings page, the National Cooling Plan and the national building code's energy chapter. Not a full review of laws, rules or budgets. Nothing here compares, scores or ranks countries, and nothing is advice. Turn this into budget lines: the national workbook: commonshade.asia/plan/national/
 
 ## Sources
 
@@ -71,13 +71,13 @@ The 2024 nationwide heatwave early actions reached 4,000 households with BDT 500
 - Finance Division, Ministry of Finance, Bangladesh, 2025: Climate Financing for Sustainable Development: Budget Report 2025-26 (8th Edition). [objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf)
 - Transparency International Bangladesh (TIB), 2025: Executive Summary on Climate Finance Governance in Bangladesh. [ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf](https://www.ti-bangladesh.org/images/2025/report/cfg/Executive-Summary-on-Climate-Finance-Governance-in-Bangladesh-En.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/countries/bangladesh/#stage-by-stage
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/countries/bangladesh/#stage-by-stage
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/countries/bangladesh/#stage-by-stage
+commonshade.asia/countries/bangladesh/#stage-by-stage
 
 ---
-Human edition: https://beattheheat.asia/print/stage-by-stage-bangladesh/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/stage-by-stage-bangladesh/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

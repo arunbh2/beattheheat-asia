@@ -1,5 +1,5 @@
 Title: How the calculations work · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/methods/
+Address: https://commonshade.asia/fund/heat-finance-lab/methods/
 Updated: 2026-12-16
 Licence: CC BY 4.0
 
@@ -323,4 +323,4 @@ Responses are voluntary. Answer privately or on the anonymous printable form. Fu
 **Tracked alongside completion:** Model errors corrected, Decisions changed, Conditions resolved, Genuine use of the note, Completion.
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/methods/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/methods/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -17,8 +17,218 @@
  ],
  "records": [
   {
+   "id": "sig-india-heat-illness-reporting-2026",
+   "title": "About 61% of India's mapped health facilities sent in heat illness data in 2026",
+   "kind": "Finding",
+   "who": "Ministry of Health and Family Welfare, India (as reported by the press)",
+   "where": "India",
+   "places": "india",
+   "latest_development": "2026-12-22",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-26",
+   "url": "https://commonshade.asia/signals/#sig-india-heat-illness-reporting-2026"
+  },
+  {
+   "id": "sig-indonesia-heat-warning-dashboard-2026",
+   "title": "Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard",
+   "kind": "Commitment",
+   "who": "Indonesian Red Cross (PMI) and BMKG",
+   "where": "Indonesia",
+   "places": "indonesia",
+   "latest_development": "2026-12-19",
+   "furthest_step_with_evidence": "Announced",
+   "evidence_for_that_step": "Reported by secondary sources; original not checked",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-26",
+   "url": "https://commonshade.asia/signals/#sig-indonesia-heat-warning-dashboard-2026"
+  },
+  {
+   "id": "sig-adb-kashf-climate-insurance-2026",
+   "title": "ADB and Kashf Foundation sign a loan package that includes a pilot of weather insurance for women borrowers",
+   "kind": "Commitment",
+   "who": "Asian Development Bank and Kashf Foundation",
+   "where": "Pakistan",
+   "places": "pakistan",
+   "latest_development": "2026-12-17",
+   "furthest_step_with_evidence": "Funded",
+   "evidence_for_that_step": "Checked against an original source",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-26",
+   "url": "https://commonshade.asia/signals/#sig-adb-kashf-climate-insurance-2026"
+  },
+  {
+   "id": "sig-pakistan-heat-rain-study-2026",
+   "title": "In Pakistan, heatwaves followed by extreme rain have become about twice as frequent, a study finds",
+   "kind": "Finding",
+   "who": "Climate Analytics and Weather and Climate Services, Islamabad",
+   "where": "Pakistan",
+   "places": "pakistan",
+   "latest_development": "2026-12-16",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-26",
+   "url": "https://commonshade.asia/signals/#sig-pakistan-heat-rain-study-2026"
+  },
+  {
+   "id": "sig-colombo-outdoor-workers-heat-2026",
+   "title": "In Colombo, many street cleaners and platform riders pay for their own protection from heat",
+   "kind": "Finding",
+   "who": "Centre for a Smart Future",
+   "where": "Colombo, Sri Lanka",
+   "places": "sri-lanka",
+   "latest_development": "2026-12-15",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-26",
+   "url": "https://commonshade.asia/signals/#sig-colombo-outdoor-workers-heat-2026"
+  },
+  {
+   "id": "sig-hcmc-el-nino-directive-2026",
+   "title": "Ho Chi Minh City tells its agencies to prepare water and power for El Niño",
+   "kind": "Commitment",
+   "who": "Ho Chi Minh City People's Committee",
+   "where": "Ho Chi Minh City, Viet Nam",
+   "places": "viet-nam",
+   "latest_development": "2026-12-15",
+   "furthest_step_with_evidence": "Adopted",
+   "evidence_for_that_step": "Reported by secondary sources; original not checked",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-26",
+   "url": "https://commonshade.asia/signals/#sig-hcmc-el-nino-directive-2026"
+  },
+  {
+   "id": "sig-makassar-heat-health-plan-2026",
+   "title": "Makassar works out how a heat-health plan could become city regulation",
+   "kind": "Commitment",
+   "who": "Makassar City Government, with Hasanuddin University, the Ministry of Health and WHO (KATALIS-HEAT)",
+   "where": "Makassar, Indonesia",
+   "places": "indonesia",
+   "latest_development": "2026-12-14",
+   "furthest_step_with_evidence": "Announced",
+   "evidence_for_that_step": "Reported by secondary sources; original not checked",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-26",
+   "url": "https://commonshade.asia/signals/#sig-makassar-heat-health-plan-2026"
+  },
+  {
+   "id": "sig-copernicus-november-2026",
+   "title": "November 2026 was the first month more than 2 °C above pre-industrial levels, Copernicus reports",
+   "kind": "Finding",
+   "who": "Copernicus Climate Change Service (ECMWF)",
+   "where": "Global",
+   "places": "global",
+   "latest_development": "2026-12-09",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-26",
+   "url": "https://commonshade.asia/signals/#sig-copernicus-november-2026"
+  },
+  {
+   "id": "sig-hyderabad-heat-mapping-2027",
+   "title": "Scientists plan to map Hyderabad's hottest localities in summer 2027",
+   "kind": "Commitment",
+   "who": "Indian Institute of Tropical Meteorology",
+   "where": "Hyderabad, India",
+   "places": "india",
+   "latest_development": "2026-12-09",
+   "furthest_step_with_evidence": "Announced",
+   "evidence_for_that_step": "Reported by secondary sources; original not checked",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-26",
+   "url": "https://commonshade.asia/signals/#sig-hyderabad-heat-mapping-2027"
+  },
+  {
+   "id": "sig-india-humid-heat-study-2026",
+   "title": "A study finds India's humid heat rising faster than dry heat",
+   "kind": "Finding",
+   "who": "National Centre for Atmospheric Science and co-authors",
+   "where": "India",
+   "places": "india",
+   "latest_development": "2026-12-08",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-26",
+   "url": "https://commonshade.asia/signals/#sig-india-humid-heat-study-2026"
+  },
+  {
+   "id": "sig-ilo-el-nino-jobs-asia-2026",
+   "title": "ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks",
+   "kind": "Finding",
+   "who": "International Labour Organization",
+   "where": "Asia and the Pacific",
+   "places": "region",
+   "latest_development": "2026-12-04",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-26",
+   "url": "https://commonshade.asia/signals/#sig-ilo-el-nino-jobs-asia-2026"
+  },
+  {
+   "id": "sig-philippines-class-suspension-heat-2026",
+   "title": "The Philippines sets a heat index of 42 °C for suspending in-person classes",
+   "kind": "Commitment",
+   "who": "Department of Education and partner agencies, Philippines",
+   "where": "Philippines",
+   "places": "philippines",
+   "latest_development": "2026-12-04",
+   "furthest_step_with_evidence": "Adopted",
+   "evidence_for_that_step": "Reported by secondary sources; original not checked",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-26",
+   "url": "https://commonshade.asia/signals/#sig-philippines-class-suspension-heat-2026"
+  },
+  {
+   "id": "sig-adb-cambodia-hospitals-heat-2026",
+   "title": "ADB approves a loan for Cambodian hospitals designed for floods and extreme heat",
+   "kind": "Commitment",
+   "who": "Asian Development Bank and the Royal Government of Cambodia",
+   "where": "Six provinces, Cambodia",
+   "places": "cambodia",
+   "latest_development": "2026-12-02",
+   "furthest_step_with_evidence": "Funded",
+   "evidence_for_that_step": "Checked against an original source",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-26",
+   "url": "https://commonshade.asia/signals/#sig-adb-cambodia-hospitals-heat-2026"
+  },
+  {
+   "id": "sig-dhaka-south-heat-plan-2026",
+   "title": "Dhaka South starts work on a heat action plan",
+   "kind": "Commitment",
+   "who": "Dhaka South City Corporation",
+   "where": "Dhaka, Bangladesh",
+   "places": "bangladesh",
+   "latest_development": "2026-12-02",
+   "furthest_step_with_evidence": "Announced",
+   "evidence_for_that_step": "Reported by secondary sources; original not checked",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-26",
+   "url": "https://commonshade.asia/signals/#sig-dhaka-south-heat-plan-2026"
+  },
+  {
+   "id": "sig-eti-bangladesh-garment-heat-2026",
+   "title": "Garment workers in Bangladesh describe heat at work, on the way and at home",
+   "kind": "Finding",
+   "who": "Ethical Trading Initiative (Bangladesh)",
+   "where": "Gazipur, Ashulia and Tongi, Bangladesh",
+   "places": "bangladesh",
+   "latest_development": "2026-12-02",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-26",
+   "url": "https://commonshade.asia/signals/#sig-eti-bangladesh-garment-heat-2026"
+  },
+  {
    "id": "sig-singapore-mandatory-heat-measures-2026",
-   "title": "Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026",
+   "title": "Singapore's mandatory heat stress measures for outdoor work take effect",
    "kind": "Commitment",
    "who": "Ministry of Manpower, Singapore",
    "where": "Singapore",
@@ -27,8 +237,8 @@
    "furthest_step_with_evidence": "Adopted",
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
-   "review_due": "2027-03-11",
-   "url": "https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026"
+   "review_due": "2027-02-26",
+   "url": "https://commonshade.asia/signals/#sig-singapore-mandatory-heat-measures-2026"
   },
   {
    "id": "sig-irri-heat-tolerant-hybrid-rice-2026",
@@ -42,7 +252,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026"
+   "url": "https://commonshade.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026"
   },
   {
    "id": "sig-belem-adaptation-indicators-2025",
@@ -56,7 +266,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-02-26",
-   "url": "https://beattheheat.asia/signals/#sig-belem-adaptation-indicators-2025"
+   "url": "https://commonshade.asia/signals/#sig-belem-adaptation-indicators-2025"
   },
   {
    "id": "sig-cop31-adaptation-fund-2026",
@@ -70,7 +280,7 @@
    "evidence_for_that_step": "Reported by secondary sources; original not checked",
    "next_scheduled_step": "",
    "review_due": "2027-02-26",
-   "url": "https://beattheheat.asia/signals/#sig-cop31-adaptation-fund-2026"
+   "url": "https://commonshade.asia/signals/#sig-cop31-adaptation-fund-2026"
   },
   {
    "id": "sig-accord-heat-stress-pilot-2026",
@@ -78,13 +288,13 @@
    "kind": "Commitment",
    "who": "International Accord for Health and Safety in the Textile and Garment Industry",
    "where": "Bangladesh and Pakistan",
-   "places": "bangladesh",
+   "places": "bangladesh; pakistan",
    "latest_development": "2026-11-18",
    "furthest_step_with_evidence": "Delivered",
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-11",
-   "url": "https://beattheheat.asia/signals/#sig-accord-heat-stress-pilot-2026"
+   "url": "https://commonshade.asia/signals/#sig-accord-heat-stress-pilot-2026"
   },
   {
    "id": "sig-cop31-cooling-ministerial-2026",
@@ -98,7 +308,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-02-11",
-   "url": "https://beattheheat.asia/signals/#sig-cop31-cooling-ministerial-2026"
+   "url": "https://commonshade.asia/signals/#sig-cop31-cooling-ministerial-2026"
   },
   {
    "id": "sig-philippines-heat-stress-advisories-2026",
@@ -112,7 +322,7 @@
    "evidence_for_that_step": "Reported by secondary sources; original not checked",
    "next_scheduled_step": "",
    "review_due": "2027-02-16",
-   "url": "https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026"
+   "url": "https://commonshade.asia/signals/#sig-philippines-heat-stress-advisories-2026"
   },
   {
    "id": "sig-climate-health-funders-coalition-2025",
@@ -126,7 +336,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-05",
-   "url": "https://beattheheat.asia/signals/#sig-climate-health-funders-coalition-2025"
+   "url": "https://commonshade.asia/signals/#sig-climate-health-funders-coalition-2025"
   },
   {
    "id": "sig-cop31-2026",
@@ -140,7 +350,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-11",
-   "url": "https://beattheheat.asia/signals/#sig-cop31-2026"
+   "url": "https://commonshade.asia/signals/#sig-cop31-2026"
   },
   {
    "id": "sig-cop31-air-2026",
@@ -154,7 +364,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-02-11",
-   "url": "https://beattheheat.asia/signals/#sig-cop31-air-2026"
+   "url": "https://commonshade.asia/signals/#sig-cop31-air-2026"
   },
   {
    "id": "sig-el-nino-2026-2027",
@@ -168,7 +378,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-01-15",
-   "url": "https://beattheheat.asia/signals/#sig-el-nino-2026-2027"
+   "url": "https://commonshade.asia/signals/#sig-el-nino-2026-2027"
   },
   {
    "id": "sig-wmo-state-of-climate-2026",
@@ -182,7 +392,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-11",
-   "url": "https://beattheheat.asia/signals/#sig-wmo-state-of-climate-2026"
+   "url": "https://commonshade.asia/signals/#sig-wmo-state-of-climate-2026"
   },
   {
    "id": "sig-who-el-nino-response-2026",
@@ -196,7 +406,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-01-15",
-   "url": "https://beattheheat.asia/signals/#sig-who-el-nino-response-2026"
+   "url": "https://commonshade.asia/signals/#sig-who-el-nino-response-2026"
   },
   {
    "id": "sig-cop31-antalya-compact-2026",
@@ -210,7 +420,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-02-11",
-   "url": "https://beattheheat.asia/signals/#sig-cop31-antalya-compact-2026"
+   "url": "https://commonshade.asia/signals/#sig-cop31-antalya-compact-2026"
   },
   {
    "id": "sig-lancet-countdown-2026",
@@ -224,7 +434,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-11",
-   "url": "https://beattheheat.asia/signals/#sig-lancet-countdown-2026"
+   "url": "https://commonshade.asia/signals/#sig-lancet-countdown-2026"
   },
   {
    "id": "sig-hera-seadrif-heat-insurance-accelerator-2026",
@@ -238,7 +448,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-11",
-   "url": "https://beattheheat.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026"
+   "url": "https://commonshade.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026"
   },
   {
    "id": "sig-sea-heat-health-hub-2026",
@@ -251,8 +461,8 @@
    "furthest_step_with_evidence": "Funded",
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
-   "review_due": "2027-01-16",
-   "url": "https://beattheheat.asia/signals/#sig-sea-heat-health-hub-2026"
+   "review_due": "2027-03-26",
+   "url": "https://commonshade.asia/signals/#sig-sea-heat-health-hub-2026"
   },
   {
    "id": "sig-global-heat-forum-2026",
@@ -265,8 +475,8 @@
    "furthest_step_with_evidence": "",
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
-   "review_due": "2027-02-16",
-   "url": "https://beattheheat.asia/signals/#sig-global-heat-forum-2026"
+   "review_due": "2027-03-26",
+   "url": "https://commonshade.asia/signals/#sig-global-heat-forum-2026"
   },
   {
    "id": "sig-ifrc-heat-warnings-2026",
@@ -280,7 +490,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-11",
-   "url": "https://beattheheat.asia/signals/#sig-ifrc-heat-warnings-2026"
+   "url": "https://commonshade.asia/signals/#sig-ifrc-heat-warnings-2026"
   },
   {
    "id": "sig-my-heat-stress-employer-liability-2026",
@@ -294,7 +504,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-my-heat-stress-employer-liability-2026"
+   "url": "https://commonshade.asia/signals/#sig-my-heat-stress-employer-liability-2026"
   },
   {
    "id": "sig-clinicians-heat-pregnancy-2026",
@@ -302,13 +512,13 @@
    "kind": "Finding",
    "who": "Wellcome (commissioned the survey)",
    "where": "Australia, Brazil, India, the UK and Zimbabwe",
-   "places": "region",
+   "places": "india; region",
    "latest_development": "2026-09",
    "furthest_step_with_evidence": "",
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-11",
-   "url": "https://beattheheat.asia/signals/#sig-clinicians-heat-pregnancy-2026"
+   "url": "https://commonshade.asia/signals/#sig-clinicians-heat-pregnancy-2026"
   },
   {
    "id": "sig-india-heatwave-notified-disaster-2026",
@@ -322,7 +532,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-india-heatwave-notified-disaster-2026"
+   "url": "https://commonshade.asia/signals/#sig-india-heatwave-notified-disaster-2026"
   },
   {
    "id": "sig-eesl-efficient-appliances-2026",
@@ -336,7 +546,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026"
+   "url": "https://commonshade.asia/signals/#sig-eesl-efficient-appliances-2026"
   },
   {
    "id": "sig-india-heatwave-calamity-2026",
@@ -350,7 +560,7 @@
    "evidence_for_that_step": "Not verified: no source passed a content check",
    "next_scheduled_step": "",
    "review_due": "2027-02-16",
-   "url": "https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026"
+   "url": "https://commonshade.asia/signals/#sig-india-heatwave-calamity-2026"
   },
   {
    "id": "sig-world-bank-livable-future-2026",
@@ -364,7 +574,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-05-16",
-   "url": "https://beattheheat.asia/signals/#sig-world-bank-livable-future-2026"
+   "url": "https://commonshade.asia/signals/#sig-world-bank-livable-future-2026"
   },
   {
    "id": "sig-bengaluru-heat-resilience-2026",
@@ -378,7 +588,7 @@
    "evidence_for_that_step": "Reported by secondary sources; original not checked",
    "next_scheduled_step": "",
    "review_due": "2027-02-28",
-   "url": "https://beattheheat.asia/signals/#sig-bengaluru-heat-resilience-2026"
+   "url": "https://commonshade.asia/signals/#sig-bengaluru-heat-resilience-2026"
   },
   {
    "id": "sig-korea-heat-emergency-warning-2026",
@@ -392,7 +602,7 @@
    "evidence_for_that_step": "Reported by secondary sources; original not checked",
    "next_scheduled_step": "",
    "review_due": "2027-02-16",
-   "url": "https://beattheheat.asia/signals/#sig-korea-heat-emergency-warning-2026"
+   "url": "https://commonshade.asia/signals/#sig-korea-heat-emergency-warning-2026"
   },
   {
    "id": "sig-ace-asean-ac-green-procurement-2026",
@@ -406,7 +616,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026"
+   "url": "https://commonshade.asia/signals/#sig-ace-asean-ac-green-procurement-2026"
   },
   {
    "id": "sig-iied-heat-wages-kidney-2026",
@@ -420,7 +630,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026"
+   "url": "https://commonshade.asia/signals/#sig-iied-heat-wages-kidney-2026"
   },
   {
    "id": "sig-pmfby-pending-claims-2026",
@@ -434,7 +644,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026"
+   "url": "https://commonshade.asia/signals/#sig-pmfby-pending-claims-2026"
   },
   {
    "id": "sig-hera-materna-heat-pregnancy-insurance-2026",
@@ -448,7 +658,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-11",
-   "url": "https://beattheheat.asia/signals/#sig-hera-materna-heat-pregnancy-insurance-2026"
+   "url": "https://commonshade.asia/signals/#sig-hera-materna-heat-pregnancy-insurance-2026"
   },
   {
    "id": "sig-cetex-india-food-inflation-2026",
@@ -462,7 +672,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-cetex-india-food-inflation-2026"
+   "url": "https://commonshade.asia/signals/#sig-cetex-india-food-inflation-2026"
   },
   {
    "id": "sig-ilo-platform-economy-convention-2026",
@@ -476,7 +686,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-ilo-platform-economy-convention-2026"
+   "url": "https://commonshade.asia/signals/#sig-ilo-platform-economy-convention-2026"
   },
   {
    "id": "sig-viet-nam-outdoor-workers-2026",
@@ -484,13 +694,13 @@
    "kind": "Finding",
    "who": "National Economics University with UNDP Viet Nam",
    "where": "Hanoi and Ho Chi Minh City, Viet Nam",
-   "places": "region",
+   "places": "viet-nam",
    "latest_development": "2026-06",
    "furthest_step_with_evidence": "",
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-05-16",
-   "url": "https://beattheheat.asia/signals/#sig-viet-nam-outdoor-workers-2026"
+   "url": "https://commonshade.asia/signals/#sig-viet-nam-outdoor-workers-2026"
   },
   {
    "id": "sig-fao-wmo-extreme-heat-agriculture-2026",
@@ -504,7 +714,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026"
+   "url": "https://commonshade.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026"
   },
   {
    "id": "sig-np-csr-centralise-2026",
@@ -518,7 +728,7 @@
    "evidence_for_that_step": "Reported by secondary sources; original not checked",
    "next_scheduled_step": "",
    "review_due": "2027-03-10",
-   "url": "https://beattheheat.asia/signals/#sig-np-csr-centralise-2026"
+   "url": "https://commonshade.asia/signals/#sig-np-csr-centralise-2026"
   },
   {
    "id": "sig-south-asia-pre-monsoon-2026",
@@ -532,7 +742,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-05-16",
-   "url": "https://beattheheat.asia/signals/#sig-south-asia-pre-monsoon-2026"
+   "url": "https://commonshade.asia/signals/#sig-south-asia-pre-monsoon-2026"
   },
   {
    "id": "sig-india-labour-heatwave-advisory-2026",
@@ -546,7 +756,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-india-labour-heatwave-advisory-2026"
+   "url": "https://commonshade.asia/signals/#sig-india-labour-heatwave-advisory-2026"
   },
   {
    "id": "sig-ilo-osh-extreme-weather-2026",
@@ -560,7 +770,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-11",
-   "url": "https://beattheheat.asia/signals/#sig-ilo-osh-extreme-weather-2026"
+   "url": "https://commonshade.asia/signals/#sig-ilo-osh-extreme-weather-2026"
   },
   {
    "id": "sig-haryana-cold-chain-policy-2026",
@@ -574,7 +784,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026"
+   "url": "https://commonshade.asia/signals/#sig-haryana-cold-chain-policy-2026"
   },
   {
    "id": "sig-bangladesh-hnap-2026",
@@ -588,7 +798,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-02-16",
-   "url": "https://beattheheat.asia/signals/#sig-bangladesh-hnap-2026"
+   "url": "https://commonshade.asia/signals/#sig-bangladesh-hnap-2026"
   },
   {
    "id": "sig-odisha-midday-outdoor-work-2026",
@@ -602,7 +812,7 @@
    "evidence_for_that_step": "Reported by secondary sources; original not checked",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-odisha-midday-outdoor-work-2026"
+   "url": "https://commonshade.asia/signals/#sig-odisha-midday-outdoor-work-2026"
   },
   {
    "id": "sig-singapore-heat-office-2026",
@@ -616,7 +826,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-02-16",
-   "url": "https://beattheheat.asia/signals/#sig-singapore-heat-office-2026"
+   "url": "https://commonshade.asia/signals/#sig-singapore-heat-office-2026"
   },
   {
    "id": "sig-south-asia-climate-health-desk-2026",
@@ -630,7 +840,7 @@
    "evidence_for_that_step": "Reported by secondary sources; original not checked",
    "next_scheduled_step": "",
    "review_due": "2027-02-16",
-   "url": "https://beattheheat.asia/signals/#sig-south-asia-climate-health-desk-2026"
+   "url": "https://commonshade.asia/signals/#sig-south-asia-climate-health-desk-2026"
   },
   {
    "id": "sig-eu-omnibus-csddd-2026",
@@ -644,7 +854,7 @@
    "evidence_for_that_step": "Reported by secondary sources; original not checked",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026"
+   "url": "https://commonshade.asia/signals/#sig-eu-omnibus-csddd-2026"
   },
   {
    "id": "sig-indonesia-health-climate-action-plan-2025",
@@ -658,7 +868,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-10",
-   "url": "https://beattheheat.asia/signals/#sig-indonesia-health-climate-action-plan-2025"
+   "url": "https://commonshade.asia/signals/#sig-indonesia-health-climate-action-plan-2025"
   },
   {
    "id": "sig-thailand-label-no5-merged-2026",
@@ -672,7 +882,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-10",
-   "url": "https://beattheheat.asia/signals/#sig-thailand-label-no5-merged-2026"
+   "url": "https://commonshade.asia/signals/#sig-thailand-label-no5-merged-2026"
   },
   {
    "id": "sig-adaptation-gap-2026",
@@ -686,7 +896,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-11",
-   "url": "https://beattheheat.asia/signals/#sig-adaptation-gap-2026"
+   "url": "https://commonshade.asia/signals/#sig-adaptation-gap-2026"
   },
   {
    "id": "sig-bangkok-heat-plan-2026",
@@ -700,7 +910,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-02-16",
-   "url": "https://beattheheat.asia/signals/#sig-bangkok-heat-plan-2026"
+   "url": "https://commonshade.asia/signals/#sig-bangkok-heat-plan-2026"
   },
   {
    "id": "sig-cop31-health-theme-2026",
@@ -714,7 +924,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-02-11",
-   "url": "https://beattheheat.asia/signals/#sig-cop31-health-theme-2026"
+   "url": "https://commonshade.asia/signals/#sig-cop31-health-theme-2026"
   },
   {
    "id": "sig-emissions-gap-2026",
@@ -728,7 +938,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-11",
-   "url": "https://beattheheat.asia/signals/#sig-emissions-gap-2026"
+   "url": "https://commonshade.asia/signals/#sig-emissions-gap-2026"
   },
   {
    "id": "sig-fao-cambodia-drought-advisories-2026",
@@ -742,7 +952,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-fao-cambodia-drought-advisories-2026"
+   "url": "https://commonshade.asia/signals/#sig-fao-cambodia-drought-advisories-2026"
   },
   {
    "id": "sig-gfdrr-annual-report-2025",
@@ -756,7 +966,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-06-05",
-   "url": "https://beattheheat.asia/signals/#sig-gfdrr-annual-report-2025"
+   "url": "https://commonshade.asia/signals/#sig-gfdrr-annual-report-2025"
   },
   {
    "id": "sig-heat-governance-pilots-2026",
@@ -770,7 +980,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-02-16",
-   "url": "https://beattheheat.asia/signals/#sig-heat-governance-pilots-2026"
+   "url": "https://commonshade.asia/signals/#sig-heat-governance-pilots-2026"
   },
   {
    "id": "sig-iecc-india-ac-peak-2026",
@@ -784,7 +994,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-iecc-india-ac-peak-2026"
+   "url": "https://commonshade.asia/signals/#sig-iecc-india-ac-peak-2026"
   },
   {
    "id": "sig-maharashtra-heat-coe",
@@ -798,7 +1008,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-02-18",
-   "url": "https://beattheheat.asia/signals/#sig-maharashtra-heat-coe"
+   "url": "https://commonshade.asia/signals/#sig-maharashtra-heat-coe"
   },
   {
    "id": "sig-mumbai-climate-budget-2026",
@@ -812,7 +1022,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-mumbai-climate-budget-2026"
+   "url": "https://commonshade.asia/signals/#sig-mumbai-climate-budget-2026"
   },
   {
    "id": "sig-nepal-heat-drought-plan-2026",
@@ -826,7 +1036,7 @@
    "evidence_for_that_step": "Reported by secondary sources; original not checked",
    "next_scheduled_step": "",
    "review_due": "2027-03-22",
-   "url": "https://beattheheat.asia/signals/#sig-nepal-heat-drought-plan-2026"
+   "url": "https://commonshade.asia/signals/#sig-nepal-heat-drought-plan-2026"
   },
   {
    "id": "sig-niua-heat-resilient-cities-2026",
@@ -840,7 +1050,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-05-16",
-   "url": "https://beattheheat.asia/signals/#sig-niua-heat-resilient-cities-2026"
+   "url": "https://commonshade.asia/signals/#sig-niua-heat-resilient-cities-2026"
   },
   {
    "id": "sig-ojk-climate-risk-banking-2026",
@@ -854,7 +1064,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026"
+   "url": "https://commonshade.asia/signals/#sig-ojk-climate-risk-banking-2026"
   },
   {
    "id": "sig-singapore-bca-efficiency-2026",
@@ -868,7 +1078,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-singapore-bca-efficiency-2026"
+   "url": "https://commonshade.asia/signals/#sig-singapore-bca-efficiency-2026"
   },
   {
    "id": "sig-uk-climate-security-five-eyes-2026",
@@ -882,7 +1092,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-uk-climate-security-five-eyes-2026"
+   "url": "https://commonshade.asia/signals/#sig-uk-climate-security-five-eyes-2026"
   },
   {
    "id": "sig-ph-sec-sustainability-2025",
@@ -896,7 +1106,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-10",
-   "url": "https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025"
+   "url": "https://commonshade.asia/signals/#sig-ph-sec-sustainability-2025"
   },
   {
    "id": "sig-tamil-nadu-heat-resilience-centre",
@@ -910,7 +1120,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-02-18",
-   "url": "https://beattheheat.asia/signals/#sig-tamil-nadu-heat-resilience-centre"
+   "url": "https://commonshade.asia/signals/#sig-tamil-nadu-heat-resilience-centre"
   },
   {
    "id": "sig-narayanganj-hap",
@@ -924,7 +1134,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-02-16",
-   "url": "https://beattheheat.asia/signals/#sig-narayanganj-hap"
+   "url": "https://commonshade.asia/signals/#sig-narayanganj-hap"
   },
   {
    "id": "sig-bd-bank-csr-budget-2025",
@@ -938,7 +1148,7 @@
    "evidence_for_that_step": "Reported by secondary sources; original not checked",
    "next_scheduled_step": "",
    "review_due": "2027-03-10",
-   "url": "https://beattheheat.asia/signals/#sig-bd-bank-csr-budget-2025"
+   "url": "https://commonshade.asia/signals/#sig-bd-bank-csr-budget-2025"
   },
   {
    "id": "sig-singapore-climate-reporting-timelines-2025",
@@ -952,7 +1162,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025"
+   "url": "https://commonshade.asia/signals/#sig-singapore-climate-reporting-timelines-2025"
   },
   {
    "id": "sig-vn-cooling-plan-2025",
@@ -966,7 +1176,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-vn-cooling-plan-2025"
+   "url": "https://commonshade.asia/signals/#sig-vn-cooling-plan-2025"
   },
   {
    "id": "sig-delhi-ac-rebate-2025",
@@ -980,7 +1190,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-delhi-ac-rebate-2025"
+   "url": "https://commonshade.asia/signals/#sig-delhi-ac-rebate-2025"
   },
   {
    "id": "sig-sebi-brsr-core-value-chain-2025",
@@ -994,7 +1204,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-sebi-brsr-core-value-chain-2025"
+   "url": "https://commonshade.asia/signals/#sig-sebi-brsr-core-value-chain-2025"
   },
   {
    "id": "sig-bangladesh-climate-budget-2025",
@@ -1008,7 +1218,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-bangladesh-climate-budget-2025"
+   "url": "https://commonshade.asia/signals/#sig-bangladesh-climate-budget-2025"
   },
   {
    "id": "sig-bee-district-cooling-roadmap-2025",
@@ -1022,7 +1232,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-bee-district-cooling-roadmap-2025"
+   "url": "https://commonshade.asia/signals/#sig-bee-district-cooling-roadmap-2025"
   },
   {
    "id": "sig-clasp-india-ac-standards-2025",
@@ -1036,7 +1246,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-clasp-india-ac-standards-2025"
+   "url": "https://commonshade.asia/signals/#sig-clasp-india-ac-standards-2025"
   },
   {
    "id": "sig-rbi-vegetable-prices-2025",
@@ -1050,7 +1260,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-rbi-vegetable-prices-2025"
+   "url": "https://commonshade.asia/signals/#sig-rbi-vegetable-prices-2025"
   },
   {
    "id": "sig-singapore-platform-workers-act-2025",
@@ -1064,7 +1274,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-singapore-platform-workers-act-2025"
+   "url": "https://commonshade.asia/signals/#sig-singapore-platform-workers-act-2025"
   },
   {
    "id": "sig-unep-global-cooling-watch-2025",
@@ -1078,7 +1288,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-unep-global-cooling-watch-2025"
+   "url": "https://commonshade.asia/signals/#sig-unep-global-cooling-watch-2025"
   },
   {
    "id": "sig-wheat-distress-sales-2025",
@@ -1092,7 +1302,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
-   "url": "https://beattheheat.asia/signals/#sig-wheat-distress-sales-2025"
+   "url": "https://commonshade.asia/signals/#sig-wheat-distress-sales-2025"
   },
   {
    "id": "sig-sri-lanka-ac-test-lab-2024",
@@ -1106,7 +1316,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-10",
-   "url": "https://beattheheat.asia/signals/#sig-sri-lanka-ac-test-lab-2024"
+   "url": "https://commonshade.asia/signals/#sig-sri-lanka-ac-test-lab-2024"
   },
   {
    "id": "sig-bangladesh-heat-illness-guideline-2024",
@@ -1120,7 +1330,7 @@
    "evidence_for_that_step": "",
    "next_scheduled_step": "",
    "review_due": "2027-03-10",
-   "url": "https://beattheheat.asia/signals/#sig-bangladesh-heat-illness-guideline-2024"
+   "url": "https://commonshade.asia/signals/#sig-bangladesh-heat-illness-guideline-2024"
   },
   {
    "id": "sig-indonesia-ac-meps-2023",
@@ -1134,7 +1344,7 @@
    "evidence_for_that_step": "Checked against an original source",
    "next_scheduled_step": "",
    "review_due": "2027-03-10",
-   "url": "https://beattheheat.asia/signals/#sig-indonesia-ac-meps-2023"
+   "url": "https://commonshade.asia/signals/#sig-indonesia-ac-meps-2023"
   }
  ]
 }

@@ -137,7 +137,7 @@
   {
    "collection": "learning_questions",
    "name": "Open questions",
-   "recordsRead": 64,
+   "recordsRead": 65,
    "classified": 0,
    "state": "not yet classified"
   },
@@ -179,14 +179,14 @@
   {
    "collection": "evidence_studies",
    "name": "Research studies",
-   "recordsRead": 154,
+   "recordsRead": 160,
    "classified": 0,
    "state": "not yet classified"
   },
   {
    "collection": "signals",
    "name": "Signals",
-   "recordsRead": 80,
+   "recordsRead": 95,
    "classified": 0,
    "state": "not yet classified"
   },
@@ -17265,7 +17265,7 @@
      "title": "Common Shade record: Public shade structures, sails and market/queue canopies",
      "publisher": "Common Shade",
      "year": null,
-     "url": "https://beattheheat.asia/solutions/passive_public_shade_structures/",
+     "url": "https://commonshade.asia/solutions/passive_public_shade_structures/",
      "locator": "id=passive_public_shade_structures; field=effect[0].place",
      "kind": "Common Shade's own record"
     },
@@ -17274,7 +17274,7 @@
      "title": "Common Shade record: Public shade structures, sails and market/queue canopies",
      "publisher": "Common Shade",
      "year": null,
-     "url": "https://beattheheat.asia/solutions/passive_public_shade_structures/",
+     "url": "https://commonshade.asia/solutions/passive_public_shade_structures/",
      "locator": "id=passive_public_shade_structures; field=effect[0].limitations",
      "kind": "Common Shade's own record"
     }

@@ -4,9 +4,9 @@
   "packet": {
    "version": "6.2A-2",
    "cohorts": 216,
-   "members": 1306,
-   "records": 892,
-   "hash": "f432fd3a80571a2c"
+   "members": 1312,
+   "records": 898,
+   "hash": "9980e592be02beda"
   }
  },
  "cohorts": [
@@ -12488,7 +12488,7 @@
     {
      "record": "levers:greencity",
      "label": "Green, cool cities",
-     "sourceHash": "64a493f4ea284bd5"
+     "sourceHash": "beab8a7ddfa3a5f5"
     }
    ],
    "controls": [],
@@ -12503,7 +12503,7 @@
     "coolbydesign goes to CS-C-000111 (Built-environment measure), not here"
    ],
    "meaning": "The record's own id field reads \"greencity\", which the lookup maps to Urban trees and green cover. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
-   "hash": "cbb61104ab0c39a6",
+   "hash": "7b1937282a51f456",
    "open": 1
   },
   {
@@ -12763,15 +12763,15 @@
    "concept": "CS-C-000136",
    "term": "Anticipatory action",
    "definition": "Action taken after a forecast and before the heat arrives or harm peaks.",
-   "state": "decided: every member is published (D-0060)",
+   "state": "decided: every member is published (D-0071)",
    "rule": "exact controlled value",
    "members": [
     {
      "record": "levers:anticipatory",
      "label": "Anticipatory action",
-     "sourceHash": "6cc1dd5d315b2c95",
+     "sourceHash": "890e0dcbaa458407",
      "alreadyPublic": true,
-     "decision": "D-0060"
+     "decision": "D-0071"
     }
    ],
    "controls": [],
@@ -12786,7 +12786,7 @@
     "greencity goes to CS-C-000110 (Urban trees and green cover), not here"
    ],
    "meaning": "The record's own id field reads \"anticipatory\" and \"anticipatory action\", which the lookup maps to Anticipatory action. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
-   "hash": "e7112a9e307c8f64",
+   "hash": "c9c19298ed34369e",
    "open": 0
   },
   {
@@ -13070,7 +13070,7 @@
     {
      "record": "levers:anticipatory",
      "label": "Anticipatory action",
-     "sourceHash": "6cc1dd5d315b2c95"
+     "sourceHash": "890e0dcbaa458407"
     },
     {
      "record": "levers:blackcarbon",
@@ -13115,7 +13115,7 @@
     {
      "record": "levers:greencity",
      "label": "Green, cool cities",
-     "sourceHash": "64a493f4ea284bd5"
+     "sourceHash": "beab8a7ddfa3a5f5"
     },
     {
      "record": "levers:heatbudget",
@@ -13188,7 +13188,7 @@
    ],
    "nearMisses": [],
    "meaning": "The record's own when field reads \"years\", which the lookup maps to Long-term risk reduction. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
-   "hash": "14723e901e26465b",
+   "hash": "a996bcb6c35009c8",
    "open": 23
   },
   {
@@ -17338,6 +17338,11 @@
      "sourceHash": "9acd4037e3940523"
     },
     {
+     "record": "signals:sig-dhaka-south-heat-plan-2026",
+     "label": "Dhaka South starts work on a heat action plan",
+     "sourceHash": "3fe7e217589ec50f"
+    },
+    {
      "record": "signals:sig-hera-materna-heat-pregnancy-insurance-2026",
      "label": "HERA announces heat insurance for pregnancy, to start in Gujarat and Delhi",
      "sourceHash": "ab77332b06a88950"
@@ -17346,6 +17351,21 @@
      "record": "signals:sig-hera-seadrif-heat-insurance-accelerator-2026",
      "label": "HERA and SEADRIF announce an Extreme Heat Insurance Accelerator for Southeast Asia",
      "sourceHash": "3a1726cbb93ca940"
+    },
+    {
+     "record": "signals:sig-hyderabad-heat-mapping-2027",
+     "label": "Scientists plan to map Hyderabad's hottest localities in summer 2027",
+     "sourceHash": "920b228f74f3d043"
+    },
+    {
+     "record": "signals:sig-indonesia-heat-warning-dashboard-2026",
+     "label": "Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard",
+     "sourceHash": "5271208eb8bb64ba"
+    },
+    {
+     "record": "signals:sig-makassar-heat-health-plan-2026",
+     "label": "Makassar works out how a heat-health plan could become city regulation",
+     "sourceHash": "24e3ff4a8acb0fad"
     },
     {
      "record": "signals:sig-np-csr-centralise-2026",
@@ -17370,7 +17390,7 @@
    ],
    "controls": [],
    "id": "K-259",
-   "count": 9,
+   "count": 13,
    "examples": [
     "The Antalya Initiative for Health Resilience (AIR) launches on Health Day",
     "The Antalya Compact for Energy Efficient Buildings opens for endorsement",
@@ -17381,8 +17401,8 @@
     "delivered goes to CS-C-000214 (Operational), not here"
    ],
    "meaning": "The record's own stage field reads \"announced\", which the lookup maps to Announced. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
-   "hash": "6dffb4c6bf136656",
-   "open": 9
+   "hash": "90f62e6aef81f739",
+   "open": 13
   },
   {
    "collection": "signals",
@@ -17431,6 +17451,11 @@
      "record": "signals:sig-haryana-cold-chain-policy-2026",
      "label": "Haryana's first cold-chain development policy",
      "sourceHash": "dcbb42ebc93e16e5"
+    },
+    {
+     "record": "signals:sig-hcmc-el-nino-directive-2026",
+     "label": "Ho Chi Minh City tells its agencies to prepare water and power for El Niño",
+     "sourceHash": "7be59f2ec5658d05"
     },
     {
      "record": "signals:sig-ilo-platform-economy-convention-2026",
@@ -17483,6 +17508,11 @@
      "sourceHash": "ef0ad0473daa6eeb"
     },
     {
+     "record": "signals:sig-philippines-class-suspension-heat-2026",
+     "label": "The Philippines sets a heat index of 42 °C for suspending in-person classes",
+     "sourceHash": "0ec047638ce29d95"
+    },
+    {
      "record": "signals:sig-philippines-heat-stress-advisories-2026",
      "label": "The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders",
      "sourceHash": "6259200742072425"
@@ -17499,8 +17529,8 @@
     },
     {
      "record": "signals:sig-singapore-mandatory-heat-measures-2026",
-     "label": "Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026",
-     "sourceHash": "2eaa059230d53102"
+     "label": "Singapore's mandatory heat stress measures for outdoor work take effect",
+     "sourceHash": "d923e4ed690db2f6"
     },
     {
      "record": "signals:sig-thailand-label-no5-merged-2026",
@@ -17515,7 +17545,7 @@
    ],
    "controls": [],
    "id": "K-260",
-   "count": 23,
+   "count": 25,
    "examples": [
     "Bangladesh adopts its Health National Adaptation Plan",
     "Bangladesh Bank asks lenders for an annual CSR budget",
@@ -17526,8 +17556,8 @@
     "delivered goes to CS-C-000214 (Operational), not here"
    ],
    "meaning": "The record's own stage field reads \"adopted\", which the lookup maps to Adopted. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
-   "hash": "bee4257395dc6311",
-   "open": 23
+   "hash": "d0a8949273a7bfb2",
+   "open": 25
   },
   {
    "collection": "signals",
@@ -17545,7 +17575,7 @@
     {
      "record": "signals:sig-accord-heat-stress-pilot-2026",
      "label": "The International Accord pilots heat stress assessments at garment factories",
-     "sourceHash": "87b2ff5d8e634dc1"
+     "sourceHash": "94ca911d58430bb3"
     },
     {
      "record": "signals:sig-bangkok-heat-plan-2026",
@@ -17591,7 +17621,7 @@
     "adopted goes to CS-C-000212 (Adopted), not here"
    ],
    "meaning": "The record's own stage field reads \"delivered\", which the lookup maps to Operational. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
-   "hash": "57d1d74d9e60cca8",
+   "hash": "4f262674e7d27e09",
    "open": 7
   },
   {

@@ -2,7 +2,7 @@
 // Stages the sources for the Philippines' October 2026 labour advisories on heat (Labor Advisory No. 19 and No. 20,
 // series of 2026) for checking. .github/workflows/verify-sources.yml with month 2026-11-ph-labor-advisories opens
 // every link on GitHub and fills link-check.json and _excerpts.json. A claim reaches the site only when its source
-// passed with every term it rests on found; the plan is PLAN.md and the claims ledger is ledger.md beside this file.
+// passed with every term it rests on found; the claims ledger is ledger.md beside this file.
 // Pass 1 (this file as first committed): the issuing agency's own pages and government and news reports. Pass 2 adds
 // the two advisory PDFs once their official links are known (they are never guessed).
 // Each record's expect lists the terms its claims rest on first, then probe terms (marked in ledger.md) whose excerpts

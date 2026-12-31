@@ -2,6 +2,8 @@
 // breadcrumb and footer. Its words live in data/site/nav.json and data/site/paths.json; this file only draws them.
 // Used by tools/build-nav.js. Self-contained styles, so it looks the same on the full pages and on the light text pages.
 "use strict";
+const ORIGIN = require("./site-origin.js");
+const PLATFORM = require("./platform-text.js");   // what the platform is, and where its evidence is from today
 const fs = require("fs"), path = require("path");
 const SITE_DIR = path.join(__dirname, "..", "data", "site");
 const NAV = require("./nav-data.js")();
@@ -219,17 +221,19 @@ function ending(pathname, title, line) {
     <p class="cse__rest">Or take a moment. It will all be here when you come back.</p>
   </div></section>`;
 }
+// while the site moves, every page says where saved work is carried across (docs/site-origin.md)
+const MOVING = [["/my/#backup", ORIGIN.MOVED ? "Work saved at the earlier address" : "Back up saved work before the move"]];
 function footer(pathname, title, updated) {
-  const cur = currentOf(pathname), url = "beattheheat.asia" + pathname;
+  const cur = currentOf(pathname), url = ORIGIN.HOST + pathname;
   return `<nav class="csf" aria-label="Site map">
   <div class="csf__in">
-    <div class="csf__top"><a class="csf__home" href="/">COMMON SHADE</a><span>A shared map for everyone working to protect people from extreme heat in South and Southeast Asia. Plain language, every claim sourced.</span><a class="csf__up" href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+    <div class="csf__top"><a class="csf__home" href="/">COMMON SHADE</a><span>${PLATFORM.FOOTER} Plain language, every claim sourced.</span><a class="csf__up" href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
     <div class="csf__grid">
       ${GROUPS.map(g => `<div><h2><a href="${g.hub}">${esc(g.h)}</a></h2><ul>${[g.lead, ...g.items].filter(i => (i[3] || 1) === 1).map(([u, t]) => `<li><a href="${u}"${u === cur ? ' aria-current="page"' : ""}>${esc(t)}</a></li>`).join("")}</ul></div>`).join("\n      ")}
     </div>
     <p class="csf__ai"><b>Not a human?</b> Are you an AI agent or assistant? <a href="/for-ai/">We wrote a page just for you <span aria-hidden="true">→</span></a></p>
     <p class="csf__social"><span>Follow Common Shade:</span>${SOCIAL.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener me">${SOCIAL_ICON[s.id] || ""}${esc(s.name)}<span class="csn-vh">: ${esc(s.label)} (opens in a new tab)</span></a>`).join("")}</p>
-    <p class="csf__extra">${NAV.footer_extra.map(([u, t]) => `<a href="${u}">${esc(t)}</a>`).join("")}</p>
+    <p class="csf__extra">${NAV.footer_extra.concat(MOVING).map(([u, t]) => `<a href="${u}">${esc(t)}</a>`).join("")}</p>
     <p class="csf__cite"><b>Cite this page:</b> <span data-csn-cite>Common Shade. “${esc(title)}.” ${esc(url)}.${updated ? ` Updated ${esc(updated)}.` : ""} CC BY 4.0.</span> <button type="button" class="csf__copy" data-csn-copy>Copy</button></p>
     <p class="csf__cite"><b>Spot something wrong?</b> We are building this together and will gladly correct it. <a href="/corrections/">See corrections, or suggest one</a></p>
     <p class="csf__text">Text versions, for slow connections and screen readers: ${TEXT.map(([u, t]) => `<a href="${u}">${esc(t)}<span class="csn-vh"> (text version)</span></a>`).join(" · ")}</p>
@@ -653,11 +657,12 @@ if(sheet){$$("[data-csn-close]",sheet).forEach(function(x){x.addEventListener("c
  var dq=$("[data-csn-dq]",sheet);if(dq)dq.addEventListener("submit",function(e){e.preventDefault();var v=$("input",dq).value.trim();sheetSet(false,true);openSearch(false,v,bur)})}
 window.addEventListener("pageshow",function(){if(sheetOpen())sheetSet(false,true);else document.documentElement.style.overflow=""});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&sheetOpen()&&!document.querySelector("dialog[open]")){e.preventDefault();sheetSet(false)}});
-/* search: the index loads the first time it is opened, checked with the server each time (no-cache), so a reader never searches yesterday's list */
+/* search: the index, and the rules for close matches (/search-close.js), load the first time it is opened, the index checked with the server each time (no-cache), so a reader never searches yesterday's list */
 var sd=$("#csn-search-d"),q=$("#csn-q"),res=$("#csn-res"),idx=null,sel=-1;
 var sret=null;
 // value: the exact words a reader typed in the drawer's field; ret: where focus goes back to when search closes
 function openSearch(fast,value,ret){if(!sd||!sd.showModal)return location.href="/sources/";sheetSet(false,true);close(false,true);sret=ret||null;sd.classList.toggle("csn-d--instant",fast===true);var y0=scrollY;sd.showModal();q.value=value||"";full=false;try{q.focus({preventScroll:true})}catch(x){q.focus()}if(Math.abs(scrollY-y0)>1)scrollTo(0,y0);res.innerHTML="";sel=-1;q.removeAttribute("aria-activedescendant");q.setAttribute("aria-expanded","false");if(chips)chips.hidden=false;
+ if(!window.CS_CLOSE){var e=document.createElement("script");e.src="/search-close.js";e.onload=run;document.head.appendChild(e)}
  if(!idx)fetch("/search-index.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){idx=j;run()}).catch(function(){$("#csn-hint").textContent="Search could not load. Try the menu."});else if(q.value)run()}
 if(sd)sd.addEventListener("close",function(){if(sret&&document.contains(sret)&&sret.offsetParent){var r=sret,y=scrollY;sret=null;setTimeout(function(){try{r.focus({preventScroll:true})}catch(x){r.focus()}if(Math.abs(scrollY-y)>1)scrollTo(0,y)},0)}sret=null});
 $$("[data-csn-search]").forEach(function(b){b.addEventListener("click",function(){openSearch(false)})});
@@ -673,9 +678,10 @@ function run(){if(!idx)return;var w=norm(q.value).split(/\\s+/).filter(Boolean);
  var hay=function(x){return norm(x.t+" "+x.d+" "+(x.k||""))},close=false;
  var hits=score(w,idx.filter(function(x){var h=hay(x);return w.every(function(v){return h.indexOf(v)>-1})}));
  if(!hits.length){hits=score(w,idx.filter(function(x){var h=hay(x);return w.every(function(v){return h.indexOf(v)>-1||near(v,h)})}));close=hits.length>0}
+ var some=hits.length<3&&window.CS_CLOSE?CS_CLOSE(w,idx,norm,depth).filter(function(m){return!hits.some(function(h){return h[1]===m[1]})}):[],opt=function(x){return'<li><a role="option" id="csn-o'+(n++)+'" aria-selected="false" href="'+esc(x.u)+'"><b>'+esc(x.t)+'</b><small>'+esc(x.d)+'</small></a></li>'};
  var total=hits.length,shown=0;if(!full)hits=hits.slice(0,24);var groups={},order=[],n=0;hits.forEach(function(h){var x=h[1];if(!groups[x.g]){groups[x.g]=[];order.push(x.g)}if(full||groups[x.g].length<8){groups[x.g].push(x);shown++}});
- res.innerHTML=hits.length?(close?'<li role="presentation" class="csn-d__close">Close spellings</li>':'')+order.map(function(g){return'<li role="presentation">'+esc(g)+'</li>'+groups[g].map(function(x){return'<li><a role="option" id="csn-o'+(n++)+'" aria-selected="false" href="'+esc(x.u)+'"><b>'+esc(x.t)+'</b><small>'+esc(x.d)+'</small></a></li>'}).join("")}).join("")+(shown<total?'<li><a role="option" id="csn-o'+(n++)+'" aria-selected="false" href="#" data-csn-all><b>Show all '+total+' results</b></a></li>':''):'<li role="presentation">Nothing found. Try fewer words, or a place name.</li>';
- q.setAttribute("aria-expanded",String(hits.length>0))}
+ res.innerHTML=hits.length||some.length?(close?'<li role="presentation" class="csn-d__close">Close spellings</li>':'')+order.map(function(g){return'<li role="presentation">'+esc(g)+'</li>'+groups[g].map(opt).join("")}).join("")+(some.length?'<li role="presentation" class="csn-d__close">'+(hits.length?"Also close":"No page has all of those words. These come closest")+'</li>'+some.map(function(m){return opt(m[1])}).join(""):'')+(shown<total?'<li><a role="option" id="csn-o'+(n++)+'" aria-selected="false" href="#" data-csn-all><b>Show all '+total+' results</b></a></li>':''):'<li role="presentation">Nothing found. Try fewer words, or a place name.</li>';
+ q.setAttribute("aria-expanded",String(hits.length+some.length>0))}
 var chips=$("#csn-chips");if(chips)$$("button",chips).forEach(function(c){c.addEventListener("click",function(){q.value=c.textContent;full=false;run();q.focus()})});
 function showAll(){full=true;run();q.focus()}
 if(res)res.addEventListener("click",function(e){if(e.target.closest("[data-csn-all]")){e.preventDefault();showAll()}});
@@ -731,11 +737,11 @@ var shWait=null;function shOpen(b){if(window.CS_SHARE)return CS_SHARE.open(b);if
 $$("[data-cs-share]").forEach(function(b){b.hidden=false;b.addEventListener("click",function(){shOpen(b)})});
 /* My Common Shade: the Save buttons (/save.js, written by tools/build-my.js), only on pages that hold savable items */
 (function(){if(!new RegExp("^/(solutions(/[a-z0-9_]+)?|heat-network|evidence-map|heat-economy/money|signals|opportunities(/[a-z0-9-]+)?|cities/[a-z0-9-]+)/$").test(location.pathname))return;var d={};try{d=JSON.parse(document.getElementById("cs-share-data").textContent)}catch(e){}var v=(d.js||"").split("?v=")[1],s=document.createElement("script");s.src="/save.js"+(v?"?v="+v:"");s.defer=true;document.head.appendChild(s)})();
-/* hover or focus a city: its heat right now, from the readings the live ticker already keeps */
-(function(){var live=load("bth-live-v1",null);if(!live||!live.cities)return;var tip=null;
- function show(a){var m=(a.getAttribute("href")||"").match(new RegExp("(?:/cities/([a-z]+))|(?:#city-([a-z]+))"));if(!m)return;var id=m[1]||m[2],c=live.cities[id];if(!c||Date.now()-live.at>3*36e5)return;
+/* hover or focus a city: its heat right now, the reading the live ticker shows (none when it shows none) */
+(function(){var tip=null;
+ function show(a){var m=(a.getAttribute("href")||"").match(new RegExp("(?:/cities/([a-z]+))|(?:#city-([a-z]+))"));var c=m&&window.CSTicker&&CSTicker.now(m[1]||m[2]);if(!c)return hide();
   if(!tip){tip=document.createElement("div");tip.className="cs-tip";tip.setAttribute("role","tooltip");document.body.appendChild(tip)}
-  tip.innerHTML=Math.round(c.t)+"°C now · feels like "+Math.round(c.feels)+"°C<small>Model estimate, not an official warning</small>";
+  tip.innerHTML=Math.round(c.t)+"°C now"+(c.feels===null?"":" · feels like "+Math.round(c.feels)+"°C")+"<small>Model estimate, not an official warning</small>";
   var r=a.getBoundingClientRect();tip.style.left=Math.min(innerWidth-220,Math.max(8,r.left))+"px";tip.style.top=(r.bottom+8)+"px";tip.classList.add("is-on")}
  function hide(){if(tip)tip.classList.remove("is-on")}
  document.addEventListener("mouseover",function(e){var a=e.target.closest&&e.target.closest('a[href*="/cities/"],a[href*="#city-"]');if(a)show(a);else hide()});
@@ -766,5 +772,5 @@ $$("[data-csn-copy]").forEach(function(b){b.addEventListener("click",function(){
 
 // the header script's comments stay in this file for maintainers and are left out of every page (about 3 KB each);
 // each one sits on lines of its own, so removing whole comment lines cannot touch the code around them
-const stripComments = t => t.replace(/^[ \t]*\/\*[\s\S]*?\*\/[ \t]*\n?/gm, "");
+const stripComments = t => t.replace(/^[ \t]*\/\*[\s\S]*?\*\/[ \t]*\n?/gm, "").replace(/^[ \t]*\/\/.*\n/gm, "");
 module.exports = { PIN_JS, SHARE_BUTTON, GROUPS, PATHS, NAMES, TEXT, MENU, header, crumbs, footer, ending, pathCards, CSS, JS: stripComments(js()), esc, groupOf, openSnapshot, spotValid, browse, allN, countOf };

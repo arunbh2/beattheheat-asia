@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:26:08.623Z",
+ "updated": "2026-12-31T06:55:02.537Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
@@ -13,6 +13,56 @@
    "url": "https://doi.org/10.1016/j.lanplh.2026.101575",
    "firstAuthor": "Baumgart N",
    "issue": "2027-12-14"
+  },
+  {
+   "title": "Effects of heat stress on physiological responses, sport-specific performance, and cognition in basketball players: a narrative review",
+   "journal": "Frontiers in physiology",
+   "date": "2026-12-30",
+   "doi": "",
+   "pmid": "",
+   "preprint": false,
+   "url": "https://europepmc.org/article/PMC/PMC13918355",
+   "firstAuthor": "Li Z"
+  },
+  {
+   "title": "Interactive and joint associations of ambient temperature and PM₂.₅ with daily stroke counts: a 12-year time-series study in Heze, China",
+   "journal": "Frontiers in public health",
+   "date": "2026-12-30",
+   "doi": "",
+   "pmid": "",
+   "preprint": false,
+   "url": "https://europepmc.org/article/PMC/PMC13917586",
+   "firstAuthor": "Ren X"
+  },
+  {
+   "title": "Detection and Attribution of Anthropogenic and Natural Influences on Compound Heatwave–Drought Events Over Bangladesh",
+   "journal": "Preprint",
+   "date": "2026-12-24",
+   "doi": "10.21203/rs.3.rs-11777328/v1",
+   "pmid": "",
+   "preprint": true,
+   "url": "https://doi.org/10.21203/rs.3.rs-11777328/v1",
+   "firstAuthor": "Laskor MAH"
+  },
+  {
+   "title": "Effects of mild heat stress on the levels of Sirt1, HSP70 and Caspase-9 in primary cultures of mouse cerebrocortical neurons.",
+   "journal": "Journal of thermal biology",
+   "date": "2026-12-23",
+   "doi": "10.1016/j.jtherbio.2026.104664",
+   "pmid": "43240527",
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.jtherbio.2026.104664",
+   "firstAuthor": "Shivsharan DY"
+  },
+  {
+   "title": "Heat stress-induced male reproductive impairment: Protective role of resveratrol through NF-κB/Nrf2 regulation.",
+   "journal": "Journal of thermal biology",
+   "date": "2026-12-22",
+   "doi": "10.1016/j.jtherbio.2026.104663",
+   "pmid": "43233757",
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.jtherbio.2026.104663",
+   "firstAuthor": "Roy P"
   },
   {
    "title": "Urban Morphology Controls on Land Surface Temperature, Aerosol Radiative Warming, and Heat-Related Health Risk in Chennai, India",
@@ -125,6 +175,16 @@
    "firstAuthor": "Wekalao J"
   },
   {
+   "title": "The March 2026 North American heat wave was magnified by an unusual early-season atmospheric resonance event.",
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "date": "2026-12-14",
+   "doi": "10.1073/pnas.2629360123",
+   "pmid": "43186147",
+   "preprint": false,
+   "url": "https://doi.org/10.1073/pnas.2629360123",
+   "firstAuthor": "Li X"
+  },
+  {
    "title": "Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India.",
    "journal": "Journal of injury & violence research",
    "date": "2026-12-14",
@@ -133,6 +193,26 @@
    "preprint": false,
    "url": "https://europepmc.org/article/MED/43182658",
    "firstAuthor": "Roy S."
+  },
+  {
+   "title": "Advances in image-based monitoring of individual and combined drought and heat stress in plants.",
+   "journal": "Frontiers in plant science",
+   "date": "2026-12-11",
+   "doi": "10.3389/fpls.2026.2036553",
+   "pmid": "43248184",
+   "preprint": false,
+   "url": "https://doi.org/10.3389/fpls.2026.2036553",
+   "firstAuthor": "Lee E"
+  },
+  {
+   "title": "Characterization of the &lt;i&gt;Apis cerana cerana&lt;/i&gt; heat shock protein DnaJC2 and its responses following heat stress exposure.",
+   "journal": "Frontiers in physiology",
+   "date": "2026-12-11",
+   "doi": "10.3389/fphys.2026.2024993",
+   "pmid": "43247027",
+   "preprint": false,
+   "url": "https://doi.org/10.3389/fphys.2026.2024993",
+   "firstAuthor": "Li G"
   },
   {
    "title": "Heat exposure and adverse pregnancy outcomes: Evidence from humans and other viviparous species.",
@@ -205,6 +285,16 @@
    "firstAuthor": "Singh M"
   },
   {
+   "title": "Supplementation of N-Carbamylglutamate Enhances Semen Quality, Supra-, Marginal, and Intra-Testicular Hemodynamics, Seminal Plasma Markers, and Hormonal Profile in Male Camels (Camelus dromedarius) Under Heat Stress Conditions",
+   "journal": "Veterinary sciences",
+   "date": "2026-12-01",
+   "doi": "",
+   "pmid": "",
+   "preprint": false,
+   "url": "https://europepmc.org/article/PMC/PMC13910524",
+   "firstAuthor": "Abdelnaby E"
+  },
+  {
    "title": "Coral Holobionts During Long-Term Heat Stress and Recovery: Temporal Dynamics of Holobiont Physiology, Symbiotic Algae and Associated Bacteria.",
    "journal": "Environmental microbiology",
    "date": "2026-12-01",
@@ -253,6 +343,16 @@
    "preprint": false,
    "url": "https://doi.org/10.1155/anu/7738136",
    "firstAuthor": "Hoseini SM"
+  },
+  {
+   "title": "Rice Chloroplast Genome Diversity and Transcriptional Responses to Heat Stress",
+   "journal": "Genes",
+   "date": "2026-11-28",
+   "doi": "",
+   "pmid": "",
+   "preprint": false,
+   "url": "https://europepmc.org/article/PMC/PMC13904314",
+   "firstAuthor": "Zhang W"
   },
   {
    "title": "Unequal exposure to sustained extreme heat amplifies life-related urban CO&lt;sub&gt;2&lt;/sub&gt; emissions worldwide.",
@@ -503,106 +603,6 @@
    "preprint": true,
    "url": "https://doi.org/10.21203/rs.3.rs-10746072/v1",
    "firstAuthor": "Majeed M"
-  },
-  {
-   "title": "Human Adaptation to Daytime Heat and Associated Heat-Related Symptoms Among Women.",
-   "journal": "American journal of human biology : the official journal of the Human Biology Council",
-   "date": "2026-11-01",
-   "doi": "10.1002/ajhb.70375",
-   "pmid": "42984285",
-   "preprint": false,
-   "url": "https://doi.org/10.1002/ajhb.70375",
-   "firstAuthor": "Hussain S"
-  },
-  {
-   "title": "Heat stress and coping strategies among older adults in 3 Sunbelt cities in the United States.",
-   "journal": "The journals of gerontology. Series A, Biological sciences and medical sciences",
-   "date": "2026-11-01",
-   "doi": "10.1093/gerona/glag239",
-   "pmid": "42841726",
-   "preprint": false,
-   "url": "https://doi.org/10.1093/gerona/glag239",
-   "firstAuthor": "Dassah C"
-  },
-  {
-   "title": "Identification of QTLs and candidate genes associated with seed germination capacity under heat stress in watermelon.",
-   "journal": "Frontiers in plant science",
-   "date": "2026-10-30",
-   "doi": "10.3389/fpls.2026.1932864",
-   "pmid": "43031766",
-   "preprint": false,
-   "url": "https://doi.org/10.3389/fpls.2026.1932864",
-   "firstAuthor": "Song J"
-  },
-  {
-   "title": "Combining ability and heat-stress response in rice hybrids derived from mutation-derived M₆ lines.",
-   "journal": "Journal of applied genetics",
-   "date": "2026-10-29",
-   "doi": "10.1007/s13353-026-01126-y",
-   "pmid": "42955562",
-   "preprint": false,
-   "url": "https://doi.org/10.1007/s13353-026-01126-y",
-   "firstAuthor": "Iqbal S"
-  },
-  {
-   "title": "Fractional restoration of heat stress induced mitochondrial dysfunction in thermotolerant HepG2 cells.",
-   "journal": "Current research in physiology",
-   "date": "2026-10-28",
-   "doi": "10.1016/j.crphys.2026.100193",
-   "pmid": "43036716",
-   "preprint": false,
-   "url": "https://doi.org/10.1016/j.crphys.2026.100193",
-   "firstAuthor": "Gupta A"
-  },
-  {
-   "title": "Ambient temperature and non-communicable disease presentations and mortality in a Pakistani ED.",
-   "journal": "The journal of climate change and health",
-   "date": "2026-10-28",
-   "doi": "10.1016/j.joclim.2026.100768",
-   "pmid": "42997553",
-   "preprint": false,
-   "url": "https://doi.org/10.1016/j.joclim.2026.100768",
-   "firstAuthor": "Saleem SG"
-  },
-  {
-   "title": "Heat exposure and perceived academic functioning among nursing students in a tropical higher education setting: a qualitative study.",
-   "journal": "Journal of research in nursing : JRN",
-   "date": "2026-10-28",
-   "doi": "10.1177/17449871261486792",
-   "pmid": "42964391",
-   "preprint": false,
-   "url": "https://doi.org/10.1177/17449871261486792",
-   "firstAuthor": "Costales KR"
-  },
-  {
-   "title": "Marine heat waves in vulnerable coral reef regions are skillfully predictable on multi-year timescales.",
-   "journal": "Nature communications",
-   "date": "2026-10-27",
-   "doi": "10.1038/s41467-026-78279-1",
-   "pmid": "43149586",
-   "preprint": false,
-   "url": "https://doi.org/10.1038/s41467-026-78279-1",
-   "firstAuthor": "Karwat A"
-  },
-  {
-   "title": "Integrating heat stress tolerance indices based on grain yield for the selection of resilient wheat genotypes.",
-   "journal": "Frontiers in plant science",
-   "date": "2026-10-27",
-   "doi": "10.3389/fpls.2026.1949670",
-   "pmid": "43011393",
-   "preprint": false,
-   "url": "https://doi.org/10.3389/fpls.2026.1949670",
-   "firstAuthor": "Dhar N"
-  },
-  {
-   "title": "Thermophysiological responses to occupational heat stress during simulated wildland firefighting in females and males: influence of fitness and body composition.",
-   "journal": "Frontiers in physiology",
-   "date": "2026-10-27",
-   "doi": "10.3389/fphys.2026.1936332",
-   "pmid": "43011004",
-   "preprint": false,
-   "url": "https://doi.org/10.3389/fphys.2026.1936332",
-   "firstAuthor": "Gutiérrez-Arroyo J"
   }
  ]
 }

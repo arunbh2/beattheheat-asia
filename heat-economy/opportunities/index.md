@@ -1,6 +1,6 @@
 Title: Ideas for businesses and services that protect people from heat
-Address: https://beattheheat.asia/heat-economy/opportunities/
-Updated: 2026-12-22
+Address: https://commonshade.asia/heat-economy/opportunities/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > 32 ideas for businesses and services, one or more for each vicious cycle of extreme heat: who could pay, who it helps, what needs to be in place.
@@ -14,7 +14,7 @@ cycle by cycle.
 
 **Watch: Business ideas for heat** · 0:30 · narrated, captions in the picture
 
-**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
+**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://commonshade.asia/join/).
 
 **What they have in common.** The strongest ideas sell protection that is **looked after over time**, not just a product. 6 could be paid for by customers. 25 need public or shared funding to reach the people who need them most, and many of those could still be run by local businesses, co-operatives or community groups on contract.
 
@@ -22,7 +22,7 @@ SearchWho could pay
 
 ## Loops that feed the heat itself
 
-### [The global cooling loop](https://beattheheat.asia/story/#loop-global)
+### [The global cooling loop](https://commonshade.asia/story/#loop-global)
 
 Cooling powered by fossil fuels adds to the warming that makes us need more cooling.
 
@@ -48,7 +48,7 @@ Occupants and cooling users
 
 #### Funders and programmes that could fit
 
-[Impact Fund Denmark (formerly IFU)](https://beattheheat.asia/heat-economy/money/#inv-ifu) · [TechEmerge Sustainable Cooling Innovation Programme](https://beattheheat.asia/heat-economy/money/#prog-techemerge-cooling)
+[Impact Fund Denmark (formerly IFU)](https://commonshade.asia/heat-economy/money/#inv-ifu) · [TechEmerge Sustainable Cooling Innovation Programme](https://commonshade.asia/heat-economy/money/#prog-techemerge-cooling)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -64,9 +64,9 @@ In the researchers’ own words, which are more technical.
 
 Poor servicing, unsafe refrigerant substitution and rebound can increase energy or injury risk; avoid locking customers into proprietary parts or unaffordable renewals.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-global).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-global).
 
 Shared collection of old cooling gasesCustomers could paySmall contractors share a service that collects, stores and safely disposes of old cooling gases.
 
@@ -90,7 +90,7 @@ Workers, equipment users and the wider public
 
 #### Funders and programmes that could fit
 
-[ClimateWorks Foundation / Clean Cooling Collaborative](https://beattheheat.asia/heat-economy/money/#inv-ccc) · [Keep Cool Innovation Challenge](https://beattheheat.asia/heat-economy/money/#prog-keep-cool)
+[ClimateWorks Foundation / Clean Cooling Collaborative](https://commonshade.asia/heat-economy/money/#inv-ccc) · [Keep Cool Innovation Challenge](https://commonshade.asia/heat-economy/money/#prog-keep-cool)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -106,11 +106,11 @@ In the researchers’ own words, which are more technical.
 
 Venting, false recovery records, unsafe transport, contamination and unlicensed destruction; reclaimed high-GWP stock would ideally avoid prolonging avoidable inefficient equipment use.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-global).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-global).
 
-### [The dry-soil loop](https://beattheheat.asia/story/#loop-soil)
+### [The dry-soil loop](https://commonshade.asia/story/#loop-soil)
 
 Heat dries the soil. Dry soil can’t cool itself, so the land heats up faster.
 
@@ -136,7 +136,7 @@ Smallholders, agricultural workers and neighbouring land users
 
 #### Funders and programmes that could fit
 
-[Swiss Agency for Development and Cooperation](https://beattheheat.asia/heat-economy/money/#inv-sdc) · [Powering Livelihoods](https://beattheheat.asia/heat-economy/money/#prog-powering-livelihoods)
+[Swiss Agency for Development and Cooperation](https://commonshade.asia/heat-economy/money/#inv-sdc) · [Powering Livelihoods](https://commonshade.asia/heat-economy/money/#prog-powering-livelihoods)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -152,11 +152,11 @@ In the researchers’ own words, which are more technical.
 
 Biomass diversion, pests, fire load, plastic waste, added women’s unpaid work and water competition; no uniform crop-yield or air-cooling promise.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-soil).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-soil).
 
-### [The melting-ice loop](https://beattheheat.asia/story/#loop-ice)
+### [The melting-ice loop](https://commonshade.asia/story/#loop-ice)
 
 Heat melts ice. Darker ground and water absorb more sunlight, and the melting speeds up.
 
@@ -194,11 +194,11 @@ In the researchers’ own words, which are more technical.
 
 Speculative geoengineering, misleading glacier-rescue credits, tourism displacement and diversion of adaptation money from community protection.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-ice).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-ice).
 
-### [The wildfire loop](https://beattheheat.asia/story/#loop-fire)
+### [The wildfire loop](https://commonshade.asia/story/#loop-fire)
 
 Heat dries forests into fuel. Fires release carbon and strip away the trees that cool the land.
 
@@ -236,13 +236,13 @@ In the researchers’ own words, which are more technical.
 
 Pressure over land use, unsafe unpaid firefighting, under-reporting of incidents and tension between neighbours; fire has causes beyond heat.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-fire).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-fire).
 
 ## Loops that break the systems we rely on
 
-### [The cooling trap](https://beattheheat.asia/story/#loop-cooling)
+### [The cooling trap](https://commonshade.asia/story/#loop-cooling)
 
 Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.
 
@@ -268,7 +268,7 @@ Occupants
 
 #### Funders and programmes that could fit
 
-[ClimateWorks Foundation / Clean Cooling Collaborative](https://beattheheat.asia/heat-economy/money/#inv-ccc) · [Keep Cool Innovation Challenge](https://beattheheat.asia/heat-economy/money/#prog-keep-cool)
+[ClimateWorks Foundation / Clean Cooling Collaborative](https://commonshade.asia/heat-economy/money/#inv-ccc) · [Keep Cool Innovation Challenge](https://commonshade.asia/heat-economy/money/#prog-keep-cool)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -284,9 +284,9 @@ In the researchers’ own words, which are more technical.
 
 Unsafe roofs, glare, moisture/fire problems, overclaimed indoor cooling, landlord rent increases and repayments based on savings that do not exist for households without AC.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-cooling).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-cooling).
 
 Cooling sold as a service, with safeguardsCustomers could payA provider owns, runs and maintains a building’s cooling and is paid for reliable comfort, within limits on power and water use.
 
@@ -310,7 +310,7 @@ Workers, patients and students
 
 #### Funders and programmes that could fit
 
-[Impact Fund Denmark (formerly IFU)](https://beattheheat.asia/heat-economy/money/#inv-ifu) · [TechEmerge Sustainable Cooling Innovation Programme](https://beattheheat.asia/heat-economy/money/#prog-techemerge-cooling)
+[Impact Fund Denmark (formerly IFU)](https://commonshade.asia/heat-economy/money/#inv-ifu) · [TechEmerge Sustainable Cooling Innovation Programme](https://commonshade.asia/heat-economy/money/#prog-techemerge-cooling)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -326,11 +326,11 @@ In the researchers’ own words, which are more technical.
 
 Rewarding lower sensor readings while excluding vulnerable users, gaming baselines, excessive AC heat rejection, water use and unmanageable supplier liability.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-cooling).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-cooling).
 
-### [The energy–water loop](https://beattheheat.asia/story/#loop-energywater)
+### [The energy–water loop](https://commonshade.asia/story/#loop-energywater)
 
 Water systems need power and power plants need water. In a heatwave, each failure deepens the other.
 
@@ -356,7 +356,7 @@ Patients and communities, including unconnected or low-income residents.
 
 #### Funders and programmes that could fit
 
-[Green Climate Fund](https://beattheheat.asia/heat-economy/money/#inv-gcf) · [ClimateWorks Foundation / Clean Cooling Collaborative](https://beattheheat.asia/heat-economy/money/#inv-ccc)
+[Green Climate Fund](https://commonshade.asia/heat-economy/money/#inv-gcf) · [ClimateWorks Foundation / Clean Cooling Collaborative](https://commonshade.asia/heat-economy/money/#inv-ccc)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -372,9 +372,9 @@ In the researchers’ own words, which are more technical.
 
 Battery failure or fire, flood exposure, fuel dependence, over-pumping, monopolistic service contracts and exclusion of settlements outside formal networks.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-energywater).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-energywater).
 
 Easing pressure on the grid at peak timesCustomers could payBuildings agree to reduce non-essential cooling briefly at peak hours, for a payment. Essential services are never cut.
 
@@ -398,7 +398,7 @@ Grid users and protected critical services
 
 #### Funders and programmes that could fit
 
-[Impact Fund Denmark (formerly IFU)](https://beattheheat.asia/heat-economy/money/#inv-ifu) · [TechEmerge Sustainable Cooling Innovation Programme](https://beattheheat.asia/heat-economy/money/#prog-techemerge-cooling)
+[Impact Fund Denmark (formerly IFU)](https://commonshade.asia/heat-economy/money/#inv-ifu) · [TechEmerge Sustainable Cooling Innovation Programme](https://commonshade.asia/heat-economy/money/#prog-techemerge-cooling)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -414,11 +414,11 @@ In the researchers’ own words, which are more technical.
 
 Rebound peaks, heating occupied rooms, interrupting care/water, private data access and assuming a demand-response market exists in every jurisdiction.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-energywater).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-energywater).
 
-### [The groundwater loop](https://beattheheat.asia/story/#loop-pumping)
+### [The groundwater loop](https://commonshade.asia/story/#loop-pumping)
 
 Dry fields need more water, so farmers pump harder, aquifers fall and the shortage deepens.
 
@@ -444,7 +444,7 @@ Smallholders and shared aquifer users, including non-pump owners.
 
 #### Funders and programmes that could fit
 
-[Swiss Agency for Development and Cooperation](https://beattheheat.asia/heat-economy/money/#inv-sdc) · [Powering Livelihoods](https://beattheheat.asia/heat-economy/money/#prog-powering-livelihoods)
+[Swiss Agency for Development and Cooperation](https://commonshade.asia/heat-economy/money/#inv-sdc) · [Powering Livelihoods](https://commonshade.asia/heat-economy/money/#prog-powering-livelihoods)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -460,11 +460,11 @@ In the researchers’ own words, which are more technical.
 
 Free marginal pumping energy can worsen depletion; elite capture, unaffordable connections, delayed utility payments and drought-driven over-abstraction.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-pumping).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-pumping).
 
-### [The dying-green loop](https://beattheheat.asia/story/#loop-deadgreen)
+### [The dying-green loop](https://commonshade.asia/story/#loop-deadgreen)
 
 Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees.
 
@@ -490,7 +490,7 @@ Market users, commuters, outdoor workers and nearby residents.
 
 #### Funders and programmes that could fit
 
-[Global Environment Facility](https://beattheheat.asia/heat-economy/money/#inv-gef) · [Nature for Cooling Challenge](https://beattheheat.asia/heat-economy/money/#prog-nature-for-cooling)
+[Global Environment Facility](https://commonshade.asia/heat-economy/money/#inv-gef) · [Nature for Cooling Challenge](https://commonshade.asia/heat-economy/money/#prog-nature-for-cooling)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -506,9 +506,9 @@ In the researchers’ own words, which are more technical.
 
 Water competition, root/infrastructure conflicts, falling branches, species failure, unpaid care work and green displacement
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-deadgreen).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-deadgreen).
 
 Inspecting and repairing shadeNeeds public or shared fundingA service checks and fixes shade structures, trees and watering within an agreed water budget.
 
@@ -532,7 +532,7 @@ People using hot neighbourhoods, especially those without private cooling.
 
 #### Funders and programmes that could fit
 
-[Global Environment Facility](https://beattheheat.asia/heat-economy/money/#inv-gef) · [Nature for Cooling Challenge](https://beattheheat.asia/heat-economy/money/#prog-nature-for-cooling)
+[Global Environment Facility](https://commonshade.asia/heat-economy/money/#inv-gef) · [Nature for Cooling Challenge](https://commonshade.asia/heat-economy/money/#prog-nature-for-cooling)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -548,11 +548,11 @@ In the researchers’ own words, which are more technical.
 
 Sensor dashboards without repair budgets, unsafe reclaimed water, pumping rebound, e-waste and irrigation prioritised over drinking water.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-deadgreen).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-deadgreen).
 
-### [The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic)
+### [The overwhelmed-clinic loop](https://commonshade.asia/story/#loop-clinic)
 
 Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe.
 
@@ -590,9 +590,9 @@ In the researchers’ own words, which are more technical.
 
 Critical equipment failure, unsafe retrofit, refrigerant risks, exclusion of small rural clinics and contracts that finance hardware but omit staffing.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-clinic).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-clinic).
 
 Getting clinics ready before summerNeeds public or shared fundingA team prepares staff, supplies and referral plans before each hot season, and helps manage busy days.
 
@@ -628,13 +628,13 @@ In the researchers’ own words, which are more technical.
 
 Outsourcing accountability, unlicensed clinical advice, duplicated command structures, burdensome reporting and unpaid frontline labour.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-clinic).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-clinic).
 
 ## Loops that trap people
 
-### [The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty)
+### [The poverty–heat trap](https://commonshade.asia/story/#loop-poverty)
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable.
 
@@ -660,7 +660,7 @@ Formal and contracted workers
 
 #### Funders and programmes that could fit
 
-[Shell Foundation](https://beattheheat.asia/heat-economy/money/#inv-shell) · [Keep Cool Innovation Challenge](https://beattheheat.asia/heat-economy/money/#prog-keep-cool)
+[Shell Foundation](https://commonshade.asia/heat-economy/money/#inv-shell) · [Keep Cool Innovation Challenge](https://commonshade.asia/heat-economy/money/#prog-keep-cool)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -676,9 +676,9 @@ In the researchers’ own words, which are more technical.
 
 Compliance theatre, worker surveillance, exclusion of subcontractors or women, unpaid rest and using wearables to justify higher quotas.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-poverty).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-poverty).
 
 Worker-run support for lost incomeNeeds public or shared fundingWorker organisations help run support that replaces income lost on dangerous days.
 
@@ -702,7 +702,7 @@ Informal workers, especially those excluded from employment-based benefits.
 
 #### Funders and programmes that could fit
 
-[Swiss Re - public-sector heat risk-transfer route](https://beattheheat.asia/heat-economy/money/#inv-swissre)
+[Swiss Re - public-sector heat risk-transfer route](https://commonshade.asia/heat-economy/money/#inv-swissre)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -718,11 +718,11 @@ In the researchers’ own words, which are more technical.
 
 Wrong triggers, basis risk, unpaid enrolment labour, benefit capture, privacy and treating insurance proceeds as guaranteed wages.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-poverty).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-poverty).
 
-### [The medical-debt trap](https://beattheheat.asia/story/#loop-debt)
+### [The medical-debt trap](https://commonshade.asia/story/#loop-debt)
 
 Treatment costs push families into debt. Debt removes any option to rest, and working through the heat brings more illness.
 
@@ -760,11 +760,11 @@ In the researchers’ own words, which are more technical.
 
 Unaffordable care hidden behind enrolment, denial of migrants, coercive medical debt, clinical-data sale and unlicensed treatment advice.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-debt).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-debt).
 
-### [The energy-poverty trap](https://beattheheat.asia/story/#loop-energypoverty)
+### [The energy-poverty trap](https://commonshade.asia/story/#loop-energypoverty)
 
 People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach.
 
@@ -790,7 +790,7 @@ Low-income households and home-based workers
 
 #### Funders and programmes that could fit
 
-[Shell Foundation](https://beattheheat.asia/heat-economy/money/#inv-shell) · [Keep Cool Innovation Challenge](https://beattheheat.asia/heat-economy/money/#prog-keep-cool)
+[Shell Foundation](https://commonshade.asia/heat-economy/money/#inv-shell) · [Keep Cool Innovation Challenge](https://commonshade.asia/heat-economy/money/#prog-keep-cool)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -806,9 +806,9 @@ In the researchers’ own words, which are more technical.
 
 Unsafe fan use in extreme conditions, outage failure, e-waste, repayment stress, proprietary parts and implying a universal safe temperature.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-energypoverty).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-energypoverty).
 
 Shared cool roomsNeeds public or shared fundingStaffed, accessible cool rooms open in neighbourhoods on the hottest days.
 
@@ -832,7 +832,7 @@ People without adequate home cooling, including older/disabled residents, carers
 
 #### Funders and programmes that could fit
 
-[ClimateWorks Foundation / Clean Cooling Collaborative](https://beattheheat.asia/heat-economy/money/#inv-ccc) · [Keep Cool Innovation Challenge](https://beattheheat.asia/heat-economy/money/#prog-keep-cool)
+[ClimateWorks Foundation / Clean Cooling Collaborative](https://commonshade.asia/heat-economy/money/#inv-ccc) · [Keep Cool Innovation Challenge](https://commonshade.asia/heat-economy/money/#prog-keep-cool)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -848,11 +848,11 @@ In the researchers’ own words, which are more technical.
 
 Empty/inaccessible rooms, unsafe travel, overcrowding, gender/child safeguarding failures, cooling waste heat and unfunded electricity/maintenance.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-energypoverty).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-energypoverty).
 
-### [The displacement loop](https://beattheheat.asia/story/#loop-displacement)
+### [The displacement loop](https://commonshade.asia/story/#loop-displacement)
 
 People forced to move often land in heat-trapping housing, fall ill, lose income, fall further behind, and are forced to move again.
 
@@ -890,11 +890,11 @@ In the researchers’ own words, which are more technical.
 
 Tenure loss, rent increases, unsafe/flammable materials, poor ventilation, asset seizure and debt imposed on people without reliable income.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-displacement).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-displacement).
 
-### [The lost-schooling loop](https://beattheheat.asia/story/#loop-school)
+### [The lost-schooling loop](https://commonshade.asia/story/#loop-school)
 
 Children pulled out of school earn less as adults, and poorer families pull more children out of school.
 
@@ -932,9 +932,9 @@ In the researchers’ own words, which are more technical.
 
 Pressure to keep unsafe schools open, maintenance gaps, excluding disabled children, diverting teaching budgets and reading cooler yards as evidence of lower dropout.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-school).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-school).
 
 Learning that continues when schools closeNeeds public or shared fundingOffline lessons and safe childcare ready for days when heat closes schools.
 
@@ -970,11 +970,11 @@ In the researchers’ own words, which are more technical.
 
 Digital exclusion, risks to children’s data, unsafe household heat, extra unpaid care and replacing teachers with software; no proven long-term earnings benefit.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-school).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-school).
 
-### [The sleepless-nights loop](https://beattheheat.asia/story/#loop-sleep)
+### [The sleepless-nights loop](https://commonshade.asia/story/#loop-sleep)
 
 Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still.
 
@@ -1012,11 +1012,11 @@ In the researchers’ own words, which are more technical.
 
 Unsafe open windows, gender-based safety concerns, surveillance, inaccessible refuges and assigning unpaid night care to women; no promised mental-health cure.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-sleep).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-sleep).
 
-### [The green-displacement loop](https://beattheheat.asia/story/#loop-greendisplace)
+### [The green-displacement loop](https://commonshade.asia/story/#loop-greendisplace)
 
 Green space follows wealth. When greening reaches poorer districts without protection, rents rise, residents are pushed into hotter housing, and the gap grows.
 
@@ -1054,11 +1054,11 @@ In the researchers’ own words, which are more technical.
 
 Upgrade-linked eviction, higher rent/service charges, landlord capture, distant relocation and excluding people without documents; a contractor cannot guarantee rights without public legal authority.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-greendisplace).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-greendisplace).
 
-### [The heat credit squeeze](https://beattheheat.asia/story/#loop-squeeze)
+### [The heat credit squeeze](https://commonshade.asia/story/#loop-squeeze)
 
 Heat empties shops and small firms miss repayments. Banks tighten credit, so firms can’t afford to adapt, and the next heatwave hits harder.
 
@@ -1084,7 +1084,7 @@ Small businesses, informal traders and their workers
 
 #### Funders and programmes that could fit
 
-[Climate Venture Lab / Climate Lab](https://beattheheat.asia/heat-economy/money/#prog-climate-venture-lab)
+[Climate Venture Lab / Climate Lab](https://commonshade.asia/heat-economy/money/#prog-climate-venture-lab)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -1100,9 +1100,9 @@ In the researchers’ own words, which are more technical.
 
 Discriminatory scoring, data sale, coercive collections, debt extensions without affordability and excluding informal businesses without credit histories.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-squeeze).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-squeeze).
 
 Heat-safe marketsNeeds public or shared fundingMarket managers and traders share the cost of shade, water and cooling upkeep.
 
@@ -1126,7 +1126,7 @@ Vendors, customers, loaders and informal traders
 
 #### Funders and programmes that could fit
 
-[Shell Foundation](https://beattheheat.asia/heat-economy/money/#inv-shell) · [Keep Cool Innovation Challenge](https://beattheheat.asia/heat-economy/money/#prog-keep-cool)
+[Shell Foundation](https://commonshade.asia/heat-economy/money/#inv-shell) · [Keep Cool Innovation Challenge](https://commonshade.asia/heat-economy/money/#prog-keep-cool)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -1142,11 +1142,11 @@ In the researchers’ own words, which are more technical.
 
 Higher market rents/fees, displacement of street vendors, waste heat, unsafe water, spoilage from outages and capture of common facilities by larger traders.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-squeeze).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-squeeze).
 
-### [The farm-debt loop](https://beattheheat.asia/story/#loop-farmdebt)
+### [The farm-debt loop](https://commonshade.asia/story/#loop-farmdebt)
 
 A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily.
 
@@ -1172,7 +1172,7 @@ Smallholders, tenants, farm workers and livestock keepers.
 
 #### Funders and programmes that could fit
 
-[Swiss Agency for Development and Cooperation](https://beattheheat.asia/heat-economy/money/#inv-sdc) · [Powering Livelihoods](https://beattheheat.asia/heat-economy/money/#prog-powering-livelihoods)
+[Swiss Agency for Development and Cooperation](https://commonshade.asia/heat-economy/money/#inv-sdc) · [Powering Livelihoods](https://commonshade.asia/heat-economy/money/#prog-powering-livelihoods)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -1188,9 +1188,9 @@ In the researchers’ own words, which are more technical.
 
 Shade reducing suitable crop light, pest/humidity shifts, water depletion, indebted farmers paying for failed measures and less attention to worker exposure.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-farmdebt).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-farmdebt).
 
 Help to restart after a heat-hit harvestNeeds public or shared fundingSupport arranged in advance, and insurance where suitable, so farmers can buy seed again without heavy debt.
 
@@ -1214,7 +1214,7 @@ Smallholders and tenant farmers unable to self-finance recovery.
 
 #### Funders and programmes that could fit
 
-[Swiss Re - public-sector heat risk-transfer route](https://beattheheat.asia/heat-economy/money/#inv-swissre)
+[Swiss Re - public-sector heat risk-transfer route](https://commonshade.asia/heat-economy/money/#inv-swissre)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -1230,13 +1230,13 @@ In the researchers’ own words, which are more technical.
 
 Basis risk, delayed funds, insurer withdrawal, unsuitable inputs, buyer dependency and debt rollover that deepens rather than breaks the trap.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-farmdebt).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-farmdebt).
 
 ## Loops inside institutions
 
-### [The invisible-deaths loop](https://beattheheat.asia/story/#loop-invisible)
+### [The invisible-deaths loop](https://commonshade.asia/story/#loop-invisible)
 
 Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted.
 
@@ -1274,11 +1274,11 @@ In the researchers’ own words, which are more technical.
 
 Automatic heat-death attribution, coercive worker tracking, privacy breaches, commercial data monopolies, unmaintained sensors and counting without action; no promise that better counts automatically unlock budgets.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-invisible).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-invisible).
 
-### [The reactive-spending loop](https://beattheheat.asia/story/#loop-reactive)
+### [The reactive-spending loop](https://commonshade.asia/story/#loop-reactive)
 
 Stretched budgets skimp on prevention. Emergencies multiply, and costly emergency response stretches budgets further.
 
@@ -1304,7 +1304,7 @@ Residents and institutions needing protection, especially settings without user-
 
 #### Funders and programmes that could fit
 
-[Green Climate Fund](https://beattheheat.asia/heat-economy/money/#inv-gcf) · [ClimateWorks Foundation / Clean Cooling Collaborative](https://beattheheat.asia/heat-economy/money/#inv-ccc)
+[Green Climate Fund](https://commonshade.asia/heat-economy/money/#inv-gcf) · [ClimateWorks Foundation / Clean Cooling Collaborative](https://commonshade.asia/heat-economy/money/#inv-ccc)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -1320,9 +1320,9 @@ In the researchers’ own words, which are more technical.
 
 Bankability replacing public need, consultant dependency, inflated pipeline claims, purchasing conflicts and unfunded operating budgets.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-reactive).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-reactive).
 
 Ready-to-go summer contractsNeeds public or shared fundingContracts agreed in advance, so action starts as soon as a heatwave is forecast.
 
@@ -1346,7 +1346,7 @@ Communities, frontline services and exposed workers.
 
 #### Funders and programmes that could fit
 
-[Green Climate Fund](https://beattheheat.asia/heat-economy/money/#inv-gcf) · [ClimateWorks Foundation / Clean Cooling Collaborative](https://beattheheat.asia/heat-economy/money/#inv-ccc)
+[Green Climate Fund](https://commonshade.asia/heat-economy/money/#inv-gcf) · [ClimateWorks Foundation / Clean Cooling Collaborative](https://commonshade.asia/heat-economy/money/#inv-ccc)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -1362,11 +1362,11 @@ In the researchers’ own words, which are more technical.
 
 Forecast false positives/negatives, delayed authority, inaccessible alerts, diverted funds and readiness checklists without functioning services.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-reactive).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-reactive).
 
-### [The protection-gap loop](https://beattheheat.asia/story/#loop-protection)
+### [The protection-gap loop](https://commonshade.asia/story/#loop-protection)
 
 As insurers retreat, public budgets absorb the losses, protection is cut, and the risk drives insurers further away.
 
@@ -1392,7 +1392,7 @@ Workers and vulnerable communities
 
 #### Funders and programmes that could fit
 
-[Swiss Re - public-sector heat risk-transfer route](https://beattheheat.asia/heat-economy/money/#inv-swissre)
+[Swiss Re - public-sector heat risk-transfer route](https://commonshade.asia/heat-economy/money/#inv-swissre)
 
 More detail from the research: what needs to be in place, and risks
 
@@ -1408,11 +1408,11 @@ In the researchers’ own words, which are more technical.
 
 Unfunded guarantees, correlated losses, unaffordable premiums, basis risk, moral hazard narratives that remove prevention, elite capture and a pool mistaken for free insurance capacity.
 
-Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
+Before starting, see the [questions to ask](https://commonshade.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-protection).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://commonshade.asia/story/#loop-protection).
 
-Have an idea, or already doing one of these? [Tell us](https://beattheheat.asia/join/).
+Have an idea, or already doing one of these? [Tell us](https://commonshade.asia/join/).
 
 ---
-Human edition: https://beattheheat.asia/heat-economy/opportunities/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-economy/opportunities/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

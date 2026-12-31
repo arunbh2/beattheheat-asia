@@ -1,6 +1,6 @@
 Title: Who does what, by when, once the warning comes? | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/heat-check-warning-action/
-Updated: 2026-12-22
+Address: https://commonshade.asia/print/heat-check-warning-action/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > A street vendor can read the warning and still go to work, because a day without sales is a day without dinner. Walk one warning through its six links. The first link without evidence is the one to work on.
@@ -126,13 +126,13 @@ A street vendor can read the warning and still go to work, because a day without
 - Anticipation Hub, The Hellenic Red Cross acts ahead of extreme heat in Greece (2024). [anticipation-hub.org/news/the-hellenic-red-cross-acts-ahead-of-extreme-heat-in-greece](https://www.anticipation-hub.org/news/the-hellenic-red-cross-acts-ahead-of-extreme-heat-in-greece)
 - Red Crescent Society of Kyrgyzstan and IFRC, Early Action Protocol activation, heatwave, Kyrgyzstan (MDRKG016) (2025). [anticipation-hub.org/Documents/EAPs/EAP_activation_Kyrgyzstan_heatwave2025.pdf](https://www.anticipation-hub.org/Documents/EAPs/EAP_activation_Kyrgyzstan_heatwave2025.pdf)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/plan/investment/warnings/#who-does-what-by-when
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/plan/investment/warnings/#who-does-what-by-when
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/plan/investment/warnings/#who-does-what-by-when
+commonshade.asia/plan/investment/warnings/#who-does-what-by-when
 
 ---
-Human edition: https://beattheheat.asia/print/heat-check-warning-action/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/heat-check-warning-action/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

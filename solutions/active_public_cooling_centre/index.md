@@ -1,11 +1,11 @@
 Title: Public air-conditioned cooling centre or shared refuge
-Address: https://beattheheat.asia/solutions/active_public_cooling_centre/
-Updated: 2026-12-22
+Address: https://commonshade.asia/solutions/active_public_cooling_centre/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A cooled shared indoor place temporarily reduces exposure for people without adequate cooling at home or work.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Active cooling
+[Solutions library](https://commonshade.asia/solutions/) · Active cooling
 
 # Public air-conditioned cooling centre or shared refuge
 
@@ -125,49 +125,49 @@ Transfer the service-design lesson, not Canadian laboratory effect size or Seoul
 
 **Uncertain:** Real-world morbidity/mortality effect, inclusive uptake, current site-by-site hours and recurrent cost were not verified here.
 
-On the map, it can help break: [The displacement loop](https://beattheheat.asia/story/#loop-displacement)
+On the map, it can help break: [The displacement loop](https://commonshade.asia/story/#loop-displacement)
 
-Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+Related practical actions: [Markets and neighbourhoods](https://commonshade.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://commonshade.asia/practical/#practical-summer)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=active_public_cooling_centre)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=active_public_cooling_centre)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## What the evidence connects
 
-About [Cooling place](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/)
+About [Cooling place](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000124/)
 
 ### Two hours in a cooled room were studied in a laboratory with forty older adults during a simulated nine-hour heat exposure.
 
 **What it does not show.** A laboratory room, not a working cooling centre; the difference narrowed after people returned to the heat. It did not measure illness or whether people can reach a centre. This says where the measure was studied; it is not a statement that the measure works.
 
-One 9-h session each. Source: [Efficacy of Cooling Centers for Mitigating Physiological Strain in Older Adults during Daylong Heat Exposure: A Laboratory-Based Heat Wave Simulation](https://europepmc.org/article/PMC/PMC10234508), Environmental Health Perspectives, 2023; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-cool-lab/).
+One 9-h session each. Source: [Efficacy of Cooling Centers for Mitigating Physiological Strain in Older Adults during Daylong Heat Exposure: A Laboratory-Based Heat Wave Simulation](https://europepmc.org/article/PMC/PMC10234508), Environmental Health Perspectives, 2023; abstract. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-cool-lab/).
 
-What happens on the way back out into the heat? [Cooling spaces people can reach, day and night](https://beattheheat.asia/community-cooling-spaces/)
+What happens on the way back out into the heat? [Cooling spaces people can reach, day and night](https://commonshade.asia/community-cooling-spaces/)
 
-About [Cooling place](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/)
+About [Cooling place](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000124/)
 
 ### Access to 377 cooling centers in New York State was studied by measuring how far people live from them. A third of the population was within walking distance.
 
 **What it does not show.** Distance is not use: the study did not count visits or measure health. This says where the measure was studied; it is not a statement that the measure works.
 
-As mapped by the 2019 study. Source: [Accessibility of cooling centers to heat-vulnerable populations in New York State](https://europepmc.org/article/PMC/PMC11157955), Journal of Transport & Health, 2019; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-cool-reach/).
+As mapped by the 2019 study. Source: [Accessibility of cooling centers to heat-vulnerable populations in New York State](https://europepmc.org/article/PMC/PMC11157955), Journal of Transport & Health, 2019; abstract. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-cool-reach/).
 
-Who lives close enough, and can still not go? [Heat and disability: the barriers on the way](https://beattheheat.asia/heat-and-disability/)
+Who lives close enough, and can still not go? [Heat and disability: the barriers on the way](https://commonshade.asia/heat-and-disability/)
 
 ### Bangkok Metropolitan Administration opened 255 cooling centres in 2024.
 
 **What it does not show.** A news report of what the city said. Open from 10 a.m. to 3 p.m.; it gives no count of visitors.
 
-2024. Source: [Bangkok opens over 250 cooling centres as extreme heat grips Thai capital](https://www.eco-business.com/news/bangkok-opens-over-250-cooling-centres-as-extreme-heat-grips-thai-capital/), Eco-Business, 2024; opening paragraphs. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-bkk-centres/).
+2024. Source: [Bangkok opens over 250 cooling centres as extreme heat grips Thai capital](https://www.eco-business.com/news/bangkok-opens-over-250-cooling-centres-as-extreme-heat-grips-thai-capital/), Eco-Business, 2024; opening paragraphs. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-impl-bkk-centres/).
 
-Is a centre open at the hours people need it? [Cooling spaces people can reach, day and night](https://beattheheat.asia/community-cooling-spaces/)
+Is a centre open at the hours people need it? [Cooling spaces people can reach, day and night](https://commonshade.asia/community-cooling-spaces/)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Cooling place](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Cooling place](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000124/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/active_public_cooling_centre/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/active_public_cooling_centre/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

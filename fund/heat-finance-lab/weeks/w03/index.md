@@ -1,5 +1,5 @@
 Title: W03 What would change anyway? · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w03/
+Address: https://commonshade.asia/fund/heat-finance-lab/weeks/w03/
 Updated: 2026-12-16
 Licence: CC BY 4.0
 
@@ -13,7 +13,7 @@ Build a baseline and a testable counterfactual, and grade the evidence behind it
 
 Educational pilot. No independent professional review has taken place yet. Educational material, not financial, tax or legal advice. Illustrative figures are not prices, benchmarks or lender terms. Real decisions need local review.
 
-In person · 90 minutes of instruction and 210 of application · Practice case: [Passive cooling in government schools](https://beattheheat.asia/fund/heat-finance-lab/cases/school/) · Gate 1
+In person · 90 minutes of instruction and 210 of application · Practice case: [Passive cooling in government schools](https://commonshade.asia/fund/heat-finance-lab/cases/school/) · Gate 1
 
 ## Understand it
 
@@ -40,13 +40,13 @@ Compare with what would have happened without the project. If room changes were 
 
 **Predict first:** Predict: if the counterfactual includes free room changes, does the roof still add pupil-hours?
 
-**Then run it:** Open the school case and set additional pupil-hours to 8,000. [Open the school case](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=school)
+**Then run it:** Open the school case and set additional pupil-hours to 8,000. [Open the school case](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=school)
 
 **Reverse one assumption:** Reverse your preferred assumption and write whose account would change the plan.
 
 ## Apply it elsewhere
 
-Write a counterfactual for a clean project. [Open a clean project](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
+Write a counterfactual for a clean project. [Open a clean project](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
 
 What changes:
 
@@ -91,4 +91,4 @@ Independent work: Write the counterfactual and its test | application | 90 | Gat
 One-to-one review: Gate 1 review with a coach (15 minutes each, rotating) | application | 60 | Gate 1 feedback | C, L |
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/weeks/w03/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/weeks/w03/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

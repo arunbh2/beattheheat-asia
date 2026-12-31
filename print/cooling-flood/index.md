@@ -1,6 +1,6 @@
 Title: Cooling options: Heat and waterlogging | Common Shade one-pager
-Address: https://beattheheat.asia/print/cooling-flood/
-Updated: 2026-12-23
+Address: https://commonshade.asia/print/cooling-flood/
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
 > What to build or change, what keeps it working, the traps to avoid and rough costs.
@@ -52,13 +52,13 @@ Costs are rough planning ranges for early budgeting, not quotes. They are Indian
 - Chennai: one pond restored for ₹36 lakh. [dtnext.in/news/chennai/after-50-years-siva-vishnu-pond-rejuvenated-for-rs-36-lakh-by-chennai-corporation-796892](https://www.dtnext.in/news/chennai/after-50-years-siva-vishnu-pond-rejuvenated-for-rs-36-lakh-by-chennai-corporation-796892)
 - U.S. dollar–Indian rupee rates, 2026 (Pound Sterling Live). [poundsterlinglive.com/history/USD-INR-2026](https://www.poundsterlinglive.com/history/USD-INR-2026)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/story/#cool-flood
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/story/#cool-flood
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-23; check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-31; check the live page for updates.
 
-beattheheat.asia/story/#cool-flood
+commonshade.asia/story/#cool-flood
 
 ---
-Human edition: https://beattheheat.asia/print/cooling-flood/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/cooling-flood/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

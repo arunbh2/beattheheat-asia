@@ -1,6 +1,6 @@
 # Living Knowledge Wave 2: Bangladesh, Pakistan, Nepal and Sri Lanka (November 2026)
 
-Wave 2 of `briefs/living-knowledge-100x-prompt.md`. A targeted evidence scan, not a systematic review. Records are in
+Wave 2. A targeted evidence scan, not a systematic review. Records are in
 `research/2026-11/living-knowledge/records-wave2.js`, sources in `sources-wave2.js`, links in `links-wave2.js`; the
 batch is `2026-11-lk-wave2-south-asia`. Nothing is public until `verify-sources.yml` (month `2026-11-lk-wave2-south-asia`)
 finds every term.

@@ -1,4 +1,4 @@
-// Common Shade: puts the remaining Phase 3 tools of briefs/new-pages-100x-prompt.md on their pages (the words are in
+// Common Shade: puts the remaining Phase 3 tools on their pages (the words are in
 // tools/lens-tools-text.js; the choosing is lens-tool/lens-tool-core.js, shared by the page script lens-tool/lens-tool.js
 // and tools/check-lens-tools.js). Called by tools/build-pages.js once the lens, security and report pages are written:
 // each page gets its tool between <!--lt--> markers, before its first section, with a link at the start of "On this

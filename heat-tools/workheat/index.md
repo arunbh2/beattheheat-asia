@@ -1,6 +1,6 @@
 Title: ClimateCHIP WorkHeat: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/workheat/
-Updated: 2026-12-22
+Address: https://commonshade.asia/heat-tools/workheat/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > ClimateCHIP WorkHeat (ClimateCHIP) helps you plan worker protection. Important limit: Modelled output losses are not measured wages. Grid estimates cannot clear an individual worker for work.
@@ -16,7 +16,7 @@ Public documentation reviewed
 **Important limit:** Modelled output losses are not measured wages. Grid estimates cannot clear an individual worker for work.
 
 [View source / access information](https://www.climatechip.org/heat-effects-assessment-tool)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=workheat#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=workheat#compare)
 
 ## What decision it helps with
 
@@ -89,11 +89,11 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [Plan a response](https://beattheheat.asia/plan/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Plan a response](https://commonshade.asia/plan/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Wet bulb globe temperature (WBGT)](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000023/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Wet bulb globe temperature (WBGT)](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000023/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/workheat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/workheat/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -13,7 +13,7 @@
    ========================================================== */
 "use strict";
 const fs = require("fs"), path = require("path"), M = require("./media-model.js");
-const ROOT = M.ROOT, SITE = "https://beattheheat.asia", SLUG = "how-heat-is-reported", ED = M.ED;
+const ROOT = M.ROOT, SITE = require("./site-origin.js").SITE, SLUG = "how-heat-is-reported", ED = M.ED;
 const CSV = path.join(M.DIR, "extreme-heat-journalism-2018-2026.csv");
 const { records: R, collection: COLL } = M.records(), S = M.stats(), F = M.facets(), BY = Object.fromEntries(R.map(r => [r.id, r]));
 // the link check (verify-urls.yml writes research/2026-11/media-rebuild/link-status.json); its date is the commit that wrote it

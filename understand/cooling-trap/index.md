@@ -1,11 +1,11 @@
 Title: The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia
-Address: https://beattheheat.asia/understand/cooling-trap/
-Updated: 2026-12-22
+Address: https://commonshade.asia/understand/cooling-trap/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > How air conditioning markets, efficiency standards, refrigerants, power grids and passive cooling interact across South and Southeast Asia, line by line in the documents' own checked words, with three tiers of cooling, Common Shade's reading of who the market leaves out, labelled proposals, open questions and every document with its check.
 
-[Understand Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
+[Understand Institutional and system lenses](https://commonshade.asia/understand/#lenses)
 
 # The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia
 
@@ -13,7 +13,7 @@ An air conditioner cools one room and pushes its heat into the street outside, w
 
 [Image: One room is cooled by an air conditioner that pushes its heat into the lane. A passer-by stands in that heat, and an older person fans themselves in the house beside it.]One room cools. Its heat goes into the lane. Illustrative drawing.
 
-**The cycle this page follows:** The cooling trap, where Cooling demand peaks → Cheap, inefficient air conditioners → Urban heat islands, and round again. [See it on the systems map](https://beattheheat.asia/story/#loop-cooling) · [Every cycle and route this page touches](#on-the-map)
+**The cycle this page follows:** The cooling trap, where Cooling demand peaks → Cheap, inefficient air conditioners → Urban heat islands, and round again. [See it on the systems map](https://commonshade.asia/story/#loop-cooling) · [Every cycle and route this page touches](#on-the-map)
 
 **What the documents state:** [Three tiers of cooling](#tiers). **Common Shade's reading, kept apart:** [What these documents do not yet see](#reading).
 
@@ -23,7 +23,7 @@ In short
 
 Heat sells air conditioners, and air conditioners heat the street. This page reads what markets, efficiency standards, refrigerant rules and power grids say about cooling, in their own checked words, with three tiers of cooling, passive first, and a tool to choose a tier for a place.
 
-[Open in WhatsApp](https://wa.me/?text=Heat%20sells%20air%20conditioners%2C%20and%20air%20conditioners%20heat%20the%20street.%20This%20page%20reads%20what%20markets%2C%20efficiency%20standards%2C%20refrigerant%20rules%20and%20power%20grids%20say%20about%20cooling%2C%20in%20their%20own%20checked%20words%2C%20with%20three%20tiers%20of%20cooling%2C%20passive%20first%2C%20and%20a%20tool%20to%20choose%20a%20tier%20for%20a%20place.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Funderstand%2Fcooling-trap%2F)[Print a two-page sheet](https://beattheheat.asia/print/cooling-trap/)
+[Open in WhatsApp](https://wa.me/?text=Heat%20sells%20air%20conditioners%2C%20and%20air%20conditioners%20heat%20the%20street.%20This%20page%20reads%20what%20markets%2C%20efficiency%20standards%2C%20refrigerant%20rules%20and%20power%20grids%20say%20about%20cooling%2C%20in%20their%20own%20checked%20words%2C%20with%20three%20tiers%20of%20cooling%2C%20passive%20first%2C%20and%20a%20tool%20to%20choose%20a%20tier%20for%20a%20place.%0A%0Ahttps%3A%2F%2Fcommonshade.asia%2Funderstand%2Fcooling-trap%2F)[Print a two-page sheet](https://commonshade.asia/print/cooling-trap/)
 
 On this page
 
@@ -58,7 +58,7 @@ Cooling comes in three tiers: the building itself, low-energy active cooling, an
 **High-energy active** | Who owns an air conditioner | Only 8 percent of Indian households own air-conditioning units, the World Bank's 2022 report on India's cooling sector notes. [World Bank, 2022](https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf) · Multilateral or industry |
 **High-energy active** | What is sold | In 2021, 6.2 million low-efficiency room air conditioners were sold across six Southeast Asian markets, 74% of total sales; in Indonesia, low-efficiency units were 97% of the market. [UNEP Ozone Secretariat & CLASP, 2023](https://ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf) · Multilateral or industry |
 
-Where Common Shade covers it: [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating) · [Roof insulation](https://beattheheat.asia/solutions/#passive_roof_bulk_insulation) · [Efficient ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan) · [Evaporative coolers](https://beattheheat.asia/solutions/#active_direct_evaporative_cooler) · [Efficient room air conditioners](https://beattheheat.asia/solutions/#active_efficient_inverter_room_ac) · [District cooling](https://beattheheat.asia/solutions/#system_district_cooling)
+Where Common Shade covers it: [Solar-reflective roof coatings](https://commonshade.asia/solutions/#passive_cool_roof_coating) · [Roof insulation](https://commonshade.asia/solutions/#passive_roof_bulk_insulation) · [Efficient ceiling fans](https://commonshade.asia/solutions/#active_bldc_ceiling_fan) · [Evaporative coolers](https://commonshade.asia/solutions/#active_direct_evaporative_cooler) · [Efficient room air conditioners](https://commonshade.asia/solutions/#active_efficient_inverter_room_ac) · [District cooling](https://commonshade.asia/solutions/#system_district_cooling)
 
 ## Heat pushed into the street and the night
 
@@ -115,43 +115,43 @@ Where this lens meets the systems map: the cycles it feeds, the routes heat trav
 
 ### Cycles
 
-- [The cooling trap](https://beattheheat.asia/story/#loop-cooling) A cycle: Cooling demand peaks → Cheap, inefficient air conditioners → Urban heat islands, and round again. Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.
-- [The global cooling loop](https://beattheheat.asia/story/#loop-global) A cycle: heat → energy → Cooling demand peaks → Emissions from cooling rise, and round again. Cooling powered by fossil fuels adds to the warming that makes us need more cooling.
-- [The energy–water loop](https://beattheheat.asia/story/#loop-energywater) A cycle: Power cuts and grid stress → Water shortages → Power plants cut output, and round again. Water systems need power and power plants need water. In a heatwave, each failure deepens the other.
+- [The cooling trap](https://commonshade.asia/story/#loop-cooling) A cycle: Cooling demand peaks → Cheap, inefficient air conditioners → Urban heat islands, and round again. Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.
+- [The global cooling loop](https://commonshade.asia/story/#loop-global) A cycle: heat → energy → Cooling demand peaks → Emissions from cooling rise, and round again. Cooling powered by fossil fuels adds to the warming that makes us need more cooling.
+- [The energy–water loop](https://commonshade.asia/story/#loop-energywater) A cycle: Power cuts and grid stress → Water shortages → Power plants cut output, and round again. Water systems need power and power plants need water. In a heatwave, each failure deepens the other.
 
 ### Routes, not cycles
 
-- [From a shop counter to a night-time peak](https://beattheheat.asia/story/#route-nightpeak) A route, not a cycle, 3 steps. Where the grid cannot keep up, fans stop at home and clinics lose their cooling.
-- [The household squeeze](https://beattheheat.asia/story/#route-squeeze4) A route, not a cycle, 5 steps. Four pressures arrive in the same hot weeks; a household that can absorb one may not absorb four. That is why protection that reaches the household, not just one of its costs, matters.
+- [From a shop counter to a night-time peak](https://commonshade.asia/story/#route-nightpeak) A route, not a cycle, 3 steps. Where the grid cannot keep up, fans stop at home and clinics lose their cooling.
+- [The household squeeze](https://commonshade.asia/story/#route-squeeze4) A route, not a cycle, 5 steps. Four pressures arrive in the same hot weeks; a household that can absorb one may not absorb four. That is why protection that reaches the household, not just one of its costs, matters.
 
 ### Where it can break
 
-- [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac) Breaks Cooling demand peaks → Cheap, inefficient air conditioners Watch for: Reach can stay small: EESL reports 3,146 air conditioners sold under its super-efficient programme, beside 23.59 lakh efficient fans distributed.
-- [Cool by design](https://beattheheat.asia/actions/#coolbydesign) Breaks Cheap, inefficient air conditioners → Urban heat islands Watch for: What works depends on the roof it goes on: in Ahmedabad's informal settlements, a translucent ventilation roof made homes hotter than plain tin and asbestos roofs, while an insulated modular roof kept them cooler.
-- [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool) Breaks Cooling demand peaks → Emissions from cooling rise
-- [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool) Breaks Can’t afford to keep cool → Heatstroke and heat exhaustion Watch for: In laboratory trials with older adults, fans slightly cooled the body in hot, humid air but raised body temperature in very hot, dry air. These were short trials, not homes.
+- [Efficient air conditioners within reach](https://commonshade.asia/actions/#efficientac) Breaks Cooling demand peaks → Cheap, inefficient air conditioners Watch for: Reach can stay small: EESL reports 3,146 air conditioners sold under its super-efficient programme, beside 23.59 lakh efficient fans distributed.
+- [Cool by design](https://commonshade.asia/actions/#coolbydesign) Breaks Cheap, inefficient air conditioners → Urban heat islands Watch for: What works depends on the roof it goes on: in Ahmedabad's informal settlements, a translucent ventilation roof made homes hotter than plain tin and asbestos roofs, while an insulated modular roof kept them cooler.
+- [Clean, efficient cooling](https://commonshade.asia/actions/#cleancool) Breaks Cooling demand peaks → Emissions from cooling rise
+- [Affordable cooling for the poorest](https://commonshade.asia/actions/#affordablecool) Breaks Can’t afford to keep cool → Heatstroke and heat exhaustion Watch for: In laboratory trials with older adults, fans slightly cooled the body in hot, humid air but raised body temperature in very hot, dry air. These were short trials, not homes.
 
 ## Moving now in this field
 
 Developments on Signals that bear on this lens, newest first, with the furthest step each has evidence for. A finding is not a commitment, and a scheduled date is not delivery.
 
-- [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
-- [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
-- [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
-- [Thailand combines its two energy-saving labels into one](https://beattheheat.asia/signals/#sig-thailand-label-no5-merged-2026) Adopted, original checked · latest development 16 January 2026
-- [Air conditioners and India's coming peak](https://beattheheat.asia/signals/#sig-iecc-india-ac-peak-2026) Finding · latest development 2026
-- [Singapore's buildings and the energy efficiency target](https://beattheheat.asia/signals/#sig-singapore-bca-efficiency-2026) Finding · latest development 2026
+- [EESL's efficient fans and air conditioners](https://commonshade.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
+- [Green public procurement for room air conditioners in ASEAN](https://commonshade.asia/signals/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
+- [Haryana's first cold-chain development policy](https://commonshade.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
+- [Thailand combines its two energy-saving labels into one](https://commonshade.asia/signals/#sig-thailand-label-no5-merged-2026) Adopted, original checked · latest development 16 January 2026
+- [Air conditioners and India's coming peak](https://commonshade.asia/signals/#sig-iecc-india-ac-peak-2026) Finding · latest development 2026
+- [Singapore's buildings and the energy efficiency target](https://commonshade.asia/signals/#sig-singapore-bca-efficiency-2026) Finding · latest development 2026
 
-[All 13 on Signals](https://beattheheat.asia/signals/?topic=cooling)
+[All 13 on Signals](https://commonshade.asia/signals/?topic=cooling)
 
 ## What these documents do not yet see
 
 Common Shade's reading, not the documents'
 
-- An air conditioner protects one room and moves its heat outside. Where most households have none, the people who carry the extra street heat and the hotter nights are the ones least able to escape them. [The cooling trap, as a vicious cycle](https://beattheheat.asia/loops/#cooling) · [Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/)
-- Rated efficiency is decided at the shop counter and kept or lost in servicing. Buyers paying cash upfront, and technicians paid by the call, decide how much of a standard reaches the grid. [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/) · [Businesses offering protection from heat](https://beattheheat.asia/heat-economy/businesses/)
-- Passive cooling depends on the roof it goes on: a coating that helps on concrete may do little on thin tin, and a skylight can make a room hotter. Field trials where people live matter more than laboratory figures. [Solutions library](https://beattheheat.asia/solutions/) · [When home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)
-- The evening peak ties cooling to the power system and to sleep: a hot night is when solar has stopped, when bills climb and when bodies need to recover. [How heat harms health](https://beattheheat.asia/heat-health-risks/) · [Private capital and markets](https://beattheheat.asia/fund/private-capital/)
+- An air conditioner protects one room and moves its heat outside. Where most households have none, the people who carry the extra street heat and the hotter nights are the ones least able to escape them. [The cooling trap, as a vicious cycle](https://commonshade.asia/loops/#cooling) · [Who heat hits hardest](https://commonshade.asia/who-is-at-risk/)
+- Rated efficiency is decided at the shop counter and kept or lost in servicing. Buyers paying cash upfront, and technicians paid by the call, decide how much of a standard reaches the grid. [Cooling India, read for action](https://commonshade.asia/cooling-investment-india/) · [Businesses offering protection from heat](https://commonshade.asia/heat-economy/businesses/)
+- Passive cooling depends on the roof it goes on: a coating that helps on concrete may do little on thin tin, and a skylight can make a room hotter. Field trials where people live matter more than laboratory figures. [Solutions library](https://commonshade.asia/solutions/) · [When home is also the workplace](https://commonshade.asia/home-is-also-the-workplace/)
+- The evening peak ties cooling to the power system and to sleep: a hot night is when solar has stopped, when bills climb and when bodies need to recover. [How heat harms health](https://commonshade.asia/heat-health-risks/) · [Private capital and markets](https://commonshade.asia/fund/private-capital/)
 
 ## Proposals, not findings
 
@@ -163,7 +163,7 @@ Options the documents point to. None is tested here, and none is a recommendatio
 
 ## Open questions
 
-What the documents read here do not yet measure. Each question is also on the [learning agenda](https://beattheheat.asia/evidence-map/#learning), with what could answer it.
+What the documents read here do not yet measure. Each question is also on the [learning agenda](https://commonshade.asia/evidence-map/#learning), with what could answer it.
 
 - How well do cool roofs keep their reflectance after two or more monsoons in South and Southeast Asia? What there is: Laboratory ratings and short field trials; studies of how coatings age come mostly from other climates.
 - What do sellers earn on lower-efficiency air conditioners compared with higher-efficiency ones, and how does that shape what buyers are offered? What there is: Market sales data by efficiency; dealer margins and commissions are not published.
@@ -217,7 +217,7 @@ Every country's figures are listed below; with JavaScript on, choose one.
 - **Urban population:** 62.8% (2025) World Bank. Each country defines urban in its own way.
 - **Population aged 65 and over:** 16% (2025) World Bank. A national share of the population, not who is at risk in a city.
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/) · [Country snapshots](https://commonshade.asia/countries/)
 
 ## Limits
 
@@ -226,11 +226,11 @@ Every country's figures are listed below; with JavaScript on, choose one.
 - Figures stay in their source's frame: a trial is not a programme, a projection is not a measurement, a planned capacity is not capacity in use, and none is added to another or converted.
 - Countries, companies, varieties and technologies are not compared or ranked, and no document is a measure of a country's preparedness.
 
-The other system lenses: [Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/) · Read beside this: [Heat and security](https://beattheheat.asia/heat-and-security/) · [Public finance and procurement](https://beattheheat.asia/fund/public-finance/) · [Private capital and markets](https://beattheheat.asia/fund/private-capital/) · [Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
+The other system lenses: [Food, seeds and cold chains](https://commonshade.asia/understand/food-and-agriculture/) · Read beside this: [Heat and security](https://commonshade.asia/heat-and-security/) · [Public finance and procurement](https://commonshade.asia/fund/public-finance/) · [Private capital and markets](https://commonshade.asia/fund/private-capital/) · [Institutional and system lenses](https://commonshade.asia/understand/#lenses)
 
 ## The documents, checked one by one
 
-Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 25 of 31 are checked so far; the list is also [open data](https://beattheheat.asia/data/static/cooling-trap-sources.json).
+Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. 25 of 31 are checked so far; the list is also [open data](https://commonshade.asia/data/static/cooling-trap-sources.json).
 
 - [Effects of Natural Soiling and Weathering on Cool Roof Energy Savings for Dormitory Buildings in Chinese Cities with Hot Summers](https://escholarship.org/content/qt9tt1x923/qt9tt1x923.pdf) Lawrence Berkeley National Laboratory (LBNL) / Solar Energy Materials · 2019 · Independent · Opened and checked
 - [India Cooling Action Plan (ICAP)](https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf) Ministry of Environment, Forest and Climate Change (MoEFCC), India · 2019 · Official · Opened and checked
@@ -266,25 +266,25 @@ Every document behind this page, with its kind. A document is linked once it ope
 
 ## What the evidence connects
 
-About [Air conditioning and mechanical cooling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/)
+About [Air conditioning and mechanical cooling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000117/)
 
 ### Home air conditioning was studied against hospital stays on hot days in 1,582 postcode areas of California.
 
 **What it does not show.** Areas were compared, not people, and wealth and air conditioning travel together. This says where the measure was studied; it is not a statement that the measure works.
 
-As the 2025 study reports. Source: [The effects of residential air conditioning and social vulnerability on heat-related hospitalizations in California](https://europepmc.org/article/PMC/PMC12519414), Environment International, 2025; methods and results. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-ac-california/).
+As the 2025 study reports. Source: [The effects of residential air conditioning and social vulnerability on heat-related hospitalizations in California](https://europepmc.org/article/PMC/PMC12519414), Environment International, 2025; methods and results. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-ac-california/).
 
-Who can pay to run the cooling they own? [Compare the options, running costs included](https://beattheheat.asia/plan/investment/compare/)
+Who can pay to run the cooling they own? [Compare the options, running costs included](https://commonshade.asia/plan/investment/compare/)
 
-About [Fan](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/)
+About [Fan](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000116/)
 
 ### Fans for garment workers were studied in a climate chamber that simulated a factory in Bangladesh, with 42 participants. In women, core temperature fell only with air conditioning.
 
 **What it does not show.** A chamber in Sydney with volunteers, not workers in a factory in Bangladesh; results differ between women and men. This says where the measure was studied; it is not a statement that the measure works.
 
-Data collection completed in December 2023. Source: [Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial](https://europepmc.org/article/PMC/PMC7618560), The Lancet Planetary Health, 2025; results. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-fan-rmg/).
+Data collection completed in December 2023. Source: [Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial](https://europepmc.org/article/PMC/PMC7618560), The Lancet Planetary Health, 2025; results. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/c64-fan-rmg/).
 
-Where on your factory floor does the heat come from? [Heat inside factories](https://beattheheat.asia/factory-heat/)
+Where on your factory floor does the heat come from? [Heat inside factories](https://commonshade.asia/factory-heat/)
 
 ---
-Human edition: https://beattheheat.asia/understand/cooling-trap/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/understand/cooling-trap/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

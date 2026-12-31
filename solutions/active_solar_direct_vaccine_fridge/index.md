@@ -1,11 +1,11 @@
 Title: Solar-direct-drive vaccine refrigeration
-Address: https://beattheheat.asia/solutions/active_solar_direct_vaccine_fridge/
-Updated: 2026-12-22
+Address: https://commonshade.asia/solutions/active_solar_direct_vaccine_fridge/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > PV electricity runs a refrigeration compressor directly; integrated cold storage maintains temperature between sunny periods.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Active cooling
+[Solutions library](https://commonshade.asia/solutions/) · Active cooling
 
 # Solar-direct-drive vaccine refrigeration
 
@@ -128,17 +128,17 @@ Transfer mechanisms rather than copying equipment sizes, tariffs or reported out
 
 **Uncertain:** Local installed costs, model-specific refrigerant/consumption, outage autonomy and independent service outcomes are not established by these accounts.
 
-Related practical actions: [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
+Related practical actions: [Health facilities](https://commonshade.asia/practical/#practical-clinics)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=active_solar_direct_vaccine_fridge)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=active_solar_direct_vaccine_fridge)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Health facility](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Health facility](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000041/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/active_solar_direct_vaccine_fridge/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/active_solar_direct_vaccine_fridge/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

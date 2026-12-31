@@ -1,11 +1,11 @@
 Title: Walk the site together
-Address: https://beattheheat.asia/construction-heat/worksheet/
-Updated: 2026-12-22
+Address: https://commonshade.asia/construction-heat/worksheet/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A one-page printable heat check for construction workers, contractors, unions and inspectors: six quick checks, a protection check before any change, and three steps for the next 30 days.
 
-[← Back to Heat on construction sites](https://beattheheat.asia/construction-heat/#worksheet) ·
+[← Back to Heat on construction sites](https://commonshade.asia/construction-heat/#worksheet) ·
 
 # Walk the site together: a heat check for construction workers, contractors and inspectors
 
@@ -38,11 +38,11 @@ Action we want to try | Who on site leads | Who else needs to agree or help pay 
 2. | | | |
 3. | | | |
 
-Adapted from Common Shade, Heat on construction sites. Free to copy, translate and print with your own organisation's name, under CC BY 4.0. Source: beattheheat.asia/construction-heat/
+Adapted from Common Shade, Heat on construction sites. Free to copy, translate and print with your own organisation's name, under CC BY 4.0. Source: commonshade.asia/construction-heat/
 
 ## Where to go next
 
-- Planning a visit before money is committed?[Prepare a short field visit](https://beattheheat.asia/plan/field-check/)
+- Planning a visit before money is committed?[Prepare a short field visit](https://commonshade.asia/plan/field-check/)
 
 ---
-Human edition: https://beattheheat.asia/construction-heat/worksheet/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/construction-heat/worksheet/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

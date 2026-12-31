@@ -1,11 +1,11 @@
 Title: Where will the water and shade come from?
-Address: https://beattheheat.asia/cities/land-water-and-heat/
-Updated: 2026-12-23
+Address: https://commonshade.asia/cities/land-water-and-heat/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Plan a visit to a market, clinic, pond or farm before the hot season: what a map can show, whom to ask, what to look at and a one-page brief to take to a meeting.
 
-[Cities](https://beattheheat.asia/cities/) · Land, water and heat
+[Cities](https://commonshade.asia/cities/) · Land, water and heat
 
 # Where will the water and shade come from?
 
@@ -99,7 +99,7 @@ Opened on 23 December 2026. The page opened and its reservoir layer loaded acros
 
 - The datasets directory lists CoRE Stack's map layers, reservoirs among them, to load one at a time. Described by the provider. Source: [CoRE Stack, CoRE Stack datasets directory (Earth Engine app)](https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app)
 
-If a map does not open, go to step 3. You can finish a useful brief without it. [Other tools for land, water and shade](https://beattheheat.asia/heat-tools/?decision=check_land_water).
+If a map does not open, go to step 3. You can finish a useful brief without it. [Other tools for land, water and shade](https://commonshade.asia/heat-tools/?decision=check_land_water).
 
 ### Step 3 Check the missing link
 
@@ -160,14 +160,14 @@ Share of agreed trading hours with a working point people can reach.
 
 Actions to compare
 
-- [Free public drinking-water points at busy places during heatwaves](https://beattheheat.asia/solutions/sx_public_drinking_water_points/)
-- [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/)
+- [Free public drinking-water points at busy places during heatwaves](https://commonshade.asia/solutions/sx_public_drinking_water_points/)
+- [Public shade structures, sails and market/queue canopies](https://commonshade.asia/solutions/passive_public_shade_structures/)
 
 Where to take it
 
-- [Heat in markets and street vending](https://beattheheat.asia/market-heat/)
-- [The water workbook](https://beattheheat.asia/plan/investment/sectors/water/)
-- [An illustrative market case, with its own invented figures](https://beattheheat.asia/fund/heat-finance-lab/cases/market/)
+- [Heat in markets and street vending](https://commonshade.asia/market-heat/)
+- [The water workbook](https://commonshade.asia/plan/investment/sectors/water/)
+- [An illustrative market case, with its own invented figures](https://commonshade.asia/fund/heat-finance-lab/cases/market/)
 
 [Write the field brief](#brief)
 
@@ -223,7 +223,7 @@ Opened on 23 December 2026. The state, district and tehsil lists and the figures
 - The guide says it helps a team decide what to verify on the ground. Described by the provider. Source: [CoRE Stack, Know Your Landscape: guide for planners and field teams](https://docs.core-stack.org/community/know-your-landscape/)
 - The provider says the dashboard does not replace field assessment, community knowledge or technical design. Described by the provider. Source: [CoRE Stack, Know Your Landscape (KYL) enhancements: strengthening landscape intelligence for better planning](https://core-stack.org/know-your-landscape-kyl-enhancements-strengthening-landscape-intelligence-for-better-planning/)
 
-If a map does not open, go to step 3. You can finish a useful brief without it. [Other tools for land, water and shade](https://beattheheat.asia/heat-tools/?decision=check_land_water).
+If a map does not open, go to step 3. You can finish a useful brief without it. [Other tools for land, water and shade](https://commonshade.asia/heat-tools/?decision=check_land_water).
 
 ### Step 3 Check the missing link
 
@@ -284,14 +284,14 @@ Share of waiting places in use that were shaded at the agreed hour.
 
 Actions to compare
 
-- [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/)
-- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/passive_street_trees/)
+- [Public shade structures, sails and market/queue canopies](https://commonshade.asia/solutions/passive_public_shade_structures/)
+- [Street trees and retained mature canopy](https://commonshade.asia/solutions/passive_street_trees/)
 
 Where to take it
 
-- [A longer check, with school and clinic pathways](https://beattheheat.asia/plan/field-check/)
-- [The health workbook](https://beattheheat.asia/plan/investment/sectors/health/)
-- [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/)
+- [A longer check, with school and clinic pathways](https://commonshade.asia/plan/field-check/)
+- [The health workbook](https://commonshade.asia/plan/investment/sectors/health/)
+- [Disability and extreme heat](https://commonshade.asia/heat-and-disability/)
 
 [Write the field brief](#brief)
 
@@ -379,7 +379,7 @@ Opened on 23 December 2026. The page opened and its reservoir layer loaded acros
 
 - The datasets directory lists CoRE Stack's map layers, reservoirs among them, to load one at a time. Described by the provider. Source: [CoRE Stack, CoRE Stack datasets directory (Earth Engine app)](https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app)
 
-If a map does not open, go to step 3. You can finish a useful brief without it. [Other tools for land, water and shade](https://beattheheat.asia/heat-tools/?decision=check_land_water).
+If a map does not open, go to step 3. You can finish a useful brief without it. [Other tools for land, water and shade](https://commonshade.asia/heat-tools/?decision=check_land_water).
 
 ### Step 3 Check the missing link
 
@@ -439,14 +439,14 @@ Share of agreed days when the service had water for its opening hours.
 
 Actions to compare
 
-- [Solar/hybrid pumping with water storage for resilient water service](https://beattheheat.asia/solutions/system_water_power_resilience/)
-- [Retain or restore urban lakes and ponds with climate screening](https://beattheheat.asia/solutions/passive_urban_waterbodies/)
+- [Solar/hybrid pumping with water storage for resilient water service](https://commonshade.asia/solutions/system_water_power_resilience/)
+- [Retain or restore urban lakes and ponds with climate screening](https://commonshade.asia/solutions/passive_urban_waterbodies/)
 
 Where to take it
 
-- [The water workbook](https://beattheheat.asia/plan/investment/sectors/water/)
-- [Compare options](https://beattheheat.asia/plan/investment/compare/)
-- [Water, farms and food](https://beattheheat.asia/understand/food-and-agriculture/)
+- [The water workbook](https://commonshade.asia/plan/investment/sectors/water/)
+- [Compare options](https://commonshade.asia/plan/investment/compare/)
+- [Water, farms and food](https://commonshade.asia/understand/food-and-agriculture/)
 
 [Write the field brief](#brief)
 
@@ -502,7 +502,7 @@ Opened on 23 December 2026. The state, district and tehsil lists and the figures
 - The guide says it helps a team decide what to verify on the ground. Described by the provider. Source: [CoRE Stack, Know Your Landscape: guide for planners and field teams](https://docs.core-stack.org/community/know-your-landscape/)
 - The provider says the dashboard does not replace field assessment, community knowledge or technical design. Described by the provider. Source: [CoRE Stack, Know Your Landscape (KYL) enhancements: strengthening landscape intelligence for better planning](https://core-stack.org/know-your-landscape-kyl-enhancements-strengthening-landscape-intelligence-for-better-planning/)
 
-If a map does not open, go to step 3. You can finish a useful brief without it. [Other tools for land, water and shade](https://beattheheat.asia/heat-tools/?decision=check_land_water).
+If a map does not open, go to step 3. You can finish a useful brief without it. [Other tools for land, water and shade](https://commonshade.asia/heat-tools/?decision=check_land_water).
 
 ### Step 3 Check the missing link
 
@@ -570,14 +570,14 @@ Share of field days with shade, water and a paid break.
 
 Actions to compare
 
-- [Mobile shaded rest shelters for agricultural workers](https://beattheheat.asia/solutions/passive_mobile_farmworker_shade/)
-- [Artificial shade shelters for livestock](https://beattheheat.asia/solutions/passive_livestock_shade_structures/)
+- [Mobile shaded rest shelters for agricultural workers](https://commonshade.asia/solutions/passive_mobile_farmworker_shade/)
+- [Artificial shade shelters for livestock](https://commonshade.asia/solutions/passive_livestock_shade_structures/)
 
 Where to take it
 
-- [The agriculture workbook](https://beattheheat.asia/plan/investment/sectors/agriculture/)
-- [From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
-- [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+- [The agriculture workbook](https://commonshade.asia/plan/investment/sectors/agriculture/)
+- [From seed to plate](https://commonshade.asia/understand/food-and-agriculture/)
+- [Rest without losing income](https://commonshade.asia/rest-without-losing-income/)
 
 [Write the field brief](#brief)
 
@@ -633,7 +633,7 @@ Opened on 23 December 2026. The state, district and tehsil lists and the figures
 - The guide says it helps a team decide what to verify on the ground. Described by the provider. Source: [CoRE Stack, Know Your Landscape: guide for planners and field teams](https://docs.core-stack.org/community/know-your-landscape/)
 - The provider says the dashboard does not replace field assessment, community knowledge or technical design. Described by the provider. Source: [CoRE Stack, Know Your Landscape (KYL) enhancements: strengthening landscape intelligence for better planning](https://core-stack.org/know-your-landscape-kyl-enhancements-strengthening-landscape-intelligence-for-better-planning/)
 
-If a map does not open, go to step 3. You can finish a useful brief without it. [Other tools for land, water and shade](https://beattheheat.asia/heat-tools/?decision=check_land_water).
+If a map does not open, go to step 3. You can finish a useful brief without it. [Other tools for land, water and shade](https://commonshade.asia/heat-tools/?decision=check_land_water).
 
 ### Step 3 Check the missing link
 
@@ -694,14 +694,14 @@ Share of known user groups who helped decide.
 
 Actions to compare
 
-- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/passive_street_trees/)
-- [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/)
+- [Street trees and retained mature canopy](https://commonshade.asia/solutions/passive_street_trees/)
+- [Public shade structures, sails and market/queue canopies](https://commonshade.asia/solutions/passive_public_shade_structures/)
 
 Where to take it
 
-- [Who can use it](https://beattheheat.asia/plan/investment/gender/)
-- [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/)
-- [Local practices for living with heat](https://beattheheat.asia/living-knowledge/)
+- [Who can use it](https://commonshade.asia/plan/investment/gender/)
+- [Heat, health and the ability to act](https://commonshade.asia/heat-health-and-equity/)
+- [Local practices for living with heat](https://commonshade.asia/living-knowledge/)
 
 [Write the field brief](#brief)
 
@@ -709,10 +709,10 @@ Where to take it
 
 One page for a meeting. Leave out names, home addresses and anything that points to one person.
 
-- [Print a blank sheet](https://beattheheat.asia/print/land-water-field-brief/)
-- [See a filled-in example](https://beattheheat.asia/print/land-water-field-brief-example/)
+- [Print a blank sheet](https://commonshade.asia/print/land-water-field-brief/)
+- [See a filled-in example](https://commonshade.asia/print/land-water-field-brief-example/)
 
-Want a longer check? Copy your brief first, then open What to check on the ground. Your answers do not move with you. [What to check on the ground](https://beattheheat.asia/plan/field-check/)
+Want a longer check? Copy your brief first, then open What to check on the ground. Your answers do not move with you. [What to check on the ground](https://commonshade.asia/plan/field-check/)
 
 ## What we found, city by city
 
@@ -724,7 +724,7 @@ Ahmedabad
 
 **Where the city’s water comes from.** No document on this was read for this guide. Ask the water utility for its supply plan.
 
-[Ahmedabad: heat, plans and cycles](https://beattheheat.asia/cities/ahmedabad/)
+[Ahmedabad: heat, plans and cycles](https://commonshade.asia/cities/ahmedabad/)
 
 Akola
 
@@ -738,7 +738,7 @@ None of this says which source fills a particular tap, market or clinic, or whet
 
 **Still to find out.** No utility or municipal document naming Akola’s source was found in the sources read. What is shown comes from news reports.
 
-[Akola: heat, plans and cycles](https://beattheheat.asia/cities/akola/)
+[Akola: heat, plans and cycles](https://commonshade.asia/cities/akola/)
 
 Bengaluru
 
@@ -746,7 +746,7 @@ Bengaluru
 
 **Where the city’s water comes from.** No document on this was read for this guide. Ask the water utility for its supply plan.
 
-[Bengaluru: heat, plans and cycles](https://beattheheat.asia/cities/bengaluru/)
+[Bengaluru: heat, plans and cycles](https://commonshade.asia/cities/bengaluru/)
 
 Bhubaneswar
 
@@ -754,7 +754,7 @@ Bhubaneswar
 
 **Where the city’s water comes from.** No document on this was read for this guide. Ask the water utility for its supply plan.
 
-[Bhubaneswar: heat, plans and cycles](https://beattheheat.asia/cities/bhubaneswar/)
+[Bhubaneswar: heat, plans and cycles](https://commonshade.asia/cities/bhubaneswar/)
 
 Chennai
 
@@ -762,7 +762,7 @@ Chennai
 
 **Where the city’s water comes from.** No document on this was read for this guide. Ask the water utility for its supply plan.
 
-[Chennai: heat, plans and cycles](https://beattheheat.asia/cities/chennai/)
+[Chennai: heat, plans and cycles](https://commonshade.asia/cities/chennai/)
 
 Delhi
 
@@ -770,7 +770,7 @@ Delhi
 
 **Where the city’s water comes from.** No document on this was read for this guide. Ask the water utility for its supply plan.
 
-[Delhi: heat, plans and cycles](https://beattheheat.asia/cities/delhi/)
+[Delhi: heat, plans and cycles](https://commonshade.asia/cities/delhi/)
 
 Hyderabad
 
@@ -778,7 +778,7 @@ Hyderabad
 
 **Where the city’s water comes from.** No document on this was read for this guide. Ask the water utility for its supply plan.
 
-[Hyderabad: heat, plans and cycles](https://beattheheat.asia/cities/hyderabad/)
+[Hyderabad: heat, plans and cycles](https://commonshade.asia/cities/hyderabad/)
 
 Jalgaon
 
@@ -794,7 +794,7 @@ None of this says which source fills a particular tap, market or clinic, or whet
 
 **Still to find out.** No record read says which ponds or tanks, if any, serve a given tap, market or clinic.
 
-[Jalgaon: heat, plans and cycles](https://beattheheat.asia/cities/jalgaon/)
+[Jalgaon: heat, plans and cycles](https://commonshade.asia/cities/jalgaon/)
 
 Kolkata
 
@@ -802,7 +802,7 @@ Kolkata
 
 **Where the city’s water comes from.** No document on this was read for this guide. Ask the water utility for its supply plan.
 
-[Kolkata: heat, plans and cycles](https://beattheheat.asia/cities/kolkata/)
+[Kolkata: heat, plans and cycles](https://commonshade.asia/cities/kolkata/)
 
 Mumbai
 
@@ -810,7 +810,7 @@ Mumbai
 
 **Where the city’s water comes from.** No document on this was read for this guide. Ask the water utility for its supply plan.
 
-[Mumbai: heat, plans and cycles](https://beattheheat.asia/cities/mumbai/)
+[Mumbai: heat, plans and cycles](https://commonshade.asia/cities/mumbai/)
 
 Nanded
 
@@ -826,11 +826,11 @@ None of this says which source fills a particular tap, market or clinic, or whet
 
 **Still to find out.** The city’s municipal area and Nanded tehsil are different areas. A figure for the tehsil does not describe the city.
 
-[Nanded: heat, plans and cycles](https://beattheheat.asia/cities/nanded/)
+[Nanded: heat, plans and cycles](https://commonshade.asia/cities/nanded/)
 
 Somewhere else in India? Look for the district in the Explorer’s own list. If it is missing, do not use a neighbour’s figures. Outside India, start at step 3 of any question.
 
-Know a better source for one of these cities? Tell us through Corrections. Your brief is not attached. [Corrections](https://beattheheat.asia/corrections/)
+Know a better source for one of these cities? Tell us through Corrections. Your brief is not attached. [Corrections](https://commonshade.asia/corrections/)
 
 For planning and technical teams
 
@@ -868,8 +868,8 @@ Common Shade reads none of these services. The pages we read name a licence for 
 
 ## Where to go next
 
-- Is this about a change at home or on one farm?[Talk through what has changed](https://beattheheat.asia/what-is-changing/)
-- Was it the rain, or something else?[Follow one season, link by link](https://beattheheat.asia/when-the-rains-fail/)
+- Is this about a change at home or on one farm?[Talk through what has changed](https://commonshade.asia/what-is-changing/)
+- Was it the rain, or something else?[Follow one season, link by link](https://commonshade.asia/when-the-rains-fail/)
 
 ---
-Human edition: https://beattheheat.asia/cities/land-water-and-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/cities/land-water-and-heat/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

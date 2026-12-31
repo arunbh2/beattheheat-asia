@@ -43,7 +43,7 @@
   function text(a, title) {
     var c = clean(a);
     return [title || "Field brief: land, water and heat", ""].concat(QUESTIONS.map(function (q, i) { return (i + 1) + ". " + q[1] + "\n" + (c[q[0]] || EMPTY) + "\n"; }))
-      .concat(["What people report, what someone saw and what a map shows are three different things.", "From Common Shade: beattheheat.asia/cities/land-water-and-heat/"]).join("\n");
+      .concat(["What people report, what someone saw and what a map shows are three different things.", "From Common Shade: commonshade.asia/cities/land-water-and-heat/"]).join("\n");
   }
   function filled(a) { var c = clean(a); return QUESTIONS.filter(function (q) { return c[q[0]]; }).length; }
   // the address carries an approved city id and nothing else; anything unknown is ignored

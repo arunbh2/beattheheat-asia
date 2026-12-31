@@ -1,6 +1,6 @@
 /* The browser half of tools/home-lively/build.js: sample records behind the evidence bars, the links on the security
-   card, and a snapshot of any city in the live ticker. Everything stays in the browser: the snapshot reads the readings
-   the ticker already saved (localStorage "bth-live-v1"), and the samples come from /home-lively.json on this site. */
+   card, and a snapshot of any city in the live ticker. Everything stays in the browser: the snapshot shows the reading
+   the ticker shows (window.CSTicker, /ticker.js), and the samples come from /home-lively.json on this site. */
 (function () {
   "use strict";
   var LV = window.LV; if (!LV) return;
@@ -66,17 +66,16 @@
   var bar = document.getElementById("cs-ticker"); if (!bar) return;
   var C = {}; LV.cities.forEach(function (c) { C[c.id] = c; });
   var card = null, from = null;
-  function reading() { try { var j = JSON.parse(localStorage.getItem("bth-live-v1") || "null"); return j && j.cities ? j : null; } catch (e) { return null; } }
   function hm(off) { var d = new Date(Date.now() + (off || 0) * 1000); return ("0" + d.getUTCHours()).slice(-2) + ":" + ("0" + d.getUTCMinutes()).slice(-2); }
   function shut() { if (!card) return; card.remove(); card = null; bar.classList.remove("is-held"); document.removeEventListener("keydown", key); document.removeEventListener("click", out, true); if (from && from.isConnected) from.focus(); from = null; }
   function key(e) { if (e.key === "Escape") { e.preventDefault(); shut(); } }
   function out(e) { if (card && !card.contains(e.target) && !bar.contains(e.target)) shut(); }
   function snap(c, link) {
     if (card) shut(); from = link;
-    var j = reading(), d = j && j.cities[c.id], fresh = d && j && Date.now() - j.at < 3 * 3600 * 1000, W = T.city, rows = "";
-    if (fresh) {
-      rows = "<div><dt>" + esc(W.local) + "</dt><dd>" + hm(d.offset) + "</dd></div><div><dt>" + esc(W.t) + "</dt><dd>" + Math.round(d.t) + " °C</dd></div><div><dt>" + esc(W.feels) + "</dt><dd>" + Math.round(d.feels) + " °C</dd></div>";
-      if (c.w && j.wbgt && isFinite(j.wbgt.max)) rows += "<div><dt>" + esc(W.wbgt) + "</dt><dd>" + Number(j.wbgt.max).toFixed(1) + " °C</dd></div>";
+    var d = window.CSTicker ? window.CSTicker.now(c.id) : null, W = T.city, rows = "";   // the reading the strip shows, so the two never differ
+    if (d) {
+      rows = "<div><dt>" + esc(W.local) + "</dt><dd>" + hm(d.offset) + "</dd></div><div><dt>" + esc(W.t) + "</dt><dd>" + Math.round(d.t) + " °C</dd></div>" + (d.feels === null ? "" : "<div><dt>" + esc(W.feels) + "</dt><dd>" + Math.round(d.feels) + " °C</dd></div>");
+      if (c.w && d.measured && isFinite(d.measured.max)) rows += "<div><dt>" + esc(W.wbgt) + "</dt><dd>" + Number(d.measured.max).toFixed(1) + " °C</dd></div>";
     }
     card = document.createElement("div"); card.className = "lv-city"; card.setAttribute("role", "dialog"); card.setAttribute("aria-labelledby", "lv-city-h");
     card.innerHTML = '<div class="lv-city__top"><p class="lv-city__k">' + esc(c.c) + '</p><h2 id="lv-city-h">' + esc(c.n) + '</h2><button type="button" class="lv-city__x" data-lv-x aria-label="' + esc(W.close) + '">×</button></div>' +

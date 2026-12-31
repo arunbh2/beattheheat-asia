@@ -1,6 +1,6 @@
 Title: Worked heat action plans from Asia | Common Shade
-Address: https://beattheheat.asia/worked-plans/
-Updated: 2026-12-22
+Address: https://commonshade.asia/worked-plans/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > How places in Asia have turned heat risk into a plan: what happened, what they decided, what changed, and who leads each action.
@@ -11,9 +11,9 @@ Plans from Ahmedabad, Thane, Tamil Nadu, Singapore and Dhaka.
 
 **Read first:** [Ahmedabad](#ahmedabad) · [Thane, ward by ward](#thane)
 
-**Then:** [See what past heatwaves changed](https://beattheheat.asia/heatwaves/)
+**Then:** [See what past heatwaves changed](https://commonshade.asia/heatwaves/)
 
-[Next stop: Which actions fit together here?](https://beattheheat.asia/build/)
+[Next stop: Which actions fit together here?](https://commonshade.asia/build/)
 
 What has worked elsewhere?
 
@@ -21,9 +21,9 @@ Worked plans, from a city to a whole state.
 
 **Read first:** [Tamil Nadu’s state-wide network](#tamilnadu)
 
-**Then:** [See what heatwaves changed](https://beattheheat.asia/heatwaves/)
+**Then:** [See what heatwaves changed](https://commonshade.asia/heatwaves/)
 
-[Next stop: How is protection paid for?](https://beattheheat.asia/finance/)
+[Next stop: How is protection paid for?](https://commonshade.asia/finance/)
 
 # Worked heat action plans from Asia
 
@@ -31,8 +31,8 @@ How places in Asia have turned heat risk into a plan: what happened, what they d
 
 **Watch: Heat plans that worked** · 0:21 · narrated, with captions
 
-[Open the interactive planner](https://beattheheat.asia/story/#plan)
-Looking for the documents themselves? The [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) lists 147 verified plans and guidance documents from across India, with a link to each PDF.
+[Open the interactive planner](https://commonshade.asia/story/#plan)
+Looking for the documents themselves? The [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/) lists 147 verified plans and guidance documents from across India, with a link to each PDF.
 
 **Watch: How Ahmedabad planned for heat** · 0:52 · narrated, captions in the picture
 
@@ -46,9 +46,9 @@ Ahmedabad, India · 2013 onwards
 
 **What changed:** A 2018 study compared the plan’s first two full summers with the years before and estimated 1,190 fewer deaths a year, with a 95% range of 162 to 2,218. Its authors say other reasons for the drop cannot be ruled out. The model has since spread to many other Indian cities and states.
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap): led by City and local governments; paid by Not documented; Colour-coded alerts issued from IMD forecasts, with inter-agency response
-- [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics): led by Health authorities; paid by Not documented; Health staff trained to recognise and treat heat illness
-- [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing): led by City and local governments; paid by Not documented; Cool roofs on homes in informal settlements and on public buildings
+- [Heat action plans](https://commonshade.asia/actions/#hap): led by City and local governments; paid by Not documented; Colour-coded alerts issued from IMD forecasts, with inter-agency response
+- [Heat-ready health services](https://commonshade.asia/actions/#readyclinics): led by Health authorities; paid by Not documented; Health staff trained to recognise and treat heat illness
+- [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing): led by City and local governments; paid by Not documented; Cool roofs on homes in informal settlements and on public buildings
 
 Sources: [Azhar et al., PLoS ONE, 2014: the 2010 heatwave](https://doi.org/10.1371/journal.pone.0091831) · [NRDC: the plan’s components and cool roofs](https://www.nrdc.org/press-releases/ahmedabads-pioneering-plan-now-shielding-millions-killer-heat) · [Hess et al., 2018: deaths avoided](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
 
@@ -62,10 +62,10 @@ Thane, India · 2024 onwards
 
 **What changed:** Its effect on illness and deaths has not yet been publicly evaluated. What it shows is a plan that names who acts and where the risk is highest, before the season starts.
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap): led by City and local governments; paid by Not documented; Ward-level risk index updated each season, with task-force actions logged against it
-- [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres): led by City and local governments; paid by Not documented; Water stations and shaded areas in the highest-risk wards
-- [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing): led by City and local governments; paid by Not documented; Cool roofs and cool pavements installed in high-risk wards
-- [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics): led by Health authorities; paid by Not documented; Hospitals and schools with heat preparedness procedures
+- [Heat action plans](https://commonshade.asia/actions/#hap): led by City and local governments; paid by Not documented; Ward-level risk index updated each season, with task-force actions logged against it
+- [Cooling centres and check-ins](https://commonshade.asia/actions/#coolingcentres): led by City and local governments; paid by Not documented; Water stations and shaded areas in the highest-risk wards
+- [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing): led by City and local governments; paid by Not documented; Cool roofs and cool pavements installed in high-risk wards
+- [Heat-ready health services](https://commonshade.asia/actions/#readyclinics): led by Health authorities; paid by Not documented; Hospitals and schools with heat preparedness procedures
 
 Sources: [CEEW: How can Thane city tackle heatwave risks with a heat action plan](https://www.ceew.in/publications/how-can-thane-city-tackle-heatwaves-risks-with-heat-action-plan) · [Global Heat Health Information Network: Heat Action Plan for Thane City 2024](https://heathealth.info/resources/heat-action-plan-for-thane-city-2024/)
 
@@ -79,10 +79,10 @@ Tamil Nadu, India · 2024 onwards
 
 **What changed:** It is a strategy, not yet an evaluated programme. Departments are to take its recommendations to detailed project reports, with progress reviewed every 6–8 months. What it shows is a whole state, not one city, giving heat an owner across departments.
 
-- [Heat action plans](https://beattheheat.asia/actions/#hap): led by National governments; paid by Not documented; Departments in the Heat Action Network reporting progress every 6–8 months
-- [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics): led by Health authorities; paid by Not documented; Pregnancy-scheme check-ups that screen for heat risk (proposed)
-- [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing): led by City and local governments; paid by Not documented; Redevelopment tenders for informal settlements that set a limit on heat gain through walls and roofs (proposed)
-- [Green, cool cities](https://beattheheat.asia/actions/#greencity): led by National governments; paid by Public budget; Forest and tree cover rising from 23.8% towards 33% by 2030–31
+- [Heat action plans](https://commonshade.asia/actions/#hap): led by National governments; paid by Not documented; Departments in the Heat Action Network reporting progress every 6–8 months
+- [Heat-ready health services](https://commonshade.asia/actions/#readyclinics): led by Health authorities; paid by Not documented; Pregnancy-scheme check-ups that screen for heat risk (proposed)
+- [Cool, affordable housing](https://commonshade.asia/actions/#coolhousing): led by City and local governments; paid by Not documented; Redevelopment tenders for informal settlements that set a limit on heat gain through walls and roofs (proposed)
+- [Green, cool cities](https://commonshade.asia/actions/#greencity): led by National governments; paid by Public budget; Forest and tree cover rising from 23.8% towards 33% by 2030–31
 
 Sources: [Tamil Nadu State Planning Commission, 2024: Beating the Heat](https://spc.tn.gov.in/wp-content/uploads/Heat_Mitigation_Strategy.pdf) · [WRI India: mapping the path to heat resilience in Tamil Nadu](https://wri-india.org/perspectives/mapping-path-heat-resilience-tamil-nadu) · [Tamil Nadu Pollution Control Board, G.O. 215, 2023: the tree cover target](https://tnpcb.gov.in/PDF/About_Us/Announcementgos/GoNo_215_101123.pdf)
 
@@ -96,9 +96,9 @@ Singapore · 2023 onwards
 
 **What changed:** In March and June 2024 the ministry inspected 250 workplaces and acted against 78, mainly for missing shaded rest breaks and acclimatisation. In September 2024 the rules were revised to follow the advisory’s three levels: at a WBGT of 33 °C or above, at least 15 minutes’ rest an hour is recommended for heavy work, new workers acclimatise over at least 7 days, and construction sites with contracts of S$5 million or more and shipyards are required to keep their own WBGT meters. Their effect on heat illness has not yet been publicly evaluated.
 
-- [Heat-safe work](https://beattheheat.asia/actions/#heatrules): led by National governments; paid by Employers; Outdoor worksites checking WBGT hourly and giving shaded rest breaks; workplaces inspected
-- [Heat action plans](https://beattheheat.asia/actions/#hap): led by Weather and climate services; paid by Not documented; Heat stress advisory with three WBGT risk levels, shown by location
-- [Green, cool cities](https://beattheheat.asia/actions/#greencity): led by City and local governments; paid by Not documented; Districts modelled for cooling through Cooling Singapore
+- [Heat-safe work](https://commonshade.asia/actions/#heatrules): led by National governments; paid by Employers; Outdoor worksites checking WBGT hourly and giving shaded rest breaks; workplaces inspected
+- [Heat action plans](https://commonshade.asia/actions/#hap): led by Weather and climate services; paid by Not documented; Heat stress advisory with three WBGT risk levels, shown by location
+- [Green, cool cities](https://commonshade.asia/actions/#greencity): led by City and local governments; paid by Not documented; Districts modelled for cooling through Cooling Singapore
 
 Sources: [Ministry of Sustainability and the Environment: Heat Stress Advisory, 2023](https://www.mse.gov.sg/latest-news/press-release-heat-stress-advisory/) · [Ministry of Manpower: enhanced heat stress measures, 2023](https://www.mom.gov.sg/newsroom/press-releases/2023/1024-enhanced-measures-to-reduce-heat-stress-for-outdoor-workers) · [HRD Asia: 78 of 250 worksites non-compliant, 2024](https://www.hcamag.com/asia/specialisation/employment-law/more-than-75-worksites-found-non-compliant-with-singapores-enhanced-heat-stress-measures-report/499570) · [Ministry of Manpower: revised heat stress framework, 2024](https://www.mom.gov.sg/newsroom/press-releases/2024/0906-revised-framework-to-guide-employers-and-protect-outdoor-workers-against-heat-stress) · [Ministry of Manpower: heat stress measures for outdoor work](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work) · [NUS Project HeatSafe, 2024](https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf) · [Cooling Singapore](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf)
 
@@ -112,9 +112,9 @@ Dhaka, Bangladesh · 2023 onwards
 
 **What changed:** On 21 April 2024 the protocol was activated for Dhaka, with about CHF 500,000 from the IFRC’s emergency fund to reach some 124,000 people. Its effect on illness and deaths has not been publicly evaluated. What it shows is money and a plan agreed before the heat, released by a forecast.
 
-- [Anticipatory action](https://beattheheat.asia/actions/#anticipatory): led by Community and civil society groups; paid by Not documented; Days from a 38 °C forecast to cash, water and warnings reaching people
-- [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres): led by Community and civil society groups; paid by Not documented; Cooling stations open at three locations during the heatwave
-- [Heat action plans](https://beattheheat.asia/actions/#hap): led by City and local governments; paid by Philanthropy; A Chief Heat Officer bringing the city’s heat planning together
+- [Anticipatory action](https://commonshade.asia/actions/#anticipatory): led by Community and civil society groups; paid by Not documented; Days from a 38 °C forecast to cash, water and warnings reaching people
+- [Cooling centres and check-ins](https://commonshade.asia/actions/#coolingcentres): led by Community and civil society groups; paid by Not documented; Cooling stations open at three locations during the heatwave
+- [Heat action plans](https://commonshade.asia/actions/#hap): led by City and local governments; paid by Philanthropy; A Chief Heat Officer bringing the city’s heat planning together
 
 Sources: [Red Cross Red Crescent Climate Centre, 2024](https://www.climatecentre.org/13733/red-crescent-activates-early-action-protocol-for-heatwaves-in-dhaka/) · [Arsht-Rock: Dhaka North’s Chief Heat Officer, 2023](https://onebillionresilient.org/2023/05/03/bushra-afreen-dhaka-chief-heat-officer/) · [World Bank, 2025](https://www.worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank) · [NBC News: school closures, 2024](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485)
 
@@ -178,4 +178,4 @@ A fast-growing capital, starting out on heat · pp. 41–45
 - **Before adapting it, check:** Starting from little is common. What is the first decision, and the first piece of data, that would let the next step happen?
 
 ---
-Human edition: https://beattheheat.asia/worked-plans/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/worked-plans/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

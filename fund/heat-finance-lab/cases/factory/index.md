@@ -1,6 +1,6 @@
 Title: Factory heat and productivity · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/cases/factory/
-Updated: 2026-12-22
+Address: https://commonshade.asia/fund/heat-finance-lab/cases/factory/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Which option goes forward? An illustrative teaching case with invented figures: the setting, the model, stress tests, ways to pay and who carries the cost.
@@ -15,7 +15,7 @@ Educational pilot. No independent professional review has taken place yet. Educa
 
 Illustrative practice · Fictional setting. Every figure is an invented exercise.
 
-[Open this case in the workspace](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=factory) [Download its files](https://beattheheat.asia/fund/heat-finance-lab/downloads/#factory)
+[Open this case in the workspace](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=factory) [Download its files](https://commonshade.asia/fund/heat-finance-lab/downloads/#factory)
 
 ## The case in brief
 
@@ -191,7 +191,7 @@ Move the case to a food-processing unit's packing hall. Packers replace sewing o
 
 ## Where to go next
 
-- What sets the heat inside a factory?[Walk through heat inside factories, zone by zone](https://beattheheat.asia/factory-heat/)
+- What sets the heat inside a factory?[Walk through heat inside factories, zone by zone](https://commonshade.asia/factory-heat/)
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/cases/factory/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/cases/factory/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

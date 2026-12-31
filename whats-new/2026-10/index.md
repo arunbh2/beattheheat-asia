@@ -1,6 +1,6 @@
 Title: State of the field: October 2026
-Address: https://beattheheat.asia/whats-new/2026-10/
-Updated: 2026-12-04
+Address: https://commonshade.asia/whats-new/2026-10/
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
 > Support announced for the work between institutions, with amounts and delivery still to show. State of the field, October 2026: reporting period 1 to 31 October 2026, evidence cut-off 31 October 2026.
@@ -9,7 +9,7 @@ State of the field
 
 # State of the field: October 2026
 
-An earlier edition, kept as published. [The latest edition](https://beattheheat.asia/whats-new/)
+An earlier edition, kept as published. [The latest edition](https://commonshade.asia/whats-new/)
 
 Earlier editionOctober 2026
 
@@ -41,7 +41,7 @@ The first Global Heat Forum met in Bangkok from 6 to 9 October 2026 and released
 - [Opportunity](#opportunity): Heat-safe work: solutions measured in studies, little funding traced.
 - [Open question](#question): How do heat-health pilots in Southeast Asia keep their institutional footing once their first funding ends?
 
-[Download the briefing (.md)](https://beattheheat.asia/whats-new/2026-10/briefing.md)[Open in WhatsApp](https://wa.me/?text=*State%20of%20the%20field%3A%20October%202026*%0A_Support%20announced%20for%20the%20work%20between%20institutions%2C%20with%20amounts%20and%20delivery%20still%20to%20show_%0A%0ATwo%20philanthropic%20announcements%20this%20year%20name%20support%20for%20shared%20evidence%20and%20coordination%20across%20institutions%2C%20the%20roles%20our%20funding%20trace%20found%20thinnest.%20Both%20are%20announcements%3A%20neither%20amount%20was%20disclosed%2C%20and%20no%20payment%20has%20been%20verified.%0A%0A%E2%80%A2%20Support%20announced%20for%20the%20Southeast%20Asia%20Heat%20Health%20Hub's%20next%20stage%0A%E2%80%A2%20A%20February%20announcement%20for%20South%20Asia%2C%20first%20reviewed%20this%20month%0A%E2%80%A2%20The%20Global%20Heat%20Forum%2C%20and%20a%20city%20heat%20plan%20reported%20for%20Bangladesh%0A%E2%80%A2%20Open%20question%3A%20How%20do%20heat-health%20pilots%20in%20Southeast%20Asia%20keep%20their%20institutional%20footing%20once%20their%20first%20funding%20ends%3F%0A%0ARead%20it%20with%20its%20sources%3A%20https%3A%2F%2Fbeattheheat.asia%2Fwhats-new%2F2026-10%2F)
+[Download the briefing (.md)](https://commonshade.asia/whats-new/2026-10/briefing.md)[Open in WhatsApp](https://wa.me/?text=*State%20of%20the%20field%3A%20October%202026*%0A_Support%20announced%20for%20the%20work%20between%20institutions%2C%20with%20amounts%20and%20delivery%20still%20to%20show_%0A%0ATwo%20philanthropic%20announcements%20this%20year%20name%20support%20for%20shared%20evidence%20and%20coordination%20across%20institutions%2C%20the%20roles%20our%20funding%20trace%20found%20thinnest.%20Both%20are%20announcements%3A%20neither%20amount%20was%20disclosed%2C%20and%20no%20payment%20has%20been%20verified.%0A%0A%E2%80%A2%20Support%20announced%20for%20the%20Southeast%20Asia%20Heat%20Health%20Hub's%20next%20stage%0A%E2%80%A2%20A%20February%20announcement%20for%20South%20Asia%2C%20first%20reviewed%20this%20month%0A%E2%80%A2%20The%20Global%20Heat%20Forum%2C%20and%20a%20city%20heat%20plan%20reported%20for%20Bangladesh%0A%E2%80%A2%20Open%20question%3A%20How%20do%20heat-health%20pilots%20in%20Southeast%20Asia%20keep%20their%20institutional%20footing%20once%20their%20first%20funding%20ends%3F%0A%0ARead%20it%20with%20its%20sources%3A%20https%3A%2F%2Fcommonshade.asia%2Fwhats-new%2F2026-10%2F)
 
 Choose a role to see its question from this edition and where to start. The choice stays in this browser and the address.
 
@@ -70,7 +70,7 @@ What would strengthen or change this reading
 
 A published amount or grant agreement, and heat-health work starting in the named cities in 2027.
 
-[The Signals record](https://beattheheat.asia/signals/#sig-sea-heat-health-hub-2026)[The role money plays](https://beattheheat.asia/heat-economy/flows/#roles)
+[The Signals record](https://commonshade.asia/signals/#sig-sea-heat-health-hub-2026)[The role money plays](https://commonshade.asia/heat-economy/flows/#roles)
 
 #### A February announcement for South Asia, first reviewed this month
 
@@ -97,7 +97,7 @@ What would strengthen or change this reading
 
 Tailored heat-risk thresholds published for use in warnings, and the consortium's first published research.
 
-[The Signals record](https://beattheheat.asia/signals/#sig-south-asia-climate-health-desk-2026)[Follow the money](https://beattheheat.asia/heat-economy/flows/)
+[The Signals record](https://commonshade.asia/signals/#sig-south-asia-climate-health-desk-2026)[Follow the money](https://commonshade.asia/heat-economy/flows/)
 
 #### The Global Heat Forum, and a city heat plan reported for Bangladesh
 
@@ -134,7 +134,7 @@ What would strengthen or change this reading
 
 Budget lines for the Narayanganj plan's actions, and the Forum roadmap's investments becoming funded commitments.
 
-[The Forum on Signals](https://beattheheat.asia/signals/#sig-global-heat-forum-2026)[The Narayanganj plan on Signals](https://beattheheat.asia/signals/#sig-narayanganj-hap)[Corrections](https://beattheheat.asia/corrections/)
+[The Forum on Signals](https://commonshade.asia/signals/#sig-global-heat-forum-2026)[The Narayanganj plan on Signals](https://commonshade.asia/signals/#sig-narayanganj-hap)[Corrections](https://commonshade.asia/corrections/)
 
 ### An opportunity the evidence supports [#](#opportunity)
 
@@ -181,7 +181,7 @@ A possible arrangement, for discussion. No organisation has agreed to it.
 
 **A next question to check locally**: Ask the labour authority, or a large employer of outdoor workers near you, which heat measures are budgeted and who pays for them.
 
-[Stronger evidence, little funding traced](https://beattheheat.asia/evidence-map/#stronger)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)[Who holds it up](https://beattheheat.asia/who-holds-it/)
+[Stronger evidence, little funding traced](https://commonshade.asia/evidence-map/#stronger)[Heat-safe work](https://commonshade.asia/actions/#heatrules)[Who holds it up](https://commonshade.asia/who-holds-it/)
 
 ### A question that matters for action [#](#question)
 
@@ -207,13 +207,13 @@ The source behind what is known
 
 Original source, 8 October 2026 · Content checked 31 October 2026
 
-[The question on the evidence map](https://beattheheat.asia/evidence-map/#q-pilots-after-funding)[Sketch a portfolio](https://beattheheat.asia/build/)
+[The question on the evidence map](https://commonshade.asia/evidence-map/#q-pilots-after-funding)[Sketch a portfolio](https://commonshade.asia/build/)
 
 ### What to watch [#](#watch)
 
-- **Amounts and agreements for both announcements**Evidence that would matter: A published amount, grant agreement or annual report entry. [Signals](https://beattheheat.asia/signals/#sig-sea-heat-health-hub-2026)
-- **Heat-health work starting in Indonesia and Thailand in 2027**Evidence that would matter: Work under way in the named cities, with who runs it. [Signals](https://beattheheat.asia/signals/#sig-sea-heat-health-hub-2026)
-- **The Forum roadmap**Evidence that would matter: Investments named in it becoming funded commitments. [Signals](https://beattheheat.asia/signals/#sig-global-heat-forum-2026)
+- **Amounts and agreements for both announcements**Evidence that would matter: A published amount, grant agreement or annual report entry. [Signals](https://commonshade.asia/signals/#sig-sea-heat-health-hub-2026)
+- **Heat-health work starting in Indonesia and Thailand in 2027**Evidence that would matter: Work under way in the named cities, with who runs it. [Signals](https://commonshade.asia/signals/#sig-sea-heat-health-hub-2026)
+- **The Forum roadmap**Evidence that would matter: Investments named in it becoming funded commitments. [Signals](https://commonshade.asia/signals/#sig-global-heat-forum-2026)
 
 ### For your work [#](#readers)
 
@@ -231,7 +231,7 @@ One question each, drawn from this edition's evidence.
 
 The first monthly update to pass every check: new records joined the knowledge base and two were held back. New sections included the Atlas, the Evidence map, Follow the money, Who holds it up, Build protection, a public corrections log, Paying when heat strikes, and two simulations beside A week in the heat.
 
-[The Atlas](https://beattheheat.asia/atlas/)[Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/)[Live through a heatwave](https://beattheheat.asia/live-through-a-heatwave/)[The full record of changes, on Growing](https://beattheheat.asia/growing/)
+[The Atlas](https://commonshade.asia/atlas/)[Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/)[Live through a heatwave](https://commonshade.asia/live-through-a-heatwave/)[The full record of changes, on Growing](https://commonshade.asia/growing/)
 
 ### Sources [#](#sources)
 
@@ -255,11 +255,11 @@ The first monthly update to pass every check: new records joined the knowledge b
 
 22 September 2025 · Original source · At this edition: Content checked 9 November 2026
 
-- [Common Shade: Stronger evidence, little funding traced](https://beattheheat.asia/evidence-map/#stronger)
+- [Common Shade: Stronger evidence, little funding traced](https://commonshade.asia/evidence-map/#stronger)
 
 31 October 2026 · Common Shade's own analysis · At this edition: Common Shade's own page
 
-- [Common Shade: Follow the money (the funding trace)](https://beattheheat.asia/heat-economy/flows/)
+- [Common Shade: Follow the money (the funding trace)](https://commonshade.asia/heat-economy/flows/)
 
 31 October 2026 · Common Shade's own analysis · At this edition: Common Shade's own page
 
@@ -271,7 +271,7 @@ First published, in the earlier four-part format.
 
 - 16 November 2026 · Correction
 
-The first text listed Bangladesh's first urban heatwave action plan, for Narayanganj, among October's new records without its date, which read as an October development. The plan records its approval on 22 September 2025; October 2026 is when Bangladesh's heat and health assessment reported it. The edition now says so. [Corrections page](https://beattheheat.asia/corrections/#log)
+The first text listed Bangladesh's first urban heatwave action plan, for Narayanganj, among October's new records without its date, which read as an October development. The plan records its approval on 22 September 2025; October 2026 is when Bangladesh's heat and health assessment reported it. The edition now says so. [Corrections page](https://commonshade.asia/corrections/#log)
 
 - 16 November 2026 · Revision
 
@@ -307,4 +307,4 @@ How an edition is made
 - Drafts are reviewed before publication, and a month passing does not create an edition. AI helps prepare drafts; a person approves every edition.
 
 ---
-Human edition: https://beattheheat.asia/whats-new/2026-10/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/whats-new/2026-10/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

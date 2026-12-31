@@ -1,4 +1,4 @@
-// Common Shade: Phase 4 of briefs/new-pages-100x-prompt.md on the fourteen newest pages and on city and country pages,
+// Common Shade: Phase 4 on the fourteen newest pages and on city and country pages,
 // with the words in tools/page-follow-text.js.
 //   pages(): on each of the fourteen pages, before "Limits" and between <!--pf--> markers, "In numbers, for your country"
 //     (figures from data/live, one country at a time, kept in the address by lens-tool/numbers.js; without JavaScript
@@ -10,6 +10,7 @@
 //     with what it says, or does not yet say, about the city, its region and its state. Called at the end of
 //     tools/build-static.js. Both are safe to rerun.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const T = require("./page-follow-text.js"), LT = require("./build-lens-tools.js"), G = require("./source-gate.js");
 const ROOT = path.join(__dirname, "..");
@@ -38,7 +39,7 @@ const words = list => new RegExp(`(^|[^\\p{L}])(${list.map(w => w.replace(/[.*+?
 function feedOf(p, growth) {
   const mine = growth.filter(e => (e.pages || []).some(([u]) => u === `/${p.slug}/`)).sort((a, b) => b.added.localeCompare(a.added));
   const self = `${T.SITE}/${p.slug}/feed.xml`;
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n  <title>${xml(T.FEED.title(p.short))}</title>\n  <subtitle>${xml(T.FEED.subtitle)}</subtitle>\n  <link href="${self}" rel="self" type="application/atom+xml"/>\n  <link href="${T.SITE}/${p.slug}/" rel="alternate" type="text/html"/>\n  <id>${T.SITE}/${p.slug}/</id>\n  <updated>${mine.length ? mine[0].added : "2026-12-06"}T00:00:00Z</updated>\n  <rights>CC BY 4.0</rights>\n${mine.map(e => `  <entry>\n    <title>${xml(e.title)}</title>\n    <link href="${T.SITE}/growing/#${xml(e.id)}" rel="alternate" type="text/html"/>\n    <id>${T.SITE}/growing/#${xml(e.id)}</id>\n    <updated>${e.added}T00:00:00Z</updated>\n    <summary>${xml(e.why)}</summary>\n  </entry>`).join("\n")}\n</feed>\n`;
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n  <title>${xml(T.FEED.title(p.short))}</title>\n  <subtitle>${xml(T.FEED.subtitle)}</subtitle>\n  <link href="${self}" rel="self" type="application/atom+xml"/>\n  <link href="${T.SITE}/${p.slug}/" rel="alternate" type="text/html"/>\n  <id>${ORIGIN.ID}/${p.slug}/</id>\n  <updated>${mine.length ? mine[0].added : "2026-12-06"}T00:00:00Z</updated>\n  <rights>CC BY 4.0</rights>\n${mine.map(e => `  <entry>\n    <title>${xml(e.title)}</title>\n    <link href="${T.SITE}/growing/#${xml(e.id)}" rel="alternate" type="text/html"/>\n    <id>${ORIGIN.ID}/growing/#${xml(e.id)}</id>\n    <updated>${e.added}T00:00:00Z</updated>\n    <summary>${xml(e.why)}</summary>\n  </entry>`).join("\n")}\n</feed>\n`;
 }
 // the figures for one page: per country, each with its value, year, source and what it is not
 function numbers(slug, regions, live) {

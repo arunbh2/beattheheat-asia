@@ -1,5 +1,5 @@
 Title: ASMC El Niño / La Niña status: Heat Tool Finder
-Address: https://beattheheat.asia/heat-tools/asmc_enso/
+Address: https://commonshade.asia/heat-tools/asmc_enso/
 Updated: 2026-12-10
 Licence: CC BY 4.0
 
@@ -16,7 +16,7 @@ ASEAN Specialised Meteorological Centre. Southeast Asia's regional centre's read
 **Important limit:** Typical effects are historical tendencies, not this season's forecast for any province.
 
 [View source / access information](https://asmc.asean.org/asmc-el-nino/)
-[Add to a comparison](https://beattheheat.asia/heat-tools/?compare=asmc_enso#compare)
+[Add to a comparison](https://commonshade.asia/heat-tools/?compare=asmc_enso#compare)
 
 ## What decision it helps with
 
@@ -89,11 +89,11 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## Illustrative workflows it appears in
 
-- [I need to prepare for El Niño-related seasonal risk](https://beattheheat.asia/heat-tools/#path-enso-season)
+- [I need to prepare for El Niño-related seasonal risk](https://commonshade.asia/heat-tools/#path-enso-season)
 
 ## What to do next
 
-Carry what you learn into [El Niño and heat in Asia](https://beattheheat.asia/el-nino/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [El Niño and heat in Asia](https://commonshade.asia/el-nino/) on Common Shade, or go back to [the Heat Tool Finder](https://commonshade.asia/heat-tools/) to compare it with others.
 
 ---
-Human edition: https://beattheheat.asia/heat-tools/asmc_enso/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-tools/asmc_enso/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

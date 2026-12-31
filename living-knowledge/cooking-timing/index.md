@@ -1,11 +1,11 @@
 Title: Cooking early and late, and stoves outside: Living Knowledge
-Address: https://beattheheat.asia/living-knowledge/cooking-timing/
-Updated: 2026-12-22
+Address: https://commonshade.asia/living-knowledge/cooking-timing/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Households in Jodhpur district cook very early and late in the day, store food for the afternoon, and place stoves in setbacks outside the house, to keep kitchen heat out during the hottest hours. Cooking indoors in hot weather is a heat exposure WHO notes for women.
 
-[Living Knowledge](https://beattheheat.asia/living-knowledge/)
+[Living Knowledge](https://commonshade.asia/living-knowledge/)
 
 # Cooking early and late, and stoves outside
 
@@ -25,7 +25,7 @@ Where kitchens are inside, people cook early in the morning, store food for the 
 
 **Heat type**: Dry heat
 
-**Family**: [Moving tasks out of the hottest hours](https://beattheheat.asia/living-knowledge/family/shifting-time/)
+**Family**: [Moving tasks out of the hottest hours](https://commonshade.asia/living-knowledge/family/shifting-time/)
 
 **Knowledge category**: Local adaptation. Reported household practice.
 
@@ -71,11 +71,11 @@ Where: Perspective, household energy and heat. Source: [Frontiers in Public Heal
 
 ## Who can use it, as the sources show
 
-- Women and girls The source shows limits for this group [Condition: who does the household work and care](https://beattheheat.asia/living-knowledge/conditions/#household)WHO notes that where women do most indoor cooking in hot weather, kitchen heat falls mainly on them.
+- Women and girls The source shows limits for this group [Condition: who does the household work and care](https://commonshade.asia/living-knowledge/conditions/#household)WHO notes that where women do most indoor cooking in hot weather, kitchen heat falls mainly on them.
 
 From claim: WHO notes that gender shapes heat exposure, for example where women are primarily responsible for cooking indoors during hot weather.
 
-- Women and girls The source shows limits for this group [Condition: who does the household work and care](https://beattheheat.asia/living-knowledge/conditions/#household)In Madhesh Province, Nepal, women spend about four hours a day at biomass stoves, and few Dalit households in the Terai use clean cooking fuels, as the article reports.
+- Women and girls The source shows limits for this group [Condition: who does the household work and care](https://commonshade.asia/living-knowledge/conditions/#household)In Madhesh Province, Nepal, women spend about four hours a day at biomass stoves, and few Dalit households in the Terai use clean cooking fuels, as the article reports.
 
 From claim: A perspective article on Madhesh Province, Nepal, notes that time-use studies in rural Nepal found women spend about four hours a day cooking on traditional biomass stoves, and that only 4% of Dalit households in the Terai use clean cooking fuels, compared with 31% of non-Dalit households.
 
@@ -105,29 +105,29 @@ Each line comes from one of this record's checked claims. A group not listed her
 
 Common Shade's suggestion, not a source's recommendation.
 
-**[State governments](https://beattheheat.asia/living-knowledge/for/state/)**: Make sure heat plans name pregnant women, infants and carers, with services, not only advice.
+**[State governments](https://commonshade.asia/living-knowledge/for/state/)**: Make sure heat plans name pregnant women, infants and carers, with services, not only advice.
 
-**[Municipalities, districts and local governments](https://beattheheat.asia/living-knowledge/for/local/)**: Keep clinics and Anganwadi centres cool and staffed in heat.
+**[Municipalities, districts and local governments](https://commonshade.asia/living-knowledge/for/local/)**: Keep clinics and Anganwadi centres cool and staffed in heat.
 
-**[Communities and knowledge holders](https://beattheheat.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
+**[Communities and knowledge holders](https://commonshade.asia/living-knowledge/for/community/)**: Decide whether and how this practice is described; ask for corrections through Common Shade's corrections page. New contributions stay under contributors' control.
 
-**[Artisans, builders and designers](https://beattheheat.asia/living-knowledge/for/builders/)**: Design kitchens and care spaces that stay cooler.
+**[Artisans, builders and designers](https://commonshade.asia/living-knowledge/for/builders/)**: Design kitchens and care spaces that stay cooler.
 
-**[Employers and worker organisations](https://beattheheat.asia/living-knowledge/for/employers/)**: Give carers flexibility in heat.
+**[Employers and worker organisations](https://commonshade.asia/living-knowledge/for/employers/)**: Give carers flexibility in heat.
 
-**[Health and care services](https://beattheheat.asia/living-knowledge/for/health/)**: Follow official guidance (for example exclusive breastfeeding for infants under six months); take reported remedies seriously as a reason to talk, not as treatment.
+**[Health and care services](https://commonshade.asia/living-knowledge/for/health/)**: Follow official guidance (for example exclusive breastfeeding for infants under six months); take reported remedies seriously as a reason to talk, not as treatment.
 
-**[Schools and educators](https://beattheheat.asia/living-knowledge/for/schools/)**: Teach families heat warning signs with health services.
+**[Schools and educators](https://commonshade.asia/living-knowledge/for/schools/)**: Teach families heat warning signs with health services.
 
-**[Researchers](https://beattheheat.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
+**[Researchers](https://commonshade.asia/living-knowledge/for/research/)**: Measure the outcomes that matter here (indoor and skin temperature, sleep, illness, earnings) with the people who use it, and report comparators and limits.
 
-**[Funders](https://beattheheat.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
+**[Funders](https://commonshade.asia/living-knowledge/for/funders/)**: Fund the enabling costs (materials, labour, maintenance, water) and an evaluation, not only a pilot.
 
 ## Learn from elsewhere
 
 Each link says what matches, what differs, and what to test before learning from one place in another. A result from one place does not travel by itself.
 
-- Analogue [Cold drinking water and rest for women baking injera on clay griddles in Addis Ababa](https://beattheheat.asia/living-knowledge/injera-bakers-rest/)
+- Analogue [Cold drinking water and rest for women baking injera on clay griddles in Addis Ababa](https://commonshade.asia/living-knowledge/injera-bakers-rest/)
 **What matches:** Both concern women exposed to heat from cooking fires or griddles on top of hot weather.
 
 **What differs:** Injera bakers work for pay at a baking centre in Addis Ababa, where heat was measured; the Asian record concerns cooking at home at the edges of the day. At the baking centre, cold water and rest depend on the employer; at home, timing depends on the household.
@@ -143,8 +143,8 @@ Common Shade's comparison of the two records' own fields and sources.
 
 ## Related on Common Shade
 
-- [Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)
-- [Care through heat](https://beattheheat.asia/care-through-heat/)
+- [Home is also the workplace](https://commonshade.asia/home-is-also-the-workplace/)
+- [Care through heat](https://commonshade.asia/care-through-heat/)
 
 ## Sources
 
@@ -162,17 +162,17 @@ Perspective article. Madhesh Province, Nepal. Not applicable (perspective drawin
 
 **Rights**: Written in Common Shade's own words, with citation; no text, images or designs reproduced from sources. Common Shade's summary: CC BY 4.0. Underlying sources keep their own licences (see each source).
 
-**Corrections**: [Tell us what is wrong or missing](https://beattheheat.asia/corrections/).
+**Corrections**: [Tell us what is wrong or missing](https://commonshade.asia/corrections/).
 
-[Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
+[Compare side by side](https://commonshade.asia/living-knowledge/compare/)
 
 ## Where to go next
 
-- What else is documented for heat in India?[Read the India heat snapshot](https://beattheheat.asia/countries/india/)
+- What else is documented for heat in India?[Read the India heat snapshot](https://commonshade.asia/countries/india/)
 
-Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Dwelling](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---
-Human edition: https://beattheheat.asia/living-knowledge/cooking-timing/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/living-knowledge/cooking-timing/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

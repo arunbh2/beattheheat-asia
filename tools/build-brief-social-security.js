@@ -6,6 +6,7 @@
 // (South Korea, Japan, China and the Gulf included) or Elsewhere. What was held back is in research/2026-11/csd9-heat/ledger.md.
 // Called by tools/build-pages.js; listed on /briefs/ and linked from /social-protection/.
 "use strict";
+const ORIGIN = require("./site-origin.js");
 const fs = require("fs"), path = require("path");
 const SLUG = "briefs/heat-ready-social-security", TITLE = "Heat-ready social security", DATE = "November 2026";
 const LEDE = "When it is too hot to work, a day off can mean a day without income. What social security systems in Asia and elsewhere already do to cushion that choice, the traps to avoid, and options a government could take up, step by step.";
@@ -32,7 +33,7 @@ module.exports = function brief({ page, write, esc, ROOT }) {
     <header class="br-head"><p class="eyebrow">Policy brief · ${DATE}</p>
       <h1 class="pg-h1">${TITLE}</h1>
       <p class="pg-lede">${LEDE}</p>
-      <p class="br-meta">Common Shade · beattheheat.asia · Free to use under CC BY 4.0 · Part of <a href="/social-protection/">Who could help a household through a hot season</a> · <button type="button" class="br-print" onclick="window.print()">Print or save as PDF</button></p></header>
+      <p class="br-meta">Common Shade · ${ORIGIN.HOST} · Free to use under CC BY 4.0 · Part of <a href="/social-protection/">Who could help a household through a hot season</a> · <button type="button" class="br-print" onclick="window.print()">Print or save as PDF</button></p></header>
 
     <section class="br-s br-sum" id="summary"><h2>In brief</h2><ul>
       <li>For people paid by the day or by the piece, heat is two shocks at once: less income, as hours, customers and output fall, and more spending, on cooling, water, transport and care. A heat warning that says "rest" can leave them choosing between their health today and food tonight.</li>
@@ -116,7 +117,7 @@ module.exports = function brief({ page, write, esc, ROOT }) {
     <section class="br-s" id="method"><h2>How this brief was made</h2>
       <p>The brief grew from Common Shade's policy note on social security and heat, and from notes taken at a side event at the ninth session of ESCAP's Committee on Social Development in Bangkok on 13 November 2026, organised by UNDP, ESCAP, UNDRR and IFRC. Each source was opened and archived on GitHub, and every figure used here was found in its text. Examples are labelled Asia (including South Korea, Japan, China and the Gulf) or Elsewhere. Nothing here ranks countries or schemes; inclusion is not endorsement.</p></section>
 
-    <section class="br-s" id="cite"><h2>How to cite</h2><blockquote class="cite-box">Common Shade. <i>Heat-ready social security: protecting income when it is too hot to work.</i> Policy brief, ${DATE}. beattheheat.asia/${SLUG}/</blockquote></section>
+    <section class="br-s" id="cite"><h2>How to cite</h2><blockquote class="cite-box">Common Shade. <i>Heat-ready social security: protecting income when it is too hot to work.</i> Policy brief, ${DATE}. ${ORIGIN.HOST}/${SLUG}/</blockquote></section>
 
     <section class="br-s br-refs" id="sources"><h2>Sources</h2><ol>${REF.map((r, i) => `<li id="ref-${i + 1}">${tag(r.region)} <a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.label)}<span class="visually-hidden"> (opens in a new tab)</span></a></li>`).join("")}</ol></section>
   </article>`;

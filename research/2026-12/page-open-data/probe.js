@@ -2,7 +2,7 @@
 // Common Shade: asks each open data candidate in candidates.json one small question from GitHub's runners and records what
 // came back in probes.json (status, content type, a short sample, whether the expected word appeared, and any sign that a
 // key or account is needed). It decides nothing: a candidate goes further only after a person reads the result and its
-// licence (briefs/new-pages-open-data-prompt.md, section 3). Plain fetch, an honest user agent, no key, no package.
+// licence. Plain fetch, an honest user agent, no key, no package.
 //   node research/2026-12/page-open-data/probe.js [--dry-run]
 "use strict";
 const fs = require("fs"), path = require("path");

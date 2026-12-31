@@ -1,6 +1,6 @@
 Title: Kenzen: workplace heat safety
-Address: https://beattheheat.asia/heat-economy/businesses/kenzen/
-Updated: 2026-12-22
+Address: https://commonshade.asia/heat-economy/businesses/kenzen/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Wearable monitoring with predictive insights so employers can intervene before heat stress puts workers at risk.
@@ -11,7 +11,7 @@ The heat economy · Workplace heat safety
 
 Wearable monitoring with predictive insights so employers can intervene before heat stress puts workers at risk.
 
-**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
+**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://commonshade.asia/join/).
 
 Each listing says what the business offers in its own words, who buys and uses it, who pays, and the questions to ask. Nothing here is tested by Common Shade, and being listed is not a recommendation.
 
@@ -63,7 +63,7 @@ Works in dry and humid heat
 
 #### Can help break
 
-[The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty) · [The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic)
+[The poverty–heat trap](https://commonshade.asia/story/#loop-poverty) · [The overwhelmed-clinic loop](https://commonshade.asia/story/#loop-clinic)
 
 #### Website
 
@@ -104,13 +104,13 @@ The questions are Common Shade's suggestions, drawn from the evidence above.
 
 ## Connected on Common Shade
 
-[Other businesses: Workplace heat safety](https://beattheheat.asia/heat-economy/businesses/#g-workplace-heat-services) · [Ideas for businesses and services](https://beattheheat.asia/heat-economy/opportunities/) · [Funding and support](https://beattheheat.asia/heat-economy/money/)
+[Other businesses: Workplace heat safety](https://commonshade.asia/heat-economy/businesses/#g-workplace-heat-services) · [Ideas for businesses and services](https://commonshade.asia/heat-economy/opportunities/) · [Funding and support](https://commonshade.asia/heat-economy/money/)
 
-[← All businesses](https://beattheheat.asia/heat-economy/businesses/#kenzen)
+[← All businesses](https://commonshade.asia/heat-economy/businesses/#kenzen)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Workplace](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/heat-economy/businesses/kenzen/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/heat-economy/businesses/kenzen/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

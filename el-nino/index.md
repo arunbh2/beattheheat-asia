@@ -1,6 +1,6 @@
 Title: El Niño and heat in Asia
-Address: https://beattheheat.asia/el-nino/
-Updated: 2026-12-15
+Address: https://commonshade.asia/el-nino/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > How El Niño in the Pacific can shift heat and rainfall across South and Southeast Asia, what the current outlook establishes and what it cannot, and which preparations deserve attention locally.
@@ -23,7 +23,7 @@ How a change in the Pacific affects rainfall, heat and the choices available to 
 
 Sources: [NOAA Climate.gov, 2026](https://www.climate.gov/news-features/understanding-climate/el-nino-and-la-nina-frequently-asked-questions) · [WMO Bulletin, vol. 75(2), 2026](https://wmo.int/resources/wmo-bulletin/vol-75-2/how-ocean-observations-help-us-understand-and-forecast-el-nino) · [NOAA Climate Prediction Center, 10 December 2026](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml) · [NOAA Climate Prediction Center, December 2026](https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/strengths/)
 
-[Printable briefing (A4)](https://beattheheat.asia/print/el-nino-briefing/)
+[Printable briefing (A4)](https://commonshade.asia/print/el-nino-briefing/)
 
 An ordinary decision
 
@@ -195,37 +195,37 @@ Each chain below may happen; whether it does depends on local conditions, which 
 
 Whether this happens depends on how a town's water is stored and pumped, whether supply depends on electricity or tankers, and who has storage at home.
 
-On Common Shade: [The energy–water loop](https://beattheheat.asia/loops/#energywater) · [A water point at the market](https://beattheheat.asia/practical-actions/#market-water)
+On Common Shade: [The energy–water loop](https://commonshade.asia/loops/#energywater) · [A water point at the market](https://commonshade.asia/practical-actions/#market-water)
 
 - Hotter daysmore demand for coolingpossible pressure on electricity
 
 It depends on how much spare capacity the grid has, how much cooling is electric, and whether outages fall on the hottest hours.
 
-On Common Shade: [The energy–water loop](https://beattheheat.asia/loops/#energywater) · [Cooling options](https://beattheheat.asia/cooling-options/)
+On Common Shade: [The energy–water loop](https://commonshade.asia/loops/#energywater) · [Cooling options](https://commonshade.asia/cooling-options/)
 
 - Work disrupted by heatless incomeless money for protection
 
 It depends on whether workers can take breaks without losing pay, whether wage support exists, and whether employers adjust hours.
 
-On Common Shade: [Heat rules at work](https://beattheheat.asia/actions/#heatrules) · [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/)
+On Common Shade: [Heat rules at work](https://commonshade.asia/actions/#heatrules) · [Paying when heat strikes](https://commonshade.asia/paying-when-heat-strikes/)
 
 - Schools or care services closecare moves into homesmore unpaid care, and lost earnings for whoever provides it
 
 It depends on whether closures come with alternatives, and who is expected to stay home.
 
-On Common Shade: [Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/) · [Who could help a household](https://beattheheat.asia/social-protection/)
+On Common Shade: [Who heat hits hardest](https://commonshade.asia/who-is-at-risk/) · [Who could help a household](https://commonshade.asia/social-protection/)
 
 - Dry vegetation and fires lit by peoplemore fire and smoke hazeheat and smoke together
 
 Most relevant where land is cleared by burning and where El Niño brings drier months, as in parts of the Maritime Continent.
 
-On Common Shade: [Intersections](https://beattheheat.asia/intersections/)
+On Common Shade: [Intersections](https://commonshade.asia/intersections/)
 
 Sources: [ASEAN Specialised Meteorological Centre, 16 October 2026](https://asmc.asean.org/asmc-el-nino/) · [ASEAN Specialised Meteorological Centre, 5 November 2026](https://asmc.asean.org/asmc-seasonal-outlook/)
 
 ### Where the pathways meet
 
-These pathways tend to meet in the same places. A pump that needs power, a clinic that needs water, a worker who cannot afford a break and a school that closes early can all fall on one household in the same week. Which of them matters depends on the local season and on how a town's services are arranged, which is why the outlook alone cannot say. [Follow one market through a hot season](https://beattheheat.asia/shared-heat/).
+These pathways tend to meet in the same places. A pump that needs power, a clinic that needs water, a worker who cannot afford a break and a school that closes early can all fall on one household in the same week. Which of them matters depends on the local season and on how a town's services are arranged, which is why the outlook alone cannot say. [Follow one market through a hot season](https://commonshade.asia/shared-heat/).
 
 ### Who has fewer choices
 
@@ -339,7 +339,7 @@ Seasonal forecast for November 2026 to January 2027 | 5 November 2026 | November
 
 **The Indian Ocean.** Agencies read the Indian Ocean Dipole differently, because each uses its own index and threshold. The Bureau of Meteorology reports a weekly index of +0.53 °C for the week ending 22 November 2026 and expects the positive event to weaken and return to neutral in early southern summer; ASMC expects positive conditions to return to neutral in January 2027; IMD's October bulletin reported neutral conditions on its ±0.4 °C threshold; its winter outlook of 30 November 2026 reports that the Dipole Mode Index has crossed the threshold for a positive event, with neutral conditions likely during December 2026. Read each with its own date; they are not averaged.
 
-The El Niño watch on [Signals](https://beattheheat.asia/signals/#el-nino-watch) shows the same bulletin. NOAA's own page for the current discussion is [its ENSO Diagnostic Discussion](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml), and this one stays available as [its archived copy](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf).
+The El Niño watch on [Signals](https://commonshade.asia/signals/#el-nino-watch) shows the same bulletin. NOAA's own page for the current discussion is [its ENSO Diagnostic Discussion](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml), and this one stays available as [its archived copy](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf).
 
 Preparation
 
@@ -364,7 +364,7 @@ Throughout: workers' ability to take breaks, household access to water and cooli
 - Agree what an official local warning changes: water hours, opening times, staff on duty.
 - Check that warnings reach people who cannot read, hear or get online.
 
-On Common Shade: [El Niño and India's smaller cities](https://beattheheat.asia/el-nino-and-cities/) · [The one-page worksheet](https://beattheheat.asia/print/el-nino-worksheet/) · [Plan a response](https://beattheheat.asia/plan/)
+On Common Shade: [El Niño and India's smaller cities](https://commonshade.asia/el-nino-and-cities/) · [The one-page worksheet](https://commonshade.asia/print/el-nino-worksheet/) · [Plan a response](https://commonshade.asia/plan/)
 
 #### Employer
 
@@ -373,7 +373,7 @@ On Common Shade: [El Niño and India's smaller cities](https://beattheheat.asia/
 - Know the signs of heat illness, and who to call.
 - Check national rules on heat at work.
 
-On Common Shade: [Heat rules at work](https://beattheheat.asia/actions/#heatrules) · [Practical actions: workplaces](https://beattheheat.asia/practical-actions/#work) · [Find a heat tool](https://beattheheat.asia/heat-tools/)
+On Common Shade: [Heat rules at work](https://commonshade.asia/actions/#heatrules) · [Practical actions: workplaces](https://commonshade.asia/practical-actions/#work) · [Find a heat tool](https://commonshade.asia/heat-tools/)
 
 #### Community organisation
 
@@ -382,7 +382,7 @@ On Common Shade: [Heat rules at work](https://beattheheat.asia/actions/#heatrule
 - Keep a list of cool, accessible places and their opening hours.
 - Plan for care when schools or clinics change hours.
 
-On Common Shade: [Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/) · [Practical actions: neighbourhoods](https://beattheheat.asia/practical-actions/#neighbourhoods) · [Make it work together](https://beattheheat.asia/together/)
+On Common Shade: [Who heat hits hardest](https://commonshade.asia/who-is-at-risk/) · [Practical actions: neighbourhoods](https://commonshade.asia/practical-actions/#neighbourhoods) · [Make it work together](https://commonshade.asia/together/)
 
 #### Funder
 
@@ -391,7 +391,7 @@ On Common Shade: [Who heat hits hardest](https://beattheheat.asia/who-is-at-risk
 - Ask how reach will be counted: sites working out of sites needed, and who was left out.
 - Support national services' outlooks reaching local decision-makers.
 
-On Common Shade: [Paying for protection](https://beattheheat.asia/paying-for-protection/) · [Release money on the forecast](https://beattheheat.asia/practical-actions/#summer-forecast) · [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget)
+On Common Shade: [Paying for protection](https://commonshade.asia/paying-for-protection/) · [Release money on the forecast](https://commonshade.asia/practical-actions/#summer-forecast) · [Dedicated heat budgets](https://commonshade.asia/actions/#heatbudget)
 
 Check your own service: [India Meteorological Department](https://mausam.imd.gov.in/) · [Bangladesh Meteorological Department](https://www.bmd.gov.bd/) · [Nepal DHM](https://www.dhm.gov.np/) · [PAGASA](https://www.pagasa.dost.gov.ph/) · [BMKG](https://www.bmkg.go.id/) · [ASEAN Specialised Meteorological Centre](https://asmc.asean.org/asmc-seasonal-outlook/) · [Meteorological Service Singapore](https://www.weather.gov.sg/climate-el-la/). The list organises guidance; it does not calculate any local risk.
 
@@ -495,11 +495,11 @@ Each source below was opened by the GitHub source check, and a claim reaches thi
 - [ETV Bharat: Strong El Niño Raises Fears Of Warmer Winter, Weak Monsoon In India](https://www.etvbharat.com/en/bharat/strong-el-nino-raises-fears-of-warmer-winter-and-weak-monsoon-in-india-enn26121506425)issued 15 December 2026
 - [Deccan Herald: El Nino to turn even stronger in December and January: IMD](https://www.deccanherald.com/science/el-nino-to-turn-even-stronger-in-december-and-january-imd-4255465)issued 15 December 2026
 
-The claim ledger is [claims.json](https://beattheheat.asia/research/2026-11/enso-asia/claims.json); what passed is in [confirmed.json](https://beattheheat.asia/research/2026-11/enso-asia/confirmed.json). See something to correct? [Tell us](https://beattheheat.asia/join/#join-form); corrections are listed on [Corrections](https://beattheheat.asia/corrections/).
+The claim ledger is [claims.json](https://commonshade.asia/research/2026-11/enso-asia/claims.json); what passed is in [confirmed.json](https://commonshade.asia/research/2026-11/enso-asia/confirmed.json). See something to correct? [Tell us](https://commonshade.asia/join/#join-form); corrections are listed on [Corrections](https://commonshade.asia/corrections/).
 
 ## Where to go next
 
-- Helping people talk through a dry season?[Read When the rains fail](https://beattheheat.asia/when-the-rains-fail/)
+- Helping people talk through a dry season?[Read When the rains fail](https://commonshade.asia/when-the-rains-fail/)
 
 ---
-Human edition: https://beattheheat.asia/el-nino/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/el-nino/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

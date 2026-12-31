@@ -1,5 +1,5 @@
 Title: Heat and the health of mothers, children and minds
-Address: https://beattheheat.asia/briefs/heat-mothers-children-minds/
+Address: https://commonshade.asia/briefs/heat-mothers-children-minds/
 Updated: 2026-12-12
 Licence: CC BY 4.0
 
@@ -11,7 +11,7 @@ Evidence brief · November 2026
 
 What the evidence shows about extreme heat and pregnancy, newborns and young children, mental health, and violence against women in South and Southeast Asia: what is known, what is inferred, what is still uncertain, and five questions that research could answer.
 
-Common Shade · beattheheat.asia · Free to use under CC BY 4.0 ·
+Common Shade · commonshade.asia · Free to use under CC BY 4.0 ·
 
 ## In brief
 
@@ -115,16 +115,16 @@ Uncertain
 
 Possibilities the evidence points to. Each is described on the map, with who could act.
 
-- [Heat-safe pregnancy and newborn care](https://beattheheat.asia/story/#break-maternalheat) Heat advice and checks in antenatal care, lighter work and rest for pregnant workers, cool labour wards and newborn units, and visits to new mothers in a heatwave.
-- [Safe water and rehydration for young children](https://beattheheat.asia/story/#break-childwater) Safe drinking water, handwashing and oral rehydration salts in place before the hot months, carried to families by clinics and community health workers.
-- [Mental health in heat plans](https://beattheheat.asia/story/#break-mindheat) Heat plans that include mental health: support that reaches farm households after crop losses, services that stay open through heatwaves, and warnings that reach people in mental health care.
-- [Violence prevention in heat planning](https://beattheheat.asia/story/#break-safeathome) Helplines, shelters and women’s groups included in heat plans and kept open in heatwaves, income support in hot seasons, and health workers trained to recognise violence on their visits.
-- [Heat-ready health services](https://beattheheat.asia/story/#break-readyclinics) Cooling, backup power, surge plans and trained frontline workers keep clinics working through heatwaves.
-- [Cooling centres and check-ins](https://beattheheat.asia/story/#break-coolingcentres) Public cooling spaces, water points and check-ins on older people living alone can offer relief in a heatwave. How much they protect health depends on who can reach them, how long people stay, and how hot it is once they leave.
+- [Heat-safe pregnancy and newborn care](https://commonshade.asia/story/#break-maternalheat) Heat advice and checks in antenatal care, lighter work and rest for pregnant workers, cool labour wards and newborn units, and visits to new mothers in a heatwave.
+- [Safe water and rehydration for young children](https://commonshade.asia/story/#break-childwater) Safe drinking water, handwashing and oral rehydration salts in place before the hot months, carried to families by clinics and community health workers.
+- [Mental health in heat plans](https://commonshade.asia/story/#break-mindheat) Heat plans that include mental health: support that reaches farm households after crop losses, services that stay open through heatwaves, and warnings that reach people in mental health care.
+- [Violence prevention in heat planning](https://commonshade.asia/story/#break-safeathome) Helplines, shelters and women’s groups included in heat plans and kept open in heatwaves, income support in hot seasons, and health workers trained to recognise violence on their visits.
+- [Heat-ready health services](https://commonshade.asia/story/#break-readyclinics) Cooling, backup power, surge plans and trained frontline workers keep clinics working through heatwaves.
+- [Cooling centres and check-ins](https://commonshade.asia/story/#break-coolingcentres) Public cooling spaces, water points and check-ins on older people living alone can offer relief in a heatwave. How much they protect health depends on who can reach them, how long people stay, and how hot it is once they leave.
 
 ## Five questions research could answer
 
-From the learning agenda on the [Evidence map](https://beattheheat.asia/evidence-map/#questions). What could answer each one, and at what scale, are our suggestions.
+From the learning agenda on the [Evidence map](https://commonshade.asia/evidence-map/#questions). What could answer each one, and at what scale, are our suggestions.
 
 - Which protections lower heat risks in pregnancy in South and Southeast Asia: rest and lighter work, cooler homes, antenatal advice, or cash that lets women stop work?
 
@@ -168,11 +168,11 @@ From the learning agenda on the [Evidence map](https://beattheheat.asia/evidence
 
 ## How this brief was made
 
-Every figure is one the Common Shade map already cites. Each source was opened and archived, and the terms we rely on were found in its text; for journal articles, in the abstract. Known means measured, official or peer-reviewed; inferred means a reasonable step from the evidence, or a projection; uncertain means a gap, a preprint, or a finding that has been debated. If something here is wrong, or a better source exists, we would be grateful to [hear it](https://beattheheat.asia/corrections/).
+Every figure is one the Common Shade map already cites. Each source was opened and archived, and the terms we rely on were found in its text; for journal articles, in the abstract. Known means measured, official or peer-reviewed; inferred means a reasonable step from the evidence, or a projection; uncertain means a gap, a preprint, or a finding that has been debated. If something here is wrong, or a better source exists, we would be grateful to [hear it](https://commonshade.asia/corrections/).
 
 ## How to cite
 
-Common Shade. *Heat and the health of mothers, children and minds: what the evidence shows in South and Southeast Asia.* Evidence brief, November 2026. beattheheat.asia/briefs/heat-mothers-children-minds/. CC BY 4.0.
+Common Shade. *Heat and the health of mothers, children and minds: what the evidence shows in South and Southeast Asia.* Evidence brief, November 2026. commonshade.asia/briefs/heat-mothers-children-minds/. CC BY 4.0.
 
 ## Sources
 
@@ -190,4 +190,4 @@ Common Shade. *Heat and the health of mothers, children and minds: what the evid
 - [Venugopal et al., Global Health Action, 2016: heat and inadequate sanitation for 312 women workers in India](https://pubmed.ncbi.nlm.nih.gov/27633034/)
 
 ---
-Human edition: https://beattheheat.asia/briefs/heat-mothers-children-minds/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/briefs/heat-mothers-children-minds/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

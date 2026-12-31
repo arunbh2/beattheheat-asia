@@ -1,6 +1,6 @@
 Title: Indonesia: company giving (CSR) and heat | Common Shade two-page sheet
-Address: https://beattheheat.asia/print/csr-id/
-Updated: 2026-12-10
+Address: https://commonshade.asia/print/csr-id/
+Updated: 2026-12-29
 Licence: CC BY 4.0
 
 > What Indonesia's CSR rules ask of companies, in checked words, and the questions to settle before a heat proposal reaches a CSR committee.
@@ -56,7 +56,7 @@ Under Cirebon regency's CSR regulation, the local government can propose priorit
 - Attach the implementer's registration and the approvals the place requires.
 - Show where the proposal sits in the company's annual work plan and how it will appear in the annual report.
 
-This page explains how corporate social responsibility rules are written and where heat protection could sit among them. It is not legal, tax, accounting or financial advice, it does not say whether any spending qualifies under any rule, and it rates no company. Rules change; check the current text, and ask a qualified adviser and the company's own CSR team before acting. No company is named and nothing is scored. Prepare a concept note for Indonesia: beattheheat.asia/understand/csr/?c=id#prepare
+This page explains how corporate social responsibility rules are written and where heat protection could sit among them. It is not legal, tax, accounting or financial advice, it does not say whether any spending qualifies under any rule, and it rates no company. Rules change; check the current text, and ask a qualified adviser and the company's own CSR team before acting. No company is named and nothing is scored. Prepare a concept note for Indonesia: commonshade.asia/understand/csr/?c=id#prepare
 
 ## Sources
 
@@ -65,13 +65,13 @@ This page explains how corporate social responsibility rules are written and whe
 - Pemerintah Kota Surabaya (JDIH), 2021. [jdih.surabaya.go.id/peraturan/3913](https://jdih.surabaya.go.id/peraturan/3913)
 - Hukumonline, 2025. [hukumonline.com/berita/a/pemkab-cirebon-terapkan-perda-csr-untuk-percepat-pembangunan-daerah-lt68c134ac8d9ff](https://www.hukumonline.com/berita/a/pemkab-cirebon-terapkan-perda-csr-untuk-percepat-pembangunan-daerah-lt68c134ac8d9ff)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/understand/csr/#c-id
+**Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/understand/csr/#c-id
 
-Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
+Common Shade is in beta. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to commonshade.asia. Sources cited remain their owners’. Check the live page for updates.
 
-beattheheat.asia/understand/csr/#c-id
+commonshade.asia/understand/csr/#c-id
 
 ---
-Human edition: https://beattheheat.asia/print/csr-id/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/print/csr-id/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

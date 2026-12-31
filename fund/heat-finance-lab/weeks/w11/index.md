@@ -1,5 +1,5 @@
 Title: W11 Would a committee support it? · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w11/
+Address: https://commonshade.asia/fund/heat-finance-lab/weeks/w11/
 Updated: 2026-12-16
 Licence: CC BY 4.0
 
@@ -13,7 +13,7 @@ Answer a committee's questions in writing, revise the model and record the decis
 
 Educational pilot. No independent professional review has taken place yet. Educational material, not financial, tax or legal advice. Illustrative figures are not prices, benchmarks or lender terms. Real decisions need local review.
 
-Live online deal clinic · 90 minutes of instruction and 210 of application · Practice case: [Heat-resilient municipal markets](https://beattheheat.asia/fund/heat-finance-lab/cases/market/)
+Live online deal clinic · 90 minutes of instruction and 210 of application · Practice case: [Heat-resilient municipal markets](https://commonshade.asia/fund/heat-finance-lab/cases/market/)
 
 ## Understand it
 
@@ -40,13 +40,13 @@ A rehearsal prepares you; it is not anyone's approval. Label self-review, simula
 
 **Predict first:** Predict which perspective asks about stewardship first.
 
-**Then run it:** Run the committee rehearsal on the market workspace with three to five perspectives. [Open the market case](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=market)
+**Then run it:** Run the committee rehearsal on the market workspace with three to five perspectives. [Open the market case](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=market)
 
 **Reverse one assumption:** Answer one question by changing the model, then rerun.
 
 ## Apply it elsewhere
 
-Rehearse a committee for a clean project. [Open a clean project](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
+Rehearse a committee for a clean project. [Open a clean project](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=blank) (no figures carried over).
 
 What changes:
 
@@ -91,4 +91,4 @@ Revision: Revise the model and rerun | application | 90 | Revised model | L |
 Decision and coaching: Decision with dissent, then an optional private coaching slot | application | 60 | Decision record | R, L, C |
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/weeks/w11/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/weeks/w11/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

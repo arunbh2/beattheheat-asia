@@ -1,6 +1,6 @@
 Title: Philippines: heat country snapshot
-Address: https://beattheheat.asia/countries/philippines/
-Updated: 2026-12-22
+Address: https://commonshade.asia/countries/philippines/
+Updated: 2026-12-30
 Licence: CC BY 4.0
 
 > Extreme heat in Philippines: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
@@ -21,7 +21,7 @@ Explainer
 
 What El Niño has tended to mean for the Philippines, what the current outlook says, what it cannot tell any province, and where PAGASA's own advisories come in.
 
-[Open the guide](https://beattheheat.asia/el-nino/#region-philippines)
+[Open the guide](https://commonshade.asia/el-nino/#region-philippines)
 
 ## Heat context
 
@@ -150,7 +150,7 @@ Design concept **Scope:** Researcher checks for local co-design, not measured cl
 
 The layers of money we found for heat in Philippines, from the systems that reach people to risk shared with insurers: Contingent finance, Budgets and reserves, Insurance, pools and bonds, Social protection. Each is shown with how it is released, how it reaches people, and what we could not find.
 
-[See Philippines, layer by layer](https://beattheheat.asia/paying-when-heat-strikes/#country-philippines)
+[See Philippines, layer by layer](https://commonshade.asia/paying-when-heat-strikes/#country-philippines)
 
 ## Cities
 
@@ -602,14 +602,14 @@ Listing does not imply partnership, endorsement or ranking.
 - **[Quezon City Government ](https://quezoncity.gov.ph/)** Reports a Heat Action Team and library cooling centres, alongside building-code and city-network activity.
 - **[Philippine Red Cross ](https://redcross.org.ph/)** PRC publishes heat-emergency communications; IFRC documents REACH heat-awareness and community work.
 - **[International Federation of Red Cross and Red Crescent Societies ](https://www.ifrc.org/)** Its 2025 Philippines report documents REACH heat awareness and community resilience work.
-- **[Zurich Climate Resilience Alliance ](https://zcralliance.org/)** The alliance’s Philippines page describes urban heat/flood resilience work through PRC.
+- **[Zurich Climate Resilience Alliance ](https://zcralliance.org/)** Named by the Philippine Red Cross and IFRC as a partner in heat awareness sessions and materials for communities and schools in 2025.
 - **[C40 Cities ](https://www.c40.org/)** Published a QC cooling-roadmap RFP; city government reports accelerator participation.
 - **[Philippine Space Agency ](https://philsa.gov.ph/)** Listed as a HEATMAP-PH project partner in a project accepted in May 2026.
 - **[Adamson University STARlab ](https://www.adamson.edu.ph/)** Named in the HEATMAP-PH partner list for heat-risk mapping work.
 - **[Komunidad Global Pte. Ltd. ](https://www.komunidad.global/)** IFRC names Komunidad among coordination partners in early-warning work; CTCN identifies it as a private-sector climate-data organisation active in the Philippines.
 - **[People Management Association of the Philippines ](https://pmap.org.ph/)** Circulated a 27 October 2026 account of DOLE’s new heat advisory to members.
 
-Other snapshots: [Bangladesh](https://beattheheat.asia/countries/bangladesh/) · [India](https://beattheheat.asia/countries/india/) · [Indonesia](https://beattheheat.asia/countries/indonesia/) · [Nepal](https://beattheheat.asia/countries/nepal/) · [Sri Lanka](https://beattheheat.asia/countries/sri-lanka/) · [Thailand](https://beattheheat.asia/countries/thailand/) · [Solutions library](https://beattheheat.asia/solutions/)
+Other snapshots: [Bangladesh](https://commonshade.asia/countries/bangladesh/) · [India](https://commonshade.asia/countries/india/) · [Indonesia](https://commonshade.asia/countries/indonesia/) · [Nepal](https://commonshade.asia/countries/nepal/) · [Sri Lanka](https://commonshade.asia/countries/sri-lanka/) · [Thailand](https://commonshade.asia/countries/thailand/) · [Solutions library](https://commonshade.asia/solutions/)
 
 ## Heat resilience, stage by stage
 
@@ -623,20 +623,20 @@ Days above 35 °C a year | 1.2 (0.8 to 1.8) | 4.5 (2.4 to 7.8) |
 Nights above 26 °C a year | 35.9 (26.7 to 47.7) | 96.6 (71 to 130.6) |
 Hottest day of the year | 32.4 °C (32 °C to 33 °C) | 33.8 °C (32.9 °C to 34.6 °C) |
 
-Averaged by the World Bank's Climate Change Knowledge Portal over the whole country, from the CMIP6 model ensemble: the median, with the 10th to 90th percentile across models in brackets. A national picture, not the figure for any city or district. Where the national met service publishes its own projections and thresholds, those come first; these figures are context. Source: [World Bank Climate Change Knowledge Portal](https://climateknowledgeportal.worldbank.org/) (CC BY 4.0). City grid cells: [Heat futures](https://beattheheat.asia/heat-futures/). El Niño is context for months-ahead preparation, never the trigger for local action. [El Niño and heat in Asia](https://beattheheat.asia/el-nino/).
+Averaged by the World Bank's Climate Change Knowledge Portal over the whole country, from the CMIP6 model ensemble: the median, with the 10th to 90th percentile across models in brackets. A national picture, not the figure for any city or district. Where the national met service publishes its own projections and thresholds, those come first; these figures are context. Source: [World Bank Climate Change Knowledge Portal](https://climateknowledgeportal.worldbank.org/) (CC BY 4.0). City grid cells: [Heat futures](https://commonshade.asia/heat-futures/). El Niño is context for months-ahead preparation, never the trigger for local action. [El Niño and heat in Asia](https://commonshade.asia/el-nino/).
 
 ### 2. See: Where, and who, does heat reach?
 
 Afternoon heat for people in the covered cities, in the hottest month of 2025: estimated wet-bulb globe temperature (WBGT) and the Universal Thermal Climate Index (UTCI), the median and the highest afternoon hour (12:00 to 16:00).
 
-- [Manila](https://beattheheat.asia/cities/manila/), hottest month April: WBGT median 31.7 °C, highest 34.8 °C; UTCI median 45.3 °C, highest 47.7 °C.
-- [Quezon City](https://beattheheat.asia/cities/quezoncity/), hottest month April: WBGT median 32 °C, highest 35.5 °C; UTCI median 45.8 °C, highest 48.7 °C.
+- [Manila](https://commonshade.asia/cities/manila/), hottest month April: WBGT median 31.7 °C, highest 34.8 °C; UTCI median 45.3 °C, highest 47.7 °C.
+- [Quezon City](https://commonshade.asia/cities/quezoncity/), hottest month April: WBGT median 32 °C, highest 35.5 °C; UTCI median 45.8 °C, highest 48.7 °C.
 
 What these figures are
 
 Estimates for a place from modelled weather (ERA5 reanalysis, through Open-Meteo) at each city's centre, in full sun: not a measurement and not any person's exposure. WBGT by the Liljegren method; UTCI from its published polynomial, with radiant temperature approximated. No heat-stress category is attached, and PET is not computed. Shade, indoor air and the work being done change what a person carries. [Weather data by Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0).
 
-Background figures on people (health, informal work, electricity, older people, urban share): [Open data feeds](https://beattheheat.asia/sources/open-data/).
+Background figures on people (health, informal work, electricity, older people, urban share): [Open data feeds](https://commonshade.asia/sources/open-data/).
 
 ### 3. Protect: Who is warned, cared for and kept in income?
 
@@ -644,23 +644,23 @@ Who is warned, cared for and kept in income, as the checked sources describe it.
 
 - **Heat warnings and thresholds** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [El Niño and the season ahead](https://beattheheat.asia/el-nino/) · [Official heat warnings (open data)](https://beattheheat.asia/sources/open-data/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [El Niño and the season ahead](https://commonshade.asia/el-nino/) · [Official heat warnings (open data)](https://commonshade.asia/sources/open-data/)
 
 - **Health system preparedness** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection; Regulatory or institutional. Go further: [Heat, health and equity](https://beattheheat.asia/heat-health-and-equity/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection; Regulatory or institutional. Go further: [Heat, health and equity](https://commonshade.asia/heat-health-and-equity/)
 
 - **Cooling centres and spaces** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public infrastructure; Public good or social protection. Go further: [Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)
+Intervention type, as SEforALL's guide groups them: Public infrastructure; Public good or social protection. Go further: [Community cooling spaces](https://commonshade.asia/community-cooling-spaces/)
 
 - **Cash and social protection in heat** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Who could help a household through a hot season](https://beattheheat.asia/social-protection/) · [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Who could help a household through a hot season](https://commonshade.asia/social-protection/) · [Rest without losing income](https://commonshade.asia/rest-without-losing-income/)
 
 - **Heat insurance and risk finance** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Commercial, revenue-generating or cost-saving; Public good or social protection. Go further: [Heat insurance](https://beattheheat.asia/paying-when-heat-strikes/insurance/)
+Intervention type, as SEforALL's guide groups them: Commercial, revenue-generating or cost-saving; Public good or social protection. Go further: [Heat insurance](https://commonshade.asia/paying-when-heat-strikes/insurance/)
 
 ### 4. Act and fund: Which levers exist, who holds them, and how does money reach them?
 
@@ -668,77 +668,77 @@ The levers a national plan can pull, who holds each one, and how money reaches t
 
 - **National heat plan or guideline** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Plan a response](https://beattheheat.asia/plan/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Plan a response](https://commonshade.asia/plan/)
 
 - **City and district heat action plans** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public good or social protection. Go further: [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) · [Plan a response](https://beattheheat.asia/plan/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public good or social protection. Go further: [India heat action plan archive](https://commonshade.asia/resources/heat-action-plans/india/) · [Plan a response](https://commonshade.asia/plan/)
 
 - **Workplace heat rules** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/)
 
 - **National cooling plan** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [The cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
 - **Appliance efficiency standards** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Commercial, revenue-generating or cost-saving. Go further: [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Commercial, revenue-generating or cost-saving. Go further: [The cooling trap](https://commonshade.asia/understand/cooling-trap/)
 
 - **Building codes** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Solutions library](https://beattheheat.asia/solutions/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Solutions library](https://commonshade.asia/solutions/)
 
 - **Cool-surface, shade and greening standards** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public infrastructure. Go further: [Solutions library](https://beattheheat.asia/solutions/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional; Public infrastructure. Go further: [Solutions library](https://commonshade.asia/solutions/)
 
 - **Heat in public budgets and disaster funds** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Public finance and heat](https://beattheheat.asia/fund/public-finance/)
+Intervention type, as SEforALL's guide groups them: Regulatory or institutional. Go further: [Public finance and heat](https://commonshade.asia/fund/public-finance/)
 
 - **Research funding on heat** Not yet examined. The pilot read India and Bangladesh first; this country's levers are read next.
 
-Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Heat Opportunities](https://beattheheat.asia/opportunities/)
+Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Heat Opportunities](https://commonshade.asia/opportunities/)
 
-How public money can reach a heat action in Philippines: [4 checked lines](https://beattheheat.asia/plan/national/?country=philippines#nhs-money-h) · [Print two pages](https://beattheheat.asia/print/heat-money-philippines/)
+How public money can reach a heat action in Philippines: [4 checked lines](https://commonshade.asia/plan/national/?country=philippines#nhs-money-h) · [Print two pages](https://commonshade.asia/print/heat-money-philippines/)
 
 ### 5. Learn: What is expected to change, and what was found?
 
 What each lever is expected to change comes from its own source; an evaluation, where one is found, is not proof of cause.
 
 - What is moving here: [the records Signals follows for Philippines](#sg-ctx-h).
-- An open question: Where a national heat plan names who holds each lever, do warnings turn into action faster than where holders are not named? [On the learning agenda](https://beattheheat.asia/evidence-map/#q-national-handoffs).
+- An open question: Where a national heat plan names who holds each lever, do warnings turn into action faster than where holders are not named? [On the learning agenda](https://commonshade.asia/evidence-map/#q-national-handoffs).
 
-[Turn this into budget lines: the national workbook](https://beattheheat.asia/plan/national/?country=philippines)
+[Turn this into budget lines: the national workbook](https://commonshade.asia/plan/national/?country=philippines)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
-No checked record for this place yet; the records describe what has been found, not the place.Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://beattheheat.asia/heat-economy/work-it-through/)
+No checked record for this place yet; the records describe what has been found, not the place.Each record links to its source on Where heat's costs land; where a cost lands is Common Shade's reading. [Who keeps it running](https://commonshade.asia/heat-economy/who-keeps-it-running/) · [Work it through](https://commonshade.asia/heat-economy/work-it-through/)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
 4 businesses work in Philippines
 
-- [Carrier Philippines - air conditioning](https://beattheheat.asia/heat-economy/businesses/carrier-ph/) Established company
-- [Igloo - weather index insurance](https://beattheheat.asia/heat-economy/businesses/igloo/) Start-up
-- [Koppel - air conditioning](https://beattheheat.asia/heat-economy/businesses/koppel/) Established company
-- [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/) Established company
+- [Carrier Philippines - air conditioning](https://commonshade.asia/heat-economy/businesses/carrier-ph/) Established company
+- [Igloo - weather index insurance](https://commonshade.asia/heat-economy/businesses/igloo/) Start-up
+- [Koppel - air conditioning](https://commonshade.asia/heat-economy/businesses/koppel/) Established company
+- [V-KOOL window films](https://commonshade.asia/heat-economy/businesses/v-kool/) Established company
 
-Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=ph) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
+Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://commonshade.asia/heat-economy/businesses/?country=ph) · [What the market has not built yet](https://commonshade.asia/heat-economy/businesses/#not-built)
 
 ## Read on the newest pages
 
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 3 of the 14 newest pages name Philippines.
 
-- [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
+- [Workplace heat law in Asia](https://commonshade.asia/act/workplace-heat-law/)
 - In October 2026, the Philippines' labour department issued a labor advisory on preventing and managing heat stress at work, with steps tied to the heat index, including flexible work arrangements. Source: [NewsWatch Plus, 2026](https://www.newswatchplus.ph/2026/10/28/dole-releases-advisory-on-safety-protocols-during-el-nino/)
 
-- [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
+- [Public finance and procurement](https://commonshade.asia/fund/public-finance/)
 - Philippines, Local climate budget tagging: A joint circular of the budget department, the Climate Change Commission and the local government department introduced local climate budget tagging in 2015, so local governments can code climate-related programmes and projects. Source: [World Bank, 2025](https://documents1.worldbank.org/curated/en/099042925122526939/pdf/BOSIB-248d4871-e13f-4206-9814-4c6f91d43c96.pdf)
 
-- [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/)
+- [Banks, microfinance and regulators](https://commonshade.asia/fund/banks-regulators/)
 - Philippines, Insurance Commission, Circular Letter 2015-53: Its rules for parametric microinsurance allow triggers built on temperature and relative humidity, require a fallback mechanism if the primary data source fails, and require claims to be paid within ten working days of a complete submission. Source: [Insurance Commission (Republic of the Philippines), 2015](https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2015_53.pdf)
 
 ## Company giving rules in Philippines
@@ -752,7 +752,7 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Common Shade's reading, not the sources':** In the Philippines, most companies are asked to report rather than to spend; the mining rule is the clearest spending duty read here.
 
-[Prepare a CSR proposal for heat in Philippines](https://beattheheat.asia/understand/csr/?c=ph#prepare) · [Read Philippines's rules](https://beattheheat.asia/understand/csr/#c-ph) (3 more lines on the page). Not legal, tax or financial advice.
+[Prepare a CSR proposal for heat in Philippines](https://commonshade.asia/understand/csr/?c=ph#prepare) · [Read Philippines's rules](https://commonshade.asia/understand/csr/#c-ph) (3 more lines on the page). Not legal, tax or financial advice.
 
 **Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
 
@@ -764,19 +764,20 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 - Population aged 65 and over: 5.7% (2025) World Bank
 - Urban population: 55.8% (2025) World Bank
 
-[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/)
+[Open data feeds: sources, dates and what they miss](https://commonshade.asia/sources/open-data/)
 
-**Who is already working here.** Organisations whose listed heat work is in Philippines, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=PH)
+**Who is already working here.** Organisations whose listed heat work is in Philippines, by the part each plays. [The heat network](https://commonshade.asia/heat-network/?country=PH)
 
 ## What is moving here
 
 Developments in the Philippines tracked on Signals, newest first, with the furthest step each has evidence for.
 
-- [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
-- [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 12 November 2026
-- [The Philippines' SEC adopts sustainability disclosure standards](https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025) Adopted, original checked · latest development December 2025
+- [The Philippines sets a heat index of 42 °C for suspending in-person classes](https://commonshade.asia/signals/#sig-philippines-class-suspension-heat-2026) Adopted, reported · latest development 4 December 2026
+- [A heat-tolerant hybrid rice line in IRRI's trials](https://commonshade.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
+- [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://commonshade.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 12 November 2026
+- [The Philippines' SEC adopts sustainability disclosure standards](https://commonshade.asia/signals/#sig-ph-sec-sustainability-2025) Adopted, original checked · latest development December 2025
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=philippines) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[On Signals, with the evidence](https://commonshade.asia/signals/?place=philippines) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ---
-Human edition: https://beattheheat.asia/countries/philippines/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/countries/philippines/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

@@ -1,29 +1,29 @@
 Title: Evidence map
-Address: https://beattheheat.asia/evidence-map/
-Updated: 2026-12-22
+Address: https://commonshade.asia/evidence-map/
+Updated: 2026-12-30
 Licence: CC BY 4.0
 
-> How sure we are, cycle by cycle: 217 studies graded by kind, where evidence looks stronger than the funding we traced, and 65 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 223 studies graded by kind, where evidence looks stronger than the funding we traced, and 66 questions nobody has answered yet.
 
 What is still unknown?
 
-65 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
+66 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
 
 **Read first:** [Questions nobody has answered yet](#questions) · [Stronger evidence, little funding traced](#stronger)
 
-**Then:** [See the gaps in the Lancet's evidence](https://beattheheat.asia/lancet-countdown-2026/#blind-spots)
+**Then:** [See the gaps in the Lancet's evidence](https://commonshade.asia/lancet-countdown-2026/#blind-spots)
 
-[Next stop: Where is money flowing, and where is it not?](https://beattheheat.asia/heat-economy/flows/)
+[Next stop: Where is money flowing, and where is it not?](https://commonshade.asia/heat-economy/flows/)
 
 How sure are we, and what is still unknown?
 
-Every study graded by kind, cycle by cycle, and 65 questions nobody has answered yet.
+Every study graded by kind, cycle by cycle, and 66 questions nobody has answered yet.
 
 **Read first:** [Questions nobody has answered yet](#questions)
 
-**Then:** [See the Lancet's evidence gaps](https://beattheheat.asia/lancet-countdown-2026/#blind-spots)
+**Then:** [See the Lancet's evidence gaps](https://commonshade.asia/lancet-countdown-2026/#blind-spots)
 
-[Next stop: Where does every claim come from?](https://beattheheat.asia/sources/)
+[Next stop: Where does every claim come from?](https://commonshade.asia/sources/)
 
 News and evidence
 
@@ -33,7 +33,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 
 ## Cycle by cycle
 
-22 vicious cycles, 217 studies. A study that speaks to two cycles is listed under both, so the rows below add up to 232. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study in that cycle, coloured by its kind; select a cycle to see every study and the limits it states.
+22 vicious cycles, 223 studies. A study that speaks to two cycles is listed under both, so the rows below add up to 238. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study in that cycle, coloured by its kind; select a cycle to see every study and the limits it states.
 
 - **Peer-reviewed
 - **Modelled or projected
@@ -42,7 +42,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 - **News reports
 - *A*From South or Southeast Asia
 
-Every study on this map as data: [studies.csv](https://beattheheat.asia/evidence-map/studies.csv) · [studies.bib](https://beattheheat.asia/evidence-map/studies.bib) (BibTeX) · [studies.json](https://beattheheat.asia/evidence-map/studies.json).
+Every study on this map as data: [studies.csv](https://commonshade.asia/evidence-map/studies.csv) · [studies.bib](https://commonshade.asia/evidence-map/studies.bib) (BibTeX) · [studies.json](https://commonshade.asia/evidence-map/studies.json).
 
 The storage gapEvidence emerging
 *A*
@@ -53,29 +53,7 @@ With no store to wait in and debts to repay, growers sell at harvest below the g
 - Peer-reviewed **[Understanding Distress Sales in Indian Wheat Markets: An Empirical Analysis of Sub-MSP Transactions and Rural Welfare Implications](https://www.isaeindia.com/view-pdf/469)** Indian Journal of Agricultural Economics, 2025 · India · National sample survey data, 2012–13 and 2018–19
 Its limit: An association in survey data for wheat only; it does not show that debt causes the low price.
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-coldgap)
-
-The protection-gap loopEvidence emerging
-*A**A***
-3 studies · 1 peer-reviewed · 2 from the region
-
-As insurers retreat, public budgets absorb the losses, protection is cut, and the risk drives insurers further away.
-
-**A small business owner seeking insurance**After several bad years, insurers no longer cover heat losses for businesses like hers. When a heatwave hits, she turns to public relief, which strains the budget meant for protection.
-
-A composite, drawn from the evidence for this cycle. Not a real person.
-
-- News reports **[Protection gap laid bare as Asian cat losses hit $65bn](https://www.globalreinsurance.com/home/swiss-re-sigma-protection-gap-laid-bare-as-asian-cat-losses-hit-65bn/1458440.article)** Swiss Re Institute sigma, reported by Global Reinsurance · Asia · Region-wide, 2025
-Its limit: Covers all natural catastrophes, not heat alone; heat losses are rarely insured at all.
-- Other studies and reports **[Climate Change & Insurance: Physical risks on the insurance industry](https://www.gaip.global/publications/physical-risks-on-the-insurance-industry/)** Global Asia Insurance Partnership, 2026 · Asia · Region-wide review
-Its limit: A qualitative assessment; it does not measure the whole cycle in any one place.
-- Peer-reviewed **[Integrating gender in health interventions for adapting to extreme heat in low- and middle-income countries: a scoping review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12636985/)** Kumar et al., BMJ Public Health, 2025 · low- and middle-income countries · Sample: 5 of 468 studies
-Only five community heat-adaptation interventions in low- and middle-income countries reported a health outcome, and three of them did not consider gender at all. Evaluations that follow both health and gender are rare. **What was measured:** institutional uptake and sustained operation **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
-Its limit: English only; four databases; the small number found is itself the finding.
-
-Open question: [How large are uninsured losses from heat, and could money arranged in advance narrow the gap?](#q-protection-gap)
-
-[See this cycle on the map](https://beattheheat.asia/story/#loop-protection)
+[See this cycle on the map](https://commonshade.asia/story/#loop-coldgap)
 
 The medical-debt trapEvidence emerging
 *A**A**A*
@@ -96,7 +74,32 @@ Its limit: Reported experiences; it does not measure how often loans followed he
 
 Open question: [How often does heat illness lead households to borrow, and how much?](#q-heat-debt)
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-debt)
+[See this cycle on the map](https://commonshade.asia/story/#loop-debt)
+
+The protection-gap loopEvidence emerging
+*A**A**A***
+4 studies · 1 peer-reviewed · 3 from the region
+
+As insurers retreat, public budgets absorb the losses, protection is cut, and the risk drives insurers further away.
+
+**A small business owner seeking insurance**After several bad years, insurers no longer cover heat losses for businesses like hers. When a heatwave hits, she turns to public relief, which strains the budget meant for protection.
+
+A composite, drawn from the evidence for this cycle. Not a real person.
+
+- News reports **[Protection gap laid bare as Asian cat losses hit $65bn](https://www.globalreinsurance.com/home/swiss-re-sigma-protection-gap-laid-bare-as-asian-cat-losses-hit-65bn/1458440.article)** Swiss Re Institute sigma, reported by Global Reinsurance · Asia · Region-wide, 2025
+Its limit: Covers all natural catastrophes, not heat alone; heat losses are rarely insured at all.
+- Other studies and reports **[Climate Change & Insurance: Physical risks on the insurance industry](https://www.gaip.global/publications/physical-risks-on-the-insurance-industry/)** Global Asia Insurance Partnership, 2026 · Asia · Region-wide review
+Its limit: A qualitative assessment; it does not measure the whole cycle in any one place.
+- Other studies and reports **[Heat waves in Hanoi: how anticipatory action can help to mitigate a growing urban threat](https://www.anticipation-hub.org/Documents/Briefing_Sheets_and_Fact_Sheets/FbF-Urban-Areas_FINAL.pdf)** Anticipation Hub and German Red Cross, 2023 · Hanoi, Viet Nam · Sample: two activations in summer 2019
+Street cooling centres opened on a heat forecast could be set up within the six days available, and 79% of visitors were outdoor workers. **Effect:** 396 visitors in two centres, then 1,787 in four **What was measured:** use of cooling centres **Kind of result:** measured result **How far it travels:** Evidence from a comparable setting
+Its limit: The programme's own account. It counts visits and approval, not changes in health or income.
+- Peer-reviewed **[Integrating gender in health interventions for adapting to extreme heat in low- and middle-income countries: a scoping review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12636985/)** Kumar et al., BMJ Public Health, 2025 · low- and middle-income countries · Sample: 5 of 468 studies
+Only five community heat-adaptation interventions in low- and middle-income countries reported a health outcome, and three of them did not consider gender at all. Evaluations that follow both health and gender are rare. **What was measured:** institutional uptake and sustained operation **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
+Its limit: English only; four databases; the small number found is itself the finding.
+
+Open question: [How large are uninsured losses from heat, and could money arranged in advance narrow the gap?](#q-protection-gap)
+
+[See this cycle on the map](https://commonshade.asia/story/#loop-protection)
 
 The energy-poverty trapEvidence emerging
 *****A**A*****
@@ -128,7 +131,7 @@ Its limit: SEforALL's own estimates and risk groups, based on income lines and e
 
 Open question: [Who cannot afford to keep cool, measured directly rather than estimated?](#q-cooling-access)
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-energypoverty)
+[See this cycle on the map](https://commonshade.asia/story/#loop-energypoverty)
 
 The heat credit squeezeEvidence emerging
 *****A**A**A**A**A*
@@ -158,7 +161,7 @@ Its limit: A working paper; an association across firms, which does not follow a
 
 Open question: [How do small firms and their lenders in Asia respond when a heatwave empties streets and shops?](#q-credit-squeeze)
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-squeeze)
+[See this cycle on the map](https://commonshade.asia/story/#loop-squeeze)
 
 The displacement loopEvidence emerging
 *A****A******A*
@@ -189,7 +192,7 @@ Its limit: Exposure, not health or livelihood outcomes.
 
 Open question: [Does heat, on its own, push people to move within Asian countries, and where do they land?](#q-heat-moves)
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-displacement)
+[See this cycle on the map](https://commonshade.asia/story/#loop-displacement)
 
 The lost-schooling loopEvidence emerging
 *****A**A**A****A*
@@ -221,7 +224,7 @@ Its limit: One school, boys only, convenience sample, ear temperature rather tha
 
 Open question: [How much learning do children lose in hot classrooms and heat closures in Asia?](#q-classroom-heat)
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-school)
+[See this cycle on the map](https://commonshade.asia/story/#loop-school)
 
 The dying-green loopEvidence emerging
 ***A****A**A*
@@ -248,7 +251,7 @@ Its limit: Snowball sample of people fluent in English, Hindi or Tamil.
 
 Open question: [Which street trees in humid Asian cities survive repeated heatwaves, and what care keeps them alive?](#q-street-trees)
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-deadgreen)
+[See this cycle on the map](https://commonshade.asia/story/#loop-deadgreen)
 
 The green-displacement loopEvidence emerging
 *****A******A**A*
@@ -280,7 +283,7 @@ Its limit: A map of green space, not of temperature or health.
 
 Open question: [When Asian cities add parks and trees, do rents rise and do residents move?](#q-green-rents)
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-greendisplace)
+[See this cycle on the map](https://commonshade.asia/story/#loop-greendisplace)
 
 The farm-debt loopEvidence emerging
 *A**A**A****A**A**A**A**A*
@@ -316,11 +319,11 @@ Its limit: Shows which information would help, not whether using it saved fish o
 
 Open question: [When heat cuts a harvest, how often does debt follow, and what helps farmers recover?](#q-farm-debt)
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-farmdebt)
+[See this cycle on the map](https://commonshade.asia/story/#loop-farmdebt)
 
 The reactive-spending loopEvidence emerging
-*A******A**A**A**A**A**A**A**************A**A*******
-21 studies · 11 peer-reviewed · 10 from the region
+*A******A**A****A**A**A**A**A**************A**A********A*
+23 studies · 11 peer-reviewed · 11 from the region
 
 Stretched budgets skimp on prevention. Emergencies multiply, and costly emergency response stretches budgets further.
 
@@ -338,10 +341,13 @@ Its limit: About wildfire budgets; we use it as a pattern for heat.
 Its limit: Plans as of 2023; several have been updated since.
 - News reports **[India updates disaster list to include heatwaves and lightning after Finance Commission push](https://www.downtoearth.org.in/climate-change/india-updates-disaster-list-to-include-heatwaves-and-lightning-after-finance-commission-push)** Ministry of Home Affairs, reply in India’s Lok Sabha, reported by Down To Earth, 2026 · India · National
 Its limit: A rule change; how money flows in practice is still to be seen.
+- Other studies and reports **[Extreme heat in Central and South America: final report](https://preparecenter.org/wp-content/uploads/2023/09/Extreme-heat-in-CSA-Final-report-.pdf)** Global Disaster Preparedness Center, 2022 · Central and South America · Sample: review of documents and national weather service pages, with interviews
+Heat warning systems run in Argentina (since 2017), Chile and Uruguay (since 2020). The review's own search for studies of what warnings changed for health returned none, so this is an open question for the region. **What was measured:** heat warning systems in place **Kind of result:** author interpretation **How far it travels:** Evidence from a comparable setting
+Its limit: A search made in 2022, with one search phrase in three databases. The authors note that work may be under way that is not yet published, and that Portuguese-language sources for Brazil were hard to cover.
 - Peer-reviewed **[Implementing a climate-resilient and inclusive WASH guidance in Indonesia: A mixed-methods case study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13618932/)** Landa et al., PLoS ONE, 2026 · 12 villages in Manggarai and Sumbawa, Indonesia · Sample: 1,243 household surveys; 29 interviews
 In Indonesian villages hit by floods, landslides and drought, inclusive water and sanitation guidance was adapted rather than adopted whole, and household changes helped access but could not replace investment in the wider system. **What was measured:** institutional uptake and sustained operation, service use and access **Kind of result:** measured result **How far it travels:** Evidence from the place studied
 Its limit: No baseline; programme monitoring data; floods, landslides and drought rather than heat.
-- Other studies and reports **[Extreme Heat in Nepal: Risks and Response](https://europe.mercycorps.org/sites/default/files/2025-09/extreme-heat-nepal-policy-brief.pdf)** Mercy Corps, Policy brief, 2025 · Nepal ·
+- Other studies and reports **[Extreme Heat in Nepal: Risks and Response](https://europe.mercycorps.org/sites/default/files/2025-09/extreme-heat-nepal-policy-brief.pdf)** Mercy Corps, now Prosper Global, a member of the Zurich Climate Resilience Alliance, Policy brief, 2025 · Nepal ·
 Proposes pre-approved, dedicated resources for heat preparedness at every level of government and extending the Disaster Management Fund to heat; notes that local and provincial governments often lack staff to interpret weather information. **What was measured:** financing heat preparedness **Kind of result:** author interpretation **How far it travels:** Evidence from the place studied
 Its limit: A policy brief; its proposals are recommendations, not adopted policy.
 - Other studies and reports **[The Increasing Impacts of Heat in Thailand and Southeast Asia: Challenges and Emerging Solutions](https://www.adb.org/publications/heat-crisis-thailand-southeast-asia)** Asian Development Bank, Report, 2026 · Thailand and Southeast Asia ·
@@ -386,10 +392,13 @@ Its limit: A guidance method; it does not report outcomes for people.
 - Peer-reviewed **[Economic evaluation of adaptation interventions to reduce the adverse health effects of temperature extremes: a systematic review](https://doi.org/10.1186/s13561-026-00840-x)** Sabater Mezquita et al., Health Economics Review, 2026 · Many countries (17 evaluations) · Sample: 17 full economic evaluations
 Heat-health warning systems most consistently returned more than they cost; mechanical cooling generally did; greening and reflective surfaces gave mixed results; workplace measures returned less than they cost at first and more later. **What was measured:** costs and benefits **Kind of result:** modelled result **How far it travels:** Needs local assessment before use
 Its limit: Largely model-based evaluations; results depend on discounting, targeting and whether deaths avoided are valued.
+- Other studies and reports **[An assessment of heat action plans: global standards, good practices and partnerships](https://heathealth.info/wp-content/uploads/Assessment-of-Heat-Action-Plans-3.pdf)** Global Heat Health Information Network, 2025 · Australia, Canada, France, India, the United Kingdom and the United States · Sample: plans from six countries; twelve countries were considered
+Read against nine criteria, the plans were strongest on warnings and short-term response; funding, long-term adaptation and use of health records to improve warnings were less developed. **What was measured:** content of heat action plans **Kind of result:** author interpretation **How far it travels:** Evidence from a comparable setting
+Its limit: Reads what published plans say, not what was carried out or whether fewer people fell ill. No public plan was identified for the other six countries at the time.
 
 Open question: [Does money spent on prevention before summer reduce what is spent during heatwaves?](#q-prevention-pays)
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-reactive)
+[See this cycle on the map](https://commonshade.asia/story/#loop-reactive)
 
 The invisible-deaths loopEvidence emerging
 *A**A**A**A**A******A********A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A*
@@ -483,7 +492,7 @@ Its limit: Read from the abstract. Monthly counts for one city can hide short ho
 
 Open question: [How many heat deaths go uncounted, and which ways of counting close the gap?](#q-uncounted)
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-invisible)
+[See this cycle on the map](https://commonshade.asia/story/#loop-invisible)
 
 The overwhelmed-clinic loopEvidence emerging
 ***A******************************A**A******A**A**A********A**A**A**A**A**A**A**A****A**A*
@@ -607,7 +616,7 @@ Its limit: Read from the abstract. One heatwave and a survey taken later; heat w
 
 Open question: [How much of the load on clinics in South and Southeast Asia during a heatwave is heat illness, and which early actions lower it?](#q-clinic-load)
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-clinic)
+[See this cycle on the map](https://commonshade.asia/story/#loop-clinic)
 
 The global cooling loopWell established
 *A****A*
@@ -627,7 +636,7 @@ Its limit: A projection to 2050 that assumes current trends; better efficiency c
 A projection finds AC in India could reach around 40% of households by 2050 in a high-warming scenario, cutting heat exposure while adding about 15% to today's electricity use. Cooling that protects people can also add to the emissions that warm the climate. **What was measured:** energy and water use **Kind of result:** modelled result **How far it travels:** Evidence from the place studied
 Its limit: Projection under one high-warming scenario; emissions assume today's power mix.
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-global)
+[See this cycle on the map](https://commonshade.asia/story/#loop-global)
 
 The melting-ice loopWell established
 *A***
@@ -644,7 +653,7 @@ Its limit: One site; the 2030 date is the authors’ estimate.
 - Official and agency **[Water, ice, society, and ecosystems in the Hindu Kush Himalaya: an outlook](https://lib.icimod.org/record/36322)** ICIMOD, 2023 · Hindu Kush Himalaya · Region-wide synthesis
 Its limit: Volume losses are projections that depend on how much warming happens.
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-ice)
+[See this cycle on the map](https://commonshade.asia/story/#loop-ice)
 
 The dry-soil loopWell established
 ***A*
@@ -664,7 +673,7 @@ Its limit: Read through its abstract; one event cannot show how much every heatw
 
 Open question: [Does keeping soils moist lower afternoon heat without raising the humid heat that farmworkers feel?](#q-soil-moisture)
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-soil)
+[See this cycle on the map](https://commonshade.asia/story/#loop-soil)
 
 The wildfire loopWell established
 *A****A*
@@ -684,7 +693,7 @@ Its limit: Global projections; not broken down for Asian countries.
 In northern Thailand, both fire smoke and extreme heat days were each associated with more deaths, but the study found no extra effect when they came together. Compound events add up; this one did not multiply. **Effect:** 12.8% (95% CI 10.5 to 15.1) higher mortality on extreme heat days **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from the place studied
 Its limit: One region; smoke attributed to fires by modelling.
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-fire)
+[See this cycle on the map](https://commonshade.asia/story/#loop-fire)
 
 The groundwater loopWell established
 *A**A*
@@ -701,7 +710,7 @@ Its limit: Sinking rates vary across the delta; the top rate is not everywhere.
 - Peer-reviewed **[Satellite-based estimates of groundwater depletion in India](https://www.nature.com/articles/nature08238)** Rodell, Velicogna and Famiglietti, Nature, 2009 · Rajasthan, Punjab and Haryana, India · Three states, 2002–2008
 Its limit: An older period; it measures water lost, not the heat link itself.
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-pumping)
+[See this cycle on the map](https://commonshade.asia/story/#loop-pumping)
 
 The energy–water loopWell established
 *A**A**A******A*******
@@ -741,7 +750,7 @@ Its limit: One storm in one US state; power loss was recorded by facility, and h
 
 Open question: [How much extra heat do people face when the power fails during a hot, low-water spell?](#q-outage-heat)
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-energywater)
+[See this cycle on the map](https://commonshade.asia/story/#loop-energywater)
 
 The cooling trapWell established
 *****A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A*
@@ -807,7 +816,7 @@ Its limit: A review chapter; the Jodhpur finding is cited from another study.
 
 Open question: [Does moving air conditioner condensers lower street heat and later electricity use in real neighbourhoods?](#q-waste-heat)
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-cooling)
+[See this cycle on the map](https://commonshade.asia/story/#loop-cooling)
 
 The sleepless-nights loopWell established
 *A******A**A**A**A****A**A**A**A**A****A*****
@@ -868,11 +877,11 @@ Its limit: Narrative synthesis of varied sleep measures.
 
 Open question: [Does a practical cooling package for workers' dormitories improve sleep after hot shifts?](#q-dormitory-nights)
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-sleep)
+[See this cycle on the map](https://commonshade.asia/story/#loop-sleep)
 
 The poverty–heat trapWell established
-*A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A****A******A**A*
-35 studies · 15 peer-reviewed · 29 from the region
+*A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A****A********A**A*
+38 studies · 15 peer-reviewed · 31 from the region
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable.
 
@@ -895,6 +904,12 @@ Its limit: Combines survey and modelling; the money value is an upper estimate.
 - Other studies and reports **[Landscape Assessment and Gap Analysis for Heatwave Management](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)** GIZ India with ADRA India, Integrated Climate Risk Management in India (InCRIS) project, 2026 · Delhi (informal settlements, labour chowks, gig workers) and six villages of Amravati district, Maharashtra, India ·
 Focus groups and interviews with residents of informal settlements, construction and gig workers, farmers, health workers and officials found that people paid by the day or the delivery keep working through heat illness to protect earnings, and that tenure, electricity costs, water, toilets and clinic hours shape who can protect themselves. **What was measured:** experience of heat, coping and access to services **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
 Its limit: A purposive sample in two places, reported as participants described it; no measurements and no comparison group. Not an official NDMA publication.
+- Other studies and reports **[Identification of heat threshold and heat hotspots in Nepalgunj, Nepal](https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf)** Red Cross Red Crescent Climate Centre, 2022 · Nepalgunj, Nepal · Sample: not stated in the pages read
+Drivers and pullers reported the largest loss of income when hours are cut in peak heat. The study proposes a heat index for acting early in this city and maps the wards most exposed. **Effect:** 23% of income for rickshaw pullers and 20% for auto drivers, if they work four hours less a day on six peak-heat days in a row **What was measured:** income when working hours are cut **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
+Its limit: Conditional figures from a short survey made under pandemic restrictions; effects over the years were traced through newspaper reports. The level is proposed for this city only.
+- Other studies and reports **[Identification of heat threshold and heat hotspots in Rajshahi, Bangladesh](https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Rajshani%2C%20Bangladesh.pdf)** Red Cross Red Crescent Climate Centre, 2022 · Rajshahi, Bangladesh · Sample: not stated in the pages read
+Construction workers and street hawkers could move some work to the evening; rickshaw pullers and auto drivers reported that they could not, and a larger loss of income. **Effect:** 20% of income for rickshaw pullers and 18% for auto drivers, if they work four hours less on three very hot days **What was measured:** income when working hours are cut **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
+Its limit: Conditional figures from a short survey made under pandemic restrictions; effects over the years were traced through newspaper reports. Not comparable with Nepalgunj, where the number of days differs.
 - Other studies and reports **[Addressing humid heat inside Surat's textile MSMEs](https://wri-india.org/perspectives/addressing-humid-heat-inside-surats-textile-msmes)** WRI India, Commentary with field measurements, 2025 · Surat, India (textile processing units) ·
 Preliminary measurements in four textile processing units in June 2025 found indoor temperatures of 26 to 40 °C and humidity of 30 to 99 percent; units reported summer absenteeism rising to 35 percent. **What was measured:** humid heat in small factories **Kind of result:** measured result **How far it travels:** Evidence from the place studied
 Its limit: Preliminary measurements in four units and what units reported; not a study of health outcomes.
@@ -916,7 +931,7 @@ Its limit: Two case studies with small surveys, as the article reports them.
 - Other studies and reports **[Life in a heatwave: what it's like, and what we need to do](https://www.bracusa.org/news/life-in-a-heatwave-what-its-like-and-what-we-need-to-do/)** BRAC (BRAC USA), News report on a rapid survey and seminar, 2024 · Urban Bangladesh ·
 In a rapid survey in May 2024, rickshaw pullers, electric rickshaw drivers and street vendors could not work their usual hours in the heat; pedal rickshaw pullers worked about two hours less a day, a 22 per cent loss in income. **What was measured:** income lost to heat in informal work **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
 Its limit: A news report on a rapid survey; the full survey method is not set out.
-- Other studies and reports **[Extreme Heat in Bangladesh: A study about heat wave exposure, vulnerability, impact and response options](https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf)** Concern Worldwide (study by Associates for Innovative Research and Development), Study (survey, focus groups and interviews), 2025 · Gaibandha and Lalmonirhat, Bangladesh ·
+- Other studies and reports **[Extreme Heat in Bangladesh: A study about heat wave exposure, vulnerability, impact and response options](https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf)** Concern Worldwide (study by Associates for Innovative Research and Development, funded by the Z Zurich Foundation as part of the Zurich Climate Resilience Alliance), Study (survey, focus groups and interviews), 2025 · Gaibandha and Lalmonirhat, Bangladesh ·
 Farmers working outdoors with little shade or cooling lose productivity and labour capacity in heat, and with them yields; rural respondents lived an average of 4.48 km from the nearest health facility, some up to 28 km. **What was measured:** farm work, income and access to care in heat **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
 Its limit: A survey of 576 people, focus groups and interviews in two districts.
 - Other studies and reports **[Protecting Thailand's sugarcane workers from dangerous heat](https://www.bmh.manchester.ac.uk/stories/protecting-thailand-sugarcane-workers/)** Naresuan University and The University of Manchester, University research story (field measurements in 2023) · Nakhon Sawan Province, Thailand ·
@@ -973,6 +988,9 @@ Its limit: Study results vary widely; pooled associations across different setti
 - Peer-reviewed **[An Umbrella Review of Systematic Reviews and Meta-Analyses on Occupational Heat Exposure, Health Risks, and Productivity Losses Globally](https://doi.org/10.1007/s40572-025-00520-8)** Nath et al., Current Environmental Health Reports, 2026 · Many countries (14 reviews) · Sample: 14 systematic reviews and meta-analyses
 Heat at work is consistently linked to heat illness, kidney impairment and injuries; the evidence is rated low to moderate. **What was measured:** worker health and output **Kind of result:** observational association **How far it travels:** Needs local assessment before use
 Its limit: Reviews overlap in the studies they include; most designs are observational.
+- Other studies and reports **[The unjust climate: measuring the impacts of climate change on rural poor, women and youth](https://www.fao.org/3/cc9680en/cc9680en.pdf)** FAO, 2024 · Rural areas of 24 low- and middle-income countries · Sample: 109,341 rural households
+In an average year, heat stress was linked to a larger loss of income in poor rural households and in those headed by women. **Effect:** 5% of income for poor households, relative to better-off ones; 8% for households headed by women, relative to those headed by men **What was measured:** household income **Kind of result:** observational association **How far it travels:** Needs local assessment before use
+Its limit: Rural homes only, so it does not describe cities. The figures compare groups; they are not a total loss, and they come from surveys joined to climate records.
 - Peer-reviewed **[Too Hot to Slow Down: Extreme Heat, Working Hours, and Constrained Adaptation in Punjab, Pakistan](https://doi.org/10.1007/s41885-026-00220-z)** Haroon MH, Economics of Disasters and Climate Change, 2026 · 30 districts of Punjab, Pakistan · Sample: 2,269 district-quarters, 2001 to 2021, and about 30 interviews
 In hotter spells people worked fewer hours rather than leaving work; daily-wage and piece-rate workers interviewed said they could not afford to stop, and more women took up work. **Effect:** 0.33 fewer hours a week for each 1°C of peak heat above the seasonal norm; 1.21 fewer in summer **What was measured:** working hours **Kind of result:** observational association **How far it travels:** Evidence from the place studied Added in the weekly evidence review, 2026-W48.
 Its limit: Figures read from the preprint's abstract; the journal version was not opened in full. District averages, not one person's hours or pay.
@@ -982,7 +1000,7 @@ Its limit: Read from the abstract. Men only, five hours of one season, no compar
 
 Open question: [Which protections lower heat risks in pregnancy in South and Southeast Asia: rest and lighter work, cooler homes, antenatal advice, or cash that lets women stop work?](#q-pregnancy-heat)
 
-[See this cycle on the map](https://beattheheat.asia/story/#loop-poverty)
+[See this cycle on the map](https://commonshade.asia/story/#loop-poverty)
 
 ## Stronger evidence, little funding traced
 
@@ -1040,21 +1058,21 @@ Measured or evaluated solutionsActionPieces of funding traced
 
 **0****Backup power for water****8**
 
-Not shown, because our library has no solution or funding for them yet: Deep emission cuts, Cut black carbon, Fire-smart landscapes, Power that doesn’t need water, Heat-safe pregnancy and newborn care, Mental health in heat plans, Violence prevention in heat planning, Safe water and rehydration for young children, Efficient air conditioners within reach, Heat-tolerant seed that farmers can get and want, Shared cold rooms and storage at the farm gate, Shade, water and cooling for animals. [The solutions library](https://beattheheat.asia/solutions/) · [Follow the money](https://beattheheat.asia/heat-economy/flows/)
+Not shown, because our library has no solution or funding for them yet: Deep emission cuts, Cut black carbon, Fire-smart landscapes, Power that doesn’t need water, Heat-safe pregnancy and newborn care, Mental health in heat plans, Violence prevention in heat planning, Safe water and rehydration for young children, Efficient air conditioners within reach, Heat-tolerant seed that farmers can get and want, Shared cold rooms and storage at the farm gate, Shade, water and cooling for animals. [The solutions library](https://commonshade.asia/solutions/) · [Follow the money](https://commonshade.asia/heat-economy/flows/)
 
 ## Questions nobody has answered yet
 
 A learning agenda, drawn from the limits the studies above state about themselves. Each question is sized so that one well-designed study could move it. The suggested approach and scale are ours, offered for discussion; researchers and funders closer to each place will know better.
 
-Five of these questions, on pregnancy, newborns, children, mental health and violence against women, are set out with their evidence in a citable brief: [Heat and the health of mothers, children and minds](https://beattheheat.asia/briefs/heat-mothers-children-minds/).
+Five of these questions, on pregnancy, newborns, children, mental health and violence against women, are set out with their evidence in a citable brief: [Heat and the health of mothers, children and minds](https://commonshade.asia/briefs/heat-mothers-children-minds/).
 
-**Gaps by setting.** Each guide to one setting states plainly what is not known there, measure by measure: [Factories](https://beattheheat.asia/factory-heat/#gaps) · [Markets and street vending](https://beattheheat.asia/market-heat/#gaps) · [Cotton, from field to gin](https://beattheheat.asia/cotton-and-heat/#evidence) · [Construction sites](https://beattheheat.asia/construction-heat/#gaps) · [Brick kilns](https://beattheheat.asia/kiln-heat/#gaps).
+**Gaps by setting.** Each guide to one setting states plainly what is not known there, measure by measure: [Factories](https://commonshade.asia/factory-heat/#gaps) · [Markets and street vending](https://commonshade.asia/market-heat/#gaps) · [Cotton, from field to gin](https://commonshade.asia/cotton-and-heat/#evidence) · [Construction sites](https://commonshade.asia/construction-heat/#gaps) · [Brick kilns](https://commonshade.asia/kiln-heat/#gaps).
 
 - The overwhelmed-clinic loop · Advanced, not answered
 
 ### How much of the load on clinics in South and Southeast Asia during a heatwave is heat illness, and which early actions lower it?
 
-Opened 31 October 2026 · Advanced 30 November 2026: Training studies in Karachi emergency departments and an Andhra Pradesh district found staff recognised heat illness more often afterwards; neither measured fewer severe cases · Advanced 21 December 2026: In Sindh, fewer children were vaccinated on hot days, most of all where vaccinators travel to families, so heat also takes away care that is not about heat; clinic visits were not measured. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 31 October 2026 · Advanced 30 November 2026: Training studies in Karachi emergency departments and an Andhra Pradesh district found staff recognised heat illness more often afterwards; neither measured fewer severe cases · Advanced 21 December 2026: In Sindh, fewer children were vaccinated on hot days, most of all where vaccinators travel to families, so heat also takes away care that is not about heat; clinic visits were not measured. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: A global health assessment that does not give Asia’s share, and one before-and-after evaluation in Ahmedabad where other changes may explain part of the effect. [The studies](#ev-clinic)
 
@@ -1068,7 +1086,7 @@ Opened 31 October 2026 · Advanced 30 November 2026: Training studies in Karachi
 
 ### How many heat deaths go uncounted, and which ways of counting close the gap?
 
-Opened 31 October 2026 · Advanced 1 December 2026: In four Philippine cities, most of the heat risk to life came from high temperatures themselves rather than the extra effect of a heat wave, so counting only heat-wave deaths misses much of it. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 31 October 2026 · Advanced 1 December 2026: In four Philippine cities, most of the heat risk to life came from high temperatures themselves rather than the extra effect of a heat wave, so counting only heat-wave deaths misses much of it. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Official counts that rise partly because reporting improves, and part-season counts that show the gap but not the true toll. [The studies](#ev-invisible)
 
@@ -1080,7 +1098,7 @@ Opened 31 October 2026 · Advanced 1 December 2026: In four Philippine cities, m
 
 ### Does money spent on prevention before summer reduce what is spent during heatwaves?
 
-Opened 31 October 2026 · Advanced 21 December 2026: A review of 17 economic evaluations found warning systems most consistently returned more than they cost, while greening and reflective surfaces were mixed; most evaluations are models, and none tracks one city's spending over seasons. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 31 October 2026 · Advanced 21 December 2026: A review of 17 economic evaluations found warning systems most consistently returned more than they cost, while greening and reflective surfaces were mixed; most evaluations are models, and none tracks one city's spending over seasons. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: One modelled estimate for Bangkok, multi-hazard estimates, and a review of heat plans as they stood in 2023. [The studies](#ev-reactive)
 
@@ -1094,7 +1112,7 @@ Opened 31 October 2026 · Advanced 21 December 2026: A review of 17 economic eva
 
 ### How often does heat illness lead households to borrow, and how much?
 
-Opened 31 October 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 31 October 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Studies of household debt that do not measure heat’s part, and an older national survey of all medicine costs. [The studies](#ev-debt)
 
@@ -1106,7 +1124,7 @@ Opened 31 October 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### How do small firms and their lenders in Asia respond when a heatwave empties streets and shops?
 
-Opened 31 October 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 31 October 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Evidence from rich economies and from Mexico, an industry statement naming heat among several causes, and one self-reported survey of vendors in Delhi. [The studies](#ev-squeeze)
 
@@ -1118,7 +1136,7 @@ Opened 31 October 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Who cannot afford to keep cool, measured directly rather than estimated?
 
-Opened 31 October 2026 · Advanced 1 December 2026: Household surveys in India and Indonesia show air conditioning concentrated among richer, urban, better-housed and better-educated households, with a projected cooling deficit for tens of millions of families; a California study finds ownership and vulnerability do not line up simply. Direct measures of who cannot afford to run cooling are still missing. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 31 October 2026 · Advanced 1 December 2026: Household surveys in India and Indonesia show air conditioning concentrated among richer, urban, better-housed and better-educated households, with a projected cooling deficit for tens of millions of families; a California study finds ownership and vulnerability do not line up simply. Direct measures of who cannot afford to run cooling are still missing. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: A global model that estimates the risk of lacking cooling from income, power and heat data. [The studies](#ev-energypoverty)
 
@@ -1130,7 +1148,7 @@ Opened 31 October 2026 · Advanced 1 December 2026: Household surveys in India a
 
 ### How much learning do children lose in hot classrooms and heat closures in Asia?
 
-Opened 31 October 2026 · Advanced 21 December 2026: In rural Bangladesh, days above 36°C are linked with girls missing school to do more work at home, so a cooler classroom is only part of the answer; learning itself was not measured. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 31 October 2026 · Advanced 21 December 2026: In rural Bangladesh, days above 36°C are linked with girls missing school to do more work at home, so a cooler classroom is only part of the answer; learning itself was not measured. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Strong evidence from schools in the United States, and counts of closures in Asia that measure days lost rather than learning lost. [The studies](#ev-school)
 
@@ -1142,7 +1160,7 @@ Opened 31 October 2026 · Advanced 21 December 2026: In rural Bangladesh, days a
 
 ### When heat cuts a harvest, how often does debt follow, and what helps farmers recover?
 
-Opened 31 October 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 31 October 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: A debated national association, and studies from single sites or single crops. [The studies](#ev-farmdebt)
 
@@ -1154,7 +1172,7 @@ Opened 31 October 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### When Asian cities add parks and trees, do rents rise and do residents move?
 
-Opened 31 October 2026 · Advanced 1 December 2026: A scoping review of 15 studies, none from Asia, found longtime residents of greening, gentrifying neighbourhoods felt less welcome and often used new green space less; rents and moves in Asian cities remain unstudied. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 31 October 2026 · Advanced 1 December 2026: A scoping review of 15 studies, none from Asia, found longtime residents of greening, gentrifying neighbourhoods felt less welcome and often used new green space less; rents and moves in Asian cities remain unstudied. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: A multi-city study with no Asian cities, mostly US reviews, and one qualitative study in Bangkok. [The studies](#ev-greendisplace)
 
@@ -1166,7 +1184,7 @@ Opened 31 October 2026 · Advanced 1 December 2026: A scoping review of 15 studi
 
 ### Which street trees in humid Asian cities survive repeated heatwaves, and what care keeps them alive?
 
-Opened 31 October 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 31 October 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Tree-loss figures from Berlin, and a global comparison of species’ natural climate ranges. [The studies](#ev-deadgreen)
 
@@ -1178,7 +1196,7 @@ Opened 31 October 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Does heat, on its own, push people to move within Asian countries, and where do they land?
 
-Opened 31 October 2026 · Advanced 1 December 2026: Over 21 years in rural Pakistan, heat stress increased long-term migration of men through lost income, while floods, which drew relief, did not; where people land is still not followed. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 31 October 2026 · Advanced 1 December 2026: Over 21 years in rural Pakistan, heat stress increased long-term migration of men through lost income, while floods, which drew relief, did not; where people land is still not followed. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Worst-case scenarios to 2050 that cover every climate driver together, not heat alone. [The studies](#ev-displacement)
 
@@ -1190,7 +1208,7 @@ Opened 31 October 2026 · Advanced 1 December 2026: Over 21 years in rural Pakis
 
 ### How large are uninsured losses from heat, and could money arranged in advance narrow the gap?
 
-Opened 31 October 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 31 October 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Figures for all natural catastrophes together, and a qualitative regional review. [The studies](#ev-protection)
 
@@ -1202,7 +1220,7 @@ Opened 31 October 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Which protections lower heat risks in pregnancy in South and Southeast Asia: rest and lighter work, cooler homes, antenatal advice, or cash that lets women stop work?
 
-Opened 1 November 2026 · Advanced 30 November 2026: In Thatta, Pakistan, heat-linked growth restriction was partly weaker among women given nutrition supplements before pregnancy, a first sign that nutrition can be part of protection. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 1 November 2026 · Advanced 30 November 2026: In Thatta, Pakistan, heat-linked growth restriction was partly weaker among women given nutrition supplements before pregnancy, a first sign that nutrition can be part of protection. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: A review of 70 studies in 27 countries, only seven of them low- or middle-income, and one cohort of 800 working women in Tamil Nadu; none tests what reduces the risk. [The studies](#ev-poverty)
 
@@ -1214,7 +1232,7 @@ Opened 1 November 2026 · Advanced 30 November 2026: In Thatta, Pakistan, heat-l
 
 ### How hot do labour wards and newborn units get in a heatwave, and what keeps them safe when the power fails?
 
-Opened 1 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 1 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: A WHO, UNICEF and UNFPA call to action that names heat among the risks to mothers and newborns, and no measurements from facilities in the region that we have found. [The studies](#ev-clinic)
 
@@ -1226,7 +1244,7 @@ Opened 1 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Beyond farm households in India, how does heat affect self-harm and suicide across South and Southeast Asia, and does income support in bad seasons reduce it?
 
-Opened 1 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 1 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: One national study of India over 47 years linking heat in the growing season to suicides through crop losses; little from cities or other countries. [The studies](#ev-farmdebt)
 
@@ -1238,7 +1256,7 @@ Opened 1 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Why is heat linked to more intimate partner violence in South Asia, and do income support, cooler homes or women’s groups weaken the link?
 
-Opened 1 November 2026 · Advanced 30 November 2026: Across 42 low- and middle-income countries, drought and extreme heat were associated with more reported partner violence; why, and what lowers it, is still untested. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 1 November 2026 · Advanced 30 November 2026: Across 42 low- and middle-income countries, drought and extreme heat were associated with more reported partner violence; why, and what lowers it, is still untested. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: A cross-sectional study of 194,871 women in India, Nepal and Pakistan, using yearly temperatures; it shows an association, not the reasons for it. [The studies](#ev-poverty)
 
@@ -1250,7 +1268,7 @@ Opened 1 November 2026 · Advanced 30 November 2026: Across 42 low- and middle-i
 
 ### How much does heat add to diarrhoea and undernutrition in young children in the region, and how much do safe water and oral rehydration offset it?
 
-Opened 1 November 2026 · Advanced 1 December 2026: In Metro Manila, deaths from severe diarrhoea were higher in the hottest weeks; the study did not measure water, sanitation or rehydration, so how much they offset the risk is still unknown. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 1 November 2026 · Advanced 1 December 2026: In Metro Manila, deaths from severe diarrhoea were higher in the hottest weeks; the study did not measure water, sanitation or rehydration, so how much they offset the risk is still unknown. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: A review of 26 studies finding about 7% more diarrhoea per 1 °C, uneven across regions and with signs of publication bias. [The studies](#ev-poverty)
 
@@ -1262,7 +1280,7 @@ Opened 1 November 2026 · Advanced 1 December 2026: In Metro Manila, deaths from
 
 ### Do heat warnings people can understand, with help to travel, get persons with disabilities and housebound older persons to care sooner?
 
-Opened 7 November 2026 · Advanced 30 November 2026: Reviews and interviews describe transport and inaccessible warnings as recurring barriers for persons with disabilities in disasters, and Persons with hearing disabilities relying on family to pass warnings on; none tests accessible warnings with help to travel in heat · Advanced 1 December 2026: In Rome, areas where a community programme kept in touch with isolated people over 80 had fewer excess deaths in heat waves than comparable areas; the comparison is ecological, not a trial. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026 · Advanced 30 November 2026: Reviews and interviews describe transport and inaccessible warnings as recurring barriers for persons with disabilities in disasters, and Persons with hearing disabilities relying on family to pass warnings on; none tests accessible warnings with help to travel in heat · Advanced 1 December 2026: In Rome, areas where a community programme kept in touch with isolated people over 80 had fewer excess deaths in heat waves than comparable areas; the comparison is ecological, not a trial. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Interviews in Bangladesh and Thailand describe barriers and reliance on family; no evaluation of a support package in the region. [The studies](#ev-clinic)
 
@@ -1274,7 +1292,7 @@ Opened 7 November 2026 · Advanced 30 November 2026: Reviews and interviews desc
 
 ### Does a practical cooling package for workers' dormitories improve sleep after hot shifts?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Migrant workers in Singapore link hot dormitories with poor sleep; no tested dormitory intervention in the region. [The studies](#ev-sleep)
 
@@ -1286,7 +1304,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Do reliable drinking water and planned breaks help school-age adolescents protect themselves from heat?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: A study of young adults aged 19 to 24 in Yogyakarta; younger adolescents were not included. [The studies](#ev-school)
 
@@ -1298,7 +1316,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### How does indoor heat affect health and care-seeking in the first weeks after birth?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Guidance in India covers breastfeeding and infant care in heat, but no study in the region measures postpartum heat outcomes. [The studies](#ev-clinic)
 
@@ -1310,7 +1328,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### What stops people without secure housing from using a nearby cool place during hot spells?
 
-Opened 7 November 2026 · Advanced 1 December 2026: Two hours in a cool room lowered older adults' core temperature, but most of the benefit faded on return to the heat; only about half of heat-vulnerable areas in New York State were within walking distance of a cooling centre. Neither study is about people without secure housing in Asia. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026 · Advanced 1 December 2026: Two hours in a cool room lowered older adults' core temperature, but most of the benefit faded on return to the heat; only about half of heat-vulnerable areas in New York State were within walking distance of a cooling centre. Neither study is about people without secure housing in Asia. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Research on people without secure housing in Nagpur and Delhi exists, but outcome evidence is thin. [The studies](#ev-displacement)
 
@@ -1322,7 +1340,7 @@ Opened 7 November 2026 · Advanced 1 December 2026: Two hours in a cool room low
 
 ### Which repeated heat exposures lead to kidney harm that lasts beyond the hot season?
 
-Opened 7 November 2026 · Advanced 30 November 2026: A Thai cohort linked prolonged self-reported heat at work with later kidney disease in men, while a review argues the case for heat as a cause is still thin; the question stays open. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026 · Advanced 30 November 2026: A Thai cohort linked prolonged self-reported heat at work with later kidney disease in men, while a review argues the case for heat as a cause is still thin; the question stays open. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Single tests in Tamil Nadu and self-reports in Thailand raise the concern; persistent harm and other causes are hard to separate, and heat alone does not explain Sri Lanka's kidney disease of unknown cause. [The studies](#ev-clinic)
 
@@ -1334,7 +1352,7 @@ Opened 7 November 2026 · Advanced 30 November 2026: A Thai cohort linked prolon
 
 ### When does borrowing for treatment and lost income in a heatwave leave debt outstanding after the season?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Worker accounts from Dhaka describe borrowing; repayment over time is rarely tracked. [The studies](#ev-debt)
 
@@ -1346,7 +1364,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Does a cooler night help people recover for the next day's work without adding costs they cannot afford?
 
-Opened 7 November 2026 · Advanced 1 December 2026: Sensors in 12 informal settlements in Makassar showed chronic heat stress inside homes that weather stations underestimated; sleep and next-day work were not measured · Advanced 21 December 2026: Monitors worn by older residents of a Kolkata slum recorded the hottest indoor air at night, and a global review links heat to poorer sleep; neither followed people into the next day's work · Advanced 22 December 2026: In Hong Kong the hottest nights are linked with more hospital stays in the days after; bedroom heat and next-day work were not measured. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026 · Advanced 1 December 2026: Sensors in 12 informal settlements in Makassar showed chronic heat stress inside homes that weather stations underestimated; sleep and next-day work were not measured · Advanced 21 December 2026: Monitors worn by older residents of a Kolkata slum recorded the hottest indoor air at night, and a global review links heat to poorer sleep; neither followed people into the next day's work · Advanced 22 December 2026: In Hong Kong the hottest nights are linked with more hospital stays in the days after; bedroom heat and next-day work were not measured. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Studies link heat with poorer sleep, and small roof comparisons measured daytime heat; the two have not been tested together in the region. [The studies](#ev-sleep)
 
@@ -1358,7 +1376,7 @@ Opened 7 November 2026 · Advanced 1 December 2026: Sensors in 12 informal settl
 
 ### How does heat shift unpaid care, housework and paid work done at home?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Surveys show heat getting in the way of housework and care competing with paid work, but little time accounting. [The studies](#ev-squeeze)
 
@@ -1370,7 +1388,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Does repeated heat at home affect babies' growth, once diet and infections are taken into account?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: A study in Bangladesh was found but its full text could not be checked, so no effect is shown on the map. [The studies](#ev-poverty)
 
@@ -1382,7 +1400,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### How much extra heat do people face when the power fails during a hot, low-water spell?
 
-Opened 7 November 2026 · Advanced 1 December 2026: After a typhoon cut power in hot weather in Tokyo, heat-illness ambulance transports about doubled for up to six days; a US model found a blackout during a heat wave more than doubled estimated heat deaths. Neither study is from a hot, low-water spell in South or Southeast Asia. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026 · Advanced 1 December 2026: After a typhoon cut power in hot weather in Tokyo, heat-illness ambulance transports about doubled for up to six days; a US model found a blackout during a heat wave more than doubled estimated heat deaths. Neither study is from a hot, low-water spell in South or Southeast Asia. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Utility accounts record supply limits, and cyclone research finds humid heat soon after storms; household heat during outages is rarely measured. [The studies](#ev-energywater)
 
@@ -1394,7 +1412,7 @@ Opened 7 November 2026 · Advanced 1 December 2026: After a typhoon cut power in
 
 ### Does one warning for heat and polluted air together protect people better than two separate warnings?
 
-Opened 7 November 2026 · Advanced 1 December 2026: A global model found days that are both hot and polluted becoming more frequent, with India carrying by far the largest burden among the most affected countries; it does not test whether one joint warning protects people better. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026 · Advanced 1 December 2026: A global model found days that are both hot and polluted becoming more frequent, with India carrying by far the largest burden among the most affected countries; it does not test whether one joint warning protects people better. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Thai research finds pollution more deadly on hot days, but heat and pollution do not always peak together. [The studies](#ev-clinic)
 
@@ -1406,7 +1424,7 @@ Opened 7 November 2026 · Advanced 1 December 2026: A global model found days th
 
 ### Do learning spaces built for storms and heat together keep more children learning through both?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Cox's Bazar has a rebuilt centre with fans and solar backup, without a comparison of heat or attendance. [The studies](#ev-school)
 
@@ -1418,7 +1436,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Can cooling for staff reduce heat strain while keeping infection protection in place?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Health workers reported heat symptoms in protective clothing, and a small test found an iced drink improved comfort. [The studies](#ev-clinic)
 
@@ -1430,7 +1448,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Do heat and later floods leave the same households less able to recover than either alone?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Pakistan's 2022 assessment records food pressures building from heat to floods, but not for the same households. [The studies](#ev-poverty)
 
@@ -1442,7 +1460,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Does keeping soils moist lower afternoon heat without raising the humid heat that farmworkers feel?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Research on India's 2015 heatwave links drying soils to the heat, and irrigation research shows cooler but more humid air. [The studies](#ev-soil)
 
@@ -1454,7 +1472,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Do earnings lost or health costs paid in a heatwave make cooling harder to afford the next season?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Income shapes which cooling households own, but the steps from lost earnings to debt to less cooling are not tracked. [The studies](#ev-energypoverty)
 
@@ -1466,7 +1484,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Does moving air conditioner condensers lower street heat and later electricity use in real neighbourhoods?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: A model of Rajkot city blocks suggests it could; it has not been tested in occupied buildings. [The studies](#ev-cooling)
 
@@ -1478,7 +1496,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Does a hot, short night raise the next day's heat strain during ordinary work?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Small laboratory studies found no overall rise after short sleep, but they did not test long humid workdays. [The studies](#ev-sleep)
 
@@ -1490,7 +1508,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### How well do national estimates of work lost to heat describe workers on the Maldives' outer islands?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: A national model with stated limits on local data and on assumptions about workers. [The studies](#ev-poverty)
 
@@ -1502,7 +1520,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Do heat symptoms and clinic visits differ between lowland, hill and highland settlements?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Nepal has workplace measurements in the Tarai and studies of warming by altitude, but no linked comparison. [The studies](#ev-clinic)
 
@@ -1514,7 +1532,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### How many heat-related clinic visits can a linked reporting pilot find where national profiles leave the field empty?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Timor-Leste's profile leaves heat-related deaths and illness unspecified, alongside an approved health adaptation plan. [The studies](#ev-invisible)
 
@@ -1526,7 +1544,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Does cooling matched to local heat reduce strain in homes without adding bills people cannot afford?
 
-Opened 7 November 2026 · Advanced 21 December 2026: A 72-hour test in lived-in Indonesian homes measured about 1.5°C from foil under the roof; strain, sleep and bills were not measured. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026 · Advanced 21 December 2026: A 72-hour test in lived-in Indonesian homes measured about 1.5°C from foil under the roof; strain, sleep and bills were not measured. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Short laboratory trials show fans help in some conditions and not others; there is no household evidence in the region. [The studies](#ev-energypoverty)
 
@@ -1540,7 +1558,7 @@ Opened 7 November 2026 · Advanced 21 December 2026: A 72-hour test in lived-in 
 
 ### Does pay-per-use cold storage cut food losses and leave producers better off after fees?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: A pilot in Muzaffarpur, India, offered pay-per-use storage; its outcomes have not been independently checked. [The studies](#ev-farmdebt)
 
@@ -1552,7 +1570,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### How long does protection last after people leave a cooling space?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: A review found only short-lived benefits in simulations and no real-world health outcomes for users. [The studies](#ev-clinic)
 
@@ -1564,7 +1582,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Can heat plans, budgets and cooling spaces keep running through a heatwave longer than any on record?
 
-Opened 16 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 16 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: A 2026 modelling study projects that some future heatwaves in India and Pakistan could outlast the 2019 heatwave, the region’s reference event, even with low emissions. A 2025 study projects that far more people in Southeast Asia could face a week or more of extreme humid heat stress. [The studies](#ev-reactive)
 
@@ -1576,7 +1594,7 @@ Opened 16 November 2026. [How the commons is growing](https://beattheheat.asia/g
 
 ### How many people in South and Southeast Asia rely on electricity for medical or assistive devices, and what keeps them safe when power fails in a heat wave?
 
-Opened 30 November 2026 · Advanced 1 December 2026: In Florida, nursing home residents who lost power after a hurricane had higher odds of dying within a week and a month; how many people in the region rely on powered devices is still not counted. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 30 November 2026 · Advanced 1 December 2026: In Florida, nursing home residents who lost power after a hurricane had higher odds of dying within a week and a month; how many people in the region rely on powered devices is still not counted. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Studies in the United States link long outages with extreme weather and map electricity-dependent medical equipment; no count or register was found for any country in the region. [The studies](#ev-energywater)
 
@@ -1588,7 +1606,7 @@ Opened 30 November 2026 · Advanced 1 December 2026: In Florida, nursing home re
 
 ### Do heat illness and death records in the region record disability, and what changes when they use the Washington Group questions?
 
-Opened 30 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 30 November 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: South Korean records show higher heat-illness risk for registered persons with disabilities; rapid surveys during the pandemic rarely used standard disability questions; no record in the region was found that counts disability in heat. [The studies](#ev-invisible)
 
@@ -1600,7 +1618,7 @@ Opened 30 November 2026. [How the commons is growing](https://beattheheat.asia/g
 
 ### Have heat action plans beyond Ahmedabad changed how many people fall ill or die in hot weather?
 
-Opened 5 December 2026 · Advanced 22 December 2026: Evaluations outside South Asia disagree: a modelled comparison across Europe links plans with fewer deaths, while studies in Germany, South Korea and the United States found no overall change; none was made in another Indian city. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 5 December 2026 · Advanced 22 December 2026: Evaluations outside South Asia disagree: a modelled comparison across Europe links plans with fewer deaths, while studies in Germany, South Korea and the United States found no overall change; none was made in another Indian city. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: An evaluation of Ahmedabad's first heat action plan found fewer all-cause deaths on hot days after it began. A 2025 study of eight Indian cities' plans found heat framed mainly as a short disaster event, a framing its authors see as a barrier to plans that answer local conditions; no comparable health evaluation was found for those cities. [The studies](#ev-reactive)
 
@@ -1612,7 +1630,7 @@ Opened 5 December 2026 · Advanced 22 December 2026: Evaluations outside South A
 
 ### Which measures in heat action plans were designed for heat, and do they reach the people most exposed more than measures folded in from other programmes?
 
-Opened 5 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 5 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: A 2026 analysis by NRDC India argues that most plans lean on heat-incidental measures, such as tree planting, water kiosks and shade built for other reasons, rather than measures designed around who bears the heat. No study comparing who each kind reaches was found. [The studies](#ev-reactive)
 
@@ -1624,7 +1642,7 @@ Opened 5 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### How well do cool roofs keep their reflectance after two or more monsoons in South and Southeast Asia?
 
-Opened 6 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 6 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Laboratory ratings and short field trials; studies of how coatings age come mostly from other climates. [The studies](#ev-cooling)
 
@@ -1636,7 +1654,7 @@ Opened 6 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### What do sellers earn on lower-efficiency air conditioners compared with higher-efficiency ones, and how does that shape what buyers are offered?
 
-Opened 6 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 6 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Market sales data by efficiency; dealer margins and commissions are not published. [The studies](#ev-cooling)
 
@@ -1648,7 +1666,7 @@ Opened 6 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### How much refrigerant escapes from air conditioners during informal servicing?
 
-Opened 6 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 6 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Estimates from technician surveys and modelled leak rates, not field measurement. [The studies](#ev-cooling)
 
@@ -1660,7 +1678,7 @@ Opened 6 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Are smallholders in Southeast Asia growing heat-tolerant rice, and what helps or holds back adoption?
 
-Opened 6 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 6 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Breeding trials and variety releases; few records of what smallholders actually plant, or why. [The studies](#ev-farmdebt)
 
@@ -1672,7 +1690,7 @@ Opened 6 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### How much heat-related public spending reaches informal and outdoor workers and tenants in informal settlements, and through which budget lines?
 
-Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Climate budget tags, disaster fund records and audits; none read here counts spending by who it reaches. [The studies](#ev-protection)
 
@@ -1684,7 +1702,7 @@ Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### How do hot months change repayment for small borrowers, told apart from elections, debt levels and other pressures?
 
-Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Industry reviews and rating notes name heat beside other factors; none read here separates heat's share. [The studies](#ev-debt)
 
@@ -1696,7 +1714,7 @@ Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### When cooling is financed for one building or site, what happens to heat and evening power demand in the streets and homes around it?
 
-Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Project records count cooling delivered on site; effects beyond the site are not measured in the documents read. [The studies](#ev-cooling)
 
@@ -1708,7 +1726,7 @@ Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### When power fails in a heatwave, which household services stop first, such as fans, medicine cold chains and water pumps, and for how long?
 
-Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Security assessments model failures between infrastructure systems; household effects are described only in general. [The studies](#ev-energywater)
 
@@ -1720,7 +1738,7 @@ Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### How much heat illness at work is recorded as heat illness in company and injury reports?
 
-Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Reporting formats count injuries by kind and severity, not by cause. [The studies](#ev-invisible)
 
@@ -1732,7 +1750,7 @@ Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Where a district's count of days over 40 °C has risen, do its heat action plan's triggers and budget lines move with it at the next revision?
 
-Opened 12 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 12 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: District counts from a gridded record checked against India Meteorological Department's own; plans in the archive with their editions; few records of how a plan's triggers were set. [The studies](#ev-reactive)
 
@@ -1744,7 +1762,7 @@ Opened 12 December 2026. [How the commons is growing](https://beattheheat.asia/g
 
 ### Where a national heat plan names who holds each lever, do warnings turn into action faster than where holders are not named?
 
-Opened 9 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 9 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Plans, guidelines and advisories that name holders; few accounts of what each holder did in a real heat season. [The studies](#ev-reactive)
 
@@ -1756,7 +1774,7 @@ Opened 9 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### When a grant pays to build a heat protection, which budget line keeps it running once the grant ends?
 
-Opened 11 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 11 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Rules on what national disaster funds can pay for; few accounts of which public budget paid the running costs in the years after. [The studies](#ev-reactive)
 
@@ -1768,7 +1786,7 @@ Opened 11 December 2026. [How the commons is growing](https://beattheheat.asia/g
 
 ### Do the unit costs in published public contracts help city teams set a realistic range for a heat action, or do local conditions outweigh them?
 
-Opened 11 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 11 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Awarded contracts in a few open contracting feeds; no account of how teams used them when costing a plan. [The studies](#ev-reactive)
 
@@ -1780,7 +1798,7 @@ Opened 11 December 2026. [How the commons is growing](https://beattheheat.asia/g
 
 ### Where rest in heat is paid, do workers take more of it than where it is not?
 
-Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Laws and guidance; few studies of the rest workers actually take. [The studies](#ev-squeeze)
 
@@ -1792,7 +1810,7 @@ Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### When company CSR money pays for heat protection, does anyone keep it running once the CSR period ends?
 
-Opened 9 December 2026 · Opened 10 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 9 December 2026 · Opened 10 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Rules on what CSR can fund; few published accounts of what happens to the protection afterwards. [The studies](#ev-squeeze)
 
@@ -1804,7 +1822,7 @@ Opened 9 December 2026 · Opened 10 December 2026. [How the commons is growing](
 
 ### Does heat strain build up over a run of hot work days and nights at home, and what lets people recover?
 
-Opened 21 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 21 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Five closely controlled studies saw no build-up in body temperature or heart rate over consecutive work days; none followed sleep, care work, illness or pay. [The studies](#ev-sleep)
 
@@ -1816,13 +1834,25 @@ Opened 21 December 2026. [How the commons is growing](https://beattheheat.asia/g
 
 ### When a new sowing date or seed saves a crop from heat, what happens to the people who work that season?
 
-Opened 21 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 21 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
 
 **What we have**: Studies in Bihar and Nepal's Terai record better yields; neither records the hours, heat or pay of the people weeding and harvesting. [The studies](#ev-farmdebt)
 
 **What could answer it (our suggestion)**: Add three questions to a yield trial: who worked, at what hours, and what they earned, for the old calendar and the new one.
 
 **Scale**: Illustrative: two villages and two seasons, alongside a trial that already measures yield.
+
+- The reactive-spending loop · Uncertain
+
+### What do heat plans and warnings change for people in Africa, the Middle East and Latin America?
+
+Opened 29 December 2026. [How the commons is growing](https://commonshade.asia/growing/)
+
+**What we have**: In that search, no study from these regions measured what a plan or a warning changed in deaths or illness. A 2022 review of evaluations and a 2026 report on G20 and BRICS countries both name evaluation in low- and middle-income countries as a gap. The search read English-language records only, so studies it did not reach may exist. [The studies](#ev-reactive)
+
+**What could answer it (our suggestion)**: Compare illness, ambulance calls and deaths on hot days with and without a warning in one city, using records that a health department already keeps.
+
+**Scale**: Illustrative: one city, three to five hot seasons of existing records
 
 - The reactive-spending loop · Uncertain
 
@@ -1834,13 +1864,13 @@ Opened 21 December 2026. [How the commons is growing](https://beattheheat.asia/g
 
 **Scale**: Five to eight pilots, two years
 
-Know of a study that answers one of these, or a better question? [Tell us](https://beattheheat.asia/corrections/), and we will add it with credit.
+Know of a study that answers one of these, or a better question? [Tell us](https://commonshade.asia/corrections/), and we will add it with credit.
 
 ## The weekly evidence review
 
 This map keeps growing. Each week, a harvest asks open research services for new studies on heat and health, passive cooling and heat finance in South and Southeast Asia: Europe PMC (which includes PubMed and preprints), Crossref (including SSRN, World Bank and ADB papers), arXiv, OpenAlex (including university repositories), the World Bank’s document library and WHO’s repository. Studies set in the region that report new data are queued, with their sample size, place, climate zone, effect size, unit cost and shortcomings copied from the abstract where the abstract states them.
 
-Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 154 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
+Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 160 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
 
 - **[Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India](https://europepmc.org/article/MED/43182658)** Peer-reviewed study · Kolkata, India · [The invisible-deaths loop](#ev-invisible) · 2026-W52
 - **[Physiological strain and hydration responses to occupational heat exposure among male brick molders in eastern India](https://doi.org/10.1080/15459624.2026.2763468)** Peer-reviewed study · Nadia, Murshidabad and Hooghly, West Bengal, India · [The poverty–heat trap](#ev-poverty) · 2026-W52
@@ -1848,8 +1878,8 @@ Nothing reaches this map until a reviewer has read the study, written its findin
 - **[Too Hot to Slow Down: Extreme Heat, Working Hours, and Constrained Adaptation in Punjab, Pakistan](https://doi.org/10.1007/s41885-026-00220-z)** Peer-reviewed study · 30 districts of Punjab, Pakistan · [The poverty–heat trap](#ev-poverty) · 2026-W48
 - **[Ambient temperature and non-communicable disease presentations and mortality in a Pakistani ED](https://pmc.ncbi.nlm.nih.gov/articles/PMC13742321/)** Peer-reviewed study · One emergency department, Karachi, Pakistan · [The overwhelmed-clinic loop](#ev-clinic) · 2026-W47
 - **[Data-driven estimation of the onset of heat-related mortality in five Indian cities](https://doi.org/10.64898/2026.11.08.26367540)** Preprint, awaiting review by other researchers · Ahmedabad, Chennai, Delhi, Kolkata and Mumbai, India · [The invisible-deaths loop](#ev-invisible) · 2026-W47
-- **[Economic evaluation of adaptation interventions to reduce the adverse health effects of temperature extremes: a systematic review](https://doi.org/10.1186/s13561-026-00840-x)** Peer-reviewed study · Many countries (17 evaluations) · [The reactive-spending loop](#ev-reactive) · 2026-12-study-updates
-- **[A systematic review of ambient heat and sleep in a warming climate](https://doi.org/10.1016/j.smrv.2024.101915)** Peer-reviewed study · Worldwide · [The sleepless-nights loop](#ev-sleep) · 2026-12-study-updates
+- **[The unjust climate: measuring the impacts of climate change on rural poor, women and youth](https://www.fao.org/3/cc9680en/cc9680en.pdf)** Working paper or research report · Rural areas of 24 low- and middle-income countries · [The poverty–heat trap](#ev-poverty) · 2026-12-urban-heat-originals
+- **[An assessment of heat action plans: global standards, good practices and partnerships](https://heathealth.info/wp-content/uploads/Assessment-of-Heat-Action-Plans-3.pdf)** Working paper or research report · Australia, Canada, France, India, the United Kingdom and the United States · [The reactive-spending loop](#ev-reactive) · 2026-12-urban-heat-originals
 
 ## AIDMI's heat issues: a practitioner series beside the studies
 
@@ -1885,7 +1915,7 @@ How often the 23 issues return to each topic, by keyword: Heat action plans (20)
 - **[Issue 174: Rising Risk of Heatwaves in Asia](https://aidmi.org/rising-risk-of-heat-waves-in-india/)** October 2018 · India, South Asia · Outdoor workers, Farmers and rural households, Children and schools
 - **[Issue 132: Local Level Planning to Cope with Heatwaves in India](https://aidmi.org/local-level-planning-to-cope-with-heat-waves-in-india/)** June 2015 · India, Ahmedabad · Children and schools, Outdoor workers, Informal settlements
 
-Each issue's description and quotes, with pages: [Sources and references](https://beattheheat.asia/sources/#aidmi) · The index as data: [aidmi_heat_corpus_kg.json](https://beattheheat.asia/data/static/aidmi_heat_corpus_kg.json) (JSON). The issues are copyright AIDMI and stay on aidmi.org. Titles, descriptions and quotes are AIDMI's words, quoted with credit, and are not covered by Common Shade's CC BY licence; the index itself (fields, tags and structure) is shared under CC BY 4.0. Credit AIDMI and link the issue whenever a record is used.
+Each issue's description and quotes, with pages: [Sources and references](https://commonshade.asia/sources/#aidmi) · The index as data: [aidmi_heat_corpus_kg.json](https://commonshade.asia/data/static/aidmi_heat_corpus_kg.json) (JSON). The issues are copyright AIDMI and stay on aidmi.org. Titles, descriptions and quotes are AIDMI's words, quoted with credit, and are not covered by Common Shade's CC BY licence; the index itself (fields, tags and structure) is shared under CC BY 4.0. Credit AIDMI and link the issue whenever a record is used.
 
 ## How we graded
 
@@ -1897,11 +1927,11 @@ Each issue's description and quotes, with pages: [Sources and references](https:
 
 - **Read by a person before it counts**Fields copied automatically from abstracts are suggestions for the reviewer. Only what a reviewer has checked and signed off is shown, and a preprint is labelled as awaiting review by other researchers.
 
-- **Open to correction**If a study is missing or graded wrongly, [please tell us](https://beattheheat.asia/corrections/).
+- **Open to correction**If a study is missing or graded wrongly, [please tell us](https://commonshade.asia/corrections/).
 
 ## What the evidence connects
 
-About [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/)
+About [Public shade structures, sails and market/queue canopies](https://commonshade.asia/solutions/passive_public_shade_structures/)
 
 ### The record's evidence rests on one field trial in Pathum Thani, Thailand, comparing trial shade structures built to imitate street market shelters with tree canopies.
 
@@ -1909,17 +1939,17 @@ Compared with the unshaded condition, the reduction in mean radiant temperature 
 
 **What it does not show.** One place, two seasons, 2 m by 2 m trial canopies on a parking lot (the record's own limitation), not a working market; not a general result.
 
-Two seasons of the field trial, as the study reports. Source: [A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate](https://www.mdpi.com/2071-1050/14/8/4653), Sustainability (MDPI), 2022; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-m01/).
+Two seasons of the field trial, as the study reports. Source: [A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate](https://www.mdpi.com/2071-1050/14/8/4653), Sustainability (MDPI), 2022; abstract. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/ev4a-m01/).
 
-What would this mean in a working market? [Heat in markets and street vending](https://beattheheat.asia/market-heat/)
+What would this mean in a working market? [Heat in markets and street vending](https://commonshade.asia/market-heat/)
 
 ### The Bangladesh Red Crescent Society activated its Heatwave Early Action Protocol EAP2023BD05 for Dhaka city on 21 April 2024 (IFRC operation MDRBD032).
 
 **What it does not show.** A record of one activation of a pre-established protocol. It does not establish what was delivered, that people received it, any protective action taken, a measured outcome, the original financing institution, or that the Society runs a standing heat forecasting or warning service.
 
-21 April 2024 (the trigger date in the activation notice). Source: [Bangladesh: Heatwave Early Action Protocol activation (EAP2023BD05, MDRBD032), 21 April 2024](https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa), IFRC and Bangladesh Red Crescent Society, 2024; activation notice: header table (EAP №, Operation №, Trigger date) and the activation overview. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-b02/).
+21 April 2024 (the trigger date in the activation notice). Source: [Bangladesh: Heatwave Early Action Protocol activation (EAP2023BD05, MDRBD032), 21 April 2024](https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa), IFRC and Bangladesh Red Crescent Society, 2024; activation notice: header table (EAP №, Operation №, Trigger date) and the activation overview. [How this statement is recorded](https://commonshade.asia/evidence/heat-taxonomy/assertion/ev4a-b02/).
 
-After a warning, who does what, and by when? [Follow a warning from alert to action](https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when)
+After a warning, who does what, and by when? [Follow a warning from alert to action](https://commonshade.asia/plan/investment/warnings/#who-does-what-by-when)
 
 ---
-Human edition: https://beattheheat.asia/evidence-map/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/evidence-map/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

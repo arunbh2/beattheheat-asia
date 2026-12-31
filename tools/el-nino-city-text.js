@@ -1,5 +1,5 @@
 // "Preparing for El Niño here": a section on the city pages of Akola, Nanded and Jalgaon (Maharashtra's dry interior),
-// added with them on 6 December 2026 (briefs/three-cities-el-nino-news-prompt.md). One module holds the words for the
+// added with them on 6 December 2026. One module holds the words for the
 // city page and llms-full.txt, so the two never differ.
 // - The outlook comes from the shared record (tools/enso-outlook.js facts()), never typed here.
 // - Shared lines rest on claims confirmed by the El Niño batches (research/2026-11/el-nino-cities, enso-asia, enso-update).

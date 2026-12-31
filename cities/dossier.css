@@ -1,17 +1,14 @@
-/* The city dossier (December 2026, the owner's request): hero with the live card beside it, a rail of the sections a
-   city has (220px, sticky) beside a reading column of at most 760px on desktop, a bar of jump pills under the header
-   on phones and tablets. Built by tools/build-static.js and tools/city-dossier.js. Plain CSS, no images. */
-/* fallbacks sized to the web fonts, so text does not move when they arrive (city pages do not load styles.css) */
+/* The city dossier (docs/stylesheet-notes.md, note 14) */
 @font-face { font-family: "Anton fallback"; src: local("Arial"), local("ArialMT"), local("Roboto"), local("Roboto-Regular"), local("Liberation Sans"), local("Helvetica"); size-adjust: 72.5%; }
 @font-face { font-family: "Hanken fallback"; src: local("Arial"), local("ArialMT"), local("Roboto"), local("Roboto-Regular"), local("Liberation Sans"), local("Helvetica"); size-adjust: 102%; }
 :root {
-  /* city pages do not load styles.css, so the tokens they use are set here with the same values */
   --ink: #16202B; --orange: #F26430; --amber: #F5A623; --canvas: #FAF7F2; --white: #FFFFFF; --line: #E6DFD4;
   --grey-500: #5E6570; --grey-700: #39424D; --ev-teal: #1D6E64; --break-50: #E8F3EB; --sand-50: #F7F0E6;
   --font-display: "Anton", "Anton fallback", "Impact", "Arial Narrow", sans-serif;
   --font-body: "Hanken Grotesk", "Hanken fallback", "Segoe UI", Roboto, Arial, sans-serif;
   --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
   --r-sm: 10px; --r-md: 14px; --r-lg: 22px;
+  --ease-out: cubic-bezier(.16,1,.3,1); --t-press: .1s; --t-quick: .16s;
   --pad-compact: 12px 14px; --pad-std: 16px 18px; --pad-roomy: 20px 22px;
   --fs-12: .75rem; --fs-14: .875rem; --fs-16: 1rem; --fs-18: 1.125rem; --fs-22: 1.375rem; --fs-28: 1.75rem;
   --fs-display: clamp(2.6rem, 1.7rem + 3.4vw, 4.5rem); --label-track: .08em;
@@ -21,7 +18,6 @@
 main.dz-main { max-width: 1400px; box-sizing: border-box; padding: 0 var(--gutter, 20px); }
 body:has(.dz-main) .csn__crumbs { display: none; }
 
-/* hero */
 .dz-hero { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-5); padding: var(--sp-5) 0 var(--sp-6); border-bottom: 1px solid var(--line); }
 .dz-crumb ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 0; font-size: var(--fs-14); line-height: 1.4; color: var(--grey-700); }
 .dz-crumb li + li::before { content: "›"; margin: 0 8px; color: var(--grey-500); }
@@ -36,12 +32,28 @@ body:has(.dz-main) .csn__crumbs { display: none; }
 .dz-sum { font-family: var(--font-serif); font-size: var(--fs-18); line-height: 1.55; color: var(--ink); max-width: 62ch; margin: var(--sp-4) 0 var(--sp-3); }
 .dz-fact { font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); margin: 0 0 var(--sp-4); }
 .dz-btns { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) var(--sp-4); margin: 0 0 var(--sp-4); }
-.dz-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 18px; border-radius: 999px; border: 1px solid var(--ink); background: var(--white); color: var(--ink); font-weight: 700; font-size: var(--fs-16); line-height: 1.4; text-decoration: none; }
 .dz-link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: var(--ink); font-weight: 700; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .dz-link svg { width: 16px; height: 16px; }
-.dz-btn svg { width: 16px; height: 16px; }
+/* >> small button: tools/build-ui.js */
+.dz-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; box-sizing: border-box; max-width: 100%; min-height: 44px; padding: 8px 16px; border: 1px solid var(--ink); border-radius: var(--r-lg); background: var(--white); color: var(--ink);
+  font-family: inherit; font-size: var(--fs-14); font-weight: 700; line-height: 1.4; text-decoration: none; overflow-wrap: break-word; cursor: pointer; touch-action: manipulation;
+}
+.dz-btn[aria-pressed="true"] { background: var(--ink); color: var(--white); }
+.dz-btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.dz-btn:disabled { opacity: .5; cursor: not-allowed; }
+.dz-btn[hidden] { display: none !important; }
 .dz-btn--go { background: var(--orange); border-color: var(--orange); }
-.dz-btn:hover { border-color: var(--orange); }
+@media (hover: hover) and (pointer: fine) {
+  .dz-btn:not([aria-pressed="true"], :disabled):hover { background: var(--sand-50); }
+  .dz-btn--go:not(:disabled):hover { background: var(--ink); border-color: var(--ink); color: var(--canvas); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .dz-btn { transition: background-color var(--t-quick) var(--ease-out), color var(--t-quick) var(--ease-out), transform var(--t-press) var(--ease-out); }
+  .dz-btn:active:not(:disabled) { transform: scale(.97); }
+}
+/* << */
+.dz-btn svg { width: 16px; height: 16px; }
 figure.dz-media { margin: 0 0 var(--sp-4); max-width: 360px; padding: var(--pad-compact); background: var(--sand-50); border: 1px solid var(--line); border-radius: var(--r-md); }
 .dz-media video { border-radius: var(--r-sm); }
 .dz-hero__r .ch { min-height: 15rem; background: none; border: 0; border-top: 1px solid var(--ink); border-radius: 0; padding-left: 0; padding-right: 0; }
@@ -50,9 +62,7 @@ figure.dz-media { margin: 0 0 var(--sp-4); max-width: 360px; padding: var(--pad-
   .dz-hero { grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: var(--sp-7); align-items: start; }
 }
 
-/* rail and reading column */
 .dz-body { display: block; }
-/* "On this page": one native disclosure under the header on phones and tablets, an open rail from 1024px */
 .dz-toc { position: sticky; top: var(--dz-top, 64px); z-index: 5; margin: 0 calc(-1 * var(--gutter, 20px)); padding: 0 var(--gutter, 20px); background: var(--canvas); border-bottom: 1px solid var(--line); }
 .dz-toc > summary { min-height: 44px; display: flex; align-items: center; gap: var(--sp-2); font-size: var(--fs-16); font-weight: 700; line-height: 1.4; cursor: pointer; list-style: none; }
 .dz-toc > summary::-webkit-details-marker { display: none; }
@@ -74,7 +84,6 @@ figure.dz-media { margin: 0 0 var(--sp-4); max-width: 360px; padding: var(--pad-
   .dz-rail a[aria-current="true"] { border-left-color: var(--orange); }
   .dz-rail a[aria-current="true"]::before { content: none; }
 }
-/* plan status: the pill links to the plan section; a state-level plan that covers the city is named beside it */
 .dz-plan { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) var(--sp-3); margin: 0; }
 a.dz-pill { min-height: 32px; text-decoration: none; position: relative; }
 a.dz-pill::after { content: ""; position: absolute; inset: -6px -4px; }
@@ -83,7 +92,6 @@ a.dz-pill::after { content: ""; position: absolute; inset: -6px -4px; }
 .dz-col { min-width: 0; max-width: 760px; }
 .dz-main [id] { scroll-margin-top: calc(var(--dz-top, 64px) + 64px); }
 
-/* sections: a hairline rule, section heads in the display face */
 .dz-col h2 { font-family: var(--font-display); font-weight: 400; font-size: var(--fs-28); line-height: 1.15; border-top: 1px solid var(--line); padding-top: var(--sp-5); margin: var(--sp-7) 0 var(--sp-3); }
 .dz-col .cs-card h2, .dz-col .cs-panel h2, .dz-col .hub-h, .dz-col .dz-gaps h2 { border-top: 0; padding-top: 0; margin-top: 4px; }
 .dz-col .cs-card, .dz-col .cs-panel, .dz-col .hub { margin: var(--sp-6) 0; }
@@ -93,7 +101,6 @@ a.dz-pill::after { content: ""; position: absolute; inset: -6px -4px; }
 .dz-col p, .dz-col li { font-size: var(--fs-16); line-height: 1.55; }
 .dz-col .meta, .dz-col .src, .dz-col .sol-note { font-size: var(--fs-14); line-height: 1.5; color: var(--grey-500); }
 
-/* key figures: label, value and unit, caveat, each in its own line */
 .dz-kpis { list-style: none; margin: var(--sp-3) 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-3); }
 .dz-kpi { display: flex; flex-direction: column; gap: 4px; margin: 0; padding: var(--pad-compact); background: var(--sand-50); border: 1px solid var(--line); border-radius: var(--r-md); }
 .dz-kpi__i { display: block; color: var(--ev-teal); margin-bottom: var(--sp-2); }
@@ -107,7 +114,6 @@ a.dz-pill::after { content: ""; position: absolute; inset: -6px -4px; }
 .dz-tags summary { cursor: pointer; font-weight: 700; min-height: 24px; }
 .dz-tags code { font-size: var(--fs-14); }
 
-/* the atlas table: labels left, figures right, bars beside them */
 .dz-col .br-table { width: 100%; font-variant-numeric: tabular-nums; }
 .dz-col .br-table th, .dz-col .br-table td { padding: 8px 10px 8px 0; border-top: 1px solid var(--line); vertical-align: top; }
 .dz-col .br-table th[scope="row"], .dz-col .br-table thead th:first-child { text-align: left; }
@@ -117,7 +123,6 @@ a.dz-pill::after { content: ""; position: absolute; inset: -6px -4px; }
 .iha-key__o, .iha-key__p { display: inline-block; width: 14px; height: 8px; border-radius: 2px; background: var(--grey-500); vertical-align: middle; }
 .iha-key__p { background: var(--orange); }
 
-/* vicious cycles as flow cards */
 .dz-cycles { display: grid; gap: var(--sp-4); }
 .dz-cycle { padding: var(--pad-std); background: var(--white); border: 1px solid var(--line); border-radius: var(--r-md); }
 .dz-cycle h3 { font-size: var(--fs-18); line-height: 1.15; margin: 0 0 var(--sp-3); }
@@ -128,7 +133,6 @@ a.dz-pill::after { content: ""; position: absolute; inset: -6px -4px; }
 .dz-break { margin: 0 0 var(--sp-2); font-size: var(--fs-14); line-height: 1.5; }
 .dz-break__k { display: inline-block; padding: 2px 8px; border-radius: 999px; background: #FDEDE6; color: var(--ember-deep); border: 1px solid var(--orange); font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; }
 
-/* options linked to the evidence (Phase 3): one row per documented cycle, the city's own reason, at most three options */
 .dz-opts .cs-note { margin: var(--sp-3) 0; background: var(--sand-50); border: 1px solid var(--line); border-radius: var(--r-sm); padding: var(--pad-compact); font-size: var(--fs-14); line-height: 1.5; }
 .dz-opts__lede { max-width: 66ch; }
 .dz-opt { margin: var(--sp-3) 0; background: var(--white); border: 1px solid var(--line); border-radius: var(--r-sm); padding: var(--pad-std); }
@@ -141,7 +145,6 @@ a.dz-pill::after { content: ""; position: absolute; inset: -6px -4px; }
 .dz-opt__go a, .dz-opts__more a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
 .dz-opts__more { display: flex; flex-wrap: wrap; gap: 0 var(--sp-2); align-items: center; }
 
-/* what is still missing, and the sources */
 .dz-col .dz-gaps { background: var(--sand-50); border: 1px solid var(--line); border-radius: var(--r-lg); padding: var(--pad-roomy); }
 .dz-gaps ul { padding-left: 20px; }
 .dz-gaps__ask a { font-weight: 700; }
@@ -153,11 +156,8 @@ a.dz-pill::after { content: ""; position: absolute; inset: -6px -4px; }
 @media (prefers-reduced-motion: no-preference) { html:has(.dz-main) { scroll-behavior: smooth; } }
 @media print { .dz-toc, .dz-rail, .dz-media, .dz-btns { display: none; } .dz-body { display: block; } }
 
-/* the table's hidden reasons stay inside its scrolling box */
 .dz-main .br-tablewrap { position: relative; }
-/* Phase 2 page templates: the same 3px ink focus ring as the other template pages. */
 .dz-main :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
-/* What should we check here? (Phase 5.4, tools/build-field-check.js) on city pages */
 .fc-map__cols { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
 .fc-map h3 { font-size: 1.125rem; line-height: 1.15; margin: 0 0 8px; }
 .fc-list { padding-left: 1.15em; line-height: 1.55; margin: 0; }

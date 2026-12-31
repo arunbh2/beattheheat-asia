@@ -1,6 +1,6 @@
 Title: Heat-resilient municipal markets · The Heat Finance Lab
-Address: https://beattheheat.asia/fund/heat-finance-lab/cases/market/
-Updated: 2026-12-22
+Address: https://commonshade.asia/fund/heat-finance-lab/cases/market/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Who will pay to keep it working next summer? An illustrative teaching case with invented figures: the setting, the model, stress tests, ways to pay and who carries the cost.
@@ -15,7 +15,7 @@ Educational pilot. No independent professional review has taken place yet. Educa
 
 Illustrative practice · Fictional setting. Every figure is an invented exercise.
 
-[Open this case in the workspace](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=market) [Download its files](https://beattheheat.asia/fund/heat-finance-lab/downloads/#market)
+[Open this case in the workspace](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=market) [Download its files](https://commonshade.asia/fund/heat-finance-lab/downloads/#market)
 
 ## The case in brief
 
@@ -152,7 +152,7 @@ Capital costs 25% over budget | −2,218,688 | 60,000 |
 Maintenance dispute: stewards stop | −2,158,250 | 120,000 |
 Paid stewardship, higher repairs and a 25% capital overrun | −2,673,857 | 174,000 |
 
-- **Budget instalment six months late.** A timing shock: the annual total is unchanged. [Try it in the workspace's month-by-month cash view.](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=market)
+- **Budget instalment six months late.** A timing shock: the annual total is unchanged. [Try it in the workspace's month-by-month cash view.](https://commonshade.asia/fund/heat-finance-lab/workspace/?case=market)
 
 **Reverse stress:** What operations budget closes the annual gap with paid stewards? 240,000 INR
 
@@ -208,9 +208,9 @@ Move the case to a shaded transit interchange. Passengers replace vendors, the t
 
 ## Where to go next
 
-- What are the options for shading a stall?[Compare ways to shade a stall](https://beattheheat.asia/solutions/passive_public_shade_structures/)
+- What are the options for shading a stall?[Compare ways to shade a stall](https://commonshade.asia/solutions/passive_public_shade_structures/)
 
 This case is illustrative: its figures are an exercise, not a market's accounts.
 
 ---
-Human edition: https://beattheheat.asia/fund/heat-finance-lab/cases/market/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/fund/heat-finance-lab/cases/market/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

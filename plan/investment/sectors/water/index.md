@@ -1,5 +1,5 @@
 Title: Water: heat investment workbook
-Address: https://beattheheat.asia/plan/investment/sectors/water/
+Address: https://commonshade.asia/plan/investment/sectors/water/
 Updated: 2026-12-15
 Licence: CC BY 4.0
 
@@ -102,9 +102,9 @@ The critical issue in this sector: Whether continuity improves without adding co
 
 How sure is this?
 
-The ten questions in [Who can use the investment?](https://beattheheat.asia/plan/investment/gender/) go further, for any sector.
+The ten questions in [Who can use the investment?](https://commonshade.asia/plan/investment/gender/) go further, for any sector.
 
-For the funding case: Can the service continue when pumping stops as demand rises? [Will it keep working through the heat?](https://beattheheat.asia/plan/investment/review/#risk)
+For the funding case: Can the service continue when pumping stops as demand rises? [Will it keep working through the heat?](https://commonshade.asia/plan/investment/review/#risk)
 
 ## Delivery, running and upkeep
 
@@ -122,15 +122,15 @@ How sure is this?
 
 ## What could be measured
 
-- [Functional service hours during an event](https://beattheheat.asia/plan/investment/indicators/#ind-continuity-hours)
-- [Restoration time after an interruption](https://beattheheat.asia/plan/investment/indicators/#ind-continuity-restore)
-- [Change in unpaid time to use or run the measure](https://beattheheat.asia/plan/investment/indicators/#ind-unintended-time)
+- [Functional service hours during an event](https://commonshade.asia/plan/investment/indicators/#ind-continuity-hours)
+- [Restoration time after an interruption](https://commonshade.asia/plan/investment/indicators/#ind-continuity-restore)
+- [Change in unpaid time to use or run the measure](https://commonshade.asia/plan/investment/indicators/#ind-unintended-time)
 
-[How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
+[How this assessment works](https://commonshade.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
 
 **What to check here** Is the water service reliable through the hottest hours, and who waits when it is not?
 
-[What to check on the ground](https://beattheheat.asia/plan/field-check/?sector=water)
+[What to check on the ground](https://commonshade.asia/plan/field-check/?sector=water)
 
 ---
-Human edition: https://beattheheat.asia/plan/investment/sectors/water/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/plan/investment/sectors/water/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt

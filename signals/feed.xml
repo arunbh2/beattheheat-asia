@@ -1,32 +1,152 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Common Shade: Signals</title>
-  <subtitle>Which way heat policy, finance, research and practice are moving in South and Southeast Asia: what was announced, found or agreed, what the evidence confirms for each promise, and what would show the next step.</subtitle>
-  <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/"/>
-  <link rel="self" type="application/atom+xml" href="https://beattheheat.asia/signals/feed.xml"/>
+  <subtitle>Which way heat policy, finance, research and practice are moving: what was announced, found or agreed, what the evidence confirms for each promise, and what would show the next step. Most records so far are from South and Southeast Asia.</subtitle>
+  <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/"/>
+  <link rel="self" type="application/atom+xml" href="https://commonshade.asia/signals/feed.xml"/>
   <id>https://beattheheat.asia/signals/</id>
-  <updated>2026-12-01T00:00:00Z</updated>
-  <author><name>Common Shade</name><uri>https://beattheheat.asia/</uri></author>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <author><name>Common Shade</name><uri>https://commonshade.asia/</uri></author>
   <rights>CC BY 4.0</rights>
   <entry>
+    <title>About 61% of India's mapped health facilities sent in heat illness data in 2026</title>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-india-heat-illness-reporting-2026"/>
+    <id>https://beattheheat.asia/signals/#sig-india-heat-illness-reporting-2026</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="finding"/>
+    <summary>In a written reply in the Rajya Sabha on 22 December 2026, reported by the press, India's health ministry said 28,537 of the 46,659 facilities mapped on its reporting platform sent heat-related illness data for March to July 2026: 61.2%, up from 44.6% in 2024 and 48.8% in 2025. The figure counts facilities that report, not illnesses or deaths. Who: Ministry of Health and Family Welfare, India (as reported by the press). Where: India. Latest development: 22 December 2026. Evidence states, sources and what is not known are on the record.</summary>
+  </entry>
+  <entry>
+    <title>Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard</title>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-indonesia-heat-warning-dashboard-2026"/>
+    <id>https://beattheheat.asia/signals/#sig-indonesia-heat-warning-dashboard-2026</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <category term="commitment"/>
+    <summary>The Indonesian Red Cross (PMI) and the weather agency BMKG launched a dashboard on 19 December 2026 that joins heat warnings to steps communities can take early. A news report describes the launch; which provinces it covers, and what level of heat sets off a warning, are not in it. Who: Indonesian Red Cross (PMI) and BMKG. Where: Indonesia. Latest development: 19 December 2026. Evidence states, sources and what is not known are on the record.</summary>
+  </entry>
+  <entry>
+    <title>ADB and Kashf Foundation sign a loan package that includes a pilot of weather insurance for women borrowers</title>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-adb-kashf-climate-insurance-2026"/>
+    <id>https://beattheheat.asia/signals/#sig-adb-kashf-climate-insurance-2026</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <category term="commitment"/>
+    <summary>The Asian Development Bank and Kashf Foundation signed a US$45 million financing package on 17 December 2026 for microloans to women in Pakistan and insurance that eases repayments after extreme weather, naming floods and extreme heat. A US$200,000 grant supports a pilot of the insurance. The package is lending to an institution; how much relates to heat is not stated. Who: Asian Development Bank and Kashf Foundation. Where: Pakistan. Latest development: 17 December 2026. Evidence states, sources and what is not known are on the record.</summary>
+  </entry>
+  <entry>
+    <title>In Pakistan, heatwaves followed by extreme rain have become about twice as frequent, a study finds</title>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-pakistan-heat-rain-study-2026"/>
+    <id>https://beattheheat.asia/signals/#sig-pakistan-heat-rain-study-2026</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="finding"/>
+    <summary>Research released on 16 December 2026 by Climate Analytics and Weather and Climate Services finds that a heatwave together with extreme rain has become about twice as common in Pakistan over 45 years. The study is about how often the two come together, not about the harm they cause. Who: Climate Analytics and Weather and Climate Services, Islamabad. Where: Pakistan. Latest development: 16 December 2026. Evidence states, sources and what is not known are on the record.</summary>
+  </entry>
+  <entry>
+    <title>In Colombo, many street cleaners and platform riders pay for their own protection from heat</title>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-colombo-outdoor-workers-heat-2026"/>
+    <id>https://beattheheat.asia/signals/#sig-colombo-outdoor-workers-heat-2026</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="finding"/>
+    <summary>A research brief by the Centre for a Smart Future, published on 15 December 2026, reports that 66% of the street cleaners and 59% of the platform workers it interviewed pay for their own items to manage heat, such as hats, jackets and creams. The figures describe the workers interviewed in and around Colombo, not all outdoor workers in Sri Lanka. Who: Centre for a Smart Future. Where: Colombo, Sri Lanka. Latest development: 15 December 2026. Evidence states, sources and what is not known are on the record.</summary>
+  </entry>
+  <entry>
+    <title>Ho Chi Minh City tells its agencies to prepare water and power for El Niño</title>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-hcmc-el-nino-directive-2026"/>
+    <id>https://beattheheat.asia/signals/#sig-hcmc-el-nino-directive-2026</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="commitment"/>
+    <summary>A city directive reported on 15 December 2026 (12471/UBND-ĐT) asks agencies and utilities to put water for homes, schools, hospitals and care homes first, and asks the power company to plan for higher demand in hot spells. It is an instruction to prepare; it does not show what is ready. Who: Ho Chi Minh City People's Committee. Where: Ho Chi Minh City, Viet Nam. Latest development: 15 December 2026. Evidence states, sources and what is not known are on the record.</summary>
+  </entry>
+  <entry>
+    <title>Makassar works out how a heat-health plan could become city regulation</title>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-makassar-heat-health-plan-2026"/>
+    <id>https://beattheheat.asia/signals/#sig-makassar-heat-health-plan-2026</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="commitment"/>
+    <summary>On 14 December 2026 city agencies, Hasanuddin University, the Ministry of Health and WHO met in the third workshop on Makassar's heat-health action plan. The draft groups its steps under eight elements, and the meeting worked on a path to a city regulation. ANTARA reports that vulnerability was mapped in 143 urban villages. The plan is in preparation, not adopted. Who: Makassar City Government, with Hasanuddin University, the Ministry of Health and WHO (KATALIS-HEAT). Where: Makassar, Indonesia. Latest development: 14 December 2026. Evidence states, sources and what is not known are on the record.</summary>
+  </entry>
+  <entry>
+    <title>November 2026 was the first month more than 2 °C above pre-industrial levels, Copernicus reports</title>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-copernicus-november-2026"/>
+    <id>https://beattheheat.asia/signals/#sig-copernicus-november-2026</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <category term="finding"/>
+    <summary>The Copernicus Climate Change Service reported on 9 December 2026 that the global average surface air temperature in November was 2.05 °C above the 1850-1900 average for the month, the first month on record above 2 °C. One month is not a breach of the Paris Agreement, whose limits describe long-term averages, and a global average says little about any one place. Who: Copernicus Climate Change Service (ECMWF). Where: Global. Latest development: 9 December 2026. Evidence states, sources and what is not known are on the record.</summary>
+  </entry>
+  <entry>
+    <title>Scientists plan to map Hyderabad's hottest localities in summer 2027</title>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-hyderabad-heat-mapping-2027"/>
+    <id>https://beattheheat.asia/signals/#sig-hyderabad-heat-mapping-2027</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <category term="commitment"/>
+    <summary>The Indian Institute of Tropical Meteorology is planning a citywide temperature survey of Hyderabad in summer 2027, a news report of 9 December 2026 says, to find heat hotspots and improve the city's heat action plan. It is a plan, with no dates given. Who: Indian Institute of Tropical Meteorology. Where: Hyderabad, India. Latest development: 9 December 2026. Evidence states, sources and what is not known are on the record.</summary>
+  </entry>
+  <entry>
+    <title>A study finds India's humid heat rising faster than dry heat</title>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-india-humid-heat-study-2026"/>
+    <id>https://beattheheat.asia/signals/#sig-india-humid-heat-study-2026</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="finding"/>
+    <summary>A modelling study published on 8 December 2026 finds that humid heat in India's summer monsoon has risen faster than dry heat, now driven mainly by greenhouse gases. By the end of the century, high-emission scenarios bring more than three times as many humid heat days in most regions as a low-emission one. These are model results for a season and a century, not a forecast for 2027. Who: National Centre for Atmospheric Science and co-authors. Where: India. Latest development: 8 December 2026. Evidence states, sources and what is not known are on the record.</summary>
+  </entry>
+  <entry>
+    <title>ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks</title>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-ilo-el-nino-jobs-asia-2026"/>
+    <id>https://beattheheat.asia/signals/#sig-ilo-el-nino-jobs-asia-2026</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <category term="finding"/>
+    <summary>An ILO brief of 4 December 2026 estimates that 756 million jobs in Asia and the Pacific are highly exposed to risks linked to the 2026-27 El Niño, including heat that could shorten the hours construction workers can work safely. The ILO says this measures exposure to potential risks and does not predict job losses. Who: International Labour Organization. Where: Asia and the Pacific. Latest development: 4 December 2026. Evidence states, sources and what is not known are on the record.</summary>
+  </entry>
+  <entry>
+    <title>The Philippines sets a heat index of 42 °C for suspending in-person classes</title>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-philippines-class-suspension-heat-2026"/>
+    <id>https://beattheheat.asia/signals/#sig-philippines-class-suspension-heat-2026</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <category term="commitment"/>
+    <summary>Joint Memorandum Circular No. 1, series of 2026, from the Department of Education and partner agencies sets one national rule for suspending classes. News reports say in-person classes are suspended in an area once PAGASA, the weather agency, issues a heat index of 42 °C or higher. The circular's own text did not open for this check. Who: Department of Education and partner agencies, Philippines. Where: Philippines. Latest development: 4 December 2026. Evidence states, sources and what is not known are on the record.</summary>
+  </entry>
+  <entry>
+    <title>ADB approves a loan for Cambodian hospitals designed for floods and extreme heat</title>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-adb-cambodia-hospitals-heat-2026"/>
+    <id>https://beattheheat.asia/signals/#sig-adb-cambodia-hospitals-heat-2026</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <category term="commitment"/>
+    <summary>The Asian Development Bank approved a US$52.2 million loan on 2 December 2026 for hospitals in six provinces of Cambodia: three new referral hospitals, a specialist maternity hospital and upgrades to two others. The designs include passive cooling, ventilation, and backup power and water. Approval is not construction, and the cost of the heat features is not given apart. Who: Asian Development Bank and the Royal Government of Cambodia. Where: Six provinces, Cambodia. Latest development: 2 December 2026. Evidence states, sources and what is not known are on the record.</summary>
+  </entry>
+  <entry>
+    <title>Dhaka South starts work on a heat action plan</title>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-dhaka-south-heat-plan-2026"/>
+    <id>https://beattheheat.asia/signals/#sig-dhaka-south-heat-plan-2026</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <category term="commitment"/>
+    <summary>Dhaka South City Corporation held the first stakeholder workshop for its heat action plan on 2 December 2026, two newspapers report. The work is at its beginning: no draft, adoption date or budget was found. Who: Dhaka South City Corporation. Where: Dhaka, Bangladesh. Latest development: 2 December 2026. Evidence states, sources and what is not known are on the record.</summary>
+  </entry>
+  <entry>
+    <title>Garment workers in Bangladesh describe heat at work, on the way and at home</title>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-eti-bangladesh-garment-heat-2026"/>
+    <id>https://beattheheat.asia/signals/#sig-eti-bangladesh-garment-heat-2026</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <category term="finding"/>
+    <summary>The Ethical Trading Initiative reported on 2 December 2026 on a survey of 910 workers in 11 factories, done in August 2026. 46% said extreme heat affects their work or daily life, and 34% said it reduces their efficiency and concentration. It says these are among the industry's leading factories and that the findings do not represent the whole sector. Who: Ethical Trading Initiative (Bangladesh). Where: Gazipur, Ashulia and Tongi, Bangladesh. Latest development: 2 December 2026. Evidence states, sources and what is not known are on the record.</summary>
+  </entry>
+  <entry>
     <title>A heat-tolerant hybrid rice line in IRRI's trials</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026"/>
     <id>https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026</id>
     <updated>2026-12-01T00:00:00Z</updated>
     <category term="finding"/>
     <summary>IRRI's heat-tolerant hybrid IR173374H recorded a 60% increase in grain yield per plant compared with Nagina 22, a known heat-tolerant variety, in its trials. Who: International Rice Research Institute. Where: India and the Philippines (trials). Latest development: December 2026. Evidence states, sources and what is not known are on the record.</summary>
   </entry>
   <entry>
-    <title>Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026"/>
+    <title>Singapore's mandatory heat stress measures for outdoor work take effect</title>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-singapore-mandatory-heat-measures-2026"/>
     <id>https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026</id>
     <updated>2026-12-01T00:00:00Z</updated>
     <category term="commitment"/>
-    <summary>The Ministry of Manpower announced on 28 August 2026 that enhanced heat stress measures, including drinking water, become mandatory for outdoor work from 1 December 2026, giving employers three months to prepare. Measures that had been recommended become requirements. Who: Ministry of Manpower, Singapore. Where: Singapore. Latest development: 1 December 2026. Evidence states, sources and what is not known are on the record.</summary>
+    <summary>Since 1 December 2026 employers in Singapore are required to give outdoor workers cool drinking water near the work area, heat stress training, cold water or ice packs on standby and suitable clothing. An hourly break of at least 10 minutes for heavy work applies once the heat stress reading (WBGT) reaches 32 °C. The Ministry of Manpower announced the change on 28 August 2026. The rule covers work done mainly in the open without permanent shade. Who: Ministry of Manpower, Singapore. Where: Singapore. Latest development: 1 December 2026. Evidence states, sources and what is not known are on the record.</summary>
   </entry>
   <entry>
     <title>59 Belém Adaptation Indicators to measure progress on adaptation</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-belem-adaptation-indicators-2025"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-belem-adaptation-indicators-2025"/>
     <id>https://beattheheat.asia/signals/#sig-belem-adaptation-indicators-2025</id>
     <updated>2026-11-22T00:00:00Z</updated>
     <category term="commitment"/>
@@ -34,7 +154,7 @@
   </entry>
   <entry>
     <title>COP31 lets the Adaptation Fund receive a share of carbon-market proceeds</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-cop31-adaptation-fund-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-cop31-adaptation-fund-2026"/>
     <id>https://beattheheat.asia/signals/#sig-cop31-adaptation-fund-2026</id>
     <updated>2026-11-22T00:00:00Z</updated>
     <category term="commitment"/>
@@ -42,7 +162,7 @@
   </entry>
   <entry>
     <title>The International Accord pilots heat stress assessments at garment factories</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-accord-heat-stress-pilot-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-accord-heat-stress-pilot-2026"/>
     <id>https://beattheheat.asia/signals/#sig-accord-heat-stress-pilot-2026</id>
     <updated>2026-11-18T00:00:00Z</updated>
     <category term="commitment"/>
@@ -50,7 +170,7 @@
   </entry>
   <entry>
     <title>Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-cop31-cooling-ministerial-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-cop31-cooling-ministerial-2026"/>
     <id>https://beattheheat.asia/signals/#sig-cop31-cooling-ministerial-2026</id>
     <updated>2026-11-16T00:00:00Z</updated>
     <category term="commitment"/>
@@ -58,7 +178,7 @@
   </entry>
   <entry>
     <title>The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-philippines-heat-stress-advisories-2026"/>
     <id>https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026</id>
     <updated>2026-11-12T00:00:00Z</updated>
     <category term="commitment"/>
@@ -66,7 +186,7 @@
   </entry>
   <entry>
     <title>A climate and health funders coalition that names extreme heat</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-climate-health-funders-coalition-2025"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-climate-health-funders-coalition-2025"/>
     <id>https://beattheheat.asia/signals/#sig-climate-health-funders-coalition-2025</id>
     <updated>2026-11-09T00:00:00Z</updated>
     <category term="commitment"/>
@@ -74,7 +194,7 @@
   </entry>
   <entry>
     <title>COP31 in Antalya</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-cop31-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-cop31-2026"/>
     <id>https://beattheheat.asia/signals/#sig-cop31-2026</id>
     <updated>2026-11-09T00:00:00Z</updated>
     <category term="gathering"/>
@@ -82,7 +202,7 @@
   </entry>
   <entry>
     <title>The Antalya Initiative for Health Resilience (AIR) launches on Health Day</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-cop31-air-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-cop31-air-2026"/>
     <id>https://beattheheat.asia/signals/#sig-cop31-air-2026</id>
     <updated>2026-11-09T00:00:00Z</updated>
     <category term="commitment"/>
@@ -90,15 +210,15 @@
   </entry>
   <entry>
     <title>El Niño set to bring more heat into 2027</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-el-nino-2026-2027"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-el-nino-2026-2027"/>
     <id>https://beattheheat.asia/signals/#sig-el-nino-2026-2027</id>
     <updated>2026-11-09T00:00:00Z</updated>
     <category term="finding"/>
-    <summary>WMO's release of 3 December 2026 calls this El Niño the strongest event since the start of modern records in 1950 and puts the likelihood of El Niño conditions through March 2027 at near 100%. NOAA's discussion of 10 December 2026 expects a strong-to-very strong El Niño through January to March 2027, and says the chance of a historic event (a three-month RONI of +2.5 °C or more) has decreased to 1 in 4 for November 2026 to January 2027, down from about 60% in its November discussion. WMO calls El Niño a risk multiplier for health and writes that WHO has, for the first time, classified the anticipated health impacts as a health emergency. WHO's own plan describes a Grade 3 response, its internal grading of its operational response; no declaration of a public health emergency under the International Health Regulations was found. Who: World Meteorological Organization. Where: Global. Latest development: 9 November 2026. Evidence states, sources and what is not known are on the record.</summary>
+    <summary>WMO's release of 3 December 2026 calls this El Niño the strongest event since the start of modern records in 1950 and puts the likelihood of El Niño conditions through March 2027 at near 100%. On 22 December WMO wrote that the event was near its peak, and that in Southeast Asia warmer and drier conditions could increase heat exposure and add to pressure on agriculture and food security. NOAA's discussion of 10 December 2026 expects a strong-to-very strong El Niño through January to March 2027, and says the chance of a historic event (a three-month RONI of +2.5 °C or more) has decreased to 1 in 4 for November 2026 to January 2027, down from about 60% in its November discussion. WMO calls El Niño a risk multiplier for health and writes that WHO has, for the first time, classified the anticipated health impacts as a health emergency. WHO's own plan describes a Grade 3 response, its internal grading of its operational response; no declaration of a public health emergency under the International Health Regulations was found. Who: World Meteorological Organization. Where: Global. Latest development: 9 November 2026. Evidence states, sources and what is not known are on the record.</summary>
   </entry>
   <entry>
     <title>2026 will be one of the four warmest years on record</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-wmo-state-of-climate-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-wmo-state-of-climate-2026"/>
     <id>https://beattheheat.asia/signals/#sig-wmo-state-of-climate-2026</id>
     <updated>2026-11-09T00:00:00Z</updated>
     <category term="finding"/>
@@ -106,7 +226,7 @@
   </entry>
   <entry>
     <title>WHO responds to El Niño's health risks at Grade 3</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-who-el-nino-response-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-who-el-nino-response-2026"/>
     <id>https://beattheheat.asia/signals/#sig-who-el-nino-response-2026</id>
     <updated>2026-11-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -114,7 +234,7 @@
   </entry>
   <entry>
     <title>The Antalya Compact for Energy Efficient Buildings opens for endorsement</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-cop31-antalya-compact-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-cop31-antalya-compact-2026"/>
     <id>https://beattheheat.asia/signals/#sig-cop31-antalya-compact-2026</id>
     <updated>2026-10-29T00:00:00Z</updated>
     <category term="commitment"/>
@@ -122,7 +242,7 @@
   </entry>
   <entry>
     <title>The 2026 Lancet Countdown links a record 710,000 deaths in 2023 to heat</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-lancet-countdown-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-lancet-countdown-2026"/>
     <id>https://beattheheat.asia/signals/#sig-lancet-countdown-2026</id>
     <updated>2026-10-27T00:00:00Z</updated>
     <category term="finding"/>
@@ -130,7 +250,7 @@
   </entry>
   <entry>
     <title>HERA and SEADRIF announce an Extreme Heat Insurance Accelerator for Southeast Asia</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026"/>
     <id>https://beattheheat.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026</id>
     <updated>2026-10-08T00:00:00Z</updated>
     <category term="commitment"/>
@@ -138,7 +258,7 @@
   </entry>
   <entry>
     <title>Support for the Southeast Asia Heat Health Hub's next stage</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-sea-heat-health-hub-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-sea-heat-health-hub-2026"/>
     <id>https://beattheheat.asia/signals/#sig-sea-heat-health-hub-2026</id>
     <updated>2026-10-08T00:00:00Z</updated>
     <category term="commitment"/>
@@ -146,15 +266,15 @@
   </entry>
   <entry>
     <title>The first Global Heat Forum, in Bangkok</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-global-heat-forum-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-global-heat-forum-2026"/>
     <id>https://beattheheat.asia/signals/#sig-global-heat-forum-2026</id>
     <updated>2026-10-06T00:00:00Z</updated>
     <category term="gathering"/>
-    <summary>Nearly 600 scientists, business leaders, philanthropists and health experts met in Bangkok from 6 to 9 October 2026. The Forum released the first country-level heat and health assessments for Bangladesh, Bhutan, India and Nepal, and a roadmap for investment and action on extreme heat. Who: Global Heat Forum. Where: Bangkok, Thailand (a global forum). Latest development: 6 October 2026. Evidence states, sources and what is not known are on the record.</summary>
+    <summary>Nearly 600 scientists, business leaders, philanthropists and health experts met in Bangkok from 6 to 9 October 2026. The Forum released the first country-level heat and health assessments for Bangladesh, Bhutan, India and Nepal. WMO's account of 8 December 2026 counts more than 300 institutions from 70 countries, and says a joint Roadmap for Extreme Heat Investment and Action is to be developed; no published roadmap was found. Who: Global Heat Forum. Where: Bangkok, Thailand (a global forum). Latest development: 6 October 2026. Evidence states, sources and what is not known are on the record.</summary>
   </entry>
   <entry>
     <title>Only 35% of countries report health early warning systems for heat-related illness</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-ifrc-heat-warnings-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-ifrc-heat-warnings-2026"/>
     <id>https://beattheheat.asia/signals/#sig-ifrc-heat-warnings-2026</id>
     <updated>2026-10-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -162,7 +282,7 @@
   </entry>
   <entry>
     <title>Employers in Malaysia advised on heat stress at work</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-my-heat-stress-employer-liability-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-my-heat-stress-employer-liability-2026"/>
     <id>https://beattheheat.asia/signals/#sig-my-heat-stress-employer-liability-2026</id>
     <updated>2026-09-24T00:00:00Z</updated>
     <category term="guidance"/>
@@ -170,7 +290,7 @@
   </entry>
   <entry>
     <title>98% of surveyed maternity and newborn clinicians say they have cared for a pregnant woman they believe heat harmed</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-clinicians-heat-pregnancy-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-clinicians-heat-pregnancy-2026"/>
     <id>https://beattheheat.asia/signals/#sig-clinicians-heat-pregnancy-2026</id>
     <updated>2026-09-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -178,7 +298,7 @@
   </entry>
   <entry>
     <title>India lists heatwaves among notified disasters</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-india-heatwave-notified-disaster-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-india-heatwave-notified-disaster-2026"/>
     <id>https://beattheheat.asia/signals/#sig-india-heatwave-notified-disaster-2026</id>
     <updated>2026-08-04T00:00:00Z</updated>
     <category term="commitment"/>
@@ -186,7 +306,7 @@
   </entry>
   <entry>
     <title>EESL's efficient fans and air conditioners</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-eesl-efficient-appliances-2026"/>
     <id>https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026</id>
     <updated>2026-08-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -194,7 +314,7 @@
   </entry>
   <entry>
     <title>India adds heatwaves to its notified natural calamities</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-india-heatwave-calamity-2026"/>
     <id>https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026</id>
     <updated>2026-08-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -202,7 +322,7 @@
   </entry>
   <entry>
     <title>World Bank: extreme heat already costs jobs and growth in South Asia's cities</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-world-bank-livable-future-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-world-bank-livable-future-2026"/>
     <id>https://beattheheat.asia/signals/#sig-world-bank-livable-future-2026</id>
     <updated>2026-07-29T00:00:00Z</updated>
     <category term="finding"/>
@@ -210,7 +330,7 @@
   </entry>
   <entry>
     <title>Bengaluru's city corporations announce first heat resilience money</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-bengaluru-heat-resilience-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-bengaluru-heat-resilience-2026"/>
     <id>https://beattheheat.asia/signals/#sig-bengaluru-heat-resilience-2026</id>
     <updated>2026-07-15T00:00:00Z</updated>
     <category term="commitment"/>
@@ -218,7 +338,7 @@
   </entry>
   <entry>
     <title>South Korea issues its first emergency heatwave warning under a new rating system</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-korea-heat-emergency-warning-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-korea-heat-emergency-warning-2026"/>
     <id>https://beattheheat.asia/signals/#sig-korea-heat-emergency-warning-2026</id>
     <updated>2026-07-12T00:00:00Z</updated>
     <category term="commitment"/>
@@ -226,7 +346,7 @@
   </entry>
   <entry>
     <title>Green public procurement for room air conditioners in ASEAN</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-ace-asean-ac-green-procurement-2026"/>
     <id>https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026</id>
     <updated>2026-07-01T00:00:00Z</updated>
     <category term="guidance"/>
@@ -234,7 +354,7 @@
   </entry>
   <entry>
     <title>Heat, lost wages and kidney symptoms among informal workers in India</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-iied-heat-wages-kidney-2026"/>
     <id>https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026</id>
     <updated>2026-07-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -242,7 +362,7 @@
   </entry>
   <entry>
     <title>Crop insurance claims still pending</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-pmfby-pending-claims-2026"/>
     <id>https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026</id>
     <updated>2026-07-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -250,7 +370,7 @@
   </entry>
   <entry>
     <title>HERA announces heat insurance for pregnancy, to start in Gujarat and Delhi</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-hera-materna-heat-pregnancy-insurance-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-hera-materna-heat-pregnancy-insurance-2026"/>
     <id>https://beattheheat.asia/signals/#sig-hera-materna-heat-pregnancy-insurance-2026</id>
     <updated>2026-06-23T00:00:00Z</updated>
     <category term="commitment"/>
@@ -258,7 +378,7 @@
   </entry>
   <entry>
     <title>Heat and food prices in India: effects that last for months</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-cetex-india-food-inflation-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-cetex-india-food-inflation-2026"/>
     <id>https://beattheheat.asia/signals/#sig-cetex-india-food-inflation-2026</id>
     <updated>2026-06-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -266,7 +386,7 @@
   </entry>
   <entry>
     <title>A Convention on decent work in the platform economy</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-ilo-platform-economy-convention-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-ilo-platform-economy-convention-2026"/>
     <id>https://beattheheat.asia/signals/#sig-ilo-platform-economy-convention-2026</id>
     <updated>2026-06-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -274,7 +394,7 @@
   </entry>
   <entry>
     <title>Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-viet-nam-outdoor-workers-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-viet-nam-outdoor-workers-2026"/>
     <id>https://beattheheat.asia/signals/#sig-viet-nam-outdoor-workers-2026</id>
     <updated>2026-06-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -282,7 +402,7 @@
   </entry>
   <entry>
     <title>Extreme heat and agriculture: the FAO-WMO joint report</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026"/>
     <id>https://beattheheat.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026</id>
     <updated>2026-05-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -290,7 +410,7 @@
   </entry>
   <entry>
     <title>Nepal's plan to pool CSR funds meets opposition</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-np-csr-centralise-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-np-csr-centralise-2026"/>
     <id>https://beattheheat.asia/signals/#sig-np-csr-centralise-2026</id>
     <updated>2026-05-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -298,7 +418,7 @@
   </entry>
   <entry>
     <title>April's pre-monsoon heatwave was made three times more likely</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-south-asia-pre-monsoon-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-south-asia-pre-monsoon-2026"/>
     <id>https://beattheheat.asia/signals/#sig-south-asia-pre-monsoon-2026</id>
     <updated>2026-05-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -306,7 +426,7 @@
   </entry>
   <entry>
     <title>India's labour ministry issues a nationwide heatwave advisory for workers</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-india-labour-heatwave-advisory-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-india-labour-heatwave-advisory-2026"/>
     <id>https://beattheheat.asia/signals/#sig-india-labour-heatwave-advisory-2026</id>
     <updated>2026-04-28T00:00:00Z</updated>
     <category term="guidance"/>
@@ -314,7 +434,7 @@
   </entry>
   <entry>
     <title>ILO experts adopt the first conclusions on safety and health at work in extreme weather</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-ilo-osh-extreme-weather-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-ilo-osh-extreme-weather-2026"/>
     <id>https://beattheheat.asia/signals/#sig-ilo-osh-extreme-weather-2026</id>
     <updated>2026-04-24T00:00:00Z</updated>
     <category term="guidance"/>
@@ -322,7 +442,7 @@
   </entry>
   <entry>
     <title>Haryana's first cold-chain development policy</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-haryana-cold-chain-policy-2026"/>
     <id>https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026</id>
     <updated>2026-04-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -330,7 +450,7 @@
   </entry>
   <entry>
     <title>Bangladesh adopts its Health National Adaptation Plan</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-bangladesh-hnap-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-bangladesh-hnap-2026"/>
     <id>https://beattheheat.asia/signals/#sig-bangladesh-hnap-2026</id>
     <updated>2026-03-31T00:00:00Z</updated>
     <category term="commitment"/>
@@ -338,7 +458,7 @@
   </entry>
   <entry>
     <title>Odisha bars outdoor labour in the hottest hours</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-odisha-midday-outdoor-work-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-odisha-midday-outdoor-work-2026"/>
     <id>https://beattheheat.asia/signals/#sig-odisha-midday-outdoor-work-2026</id>
     <updated>2026-03-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -346,7 +466,7 @@
   </entry>
   <entry>
     <title>Singapore sets up a Heat Resilience Policy Office and funds heat research</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-singapore-heat-office-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-singapore-heat-office-2026"/>
     <id>https://beattheheat.asia/signals/#sig-singapore-heat-office-2026</id>
     <updated>2026-03-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -354,7 +474,7 @@
   </entry>
   <entry>
     <title>A South Asia climate-health desk and a heat research consortium</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-south-asia-climate-health-desk-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-south-asia-climate-health-desk-2026"/>
     <id>https://beattheheat.asia/signals/#sig-south-asia-climate-health-desk-2026</id>
     <updated>2026-02-20T00:00:00Z</updated>
     <category term="commitment"/>
@@ -362,7 +482,7 @@
   </entry>
   <entry>
     <title>The EU narrows its corporate due diligence directive</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-eu-omnibus-csddd-2026"/>
     <id>https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026</id>
     <updated>2026-02-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -370,7 +490,7 @@
   </entry>
   <entry>
     <title>Indonesia adopts a climate action plan for the health sector</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-indonesia-health-climate-action-plan-2025"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-indonesia-health-climate-action-plan-2025"/>
     <id>https://beattheheat.asia/signals/#sig-indonesia-health-climate-action-plan-2025</id>
     <updated>2026-01-22T00:00:00Z</updated>
     <category term="commitment"/>
@@ -378,7 +498,7 @@
   </entry>
   <entry>
     <title>Thailand combines its two energy-saving labels into one</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-thailand-label-no5-merged-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-thailand-label-no5-merged-2026"/>
     <id>https://beattheheat.asia/signals/#sig-thailand-label-no5-merged-2026</id>
     <updated>2026-01-16T00:00:00Z</updated>
     <category term="commitment"/>
@@ -386,7 +506,7 @@
   </entry>
   <entry>
     <title>Adaptation finance covers a fraction of what is needed</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-adaptation-gap-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-adaptation-gap-2026"/>
     <id>https://beattheheat.asia/signals/#sig-adaptation-gap-2026</id>
     <updated>2026-01-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -394,7 +514,7 @@
   </entry>
   <entry>
     <title>Bangkok's heat plan opens 304 cooling centres</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-bangkok-heat-plan-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-bangkok-heat-plan-2026"/>
     <id>https://beattheheat.asia/signals/#sig-bangkok-heat-plan-2026</id>
     <updated>2026-01-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -402,7 +522,7 @@
   </entry>
   <entry>
     <title>The presidency's health theme: Dynamic and Resilient Health Systems</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-cop31-health-theme-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-cop31-health-theme-2026"/>
     <id>https://beattheheat.asia/signals/#sig-cop31-health-theme-2026</id>
     <updated>2026-01-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -410,7 +530,7 @@
   </entry>
   <entry>
     <title>Warming will overshoot 1.5 °C: the Emissions Gap Report 2026</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-emissions-gap-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-emissions-gap-2026"/>
     <id>https://beattheheat.asia/signals/#sig-emissions-gap-2026</id>
     <updated>2026-01-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -418,7 +538,7 @@
   </entry>
   <entry>
     <title>Planting advisories for Cambodia's farmers ahead of El Niño</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-fao-cambodia-drought-advisories-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-fao-cambodia-drought-advisories-2026"/>
     <id>https://beattheheat.asia/signals/#sig-fao-cambodia-drought-advisories-2026</id>
     <updated>2026-01-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -426,7 +546,7 @@
   </entry>
   <entry>
     <title>GFDRR moves into the World Bank's infrastructure work and scales up support on extreme heat</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-gfdrr-annual-report-2025"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-gfdrr-annual-report-2025"/>
     <id>https://beattheheat.asia/signals/#sig-gfdrr-annual-report-2025</id>
     <updated>2026-01-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -434,7 +554,7 @@
   </entry>
   <entry>
     <title>The Extreme Heat Risk Governance Framework is piloted in Cambodia, Barbados and Senegal</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-heat-governance-pilots-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-heat-governance-pilots-2026"/>
     <id>https://beattheheat.asia/signals/#sig-heat-governance-pilots-2026</id>
     <updated>2026-01-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -442,7 +562,7 @@
   </entry>
   <entry>
     <title>Air conditioners and India's coming peak</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-iecc-india-ac-peak-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-iecc-india-ac-peak-2026"/>
     <id>https://beattheheat.asia/signals/#sig-iecc-india-ac-peak-2026</id>
     <updated>2026-01-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -450,7 +570,7 @@
   </entry>
   <entry>
     <title>Maharashtra sets up a Centre of Excellence for heat resilience and sustainable cooling</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-maharashtra-heat-coe"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-maharashtra-heat-coe"/>
     <id>https://beattheheat.asia/signals/#sig-maharashtra-heat-coe</id>
     <updated>2026-01-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -458,7 +578,7 @@
   </entry>
   <entry>
     <title>Mumbai's climate budget names urban heat among five key risks</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-mumbai-climate-budget-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-mumbai-climate-budget-2026"/>
     <id>https://beattheheat.asia/signals/#sig-mumbai-climate-budget-2026</id>
     <updated>2026-01-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -466,7 +586,7 @@
   </entry>
   <entry>
     <title>Nepal adopts a national action plan on extreme heat and drought</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-nepal-heat-drought-plan-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-nepal-heat-drought-plan-2026"/>
     <id>https://beattheheat.asia/signals/#sig-nepal-heat-drought-plan-2026</id>
     <updated>2026-01-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -474,7 +594,7 @@
   </entry>
   <entry>
     <title>India's Heat Resilient Cities Framework</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-niua-heat-resilient-cities-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-niua-heat-resilient-cities-2026"/>
     <id>https://beattheheat.asia/signals/#sig-niua-heat-resilient-cities-2026</id>
     <updated>2026-01-01T00:00:00Z</updated>
     <category term="guidance"/>
@@ -482,7 +602,7 @@
   </entry>
   <entry>
     <title>Indonesia's bank climate risk assessment</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-ojk-climate-risk-banking-2026"/>
     <id>https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026</id>
     <updated>2026-01-01T00:00:00Z</updated>
     <category term="guidance"/>
@@ -490,7 +610,7 @@
   </entry>
   <entry>
     <title>Singapore's buildings and the energy efficiency target</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-singapore-bca-efficiency-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-singapore-bca-efficiency-2026"/>
     <id>https://beattheheat.asia/signals/#sig-singapore-bca-efficiency-2026</id>
     <updated>2026-01-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -498,7 +618,7 @@
   </entry>
   <entry>
     <title>A Five Eyes assessment of cascading climate security risks</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-uk-climate-security-five-eyes-2026"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-uk-climate-security-five-eyes-2026"/>
     <id>https://beattheheat.asia/signals/#sig-uk-climate-security-five-eyes-2026</id>
     <updated>2026-01-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -506,7 +626,7 @@
   </entry>
   <entry>
     <title>The Philippines' SEC adopts sustainability disclosure standards</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-ph-sec-sustainability-2025"/>
     <id>https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025</id>
     <updated>2025-12-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -514,7 +634,7 @@
   </entry>
   <entry>
     <title>Tamil Nadu and the UK set up a Heat Resilience Centre for the state</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-tamil-nadu-heat-resilience-centre"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-tamil-nadu-heat-resilience-centre"/>
     <id>https://beattheheat.asia/signals/#sig-tamil-nadu-heat-resilience-centre</id>
     <updated>2025-11-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -522,7 +642,7 @@
   </entry>
   <entry>
     <title>Bangladesh's first urban heatwave action plan, for Narayanganj</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-narayanganj-hap"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-narayanganj-hap"/>
     <id>https://beattheheat.asia/signals/#sig-narayanganj-hap</id>
     <updated>2025-09-22T00:00:00Z</updated>
     <category term="commitment"/>
@@ -530,7 +650,7 @@
   </entry>
   <entry>
     <title>Bangladesh Bank asks lenders for an annual CSR budget</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-bd-bank-csr-budget-2025"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-bd-bank-csr-budget-2025"/>
     <id>https://beattheheat.asia/signals/#sig-bd-bank-csr-budget-2025</id>
     <updated>2025-09-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -538,7 +658,7 @@
   </entry>
   <entry>
     <title>Singapore extends most climate reporting timelines</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-singapore-climate-reporting-timelines-2025"/>
     <id>https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025</id>
     <updated>2025-08-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -546,7 +666,7 @@
   </entry>
   <entry>
     <title>Viet Nam's National Cooling Action Plan</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-vn-cooling-plan-2025"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-vn-cooling-plan-2025"/>
     <id>https://beattheheat.asia/signals/#sig-vn-cooling-plan-2025</id>
     <updated>2025-08-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -554,7 +674,7 @@
   </entry>
   <entry>
     <title>Delhi's rebate for efficient air conditioners and fans</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-delhi-ac-rebate-2025"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-delhi-ac-rebate-2025"/>
     <id>https://beattheheat.asia/signals/#sig-delhi-ac-rebate-2025</id>
     <updated>2025-06-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -562,7 +682,7 @@
   </entry>
   <entry>
     <title>India eases BRSR Core value-chain reporting</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-sebi-brsr-core-value-chain-2025"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-sebi-brsr-core-value-chain-2025"/>
     <id>https://beattheheat.asia/signals/#sig-sebi-brsr-core-value-chain-2025</id>
     <updated>2025-03-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -570,7 +690,7 @@
   </entry>
   <entry>
     <title>Bangladesh's climate budget report names heat-related diseases</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-bangladesh-climate-budget-2025"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-bangladesh-climate-budget-2025"/>
     <id>https://beattheheat.asia/signals/#sig-bangladesh-climate-budget-2025</id>
     <updated>2025-01-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -578,7 +698,7 @@
   </entry>
   <entry>
     <title>A district cooling roadmap for India</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-bee-district-cooling-roadmap-2025"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-bee-district-cooling-roadmap-2025"/>
     <id>https://beattheheat.asia/signals/#sig-bee-district-cooling-roadmap-2025</id>
     <updated>2025-01-01T00:00:00Z</updated>
     <category term="guidance"/>
@@ -586,7 +706,7 @@
   </entry>
   <entry>
     <title>India's tighter air conditioner standards and the peak</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-clasp-india-ac-standards-2025"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-clasp-india-ac-standards-2025"/>
     <id>https://beattheheat.asia/signals/#sig-clasp-india-ac-standards-2025</id>
     <updated>2025-01-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -594,7 +714,7 @@
   </entry>
   <entry>
     <title>Temperature moves India's vegetable prices more than rain</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-rbi-vegetable-prices-2025"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-rbi-vegetable-prices-2025"/>
     <id>https://beattheheat.asia/signals/#sig-rbi-vegetable-prices-2025</id>
     <updated>2025-01-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -602,7 +722,7 @@
   </entry>
   <entry>
     <title>Singapore's Platform Workers Act brings work injury compensation to platform workers</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-singapore-platform-workers-act-2025"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-singapore-platform-workers-act-2025"/>
     <id>https://beattheheat.asia/signals/#sig-singapore-platform-workers-act-2025</id>
     <updated>2025-01-01T00:00:00Z</updated>
     <category term="guidance"/>
@@ -610,7 +730,7 @@
   </entry>
   <entry>
     <title>A passive-first path for the world's cooling</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-unep-global-cooling-watch-2025"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-unep-global-cooling-watch-2025"/>
     <id>https://beattheheat.asia/signals/#sig-unep-global-cooling-watch-2025</id>
     <updated>2025-01-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -618,7 +738,7 @@
   </entry>
   <entry>
     <title>Debt, storage and wheat sold below the support price</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-wheat-distress-sales-2025"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-wheat-distress-sales-2025"/>
     <id>https://beattheheat.asia/signals/#sig-wheat-distress-sales-2025</id>
     <updated>2025-01-01T00:00:00Z</updated>
     <category term="finding"/>
@@ -626,7 +746,7 @@
   </entry>
   <entry>
     <title>Sri Lanka opens a test laboratory for air conditioner efficiency</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-sri-lanka-ac-test-lab-2024"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-sri-lanka-ac-test-lab-2024"/>
     <id>https://beattheheat.asia/signals/#sig-sri-lanka-ac-test-lab-2024</id>
     <updated>2024-11-01T00:00:00Z</updated>
     <category term="commitment"/>
@@ -634,7 +754,7 @@
   </entry>
   <entry>
     <title>Bangladesh issues a national clinical guideline on heat-related illness</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-bangladesh-heat-illness-guideline-2024"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-bangladesh-heat-illness-guideline-2024"/>
     <id>https://beattheheat.asia/signals/#sig-bangladesh-heat-illness-guideline-2024</id>
     <updated>2024-01-01T00:00:00Z</updated>
     <category term="guidance"/>
@@ -642,7 +762,7 @@
   </entry>
   <entry>
     <title>Indonesia raises its minimum efficiency standard for air conditioners</title>
-    <link rel="alternate" type="text/html" href="https://beattheheat.asia/signals/#sig-indonesia-ac-meps-2023"/>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-indonesia-ac-meps-2023"/>
     <id>https://beattheheat.asia/signals/#sig-indonesia-ac-meps-2023</id>
     <updated>2023-10-23T00:00:00Z</updated>
     <category term="commitment"/>

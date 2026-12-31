@@ -1,11 +1,11 @@
 Title: Sprinklers or soakers with fans for dairy cattle
-Address: https://beattheheat.asia/solutions/sx_dairy_sprinkler_fan_cooling/
-Updated: 2026-12-22
+Address: https://commonshade.asia/solutions/sx_dairy_sprinkler_fan_cooling/
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Wet cows' backs with soakers or sprinklers in cycles and move air over them with fans, in addition to shade.
 
-[Solutions library](https://beattheheat.asia/solutions/) · Active cooling
+[Solutions library](https://commonshade.asia/solutions/) · Active cooling
 
 # Sprinklers or soakers with fans for dairy cattle
 
@@ -65,7 +65,7 @@ Uses water and electricity throughout the hot season; one farm's milk figures do
 
 #### Nearest alternatives
 
-[Artificial shade shelters for livestock](https://beattheheat.asia/solutions/passive_livestock_shade_structures/) · [Silvopasture: trees integrated with grazing livestock](https://beattheheat.asia/solutions/passive_silvopasture/)
+[Artificial shade shelters for livestock](https://commonshade.asia/solutions/passive_livestock_shade_structures/) · [Silvopasture: trees integrated with grazing livestock](https://commonshade.asia/solutions/passive_silvopasture/)
 
 Shade blocks sun; this adds powered evaporative cooling, with its own water, power, pumps and fans to buy and run.
 
@@ -76,15 +76,15 @@ Shade blocks sun; this adds powered evaporative cooling, with its own water, pow
 
 Each line above rests on words the source check found in the source. Area of work: Livestock.
 
-[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_dairy_sprinkler_fan_cooling)
+[What to check here](https://commonshade.asia/plan/field-check/?solution=sx_dairy_sprinkler_fan_cooling)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
-[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+[Back to the solutions library](https://commonshade.asia/solutions/) · [Every solution, page by page](https://commonshade.asia/solutions/all/) · [Your shortlist](https://commonshade.asia/solutions/#compare)
 
 ## Where to go next
 
-Terms used for this record in the Heat Taxonomy: [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Farm and field](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Humid climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Dry climate](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Farm and field](https://commonshade.asia/evidence/heat-taxonomy/concept/CS-C-000037/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
-Human edition: https://beattheheat.asia/solutions/sx_dairy_sprinkler_fan_cooling/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
+Human edition: https://commonshade.asia/solutions/sx_dairy_sprinkler_fan_cooling/ · Corrections: https://commonshade.asia/corrections/ · All pages as one file: https://commonshade.asia/llms-full.txt
