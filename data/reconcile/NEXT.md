@@ -2,13 +2,13 @@
 
 Written by the tool after each run. Guide: docs/evidence-reconciliation.md.
 
-- Last run: 2026-12-24T09-26-42, at commit 22a5c30a6
-- Steps: ids: 24 of 25 PubMed and PMC numbers have a DOI | notices: 1057 of 1070 DOIs answered; 13 are not Crossref's (another registry, or a wrong DOI) | pages: {"blocked":7,"unchanged":6,"moved":1}; 0 left in this run; 14 were due | cites: next due 2027-01-18 | discover C: 107 listed, first list kept as the baseline
-- Requests: {"europepmc":1,"crossref":27,"pages":14,"discover":1}; 239 seconds
-- Inputs: 3577 staged records, fingerprint 5820b6ddba71
+- Last run: 2026-12-31T09-54-47, at commit 89ee8f902
+- Steps: ids: 1 of 1 PubMed and PMC numbers have a DOI | notices: 1059 of 1072 DOIs answered; 13 are not Crossref's (another registry, or a wrong DOI) | pages: {"blocked":7,"moved":1}; 0 left in this run; 8 were due | cites: next due 2027-01-18 | discover B: not read (Error: https://coolcoalition.org/sitemap.xml gave no addresses (status 403); try again, never read this as an empty list)
+- Requests: {"europepmc":1,"crossref":27,"pages":8,"discover":1}; 155 seconds
+- Inputs: 3646 staged records, fingerprint 8c343b7c65ab
 - Waiting: no queue
 - Errors: none
-- Decisions waiting: 0 urgent, 4 that could change a line, 19 for upkeep
+- Decisions waiting: 0 urgent, 4 that could change a line, 20 for upkeep
 
 Next command:
 

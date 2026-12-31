@@ -20,8 +20,8 @@
     },
     "B": {
      "error": "Error: https://coolcoalition.org/sitemap.xml gave no addresses (status 403); try again, never read this as an empty list",
-     "failures": 1,
-     "next_retry": "2026-12-28"
+     "failures": 2,
+     "next_retry": "2027-01-14"
     },
     "C": {
      "changed": null,
@@ -42,10 +42,10 @@
    }
   },
   "notices": {
-   "answered": 1057,
-   "asked": 1070,
+   "answered": 1059,
+   "asked": 1072,
    "failures": 0,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-31",
    "unknown": [
     "10.1007/s43995-024-00078-w.pdf",
     "10.1038/s41467-026-76809-5.pdf",
@@ -64,8 +64,8 @@
   },
   "pages": {
    "failures": 0,
-   "last_ok": "2026-12-24",
-   "overdue": 14
+   "last_ok": "2026-12-31",
+   "overdue": 8
   }
  },
  "runs": [
@@ -227,6 +227,18 @@
    "id": "2026-12-24T09-26-42",
    "new_events": 2,
    "seconds": 239
+  },
+  {
+   "calls": {
+    "crossref": 27,
+    "discover": 1,
+    "europepmc": 1,
+    "pages": 8
+   },
+   "commit": "89ee8f902",
+   "id": "2026-12-31T09-54-47",
+   "new_events": 1,
+   "seconds": 155
   }
  ],
  "schema": 1,
@@ -324,9 +336,9 @@
    "tried": "2026-12-21"
   },
   "ew-pk-factories": {
-   "fails": 2,
+   "fails": 3,
    "result": "blocked",
-   "tried": "2026-12-24",
+   "tried": "2026-12-31",
    "why": "403"
   },
   "fin-2024-adb-ifcap": {
@@ -432,9 +444,9 @@
    "tried": "2026-12-24"
   },
   "hr-cool-31": {
-   "fails": 2,
+   "fails": 3,
    "result": "blocked",
-   "tried": "2026-12-24",
+   "tried": "2026-12-31",
    "why": "403"
   },
   "hr-lan-102": {
@@ -568,9 +580,9 @@
    "tried": "2026-12-21"
   },
   "src-blr-c40-rfp": {
-   "fails": 2,
+   "fails": 3,
    "result": "blocked",
-   "tried": "2026-12-24",
+   "tried": "2026-12-31",
    "why": "403"
   },
   "src-blr-grove-launch-raw": {
@@ -598,9 +610,9 @@
    "tried": "2026-12-21"
   },
   "src-blr-grove-updates": {
-   "fails": 2,
+   "fails": 3,
    "result": "blocked",
-   "tried": "2026-12-24",
+   "tried": "2026-12-31",
    "why": "200"
   },
   "src-blr-wri-launch": {
@@ -686,9 +698,9 @@
    "tried": "2026-12-21"
   },
   "src-fo-c40-mumbai-heat-health-rfp": {
-   "fails": 2,
+   "fails": 3,
    "result": "blocked",
-   "tried": "2026-12-24",
+   "tried": "2026-12-31",
    "why": "403"
   },
   "src-fo-plos-climate-heat-call": {
@@ -699,9 +711,9 @@
    "tried": "2026-12-21"
   },
   "src-gl-l1-s1": {
-   "fails": 2,
+   "fails": 3,
    "result": "blocked",
-   "tried": "2026-12-24",
+   "tried": "2026-12-31",
    "why": "200"
   },
   "src-gl-l1-s10": {
@@ -739,16 +751,18 @@
    "tried": "2026-12-21"
   },
   "src-gl-l6-s1": {
-   "fails": 2,
+   "fails": 3,
    "result": "blocked",
-   "tried": "2026-12-24",
+   "tried": "2026-12-31",
    "why": "200"
   },
   "src-gl-l6-s3": {
-   "fails": 2,
-   "result": "blocked",
-   "tried": "2026-12-21",
-   "why": "403"
+   "etag": "\"e7105dc73e8a1f70ad0d9f22dfa02363\"",
+   "hash": "ab742fb966b19efe",
+   "modified": "Fri, 18 Nov 2022 06:00:58 GMT",
+   "read": "2026-12-31",
+   "result": "moved",
+   "tried": "2026-12-31"
   },
   "src-he-who-heat": {
    "hash": "0ac613f9b2e9e42f",
