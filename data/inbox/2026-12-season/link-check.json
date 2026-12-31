@@ -1,0 +1,27 @@
+{
+ "_terms": {
+  "https://www.mom.gov.sg/newsroom/press-replies/2026/0408-steps-taken-to-mitigate-exposure-risks-for-outdoor-workers": {
+   "has taken enforcement action against 213 non-compliant employers to date": true,
+   "conducting checks on outdoor work sites to ensure compliance": true
+  },
+  "https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/0226-written-answer-to-pq-on-heat-stress-measures": {
+   "a total of 24 non-fatal cases were reported": true,
+   "mandatory for employers to report work-related heat illnesses to MOM": true,
+   "22 cases relate to outdoor work": true
+  },
+  "https://www.unccd.int/resources/unccd-library/extreme-heat-preparing-heatwaves-future": {
+   "Extreme heat: Preparing for the heatwaves of the future": true,
+   "International Federation of Red Cross and Red Crescent Societies": true,
+   "South and South-West Asia": true
+  },
+  "https://www.ifrc.org/sites/default/files/2022-10/Extreme-Heat-Report-IFRC-OCHA-2022.pdf": {
+   "A joint publication of the United Nations Office for the Coordination": true,
+   "undermining the systems that keep people healthy and alive": true,
+   "expand anticipatory action for heatwaves": true
+  }
+ },
+ "https://www.mom.gov.sg/newsroom/press-replies/2026/0408-steps-taken-to-mitigate-exposure-risks-for-outdoor-workers": "OK",
+ "https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/0226-written-answer-to-pq-on-heat-stress-measures": "OK",
+ "https://www.unccd.int/resources/unccd-library/extreme-heat-preparing-heatwaves-future": "OK",
+ "https://www.ifrc.org/sites/default/files/2022-10/Extreme-Heat-Report-IFRC-OCHA-2022.pdf": "OK"
+}
