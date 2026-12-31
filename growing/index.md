@@ -1,6 +1,6 @@
 Title: Watch Common Shade grow
 Address: https://commonshade.asia/growing/
-Updated: 2026-12-30
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
 > See what we are learning, what is changing, and how it connects to protection from extreme heat. 215 changes recorded since 23 October 2026, with what it took to add each one.
@@ -11,7 +11,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-215 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 807 are still being dated.
+215 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,172 works the commons draws on carry a publication date, and 806 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -5948,51 +5948,51 @@ Common Shade began gathering in October 2026. The work it draws on is much older
 
 - Before 2024
 
-482 works published before 2024 form the roots the commons stands on.
+483 works published before 2024 form the roots the commons stands on.
 
 - Evidence210
 - Experience25
-- Practical measures102
+- Practical measures103
 - Institutions and plans64
 - Financing81
 
 - 2024
 
-205 works published, 98 of them with a known month; 687 in all by the end of the year. 25 of the verified Indian heat action plans carry this year.
+205 works published, 98 of them with a known month; 688 in all by the end of the year. 25 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Nepal adopts a national plan of action on heat waves](https://commonshade.asia/atlas/); [Thane plans ward by ward](https://commonshade.asia/atlas/); [Tamil Nadu builds a state-wide heat network](https://commonshade.asia/atlas/).
 
 - Evidence290
 - Experience50
-- Practical measures140
+- Practical measures141
 - Institutions and plans89
 - Financing118
 
 - 2025
 
-222 works published, 126 of them with a known month; 909 in all by the end of the year. 24 of the verified Indian heat action plans carry this year.
+222 works published, 126 of them with a known month; 910 in all by the end of the year. 24 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Delhi launches its 2025 Heat Action Plan](https://commonshade.asia/atlas/); [Bangladesh’s first urban heatwave action plan, for Narayanganj](https://commonshade.asia/atlas/).
 
 - Evidence350
 - Experience76
-- Practical measures193
+- Practical measures194
 - Institutions and plans117
 - Financing173
 
 - 2026 so far
 
-262 works published, 153 of them with a known month; 1,171 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
+262 works published, 153 of them with a known month; 1,172 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Bangkok opens 304 cooling centres](https://commonshade.asia/atlas/); [The first Global Heat Forum, in Bangkok](https://commonshade.asia/atlas/).
 
 - Evidence434
 - Experience111
-- Practical measures260
+- Practical measures261
 - Institutions and plans136
 - Financing230
 
-Not yet dated: 807 works whose records carry no date, and 25 known only to have been online by a certain date. 496 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.
+Not yet dated: 806 works whose records carry no date, and 25 known only to have been online by a certain date. 496 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.
 
 ## What we've revised
 

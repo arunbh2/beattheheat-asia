@@ -137,7 +137,7 @@
   {
    "collection": "learning_questions",
    "name": "Open questions",
-   "recordsRead": 64,
+   "recordsRead": 65,
    "classified": 0,
    "state": "not yet classified"
   },
@@ -179,7 +179,7 @@
   {
    "collection": "evidence_studies",
    "name": "Research studies",
-   "recordsRead": 154,
+   "recordsRead": 160,
    "classified": 0,
    "state": "not yet classified"
   },

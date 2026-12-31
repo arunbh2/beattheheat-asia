@@ -6,7 +6,7 @@
    "cohorts": 216,
    "members": 1312,
    "records": 898,
-   "hash": "1ba0699cbcae9d20"
+   "hash": "9980e592be02beda"
   }
  },
  "cohorts": [
@@ -12763,15 +12763,15 @@
    "concept": "CS-C-000136",
    "term": "Anticipatory action",
    "definition": "Action taken after a forecast and before the heat arrives or harm peaks.",
-   "state": "decided: every member is published (D-0060)",
+   "state": "decided: every member is published (D-0071)",
    "rule": "exact controlled value",
    "members": [
     {
      "record": "levers:anticipatory",
      "label": "Anticipatory action",
-     "sourceHash": "6cc1dd5d315b2c95",
+     "sourceHash": "890e0dcbaa458407",
      "alreadyPublic": true,
-     "decision": "D-0060"
+     "decision": "D-0071"
     }
    ],
    "controls": [],
@@ -12786,7 +12786,7 @@
     "greencity goes to CS-C-000110 (Urban trees and green cover), not here"
    ],
    "meaning": "The record's own id field reads \"anticipatory\" and \"anticipatory action\", which the lookup maps to Anticipatory action. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
-   "hash": "e7112a9e307c8f64",
+   "hash": "c9c19298ed34369e",
    "open": 0
   },
   {
@@ -13070,7 +13070,7 @@
     {
      "record": "levers:anticipatory",
      "label": "Anticipatory action",
-     "sourceHash": "6cc1dd5d315b2c95"
+     "sourceHash": "890e0dcbaa458407"
     },
     {
      "record": "levers:blackcarbon",
@@ -13188,7 +13188,7 @@
    ],
    "nearMisses": [],
    "meaning": "The record's own when field reads \"years\", which the lookup maps to Long-term risk reduction. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
-   "hash": "cc4cee92b4ccd82a",
+   "hash": "a996bcb6c35009c8",
    "open": 23
   },
   {

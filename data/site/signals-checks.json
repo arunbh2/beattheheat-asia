@@ -2220,6 +2220,24 @@
     }
    }
   ],
+  "https://www.ifrc.org/sites/default/files/2022-10/Extreme-Heat-Report-IFRC-OCHA-2022.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-season",
+    "checked": "2026-12-31",
+    "status": "OK",
+    "terms": {
+     "A joint publication of the United Nations Office for the Coordination": true,
+     "undermining the systems that keep people healthy and alive": true,
+     "expand anticipatory action for heatwaves": true
+    },
+    "passages": {
+     "A joint publication of the United Nations Office for the Coordination": "…d plans A volunteer from The Netherlands Red Cross visits older people to check if they need assistance during a heatwave in June A joint publication of the United Nations Office for the Coordination of Humanitarian Affairs, the International Federation of Red Cross and Red Crescent Societies, and the Red Cross Red Crescent Cli…",
+     "undermining the systems that keep people healthy and alive": "…t of temperature rise associated with climate change 37 Extreme heat will have cascading impacts, threatening non-human life, and undermining the systems that keep people healthy and alive 46 PREDICT, PREVENT, RESPOND 62 FIVE STEPS TO HELP PREPARE FOR THE HEATWAVES OF THE FUTURE 64 Build the evidence base on the impa…",
+     "expand anticipatory action for heatwaves": "…nce base on the impacts of extreme heat, and provide early, actionable information to decision makers 67 Support preparedness and expand anticipatory action for heatwaves and compound disasters 70 Explore new and more sustainable ways of financing local action 73 Adapt humanitarian response to accel…"
+    }
+   }
+  ],
   "https://www.ifrc.org/sites/default/files/2026-10/IFRC%20COP31%20Call%20to%20Action.pdf": [
    {
     "kind": "content",
@@ -2605,6 +2623,24 @@
     "status": "OK"
    }
   ],
+  "https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/0226-written-answer-to-pq-on-heat-stress-measures": [
+   {
+    "kind": "content",
+    "batch": "2026-12-season",
+    "checked": "2026-12-31",
+    "status": "OK",
+    "terms": {
+     "a total of 24 non-fatal cases were reported": true,
+     "mandatory for employers to report work-related heat illnesses to MOM": true,
+     "22 cases relate to outdoor work": true
+    },
+    "passages": {
+     "a total of 24 non-fatal cases were reported": "From 2021 to 2025, there were no fatalities and a total of 24 non-fatal cases were reported, ranging from 1 to 13 cases annually.",
+     "mandatory for employers to report work-related heat illnesses to MOM": "Under the WSH Act, it is also mandatory for employers to report work-related heat illnesses to MOM.",
+     "22 cases relate to outdoor work": "Out of the 24 cases, 22 cases relate to outdoor work."
+    }
+   }
+  ],
   "https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework": [
    {
     "kind": "content",
@@ -2657,6 +2693,22 @@
     "batch": "research/2026-11/go-live",
     "checked": "2026-11-07",
     "status": "OK"
+   }
+  ],
+  "https://www.mom.gov.sg/newsroom/press-replies/2026/0408-steps-taken-to-mitigate-exposure-risks-for-outdoor-workers": [
+   {
+    "kind": "content",
+    "batch": "2026-12-season",
+    "checked": "2026-12-31",
+    "status": "OK",
+    "terms": {
+     "has taken enforcement action against 213 non-compliant employers to date": true,
+     "conducting checks on outdoor work sites to ensure compliance": true
+    },
+    "passages": {
+     "has taken enforcement action against 213 non-compliant employers to date": "Since introducing the heat stress framework, MOM has been conducting checks on outdoor work sites to ensure compliance, and has taken enforcement action against 213 non-compliant employers to date.",
+     "conducting checks on outdoor work sites to ensure compliance": "Since introducing the heat stress framework, MOM has been conducting checks on outdoor work sites to ensure compliance, and has taken enforcement action against 213 non-compliant employers to date."
+    }
    }
   ],
   "https://www.mse.gov.sg/latest-news/speech-by-sms-janil-puthucheary-committee-of-supply-2026/": [
@@ -2957,6 +3009,24 @@
      "equivalent to the elimination of seven years of global productivity gains": "The overall loss in total factor productivity in agriculture (the relative contributions from land, labour and capital) to heat stress since 1961 is estimated at 21 percent, equivalent to the elimination of seven years of global productivity gains (You et al., 2025).",
      "nearly triple at 24.89 percent": "In comparison to the effects from high temperatures alone (extreme degree days), with observed yield losses of 9 percent in affected regions, losses from combined heatwaves and low precipitation were observed to be nearly triple at 24.89 percent (Xiao et al., 2025).",
      "(35 times) more likely to die from occupational heat exposure": "In terms of mortality, agricultural workers were found to be 3 400 percent (35 times) more likely to die from occupational heat exposure than other workers, according to an analysis in the United States of America (El Khayat et al., 2022; Gubernot et al., 2015)."
+    }
+   }
+  ],
+  "https://www.unccd.int/resources/unccd-library/extreme-heat-preparing-heatwaves-future": [
+   {
+    "kind": "content",
+    "batch": "2026-12-season",
+    "checked": "2026-12-31",
+    "status": "OK",
+    "terms": {
+     "Extreme heat: Preparing for the heatwaves of the future": true,
+     "International Federation of Red Cross and Red Crescent Societies": true,
+     "South and South-West Asia": true
+    },
+    "passages": {
+     "Extreme heat: Preparing for the heatwaves of the future": "…ts Select file 1948_OCHA_IFRC_extreme_heat_report_2022.pdf Press release United for land Site map Terms of use Privacy Contact us Extreme heat: Preparing for the heatwaves of the future | UNCCD Skip to main content Resources Data & knowledge English English French Spanish Russian Chinese Arabic Land & life Our wor…",
+     "International Federation of Red Cross and Red Crescent Societies": "…year 2022 Resource type UNCCD Library Corporate Author United Nations Office for the Coordination of Humanitarian Affairs (OCHA), International Federation of Red Cross and Red Crescent Societies (IFRC) Material Type ebook Climate change is already having severe impacts across our planet, bringing new and previously unimagi…",
+     "South and South-West Asia": "We are particularly concerned about the impact of these heat emergencies on people in the countries we support together and collectively providing humanitarian assistance and protection– including in Latin America, the Sahel, South and South-West Asia and the Horn of Africa."
     }
    }
   ],

@@ -260,6 +260,11 @@
    "date": "2026-12-23",
    "scope": "one concept approved again without the word \"excess deaths\"; nothing else in it changed",
    "by": "the site owner (non-personal record)"
+  },
+  "D-0071": {
+   "date": "2026-12-31",
+   "scope": "one classification approved again after its record changed: levers:anticipatory as Anticipatory action (CS-C-000136), with one guide link in the record replaced; its words, field and meaning unchanged",
+   "by": "the site owner (non-personal record)"
   }
  },
  "concepts": {
@@ -9261,9 +9266,9 @@
    "sourceFile": "data/core/LEVERS.json"
   },
   "assignment:d-0060-k-216-001": {
-   "decision": "D-0060",
-   "hash": "2895a8345573b30618301134a41a60c9e8a6894cbf8e869858e82a3835d1420e",
-   "source": "6cc1dd5d315b2c95",
+   "decision": "D-0071",
+   "hash": "132f803f1ad2ad3620a5f495131d944f0710d801ba30b4555d590e088569995d",
+   "source": "890e0dcbaa458407",
    "concept": "62111c3866d2cffd9e40308c99728503e0249f2f50007e4ad2e175fd58957508",
    "sourceFile": "data/core/LEVERS.json"
   },

@@ -3206,7 +3206,7 @@
     }
    ],
    "version": "0.1.0",
-   "reviewRef": "D-0060",
+   "reviewRef": "D-0071",
    "quote": "anticipatory; anticipatory action",
    "meaning": "The record's own id field reads \"anticipatory\" and \"anticipatory action\", which the lookup maps to Anticipatory action. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
    "collection": "levers"

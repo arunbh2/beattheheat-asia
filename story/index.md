@@ -610,7 +610,7 @@ Browse all 389 organisations
 
 - [Wellcome](https://wellcome.org/our-priorities/climate-and-health/extreme-heat): the research frontier on heat and health
 
-- [Beyond individual risk](https://zcralliance.org/blogs/why-extreme-heat-demands-a-systems-response/): why extreme heat demands a whole-system response
+- [Extreme heat: preparing for the heatwaves of the future](https://www.unccd.int/resources/unccd-library/extreme-heat-preparing-heatwaves-future): a 2022 report by OCHA and the IFRC on how heat strains the systems that keep people healthy, and five steps to prepare
 
 This list is a starting point, not a directory of everyone working on heat.
 

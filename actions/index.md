@@ -1,6 +1,6 @@
 Title: Actions that break the vicious cycles of extreme heat | Common Shade
 Address: https://commonshade.asia/actions/
-Updated: 2026-12-30
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
 > 37 actions that cut a link in one or more vicious cycles of extreme heat: who can take each one, how soon it works, examples from Asia and practical guides.
@@ -602,7 +602,7 @@ Sources: [Red Cross Red Crescent Climate Centre, 2024](https://www.climatecentre
 ### Practical guides
 
 - [Understanding the global landscape of heat early warning systems (with case studies from Bangladesh, Nepal, Pakistan, the Philippines and Vietnam)](https://www.preventionweb.net/publication/documents-and-publications/understanding-global-landscape-heat-early-warning-systems) IFRC, Practical Action and the Red Cross Red Crescent Climate Centre, for the Zurich Climate Resilience Alliance, 2026
-- [Early warning systems: resources](https://zcralliance.org/resources-ews/) Zurich Climate Resilience Alliance
+- [Early warning early action in secondary cities in South Asia: guidance note](https://cdkn.org/sites/default/files/2022-04/RCCC%20Guidance%20Note-EWEA.pdf) Red Cross Red Crescent Climate Centre, 2022
 - [Thriving in a Warming World: climate intelligence for extreme heat](https://www.ceew.in/sites/default/files/ceew-thriving-warming-world-climate-intelligence-extreme-heat.pdf) Council on Energy, Environment and Water (CEEW), 2026
 
 [See it on the map](https://commonshade.asia/story/#break-anticipatory) · [Who works on this](https://commonshade.asia/heat-network/?action=anticipatory)

@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "71de470dcc3b0adb",
-  "changed": "2026-12-30",
-  "t": "9bbb1a0956fc9b29"
+  "hash": "e50bdb3ea4132cb9",
+  "changed": "2026-12-31",
+  "t": "dee33106989e178b"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -17010,9 +17010,9 @@
   "t": "3395157f12e24eb7"
  },
  "/actions/": {
-  "hash": "4844c22b49d4a738",
-  "changed": "2026-12-30",
-  "t": "003d2b8a322605fe"
+  "hash": "d2af36570accf5e7",
+  "changed": "2026-12-31",
+  "t": "3507547edc3b046d"
  },
  "/approach/": {
   "hash": "b8deff791884a34a",
@@ -17335,7 +17335,7 @@
   "t": "b949fc6e811ec8bc"
  },
  "/cities/delhi/": {
-  "hash": "b9e028728890960e",
+  "hash": "a519889ef7093a27",
   "changed": "2026-12-30",
   "t": "ec29aadb577db7e9"
  },
@@ -18910,9 +18910,9 @@
   "t": "00464854330dc9b4"
  },
  "/evidence/heat-taxonomy/connections/": {
-  "hash": "d6ab4d78afaf6e24",
-  "changed": "2026-12-30",
-  "t": "dffdb7da740b86d6"
+  "hash": "5cdfa124562ca056",
+  "changed": "2026-12-31",
+  "t": "e5c9ad0ac5369a7c"
  },
  "/evidence/heat-taxonomy/downloads/": {
   "hash": "2d158040f4fc657e",
@@ -19180,7 +19180,7 @@
   "t": "b5b500cee61b66b2"
  },
  "/fund/public-finance/": {
-  "hash": "3047b94f4c3bfc8c",
+  "hash": "1162156d0f5ac145",
   "changed": "2026-12-29",
   "t": "46c5618f63fede6a"
  },
@@ -19190,9 +19190,9 @@
   "t": "098c759f5ab56a8b"
  },
  "/growing/": {
-  "hash": "47d1b6c141676309",
-  "changed": "2026-12-30",
-  "t": "544c76fa1717526c"
+  "hash": "47c2409494138995",
+  "changed": "2026-12-31",
+  "t": "3dea09848ae97676"
  },
  "/guide/": {
   "hash": "a09fc79b1500d811",
@@ -19215,7 +19215,7 @@
   "t": "d8a3856b2ab7bb42"
  },
  "/heat-assembly/": {
-  "hash": "430d4d110c544641",
+  "hash": "f875a7372c7389af",
   "changed": "2026-12-13",
   "t": "bce5c774ef498f47"
  },
@@ -20253,7 +20253,7 @@
   "t": "d5f40ca58368c0a0"
  },
  "/heat-network/": {
-  "hash": "9e3d9108469a4e82",
+  "hash": "a945fe38ec0cb75a",
   "changed": "2026-12-29",
   "t": "c730891fc9817454"
  },
@@ -20528,7 +20528,7 @@
   "t": "e23ab9ced124e33d"
  },
  "/live-through-a-heatwave/": {
-  "hash": "3e9cc5690aa61d33",
+  "hash": "8a1a851d9c730348",
   "changed": "2026-12-13",
   "t": "3c93f17a0283637b"
  },
@@ -21113,7 +21113,7 @@
   "t": "ec2f7be913d5cc45"
  },
  "/my/": {
-  "hash": "9e1aa2986fef15b9",
+  "hash": "7262ec1659f9d3bc",
   "changed": "2026-12-28",
   "t": "1d0ce4b4e731623d"
  },
@@ -21447,12 +21447,12 @@
   "t": "e9b4d420400a026f"
  },
  "/paying-when-heat-strikes/": {
-  "hash": "0717451f0d40e270",
+  "hash": "9546be872fb233f2",
   "changed": "2026-12-30",
   "t": "bce012484b96672d"
  },
  "/paying-when-heat-strikes/insurance/": {
-  "hash": "814282fd25c423ec",
+  "hash": "80ba7f2c015b353e",
   "changed": "2026-12-27",
   "t": "7001200449c72e97"
  },
@@ -21482,7 +21482,7 @@
   "t": "d7bcdbf86f586bc9"
  },
  "/paying-when-heat-strikes/insurance/tools/": {
-  "hash": "c81c8b4f4551aa4b",
+  "hash": "5819cc3447da7104",
   "changed": "2026-12-17",
   "t": "a1962d8ae03034aa"
  },
@@ -21492,7 +21492,7 @@
   "t": "8e7070d6d2b19fb4"
  },
  "/plan/field-check/": {
-  "hash": "a2b7d9eb0b207620",
+  "hash": "b1dc44be3a073208",
   "changed": "2026-12-27",
   "t": "66b7e8cc0e9ef4ad"
  },
@@ -21502,7 +21502,7 @@
   "t": "c193cfdc729f7aad"
  },
  "/plan/investment/compare/": {
-  "hash": "0ff877f6f09d3893",
+  "hash": "5c6a79bc7495954d",
   "changed": "2026-12-22",
   "t": "ba16cd9419602f30"
  },
@@ -21567,7 +21567,7 @@
   "t": "762f0836798d125d"
  },
  "/plan/investment/warnings/": {
-  "hash": "250713dedfd35624",
+  "hash": "3d63408c3f769007",
   "changed": "2026-12-27",
   "t": "ef9c5c3f48b2a6ad"
  },
@@ -22337,7 +22337,7 @@
   "t": "022c2b4609128d69"
  },
  "/rest-without-losing-income/": {
-  "hash": "ef1ecec16c629c12",
+  "hash": "1bd6a5ed44f7da6c",
   "changed": "2026-12-29",
   "t": "6201656b28dc9368"
  },
@@ -22352,7 +22352,7 @@
   "t": "ab4ed29cddc4a4ab"
  },
  "/signals/": {
-  "hash": "e0a494efbe1cb9e6",
+  "hash": "11f039d8960062f5",
   "changed": "2026-12-29",
   "t": "f1ad153882cda9e5"
  },
@@ -23172,7 +23172,7 @@
   "t": "77e62380cdecc7ba"
  },
  "/sources/": {
-  "hash": "1bb92bc4d5892095",
+  "hash": "19995113de3f0f5e",
   "changed": "2026-12-30",
   "t": "536fea224e471308"
  },
@@ -23212,7 +23212,7 @@
   "t": "59888237f9e3379d"
  },
  "/understand/food-and-agriculture/": {
-  "hash": "4ed2fbbf21882fc5",
+  "hash": "cf2418843ed1c36e",
   "changed": "2026-12-29",
   "t": "0be65c18587e7c8a"
  },

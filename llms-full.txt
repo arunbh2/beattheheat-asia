@@ -1980,7 +1980,7 @@ Watch for: No side effect is documented for this action itself in the sources re
 
 - Guide: Understanding the global landscape of heat early warning systems (with case studies from Bangladesh, Nepal, Pakistan, the Philippines and Vietnam) (IFRC, Practical Action and the Red Cross Red Crescent Climate Centre, for the Zurich Climate Resilience Alliance, 2026) https://www.preventionweb.net/publication/documents-and-publications/understanding-global-landscape-heat-early-warning-systems
 
-- Guide: Early warning systems: resources (Zurich Climate Resilience Alliance) https://zcralliance.org/resources-ews/
+- Guide: Early warning early action in secondary cities in South Asia: guidance note (Red Cross Red Crescent Climate Centre, 2022) https://cdkn.org/sites/default/files/2022-04/RCCC%20Guidance%20Note-EWEA.pdf
 
 - Guide: Thriving in a Warming World: climate intelligence for extreme heat (Council on Energy, Environment and Water (CEEW), 2026) https://www.ceew.in/sites/default/files/ceew-thriving-warming-world-climate-intelligence-extreme-heat.pdf
 
@@ -11045,15 +11045,15 @@ See what we are learning, what is changing, and how it connects to protection fr
 
 ### How the work behind the commons grew
 
-Dated by the publication date of the work Common Shade draws on (1171 of 2003 works dated; 807 have no established date yet, 25 only an "online by" date; 496 links to organisations are counted apart and never dated). Common Shade began gathering this work in October 2026; the dates below are when the work was published, not when it was added.
+Dated by the publication date of the work Common Shade draws on (1172 of 2003 works dated; 806 have no established date yet, 25 only an "online by" date; 496 links to organisations are counted apart and never dated). Common Shade began gathering this work in October 2026; the dates below are when the work was published, not when it was added.
 
-- Before 2024: 482 works. Financing: 81; Institutions and plans: 64; Practical measures: 102; Experience: 25; Evidence: 210.
+- Before 2024: 483 works. Financing: 81; Institutions and plans: 64; Practical measures: 103; Experience: 25; Evidence: 210.
 
-- 2024: 205 works published (98 with a known month), 687 in all by the end of the period. Financing: 118; Institutions and plans: 89; Practical measures: 140; Experience: 50; Evidence: 290.
+- 2024: 205 works published (98 with a known month), 688 in all by the end of the period. Financing: 118; Institutions and plans: 89; Practical measures: 141; Experience: 50; Evidence: 290.
 
-- 2025: 222 works published (126 with a known month), 909 in all by the end of the period. Financing: 173; Institutions and plans: 117; Practical measures: 193; Experience: 76; Evidence: 350.
+- 2025: 222 works published (126 with a known month), 910 in all by the end of the period. Financing: 173; Institutions and plans: 117; Practical measures: 194; Experience: 76; Evidence: 350.
 
-- 2026 so far: 262 works published (153 with a known month), 1171 in all by the end of the period. Financing: 230; Institutions and plans: 136; Practical measures: 260; Experience: 111; Evidence: 434.
+- 2026 so far: 262 works published (153 with a known month), 1172 in all by the end of the period. Financing: 230; Institutions and plans: 136; Practical measures: 261; Experience: 111; Evidence: 434.
 
 ### Changes, newest first
 

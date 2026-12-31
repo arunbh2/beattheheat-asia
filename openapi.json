@@ -531,7 +531,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Title: Common Shade · Understanding extreme heat, an open evidence platform\nAddress: https://commonshade.asia/\nUpdated: 2026-12-30\nLicence: CC BY 4.0\n\n> Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps."
+                "example": "Title: Common Shade · Understanding extreme heat, an open evidence platform\nAddress: https://commonshade.asia/\nUpdated: 2026-12-31\nLicence: CC BY 4.0\n\n> Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps."
               }
             }
           }
