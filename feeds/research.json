@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:55:02.537Z",
+ "updated": "2026-12-31T20:00:48.447Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
@@ -13,16 +13,6 @@
    "url": "https://doi.org/10.1016/j.lanplh.2026.101575",
    "firstAuthor": "Baumgart N",
    "issue": "2027-12-14"
-  },
-  {
-   "title": "Effects of heat stress on physiological responses, sport-specific performance, and cognition in basketball players: a narrative review",
-   "journal": "Frontiers in physiology",
-   "date": "2026-12-30",
-   "doi": "",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://europepmc.org/article/PMC/PMC13918355",
-   "firstAuthor": "Li Z"
   },
   {
    "title": "Interactive and joint associations of ambient temperature and PM₂.₅ with daily stroke counts: a 12-year time-series study in Heze, China",
@@ -115,6 +105,16 @@
    "firstAuthor": "Itikhar H"
   },
   {
+   "title": "Disease conditions presenting to the emergency department during extreme heat events: A systematic review",
+   "journal": "The journal of climate change and health",
+   "date": "2026-12-19",
+   "doi": "",
+   "pmid": "",
+   "preprint": false,
+   "url": "https://europepmc.org/article/PMC/PMC13926317",
+   "firstAuthor": "Refat T"
+  },
+  {
    "title": "Microclimates and indoor heat exposure: applying local climate zones to inform adaptation strategies in Ghana and South Africa.",
    "journal": "Environmental research, health : ERH",
    "date": "2026-12-18",
@@ -143,6 +143,16 @@
    "preprint": false,
    "url": "https://doi.org/10.1007/s00484-026-03404-0",
    "firstAuthor": "Nisha"
+  },
+  {
+   "title": "Effects of heat stress on physiological responses, sport-specific performance, and cognition in basketball players: a narrative review.",
+   "journal": "Frontiers in physiology",
+   "date": "2026-12-15",
+   "doi": "10.3389/fphys.2026.2030325",
+   "pmid": "43256058",
+   "preprint": false,
+   "url": "https://doi.org/10.3389/fphys.2026.2030325",
+   "firstAuthor": "Li Z"
   },
   {
    "title": "Physiological strain and hydration responses to occupational heat exposure among male brick molders in eastern India.",
@@ -283,6 +293,16 @@
    "preprint": false,
    "url": "https://doi.org/10.1007/s10661-026-16260-7",
    "firstAuthor": "Singh M"
+  },
+  {
+   "title": "Heat Exposure And Dementia Among Older Adults: Incidence Rises Faster Than Prevalence",
+   "journal": "Innovation in aging",
+   "date": "2026-12-01",
+   "doi": "",
+   "pmid": "",
+   "preprint": false,
+   "url": "https://europepmc.org/article/PMC/PMC13925270",
+   "firstAuthor": ""
   },
   {
    "title": "Supplementation of N-Carbamylglutamate Enhances Semen Quality, Supra-, Marginal, and Intra-Testicular Hemodynamics, Seminal Plasma Markers, and Hormonal Profile in Male Camels (Camelus dromedarius) Under Heat Stress Conditions",
@@ -583,26 +603,6 @@
    "preprint": false,
    "url": "https://doi.org/10.1371/journal.pone.0359681",
    "firstAuthor": "Blount H"
-  },
-  {
-   "title": "Occupational heat stress in nurses working in hot environments and wearing personal protective equipment: mechanisms, health and safety implications, and prevention.",
-   "journal": "Frontiers in public health",
-   "date": "2026-11-02",
-   "doi": "10.3389/fpubh.2026.1986823",
-   "pmid": "43042310",
-   "preprint": false,
-   "url": "https://doi.org/10.3389/fpubh.2026.1986823",
-   "firstAuthor": "Xu X"
-  },
-  {
-   "title": "500 years of May temperature variability in Balochistan reconstructed from Juniperus excelsa tree rings: heat stress, growth-collapse extremes, and implications for an endangered relict forest",
-   "journal": "Preprint",
-   "date": "2026-11-02",
-   "doi": "10.21203/rs.3.rs-10746072/v1",
-   "pmid": "",
-   "preprint": true,
-   "url": "https://doi.org/10.21203/rs.3.rs-10746072/v1",
-   "firstAuthor": "Majeed M"
   }
  ]
 }

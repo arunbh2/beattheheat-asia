@@ -1,9 +1,9 @@
 Title: Sources and references | Common Shade
 Address: https://commonshade.asia/sources/
-Updated: 2026-12-30
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
-> Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2725 sources, each with where it is used on the site.
+> Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2728 sources, each with where it is used on the site.
 
 Where does every claim come from?
 
@@ -22,7 +22,7 @@ Every claim on Common Shade links to its source. Each entry below shows who publ
 
 Search sources
 
-2,725 sources
+2,728 sources
 
 Browse by source type
 
@@ -30,7 +30,7 @@ Watch the introduction
 
 **Watch: Every claim, linked** · 0:26 · narrated, captions in the picture
 
-## Heat in the news 291
+## Heat in the news 294
 
 Every headline and new paper that has appeared on Heat in the news, newest first. The live page shows the latest two weeks of news and four months of research; this list keeps them all. Headlines are the outlets’ own; listing one is not an endorsement of its framing.
 
@@ -58,6 +58,8 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 
 - [Social vulnerability, energy poverty, and household coping strategies during urban heatwaves in Pakistan](https://doi.org/10.21203/rs.3.rs-11905158/v1)Itikhar H et al. · Preprint · preprint · 21 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
+- [Disease conditions presenting to the emergency department during extreme heat events: A systematic review](https://europepmc.org/article/PMC/PMC13926317)Refat T et al. · The journal of climate change and health · 19 Dec 2026 · europepmc.orgUsed on: Heat in the news: new research
+
 - [Microclimates and indoor heat exposure: applying local climate zones to inform adaptation strategies in Ghana and South Africa](https://doi.org/10.1088/2752-5309/aec46d)Kapwata T et al. · Environmental research, health : ERH · 18 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Heatwaves and children's future: a call for coordinated global action](https://doi.org/10.7189/jogh.16.03045)Chaabane S et al. · Journal of global health · 18 Dec 2026 · doi.orgUsed on: Heat in the news: new research
@@ -66,15 +68,17 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 
 - [Physiological strain and hydration responses to occupational heat exposure among male brick molders in eastern India](https://doi.org/10.1080/15459624.2026.2763468)A.R.S. Badari Nath et al. · Journal of Occupational and Environmental Hygiene · 15 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
-- [Spatiotemporal dynamics of heatwaves, dangerous humid heat, and population exposure in Southeast Asia (1990–2025)](https://doi.org/10.1038/s41598-026-84516-w)Ming Han Lim et al. · Scientific Reports · 15 Dec 2026 · doi.orgUsed on: Heat in the news: new research
-
 - [Hot weather persists in Ho Chi Minh City as Xmas around the corner](https://e.vnexpress.net/news/news/environment/hot-weather-persists-in-ho-chi-minh-city-as-xmas-around-the-corner-5156063.html)VnExpress International · Vietnam · 14 Dec 2026 · e.vnexpress.netUsed on: Heat in the news: headlines
 
 - [Dangerous heat index hits 3 areas on Monday, Nov. 30](https://newsinfo.inquirer.net/2349690/dangerous-heat-index-hits-3-areas-on-monday-nov-30)Inquirer · Philippines · 30 Nov 2026 · newsinfo.inquirer.netUsed on: Heat in the news: headlines
 
+- [Spatiotemporal dynamics of heatwaves, dangerous humid heat, and population exposure in Southeast Asia (1990–2025)](https://doi.org/10.1038/s41598-026-84516-w)Ming Han Lim et al. · Scientific Reports · 15 Dec 2026 · doi.orgUsed on: Heat in the news: new research
+
 - [Suspected Critical Illness-Related Corticosteroid Insufficiency Complicating Severe Heat Stroke With Delayed Unexplained Hypothermia: A Case Report](https://doi.org/10.12659/ajcr.954774)Aiko Tokushige et al. · American Journal of Case Reports · 15 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Measuring Mental Health Awareness Through the Preparedness for Urban Heatwave: A Qualitative Comparative Analysis Approach](https://doi.org/10.1017/gmh.2026.10385)Md. Mazaharul Hider Joy et al. · Cambridge Prisms Global Mental Health · 15 Dec 2026 · doi.orgUsed on: Heat in the news: new research
+
+- [Effects of heat stress on physiological responses, sport-specific performance, and cognition in basketball players: a narrative review](https://doi.org/10.3389/fphys.2026.2030325)Li Z et al. · Frontiers in physiology · 15 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India](https://europepmc.org/article/MED/43182658)Roy S. et al. · Journal of injury & violence research · 14 Dec 2026 · europepmc.orgUsed on: Heat in the news: new research
 
@@ -215,6 +219,8 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 - [Coral Holobionts During Long-Term Heat Stress and Recovery: Temporal Dynamics of Holobiont Physiology, Symbiotic Algae and Associated Bacteria](https://doi.org/10.1111/1462-2920.70530)Li Y et al. · Environmental microbiology · 1 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Supplementation of N-Carbamylglutamate Enhances Semen Quality, Supra-, Marginal, and Intra-Testicular Hemodynamics, Seminal Plasma Markers, and Hormonal Profile in Male Camels (Camelus dromedarius) Under Heat Stress Conditions](https://europepmc.org/article/PMC/PMC13910524)Abdelnaby E et al. · Veterinary sciences · 1 Dec 2026 · europepmc.orgUsed on: Heat in the news: new research
+
+- [Heat Exposure And Dementia Among Older Adults: Incidence Rises Faster Than Prevalence](https://europepmc.org/article/PMC/PMC13925270)Innovation in aging · 1 Dec 2026 · europepmc.orgUsed on: Heat in the news: new research
 
 - [Indonesia faces ‘double threat’ of wildfire smoke and heatwaves, according to new study](https://www.eco-business.com/news/indonesia-faces-double-threat-of-wildfire-smoke-and-heatwaves-according-to-new-study/)Eco-Business · Indonesia · 30 Nov 2026 · eco-business.comUsed on: Heat in the news: headlines
 

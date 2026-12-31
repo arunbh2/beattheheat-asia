@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-31T06:54:45.656Z",
+ "updated": "2026-12-31T20:00:17.410Z",
  "keepDays": 14,
  "sources": [
   {
    "name": "regional news outlets",
    "ok": true,
-   "found": 462
+   "found": 482
   },
   {
    "name": "GDELT Project",
    "ok": false,
    "found": 0,
-   "error": "GDELT replied: Your query was too short or too long. "
+   "error": "fetch failed: UND_ERR_CONNECT_TIMEOUT"
   }
  ],
  "query": "(heatwave OR \"heat wave\" OR \"extreme heat\" OR \"heat stress\" OR heatstroke OR \"heat index\") (India OR Bangladesh OR Nepal OR \"Sri Lanka\" OR Pakistan OR Bhutan OR Maldives OR Cambodia OR Indonesia OR Philippines OR Singapore OR Thailand OR Vietnam OR Malaysia OR Myanmar OR Laos) sourcelang:english",

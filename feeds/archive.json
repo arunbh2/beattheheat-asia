@@ -329,6 +329,14 @@
    "preprint": true
   },
   {
+   "title": "Disease conditions presenting to the emergency department during extreme heat events: A systematic review",
+   "url": "https://europepmc.org/article/PMC/PMC13926317",
+   "journal": "The journal of climate change and health",
+   "date": "2026-12-19",
+   "firstAuthor": "Refat T",
+   "preprint": false
+  },
+  {
    "title": "Microclimates and indoor heat exposure: applying local climate zones to inform adaptation strategies in Ghana and South Africa.",
    "url": "https://doi.org/10.1088/2752-5309/aec46d",
    "journal": "Environmental research, health : ERH",
@@ -382,6 +390,14 @@
    "journal": "Cambridge Prisms Global Mental Health",
    "date": "2026-12-15",
    "firstAuthor": "Md. Mazaharul Hider Joy",
+   "preprint": false
+  },
+  {
+   "title": "Effects of heat stress on physiological responses, sport-specific performance, and cognition in basketball players: a narrative review.",
+   "url": "https://doi.org/10.3389/fphys.2026.2030325",
+   "journal": "Frontiers in physiology",
+   "date": "2026-12-15",
+   "firstAuthor": "Li Z",
    "preprint": false
   },
   {
@@ -942,6 +958,14 @@
    "journal": "Veterinary sciences",
    "date": "2026-12-01",
    "firstAuthor": "Abdelnaby E",
+   "preprint": false
+  },
+  {
+   "title": "Heat Exposure And Dementia Among Older Adults: Incidence Rises Faster Than Prevalence",
+   "url": "https://europepmc.org/article/PMC/PMC13925270",
+   "journal": "Innovation in aging",
+   "date": "2026-12-01",
+   "firstAuthor": "",
    "preprint": false
   },
   {
@@ -2298,5 +2322,5 @@
    "preprint": false
   }
  ],
- "updated": "2026-12-30T23:39:35.403Z"
+ "updated": "2026-12-31T20:00:48.544Z"
 }
