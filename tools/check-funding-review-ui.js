@@ -208,6 +208,7 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
     ok(!(await p.$eval('[data-pl-act="save"]', e => e.disabled)) && !(await p.$eval('[data-pl-act="print"]', e => e.disabled)), "finance-only plan: save or print is disabled");
     ok(/FUNDING ROUTES UNDER REVIEW/.test(await p.evaluate(() => window.CS_PLAN.text())), "finance-only plan: the plan text leaves out the routes");
     // the editable file brings the same route back into an empty browser
+    await p.click(".plan-summary__out > summary");
     const [dl] = await Promise.all([p.waitForEvent("download"), p.locator('[data-pl-act="save"]').first().click()]);
     const file = await dl.path(), kept = JSON.stringify(st.fundingReviews);
     const { ctx: c2, p: q } = await page(); await go(q, "/plan/"); await q.waitForTimeout(400);

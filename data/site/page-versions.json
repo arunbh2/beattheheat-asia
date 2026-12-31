@@ -1,6 +1,6 @@
 {
  "/": {
-  "hash": "6eed5ab54ef7aee5",
+  "hash": "17fe87a101cd138b",
   "changed": "2026-12-31",
   "t": "dee33106989e178b"
  },
@@ -17010,7 +17010,7 @@
   "t": "3395157f12e24eb7"
  },
  "/actions/": {
-  "hash": "a542b7d9b0d8182e",
+  "hash": "8c2c714ca59aa0c8",
   "changed": "2026-12-31",
   "t": "3507547edc3b046d"
  },
@@ -17335,7 +17335,7 @@
   "t": "700d364d1c42f00b"
  },
  "/cities/delhi/": {
-  "hash": "88e0805a1265e621",
+  "hash": "07464a984598f301",
   "changed": "2026-12-31",
   "t": "f6e6af630b5c570c"
  },
@@ -19180,7 +19180,7 @@
   "t": "b5b500cee61b66b2"
  },
  "/fund/public-finance/": {
-  "hash": "e1fb4b70a6fe1457",
+  "hash": "45e1e17d8808eb50",
   "changed": "2026-12-29",
   "t": "46c5618f63fede6a"
  },
@@ -19215,7 +19215,7 @@
   "t": "d8a3856b2ab7bb42"
  },
  "/heat-assembly/": {
-  "hash": "4489a75d86b18b43",
+  "hash": "6359212d35ba0681",
   "changed": "2026-12-13",
   "t": "bce5c774ef498f47"
  },
@@ -20253,7 +20253,7 @@
   "t": "d5f40ca58368c0a0"
  },
  "/heat-network/": {
-  "hash": "27adcf3d71bc86ad",
+  "hash": "79f3693dfc4e9961",
   "changed": "2026-12-29",
   "t": "c730891fc9817454"
  },
@@ -20263,9 +20263,9 @@
   "t": "1dff4681f6d1da65"
  },
  "/heat-tools/": {
-  "hash": "d9cbd059d87d6d9d",
-  "changed": "2026-12-23",
-  "t": "b6e8d8727038e4b3"
+  "hash": "d78d57067ecf2c06",
+  "changed": "2026-12-31",
+  "t": "9cb6fd83c84105f1"
  },
  "/heat-tools/artpark_heat_forecast/": {
   "hash": "015faea2095aa447",
@@ -20528,7 +20528,7 @@
   "t": "e23ab9ced124e33d"
  },
  "/live-through-a-heatwave/": {
-  "hash": "7fe3dd5f00160e21",
+  "hash": "cc74af664fe364df",
   "changed": "2026-12-13",
   "t": "3c93f17a0283637b"
  },
@@ -21113,7 +21113,7 @@
   "t": "ec2f7be913d5cc45"
  },
  "/my/": {
-  "hash": "704bf203fcdf2446",
+  "hash": "550d04d591d146b9",
   "changed": "2026-12-28",
   "t": "1d0ce4b4e731623d"
  },
@@ -21447,12 +21447,12 @@
   "t": "e9b4d420400a026f"
  },
  "/paying-when-heat-strikes/": {
-  "hash": "8f7b34f7d17193d4",
+  "hash": "d1c1a6e2ef71a23c",
   "changed": "2026-12-30",
   "t": "bce012484b96672d"
  },
  "/paying-when-heat-strikes/insurance/": {
-  "hash": "0a91a18fb1a9448f",
+  "hash": "2d5ba856687932ba",
   "changed": "2026-12-27",
   "t": "7001200449c72e97"
  },
@@ -21482,17 +21482,17 @@
   "t": "d7bcdbf86f586bc9"
  },
  "/paying-when-heat-strikes/insurance/tools/": {
-  "hash": "b96fe08e2d36ec1d",
+  "hash": "5753f4d2c1d5fbfb",
   "changed": "2026-12-17",
   "t": "a1962d8ae03034aa"
  },
  "/plan/": {
-  "hash": "20eee8c19c368106",
+  "hash": "28a44dcc703e7388",
   "changed": "2026-12-31",
   "t": "8e7070d6d2b19fb4"
  },
  "/plan/field-check/": {
-  "hash": "a0a7224a81744f52",
+  "hash": "3649dda3aed446f6",
   "changed": "2026-12-27",
   "t": "66b7e8cc0e9ef4ad"
  },
@@ -21502,7 +21502,7 @@
   "t": "c193cfdc729f7aad"
  },
  "/plan/investment/compare/": {
-  "hash": "cb7e6b1a3ebdaee3",
+  "hash": "6bf15822f17f1954",
   "changed": "2026-12-22",
   "t": "ba16cd9419602f30"
  },
@@ -21567,7 +21567,7 @@
   "t": "762f0836798d125d"
  },
  "/plan/investment/warnings/": {
-  "hash": "3e0f12e9e2d3ae8a",
+  "hash": "29a12247dce42510",
   "changed": "2026-12-27",
   "t": "ef9c5c3f48b2a6ad"
  },
@@ -22337,7 +22337,7 @@
   "t": "022c2b4609128d69"
  },
  "/rest-without-losing-income/": {
-  "hash": "067d9891a5b07e93",
+  "hash": "cde88e5b12c0a907",
   "changed": "2026-12-29",
   "t": "6201656b28dc9368"
  },
@@ -22352,7 +22352,7 @@
   "t": "ab4ed29cddc4a4ab"
  },
  "/signals/": {
-  "hash": "8c2729b03dae64f1",
+  "hash": "3498e5bd1dd9abe7",
   "changed": "2026-12-31",
   "t": "80ed0ea9ef49d18b"
  },
@@ -23212,7 +23212,7 @@
   "t": "59888237f9e3379d"
  },
  "/understand/food-and-agriculture/": {
-  "hash": "d4de8f680182bfe3",
+  "hash": "026fbec9286c4894",
   "changed": "2026-12-29",
   "t": "0be65c18587e7c8a"
  },

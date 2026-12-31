@@ -49,6 +49,7 @@ module.exports = function heatTools({ page, write, esc, hero, V, D }) {
   const ensoRoute = () => `<section class="ht-sec ht-enso" id="el-nino" aria-labelledby="ht-enso-h"><h2 class="ht-h2" id="ht-enso-h">I need to prepare for El Niño-related seasonal risk</h2>
       <p class="ht-p">Tools sorted by the question each answers, from the Pacific to a local warning. A bulletin, a monitoring dashboard, a forecast service, a warning service and a workbook do different jobs; read each with its own issue date. The current outlook, explained: <a href="/el-nino/#outlook">El Niño and heat in Asia</a>; preparing a city: <a href="/el-nino-and-cities/">El Niño and India's smaller cities</a>.</p>
       <p class="ht-p ht-enso__note">${esc(H.ROUTE_NOTE)}</p>
+      <p class="ht-note">Reading a seasonal El Niño signal? A probability for the Pacific is not a heatwave forecast for a city: <a href="/el-nino-and-cities/#outlook">El Niño and India's smaller cities</a> explains what it can and cannot tell a municipality, with the latest dated outlooks and a route to your own district's warning. How El Niño reaches Asia, region by region: <a href="/el-nino/">El Niño and heat in Asia</a>.</p>
       ${H.ROUTES.map(([k, name, q]) => { const rs = seasonal.filter(r => r.seasonal.route === k); if (!rs.length) return "";
         return `<h3 class="ht-h3" id="el-nino-${k.toLowerCase()}">${esc(k)}. ${esc(name)}: <span class="ht-enso__q">${esc(q)}</span></h3>
         <div class="ht-enso__wrap" role="region" aria-label="${esc(name)}: tools" tabindex="0"><table class="ht-enso__t"><thead><tr><th scope="col">Tool and provider</th><th scope="col">Kind</th><th scope="col">Decision it supports</th><th scope="col">Geography</th><th scope="col">Lead time</th><th scope="col">Updated</th><th scope="col">Inputs</th><th scope="col">Outputs</th><th scope="col">Limits</th><th scope="col">Access</th></tr></thead>
@@ -62,12 +63,12 @@ module.exports = function heatTools({ page, write, esc, hero, V, D }) {
   <div class="container ht-wrap">
     <form class="ht-form" id="ht-form" role="search" aria-label="Find a heat tool" hidden>
       <fieldset class="ht-fs ht-decide"><legend class="ht-legend">What are you deciding?</legend><div class="ht-opts ht-opts--chips">${opt(CAT.design.decisions.map(d => [d.id, d.label]), "decision")}</div></fieldset>
-      <div class="ht-row">
-        <label class="ht-field"><span>Country</span><select name="country"><option value="">Any country</option>${H.COUNTRIES.map(([c, n]) => `<option value="${c}">${esc(n)}</option>`).join("")}</select></label>
-        <label class="ht-field ht-field--q"><span>Search names, providers and decisions</span><input type="search" name="q" maxlength="80" autocomplete="off"></label>
-        <label class="ht-field"><span>Kind of resource</span><select name="type"><option value="">Any kind</option>${H.TYPE_GROUPS.map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join("")}</select></label>
-      </div>
-      <details class="ht-more" id="ht-more"><summary>More filters</summary><div class="ht-more__in">
+      <details class="ht-more" id="ht-more"><summary><span>More filters <b class="ht-more__n" id="ht-more-n"></b></span><span class="ht-more__what">Country, name, kind of resource and more</span></summary><div class="ht-more__in">
+        <div class="ht-row">
+          <label class="ht-field"><span>Country</span><select name="country"><option value="">Any country</option>${H.COUNTRIES.map(([c, n]) => `<option value="${c}">${esc(n)}</option>`).join("")}</select></label>
+          <label class="ht-field ht-field--q"><span>Search names, providers and decisions</span><input type="search" name="q" maxlength="80" autocomplete="off"></label>
+          <label class="ht-field"><span>Kind of resource</span><select name="type"><option value="">Any kind</option>${H.TYPE_GROUPS.map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join("")}</select></label>
+        </div>
         ${facet("role", "Who it suits", H.ROLES)}
         ${facet("access", "Access", H.ACCESS.filter(a => R.some(r => r.access.mode === a[0])))}
         <fieldset class="ht-fs"><legend>Registration</legend><div class="ht-opts">
@@ -83,15 +84,14 @@ module.exports = function heatTools({ page, write, esc, hero, V, D }) {
     <div class="ht-status"><p id="ht-count" class="ht-count" role="status" aria-live="polite">${def.external} outside resources and ${def.internal} Common Shade pages, in groups by how they apply.</p>
       <ul class="ht-chips" id="ht-chips" aria-label="Filters applied"></ul></div>
     <p class="ht-note">${esc(CAT.design.disclaimer)} It is not a weather feed, a risk score or a complete list, and Common Shade has not run any of these tools itself.</p>
-    <p class="ht-route ht-route--new"><b>New interactives:</b> <a href="/wet-bulb-wall/">The wet-bulb wall</a>: how heat and humidity together limit cooling, with the latest weather in every city Common Shade covers. <a href="/heat-futures/">Heat futures: 2035–2050</a>: projected hot days and nights near every covered city, beside who could be protected.</p>
-    <p class="ht-route"><a href="#el-nino">I need to prepare for El Niño-related seasonal risk</a>: tools from Pacific monitoring to local warnings, by decision horizon.</p>
-    <p class="ht-note">Reading a seasonal El Niño signal? A probability for the Pacific is not a heatwave forecast for a city: <a href="/el-nino-and-cities/#outlook">El Niño and India's smaller cities</a> explains what it can and cannot tell a municipality, with the latest dated outlooks and a route to your own district's warning. How El Niño reaches Asia, region by region: <a href="/el-nino/">El Niño and heat in Asia</a>.</p>
+    <p class="ht-route">Also here: <a href="#el-nino">tools for El Niño-related seasonal risk</a>, by decision horizon, and two interactives, <a href="/wet-bulb-wall/">The wet-bulb wall</a> and <a href="/heat-futures/">Heat futures</a>.</p>
     <div id="ht-results" class="ht-results">${H.groupsHTML(def, { js: false })}
       <section class="ht-group ht-group--unverified" id="ht-caution-static" aria-labelledby="htg-caution"><h3 class="ht-group__h" id="htg-caution">Caution listings</h3>
         <p class="ht-group__note">Left out of the results unless asked for. Listed for context, not as an operational recommendation.</p><div class="ht-cards">${caution.map(r => H.card(r, { js: false })).join("")}</div></section></div>
 
     <section class="ht-sec" id="compare" aria-labelledby="ht-cmp-h" hidden><h2 class="ht-h2" id="ht-cmp-h" tabindex="-1">Compare your shortlist</h2><div id="ht-compare"></div></section>
 
+    <p class="ht-route ht-route--new"><b>New interactives:</b> <a href="/wet-bulb-wall/">The wet-bulb wall</a>: how heat and humidity together limit cooling, with the latest weather in every city Common Shade covers. <a href="/heat-futures/">Heat futures: 2035–2050</a>: projected hot days and nights near every covered city, beside who could be protected.</p>
     ${ensoRoute()}
     <section class="ht-sec" id="pathways" aria-labelledby="ht-paths-h"><h2 class="ht-h2" id="ht-paths-h">${["None", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight"][CAT.curated_pathways.length] || CAT.curated_pathways.length} illustrative workflows</h2>
       <p class="ht-p">For a practitioner, the useful answer is often a combination: regional context, an official warning or local measurement, then institutional action. These are illustrative workflows, not validated protocols, automated recommendations or endorsed procedures, and no partnership with any provider is implied.</p>

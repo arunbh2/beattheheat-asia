@@ -84,7 +84,7 @@ ok(!hs.includes("adraPowerBackup") || /Amravati/.test(hl.adraPowerBackup.qual) &
 ok(Object.values(hl).every(l => l.url && l.publisher && l.year), "every line in the plan names its document, publisher and year");
 const planJs = read("plan/invest-check.js");
 ok(!/localStorage|fetch\(|XMLHttpRequest|sendBeacon/.test(planJs), "the module writes only through window.CS_PLAN and sends nothing anywhere");
-ok(/prev = \{ rowExtra: H\.rowExtra, textExtra: H\.textExtra, printExtra: H\.printExtra, summaryExtra: H\.summaryExtra, leverRemoved: H\.leverRemoved, boot: H\.boot, actionTag: H\.actionTag \}/.test(planJs), "the module keeps every earlier hook (city options, funding reviews) and adds its own after them");
+ok(/prev = \{ rowExtra: H\.rowExtra, textExtra: H\.textExtra, printExtra: H\.printExtra, summaryActions: H\.summaryActions, leverRemoved: H\.leverRemoved, boot: H\.boot, actionTag: H\.actionTag \}/.test(planJs), "the module keeps every earlier hook (city options, funding reviews) and adds its own after them");
 { const ls = planJs.split("\n"), w = ls.map((l, i) => /P\(\)\.(save|set)\(/.test(l) ? i : -1).filter(i => i >= 0);
   ok(/data-ic-preview[\s\S]*data-ic-add/.test(planJs) && w.length > 0 && w.every(i => /data-ic-(add|remove)/.test(ls.slice(Math.max(0, i - 3), i + 1).join(" "))), "nothing is written to the plan before \"Add to my plan\" (or \"Remove this check\")"); }
 ok(/investChecks !== undefined && !\(Array\.isArray\(plan\.investChecks\)/.test(read("script.js")), "the plan's own reader keeps investChecks and every other field as saved (backward compatible with bth-plan-v1)");

@@ -1,6 +1,6 @@
 Title: Heat Tool Finder: which heat tool fits your decision
 Address: https://commonshade.asia/heat-tools/
-Updated: 2026-12-23
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
 > Find tools for heat warnings, risk assessment, cooling and protection planning. Compare what each needs, what it gives, where its limits matter and what is known about using it in South and Southeast Asia.
@@ -15,11 +15,7 @@ Find tools for warnings, risk assessment, cooling and protection planning. Compa
 
 A navigation and comparison service. Inclusion is not endorsement or certification. Check local applicability, current source information and professional requirements before relying on a tool. It is not a weather feed, a risk score or a complete list, and Common Shade has not run any of these tools itself.
 
-**New interactives:** [The wet-bulb wall](https://commonshade.asia/wet-bulb-wall/): how heat and humidity together limit cooling, with the latest weather in every city Common Shade covers. [Heat futures: 2035–2050](https://commonshade.asia/heat-futures/): projected hot days and nights near every covered city, beside who could be protected.
-
-[I need to prepare for El Niño-related seasonal risk](#el-nino): tools from Pacific monitoring to local warnings, by decision horizon.
-
-Reading a seasonal El Niño signal? A probability for the Pacific is not a heatwave forecast for a city: [El Niño and India's smaller cities](https://commonshade.asia/el-nino-and-cities/#outlook) explains what it can and cannot tell a municipality, with the latest dated outlooks and a route to your own district's warning. How El Niño reaches Asia, region by region: [El Niño and heat in Asia](https://commonshade.asia/el-nino/).
+Also here: [tools for El Niño-related seasonal risk](#el-nino), by decision horizon, and two interactives, [The wet-bulb wall](https://commonshade.asia/wet-bulb-wall/) and [Heat futures](https://commonshade.asia/heat-futures/).
 
 ### Country services and assessments 17
 
@@ -733,11 +729,15 @@ Public description reviewed · 2026-11-10
 
 [View profile](https://commonshade.asia/heat-tools/niosh/)
 
+**New interactives:** [The wet-bulb wall](https://commonshade.asia/wet-bulb-wall/): how heat and humidity together limit cooling, with the latest weather in every city Common Shade covers. [Heat futures: 2035–2050](https://commonshade.asia/heat-futures/): projected hot days and nights near every covered city, beside who could be protected.
+
 ## I need to prepare for El Niño-related seasonal risk
 
 Tools sorted by the question each answers, from the Pacific to a local warning. A bulletin, a monitoring dashboard, a forecast service, a warning service and a workbook do different jobs; read each with its own issue date. The current outlook, explained: [El Niño and heat in Asia](https://commonshade.asia/el-nino/#outlook); preparing a city: [El Niño and India's smaller cities](https://commonshade.asia/el-nino-and-cities/).
 
 None of these turns El Niño odds into a local heatwave forecast, and Common Shade does not build one. Pacific monitoring and seasonal outlooks give context and lead time; the official local warning sets agreed arrangements in motion.
+
+Reading a seasonal El Niño signal? A probability for the Pacific is not a heatwave forecast for a city: [El Niño and India's smaller cities](https://commonshade.asia/el-nino-and-cities/#outlook) explains what it can and cannot tell a municipality, with the latest dated outlooks and a route to your own district's warning. How El Niño reaches Asia, region by region: [El Niño and heat in Asia](https://commonshade.asia/el-nino/).
 
 ### A. ENSO monitoring: What is happening in the Pacific?
 

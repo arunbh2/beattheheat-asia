@@ -171,7 +171,7 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
     // the meeting brief
     await p.goto("about:blank"); await p.goto(BASE + REVIEW); STEP = "#review-solutions"; await p.waitForSelector("#review-solutions");
     await p.click(`[data-cp-q="${AK[1]}"]`).catch(() => {});
-    await p.click("[data-cp-brief]"); STEP = "#meeting-brief:not([hidden])"; await p.waitForSelector("#meeting-brief:not([hidden])");
+    await p.click(".plan-summary__out > summary"); await p.click("[data-cp-brief]"); STEP = "#meeting-brief:not([hidden])"; await p.waitForSelector("#meeting-brief:not([hidden])");
     const bt = await p.textContent("#meeting-brief");
     ok(/Working draft for discussion/.test(bt), "brief: no \"Working draft for discussion\"");
     ["Print or save PDF", "Copy meeting brief", "Return to plan"].forEach(w => ok(bt.includes(w), `brief: no "${w}" control`));
