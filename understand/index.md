@@ -1,6 +1,6 @@
 Title: Understand heat
 Address: https://commonshade.asia/understand/
-Updated: 2026-12-23
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
 > Understand heat on Common Shade: What extreme heat does, where, to whom, and how one harm leads to the next.
@@ -33,9 +33,9 @@ Choose a system to open it on the map. The number is how many consequences are d
 ## The core pages
 
 - [Vicious cycles and break points22 vicious cycles, and where they can be cut](https://commonshade.asia/story/#loops)
-- [The cooling trap New since the November 2026 editionAir conditioners, refrigerants, grids and passive cooling, and who the market leaves out](https://commonshade.asia/understand/cooling-trap/)
-- [Food, seeds and cold chains New since the November 2026 editionHow heat moves from seed to farm to market to a household’s budget](https://commonshade.asia/understand/food-and-agriculture/)
-- [Heat and security New since the November 2026 editionWhat defence and intelligence documents see in heat, and what they miss](https://commonshade.asia/heat-and-security/)
+- [The cooling trapAir conditioners, refrigerants, grids and passive cooling, and who the market leaves out](https://commonshade.asia/understand/cooling-trap/)
+- [Food, seeds and cold chainsHow heat moves from seed to farm to market to a household’s budget](https://commonshade.asia/understand/food-and-agriculture/)
+- [Heat and securityWhat defence and intelligence documents see in heat, and what they miss](https://commonshade.asia/heat-and-security/)
 
 ## Institutional and system lenses: how power sees extreme heat
 
@@ -50,30 +50,30 @@ Defence ministries, treasuries, central banks and investors each read heat throu
 
 ## Also in Understand heat
 
-- [Corporate ESG and supply chains New since the November 2026 editionWhat companies are asked to report about heat, in plain English, and what reporting does not yet see](https://commonshade.asia/understand/corporate-esg/)
-- [Company giving and heat New since the November 2026 editionWhat CSR rules in seven countries can fund, and a concept note for a CSR committee](https://commonshade.asia/understand/csr/)
+- [Corporate ESG and supply chainsWhat companies are asked to report about heat, in plain English, and what reporting does not yet see](https://commonshade.asia/understand/corporate-esg/)
+- [Company giving and heatWhat CSR rules in seven countries can fund, and a concept note for a CSR committee](https://commonshade.asia/understand/csr/)
 - [Who heat hits hardestSame heatwave, different barriersOn the path for: Health, Communities](https://commonshade.asia/who-is-at-risk/)
 - [Institutional and system lensesSix lenses: security, cooling, food, budgets, banks and investors, and what each does not yet see](https://commonshade.asia/understand/#lenses)
-- [Heat, health and the ability to act New since the November 2026 editionWho can use protection, what makes it possible, and who is left out](https://commonshade.asia/heat-health-and-equity/)
-- [When home is also the workplace New since the November 2026 editionHeat where people earn, cook, care and sleep](https://commonshade.asia/home-is-also-the-workplace/)
-- [Care that continues through heat New since the November 2026 editionWho takes on care when services close in a heat wave](https://commonshade.asia/care-through-heat/)
-- [Disability and extreme heat New since the November 2026 editionEight pathways where heat meets barriers, and who can change each](https://commonshade.asia/heat-and-disability/)
-- [Rest without losing income New since the November 2026 editionWhat makes advice to stop working possible to follow](https://commonshade.asia/rest-without-losing-income/)
+- [Heat, health and the ability to actWho can use protection, what makes it possible, and who is left out](https://commonshade.asia/heat-health-and-equity/)
+- [When home is also the workplaceHeat where people earn, cook, care and sleep](https://commonshade.asia/home-is-also-the-workplace/)
+- [Care that continues through heatWho takes on care when services close in a heat wave](https://commonshade.asia/care-through-heat/)
+- [Disability and extreme heatEight pathways where heat meets barriers, and who can change each](https://commonshade.asia/heat-and-disability/)
+- [Rest without losing incomeWhat makes advice to stop working possible to follow](https://commonshade.asia/rest-without-losing-income/)
 - [CitiesHeat, plans and cycles in 25 citiesOn the path for: Funders, City teams](https://commonshade.asia/cities/)
-- [When the rains fail New since the November 2026 editionWhat changed first: the rain, the water, the crops, or what a family could afford](https://commonshade.asia/when-the-rains-fail/)
-- [How a household makes a living New since the November 2026 editionWhen one source of income fails, what else can the family rely on? A seasonal calendar to talk through](https://commonshade.asia/when-the-rains-fail/making-a-living/)
-- [Maharashtra: what can we establish about a place? New since the November 2026 editionDrought orders and local rule for each taluka we read about, with what each record leaves out](https://commonshade.asia/when-the-rains-fail/maharashtra/)
-- [Where will the water and shade come from? New since the November 2026 editionPlan a visit about water or shade, and leave with a one-page field brief](https://commonshade.asia/cities/land-water-and-heat/)
-- [The wet-bulb wall New since the November 2026 editionHow heat and humidity together limit the body’s ability to cool, with 25 cities’ latest weather](https://commonshade.asia/wet-bulb-wall/)
-- [Heat futures: 2035–2050 New since the November 2026 editionProjected hot days and nights near 25 cities, beside who could be protected](https://commonshade.asia/heat-futures/)
+- [When the rains failWhat changed first: the rain, the water, the crops, or what a family could afford](https://commonshade.asia/when-the-rains-fail/)
+- [How a household makes a livingWhen one source of income fails, what else can the family rely on? A seasonal calendar to talk through](https://commonshade.asia/when-the-rains-fail/making-a-living/)
+- [Maharashtra: what can we establish about a place?Drought orders and local rule for each taluka we read about, with what each record leaves out](https://commonshade.asia/when-the-rains-fail/maharashtra/)
+- [Where will the water and shade come from?Plan a visit about water or shade, and leave with a one-page field brief](https://commonshade.asia/cities/land-water-and-heat/)
+- [The wet-bulb wallHow heat and humidity together limit the body’s ability to cool, with 25 cities’ latest weather](https://commonshade.asia/wet-bulb-wall/)
+- [Heat futures: 2035–2050Projected hot days and nights near 25 cities, beside who could be protected](https://commonshade.asia/heat-futures/)
 - [Countries7 national snapshots: plans, rules and moneyOn the path for: National](https://commonshade.asia/countries/)
 - [Atlas of Asia’s heatHeatwaves since 1998 and the plans that followed, on a map](https://commonshade.asia/atlas/)
-- [India's heat, district by district New since the November 2026 editionHot days and nights since 1979, with who lives there](https://commonshade.asia/atlas/india/)
+- [India's heat, district by districtHot days and nights since 1979, with who lives there](https://commonshade.asia/atlas/india/)
 - [Heatwaves that shaped Asia10 heatwaves, 1998 to 2026, and what changed after](https://commonshade.asia/heatwaves/)
-- [El Niño and heat in Asia New since the November 2026 editionHow a Pacific pattern can shift heat and rain across Asia, and how to read the outlook](https://commonshade.asia/el-nino/)
+- [El Niño and heat in AsiaHow a Pacific pattern can shift heat and rain across Asia, and how to read the outlook](https://commonshade.asia/el-nino/)
 - [How heat became visibleWhen science, health, labour and the UN began to notice heat](https://commonshade.asia/how-heat-became-visible/)
 - [IntersectionsSame heat, different lives: a note and a game](https://commonshade.asia/intersections/)
-- [Who shares the heat New since the November 2026 editionHow a hot day ties lives together, and what makes protection last: one market through a season](https://commonshade.asia/shared-heat/)
+- [Who shares the heatHow a hot day ties lives together, and what makes protection last: one market through a season](https://commonshade.asia/shared-heat/)
 - [A day in a heatwaveEight hours, seven places across Asia](https://commonshade.asia/story/#day)
 - [The web of heatEvery consequence, system by system, as textOn the path for: Research](https://commonshade.asia/the-web/)
 - [Vicious cyclesEach cycle, its evidence and what breaks it, as text](https://commonshade.asia/loops/)

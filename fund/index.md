@@ -1,6 +1,6 @@
 Title: Fund and build
 Address: https://commonshade.asia/fund/
-Updated: 2026-12-26
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
 > Fund and build on Common Shade: Where money for protection comes from, where it reaches, and what to ask before funding.
@@ -34,10 +34,10 @@ Named or not named in the sources read, across the examples behind each kind. It
 
 ## The core pages
 
-- [Public finance and procurement New since the November 2026 editionWhat budgets, finance commissions and audits show about heat, and who they do not yet reach](https://commonshade.asia/fund/public-finance/)
-- [Banks, microfinance and regulators New since the November 2026 editionHow central banks, lenders and insurance rules see heat, and where the last mile sits](https://commonshade.asia/fund/banks-regulators/)
-- [Private capital and markets New since the November 2026 editionWhat investors price, where capital is moving, and what markets cannot yet see](https://commonshade.asia/fund/private-capital/)
-- [Heat Opportunities New since the November 2026 editionJobs, consultancies, fellowships, grants and tenders on extreme heat, with deadlines as published](https://commonshade.asia/opportunities/)
+- [Public finance and procurementWhat budgets, finance commissions and audits show about heat, and who they do not yet reach](https://commonshade.asia/fund/public-finance/)
+- [Banks, microfinance and regulatorsHow central banks, lenders and insurance rules see heat, and where the last mile sits](https://commonshade.asia/fund/banks-regulators/)
+- [Private capital and marketsWhat investors price, where capital is moving, and what markets cannot yet see](https://commonshade.asia/fund/private-capital/)
+- [Heat OpportunitiesJobs, consultancies, fellowships, grants and tenders on extreme heat, with deadlines as published](https://commonshade.asia/opportunities/)
 
 ## Also in Fund and build
 
@@ -45,8 +45,8 @@ Named or not named in the sources read, across the examples behind each kind. It
 - [Follow the moneyWhere funding for protection comes from, where it reaches, and the cycles it has not yet reached.On the path for: Funders](https://commonshade.asia/heat-economy/flows/)
 - [Paying for protectionWhat needs paying for, and when money is neededOn the path for: City teams, National](https://commonshade.asia/finance/)
 - [Funders and fundingWho funds heat work and how to reach them, open calls and careers; 52 pieces of funding traced](https://commonshade.asia/heat-economy/money/)
-- [The Heat Finance Lab New since the November 2026 editionHow do we pay for protection from extreme heat? Cost, test and finance a project through illustrative heat cases or your own, with editable models and a week-by-week programme](https://commonshade.asia/fund/heat-finance-lab/)
-- [Heat as an economic risk, read for action New since the November 2026 editionInsurance, IMF, development finance and consulting studies on what heat costs to growth, in Asia and India, each figure in its own frame](https://commonshade.asia/heat-economic-risk/)
+- [The Heat Finance LabHow do we pay for protection from extreme heat? Cost, test and finance a project through illustrative heat cases or your own, with editable models and a week-by-week programme](https://commonshade.asia/fund/heat-finance-lab/)
+- [Heat as an economic risk, read for actionInsurance, IMF, development finance and consulting studies on what heat costs to growth, in Asia and India, each figure in its own frame](https://commonshade.asia/heat-economic-risk/)
 - [Questions to askBefore you buy, fund or start something](https://commonshade.asia/heat-economy/conditions/)
 - [Ideas to explore32 ideas, one or more for every cycle](https://commonshade.asia/heat-economy/opportunities/)
 - [Businesses192 businesses offering protectionOn the path for: Employers](https://commonshade.asia/heat-economy/businesses/)

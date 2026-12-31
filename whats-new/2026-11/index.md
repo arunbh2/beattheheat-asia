@@ -1,6 +1,6 @@
 Title: State of the field: November 2026
 Address: https://commonshade.asia/whats-new/2026-11/
-Updated: 2026-12-11
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
 > A heat rule for outdoor work is scheduled to take effect; whether rules reach workers is not yet visible. State of the field, November 2026: reporting period 1 to 15 November 2026, evidence cut-off 15 November 2026.
@@ -9,9 +9,9 @@ State of the field
 
 # State of the field: November 2026
 
-The latest published edition. Its stable link stays the same when newer editions appear.
+An earlier edition, kept as published. [The latest edition](https://commonshade.asia/whats-new/)
 
-Latest published editionNovember 2026
+Earlier editionNovember 2026
 
 ## A heat rule for outdoor work is scheduled to take effect; whether rules reach workers is not yet visible
 

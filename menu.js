@@ -131,7 +131,7 @@ apply();
 function load(k,d){try{var v=JSON.parse(localStorage.getItem(k)||"null");return v==null?d:v}catch(e){return d}}
 function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 var today=new Date().toISOString().slice(0,10);
-(function(){var visits=load("cs-visits",{}),brief="2026-11";
+(function(){var visits=load("cs-visits",{}),brief="2026-12";
  if(here==="/whats-new/"&&brief)save("cs-brief-seen",brief);
  visits[here]=today;save("cs-visits",visits);
  var bar=$(".csn-new");if(!bar)return;

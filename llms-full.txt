@@ -16900,159 +16900,159 @@ A monthly briefing on heat resilience, drawing mainly on evidence from South and
 
 State of the field brings a few selected developments together into one argument, with its limits stated. Signals (https://commonshade.asia/signals/) follows each outside development on its own, with what the evidence confirms. Watch Common Shade grow (https://commonshade.asia/growing/) records every change to Common Shade. The evidence map (https://commonshade.asia/evidence-map/) examines the knowledge base: what is studied and what is not.
 
-Editions: November 2026 (https://commonshade.asia/whats-new/2026-11/, published 16 November 2026); October 2026 (https://commonshade.asia/whats-new/2026-10/, published 31 October 2026, revised 16 November 2026).
+Editions: December 2026 (https://commonshade.asia/whats-new/2026-12/, published 31 December 2026); November 2026 (https://commonshade.asia/whats-new/2026-11/, published 16 November 2026); October 2026 (https://commonshade.asia/whats-new/2026-10/, published 31 October 2026, revised 16 November 2026).
 
-Questions so far: October 2026: How do heat-health pilots in Southeast Asia keep their institutional footing once their first funding ends? (Revisited in November 2026. New evidence: None was added to the knowledge base by the cut-off. Did the reading change? No: the reading in October stands. Still unresolved: Which parts of a pilot continue after the first grant, and who pays for them.) November 2026: When a heat rule for outdoor work takes effect, what public record would show whether it reaches subcontracted and migrant workers? (Asked in the latest edition; the next edition can revisit it.)
+Questions so far: October 2026: How do heat-health pilots in Southeast Asia keep their institutional footing once their first funding ends? (Revisited in November 2026. New evidence: None was added to the knowledge base by the cut-off. Did the reading change? No: the reading in October stands. Still unresolved: Which parts of a pilot continue after the first grant, and who pays for them.) November 2026: When a heat rule for outdoor work takes effect, what public record would show whether it reaches subcontracted and migrant workers? (Revisited in December 2026. New evidence: Yes, in part. Two statements by Singapore's Ministry of Manpower, from February and April 2026, give a total of employers and a number of reported illnesses. They were published before November's edition and first read here in December. Did the reading change? In part. November said no source checked showed inspection findings; a published total does exist. No figure since 1 December was found. Still unresolved: Whether any published record separates subcontracted and migrant workers.) December 2026: What is the smallest addition to an existing heat count that would show which people it does not reach? (Asked in the latest edition; the next edition can revisit it.)
 
 The latest published edition follows.
 
-### State of the field: November 2026
+### State of the field: December 2026
 
-**A heat rule for outdoor work is scheduled to take effect; whether rules reach workers is not yet visible**
+**More of the response to heat is being counted; the person most exposed is still hard to find in the counts**
 
-- Reporting period: 1 to 15 November 2026
-- Evidence cut-off: 15 November 2026
-- Published: 16 November 2026
-- Stable link: https://commonshade.asia/whats-new/2026-11/
+- Reporting period: 1 to 31 December 2026
+- Evidence cut-off: 31 December 2026
+- Published: 31 December 2026
+- Stable link: https://commonshade.asia/whats-new/2026-12/
 
 #### The argument
 
-Singapore's heat stress measures for outdoor work, announced on 28 August 2026, are scheduled to become mandatory on 1 December 2026. Two further developments on heat at work were reviewed this month, but rest on secondary reports. None of this yet shows whether rules are applied on worksites, or whom they reach.
+Three counts read this month start from different places. India's health ministry counts the facilities that send in heat illness data. Singapore's manpower ministry counts employers it has taken enforcement action against, and illnesses that employers report. A research brief in Colombo asks workers what they pay to protect themselves. Only the third begins with the person in the heat.
 
-What this rests on: One rule checked against its original source, one set of guidelines known only from news reports, and one survey reported by a ministry. Three items do not make a regional trend; they show where evidence of implementation would need to come from.
+What this rests on: Two official counts, one of them known here from press reports of a parliamentary reply, and one research brief on workers interviewed in and around Colombo. They measure different things and cannot be compared with one another, and three countries do not make a regional trend.
 
-This month's most consequential date falls just after the cut-off: on 1 December 2026, heat stress measures for outdoor work in Singapore move from advice to requirement. The Philippines issued workplace heat guidelines and compensation rules in October, though their text was not located among the sources checked. A survey in Viet Nam's two largest cities shows why the question matters. What none of these sources can yet show is whether the rules are applied, and whether they reach subcontracted and migrant workers.
+In November this review asked what public record would show whether a heat rule reaches the workers it covers. December brings part of an answer. Singapore's rule is now in force, and its ministry had already published a count of enforcement before it began. In India, more health facilities are reporting heat illness than a year ago. These are real gains: what is counted can be planned for. What the counts read here do not yet show is who was reached, and who was not.
 
 #### In brief
 
-Singapore's heat stress measures for outdoor work, announced on 28 August 2026, are scheduled to become mandatory on 1 December 2026. Two further developments on heat at work were reviewed this month, but rest on secondary reports. None of this yet shows whether rules are applied on worksites, or whom they reach.
-- Singapore's heat stress measures for outdoor work become mandatory on 1 December: Announced on 28 August 2026 and scheduled to take effect on 1 December 2026; the date alone will not show compliance.
-- The Philippines issues heat stress guidelines and compensation rules, as reported: Reported on 24 and 27 October 2026; the advisory texts were not located among the sources checked.
-- A survey of outdoor workers in Viet Nam shows why the question matters: A 2026 survey in Hanoi and Ho Chi Minh City, reported by a ministry, found most outdoor workers report a heat-related health problem during heatwaves; it is a finding, not a rule.
-Opportunity: Making a workplace heat rule checkable. A rule's value shows in how it is applied; published inspection findings on heat would let workers, employers and funders see that, and no source checked shows such findings yet.
-Open question: When a heat rule for outdoor work takes effect, what public record would show whether it reaches subcontracted and migrant workers?
+Three counts read this month start from different places. India's health ministry counts the facilities that send in heat illness data. Singapore's manpower ministry counts employers it has taken enforcement action against, and illnesses that employers report. A research brief in Colombo asks workers what they pay to protect themselves. Only the third begins with the person in the heat.
+- Singapore's heat rule for outdoor work is in force, and some enforcement was already being counted: The measures became mandatory on 1 December 2026. By 7 April 2026 the ministry had taken enforcement action against 213 employers under the earlier framework; no figure since 1 December was found.
+- More of India's health facilities are sending in heat illness data: 28,537 of 46,659 mapped facilities reported for March to July 2026: 61.2%, up from 48.8% in 2025, as reported by the press.
+- In Colombo, a study that starts with workers finds many paying for their own protection: Of those interviewed, 66% of street cleaners and 59% of platform workers pay for their own items to manage heat.
+Opportunity: Adding one line to a count that already exists. Where heat is already being reported, one more field could show who is missing: the district for a clinic's report, the type of employment for an inspection.
+Open question: What is the smallest addition to an existing heat count that would show which people it does not reach?
 
 #### Developments worth understanding
 
-##### Singapore's heat stress measures for outdoor work become mandatory on 1 December
+##### Singapore's heat rule for outdoor work is in force, and some enforcement was already being counted
 
-- Happened: 28 August 2026 (Announced; scheduled to take effect on 1 December 2026)
-- Reviewed by Common Shade: 15 November 2026
-- Outside this edition's period. Why it is here: Announced in August, before this edition's period, and first reviewed by Common Shade on 15 November 2026. It is included because it takes effect two weeks after the cut-off, which makes it the month's most consequential date.
+- Happened: 1 December 2026 (The measures took effect)
+- Reviewed by Common Shade: 31 December 2026
 
-Common Shade's reading: A requirement, rather than advice, can give workers, worker organisations and inspectors a common standard to refer to. Its value will show in how it is applied, which no source can show before 1 December.
-
-What the sources establish:
-
-- The Ministry of Manpower announced on 28 August 2026 enhancements to its heat stress framework that take effect on 1 December 2026. [1] Establishes: The announcement and the effective date. It does not establish how compliance will be inspected or reported.
-- A legal update describes the measures, including drinking water, as mandatory for outdoor work from 1 December 2026. [2] Establishes: What the measures include, as read by a law firm. It is a secondary account, not the legal text.
-
-Limits:
-
-- An effective date is not compliance.
-- How the measures reach subcontracted and migrant workers is not assessed in the sources checked.
-
-What would strengthen or change this reading: Inspection or enforcement reports after 1 December 2026, and the legal text that sets the duties.
-
-##### The Philippines issues heat stress guidelines and compensation rules, as reported
-
-- Happened: 27 October 2026 (Guidelines reported issued (compensation rules on 24 October, workplace guidelines on 27 October))
-- Reviewed by Common Shade: 15 November 2026
-- Outside this edition's period. Why it is here: Issued in late October and first reviewed by Common Shade in November. Included because it adds compensation for heat illness to workplace rules, a step beyond prevention.
-
-Common Shade's reading: Compensation rules would mean heat illness at work is recognised as a work injury, which matters for workers' income when heat stops work. That reading depends on the text, which has not been seen.
+Common Shade's reading: November asked for a public record of a rule's reach. Part of one exists: the ministry checks sites and has published a total. A total shows that checks have led to action. It does not show which workers were reached.
 
 What the sources establish:
 
-- The Department of Labor and Employment issued guidelines requiring employers to protect workers from heat stress during El Niño. [3] Establishes: That a news report describes the guidelines. The advisory text itself, its coverage and its effective date are not verified.
-- The Department set out how heat stress and heat-related illness at work are compensated. [4] Establishes: That a news report describes the rules. Claims filed or paid are not verified.
+- Enhanced heat stress measures for outdoor work are in effect from 1 December 2026, including cool drinking water near the work area and suitable clothing. [1] Establishes: What employers are required to provide, and from when. It does not show how far the measures are applied on site.
+- Since introducing its heat stress framework, the Ministry of Manpower has checked outdoor work sites and taken enforcement action against 213 employers, as it stated on 7 April 2026. [2] Establishes: A cumulative count of employers up to April 2026, before the new measures. It gives no number of sites checked and no breakdown.
+- From 2021 to 2025, 24 non-fatal cases of work-related heat illness were reported to the ministry, 22 of them linked to outdoor work, and no deaths. [3] Establishes: Cases that employers reported. Illness that was not recognised or not reported would not appear.
 
 Limits:
 
-- Both items rest on news reports; the original advisories were not located among the sources checked.
-- Guidelines are not implementation, and compensation rules are not compensation paid.
+- The 213 employers were counted before the new measures began, so the figure says nothing about the December rule.
+- The pages read do not mention subcontracted or migrant workers, and do not say whether a heat break is paid.
 
-What would strengthen or change this reading: The advisory texts, and compensation claims for heat illness being filed and paid.
+What would strengthen or change this reading: A first count after 1 December 2026, with the number of sites checked and the type of employment.
 
-##### A survey of outdoor workers in Viet Nam shows why the question matters
+##### More of India's health facilities are sending in heat illness data
 
-- Happened: June 2026 (Survey reported)
-- Reviewed by Common Shade: 15 November 2026
-- Outside this edition's period. Why it is here: Reported in June 2026 and first reviewed by Common Shade in November. Included as context for the rules above: it describes the exposure the rules address, in two of the region's largest cities.
+- Happened: 22 December 2026 (Written reply in the Rajya Sabha, reported by the press)
+- Reviewed by Common Shade: 26 December 2026
 
-Common Shade's reading: Self-reported problems at this scale suggest the exposure that workplace rules address is common in large cities, not confined to a few trades.
+Common Shade's reading: Reporting is the step before planning: a district that sees its own cases early has more to go on when it places staff, beds and ice. A rising share also changes what the case numbers mean, because more reported illness can come from more reporting.
 
 What the sources establish:
 
-- A 2026 study with UNDP surveyed 734 outdoor workers in Hanoi and Ho Chi Minh City; 94% reported at least one heat-related health problem while working during heatwaves. [5] Establishes: What workers reported, as summarised by a ministry. The answers are self-reported, and how workers were sampled is not known until the original study is read.
+- India's health ministry said 28,537 of the 46,659 facilities mapped on its reporting platform sent heat-related illness data for March to July 2026, 61.2%, compared with 48.8% in 2025 and 44.6% in 2024. [4] Establishes: That a news report gives these figures from the ministry's written reply. The reply itself was not opened.
+- A second report gives the same number of facilities for the same months. [5] Establishes: That two reports agree on the 2026 figure. Both rest on the same reply.
 
 Limits:
 
-- A secondary summary of the study, not the study itself.
-- Self-reported health problems are not diagnoses, and the sample may not represent all outdoor workers.
+- The figure counts facilities, not illnesses or deaths.
+- The reports say no state-by-state breakdown was given, so where the other facilities are is not known here.
+- Whether the same facilities were mapped in each of the three years is not stated in the sources read.
 
-What would strengthen or change this reading: The original study, with its sampling and questions, and whether Viet Nam's labour or social protection rules add heat.
+What would strengthen or change this reading: The ministry's reply, a breakdown by state or district, and the 2027 season's reporting.
+
+##### In Colombo, a study that starts with workers finds many paying for their own protection
+
+- Happened: 15 December 2026 (Research brief published)
+- Reviewed by Common Shade: 26 December 2026
+
+Common Shade's reading: Neither official count above would show this. A count of clinics or of inspections is not designed to record what a worker spends on a hat or a jacket. Asking workers directly is one way to see a cost that sits with the household.
+
+What the sources establish:
+
+- A research brief by the Centre for a Smart Future reports that 66% of the street cleaners and 59% of the platform workers it interviewed pay for their own items to manage heat, such as hats, jackets and creams. [6] Establishes: What the workers interviewed in and around Colombo reported. It does not describe all outdoor workers in Sri Lanka.
+
+Limits:
+
+- The shares describe the people interviewed, not all street cleaners or platform workers.
+- Paying for an item does not show how well it protects.
+
+What would strengthen or change this reading: A repeat of the same questions after water, clothing or rest is provided by an employer, a city or a platform.
 
 #### An opportunity the evidence supports
 
-##### Making a workplace heat rule checkable
+##### Adding one line to a count that already exists
 
-A rule's value shows in how it is applied; published inspection findings on heat would let workers, employers and funders see that, and no source checked shows such findings yet.
+Where heat is already being reported, one more field could show who is missing: the district for a clinic's report, the type of employment for an inspection.
 
-- The problem: Outdoor workers covered by new heat rules, including subcontracted and migrant workers who may be hardest to reach.
-- What to examine: Published inspection or enforcement findings on heat measures, by sector and by type of employment, so a rule's reach can be seen.
+- The problem: People whose exposure does not appear in a total: subcontracted and migrant workers, and patients of facilities that are yet to report.
+- What to examine: Adding one agreed field to a form that is already filled in, and publishing the total with that breakdown and with the number that did not report.
 - The evidence:
-  - How compliance with Singapore's measures will be inspected and reported is not set out in the sources checked. [1] Establishes: That the announcement sets the duties and the date. It does not describe reporting.
-  - For the Philippines guidelines, the advisory texts, coverage and effective dates were not located among the sources checked. [3] Establishes: Only that a news report describes the guidelines.
-- Its limits: Inspection records show what inspectors find, not every workplace. Publishing findings depends on the inspectorate's own rules and capacity.
-- Who could take part (a proposal): A possible arrangement, for discussion. No organisation has agreed to it. Authorise: The authorities that set workplace rules. Deliver: Labour inspectorates, with employers' and workers' organisations. Finance: Public budgets, with philanthropy or research funding for an independent review. Maintain: Labour inspectorates and worker organisations.
-- The main unresolved dependency: Whether inspection findings are recorded by sector and type of employment, and can be published.
-- A next question to check locally: Ask the labour inspectorate where you work whether heat measures are part of its inspections, and whether its findings are published.
+  - The reports of India's figures say no state-by-state breakdown of reporting facilities was given. [4] Establishes: What the news report says the reply left out. A breakdown may exist elsewhere.
+  - The ministry's statement on 213 employers gives a total, without a breakdown by sector or type of employment. [2] Establishes: Only what this one statement contains.
+- Its limits: Each extra field takes time from clinic and inspection staff. Small numbers in one place could identify a person, so some totals are better grouped. A better count does not itself make anyone safer.
+- Who could take part (a proposal): A possible arrangement, for discussion. No organisation has agreed to it. Authorise: The ministries that own the reporting form. Deliver: Clinics and labour inspectorates, with worker organisations advising on the field. Finance: Existing reporting budgets, with research funding for a first trial. Maintain: The office that already publishes the total.
+- The main unresolved dependency: Whether the form can be changed before the 2027 hot season, and whether the breakdown can be published safely.
+- A next question to check locally: Ask the office that publishes your heat total what the form already records that the total leaves out.
 
 #### A question that matters for action
 
-##### What public record would show whether a heat rule at work reaches the workers it covers?
+##### What would a heat count record if it started with the person most exposed?
 
-> When a heat rule for outdoor work takes effect, what public record would show whether it reaches subcontracted and migrant workers?
+> What is the smallest addition to an existing heat count that would show which people it does not reach?
 
-- Why it matters now: A rule takes effect in Singapore on 1 December, and guidelines were reported in the Philippines in October. The first months after a rule takes effect are when a record of its reach is cheapest to start.
-- What is known: The rules and their dates are known from an official announcement and from news reports. Most outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems.
-- What is not known: How compliance is inspected and recorded, and whether records distinguish subcontracted and migrant workers.
-- Which decision depends on it: Whether worker organisations, inspectorates and funders invest in monitoring a rule's reach, and what that monitoring records.
-- What could answer it: An account from an inspectorate of how heat is inspected, or an independent review of a rule's first season, recording who is covered (our suggestion).
+- Why it matters now: A form changed in the first weeks of the year can still shape what the 2027 hot season records.
+- What is known: Official totals of reporting facilities and of enforcement exist and are published from time to time. A study in Colombo shows that asking workers directly brings out costs those totals do not hold.
+- What is not known: Which people are missing from each count, and whether the forms already hold the answer.
+- Which decision depends on it: Whether ministries, worker organisations and funders put effort into one better field, or into a separate survey of workers and patients.
+- What could answer it: A blank copy of a reporting or inspection form, or an account from someone who fills one in, of what it leaves out (our suggestion).
 
-Revisiting the October 2026 question (How do heat-health pilots in Southeast Asia keep their institutional footing once their first funding ends?): new evidence: None was added to the knowledge base by the cut-off. Did the reading change? No: the reading in October stands. Still unresolved: Which parts of a pilot continue after the first grant, and who pays for them.
+Revisiting the November 2026 question (When a heat rule for outdoor work takes effect, what public record would show whether it reaches subcontracted and migrant workers?): new evidence: Yes, in part. Two statements by Singapore's Ministry of Manpower, from February and April 2026, give a total of employers and a number of reported illnesses. They were published before November's edition and first read here in December. Did the reading change? In part. November said no source checked showed inspection findings; a published total does exist. No figure since 1 December was found. Still unresolved: Whether any published record separates subcontracted and migrant workers.
 
 #### What to watch
 
-- Singapore's measures after 1 December 2026. Evidence that would matter: Inspection or enforcement reports, and the legal text.
-- The Philippines advisories. Evidence that would matter: The advisory texts, with coverage and effective dates.
-- COP31's outcome on health and heat. Evidence that would matter: The closing synthesis on Signals, written only after review.
+- Singapore's first figures after 1 December 2026. Evidence that would matter: Sites checked, employers found short of a measure, and any breakdown by sector or type of employment.
+- India's reporting by state. Evidence that would matter: The ministry's written reply, or a table of facilities reporting by state.
+- The Philippines advisories on heat at work, carried over from November. Evidence that would matter: The advisory texts, with coverage and effective dates.
 
 #### For your work
 
-- City and public-service teams: Which outdoor workers does your city employ or contract, and would they be covered by a national heat rule?
-- Worker and community organisations: When a heat rule takes effect, who will workers tell if it is not applied, and is that recorded?
-- Funders and philanthropic institutions: Would support for an independent review of a heat rule's first season show more than support for another pilot?
-- Researchers and ecosystem builders: What would an inspection record need to hold to show a rule's reach by type of employment?
+- City and public-service teams: Of the clinics in your city, which ones sent in heat illness data last season, and which did not?
+- Worker and community organisations: What did members spend on water, clothing or shade last season, and has anyone written it down?
+- Funders and philanthropic institutions: Would one added field in an official form reach further than a new survey?
+- Researchers and ecosystem builders: How much of a rise in reported heat illness comes from more facilities reporting?
 
 #### On Common Shade this month
 
-Signals now tracks each commitment deliverable by deliverable, with what the evidence confirms. Every city page has heat today and heat over time, with a check that withdrew Bangkok's daytime trends after a change at the station. A policy brief sets out how social security could cushion lost work in the heat.
+Signals has a dated monthly briefing that shows what each step means for the people it is for. Live temperatures are shown as current only when the reading is under an hour old. The homepage explains how a warming planet reaches homes, work and clinics.
 
 The full record of changes: https://commonshade.asia/growing/
 
 #### Sources
 
-1. Ministry of Manpower, Singapore, 2026: Enhancements to heat stress framework (from 1 December 2026), 28 August 2026. Original source; content checked 15 November 2026. https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework
-2. Rajah & Tann Asia, 2026: Heat stress management framework to be enhanced from 1 December 2026, 2026. Secondary report; content checked 15 November 2026. https://www.rajahtannasia.com/viewpoints/heat-stress-management-framework-to-be-enhanced-from-1-december-2026/
-3. Daily Tribune, 2026: DOLE issues workplace heat stress guidelines, 27 October 2026. Secondary report; content checked 15 November 2026. https://tribune.net.ph/2026/10/27/dole-issues-workplace-heat-stress-guidelines
-4. Daily Tribune, 2026: DOLE sets compensation rules for heat-related illnesses, 24 October 2026. Secondary report; content checked 15 November 2026. https://tribune.net.ph/2026/10/24/dole-sets-compensation-rules-for-heat-related-illnesses
-5. Ministry of Agriculture and Environment, Viet Nam, 2026: 94% of outdoor workers report heat-related health problems: UNDP report, 2026. Secondary report; content checked 15 November 2026. https://en.mae.gov.vn/94-of-outdoor-workers-report-heatrelated-health-problems-undp-report-9432.htm
+1. Ministry of Manpower, Singapore, 2026: Heat stress measures for outdoor work, December 2026. Original source; content checked 26 December 2026. https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work
+2. Steps taken to mitigate exposure risks for outdoor workers, Ministry of Manpower, Singapore, 7 April 2026. Original source; content checked 31 December 2026. https://www.mom.gov.sg/newsroom/press-replies/2026/0408-steps-taken-to-mitigate-exposure-risks-for-outdoor-workers (archived: https://web.archive.org/web/20260710194512/https://www.mom.gov.sg/newsroom/press-replies/2026/0408-steps-taken-to-mitigate-exposure-risks-for-outdoor-workers)
+3. Written answer to a parliamentary question on heat stress measures, Ministry of Manpower, Singapore, 26 February 2026. Original source; content checked 31 December 2026. https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/0226-written-answer-to-pq-on-heat-stress-measures (archived: https://web.archive.org/web/20260708031432/https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/0226-written-answer-to-pq-on-heat-stress-measures)
+4. Daijiworld, 2026: Heat-related illness reporting by mapped health facilities, March to July 2026, 22 December 2026. Secondary report; content checked 26 December 2026. https://daijiworld.com/news/newsDisplay?newsID=1339921
+5. Medgate Today, 2026: Heat illness data India 2026, December 2026. Secondary report; content checked 26 December 2026. https://medgatetoday.com/heat-illness-data-india-2026
+6. Centre for a Smart Future, 2026: Working in a Warming City (research brief), 15 December 2026. Original source; content checked 26 December 2026. https://www.csf-asia.org/wp-content/uploads/2026/12/Research-Brief_Working-in-a-warming-city.pdf
 
 #### Revisions and corrections
 
-- 16 November 2026, published: First published.
+- 31 December 2026, published: First published.
 
 ---
 Common Shade, CC BY 4.0. Written from checked records; Common Shade's reading is labelled as interpretation. Corrections: https://commonshade.asia/corrections/

@@ -4322,17 +4322,17 @@
    "reason": "State of the field editions: release-specific publications, sealed by their own ledger; their claims cite Signals and sources already classified"
   },
   {
+   "file": "data/site/briefs/2026-12.json",
+   "disposition": "excluded",
+   "reason": "State of the field editions: release-specific publications, sealed by their own ledger; their claims cite Signals and sources already classified"
+  },
+  {
    "file": "data/site/briefs/_ledger.json",
    "disposition": "excluded",
    "reason": "State of the field editions: release-specific publications, sealed by their own ledger; their claims cite Signals and sources already classified"
   },
   {
    "file": "data/site/briefs/_next.json",
-   "disposition": "excluded",
-   "reason": "State of the field editions: release-specific publications, sealed by their own ledger; their claims cite Signals and sources already classified"
-  },
-  {
-   "file": "data/site/briefs/drafts/2026-12.json",
    "disposition": "excluded",
    "reason": "State of the field editions: release-specific publications, sealed by their own ledger; their claims cite Signals and sources already classified"
   },
