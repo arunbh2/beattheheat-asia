@@ -30,6 +30,23 @@ const has = (got, want) => want && typeof want === "object" ? !!got && typeof go
   ok(/3 of 4 questions still open/.test(await p.locator("#plan-equity-sum").textContent()), "the equity check summary does not list the open questions");
   const save = p.locator('[data-pl-act="save"]').first(), open = p.locator('[data-pl-act="open"]').first();
   ok(await save.count() && await open.count(), "the plan page has no save or open button");
+  // the end of the plan: one main button, every other way out in one fold that opens from the keyboard
+  const ways = ["map", "copy", "link", "save", "brief-md", "open", "clear"];
+  const end = await p.$eval("#plan-summary", (s, ways) => { const f = s.querySelector(".plan-summary__out"), solid = [...s.querySelectorAll(".btn")].filter(b => !b.classList.contains("btn--ghost"));
+    return { solid: solid.map(b => b.dataset.plAct), closed: f && !f.open, inside: ways.concat("brief").filter(w => !f.querySelector(w === "brief" ? "[data-cp-brief]" : `[data-pl-act="${w}"]`)) }; }, ways);
+  ok(end.solid.join() === "print" && end.closed, `the plan's end has ${end.solid.length} main buttons (${end.solid}), or its other ways out start open`);
+  ok(!end.inside.length, `the plan's other ways out lack: ${end.inside.join(", ")}`);
+  await p.focus(".plan-summary__out > summary"); await p.keyboard.press("Enter"); await p.keyboard.press("Tab");
+  ok(await p.evaluate(() => !!document.activeElement.closest(".plan-summary__out .plan-summary__actions")), "the fold with the other ways out does not open and lead on from the keyboard");
+  // the step line says which step is on the screen, never more, and never widens the page
+  await p.setViewportSize({ width: 390, height: 844 });
+  const steps = await p.locator(".plan-step").count();
+  for (const n of [3, 5, 1]) {
+    await p.evaluate(n => document.querySelectorAll(".plan-step")[n - 1].scrollIntoView({ block: "start" }), n); await p.waitForTimeout(200);
+    const w = await p.$eval("#plan-where", e => ({ t: e.textContent.trim(), r: Math.round(e.getBoundingClientRect().right), s: Math.round(document.querySelector("#plan-step-3").getBoundingClientRect().right), live: !!e.closest("[aria-live]") }));
+    ok(w.t.startsWith(`Your plan: step ${n} of ${steps} `) && !w.live, `at step ${n} the step line reads "${w.t}"`);
+    ok(w.r <= 390 && w.s <= 390, `at step ${n} the step line widens the plan to ${Math.max(w.r, w.s)}px on a 390px phone`);
+  }
   if (!fails.length) {
     await save.scrollIntoViewIfNeeded();
     const [dl] = await Promise.all([p.waitForEvent("download", { timeout: 10000 }), save.click()]);
@@ -40,6 +57,7 @@ const has = (got, want) => want && typeof want === "object" ? !!got && typeof go
     for (const k of ["place", "levers", "rows", "review", "finance", "equity"]) ok(d && has(d.plan[k], SEED[k]), `the saved file loses the plan's ${k}`);
     // start again, then open the file
     await p.locator('[data-pl-act="clear"]').first().click();
+    ok(await p.locator('.plan-summary__actions > [data-pl-act="open"]').first().isVisible() && !(await p.locator('.plan-summary__out [data-pl-act="open"]').count()), "an empty plan keeps Open a saved plan inside the fold");
     const cleared = await p.evaluate(k => JSON.parse(localStorage.getItem(k) || "{}"), KEY);
     ok(!cleared.place && !(cleared.levers || []).length, "Start again did not clear the plan before the file was opened");
     const [fc] = await Promise.all([p.waitForEvent("filechooser", { timeout: 10000 }), p.locator('[data-pl-act="open"]').first().click()]);
@@ -61,5 +79,5 @@ const has = (got, want) => want && typeof want === "object" ? !!got && typeof go
   ok(!errs.length, `page errors: ${errs.join(" | ")}`);
   await b.close(); fs.rmSync(dir, { recursive: true, force: true });
   if (fails.length) { console.log(fails.map(f => "  FAIL " + f).join("\n")); console.log("plan file check: " + fails.length + " failing"); process.exit(1); }
-  console.log("plan file check passed: a seeded plan saves to a file with its place, actions, owners, notes, review date and money, opens back unchanged after Start again, and a stranger's file is refused");
+  console.log("plan file check passed: a seeded plan saves to a file with its place, actions, owners, notes, review date and money, opens back unchanged after Start again, and a stranger's file is refused; one main button at the end, the other ways out in one keyboard fold, and a step line that names the step on screen");
 })();

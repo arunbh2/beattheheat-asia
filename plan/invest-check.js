@@ -125,7 +125,7 @@
   }
 
   var H = root.CS_PLAN_HOOKS = root.CS_PLAN_HOOKS || {};
-  var prev = { rowExtra: H.rowExtra, textExtra: H.textExtra, printExtra: H.printExtra, summaryExtra: H.summaryExtra, leverRemoved: H.leverRemoved, boot: H.boot, actionTag: H.actionTag };
+  var prev = { rowExtra: H.rowExtra, textExtra: H.textExtra, printExtra: H.printExtra, summaryActions: H.summaryActions, leverRemoved: H.leverRemoved, boot: H.boot, actionTag: H.actionTag };
   var call = function (n, a) { var f = prev[n]; try { return typeof f === "function" ? f.apply(null, a) : null; } catch (e) { return null; } };
   H.actionTag = function (lv) { return (call("actionTag", [lv]) || "") + (forLever(lv) ? ' <span class="cp-tag">Heat investment checked</span>' : ""); };
   H.rowExtra = function (lv) {
@@ -140,7 +140,7 @@
       cs.map(function (c) { var rec = STEPS.filter(function (k) { return c.chain[k] === "record"; }).length; return "<tr><td>" + h(title(c.leverId) || c.leverId) + "</td><td>" + h(c.keep || "Not set") + "</td><td>" + rec + " of " + STEPS.length + '</td><td class="' + (c.design.whose ? "" : "gap") + '">' + h(c.design.whose || "Not set") + '</td><td class="' + (c.hold.who ? "" : "gap") + '">' + h(c.hold.who || "Not set") + (c.hold.budget ? "<br>" + h(c.hold.budget) : "") + "</td></tr>"; }).join("") +
       '</tbody></table><p class="note">' + h(D.words.targets) + "</p>";
   };
-  H.summaryExtra = function () { var b = call("summaryExtra", []) || "", n = checks().length; return b + (n ? '<p><button type="button" class="btn btn--sm" data-ic-note>Prepare a heat investment note</button></p>' : ""); };
+  H.summaryActions = function () { var b = call("summaryActions", []) || "", n = checks().length; return b + (n ? '<button type="button" class="btn btn--sm btn--ghost" data-ic-note>Prepare a heat investment note</button>' : ""); };
   // removing an action keeps its check, now without an action, and offers to remove it too
   H.leverRemoved = function (lv) { call("leverRemoved", [lv]); if (!forLever(lv)) return; delete drafts[lv]; var s = stEl(); if (s) s.innerHTML = "The heat investment check for that action is kept in the note. <button type=\"button\" class=\"link\" data-ic-remove=\"" + esc(lv) + "\">Remove it too</button>"; };
 

@@ -226,10 +226,10 @@
     return out;
   }
   H.summaryExtra = function () {
-    var d = decisions(), p = P().get();
-    return '<div class="cp-open"><p class="plan-summary__line"><b>Decisions still open</b></p>' + (d.length ? '<ul class="cp-open__list">' + d.slice(0, 12).map(function (x) { return '<li><button type="button" class="link" data-cp-focus="' + esc(x.f) + '">' + esc(x.t) + "</button></li>"; }).join("") + "</ul>" + (d.length > 12 ? "<p class=\"plan-summary__note\">And " + (d.length - 12) + " more.</p>" : "") : '<p class="plan-summary__note">None recorded. That describes the plan’s fields, not whether everyone has agreed.</p>') + "</div>" +
-      (p.levers.length || p.place ? '<p><button type="button" class="btn btn--sm" data-cp-brief>Prepare a meeting brief</button></p>' : "");
+    var d = decisions();
+    return '<div class="cp-open"><p class="plan-summary__line"><b>Decisions still open</b></p>' + (d.length ? '<ul class="cp-open__list">' + d.slice(0, 12).map(function (x) { return '<li><button type="button" class="link" data-cp-focus="' + esc(x.f) + '">' + esc(x.t) + "</button></li>"; }).join("") + "</ul>" + (d.length > 12 ? "<p class=\"plan-summary__note\">And " + (d.length - 12) + " more.</p>" : "") : '<p class="plan-summary__note">None recorded. That describes the plan’s fields, not whether everyone has agreed.</p>') + "</div>";
   };
+  H.summaryActions = function () { var p = P().get(); return p.levers.length || p.place ? '<button type="button" class="btn btn--sm btn--ghost" data-cp-brief>Prepare a meeting brief</button>' : ""; };
   H.textExtra = function (lv) {
     var ls = links().filter(function (l) { return l.leverId === lv; }); if (!ls.length) return [];
     var L = ["   How we might do this:"];
@@ -315,6 +315,25 @@
       window.addEventListener("afterprint", done); window.print();
     }
   });
+
+  /* ---------------- which step is on the screen ---------------- */
+  // a line under the header that names the step in view, counted from the page; it says where the reader is, never what is finished
+  (function () {
+    var el = document.getElementById("plan-where"), steps = [].slice.call(document.querySelectorAll(".plan-step")); if (!el || !steps.length) return;
+    var b = el.querySelector("b"), s = el.querySelector("span"), at = -1, due = false;
+    function look() {
+      due = false;
+      var line = window.innerHeight * 0.4, k = 0;
+      steps.forEach(function (x, i) { if (x.getBoundingClientRect().top <= line) k = i; });
+      if (k === at) return; at = k;
+      var l = steps[k].querySelector("legend"), n = l.querySelector("span");
+      b.textContent = "Your plan: step " + (k + 1) + " of " + steps.length;
+      s.textContent = l.textContent.replace(n ? n.textContent : "", "").trim();
+    }
+    function ask() { if (!due) { due = true; requestAnimationFrame(look); } }
+    look(); el.hidden = false;
+    window.addEventListener("scroll", ask, { passive: true }); window.addEventListener("resize", ask);
+  })();
 
   /* ---------------- start ---------------- */
   function start() {

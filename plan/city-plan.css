@@ -103,3 +103,16 @@
 .fr-own summary { cursor: pointer; font-weight: 700; min-height: 24px; }
 .fr-pick { margin: 0 0 var(--sp-4, 16px); border: 1px solid var(--line); border-radius: var(--r-sm); padding: var(--pad-compact); }
 .fr-opt .fr-grid { margin-block: 8px; }
+/* where the reader is among the six steps, and the plan's other ways out */
+.plan-where { position: sticky; top: calc(var(--tk-h, 0px) + var(--csn-h, 72px)); z-index: 5; display: flex; gap: 8px; min-width: 0; margin: 0; padding: 8px 12px; border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--canvas); font-size: var(--fs-14); line-height: 1.4; color: var(--grey-700); }
+.plan-where[hidden] { display: none; }
+.plan-where b { flex: none; color: var(--ink); }
+.plan-where span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.plan-step :is(input, select, textarea, button, summary, a) { scroll-margin-top: 72px; }
+.plan-summary__out { margin-top: var(--sp-3, 12px); }
+.plan-summary__out > summary { display: flex; align-items: center; min-height: 44px; font-weight: 700; cursor: pointer; }
+.plan-summary__out > summary::before { content: "+"; width: 1.2em; font-size: 1.2em; color: var(--amber); }
+.plan-summary__out[open] > summary::before { content: "\2212"; }
+.plan-summary__out > summary::-webkit-details-marker { display: none; }
+.plan-summary__out > .plan-summary__actions { margin-top: 4px; }
+@media print { .plan-where { display: none; } }

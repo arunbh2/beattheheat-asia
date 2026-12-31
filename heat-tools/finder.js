@@ -13,6 +13,8 @@
   const FACETS = Object.keys(H.FACETS);
 
   // ---- the form mirrors the state ----
+  // how many of the choices folded under "More filters" are set (the decision chips stay in view, so they are not counted)
+  const nMore = () => FACETS.reduce((n, k) => n + (k === "decision" ? 0 : S[k].length), 0) + ["country", "q", "noreg", "unverified", "caution"].filter(k => S[k]).length;
   function toForm() {
     form.querySelectorAll("input[type=checkbox]").forEach(i => { i.checked = FACETS.includes(i.name) ? S[i.name].includes(i.value) : !!S[i.name]; });
     E("country").value = S.country; E("q").value = S.q; E("type").value = S.type[0] || "";
@@ -35,6 +37,7 @@
   // ---- results ----
   const plural = (n, a, b) => `${n} ${n === 1 ? a : b}`;
   function draw(announce) {
+    const nm = nMore(), nEl = $("#ht-more-n"); nEl.textContent = nm || ""; nm ? nEl.setAttribute("aria-label", plural(nm, "filter set", "filters set")) : nEl.removeAttribute("aria-label");
     const res = H.filter(R, S);
     let html = H.groupsHTML(res, { js: true, selected: S.compare });
     const noLocal = S.country && !R.some(r => r.geography.scope === "country_specific" && r.geography.country_codes.includes(S.country));

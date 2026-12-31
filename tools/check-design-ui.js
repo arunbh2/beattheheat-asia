@@ -93,6 +93,11 @@ const sticky = p => p.evaluate(() => { let b = 0; for (const e of document.query
   // ---- tool ----
   { const p = await page(390, 844); await go(p, "/heat-tools/");
     const d = await top(p, "input[name=decision]"); ok(d && d.bottom <= 844, `heat-tools 390: the first decision on the first screen (${d && d.top})`);
+    const c = await top(p, "#ht-results .ht-card"); ok(c && c.top <= 844 * 2.1, `heat-tools 390: the first tool within about two screens (${c && c.top})`);
+    ok(await p.$eval("#ht-more", e => !e.open && ["country", "q", "type"].every(n => e.querySelector(`[name=${n}]`))), "heat-tools 390: country, search and kind sit in the closed More filters");
+    await p.focus("#ht-more > summary"); await p.keyboard.press("Enter"); await p.selectOption("#ht-form [name=country]", "IN"); await p.waitForTimeout(200);
+    ok(/country=IN/.test(p.url()) && await p.textContent("#ht-more-n") === "1", "heat-tools 390: a folded choice reaches the address and the count");
+    await go(p, "/heat-tools/?country=IN"); ok(await p.textContent("#ht-more-n") === "1" && await p.locator("#ht-chips [data-k=country]").count() === 1, "heat-tools 390: a country in the address shows in the count and the chips");
     await p.close(); }
   for (const [w, h] of [[390, 844], [1440, 900], [844, 390]]) {
     const p = await page(w, h); await go(p, "/plan/");
