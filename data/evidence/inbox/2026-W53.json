@@ -1,0 +1,389 @@
+{
+ "week": "2026-W53",
+ "harvested": "2026-12-28T11:39:20.171Z",
+ "window": {
+  "from": "2026-12-19",
+  "to": "2026-12-28"
+ },
+ "sources": {
+  "europepmc": {
+   "ok": true,
+   "found": 9
+  },
+  "crossref": {
+   "ok": true,
+   "found": 109
+  },
+  "arxiv": {
+   "ok": true,
+   "found": 1
+  },
+  "openalex": {
+   "ok": true,
+   "found": 100
+  },
+  "worldbank": {
+   "ok": true,
+   "found": 0
+  },
+  "newsfeed": {
+   "ok": true,
+   "found": 197
+  },
+  "who": {
+   "ok": true,
+   "found": 49
+  }
+ },
+ "counts": {
+  "found": 465,
+  "distinct": 350,
+  "new": 151,
+  "kept": 6,
+  "set_aside": 145,
+  "news_page_no_abstract": 114
+ },
+ "candidates": [
+  {
+   "key": "doi:10.21203/rs.3.rs-11905158/v1",
+   "title": "Social vulnerability, energy poverty, and household coping strategies during urban heatwaves in Pakistan",
+   "url": "https://doi.org/10.21203/rs.3.rs-11905158/v1",
+   "doi": "10.21203/rs.3.rs-11905158/v1",
+   "date": "2026-12-21",
+   "venue": "Research Square",
+   "kind": "preprint",
+   "first_author": "Itikhar H",
+   "found_in": [
+    "Preprint via Europe PMC",
+    "Common Shade news page"
+   ],
+   "streams": [
+    "heat-health",
+    "passive-cooling"
+   ],
+   "suggested": {
+    "sample_size": {
+     "value": "N = 400",
+     "quote": "Using a cross-sectional quantitative survey of urban and peri-urban households (N = 400), this research evaluates how income disparities, outdoor labor exposure, building materials, and electricity affordability influence residents’ ability to maintain indoor thermal comfort."
+    },
+    "geography": {
+     "value": "Pakistan; Islamabad",
+     "quote": ""
+    },
+    "agro_climatic_zone": null,
+    "effect_size_c": null,
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": [
+     {
+      "value": "limited",
+      "quote": "While climate-induced heat stress is widely documented, empirical evidence examining how household energy poverty, housing quality, and social vulnerability shape everyday heat coping strategies in rapidly urbanizing Pakistani cities remains limited."
+     },
+     {
+      "value": "constraints",
+      "quote": "This study investigates household heat exposure, energy constraints, and behavioral and structural adaptation strategies during peak summer heatwaves in the contiguous Islamabad–Rawalpindi metropolitan region of Pakistan."
+     }
+    ],
+    "design": [
+     "cross-sectional survey",
+     "modelling"
+    ],
+    "cycles": [
+     "school",
+     "poverty",
+     "energypoverty"
+    ]
+   },
+   "decision": "pending",
+   "review": {
+    "cycle": "",
+    "finding": "",
+    "grade": "",
+    "where": "",
+    "sample_size": "",
+    "effect_size": "",
+    "unit_cost": "",
+    "agro_climatic_zone": "",
+    "failure_modes": "",
+    "limit": "",
+    "note": ""
+   }
+  },
+  {
+   "key": "doi:10.69855/kesling.v2i2.999",
+   "title": "Urban Heat Island and Heat Stress: Assessing Environmental Health Risks Among Outdoor Workers in Indonesian Cities",
+   "url": "https://doi.org/10.69855/kesling.v2i2.999",
+   "doi": "10.69855/kesling.v2i2.999",
+   "date": "2026-12-02",
+   "venue": "Knowledge and Environmental Science for Living and Global Health",
+   "kind": "article",
+   "first_author": "Tanjung",
+   "found_in": [
+    "Crossref"
+   ],
+   "streams": [
+    "heat-health",
+    "passive-cooling"
+   ],
+   "suggested": {
+    "sample_size": null,
+    "geography": {
+     "value": "Jakarta; Surabaya",
+     "quote": ""
+    },
+    "agro_climatic_zone": null,
+    "effect_size_c": {
+     "value": "35.21°C",
+     "quote": "Results: Mean LST was 35.21°C in Jakarta, 31.69°C in Surabaya, and 28.52°C in Bandung (maximum intercity difference: 6.69°C)."
+    },
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": null,
+    "design": [
+     "field measurement"
+    ],
+    "cycles": [
+     "deadgreen"
+    ]
+   },
+   "decision": "pending",
+   "review": {
+    "cycle": "",
+    "finding": "",
+    "grade": "",
+    "where": "",
+    "sample_size": "",
+    "effect_size": "",
+    "unit_cost": "",
+    "agro_climatic_zone": "",
+    "failure_modes": "",
+    "limit": "",
+    "note": ""
+   }
+  },
+  {
+   "key": "doi:10.21203/rs.3.rs-11777328/v1",
+   "title": "Detection and Attribution of Anthropogenic and Natural Influences on Compound Heatwave–Drought Events Over Bangladesh",
+   "url": "https://doi.org/10.21203/rs.3.rs-11777328/v1",
+   "doi": "10.21203/rs.3.rs-11777328/v1",
+   "date": "2026-12-24",
+   "venue": "Research Square",
+   "kind": "preprint",
+   "first_author": "Laskor MAH",
+   "found_in": [
+    "Preprint via Europe PMC",
+    "Common Shade news page"
+   ],
+   "streams": [
+    "heat-health"
+   ],
+   "suggested": {
+    "sample_size": null,
+    "geography": {
+     "value": "Bangladesh",
+     "quote": ""
+    },
+    "agro_climatic_zone": {
+     "value": "subtropical",
+     "quote": "Abstract Compound heatwave–drought (CHWD) events threaten water, food, and health, particularly in tropical and subtropical regions, yet the contribution of external forcing to changes in CHWD over Bangladesh has not been formally quantified."
+    },
+    "effect_size_c": null,
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": [
+     {
+      "value": "did not",
+      "quote": "Of 42 zone-level tests, only the northern aerosol test met the detection criterion, and it did not persist under permutation and false-discovery-rate control."
+     }
+    ],
+    "design": null,
+    "cycles": []
+   },
+   "decision": "pending",
+   "review": {
+    "cycle": "",
+    "finding": "",
+    "grade": "",
+    "where": "",
+    "sample_size": "",
+    "effect_size": "",
+    "unit_cost": "",
+    "agro_climatic_zone": "",
+    "failure_modes": "",
+    "limit": "",
+    "note": ""
+   }
+  },
+  {
+   "key": "doi:10.21203/rs.3.rs-10357273/v1",
+   "title": "Urban Morphology Controls on Land Surface Temperature, Aerosol Radiative Warming, and Heat-Related Health Risk in Chennai, India",
+   "url": "https://doi.org/10.21203/rs.3.rs-10357273/v1",
+   "doi": "10.21203/rs.3.rs-10357273/v1",
+   "date": "2026-12-22",
+   "venue": "Research Square",
+   "kind": "preprint",
+   "first_author": "K AL",
+   "found_in": [
+    "Preprint via Europe PMC",
+    "Crossref",
+    "Common Shade news page"
+   ],
+   "streams": [
+    "heat-health"
+   ],
+   "suggested": {
+    "sample_size": null,
+    "geography": {
+     "value": "Chennai; India",
+     "quote": ""
+    },
+    "agro_climatic_zone": null,
+    "effect_size_c": {
+     "value": "2.5°C",
+     "quote": "This contribution ranges from near-zero to 2.5°C and depends on canyon geometry."
+    },
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": null,
+    "design": [
+     "modelling"
+    ],
+    "cycles": []
+   },
+   "decision": "pending",
+   "review": {
+    "cycle": "",
+    "finding": "",
+    "grade": "",
+    "where": "",
+    "sample_size": "",
+    "effect_size": "",
+    "unit_cost": "",
+    "agro_climatic_zone": "",
+    "failure_modes": "",
+    "limit": "",
+    "note": ""
+   }
+  },
+  {
+   "key": "doi:10.2139/ssrn.7851042",
+   "title": "Heat Stress and Maternal Mental Well-being among Pregnant and Postpartum Women in Coastal Bangladesh: A Qualitative Study",
+   "url": "https://doi.org/10.2139/ssrn.7851042",
+   "doi": "10.2139/ssrn.7851042",
+   "date": "2026",
+   "venue": "Elsevier BV",
+   "kind": "preprint",
+   "first_author": "Habiba",
+   "found_in": [
+    "Crossref",
+    "SSRN via Crossref"
+   ],
+   "streams": [
+    "heat-health"
+   ],
+   "suggested": {
+    "sample_size": null,
+    "geography": {
+     "value": "Bangladesh",
+     "quote": ""
+    },
+    "agro_climatic_zone": {
+     "value": "Coastal",
+     "quote": "Heat Stress and Maternal Mental Well-being among Pregnant and Postpartum Women in Coastal Bangladesh: A Qualitative Study."
+    },
+    "effect_size_c": null,
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": [
+     {
+      "value": "limited",
+      "quote": "In coastal Bangladesh, high temperatures may compound physical discomfort, household demands, limited resources, and barriers to healthcare."
+     },
+     {
+      "value": "challenges",
+      "quote": "This study explores how pregnant and postpartum women in Rayanda and Southkhali Unions of Sarankhola Upazila, Bagerhat, experience heat stress and related health challenges, and how these experiences relate to their maternal mental well-being."
+     }
+    ],
+    "design": [
+     "qualitative"
+    ],
+    "cycles": [
+     "clinic",
+     "sleep",
+     "school"
+    ]
+   },
+   "decision": "pending",
+   "review": {
+    "cycle": "",
+    "finding": "",
+    "grade": "",
+    "where": "",
+    "sample_size": "",
+    "effect_size": "",
+    "unit_cost": "",
+    "agro_climatic_zone": "",
+    "failure_modes": "",
+    "limit": "",
+    "note": ""
+   }
+  },
+  {
+   "key": "doi:10.65582/gti.2026.019",
+   "title": "Urban Heat Island Effects and Mitigation Strategies in Chennai, India",
+   "url": "https://doi.org/10.65582/gti.2026.019",
+   "doi": "10.65582/gti.2026.019",
+   "date": "2026-12-28",
+   "venue": "Green Technology &amp; Innovation",
+   "kind": "article",
+   "first_author": "Jangle",
+   "found_in": [
+    "Crossref"
+   ],
+   "streams": [
+    "passive-cooling"
+   ],
+   "suggested": {
+    "sample_size": null,
+    "geography": {
+     "value": "Chennai; India",
+     "quote": ""
+    },
+    "agro_climatic_zone": {
+     "value": "coastal",
+     "quote": "This study focuses on Chennai, one of India's fastest-growing coastal cities, where urban areas expanded by 70% between 1991 and 2016."
+    },
+    "effect_size_c": {
+     "value": "approximately 2.8 °C",
+     "quote": "Drawing on the 2008 mobile survey baseline reported by Amirtham and Devadas, published land-use and land-cover change statistics for the Chennai Metropolitan Area, and adjustment coefficients from the urban climate literature, this study develops a scenario-based projection framework and estimate..."
+    },
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": null,
+    "design": [
+     "cross-sectional survey",
+     "field measurement",
+     "modelling"
+    ],
+    "cycles": [
+     "cooling",
+     "deadgreen"
+    ]
+   },
+   "decision": "pending",
+   "review": {
+    "cycle": "",
+    "finding": "",
+    "grade": "",
+    "where": "",
+    "sample_size": "",
+    "effect_size": "",
+    "unit_cost": "",
+    "agro_climatic_zone": "",
+    "failure_modes": "",
+    "limit": "",
+    "note": ""
+   }
+  }
+ ]
+}
