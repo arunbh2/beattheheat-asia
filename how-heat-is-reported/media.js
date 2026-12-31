@@ -13,8 +13,7 @@
   var say = function (el, t) { if (!el) return; el.textContent = t; setTimeout(function () { el.textContent = ""; }, 4000); };
   var copy = function (text, el, ok) {
     var done = function () { say(el, ok); }, fail = function () { say(el, "Copying is not available here; select the text and copy it."); };
-    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, fail);
-    else { var t = document.createElement("textarea"); t.value = text; t.style.position = "fixed"; t.style.opacity = "0"; document.body.appendChild(t); t.select(); try { document.execCommand("copy") ? done() : fail(); } catch (e) { fail(); } document.body.removeChild(t); }
+    (window.CSCopy ? CSCopy(text) : Promise.reject()).then(done, fail);
   };
   var vals = function (li, k) { return (li.getAttribute("data-" + ATTR[k]) || "").split("|"); };
   var match = function (li, st, skip) {

@@ -54,7 +54,7 @@
   lb.addEventListener("click", function () {
     var u = location.origin + location.pathname + "?" + F.toQuery(sel, P, later !== P.start ? later : null);
     var ok = function () { lb.textContent = "Link copied"; say.textContent = "Link to this view copied."; setTimeout(function () { lb.textContent = lbt; }, 2400); };
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(u).then(ok, function () { prompt("Copy this link:", u); }); else prompt("Copy this link:", u);
+    (window.CSCopy ? CSCopy(u) : Promise.reject()).then(ok, function () { prompt("Copy this link:", u); });
   });
   $("[data-hf-print]").addEventListener("click", function () { window.print(); });
   // the comparison image keeps both evidence labels, the selections, the source and a limits note

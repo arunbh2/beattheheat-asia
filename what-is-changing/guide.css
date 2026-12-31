@@ -11,13 +11,12 @@
 .wic-start { margin: var(--s-5) 0; }
 .wic:not(.wic--js) .wic-start__b, .wic--js .wic-nojs { display: none; }
 .wic-start__b, .wic-moves { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-3); margin: var(--s-4) 0; }
-.wic-btn, .wic-chip { font: inherit; font-size: var(--fs-16); line-height: 1.4; min-height: 44px; max-width: 100%; box-sizing: border-box; padding: var(--s-2) var(--s-4); border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: #fff; color: var(--ink); cursor: pointer; text-align: left; overflow-wrap: break-word; }
-.wic-btn { font-weight: 700; }
-.wic-btn--go { background: var(--ink); border-color: var(--ink); color: #fff; }
+.wic-chip { font: inherit; font-size: var(--fs-16); line-height: 1.4; min-height: 44px; max-width: 100%; box-sizing: border-box; padding: var(--s-2) var(--s-4); border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: #fff; color: var(--ink); cursor: pointer; text-align: left; overflow-wrap: break-word; }
+.wic-btn { font-size: var(--fs-16); }
 .wic-chip { border-radius: 999px; }
-.wic-btn[aria-pressed="true"], .wic-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.wic-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
 .wic-chips { display: flex; flex-wrap: wrap; gap: var(--s-2); margin: 0 0 var(--s-4); }
-.wic-btn:focus-visible, .wic-chip:focus-visible, .wic input:focus-visible, .wic textarea:focus-visible, .wic select:focus-visible, .wic summary:focus-visible, .wic-steps button:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.wic-chip:focus-visible, .wic input:focus-visible, .wic textarea:focus-visible, .wic select:focus-visible, .wic summary:focus-visible, .wic-steps button:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
 .wic h2:focus { outline: none; }
 .wic-links { display: flex; flex-wrap: wrap; gap: var(--s-1) var(--s-5); }
 .wic-links a { display: inline-block; padding: var(--s-2) 0; }

@@ -92,9 +92,6 @@
 .c2c-what dd { margin: 2px 0 0; font-size: var(--fs-14); line-height: 1.5; }
 .c2c-trace { font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
 .c2c-row { display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; margin: var(--s-2) 0; }
-.c2c-btn { font: inherit; font-size: var(--fs-14); font-weight: 700; min-height: 44px; padding: 0 var(--s-3); border: 1.5px solid var(--ink); border-radius: 999px; background: #fff; color: var(--ink); cursor: pointer; }
-.c2c-btn:active { transform: scale(.98); }
-.c2c-btn[aria-pressed="true"] { background: var(--ink); color: var(--canvas); }
 .c2c-status { font-size: var(--fs-14); line-height: 1.5; min-height: 1.5em; }
 .c2c-bars { display: grid; gap: 4px; margin: var(--s-2) 0; }
 .c2c-bars div { display: grid; grid-template-columns: 70px minmax(0, 1fr) 110px; gap: var(--s-2); align-items: center; font-size: var(--fs-12); font-variant-numeric: tabular-nums; }

@@ -312,8 +312,7 @@
     var b = nb(), st4 = b && b.querySelector(".cp-brief__st");
     if (t.hasAttribute("data-fr-copy")) {
       var txt = noteText(model());
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { if (st4) st4.textContent = "Decision note copied."; }, function () { if (st4) st4.textContent = "Could not copy. Use “Print or save PDF” instead."; });
-      else if (st4) st4.textContent = "Could not copy. Use “Print or save PDF” instead.";
+      (window.CSCopy ? CSCopy(txt) : Promise.reject()).then(function () { if (st4) st4.textContent = "Decision note copied."; }, function () { if (st4) st4.textContent = "Could not copy. Use “Print or save PDF” instead."; });
       return;
     }
     if (t.hasAttribute("data-fr-print")) {

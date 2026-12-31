@@ -190,7 +190,7 @@ function applyHome() {
 module.exports = function buildNav() {
   VISITS.build();   // /visits.js, the one script that counts visits (docs/analytics.md)
   const list = pages(ROOT);
-  if (SHARE_MENU) fs.writeFileSync(MENU_FILE, "// Common Shade: the menu, search and path script every page shares. Written by tools/build-nav.js from tools/site-nav.js; never edit it here.\n" + NAV.JS + "\n");
+  if (SHARE_MENU) fs.writeFileSync(MENU_FILE, "// Common Shade: the menu, search and path script every page shares. Written by tools/build-nav.js from tools/site-nav.js; never edit it here.\n" + NAV.JS + "\n// CSCopy: tools/ui-rules.js\n" + require("./ui-rules.js").COPY_JS + "\n");
   else fs.rmSync(MENU_FILE, { force: true });
   list.forEach(f => apply(f));
   if (fs.existsSync(path.join(ROOT, "404.html"))) apply(path.join(ROOT, "404.html"), "/404/");

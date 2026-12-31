@@ -297,8 +297,8 @@
     if (t.hasAttribute("data-my-week-go")) { openWeek(true); history.replaceState(null, "", "#week"); return; }
     if (t.hasAttribute("data-my-print")) { document.documentElement.classList.add("my-printing"); window.print(); setTimeout(function () { document.documentElement.classList.remove("my-printing"); }, 500); return; }
     if (t.hasAttribute("data-my-copy")) { var txt = $("[data-my-week-out]").getAttribute("data-text") || "", ws = $("[data-my-week-status]");
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { ws.textContent = "Copied."; }, function () { ws.textContent = "This browser did not allow copying. Select the note and copy it by hand."; });
-      else ws.textContent = "This browser did not allow copying. Select the note and copy it by hand."; return; }
+      (window.CSCopy ? CSCopy(txt) : Promise.reject()).then(function () { ws.textContent = "Copied."; }, function () { ws.textContent = "This browser did not allow copying. Select the note and copy it by hand."; });
+      return; }
     if (t.hasAttribute("data-my-export")) { exportRefs(); return; }
     if (t.hasAttribute("data-my-add")) { mergeImport(); return; }
     if (t.hasAttribute("data-my-cancel")) { pending = null; show("[data-my-preview]", false); $("[data-my-transfer-status]").textContent = "Nothing was added."; return; }

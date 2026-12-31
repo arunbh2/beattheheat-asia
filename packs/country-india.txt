@@ -1,5 +1,5 @@
 Common Shade evidence pack: India
-Country · https://commonshade.asia/countries/india/ · built 2026-12-30
+Country · https://commonshade.asia/countries/india/ · built 2026-12-31
 Licence: CC BY 4.0. Credit Common Shade and link to commonshade.asia; cite each figure's original source too.
 
 HOW TO USE THIS PACK
@@ -660,7 +660,7 @@ What each lever is expected to change comes from its own source; an evaluation, 
 
 [Turn this into budget lines: the national workbook](https://commonshade.asia/plan/national/?country=india) [Print two pages for India](https://commonshade.asia/print/stage-by-stage-india/)
 
-**Open heat opportunities in India:** [ClimaFii Alliance, third cohort (India)](https://commonshade.asia/opportunities/opp-climafii-india-cohort3-2027/) (Upaya Social Ventures, India partner of the ClimaFii Alliance; 15 January 2027); [Sanofi Foundation: Climate-Health Resilience for Youth Challenge](https://commonshade.asia/opportunities/opp-solve-sanofi-youth-2027/) (MIT Solve with the Sanofi Foundation; 20 January 2027, 12:00 ET · 21 days left); [Consultant Project Architect - BE for Health](https://commonshade.asia/opportunities/car-selco-architect-be-health/) (SELCO Foundation; No deadline published). [Heat Opportunities](https://commonshade.asia/opportunities/?country=IN)
+**Open heat opportunities in India:** [ClimaFii Alliance, third cohort (India)](https://commonshade.asia/opportunities/opp-climafii-india-cohort3-2027/) (Upaya Social Ventures, India partner of the ClimaFii Alliance; 15 January 2027); [Sanofi Foundation: Climate-Health Resilience for Youth Challenge](https://commonshade.asia/opportunities/opp-solve-sanofi-youth-2027/) (MIT Solve with the Sanofi Foundation; 20 January 2027, 12:00 ET · 20 days left); [Consultant Project Architect - BE for Health](https://commonshade.asia/opportunities/car-selco-architect-be-health/) (SELCO Foundation; No deadline published). [Heat Opportunities](https://commonshade.asia/opportunities/?country=IN)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 

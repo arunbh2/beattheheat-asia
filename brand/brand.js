@@ -7,15 +7,13 @@
   // one polite announcement for every copy, shown only after the clipboard confirms
   var say = document.createElement("p"); say.className = "visually-hidden"; say.setAttribute("role", "status"); document.body.appendChild(say);
   function announce(t) { say.textContent = ""; setTimeout(function () { say.textContent = t; }, 30); }
-  function fallback(text) { var ta = document.createElement("textarea"); ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select(); var ok = false; try { ok = document.execCommand("copy"); } catch (e) {} document.body.removeChild(ta); return ok; }
   $$("[data-bm-copy]").forEach(function (b) {
     b.hidden = false;
     var label = b.textContent;
     b.addEventListener("click", function () {
       var text = b.getAttribute("data-bm-copy");
       var done = function () { b.textContent = "Copied"; b.setAttribute("data-done", ""); announce("Copied: " + text); setTimeout(function () { b.textContent = label; b.removeAttribute("data-done"); }, 2400); };
-      var fail = function () { if (fallback(text)) done(); else announce("Copying was blocked by the browser. The link is " + text); };
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fail); else fail();
+      (window.CSCopy ? CSCopy(text) : Promise.reject()).then(done, function () { announce("Copying was blocked by the browser. The link is " + text); });
     });
   });
 

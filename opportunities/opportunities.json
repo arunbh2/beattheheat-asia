@@ -1,105 +1,7 @@
 {
  "about": "Heat Opportunities (Common Shade): every published listing, with its status as of the build. Statuses change with the clock; recompute from deadlines with opportunities/hub-core.js. Read the official listing before applying.",
- "built": "2026-12-30",
+ "built": "2026-12-31",
  "items": [
-  {
-   "id": "car-unoov-urban-heat-course-290680",
-   "kind": "career",
-   "cat": "consultancy",
-   "cat_label": "Individual consultancy",
-   "who": "individual",
-   "title": "International Consultant (Urban Heat Course Content Development)",
-   "aliases": [],
-   "org": null,
-   "org_name": "United Nations Office at Vienna (UN-SPIDER Beijing Office)",
-   "network_id": null,
-   "rel": "direct",
-   "rel_why": "The course is on urban heat, and experience of urban heat modelling is named as an asset.",
-   "rel_evidence": null,
-   "summary": "An individual consultancy to write the content of an online course on urban heat, using satellite data.",
-   "themes": [],
-   "countries": [
-    "GLOBAL"
-   ],
-   "cities": [],
-   "location": "Home-based, as the listing states.",
-   "mode": "remote",
-   "remote_text": "Home-based; the countries it can be done from are not stated",
-   "eligibility_geo": "Not stated",
-   "experience": "At least five years of experience",
-   "level": null,
-   "qualifications": "",
-   "contract": "From 1 February 2027 to 30 June 2027.",
-   "comp_disclosed": false,
-   "comp_text": "Not disclosed",
-   "comp_kind": "pay",
-   "deadline": {
-    "date": "2026-12-30",
-    "time": "23:59",
-    "tz": "ET",
-    "wording": "Closes 31 December 2026, 04:59 UTC (30 December, 23:59 in New York)",
-    "confirmed": true
-   },
-   "deadlines": [
-    {
-     "stage": "Application",
-     "date": "2026-12-30",
-     "time": "23:59",
-     "tz": "ET",
-     "wording": "Closes 31 December 2026, 04:59 UTC (30 December, 23:59 in New York)"
-    }
-   ],
-   "deadline_history": [],
-   "stated_status": "open",
-   "rolling": false,
-   "until_filled": false,
-   "withdrawn": false,
-   "opens": null,
-   "published": "2026-12-17",
-   "first_seen": "2026-12-26",
-   "requisition": "290680",
-   "official_url": "https://careers.un.org/jobSearchDescription/290680?language=en",
-   "application_url": "",
-   "apply_text": "",
-   "repost_of": null,
-   "duplicates": [],
-   "conflict": "",
-   "check": {
-    "checked": "2026-12-26",
-    "ok": true,
-    "confirmed": true,
-    "by_owner": false
-   },
-   "sources": [
-    {
-     "url": "https://careers.un.org/api/public/opening/jo/290680/en",
-     "label": "United Nations Office at Vienna (UN Careers): International Consultant (Urban Heat Course Content Development)"
-    }
-   ],
-   "jobposting": null,
-   "type": null,
-   "instrument": null,
-   "programme": null,
-   "round": "",
-   "access": [],
-   "applicants": [],
-   "lead_countries": [],
-   "requires": [],
-   "lead_text": "",
-   "elig_text": "",
-   "geo_codes": [
-    "GLOBAL"
-   ],
-   "geo_text": "",
-   "partnership_text": "",
-   "amount": null,
-   "network_name": "",
-   "programme_name": "",
-   "lifecycle": "open",
-   "verification": "verified",
-   "verified_open": true,
-   "url": "https://commonshade.asia/opportunities/car-unoov-urban-heat-course-290680/"
-  },
   {
    "id": "car-hghi-burke-climate-2027",
    "kind": "career",
@@ -2976,6 +2878,104 @@
    "verification": "verified",
    "verified_open": true,
    "url": "https://commonshade.asia/opportunities/car-nus-microclimate-rf/"
+  },
+  {
+   "id": "car-unoov-urban-heat-course-290680",
+   "kind": "career",
+   "cat": "consultancy",
+   "cat_label": "Individual consultancy",
+   "who": "individual",
+   "title": "International Consultant (Urban Heat Course Content Development)",
+   "aliases": [],
+   "org": null,
+   "org_name": "United Nations Office at Vienna (UN-SPIDER Beijing Office)",
+   "network_id": null,
+   "rel": "direct",
+   "rel_why": "The course is on urban heat, and experience of urban heat modelling is named as an asset.",
+   "rel_evidence": null,
+   "summary": "An individual consultancy to write the content of an online course on urban heat, using satellite data.",
+   "themes": [],
+   "countries": [
+    "GLOBAL"
+   ],
+   "cities": [],
+   "location": "Home-based, as the listing states.",
+   "mode": "remote",
+   "remote_text": "Home-based; the countries it can be done from are not stated",
+   "eligibility_geo": "Not stated",
+   "experience": "At least five years of experience",
+   "level": null,
+   "qualifications": "",
+   "contract": "From 1 February 2027 to 30 June 2027.",
+   "comp_disclosed": false,
+   "comp_text": "Not disclosed",
+   "comp_kind": "pay",
+   "deadline": {
+    "date": "2026-12-30",
+    "time": "23:59",
+    "tz": "ET",
+    "wording": "Closes 31 December 2026, 04:59 UTC (30 December, 23:59 in New York)",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2026-12-30",
+     "time": "23:59",
+     "tz": "ET",
+     "wording": "Closes 31 December 2026, 04:59 UTC (30 December, 23:59 in New York)"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": "2026-12-17",
+   "first_seen": "2026-12-26",
+   "requisition": "290680",
+   "official_url": "https://careers.un.org/jobSearchDescription/290680?language=en",
+   "application_url": "",
+   "apply_text": "",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-26",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": false
+   },
+   "sources": [
+    {
+     "url": "https://careers.un.org/api/public/opening/jo/290680/en",
+     "label": "United Nations Office at Vienna (UN Careers): International Consultant (Urban Heat Course Content Development)"
+    }
+   ],
+   "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "GLOBAL"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
+   "network_name": "",
+   "programme_name": "",
+   "lifecycle": "closed",
+   "verification": "verified",
+   "verified_open": false,
+   "url": "https://commonshade.asia/opportunities/car-unoov-urban-heat-course-290680/"
   },
   {
    "id": "car-nrdcin-admin-assistant-2026",

@@ -13,7 +13,7 @@
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   $$("[data-print]").forEach(function (b) { b.addEventListener("click", function () { window.print(); }); });
   $$("[data-copy]").forEach(function (b) { b.addEventListener("click", function () { var u = b.getAttribute("data-copy");
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(u).then(function () { flash(b, "Copied"); }, function () { flash(b, "Could not copy"); }); else flash(b, "Could not copy"); }); });
+    (window.CSCopy ? CSCopy(u) : Promise.reject()).then(function () { flash(b, "Copied"); }, function () { flash(b, "Could not copy"); }); }); });
 
   // ---- comparison tray (this browser only; at most four)
   var picks = store.get("cs-lk-compare", []).filter(function (id) { return /^[a-z0-9-]+$/.test(id); }).slice(0, C.MAX_COMPARE);
@@ -48,7 +48,7 @@
       none.hidden = n > 0; if (push) history.replaceState(null, "", location.pathname + C.writeState(state) + location.hash); };
     form.addEventListener("input", function (e) { var k = e.target.getAttribute("data-f"); if (!k) return; if (e.target.value) state[k] = e.target.value; else delete state[k]; run(true); });
     $("[data-reset]", form).addEventListener("click", function () { state = {}; fill(); run(true); });
-    $("[data-copyview]", form).addEventListener("click", function (e) { var b = e.target; if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(location.href).then(function () { flash(b, "Copied"); }, function () { flash(b, "Could not copy"); }); else flash(b, "Could not copy"); });
+    $("[data-copyview]", form).addEventListener("click", function (e) { var b = e.target; (window.CSCopy ? CSCopy(location.href) : Promise.reject()).then(function () { flash(b, "Copied"); }, function () { flash(b, "Could not copy"); }); });
     $$("[data-quick]").forEach(function (a) { a.addEventListener("click", function (e) { e.preventDefault(); state = C.readState("?" + a.getAttribute("data-quick")); fill(); run(true); $("#browse").scrollIntoView(); }); });
     fill(); run(false);
   }

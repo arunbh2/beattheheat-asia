@@ -51,9 +51,6 @@
 .wbw-ctl input[type=range] { width: 100%; min-height: 44px; accent-color: var(--orange); }
 .wbw-ctl input[type=number] { min-height: 44px; padding: 0 var(--sp-2); border: 1px solid var(--line-strong); border-radius: var(--r-sm); font: inherit; font-size: var(--fs-16); background: var(--white); color: var(--ink); width: 100%; }
 .wbw-row { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
-.wbw-btn { min-height: 44px; padding: 0 var(--sp-4); border: 1px solid var(--ink); border-radius: 999px; background: var(--white); color: var(--ink); font: inherit; font-size: var(--fs-14); font-weight: 700; cursor: pointer; }
-.wbw-btn[aria-pressed=true] { background: var(--ink); color: var(--canvas); }
-@media (hover: hover) and (pointer: fine) { .wbw-btn:hover { background: var(--ink); color: var(--canvas); } }
 .wbw-ovs { display: grid; gap: var(--sp-2); margin: 0; padding: var(--pad-compact); border: 1px solid var(--line); border-radius: var(--r-sm); min-width: 0; }
 .wbw-ovs legend { padding: 0 4px; font-weight: 700; font-size: var(--fs-14); }
 .wbw-ovs label { display: flex; gap: var(--sp-2); align-items: flex-start; min-height: 32px; font-size: var(--fs-14); line-height: 1.4; }

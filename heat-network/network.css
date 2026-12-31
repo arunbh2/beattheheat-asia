@@ -6,10 +6,27 @@
 .hn-field select, .hn-field input { font: inherit; font-weight: 400; font-size: var(--fs-16); min-height: 44px; padding: 8px 10px; border: 1.5px solid #B9AE9F; border-radius: var(--r-sm, 10px); background: var(--white, #fff); color: var(--ink, #16202B); width: 100%; min-width: 0; box-sizing: border-box; }
 .hn-field select:focus, .hn-field input:focus { outline: 3px solid var(--orange, #F26430); outline-offset: 1px; border-color: var(--ink, #16202B); }
 .hn-field--q { grid-column: 1 / -1; }
-.hn-btn { min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 2px solid var(--ink, #16202B); background: transparent; color: var(--ink, #16202B); font: inherit; font-weight: 700; cursor: pointer; justify-self: start; }
-.hn-btn:hover { background: var(--ink, #16202B); color: #fff; }
-.hn-btn:focus-visible, .hn-link:focus-visible { outline: 3px solid var(--orange, #F26430); outline-offset: 2px; }
-.hn-btn[hidden] { display: none; }
+/* >> small button: tools/build-ui.js */
+.hn-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; box-sizing: border-box; max-width: 100%; min-height: 44px; padding: 8px 16px; border: 1px solid var(--ink, #16202B); border-radius: var(--r-lg, 22px); background: var(--white, #FFFFFF); color: var(--ink, #16202B);
+  font-family: inherit; font-size: var(--fs-14, .875rem); font-weight: 700; line-height: 1.4; text-decoration: none; overflow-wrap: break-word; cursor: pointer; touch-action: manipulation;
+}
+.hn-btn[aria-pressed="true"] { background: var(--ink, #16202B); color: var(--white, #FFFFFF); }
+.hn-btn:focus-visible { outline: 3px solid var(--ink, #16202B); outline-offset: 2px; }
+.hn-btn:disabled { opacity: .5; cursor: not-allowed; }
+.hn-btn[hidden] { display: none !important; }
+.hn-btn--go { background: var(--orange, #F26430); border-color: var(--orange, #F26430); }
+@media (hover: hover) and (pointer: fine) {
+  .hn-btn:not([aria-pressed="true"], :disabled):hover { background: var(--sand-50, #F7F0E6); }
+  .hn-btn--go:not(:disabled):hover { background: var(--ink, #16202B); border-color: var(--ink, #16202B); color: var(--canvas, #FAF7F2); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hn-btn { transition: background-color var(--t-quick, .16s) var(--ease-out, cubic-bezier(.16,1,.3,1)), color var(--t-quick, .16s) var(--ease-out, cubic-bezier(.16,1,.3,1)), transform var(--t-press, .1s) var(--ease-out, cubic-bezier(.16,1,.3,1)); }
+  .hn-btn:active:not(:disabled) { transform: scale(.97); }
+}
+/* << */
+.hn-btn { justify-self: start; }
+.hn-link:focus-visible { outline: 3px solid var(--orange, #F26430); outline-offset: 2px; }
 .hn-all { margin: 14px 0 0; }
 .hn-count { font-weight: 700; margin: 12px 0 4px; }
 .hn-count:focus { outline: none; }

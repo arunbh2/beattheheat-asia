@@ -47,8 +47,7 @@
 .lw-pl > summary { font-size: var(--fs-16); }
 .lw-pl > p > a { display: inline-block; padding: var(--s-2) 0; }
 .lw-here { border: 1px solid var(--line); border-radius: var(--r-md); background: var(--sand-50); padding: var(--pad-compact); margin: 0 0 var(--s-3); }
-.lw-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s-4); border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: #fff; color: var(--ink); font: inherit; font-size: var(--fs-16); font-weight: 700; text-decoration: none; cursor: pointer; }
-.lw-btn--go { background: var(--ink); border-color: var(--ink); color: #fff; }
+.lw-btn { font-size: var(--fs-16); }
 .lw-acts { display: flex; flex-wrap: wrap; gap: var(--s-2); }
 .lw-f { margin: 0 0 var(--s-4); }
 .lw-f .lw-meta { margin: 0 0 var(--s-1); }

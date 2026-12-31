@@ -171,7 +171,7 @@
   });
   function copy(text, btn, words, then) {
     var ask = function () { window.prompt("Copy this:", text); };
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { var old = btn.textContent; btn.textContent = words || "Link copied"; if (then) status.textContent = then; setTimeout(function () { btn.textContent = old; }, 1600); }, ask); else ask();
+    (window.CSCopy ? CSCopy(text) : Promise.reject()).then(function () { var old = btn.textContent; btn.textContent = words || "Link copied"; if (then) status.textContent = then; setTimeout(function () { btn.textContent = old; }, 1600); }, ask);
   }
   function visible() { return cards.filter(function (c) { return !c.hidden; }); }
   // the compact table and the downloads read the same rows, so a download says what the table shows
