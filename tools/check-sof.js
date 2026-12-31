@@ -110,6 +110,13 @@ ok(require("./build-sof.js").staleNote({ period: { from: "2026-10-01", to: "2026
 
 // reach and continuity: the question ledger lists every question asked; the role lens carries valid data; no published
 // edition carries the editor's month on the ladder
+// "Read another edition" offers every other published edition and never the one being read
+for (const [f, cur] of [["whats-new/index.html", latest], ...pub.map(e => [`whats-new/${e.id}/index.html`, e])]) {
+  if (!cur || pub.length < 2) continue;
+  const got = [...((read(f).match(/<form class="sof-switch"[\s\S]*?<\/form>/) || [""])[0].matchAll(/<option value="([^"]+)"/g))].map(m => m[1]).join(" ");
+  const want = pub.filter(e => e !== cur).map(e => M.url(e)).join(" ");
+  ok(got === want, `${f}: "Read another edition" lists "${got}", expected "${want}" (switcher in tools/build-sof.js)`);
+}
 { const W = fs.readFileSync(path.join(ROOT, "whats-new/index.html"), "utf8"), PUB = require("./sof-model.js").published();
   PUB.filter(e => e.question).forEach(e => ok(W.includes(e.question.q.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").slice(0, 40)), `questions so far: lists the ${e.id} question`));
   const m = W.match(/<script type="application\/json" data-sof-lensdata>([\s\S]*?)<\/script>/); ok(m && (() => { try { return Object.values(JSON.parse(m[1])).every(r => r.q && r.go.length); } catch (x) { return false; } })(), "read it as: lens data parses, each role has a question and links");
