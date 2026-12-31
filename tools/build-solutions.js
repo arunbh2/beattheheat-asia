@@ -17,6 +17,7 @@ const T = x => x == null ? "" : typeof x === "string" ? x : x.text || x.result |
 const ext = (u, l) => live(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l || u)}<span class="visually-hidden"> (opens in a new tab)</span>&nbsp;<span aria-hidden="true">↗</span></a>` : "";
 const EQ = require("./equity-taxonomy.js");
 const SL = require("./system-lenses-text.js");
+const CHL = require("./city-heat-levels-text.js");
 const RANK = ["evaluated", "measured", "guidance", "reported", "test", "concept"];
 const tag = s => D.EVIDENCE_STATUS[s] ? `<span class="ev-tag ev-tag--${s}" title="${esc(D.EVIDENCE_STATUS[s].text)}">${esc(D.EVIDENCE_STATUS[s].name)}</span>` : "";
 const inst = id => (D.INSTITUTIONS.find(i => i.id === id) || {}).name || id;
@@ -424,7 +425,7 @@ function countryPage(s) {
   const RFC = (() => { try { return require("./riskfin-data.js").layersByCountry[s.name] || []; } catch (e) { return []; } })();
   const RFL = { social: "Social protection", retain: "Budgets and reserves", anticipatory: "Anticipatory action", contingent: "Contingent finance", transfer: "Insurance, pools and bonds" };
   const rfSec = RFC.length ? `<section class="cty-s" id="paying-when-heat-strikes"><h2>Paying when heat strikes</h2><p>The layers of money we found for heat in ${esc(s.name)}, from the systems that reach people to risk shared with insurers: ${[...new Set(RFC.map(x => RFL[x.layer] || x.layer))].map(esc).join(", ")}. Each is shown with how it is released, how it reaches people, and what we could not find.</p><p><a href="/paying-when-heat-strikes/#country-${s.name.toLowerCase().replace(/[^a-z]+/g, "-")}">See ${esc(s.name)}, layer by layer <span aria-hidden="true">→</span></a></p></section>` : "";
-  const all = [...blocks, rfSec, cities, progs ? `<section class="cty-s" id="programmes"><h2>Programmes</h2><ul class="sol-list">${progs}</ul></section>` : "",
+  const all = [...blocks, rfSec, cities, (CHL.html[s.slug] || (() => ""))(), progs ? `<section class="cty-s" id="programmes"><h2>Programmes</h2><ul class="sol-list">${progs}</ul></section>` : "",
     actors ? `<section class="cty-s" id="actors"><h2>Who is working on it</h2><p class="sol-note">Listing does not imply partnership, endorsement or ranking.</p><ul class="cty-actors">${actors}</ul></section>` : "", kiu].filter(Boolean);
   const jump = all.map(b => { const m = b.match(/id="([^"]+)"><h2>(.*?)<\/h2>/); return m ? `<a href="#${m[1]}">${m[2]}</a>` : ""; }).filter(Boolean).join(" · ");
   const body = `

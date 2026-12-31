@@ -482,6 +482,7 @@ fs.writeFileSync(path.join(ROOT, "404.html"), page("", "Page not found", "This p
 // ---- Paying when heat strikes: risk finance for heat (research/2026-10/riskfin, read by tools/riskfin-data.js) ----
 {
   const RF = require("./riskfin-data.js");
+  const CHL = require("./city-heat-levels-text.js");
   const SLUG = "paying-when-heat-strikes", DIRD = path.join(ROOT, SLUG, "data");
   const PEOPLE = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "people.json"), "utf8"));
   const person = id => PEOPLE.people.find(p => p.loop === id);
@@ -646,6 +647,8 @@ fs.writeFileSync(path.join(ROOT, "404.html"), page("", "Page not found", "This p
       <h3 class="rf-h3">Ways to measure heat for a trigger</h3>
       <p class="hub-p">No single measure sees all of heat. Each one catches some harm and can miss another.</p>
       <ul class="rf-fam">${FAM.map(t => `<li><details><summary><b>${esc(t.metric)}</b>${t.humid ? `<span>Humid heat: ${esc(t.humid)}</span>` : ""}</summary>${kv("What it does well", esc(t.good))}${kv("What it can miss", esc(t.weak))}${kv("Data in Asia", esc(t.asia))}${kv("Used in", esc(t.used))}</details></li>`).join("")}</ul>
+      ${CHL.html.place()}
+      ${CHL.html.early()}
       <h3 class="rf-h3">How long the data takes</h3>
       <ul class="rf-lat">${RF.data.map(x => `<li><b>${esc(x.n)}</b><span>${esc(x.latency)}</span>${x.caveat ? `<small>${esc(x.caveat)}</small>` : ""}</li>`).join("")}</ul>
     </div></section>

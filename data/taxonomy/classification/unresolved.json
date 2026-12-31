@@ -1706,6 +1706,38 @@
    "next": "a person accepts or rejects the candidates"
   },
   {
+   "record": "evidence_studies:ct-csa",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "every controlled value maps to no concept or is not documented",
+   "next": "read the record and choose concepts, or record that none applies"
+  },
+  {
+   "record": "evidence_studies:ct-hanoi",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:ct-nepalgunj",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:ct-rajshahi",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
    "record": "evidence_studies:dh-bd-sanitation",
    "facet": "*",
    "field": "",

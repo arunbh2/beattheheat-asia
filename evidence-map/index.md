@@ -1,9 +1,9 @@
 Title: Evidence map
 Address: https://commonshade.asia/evidence-map/
-Updated: 2026-12-29
+Updated: 2026-12-30
 Licence: CC BY 4.0
 
-> How sure we are, cycle by cycle: 219 studies graded by kind, where evidence looks stronger than the funding we traced, and 66 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 223 studies graded by kind, where evidence looks stronger than the funding we traced, and 66 questions nobody has answered yet.
 
 What is still unknown?
 
@@ -33,7 +33,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 
 ## Cycle by cycle
 
-22 vicious cycles, 219 studies. A study that speaks to two cycles is listed under both, so the rows below add up to 234. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study in that cycle, coloured by its kind; select a cycle to see every study and the limits it states.
+22 vicious cycles, 223 studies. A study that speaks to two cycles is listed under both, so the rows below add up to 238. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study in that cycle, coloured by its kind; select a cycle to see every study and the limits it states.
 
 - **Peer-reviewed
 - **Modelled or projected
@@ -55,28 +55,6 @@ Its limit: An association in survey data for wheat only; it does not show that d
 
 [See this cycle on the map](https://commonshade.asia/story/#loop-coldgap)
 
-The protection-gap loopEvidence emerging
-*A**A***
-3 studies · 1 peer-reviewed · 2 from the region
-
-As insurers retreat, public budgets absorb the losses, protection is cut, and the risk drives insurers further away.
-
-**A small business owner seeking insurance**After several bad years, insurers no longer cover heat losses for businesses like hers. When a heatwave hits, she turns to public relief, which strains the budget meant for protection.
-
-A composite, drawn from the evidence for this cycle. Not a real person.
-
-- News reports **[Protection gap laid bare as Asian cat losses hit $65bn](https://www.globalreinsurance.com/home/swiss-re-sigma-protection-gap-laid-bare-as-asian-cat-losses-hit-65bn/1458440.article)** Swiss Re Institute sigma, reported by Global Reinsurance · Asia · Region-wide, 2025
-Its limit: Covers all natural catastrophes, not heat alone; heat losses are rarely insured at all.
-- Other studies and reports **[Climate Change & Insurance: Physical risks on the insurance industry](https://www.gaip.global/publications/physical-risks-on-the-insurance-industry/)** Global Asia Insurance Partnership, 2026 · Asia · Region-wide review
-Its limit: A qualitative assessment; it does not measure the whole cycle in any one place.
-- Peer-reviewed **[Integrating gender in health interventions for adapting to extreme heat in low- and middle-income countries: a scoping review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12636985/)** Kumar et al., BMJ Public Health, 2025 · low- and middle-income countries · Sample: 5 of 468 studies
-Only five community heat-adaptation interventions in low- and middle-income countries reported a health outcome, and three of them did not consider gender at all. Evaluations that follow both health and gender are rare. **What was measured:** institutional uptake and sustained operation **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
-Its limit: English only; four databases; the small number found is itself the finding.
-
-Open question: [How large are uninsured losses from heat, and could money arranged in advance narrow the gap?](#q-protection-gap)
-
-[See this cycle on the map](https://commonshade.asia/story/#loop-protection)
-
 The medical-debt trapEvidence emerging
 *A**A**A*
 3 studies · 1 peer-reviewed · 3 from the region
@@ -97,6 +75,31 @@ Its limit: Reported experiences; it does not measure how often loans followed he
 Open question: [How often does heat illness lead households to borrow, and how much?](#q-heat-debt)
 
 [See this cycle on the map](https://commonshade.asia/story/#loop-debt)
+
+The protection-gap loopEvidence emerging
+*A**A**A***
+4 studies · 1 peer-reviewed · 3 from the region
+
+As insurers retreat, public budgets absorb the losses, protection is cut, and the risk drives insurers further away.
+
+**A small business owner seeking insurance**After several bad years, insurers no longer cover heat losses for businesses like hers. When a heatwave hits, she turns to public relief, which strains the budget meant for protection.
+
+A composite, drawn from the evidence for this cycle. Not a real person.
+
+- News reports **[Protection gap laid bare as Asian cat losses hit $65bn](https://www.globalreinsurance.com/home/swiss-re-sigma-protection-gap-laid-bare-as-asian-cat-losses-hit-65bn/1458440.article)** Swiss Re Institute sigma, reported by Global Reinsurance · Asia · Region-wide, 2025
+Its limit: Covers all natural catastrophes, not heat alone; heat losses are rarely insured at all.
+- Other studies and reports **[Climate Change & Insurance: Physical risks on the insurance industry](https://www.gaip.global/publications/physical-risks-on-the-insurance-industry/)** Global Asia Insurance Partnership, 2026 · Asia · Region-wide review
+Its limit: A qualitative assessment; it does not measure the whole cycle in any one place.
+- Other studies and reports **[Heat waves in Hanoi: how anticipatory action can help to mitigate a growing urban threat](https://www.anticipation-hub.org/Documents/Briefing_Sheets_and_Fact_Sheets/FbF-Urban-Areas_FINAL.pdf)** Anticipation Hub and German Red Cross, 2023 · Hanoi, Viet Nam · Sample: two activations in summer 2019
+Street cooling centres opened on a heat forecast could be set up within the six days available, and 79% of visitors were outdoor workers. **Effect:** 396 visitors in two centres, then 1,787 in four **What was measured:** use of cooling centres **Kind of result:** measured result **How far it travels:** Evidence from a comparable setting
+Its limit: The programme's own account. It counts visits and approval, not changes in health or income.
+- Peer-reviewed **[Integrating gender in health interventions for adapting to extreme heat in low- and middle-income countries: a scoping review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12636985/)** Kumar et al., BMJ Public Health, 2025 · low- and middle-income countries · Sample: 5 of 468 studies
+Only five community heat-adaptation interventions in low- and middle-income countries reported a health outcome, and three of them did not consider gender at all. Evaluations that follow both health and gender are rare. **What was measured:** institutional uptake and sustained operation **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
+Its limit: English only; four databases; the small number found is itself the finding.
+
+Open question: [How large are uninsured losses from heat, and could money arranged in advance narrow the gap?](#q-protection-gap)
+
+[See this cycle on the map](https://commonshade.asia/story/#loop-protection)
 
 The energy-poverty trapEvidence emerging
 *****A**A*****
@@ -319,8 +322,8 @@ Open question: [When heat cuts a harvest, how often does debt follow, and what h
 [See this cycle on the map](https://commonshade.asia/story/#loop-farmdebt)
 
 The reactive-spending loopEvidence emerging
-*A******A**A**A**A**A**A**A**************A**A********A*
-22 studies · 11 peer-reviewed · 11 from the region
+*A******A**A****A**A**A**A**A**************A**A********A*
+23 studies · 11 peer-reviewed · 11 from the region
 
 Stretched budgets skimp on prevention. Emergencies multiply, and costly emergency response stretches budgets further.
 
@@ -338,6 +341,9 @@ Its limit: About wildfire budgets; we use it as a pattern for heat.
 Its limit: Plans as of 2023; several have been updated since.
 - News reports **[India updates disaster list to include heatwaves and lightning after Finance Commission push](https://www.downtoearth.org.in/climate-change/india-updates-disaster-list-to-include-heatwaves-and-lightning-after-finance-commission-push)** Ministry of Home Affairs, reply in India’s Lok Sabha, reported by Down To Earth, 2026 · India · National
 Its limit: A rule change; how money flows in practice is still to be seen.
+- Other studies and reports **[Extreme heat in Central and South America: final report](https://preparecenter.org/wp-content/uploads/2023/09/Extreme-heat-in-CSA-Final-report-.pdf)** Global Disaster Preparedness Center, 2022 · Central and South America · Sample: review of documents and national weather service pages, with interviews
+Heat warning systems run in Argentina (since 2017), Chile and Uruguay (since 2020). The review's own search for studies of what warnings changed for health returned none, so this is an open question for the region. **What was measured:** heat warning systems in place **Kind of result:** author interpretation **How far it travels:** Evidence from a comparable setting
+Its limit: A search made in 2022, with one search phrase in three databases. The authors note that work may be under way that is not yet published, and that Portuguese-language sources for Brazil were hard to cover.
 - Peer-reviewed **[Implementing a climate-resilient and inclusive WASH guidance in Indonesia: A mixed-methods case study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13618932/)** Landa et al., PLoS ONE, 2026 · 12 villages in Manggarai and Sumbawa, Indonesia · Sample: 1,243 household surveys; 29 interviews
 In Indonesian villages hit by floods, landslides and drought, inclusive water and sanitation guidance was adapted rather than adopted whole, and household changes helped access but could not replace investment in the wider system. **What was measured:** institutional uptake and sustained operation, service use and access **Kind of result:** measured result **How far it travels:** Evidence from the place studied
 Its limit: No baseline; programme monitoring data; floods, landslides and drought rather than heat.
@@ -874,8 +880,8 @@ Open question: [Does a practical cooling package for workers' dormitories improv
 [See this cycle on the map](https://commonshade.asia/story/#loop-sleep)
 
 The poverty–heat trapWell established
-*A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A****A********A**A*
-36 studies · 15 peer-reviewed · 29 from the region
+*A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A****A********A**A*
+38 studies · 15 peer-reviewed · 31 from the region
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable.
 
@@ -898,6 +904,12 @@ Its limit: Combines survey and modelling; the money value is an upper estimate.
 - Other studies and reports **[Landscape Assessment and Gap Analysis for Heatwave Management](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)** GIZ India with ADRA India, Integrated Climate Risk Management in India (InCRIS) project, 2026 · Delhi (informal settlements, labour chowks, gig workers) and six villages of Amravati district, Maharashtra, India ·
 Focus groups and interviews with residents of informal settlements, construction and gig workers, farmers, health workers and officials found that people paid by the day or the delivery keep working through heat illness to protect earnings, and that tenure, electricity costs, water, toilets and clinic hours shape who can protect themselves. **What was measured:** experience of heat, coping and access to services **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
 Its limit: A purposive sample in two places, reported as participants described it; no measurements and no comparison group. Not an official NDMA publication.
+- Other studies and reports **[Identification of heat threshold and heat hotspots in Nepalgunj, Nepal](https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf)** Red Cross Red Crescent Climate Centre, 2022 · Nepalgunj, Nepal · Sample: not stated in the pages read
+Drivers and pullers reported the largest loss of income when hours are cut in peak heat. The study proposes a heat index for acting early in this city and maps the wards most exposed. **Effect:** 23% of income for rickshaw pullers and 20% for auto drivers, if they work four hours less a day on six peak-heat days in a row **What was measured:** income when working hours are cut **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
+Its limit: Conditional figures from a short survey made under pandemic restrictions; effects over the years were traced through newspaper reports. The level is proposed for this city only.
+- Other studies and reports **[Identification of heat threshold and heat hotspots in Rajshahi, Bangladesh](https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Rajshani%2C%20Bangladesh.pdf)** Red Cross Red Crescent Climate Centre, 2022 · Rajshahi, Bangladesh · Sample: not stated in the pages read
+Construction workers and street hawkers could move some work to the evening; rickshaw pullers and auto drivers reported that they could not, and a larger loss of income. **Effect:** 20% of income for rickshaw pullers and 18% for auto drivers, if they work four hours less on three very hot days **What was measured:** income when working hours are cut **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
+Its limit: Conditional figures from a short survey made under pandemic restrictions; effects over the years were traced through newspaper reports. Not comparable with Nepalgunj, where the number of days differs.
 - Other studies and reports **[Addressing humid heat inside Surat's textile MSMEs](https://wri-india.org/perspectives/addressing-humid-heat-inside-surats-textile-msmes)** WRI India, Commentary with field measurements, 2025 · Surat, India (textile processing units) ·
 Preliminary measurements in four textile processing units in June 2025 found indoor temperatures of 26 to 40 °C and humidity of 30 to 99 percent; units reported summer absenteeism rising to 35 percent. **What was measured:** humid heat in small factories **Kind of result:** measured result **How far it travels:** Evidence from the place studied
 Its limit: Preliminary measurements in four units and what units reported; not a study of health outcomes.
@@ -1858,7 +1870,7 @@ Know of a study that answers one of these, or a better question? [Tell us](https
 
 This map keeps growing. Each week, a harvest asks open research services for new studies on heat and health, passive cooling and heat finance in South and Southeast Asia: Europe PMC (which includes PubMed and preprints), Crossref (including SSRN, World Bank and ADB papers), arXiv, OpenAlex (including university repositories), the World Bank’s document library and WHO’s repository. Studies set in the region that report new data are queued, with their sample size, place, climate zone, effect size, unit cost and shortcomings copied from the abstract where the abstract states them.
 
-Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 156 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
+Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 160 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
 
 - **[Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India](https://europepmc.org/article/MED/43182658)** Peer-reviewed study · Kolkata, India · [The invisible-deaths loop](#ev-invisible) · 2026-W52
 - **[Physiological strain and hydration responses to occupational heat exposure among male brick molders in eastern India](https://doi.org/10.1080/15459624.2026.2763468)** Peer-reviewed study · Nadia, Murshidabad and Hooghly, West Bengal, India · [The poverty–heat trap](#ev-poverty) · 2026-W52

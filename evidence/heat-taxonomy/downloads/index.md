@@ -1,6 +1,6 @@
 Title: Downloads · Heat Taxonomy
 Address: https://commonshade.asia/evidence/heat-taxonomy/downloads/
-Updated: 2026-12-27
+Updated: 2026-12-30
 Licence: CC BY 4.0
 
 > Every file of the Heat Taxonomy, working edition 0.1.0-beta.7, with SHA-256 hashes.

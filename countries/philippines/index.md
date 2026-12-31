@@ -1,6 +1,6 @@
 Title: Philippines: heat country snapshot
 Address: https://commonshade.asia/countries/philippines/
-Updated: 2026-12-29
+Updated: 2026-12-30
 Licence: CC BY 4.0
 
 > Extreme heat in Philippines: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
@@ -602,7 +602,7 @@ Listing does not imply partnership, endorsement or ranking.
 - **[Quezon City Government ](https://quezoncity.gov.ph/)** Reports a Heat Action Team and library cooling centres, alongside building-code and city-network activity.
 - **[Philippine Red Cross ](https://redcross.org.ph/)** PRC publishes heat-emergency communications; IFRC documents REACH heat-awareness and community work.
 - **[International Federation of Red Cross and Red Crescent Societies ](https://www.ifrc.org/)** Its 2025 Philippines report documents REACH heat awareness and community resilience work.
-- **[Zurich Climate Resilience Alliance ](https://zcralliance.org/)** The alliance’s Philippines page describes urban heat/flood resilience work through PRC.
+- **[Zurich Climate Resilience Alliance ](https://zcralliance.org/)** Named by the Philippine Red Cross and IFRC as a partner in heat awareness sessions and materials for communities and schools in 2025.
 - **[C40 Cities ](https://www.c40.org/)** Published a QC cooling-roadmap RFP; city government reports accelerator participation.
 - **[Philippine Space Agency ](https://philsa.gov.ph/)** Listed as a HEATMAP-PH project partner in a project accepted in May 2026.
 - **[Adamson University STARlab ](https://www.adamson.edu.ph/)** Named in the HEATMAP-PH partner list for heat-risk mapping work.

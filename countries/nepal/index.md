@@ -1,6 +1,6 @@
 Title: Nepal: heat country snapshot
 Address: https://commonshade.asia/countries/nepal/
-Updated: 2026-12-29
+Updated: 2026-12-30
 Licence: CC BY 4.0
 
 > Extreme heat in Nepal: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
@@ -463,6 +463,15 @@ The layers of money we found for heat in Nepal, from the systems that reach peop
 - Rent increases, displacement and green gentrification
 - Worker pay, permission to rest and safe transport to refuges
 
+## What a city heat study adds
+
+- In Nepalgunj, a survey found that rickshaw pullers lose 23% of their income, and auto drivers 20%, if they work four hours less a day on six peak-heat days in a row. [Red Cross Red Crescent Climate Centre, 2022, PDF p. 37](https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf)
+- The same study maps five wards as highly exposed to heat (13, 14, 19, 21 and 22), and links this to dense building, few trees and ponds, and busy roads. [Red Cross Red Crescent Climate Centre, 2022, PDF p. 38](https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf)
+
+The income figures hold for that situation only: four fewer hours, six days running. They are not a season's average. The survey was short and light because of pandemic restrictions, and the pages read do not say how many people took part. The study suggests a fuller look with health records and communities.
+
+[Why Nepalgunj's heat level belongs to Nepalgunj](https://commonshade.asia/paying-when-heat-strikes/#own-level)
+
 ## Programmes
 
 - Official guidance or data **NDRRMA national heat action plan 2024** **Costs:** **Currency:** NPR **Verification:** Not verified **Note:** No comparable installed/operating package costs verified. a blank is not zero; programme budgets are not household unit prices. **Known, inferred, uncertain:** **Known:** Assigns warning, service and workplace responsibilities. **Inferred:** Could inform shared protection and delivery. **Uncertain:** Directions are not proof of funding/execution; use current successor before operation. **Stage:** Published primary plan; successor exists. [NDRRMA national heatwave action plan 2024 ](https://dpnet.org.np/uploads/files/heatwave_eng_webpublish%202026-01-20%2005-39-23.pdf) **Does:** Assigns warning, service and workplace responsibilities. **Constraints:** Directions are not proof of funding/execution; use current successor before operation.
@@ -487,7 +496,7 @@ Listing does not imply partnership, endorsement or ranking.
 
 - **[Aasaman Nepal ](https://www.mercycorps.org/sites/default/files/2025-05/heat-study-final-report-jun-2025.pdf)** Named study partner for Madhesh schools research.
 - **[American Red Cross / Global Disaster Preparedness Center ](https://preparecenter.org/)** Documented partner in NRCS heat work and client for institutionalisation study.
-- **[BEE Group ](https://zcralliance.org/blogs/international-youth-day/)** Named local implementer in school heat pilot.
+- **[BEE Group ](https://beegroup.org.np/)** Named local implementer in school heat pilot.
 - **[Biratnagar Metropolitan City ](https://biratnagarmun.gov.np/)** NRCS reports heat-action planning and activities.
 - **[British Red Cross ](https://www.redcross.org.uk/)** Supported Dhangadhi HAP research.
 - **[Community Self Reliance Centre Nepal ](https://csrcnepal.org/)** RAIN implementing partner named in heat account; individual activity allocation not established.
@@ -512,7 +521,7 @@ Listing does not imply partnership, endorsement or ranking.
 - **[Nepal Electricity Authority ](https://www.nea.org.np/)** National plan assigns power-continuity responsibilities.
 - **[Nepal Red Cross Society ](https://nrcs.org/)** Heat planning, outreach, demonstrations and anticipatory arrangements in Terai cities.
 - **[Nepalgunj Sub-Metropolitan City ](https://nepalgunjmun.gov.np/)** Published 2023 municipal HAP; later Movement accounts describe implementation.
-- **[PESWAN Kanchanpur ](https://zcralliance.org/blogs/international-youth-day/)** Named local implementer in school heat learning/pilot.
+- **[PESWAN Kanchanpur ](https://peswan.org.np/)** Named local implementer in school heat learning/pilot.
 - **[People in Need Nepal ](https://nepal.peopleinneed.net/en/)** RAIN lead and author of 2025 heat early-action account.
 - **[Practical Action Nepal ](https://practicalaction.org/)** School cooling/heat learning and supported Lumbini heat assessment.
 - **[Prerana ](https://prerana.org.np/)** RAIN implementing partner named in heat account.

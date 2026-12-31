@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Common Shade open files",
-    "version": "2026-12-29",
+    "version": "2026-12-30",
     "summary": "Read-only files of evidence on extreme heat.",
     "description": "Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps. Open to evidence from any place. The evidence gathered so far comes mainly from South and Southeast Asia, and it grows place by place, source by source. It does not hold checked evidence for every country: each record names its place, and a finding from one place may not hold in another. It is a static website. There is no server API: these are the open files it publishes, each a plain GET. Text, data and films are CC BY 4.0. Cite the original source of any figure as well; the sources are listed at /sources/.",
     "license": {
@@ -80,7 +80,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Common Shade: for AI agents\nUpdated 2026-12-29. Human edition: https://commonshade.asia/\n\nCommon Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps. It is free and non-commercial. Every claim links to its source and says how sure the evidence is.\n\nstatus: beta | cost: free | account required: no | evidence so far mainly from: South Asia and Southeast Asia | language: en"
+                "example": "Common Shade: for AI agents\nUpdated 2026-12-30. Human edition: https://commonshade.asia/\n\nCommon Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps. It is free and non-commercial. Every claim links to its source and says how sure the evidence is.\n\nstatus: beta | cost: free | account required: no | evidence so far mainly from: South Asia and Southeast Asia | language: en"
               }
             }
           }
@@ -149,7 +149,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://commonshade.asia/</loc><lastmod>2026-12-29</lastmod><priority>1.0</priority></url>\n  <url><loc>https://commonshade.asia/a-city-under-strain/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>\n  <url><loc>https://commonshade.asia/a-livable-future/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>\n  <url><loc>https://commonshade.asia/a-night-in-the-heat/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>"
+                "example": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://commonshade.asia/</loc><lastmod>2026-12-30</lastmod><priority>1.0</priority></url>\n  <url><loc>https://commonshade.asia/a-city-under-strain/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>\n  <url><loc>https://commonshade.asia/a-livable-future/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>\n  <url><loc>https://commonshade.asia/a-night-in-the-heat/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>"
               }
             }
           }
@@ -178,7 +178,7 @@
                 "example": {
                   "name": "Common Shade",
                   "url": "https://commonshade.asia/",
-                  "updated": "2026-12-29",
+                  "updated": "2026-12-30",
                   "license": "CC BY 4.0"
                 }
               }
@@ -531,7 +531,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Title: Common Shade · Understanding extreme heat, an open evidence platform\nAddress: https://commonshade.asia/\nUpdated: 2026-12-29\nLicence: CC BY 4.0\n\n> Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps."
+                "example": "Title: Common Shade · Understanding extreme heat, an open evidence platform\nAddress: https://commonshade.asia/\nUpdated: 2026-12-30\nLicence: CC BY 4.0\n\n> Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps."
               }
             }
           }
@@ -1526,7 +1526,7 @@
                   ]
                 },
                 "example": {
-                  "updated": "2026-12-29T07:26:37.733Z",
+                  "updated": "2026-12-30T23:39:21.159Z",
                   "keepDays": 14,
                   "sources": [
                     {

@@ -1,5 +1,5 @@
 {
- "about": "Every study on Common Shade's evidence map: 219 studies in 234 rows, one row per study and cycle, graded by kind from each study's own description. It grades the knowledge, never a country, city or organisation.",
+ "about": "Every study on Common Shade's evidence map: 223 studies in 238 rows, one row per study and cycle, graded by kind from each study's own description. It grades the knowledge, never a country, city or organisation.",
  "licence": "CC BY 4.0",
  "fields": [
   "cycle",
@@ -27,48 +27,6 @@
    "url": "https://www.isaeindia.com/view-pdf/469",
    "limit": "An association in survey data for wheat only; it does not show that debt causes the low price.",
    "bib": "@misc{indian2025,\n  title = {Understanding Distress Sales in Indian Wheat Markets: An Empirical Analysis of Sub-MSP Transactions and Rural Welfare Implications},\n  author = {{Indian Journal of Agricultural Economics}},\n  year = {2025},\n  howpublished = {\\url{https://www.isaeindia.com/view-pdf/469}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The storage gap}\n}"
-  },
-  {
-   "cycle": "protection",
-   "cycle_name": "The protection-gap loop",
-   "title": "Protection gap laid bare as Asian cat losses hit $65bn",
-   "by": "Swiss Re Institute sigma, reported by Global Reinsurance",
-   "year": "",
-   "kind": "News reports",
-   "grade": "news",
-   "from_region": "yes",
-   "where": "Asia",
-   "url": "https://www.globalreinsurance.com/home/swiss-re-sigma-protection-gap-laid-bare-as-asian-cat-losses-hit-65bn/1458440.article",
-   "limit": "Covers all natural catastrophes, not heat alone; heat losses are rarely insured at all.",
-   "bib": "@misc{swiss,\n  title = {Protection gap laid bare as Asian cat losses hit \\$65bn},\n  author = {{Swiss Re Institute sigma, reported by Global Reinsurance}},\n  howpublished = {\\url{https://www.globalreinsurance.com/home/swiss-re-sigma-protection-gap-laid-bare-as-asian-cat-losses-hit-65bn/1458440.article}},\n  note = {News reports. Listed on Common Shade's evidence map: The protection-gap loop}\n}"
-  },
-  {
-   "cycle": "protection",
-   "cycle_name": "The protection-gap loop",
-   "title": "Climate Change & Insurance: Physical risks on the insurance industry",
-   "by": "Global Asia Insurance Partnership",
-   "year": "2026",
-   "kind": "Other studies and reports",
-   "grade": "other",
-   "from_region": "yes",
-   "where": "Asia",
-   "url": "https://www.gaip.global/publications/physical-risks-on-the-insurance-industry/",
-   "limit": "A qualitative assessment; it does not measure the whole cycle in any one place.",
-   "bib": "@misc{global2026,\n  title = {Climate Change \\& Insurance: Physical risks on the insurance industry},\n  author = {{Global Asia Insurance Partnership}},\n  year = {2026},\n  howpublished = {\\url{https://www.gaip.global/publications/physical-risks-on-the-insurance-industry/}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The protection-gap loop}\n}"
-  },
-  {
-   "cycle": "protection",
-   "cycle_name": "The protection-gap loop",
-   "title": "Integrating gender in health interventions for adapting to extreme heat in low- and middle-income countries: a scoping review",
-   "by": "Kumar et al., BMJ Public Health",
-   "year": "2025",
-   "kind": "Peer-reviewed",
-   "grade": "peer",
-   "from_region": "no",
-   "where": "low- and middle-income countries",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12636985/",
-   "limit": "English only; four databases; the small number found is itself the finding.",
-   "bib": "@misc{kumar2025,\n  title = {Integrating gender in health interventions for adapting to extreme heat in low- and middle-income countries: a scoping review},\n  author = {{Kumar et al., BMJ Public Health}},\n  year = {2025},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC12636985/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The protection-gap loop}\n}"
   },
   {
    "cycle": "debt",
@@ -111,6 +69,62 @@
    "url": "https://www.climatecentre.org/publications/17312/the-lived-experiences-of-vulnerable-populations-in-the-context-of-extreme-heat-a-comprehensive-narrative-report-based-on-survey-data-from-five-cities-in-nepal-and-bangladesh/",
    "limit": "Reported experiences; it does not measure how often loans followed heat.",
    "bib": "@misc{american2026,\n  title = {The lived experiences of vulnerable populations in the context of extreme heat: five cities in Nepal and Bangladesh},\n  author = {{American Red Cross, Red Cross Red Crescent Climate Centre, Nepal Red Cross Society and Bangladesh Red Crescent Society}},\n  year = {2026},\n  howpublished = {\\url{https://www.climatecentre.org/publications/17312/the-lived-experiences-of-vulnerable-populations-in-the-context-of-extreme-heat-a-comprehensive-narrative-report-based-on-survey-data-from-five-cities-in-nepal-and-bangladesh/}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The medical-debt trap}\n}"
+  },
+  {
+   "cycle": "protection",
+   "cycle_name": "The protection-gap loop",
+   "title": "Protection gap laid bare as Asian cat losses hit $65bn",
+   "by": "Swiss Re Institute sigma, reported by Global Reinsurance",
+   "year": "",
+   "kind": "News reports",
+   "grade": "news",
+   "from_region": "yes",
+   "where": "Asia",
+   "url": "https://www.globalreinsurance.com/home/swiss-re-sigma-protection-gap-laid-bare-as-asian-cat-losses-hit-65bn/1458440.article",
+   "limit": "Covers all natural catastrophes, not heat alone; heat losses are rarely insured at all.",
+   "bib": "@misc{swiss,\n  title = {Protection gap laid bare as Asian cat losses hit \\$65bn},\n  author = {{Swiss Re Institute sigma, reported by Global Reinsurance}},\n  howpublished = {\\url{https://www.globalreinsurance.com/home/swiss-re-sigma-protection-gap-laid-bare-as-asian-cat-losses-hit-65bn/1458440.article}},\n  note = {News reports. Listed on Common Shade's evidence map: The protection-gap loop}\n}"
+  },
+  {
+   "cycle": "protection",
+   "cycle_name": "The protection-gap loop",
+   "title": "Climate Change & Insurance: Physical risks on the insurance industry",
+   "by": "Global Asia Insurance Partnership",
+   "year": "2026",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "yes",
+   "where": "Asia",
+   "url": "https://www.gaip.global/publications/physical-risks-on-the-insurance-industry/",
+   "limit": "A qualitative assessment; it does not measure the whole cycle in any one place.",
+   "bib": "@misc{global2026,\n  title = {Climate Change \\& Insurance: Physical risks on the insurance industry},\n  author = {{Global Asia Insurance Partnership}},\n  year = {2026},\n  howpublished = {\\url{https://www.gaip.global/publications/physical-risks-on-the-insurance-industry/}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The protection-gap loop}\n}"
+  },
+  {
+   "cycle": "protection",
+   "cycle_name": "The protection-gap loop",
+   "title": "Heat waves in Hanoi: how anticipatory action can help to mitigate a growing urban threat",
+   "by": "Anticipation Hub and German Red Cross",
+   "year": "2023",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "yes",
+   "where": "Hanoi, Viet Nam",
+   "url": "https://www.anticipation-hub.org/Documents/Briefing_Sheets_and_Fact_Sheets/FbF-Urban-Areas_FINAL.pdf",
+   "limit": "The programme's own account. It counts visits and approval, not changes in health or income.",
+   "bib": "@misc{anticipation2023,\n  title = {Heat waves in Hanoi: how anticipatory action can help to mitigate a growing urban threat},\n  author = {{Anticipation Hub and German Red Cross}},\n  year = {2023},\n  howpublished = {\\url{https://www.anticipation-hub.org/Documents/Briefing_Sheets_and_Fact_Sheets/FbF-Urban-Areas_FINAL.pdf}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The protection-gap loop}\n}"
+  },
+  {
+   "cycle": "protection",
+   "cycle_name": "The protection-gap loop",
+   "title": "Integrating gender in health interventions for adapting to extreme heat in low- and middle-income countries: a scoping review",
+   "by": "Kumar et al., BMJ Public Health",
+   "year": "2025",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "no",
+   "where": "low- and middle-income countries",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12636985/",
+   "limit": "English only; four databases; the small number found is itself the finding.",
+   "bib": "@misc{kumar2025,\n  title = {Integrating gender in health interventions for adapting to extreme heat in low- and middle-income countries: a scoping review},\n  author = {{Kumar et al., BMJ Public Health}},\n  year = {2025},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC12636985/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The protection-gap loop}\n}"
   },
   {
    "cycle": "energypoverty",
@@ -839,6 +853,20 @@
    "url": "https://www.downtoearth.org.in/climate-change/india-updates-disaster-list-to-include-heatwaves-and-lightning-after-finance-commission-push",
    "limit": "A rule change; how money flows in practice is still to be seen.",
    "bib": "@misc{ministry2026,\n  title = {India updates disaster list to include heatwaves and lightning after Finance Commission push},\n  author = {{Ministry of Home Affairs, reply in India’s Lok Sabha, reported by Down To Earth}},\n  year = {2026},\n  howpublished = {\\url{https://www.downtoearth.org.in/climate-change/india-updates-disaster-list-to-include-heatwaves-and-lightning-after-finance-commission-push}},\n  note = {News reports. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
+  },
+  {
+   "cycle": "reactive",
+   "cycle_name": "The reactive-spending loop",
+   "title": "Extreme heat in Central and South America: final report",
+   "by": "Global Disaster Preparedness Center",
+   "year": "2022",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "no",
+   "where": "Central and South America",
+   "url": "https://preparecenter.org/wp-content/uploads/2023/09/Extreme-heat-in-CSA-Final-report-.pdf",
+   "limit": "A search made in 2022, with one search phrase in three databases. The authors note that work may be under way that is not yet published, and that Portuguese-language sources for Brazil were hard to cover.",
+   "bib": "@misc{global2022,\n  title = {Extreme heat in Central and South America: final report},\n  author = {{Global Disaster Preparedness Center}},\n  year = {2022},\n  howpublished = {\\url{https://preparecenter.org/wp-content/uploads/2023/09/Extreme-heat-in-CSA-Final-report-.pdf}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
   },
   {
    "cycle": "reactive",
@@ -2883,6 +2911,34 @@
    "url": "https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf",
    "limit": "A purposive sample in two places, reported as participants described it; no measurements and no comparison group. Not an official NDMA publication.",
    "bib": "@misc{giz2026,\n  title = {Landscape Assessment and Gap Analysis for Heatwave Management},\n  author = {{GIZ India with ADRA India, Integrated Climate Risk Management in India (InCRIS) project}},\n  year = {2026},\n  howpublished = {\\url{https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
+  },
+  {
+   "cycle": "poverty",
+   "cycle_name": "The poverty–heat trap",
+   "title": "Identification of heat threshold and heat hotspots in Nepalgunj, Nepal",
+   "by": "Red Cross Red Crescent Climate Centre",
+   "year": "2022",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "yes",
+   "where": "Nepalgunj, Nepal",
+   "url": "https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf",
+   "limit": "Conditional figures from a short survey made under pandemic restrictions; effects over the years were traced through newspaper reports. The level is proposed for this city only.",
+   "bib": "@misc{red2022,\n  title = {Identification of heat threshold and heat hotspots in Nepalgunj, Nepal},\n  author = {{Red Cross Red Crescent Climate Centre}},\n  year = {2022},\n  howpublished = {\\url{https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
+  },
+  {
+   "cycle": "poverty",
+   "cycle_name": "The poverty–heat trap",
+   "title": "Identification of heat threshold and heat hotspots in Rajshahi, Bangladesh",
+   "by": "Red Cross Red Crescent Climate Centre",
+   "year": "2022",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "yes",
+   "where": "Rajshahi, Bangladesh",
+   "url": "https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Rajshani%2C%20Bangladesh.pdf",
+   "limit": "Conditional figures from a short survey made under pandemic restrictions; effects over the years were traced through newspaper reports. Not comparable with Nepalgunj, where the number of days differs.",
+   "bib": "@misc{red2022b,\n  title = {Identification of heat threshold and heat hotspots in Rajshahi, Bangladesh},\n  author = {{Red Cross Red Crescent Climate Centre}},\n  year = {2022},\n  howpublished = {\\url{https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Rajshani%2C%20Bangladesh.pdf}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
   },
   {
    "cycle": "poverty",

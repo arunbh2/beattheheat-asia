@@ -1,0 +1,89 @@
+{
+ "week": "2026-12-city-heat-levels",
+ "note": "Reports found while reading Red Cross and Red Crescent publications on acting early in cities (research/2026-12/city-heat-levels/); sources checked in data/inbox/2026-12-city-heat-levels/; reviewed in a Claude Code session; merging the pull request is the sign-off. No expert has reviewed these entries.",
+ "candidates": [
+  {
+   "id": "ct-csa",
+   "decision": "accept",
+   "title": "Extreme heat in Central and South America: final report",
+   "url": "https://preparecenter.org/wp-content/uploads/2023/09/Extreme-heat-in-CSA-Final-report-.pdf",
+   "first_author": "Global Disaster Preparedness Center",
+   "venue": "",
+   "date": "2022",
+   "review": {
+    "cycle": "reactive",
+    "grade": "other",
+    "where": "Central and South America",
+    "sample_size": "review of documents and national weather service pages, with interviews",
+    "finding": "Heat warning systems run in Argentina (since 2017), Chile and Uruguay (since 2020). The review's own search for studies of what warnings changed for health returned none, so this is an open question for the region.",
+    "limit": "A search made in 2022, with one search phrase in three databases. The authors note that work may be under way that is not yet published, and that Portuguese-language sources for Brazil were hard to cover.",
+    "outcome": "heat warning systems in place",
+    "result_kind": "author interpretation",
+    "transfer": "comparable"
+   }
+  },
+  {
+   "id": "ct-nepalgunj",
+   "decision": "accept",
+   "title": "Identification of heat threshold and heat hotspots in Nepalgunj, Nepal",
+   "url": "https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Nepalgunj%2C%20Nepal.pdf",
+   "first_author": "Red Cross Red Crescent Climate Centre",
+   "venue": "",
+   "date": "2022",
+   "review": {
+    "cycle": "poverty",
+    "grade": "other",
+    "where": "Nepalgunj, Nepal",
+    "sample_size": "not stated in the pages read",
+    "effect_size": "23% of income for rickshaw pullers and 20% for auto drivers, if they work four hours less a day on six peak-heat days in a row",
+    "finding": "Drivers and pullers reported the largest loss of income when hours are cut in peak heat. The study proposes a heat index for acting early in this city and maps the wards most exposed.",
+    "limit": "Conditional figures from a short survey made under pandemic restrictions; effects over the years were traced through newspaper reports. The level is proposed for this city only.",
+    "outcome": "income when working hours are cut",
+    "result_kind": "participant-reported experience",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "ct-rajshahi",
+   "decision": "accept",
+   "title": "Identification of heat threshold and heat hotspots in Rajshahi, Bangladesh",
+   "url": "https://cdkn.org/sites/default/files/2022-04/RCCC%20Heat%20Threshold%20Report-Rajshani%2C%20Bangladesh.pdf",
+   "first_author": "Red Cross Red Crescent Climate Centre",
+   "venue": "",
+   "date": "2022",
+   "review": {
+    "cycle": "poverty",
+    "grade": "other",
+    "where": "Rajshahi, Bangladesh",
+    "sample_size": "not stated in the pages read",
+    "effect_size": "20% of income for rickshaw pullers and 18% for auto drivers, if they work four hours less on three very hot days",
+    "finding": "Construction workers and street hawkers could move some work to the evening; rickshaw pullers and auto drivers reported that they could not, and a larger loss of income.",
+    "limit": "Conditional figures from a short survey made under pandemic restrictions; effects over the years were traced through newspaper reports. Not comparable with Nepalgunj, where the number of days differs.",
+    "outcome": "income when working hours are cut",
+    "result_kind": "participant-reported experience",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "ct-hanoi",
+   "decision": "accept",
+   "title": "Heat waves in Hanoi: how anticipatory action can help to mitigate a growing urban threat",
+   "url": "https://www.anticipation-hub.org/Documents/Briefing_Sheets_and_Fact_Sheets/FbF-Urban-Areas_FINAL.pdf",
+   "first_author": "Anticipation Hub and German Red Cross",
+   "venue": "",
+   "date": "2023",
+   "review": {
+    "cycle": "protection",
+    "grade": "other",
+    "where": "Hanoi, Viet Nam",
+    "sample_size": "two activations in summer 2019",
+    "effect_size": "396 visitors in two centres, then 1,787 in four",
+    "finding": "Street cooling centres opened on a heat forecast could be set up within the six days available, and 79% of visitors were outdoor workers.",
+    "limit": "The programme's own account. It counts visits and approval, not changes in health or income.",
+    "outcome": "use of cooling centres",
+    "result_kind": "measured result",
+    "transfer": "comparable"
+   }
+  }
+ ]
+}

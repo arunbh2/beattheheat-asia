@@ -36,7 +36,7 @@ ok(!dropped.some(c => html.includes(c.text)), `no unconfirmed claim reaches the 
 const evTypes = cards.map(([, id]) => [id, B.evidenceOf(T.RECORDS.find(r => r.id === id), OK)[0].type]);
 ok(evTypes.every(([id, type]) => html.includes(`id="rec-${id}"`) && T.EV[type]), "every record shows an evidence type from the page's scale");
 ok(T.RECORDS.every(r => r.gap), "every record states what is not known");
-ok(!/721|49%/.test(html), "the exact Delhi survey figures, not on the checked page, are not shown");
+ok(!/(?<![\d,])721(?!\d)|49%/.test(html), "the exact Delhi survey figures, not on the checked page, are not shown");
 
 // 3. structure, worksheet and the text twin
 ok(T.ZONES.every(z => html.includes(`id="zone-${z.id}"`) && html.includes(`data-zone="${z.id}"`)), `all ${T.ZONES.length} zones are on the plan and listed in full`);

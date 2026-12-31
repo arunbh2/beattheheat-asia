@@ -1,6 +1,6 @@
 Title: News and evidence
 Address: https://commonshade.asia/evidence/
-Updated: 2026-12-29
+Updated: 2026-12-30
 Licence: CC BY 4.0
 
 > News and evidence on Common Shade: What the evidence says, how sure we are, and where every claim comes from.
@@ -32,7 +32,7 @@ One square is one study in one cycle, coloured by its kind; a study that speaks 
 - [The groundwater loop2](https://commonshade.asia/evidence-map/#ev-pumping)
 - [The dying-green loop5](https://commonshade.asia/evidence-map/#ev-deadgreen)
 - [The overwhelmed-clinic loop37](https://commonshade.asia/evidence-map/#ev-clinic)
-- [The poverty–heat trap36](https://commonshade.asia/evidence-map/#ev-poverty)
+- [The poverty–heat trap38](https://commonshade.asia/evidence-map/#ev-poverty)
 - [The medical-debt trap3](https://commonshade.asia/evidence-map/#ev-debt)
 - [The energy-poverty trap6](https://commonshade.asia/evidence-map/#ev-energypoverty)
 - [The displacement loop6](https://commonshade.asia/evidence-map/#ev-displacement)
@@ -43,8 +43,8 @@ One square is one study in one cycle, coloured by its kind; a study that speaks 
 - [The farm-debt loop9](https://commonshade.asia/evidence-map/#ev-farmdebt)
 - [The storage gap1](https://commonshade.asia/evidence-map/#ev-coldgap)
 - [The invisible-deaths loop28](https://commonshade.asia/evidence-map/#ev-invisible)
-- [The reactive-spending loop22](https://commonshade.asia/evidence-map/#ev-reactive)
-- [The protection-gap loop3](https://commonshade.asia/evidence-map/#ev-protection)
+- [The reactive-spending loop23](https://commonshade.asia/evidence-map/#ev-reactive)
+- [The protection-gap loop4](https://commonshade.asia/evidence-map/#ev-protection)
 
 ## The core pages
 
