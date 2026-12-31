@@ -32,6 +32,9 @@ const num = s => Number(String(s).replace(/[^0-9.\-]/g, ""));
   };
   const kpi = (p, lab) => p.evaluate(l => { const k = [...document.querySelectorAll(".c2c-kpi")].find(x => x.querySelector("span").textContent === l); return k ? k.querySelector("b").textContent : null; }, lab);
   const setIn = async (p, id, v) => { await p.fill(`[data-in="${id}"]`, String(v)); await p.dispatchEvent(`[data-in="${id}"]`, "change"); };
+  // the workspace fetches its case after the page has loaded: wait until the open tab is drawn (its figures and fields arrive together)
+  const DRAWN = "#c2c-app .c2c-panel:not([hidden]) > *";
+  const work = async (p, id) => { await p.goto(R + "workspace/?case=" + id); await p.waitForSelector(DRAWN, { state: "attached", timeout: 10000 }); };
   // the committee, AI and memo tabs fetch their material when first opened: wait until the panel has it
   const tab = async (p, id) => { await p.click(`#t-${id}`); await p.waitForFunction(i => { const el = document.getElementById("p-" + i); return !!el && el.textContent.trim() !== "" && !/Loading this part/.test(el.textContent); }, id, { timeout: 10000 }); };
 
@@ -40,6 +43,7 @@ const num = s => Number(String(s).replace(/[^0-9.\-]/g, ""));
     const { ctx, p, errs, reqs } = await mk({ width: w, height: h }, z ? { deviceScaleFactor: 1 } : {});
     for (const u of ["", "cases/market/", "weeks/w06/", "workspace/?case=market", "methods/", "facilitator/", "downloads/"]) {
       await p.goto(R + u, { waitUntil: "load" });
+      if (u.startsWith("workspace/")) await p.waitForSelector(DRAWN, { state: "attached", timeout: 10000 });
       if (z) await p.evaluate(() => { document.documentElement.style.zoom = "2"; });
       ok(await wide(p) <= 0, `no sideways scroll on /${u || ""} at ${w}px${z ? " and 200% zoom" : ""}`);
     }
@@ -61,7 +65,7 @@ const num = s => Number(String(s).replace(/[^0-9.\-]/g, ""));
   // 3. market: paid stewards double the gap; a conditional decision is recorded and kept after consent
   {
     const { ctx, p, errs, reqs } = await mk({ width: 1440, height: 900 });
-    await p.goto(R + "workspace/?case=market");
+    await work(p, "market");
     ok(num(await kpi(p, "Largest annual gap")) === 60000, "market base gap is 60,000");
     await setIn(p, "stewardPaid", 1);
     ok(num(await kpi(p, "Largest annual gap")) === 120000, "paid stewards raise the gap to 120,000");
@@ -80,7 +84,7 @@ const num = s => Number(String(s).replace(/[^0-9.\-]/g, ""));
   // 4. school: with savings off, nothing is counted as income and no loan appears
   {
     const { ctx, p } = await mk({ width: 1024, height: 768 });
-    await p.goto(R + "workspace/?case=school");
+    await work(p, "school");
     await p.selectOption("#c2c-scen", "nosave");
     ok(!(await kpi(p, "Lowest cover ratio")), "school: no loan or cover ratio is invented");
     await tab(p, "committee");
@@ -91,7 +95,7 @@ const num = s => Number(String(s).replace(/[^0-9.\-]/g, ""));
   // 5. storage at 40%: cover below 1, a verification request logged, a file made, the case restored
   {
     const { ctx, p } = await mk({ width: 1440, height: 900 });
-    await p.goto(R + "workspace/?case=storage");
+    await work(p, "storage");
     await p.selectOption("#c2c-scen", "low");
     ok(num(await kpi(p, "Lowest cover ratio")) < 1, "storage at 40%: the lowest cover ratio is below 1");
     await tab(p, "committee");
@@ -109,11 +113,11 @@ const num = s => Number(String(s).replace(/[^0-9.\-]/g, ""));
   // 6. factory without replacement; housing fee; warning backstops
   {
     const { ctx, p } = await mk({ width: 1440, height: 900 });
-    await p.goto(R + "workspace/?case=factory"); await p.selectOption("#c2c-scen", "norepl"); await tab(p, "committee");
+    await work(p, "factory"); await p.selectOption("#c2c-scen", "norepl"); await tab(p, "committee");
     ok(/A replacement is switched off/.test(await p.textContent("#p-committee")), "factory: the omitted replacement is flagged");
-    await p.goto(R + "workspace/?case=housing"); await p.selectOption("#c2c-scen", "fee"); await tab(p, "committee");
+    await work(p, "housing"); await p.selectOption("#c2c-scen", "fee"); await tab(p, "committee");
     ok(/no exemption or hardship rule/.test(await p.textContent("#p-committee")), "housing: a fee without an exemption is questioned");
-    await p.goto(R + "workspace/?case=warning"); await tab(p, "capital");
+    await work(p, "warning"); await tab(p, "capital");
     await p.click('[data-act="add-src"]'); const i = (await p.locator("[data-src][data-f=kind]").count()) - 1;
     await p.selectOption(`[data-src="${i}"][data-f=kind]`, "insurance"); await p.fill(`[data-src="${i}"][data-f=amount]`, "500000"); await p.dispatchEvent(`[data-src="${i}"][data-f=amount]`, "change");
     ok(/a payout is not revenue/.test(await p.textContent("#p-capital")) && /Backstops, not cash/.test(await p.textContent("#p-capital")), "warning: insurance is a backstop, and a payout is not revenue");
@@ -123,7 +127,7 @@ const num = s => Number(String(s).replace(/[^0-9.\-]/g, ""));
   // 7. a clean project: no heat defaults; export, then import twice with no duplicates
   {
     const { ctx, p, errs } = await mk({ width: 390, height: 844 });
-    await p.goto(R + "workspace/?case=blank");
+    await work(p, "blank");
     const txt = await p.textContent("#p-model");
     ok(!/stall|shade|steward|heat/i.test(await p.evaluate(() => [...document.querySelectorAll("[data-in]")].map(x => x.closest("label").textContent).join(" "))), "a clean project carries no heat inputs");
     ok(/No horizon entered/.test(txt), "blank inputs read as not available, never zero");
@@ -133,7 +137,7 @@ const num = s => Number(String(s).replace(/[^0-9.\-]/g, ""));
     ok(await kpi(p, "Net present value") && !/–/.test(await kpi(p, "Net present value")), "the transport project has a result");
     await tab(p, "files");
     const [dl] = await Promise.all([p.waitForEvent("download"), p.click('[data-dl="project.json"]')]);
-    const f = path.join(os.tmpdir(), "c2c-check-project.json"); await dl.saveAs(f);
+    const f = path.join(os.tmpdir(), `c2c-check-project-${process.pid}.json`); await dl.saveAs(f);
     for (const n of [1, 2]) { await p.setInputFiles("#imp", f); await p.waitForSelector("#imp-go"); await p.click("#imp-go"); await tab(p, "model"); await tab(p, "files"); }
     const counts = await p.evaluate(() => [document.querySelectorAll("[data-in]").length, document.querySelectorAll('[data-act="del-line"]').length]);
     ok(counts[0] === 4 && counts[1] === 2, `two imports leave 4 inputs and 2 line items (found ${counts.join(", ")})`);
@@ -153,7 +157,7 @@ const num = s => Number(String(s).replace(/[^0-9.\-]/g, ""));
   // 9. a rejected AI output is left out of the memo
   {
     const { ctx, p } = await mk({ width: 1440, height: 900 });
-    await p.goto(R + "workspace/?case=market"); await tab(p, "ai");
+    await work(p, "market"); await tab(p, "ai");
     await p.fill("#ai-paste", "Synthetic: Smith et al. (2019) found shade structures pay back in two years."); await p.click('[data-act="ai-add"]');
     await p.selectOption('[data-ai="0"][data-f="status"]', "rejected");
     await tab(p, "files");
