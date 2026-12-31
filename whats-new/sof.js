@@ -5,9 +5,7 @@
   var said = function (box, t) { var s = box.querySelector(".sof-said"); if (s) { s.textContent = t; setTimeout(function () { s.textContent = ""; }, 4000); } };
   var copy = function (text, box, ok) {
     var done = function () { said(box, ok); }, fail = function () { said(box, "Copying is not available here. Select the text and copy it."); };
-    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, fail);
-    else { var t = document.createElement("textarea"); t.value = text; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0"; document.body.appendChild(t); t.select();
-      try { document.execCommand("copy") ? done() : fail(); } catch (e) { fail(); } document.body.removeChild(t); }
+    (window.CSCopy ? CSCopy(text) : Promise.reject()).then(done, fail);
   };
   // print: open every fold so the printout carries the evidence, then put them back
   var opened = [];

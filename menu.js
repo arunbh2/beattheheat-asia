@@ -176,3 +176,5 @@ $$("[data-check]").forEach(function(box){var key=box.getAttribute("data-check"),
     if(form)window.open(form,"_blank","noopener");remember({a:"no",d:today});done(thanksNo)})})}});
 $$("[data-csn-copy]").forEach(function(b){b.addEventListener("click",function(){var t=$("[data-csn-cite]").textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent="Copied"},function(){b.textContent="Select and copy"})})});
 })();
+// CSCopy: tools/ui-rules.js
+window.CSCopy=function(t){t+="";function old(){var d=document,f=d.activeElement,b=d.querySelector("dialog[open]")||d.body,a=b.appendChild(d.createElement("textarea")),ok;a.value=t;a.readOnly=true;a.style.cssText="position:fixed;top:0;opacity:0;font-size:16px";a.select();try{ok=d.execCommand("copy")}catch(e){}a.remove();if(f)f.focus({preventScroll:true});if(!ok)throw Error("copy refused")}var c=navigator.clipboard;return c&&c.writeText?c.writeText(t).catch(old):Promise.resolve().then(old)};

@@ -880,7 +880,7 @@ function searchIndex() {
       if (f) add(uu, t, d, f[0], f[1], f[2]); else add(uu, t, d, "Pages", 3, g ? g.h : "");
     } });
   // the solutions first, so each record page is listed once, under Solutions
-  ["passive", "active", "policy_and_finance"].forEach(f => { const j = JSON.parse(fs.readFileSync(path.join(ROOT, `research/2026-10/${f}_solutions.json`), "utf8")); (j[`${f}_solutions`] || j).forEach(x => add(`/solutions/${x.id}/`, x.name, x.mechanism, "Solutions", 2, `solution cooling ${x.family || ""} ${(x.settings || []).join(" ")}`.replace(/_/g, " "))); });
+  ["passive", "active", "policy_and_finance"].forEach(f => { const j = JSON.parse(fs.readFileSync(path.join(ROOT, `research/2026-10/${f}_solutions.json`), "utf8")); (j[`${f}_solutions`] || j).forEach(x => add(`/solutions/${x.id}/`, x.name, (x.mechanism && x.mechanism.text) || x.mechanism, "Solutions", 2, `solution cooling ${x.family || ""} ${(x.settings || []).join(" ")}`.replace(/_/g, " "))); });
   require("./solution-records.js").sxPublished().forEach(x => add(`/solutions/${x.id}/`, x.name, x.rec.mechanism, "Solutions", 2, `solution ${x.rec.action} ${(x.rec.setting || []).join(" ")}`));
   walk(ROOT);
   D.LOOPS.forEach(l => add(`/loops/#${l.id}`, l.name, l.summary || l.desc || "", "Vicious cycles", 2, "cycle loop"));

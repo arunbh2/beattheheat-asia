@@ -1,6 +1,6 @@
 Title: Heat insurance products documented so far: Heat insurance
 Address: https://commonshade.asia/paying-when-heat-strikes/insurance/products/
-Updated: 2026-12-27
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
 > Each product version is one record: who is involved, what the contract says, which data settle it, how money reaches people, who pays, what happened, and what is still not known. A field reads "not found" when the sources read do not show it; a missing value is never shown as zero.
@@ -301,9 +301,9 @@ Who pays, and results
 
 **Renewal and continuity**: 2024 redesign documented; not the same terms.
 
-**Enrolled**: [object Object]
+**Enrolled**: 21,000 women (2023)
 
-**Seasons with no payment**: true
+**Seasons with no payment**: yes
 
 **Outcomes**: A possible pathway, not a measured result: predictable benefit funding can protect liquidity. Reliable subsidy, renewal, fallback and delivery determine whether protection is sustained.
 
@@ -398,9 +398,9 @@ Who pays, and results
 
 **Renewal and continuity**: Two multi-peril successor products in 2025; no same-person renewal rate verified.
 
-**Enrolled**: [object Object]
+**Enrolled**: 50,000 women (2024)
 
-**Seasons with no payment**: false
+**Seasons with no payment**: no
 
 **Outcomes**: not found
 
@@ -499,9 +499,9 @@ Who pays, and results
 
 **Renewal and continuity**: Policy term ended; 2026 successor policy not found.
 
-**Enrolled**: [object Object]
+**Enrolled**: 225,000 women (2025)
 
-**Seasons with no payment**: false
+**Seasons with no payment**: no
 
 **Outcomes**: gw_herinsura_2025
 
@@ -587,9 +587,9 @@ Who pays, and results
 
 **Renewal and continuity**: not found
 
-**Enrolled**: [object Object]
+**Enrolled**: 21,000 women (2025)
 
-**Seasons with no payment**: false
+**Seasons with no payment**: no
 
 **Outcomes**: A possible pathway, not a measured result: predictable benefit funding can protect liquidity. Reliable subsidy, renewal, fallback and delivery determine whether protection is sustained.
 
@@ -675,9 +675,9 @@ Who pays, and results
 
 **Renewal and continuity**: 2025 adjusted design described in news; terms not merged with 2024. Pause reported in July 2026.
 
-**Enrolled**: [object Object]
+**Enrolled**: 2,421 heat policyholders (2024)
 
-**Seasons with no payment**: true
+**Seasons with no payment**: yes
 
 **Outcomes**: A possible pathway, not a measured result: predictable benefit funding can protect liquidity. Reliable subsidy, renewal, fallback and delivery determine whether protection is sustained.
 
@@ -774,9 +774,9 @@ Who pays, and results
 
 **Renewal and continuity**: Specified 2024 pilot ended; 2026 Materna announcement is separate.
 
-**Enrolled**: [object Object]
+**Enrolled**: 26,000 women cooperative members (2024)
 
-**Seasons with no payment**: false
+**Seasons with no payment**: no
 
 **Outcomes**: A possible pathway, not a measured result: predictable benefit funding can protect liquidity. Reliable subsidy, renewal, fallback and delivery determine whether protection is sustained.
 
@@ -879,7 +879,7 @@ Who pays, and results
 
 **Enrolled**: not found
 
-**Seasons with no payment**: false
+**Seasons with no payment**: no
 
 **Outcomes**: A possible pathway, not a measured result: predictable benefit funding can protect liquidity. Reliable subsidy, renewal, fallback and delivery determine whether protection is sustained.
 
@@ -1049,9 +1049,9 @@ Who pays, and results
 
 **Renewal and continuity**: Subsequent dairy products reported, but contract continuity not found.
 
-**Enrolled**: [object Object]
+**Enrolled**: 14,500 animals reportedly insured; sector account, not the launch target (2023)
 
-**Seasons with no payment**: false
+**Seasons with no payment**: no
 
 **Outcomes**: A possible pathway, not a measured result: predictable benefit funding can protect liquidity. Reliable subsidy, renewal, fallback and delivery determine whether protection is sustained.
 
@@ -1135,7 +1135,7 @@ Who pays, and results
 
 **Renewal and continuity**: not found
 
-**Enrolled**: [object Object]; [object Object]
+**Enrolled**: 7,500 animals via Stellapps (2023); 400 animals via Godrej Agrovet (2023)
 
 **Seasons with no payment**: unclear
 
@@ -1223,7 +1223,7 @@ Who pays, and results
 
 **Enrolled**: not found
 
-**Seasons with no payment**: false
+**Seasons with no payment**: no
 
 **Outcomes**: A possible pathway, not a measured result: predictable benefit funding can protect liquidity. Reliable subsidy, renewal, fallback and delivery determine whether protection is sustained.
 
@@ -1307,9 +1307,9 @@ Who pays, and results
 
 **Renewal and continuity**: not found
 
-**Enrolled**: [object Object]
+**Enrolled**: 4,800 people covered, operator-reported (2025)
 
-**Seasons with no payment**: false
+**Seasons with no payment**: no
 
 **Outcomes**: A possible pathway, not a measured result: predictable benefit funding can protect liquidity. Reliable subsidy, renewal, fallback and delivery determine whether protection is sustained.
 
@@ -2532,7 +2532,7 @@ Who pays, and results
 
 **Enrolled**: not found
 
-**Seasons with no payment**: false
+**Seasons with no payment**: no
 
 **Outcomes**: not found
 
@@ -2620,7 +2620,7 @@ Who pays, and results
 
 **Enrolled**: not found
 
-**Seasons with no payment**: false
+**Seasons with no payment**: no
 
 **Outcomes**: not found
 
@@ -2794,7 +2794,7 @@ Who pays, and results
 
 **Enrolled**: not found
 
-**Seasons with no payment**: false
+**Seasons with no payment**: no
 
 **Outcomes**: not found
 
@@ -2880,7 +2880,7 @@ Who pays, and results
 
 **Enrolled**: not found
 
-**Seasons with no payment**: false
+**Seasons with no payment**: no
 
 **Outcomes**: not found
 
@@ -2968,7 +2968,7 @@ Who pays, and results
 
 **Enrolled**: not found
 
-**Seasons with no payment**: false
+**Seasons with no payment**: no
 
 **Outcomes**: not found
 
@@ -3140,7 +3140,7 @@ Who pays, and results
 
 **Enrolled**: not found
 
-**Seasons with no payment**: false
+**Seasons with no payment**: no
 
 **Outcomes**: not found
 
@@ -3228,7 +3228,7 @@ Who pays, and results
 
 **Enrolled**: not found
 
-**Seasons with no payment**: false
+**Seasons with no payment**: no
 
 **Outcomes**: not found
 
@@ -3316,7 +3316,7 @@ Who pays, and results
 
 **Enrolled**: not found
 
-**Seasons with no payment**: false
+**Seasons with no payment**: no
 
 **Outcomes**: not found
 
@@ -3488,7 +3488,7 @@ Who pays, and results
 
 **Enrolled**: not found
 
-**Seasons with no payment**: false
+**Seasons with no payment**: no
 
 **Outcomes**: not found
 
@@ -3576,7 +3576,7 @@ Who pays, and results
 
 **Enrolled**: not found
 
-**Seasons with no payment**: false
+**Seasons with no payment**: no
 
 **Outcomes**: not found
 

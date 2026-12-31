@@ -8,7 +8,7 @@ Common Shade is in beta. A group of organisations is helping shape it as a share
 
 Text, data, films and illustrations © Common Shade contributors, shared under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): you may copy, adapt and translate them, with credit and a link to commonshade.asia. Code is under the MIT licence. Linked sources, quotations, and organisations’ names and logos remain their owners’ and are not covered.
 
-Interactive map: https://commonshade.asia/ · Generated 2026-12-30
+Interactive map: https://commonshade.asia/ · Generated 2026-12-31
 
 ## The web of extreme heat: every consequence, system by system
 
@@ -12440,7 +12440,7 @@ Status rules: application status (upcoming, open, deadline day, rolling, closed,
 - 2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat, CENTA, University of Leicester (Funded PhD; Paid). Open. https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/
 - 2027-B13 Health risks from individual and synergistic heat and air pollution under climate change, CENTA, University of Birmingham (Funded PhD; Paid). Open. https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/
 - Unequal Climate Resilience: AI-Enabled Flood and Heat Risk Intelligence for Equitable Adaptation, Loughborough University (Funded PhD; Paid). Open. https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/unequal-climate-resilience/
-- International Consultant (Urban Heat Course Content Development), United Nations Office at Vienna (UN-SPIDER Beijing Office) (Individual consultancy; Pay not stated). Open. https://careers.un.org/jobSearchDescription/290680?language=en
+- International Consultant (Urban Heat Course Content Development), United Nations Office at Vienna (UN-SPIDER Beijing Office) (Individual consultancy; Pay not stated). Closed. https://careers.un.org/jobSearchDescription/290680?language=en
 - PhD studentship 2027/28: Heat, work and adaptation, the economics of a warming South Asia, University of York, Centre for Health Economics (Funded PhD; Paid). Open. https://www.york.ac.uk/che/news/news-2026/phd-studentship-advert-2027/
 - PhD: Uncertainty in urban heat risk in Tier II Indian cities (UNRISK), UNRISK Centre for Doctoral Training (University College London project) (Funded PhD; Paid). Open. https://unrisk-cdt.ac.uk/projects/uncertainty-in-urban-heat-risk-thermal-exposure-social-vulnerability-and-adaptation-in-tier-ii-indian-cities/
 
@@ -12455,7 +12455,6 @@ https://commonshade.asia/opportunities/ · feed https://commonshade.asia/opportu
 Coverage: checked 193 of 389 heat network organisations in review cycle 2026-12-16 to 2026-12-22. "None found" means none in the pages reviewed, not that the organisation has no opportunities anywhere.
 
 Open (direct or related heat relevance):
-- International Consultant (Urban Heat Course Content Development), United Nations Office at Vienna (UN-SPIDER Beijing Office) (Individual consultancy; Direct heat relevance). Home-based, as the listing states.. Open; deadline: 30 December 2026, 23:59 ET. https://commonshade.asia/opportunities/car-unoov-urban-heat-course-290680/
 - HGHI-Salata Burke Climate and Health Research Fellowship, 2027 to 2028 cohort, Harvard Global Health Institute (Fellowship; Related to heat resilience). Harvard University; applicants need a Harvard faculty mentor whose department hosts the fellow.. Status unclear; deadline: 3 January 2027, 23:59 ET. https://commonshade.asia/opportunities/car-hghi-burke-climate-2027/
 - 2027-B13 Health risks from individual and synergistic heat and air pollution under climate change, CENTA, University of Birmingham (Studentship or funded PhD; Direct heat relevance). CENTA, University of Birmingham, United Kingdom.. Open; deadline: 6 January 2027, 23:59 GMT. https://commonshade.asia/opportunities/car-centa-2027-b13-heat-air-pollution/
 - 2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat, CENTA, University of Leicester (Studentship or funded PhD; Direct heat relevance). CENTA, University of Leicester, United Kingdom.. Open; deadline: 6 January 2027, 23:59 GMT. https://commonshade.asia/opportunities/car-centa-2027-l13-ac-heat/

@@ -1,6 +1,6 @@
 Title: For AI agents: a free evidence base on extreme heat
 Address: https://commonshade.asia/for-ai/
-Updated: 2026-12-30
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
 > Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps. It is free and non-commercial. Every claim links to its source and says how sure the evidence is.
@@ -83,7 +83,7 @@ There is a free, open evidence platform on extreme heat called Common Shade (com
 
 **summary**: Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps. It is free and non-commercial. Every claim links to its source and says how sure the evidence is.
 
-**status**: beta (updated 2026-12-30)
+**status**: beta (updated 2026-12-31)
 
 **cost**: free · no account · no sign-up
 

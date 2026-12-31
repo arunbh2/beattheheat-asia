@@ -9,6 +9,7 @@
    carry the same content as plain HTML, so it can be found, read
    and cited. They are generated: edit data/core, not the pages or data.js.
    ========================================================== */
+require("./build-ui.js")();   // the shared small button in styles.css (tools/ui-rules.js)
 const ORIGIN = require("./site-origin.js");
 const PLATFORM = require("./platform-text.js");   // what the platform is, and where its evidence is from today
 const fs = require("fs"), path = require("path"), vm = require("vm");

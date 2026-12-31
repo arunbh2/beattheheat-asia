@@ -1,9 +1,9 @@
 Title: International Consultant (Urban Heat Course Content Development) (United Nations Office at Vienna (UN-SPIDER Beijing Office))
 Address: https://commonshade.asia/opportunities/car-unoov-urban-heat-course-290680/
-Updated: 2026-12-30
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
-> Individual consultancy at United Nations Office at Vienna (UN-SPIDER Beijing Office). Home-based, as the listing states.. Deadline: 30 December 2026, 23:59 ET · 16 hours left. The course is on urban heat, and experience of urban heat modelling is named as an asset.
+> Individual consultancy at United Nations Office at Vienna (UN-SPIDER Beijing Office). Home-based, as the listing states.. Deadline: 30 December 2026, 23:59 ET. The course is on urban heat, and experience of urban heat modelling is named as an asset.
 
 [Heat Opportunities](https://commonshade.asia/opportunities/) · Individual consultancy
 
@@ -11,11 +11,11 @@ Licence: CC BY 4.0
 
 United Nations Office at Vienna (UN-SPIDER Beijing Office) · Home-based, as the listing states.
 
-Individual consultancyFor individualsDirect heat relevanceOpenVerified
+Individual consultancyFor individualsDirect heat relevanceDeadline passedVerified
 
 An individual consultancy to write the content of an online course on urban heat, using satellite data.
 
-**Deadline**: 30 December 2026, 23:59 ET · 16 hours leftAs published: “Closes 31 December 2026, 04:59 UTC (30 December, 23:59 in New York)”
+**Deadline**: 30 December 2026, 23:59 ETAs published: “Closes 31 December 2026, 04:59 UTC (30 December, 23:59 in New York)”
 
 **Location**: Home-based, as the listing states. Remote
 
@@ -33,8 +33,10 @@ An individual consultancy to write the content of an online course on urban heat
 
 **How to apply**: As described on the official listing.
 
+Not openThe published deadline has passed. This listing is kept in the archive for the record.
+
 [View official listing](https://careers.un.org/jobSearchDescription/290680?language=en)
-[Share on WhatsApp](https://wa.me/?text=International%20Consultant%20(Urban%20Heat%20Course%20Content%20Development)%2C%20United%20Nations%20Office%20at%20Vienna%20(UN-SPIDER%20Beijing%20Office)%0ALocation%3A%20Home-based%2C%20as%20the%20listing%20states.%0ADeadline%3A%2030%20December%202026%2C%2023%3A59%20ET%20%C2%B7%2016%20hours%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-unoov-urban-heat-course-290680%2F)
+[Share on WhatsApp](https://wa.me/?text=International%20Consultant%20(Urban%20Heat%20Course%20Content%20Development)%2C%20United%20Nations%20Office%20at%20Vienna%20(UN-SPIDER%20Beijing%20Office)%0ALocation%3A%20Home-based%2C%20as%20the%20listing%20states.%0ADeadline%3A%2030%20December%202026%2C%2023%3A59%20ET%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-unoov-urban-heat-course-290680%2F)
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 

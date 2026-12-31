@@ -56,8 +56,6 @@
 .hf-nums span { font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; color: var(--grey-700); }
 .hf-nums b { font-size: var(--fs-22); font-variant-numeric: tabular-nums; }
 .hf-tools { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin: var(--sp-4) 0; }
-.hf-btn { min-height: 44px; padding: 0 var(--sp-4); border: 1px solid var(--ink); border-radius: 999px; background: var(--white); color: var(--ink); font: inherit; font-size: var(--fs-14); font-weight: 700; cursor: pointer; }
-@media (hover: hover) and (pointer: fine) { .hf-btn:hover { background: var(--ink); color: var(--canvas); } }
 .hf-printhead { display: none; }
 .hf-sec { margin-top: var(--sp-7); }
 .hf-people, .hf-acts, .hf-unc { display: grid; gap: var(--sp-3); grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }

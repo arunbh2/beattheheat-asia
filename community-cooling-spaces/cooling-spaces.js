@@ -51,8 +51,7 @@
     });
     out.querySelector("[data-ccs-copy]").addEventListener("click", () => {
       const text = K.plain(D, q, r) + "\n\n" + location.href;
-      if (!navigator.clipboard) { say(W.copyFail); return; }
-      navigator.clipboard.writeText(text).then(() => say(W.copied), () => say(W.copyFail));
+      (window.CSCopy ? CSCopy(text) : Promise.reject()).then(() => say(W.copied), () => say(W.copyFail));
     });
   }
   const start = read();

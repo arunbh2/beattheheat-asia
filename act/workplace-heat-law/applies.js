@@ -43,8 +43,7 @@
     });
     out.querySelector("[data-wl-copy]").addEventListener("click", () => {
       const said = out.querySelector("[data-wl-said]");
-      if (!navigator.clipboard) { said.textContent = location.href; return; }
-      navigator.clipboard.writeText(location.href).then(() => { said.textContent = W.copied; }, () => { said.textContent = location.href; });
+      (window.CSCopy ? CSCopy(location.href) : Promise.reject()).then(() => { said.textContent = W.copied; }, () => { said.textContent = location.href; });
     });
   }
   const now = () => K.clean({ c: form.c.value, where: form.where.value, who: form.who.value }, codes);

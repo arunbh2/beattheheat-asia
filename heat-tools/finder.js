@@ -106,7 +106,7 @@
   function exportAs(kind) {
     const sel = S.compare.map(id => BY[id]), xm = $("#ht-x-msg"), say = t => { if (xm) xm.textContent = t; };
     const link = location.origin + location.pathname + H.toQuery({ ...H.emptyState(), compare: S.compare }) + "#compare";
-    if (kind === "link") { (navigator.clipboard ? navigator.clipboard.writeText(link) : Promise.reject()).then(() => say("Link copied."), () => { window.prompt("Copy this link:", link); }); }
+    if (kind === "link") { (window.CSCopy ? CSCopy(link) : Promise.reject()).then(() => say("Link copied."), () => { window.prompt("Copy this link:", link); }); }
     if (kind === "print") window.print();
     if (kind === "json") download("heat-tool-shortlist.json", "application/json", JSON.stringify({ exported_on: new Date().toISOString().slice(0, 10), note: "Common Shade Heat Tool Finder shortlist. Inclusion is not endorsement or certification; reviewed is not validated, and Common Shade has not run these tools.", link, records: sel, sources: [...new Set(sel.flatMap(r => r.evidence.source_ids))].map(i => SRC[i]).filter(Boolean) }, null, 2));
     if (kind === "csv") download("heat-tool-shortlist.csv", "text/csv;charset=utf-8", "﻿" + H.csv(sel, SRC));
@@ -127,7 +127,7 @@
     else if (t.dataset.clear) { S.compare = []; commit(true); results.querySelectorAll("input[data-compare]").forEach(i => { i.checked = false; }); drawCompare(); msg("Shortlist cleared."); }
     else if (t.dataset.go) { e.preventDefault(); cmpSec.scrollIntoView({ block: "start" }); $("#ht-cmp-h").focus({ preventScroll: true }); track("comparison_open"); }
     else if (t.dataset.x) exportAs(t.dataset.x);
-    else if (t.dataset.copy) { (navigator.clipboard ? navigator.clipboard.writeText(t.dataset.copy) : Promise.reject()).then(() => { t.textContent = "Link copied"; }, () => window.prompt("Copy this link:", t.dataset.copy)); }
+    else if (t.dataset.copy) { (window.CSCopy ? CSCopy(t.dataset.copy) : Promise.reject()).then(() => { t.textContent = "Link copied"; }, () => window.prompt("Copy this link:", t.dataset.copy)); }
   });
   results.addEventListener("change", e => { const b = e.target.closest("input[data-compare]"); if (b) toggleCompare(b.dataset.compare, b.checked, b); });
   window.addEventListener("popstate", () => { S = H.parseState(location.search, IDS); toForm(); draw(); });

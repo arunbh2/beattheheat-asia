@@ -305,8 +305,7 @@
     if (t.hasAttribute("data-cp-close")) { b.hidden = true; return; }
     if (t.hasAttribute("data-cp-copy")) {
       var txt = briefText(model());
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { if (st) st.textContent = "Meeting brief copied."; }, function () { if (st) st.textContent = "Could not copy. Use “Print or save PDF” instead."; });
-      else if (st) st.textContent = "Could not copy. Use “Print or save PDF” instead.";
+      (window.CSCopy ? CSCopy(txt) : Promise.reject()).then(function () { if (st) st.textContent = "Meeting brief copied."; }, function () { if (st) st.textContent = "Could not copy. Use “Print or save PDF” instead."; });
       return;
     }
     if (t.hasAttribute("data-cp-print")) {

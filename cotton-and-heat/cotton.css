@@ -31,9 +31,7 @@
 .ct-chain { max-width: 46rem; margin: var(--s-3) 0; }
 .ct-chain summary, .ct-src summary, .ct-key summary, .ct-rec summary, .ct-exptable summary { cursor: pointer; min-height: 32px; font-weight: 600; }
 .ct-views { display: flex; flex-wrap: wrap; gap: 6px; margin: var(--s-3) 0; }
-.ct-view, .ct-btn { min-height: 40px; padding: 6px 14px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--white); color: var(--ink); font: inherit; font-size: var(--fs-14); line-height: 1.4; cursor: pointer; }
-.ct-view[aria-pressed="true"] { background: var(--ink); color: var(--white); border-color: var(--ink); }
-.ct-view:active, .ct-btn:active, .ct-step:active { transform: scale(0.97); }
+.ct-step:active { transform: scale(0.97); }
 .ct-journey { display: grid; gap: var(--s-3); grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 900px) { .ct-journey { grid-template-columns: 240px minmax(0, 1fr); align-items: start; } .ct-steps { position: sticky; top: 90px; } }
 .ct-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
@@ -133,7 +131,7 @@
 .ct-related b { display: block; font-size: var(--fs-16); line-height: 1.4; }
 .ct-related span { display: block; font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
 @media (hover: hover) and (pointer: fine) { .ct-related a:hover, .ct-step:hover, .ct-fams a:hover { border-color: var(--orange); } }
-@media (prefers-reduced-motion: reduce) { .ct-view:active, .ct-btn:active, .ct-step:active { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .ct-step:active { transform: none; } }
 
 @media print {
   @page { size: A4; margin: 12mm; }

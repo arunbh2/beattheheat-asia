@@ -307,7 +307,7 @@
     if (b.hasAttribute("data-next")) { go(E.done(sc, S) ? "end" : "step"); return; }
     if (b.hasAttribute("data-replay")) { G.first = G.log.slice(); const r = E.run(sc, G.log.slice(0, PIVOT)); S = r.state; G.log = S.log.slice(); track("heat-assembly-replay"); go("step"); return; }
     if (b.hasAttribute("data-copy")) { const t = summary(); const done = () => { b.textContent = T.end.copied; announce(T.end.copied); };
-      (navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(t) : Promise.reject()).then(done, () => { const ta = document.createElement("textarea"); ta.value = t; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); done(); } catch (e) {} ta.remove(); }); return; }
+      (window.CSCopy ? CSCopy(t) : Promise.reject()).then(done, () => announce("Copying is not available here. Select the text and copy it.")); return; }
     if (b.hasAttribute("data-restart")) { G = { mode: "", seat: "", log: [], first: null, card: 0, shown: false, cardsDone: false, idea: "", screen: "open", view: -1 }; S = E.init(sc); notice = "";
       try { localStorage.removeItem(KEY); } catch (e) {} try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} render(); return; }
   });

@@ -28,9 +28,10 @@
 .ht-more summary { cursor: pointer; font-weight: 700; min-height: 40px; display: inline-flex; align-items: center; color: var(--ember-deep); }
 .ht-more__in { display: grid; gap: 16px; padding-top: 12px; }
 .ht-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 2px solid var(--ink); background: var(--ink); color: var(--white); font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; }
-.ht-btn:hover { background: var(--ember-deep); border-color: var(--ember-deep); color: var(--white); }
+@media (hover: hover) and (pointer: fine) { .ht-btn:hover { background: var(--ember-deep); border-color: var(--ember-deep); color: var(--white); } }
+@media (prefers-reduced-motion: no-preference) { .ht-btn:active { transform: scale(.97); } }
 .ht-btn--quiet { background: transparent; color: var(--ink); }
-.ht-btn--quiet:hover { background: var(--sand); color: var(--ink); border-color: var(--ink); }
+@media (hover: hover) and (pointer: fine) { .ht-btn--quiet:hover { background: var(--sand); color: var(--ink); border-color: var(--ink); } }
 .ht-btn:focus-visible, .ht-chip:focus-visible, .ht-card a:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
 #ht-more-done { justify-self: start; }
 
@@ -114,7 +115,7 @@
 .ht-step__tools { font-weight: 700; }
 .ht-step__open { color: var(--grey-700); }
 .ht-path__acts { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin: 14px 0 0; font-size: var(--fs-16); }
-.ht-copy { font: inherit; font-size: var(--fs-14); background: none; border: 0; padding: 4px 0; text-decoration: underline; cursor: pointer; color: var(--ink); min-height: 32px; }
+.ht-copy { font: inherit; font-size: var(--fs-14); background: none; border: 0; padding: 4px 0; text-decoration: underline; cursor: pointer; color: var(--ink); min-height: 44px; }
 
 /* profile pages */
 .ht-banner { max-width: 50rem; padding: var(--pad-compact); border-radius: var(--r-sm); background: var(--sand-50); border: 1px solid var(--line); }

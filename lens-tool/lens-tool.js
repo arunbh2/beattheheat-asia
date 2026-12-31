@@ -24,8 +24,7 @@
   }
   function say(t) { const el = out.querySelector("[data-lt-said]"); if (el) el.textContent = t; }
   function copy(text, done) {
-    if (!navigator.clipboard) { say(text.length > 200 ? text.slice(0, 200) + "..." : text); return; }
-    navigator.clipboard.writeText(text).then(() => say(done), () => say(""));
+    (window.CSCopy ? CSCopy(text) : Promise.reject()).then(() => say(done), () => say("Copying is not available here. Select the text and copy it."));
   }
   function render(q) {
     const r = K.pick(D, q);

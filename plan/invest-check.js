@@ -185,8 +185,7 @@
     if (t.hasAttribute("data-ic-close")) { nb.hidden = true; return; }
     if (t.hasAttribute("data-ic-copy")) {
       var pl2 = P().get(), txt = noteText(D, checks(pl2).map(function (c) { return { c: c, title: title(c.leverId), removed: pl2.levers.indexOf(c.leverId) < 0 }; }));
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { if (st) st.textContent = "Heat investment note copied."; }, function () { if (st) st.textContent = "Could not copy. Use “Print or save PDF” instead."; });
-      else if (st) st.textContent = "Could not copy. Use “Print or save PDF” instead.";
+      (window.CSCopy ? CSCopy(txt) : Promise.reject()).then(function () { if (st) st.textContent = "Heat investment note copied."; }, function () { if (st) st.textContent = "Could not copy. Use “Print or save PDF” instead."; });
       return;
     }
     if (t.hasAttribute("data-ic-print")) {

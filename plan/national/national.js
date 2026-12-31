@@ -169,8 +169,7 @@
     else if (t.dataset.k) set(+t.dataset.i, t.dataset.k, t.value);
   });
   function copy(text, ok) {
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { say(ok); }, function () { say(D.words.copyFail + " " + text); });
-    else say(D.words.copyFail + " " + text);
+    (window.CSCopy ? CSCopy(text) : Promise.reject()).then(function () { say(ok); }, function () { say(D.words.copyFail + " " + text); });
   }
   root.addEventListener("click", function (e) {
     var t = e.target.closest("button"); if (!t) return;

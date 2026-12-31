@@ -11,6 +11,7 @@ const H = require("./heat-insurance.js"), T = require("./heat-insurance-text.js"
 const BASE = "paying-when-heat-strikes/insurance";
 const DATA_VERSION = "1.0.0";
 const nf = v => v == null || v === "" ? "not found" : v;
+const enrolledWords = v => Array.isArray(v) ? v.map(x => typeof x === "object" && x ? `${Number(x.number).toLocaleString("en-GB")} ${x.unit} (${x.year})` : x) : v, yesNo = v => ({ true: "yes", false: "no" })[String(v)] || v;
 const amt = v => /^\d{4,}(\.\d+)?$/.test(String(v)) ? Number(v).toLocaleString("en-GB") : nf(v);
 
 module.exports = function buildHeatInsurance({ page, write, esc, hero, V }) {
@@ -47,7 +48,7 @@ module.exports = function buildHeatInsurance({ page, write, esc, hero, V }) {
       ${block("The contract", p.contract, { insurer: "Insurer", policyholder: "Policyholder", beneficiary: "Beneficiary", premium_payer: "Who pays the premium", premium: "Premium", sum_insured: "Sum insured or limit", coverage_period: "Coverage period", trigger: "Trigger", threshold: "Threshold and duration", payout_curve: "Payout structure", aggregate_limit: "Limits", exclusions: "Exclusions", notification: "How a claim or notice works" })}
       ${block("The data that settle it", p.data, { dataset: "Dataset", variable: "Variable", resolution: "Geography or resolution", calculation_agent: "Who calculates", verification: "Who verifies", latency: "Publication delay", fallback: "Fallback source" })}
       ${block("How money reaches people", p.delivery, { enrolment: "Enrolment", payment_pathway: "Payment pathway", payment_state: "Did it pay?", observed_payment_time: "Observed payment time", complaints: "Complaints and redress" })}
-      ${block("Who pays, and results", Object.assign({}, p.finance, { enrolled: p.results.enrolled, never_triggered: p.results.never_triggered, outcomes: p.results.outcomes, evidence_kind: p.results.evidence_kind }), { subsidy: "Premium support", donor_role: "Funders", risk_capacity: "Risk capacity", renewal_financing: "Renewal and continuity", enrolled: "Enrolled", never_triggered: "Seasons with no payment", outcomes: "Outcomes", evidence_kind: "Kind of evidence" })}
+      ${block("Who pays, and results", Object.assign({}, p.finance, { enrolled: enrolledWords(p.results.enrolled), never_triggered: yesNo(p.results.never_triggered), outcomes: p.results.outcomes, evidence_kind: p.results.evidence_kind }), { subsidy: "Premium support", donor_role: "Funders", risk_capacity: "Risk capacity", renewal_financing: "Renewal and continuity", enrolled: "Enrolled", never_triggered: "Seasons with no payment", outcomes: "Outcomes", evidence_kind: "Kind of evidence" })}
       ${p.results.payouts.length ? `<p class="hx-reading"><b>Payments recorded:</b> ${p.results.payouts.map(x => `${esc(amt(x.amount))} ${esc(nf(x.currency))} (${esc(nf(x.kind))}, ${esc(nf(x.date))}${x.recipients ? `; ${esc(x.recipients)}` : ""})`).join("; ")}. Kept in their own currency and kind; never added together.</p>` : ""}
       ${p.limits.length ? `<p class="hx-reading"><b>Limits and basis risk:</b> ${esc(p.limits.join(" "))}</p>` : ""}
       ${p.contract.redesign && !/^not /.test(p.contract.redesign) ? `<p class="hx-reading"><b>Changed from the earlier version:</b> ${esc(p.contract.redesign)}</p>` : ""}

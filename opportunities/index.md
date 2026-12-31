@@ -1,9 +1,9 @@
 Title: Heat Opportunities
 Address: https://commonshade.asia/opportunities/
-Updated: 2026-12-30
+Updated: 2026-12-31
 Licence: CC BY 4.0
 
-> Find work, research and funding opportunities to help protect people from extreme heat. 28 open with direct or related heat relevance, each checked against its official listing.
+> Find work, research and funding opportunities to help protect people from extreme heat. 27 open with direct or related heat relevance, each checked against its official listing.
 
 Opportunities
 
@@ -15,46 +15,13 @@ Checked 193 of 389 network organisations in the latest review cycle (16 December
 
 FundingEligibilityGeographyDeadline
 
-Individual consultancyFor individualsDirect heat relevanceOpenVerified
-
-### [International Consultant (Urban Heat Course Content Development)](https://commonshade.asia/opportunities/car-unoov-urban-heat-course-290680/)
-
-United Nations Office at Vienna (UN-SPIDER Beijing Office)
-
-**Deadline**: 30 December 2026, 23:59 ET · 16 hours leftAs published: “Closes 31 December 2026, 04:59 UTC (30 December, 23:59 in New York)”
-
-**Location**: Home-based, as the listing states. Remote
-
-**Pay**: Not disclosed
-
-**Who can apply and from where**: Not stated
-
-**Why this is relevant to heat**: The course is on urban heat, and experience of urban heat modelling is named as an asset.
-
-**Source checked**: 26 December 2026
-
-Eligibility and source details
-
-**Experience**: At least five years of experience
-
-**Contract or duration**: From 1 February 2027 to 30 June 2027.
-
-**How to apply**: As described on the official listing.
-
-**Reference**: 290680
-
-**Sources**: [United Nations Office at Vienna (UN Careers): International Consultant (Urban Heat Course Content Development)](https://careers.un.org/api/public/opening/jo/290680/en)
-
-[View official listing](https://careers.un.org/jobSearchDescription/290680?language=en)
-[Share on WhatsApp](https://wa.me/?text=International%20Consultant%20(Urban%20Heat%20Course%20Content%20Development)%2C%20United%20Nations%20Office%20at%20Vienna%20(UN-SPIDER%20Beijing%20Office)%0ALocation%3A%20Home-based%2C%20as%20the%20listing%20states.%0ADeadline%3A%2030%20December%202026%2C%2023%3A59%20ET%20%C2%B7%2016%20hours%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-unoov-urban-heat-course-290680%2F)
-
 FellowshipFor individualsRelated to heat resilienceStatus unclearVerified
 
 ### [HGHI-Salata Burke Climate and Health Research Fellowship, 2027 to 2028 cohort](https://commonshade.asia/opportunities/car-hghi-burke-climate-2027/)
 
 Harvard Global Health Institute
 
-**Deadline**: 3 January 2027, 23:59 ET · 4 days leftAs published: “January 3, 2027”
+**Deadline**: 3 January 2027, 23:59 ET · 3 days leftAs published: “January 3, 2027”
 
 **Location**: Harvard University; applicants need a Harvard faculty mentor whose department hosts the fellow.
 
@@ -77,7 +44,7 @@ Eligibility and source details
 **Sources**: [Harvard Global Health Institute: HGHI Burke Fellowship](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
 
 [View official listing](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
-[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%204%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%203%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
@@ -85,7 +52,7 @@ Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
 CENTA, University of Birmingham
 
-**Deadline**: 6 January 2027, 23:59 GMT · 7 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
+**Deadline**: 6 January 2027, 23:59 GMT · 6 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
 
 **Location**: CENTA, University of Birmingham, United Kingdom. On site
 
@@ -108,7 +75,7 @@ Eligibility and source details
 **Sources**: [CENTA (University of Birmingham): 2027-B13 Health risks from individual and synergistic heat and air pollution under climate change](https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/) · [CENTA: Apply](https://centa.ac.uk/apply/) · [CENTA: CENTA Studentship Information](https://centa.ac.uk/apply/centa-studentship-information/)
 
 [View official listing](https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/)
-[Share on WhatsApp](https://wa.me/?text=2027-B13%20Health%20risks%20from%20individual%20and%20synergistic%20heat%20and%20air%20pollution%20under%20climate%20change%2C%20CENTA%2C%20University%20of%20Birmingham%0ALocation%3A%20CENTA%2C%20University%20of%20Birmingham%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%207%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-centa-2027-b13-heat-air-pollution%2F)
+[Share on WhatsApp](https://wa.me/?text=2027-B13%20Health%20risks%20from%20individual%20and%20synergistic%20heat%20and%20air%20pollution%20under%20climate%20change%2C%20CENTA%2C%20University%20of%20Birmingham%0ALocation%3A%20CENTA%2C%20University%20of%20Birmingham%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%206%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-centa-2027-b13-heat-air-pollution%2F)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
@@ -116,7 +83,7 @@ Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
 CENTA, University of Leicester
 
-**Deadline**: 6 January 2027, 23:59 GMT · 7 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
+**Deadline**: 6 January 2027, 23:59 GMT · 6 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
 
 **Location**: CENTA, University of Leicester, United Kingdom. On site
 
@@ -139,7 +106,7 @@ Eligibility and source details
 **Sources**: [CENTA (University of Leicester): 2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat](https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/) · [CENTA: Apply](https://centa.ac.uk/apply/) · [CENTA: CENTA Studentship Information](https://centa.ac.uk/apply/centa-studentship-information/)
 
 [View official listing](https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/)
-[Share on WhatsApp](https://wa.me/?text=2027-L13%20The%20role%20of%20air%20conditioning%20in%20both%20causing%2C%20and%20protecting%20against%2C%20extreme%20heat%2C%20CENTA%2C%20University%20of%20Leicester%0ALocation%3A%20CENTA%2C%20University%20of%20Leicester%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%207%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-centa-2027-l13-ac-heat%2F)
+[Share on WhatsApp](https://wa.me/?text=2027-L13%20The%20role%20of%20air%20conditioning%20in%20both%20causing%2C%20and%20protecting%20against%2C%20extreme%20heat%2C%20CENTA%2C%20University%20of%20Leicester%0ALocation%3A%20CENTA%2C%20University%20of%20Leicester%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%206%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-centa-2027-l13-ac-heat%2F)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
@@ -147,7 +114,7 @@ Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
 UNRISK Centre for Doctoral Training (University College London project)
 
-**Deadline**: 13 January 2027, 13:00 GMT · 14 days leftAs published: “13:00 GMT on Wednesday 13 January 2027; late applications cannot be accepted”
+**Deadline**: 13 January 2027, 13:00 GMT · 13 days leftAs published: “13:00 GMT on Wednesday 13 January 2027; late applications cannot be accepted”
 
 **Location**: United Kingdom; the study area is Tier II cities in India. On site
 
@@ -170,7 +137,7 @@ Eligibility and source details
 **Sources**: [UNRISK Centre for Doctoral Training: Uncertainty in Urban Heat Risk: Thermal Exposure, Social Vulnerability and Adaptation in Tier II Indian cities](https://unrisk-cdt.ac.uk/projects/uncertainty-in-urban-heat-risk-thermal-exposure-social-vulnerability-and-adaptation-in-tier-ii-indian-cities/) · [UNRISK Centre for Doctoral Training: Application process](https://unrisk-cdt.ac.uk/application-process/) · [UNRISK Centre for Doctoral Training: Dates and how to apply](https://unrisk-cdt.ac.uk/apply-now/) · [UNRISK Centre for Doctoral Training: Understanding Uncertainty to Reduce Climate Risks](https://unrisk-cdt.ac.uk/)
 
 [Apply on the official site](https://unrisk-cdt.ac.uk/apply-now/)
-[Share on WhatsApp](https://wa.me/?text=PhD%3A%20Uncertainty%20in%20urban%20heat%20risk%20in%20Tier%20II%20Indian%20cities%20(UNRISK)%2C%20UNRISK%20Centre%20for%20Doctoral%20Training%20(University%20College%20London%20project)%0ALocation%3A%20United%20Kingdom%3B%20the%20study%20area%20is%20Tier%20II%20cities%20in%20India.%0ADeadline%3A%2013%20January%202027%2C%2013%3A00%20GMT%20%C2%B7%2014%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-unrisk-urban-heat-india-phd-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=PhD%3A%20Uncertainty%20in%20urban%20heat%20risk%20in%20Tier%20II%20Indian%20cities%20(UNRISK)%2C%20UNRISK%20Centre%20for%20Doctoral%20Training%20(University%20College%20London%20project)%0ALocation%3A%20United%20Kingdom%3B%20the%20study%20area%20is%20Tier%20II%20cities%20in%20India.%0ADeadline%3A%2013%20January%202027%2C%2013%3A00%20GMT%20%C2%B7%2013%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-unrisk-urban-heat-india-phd-2027%2F)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
@@ -227,7 +194,7 @@ Open to cities anywhere.
 
 Deadline
 
-13 January 2027, 23:59 ET · 14 days left
+13 January 2027, 23:59 ET · 13 days left
 
 Related to heat resilience Source checked 26 December 2026
 
@@ -299,7 +266,7 @@ Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
 University of York, Centre for Health Economics
 
-**Deadline**: 15 January 2027, 16:00 UTC · 16 days leftAs published: “No later than 15 January 2027 before 4pm (UTC)”
+**Deadline**: 15 January 2027, 16:00 UTC · 15 days leftAs published: “No later than 15 January 2027 before 4pm (UTC)”
 
 **Location**: University of York, United Kingdom; the topic is South Asia. Part-time and distance study are not offered. On site
 
@@ -324,7 +291,7 @@ Eligibility and source details
 **Sources**: [Centre for Health Economics, University of York: CHE PhD studentship opportunity 2027/28](https://www.york.ac.uk/che/news/news-2026/phd-studentship-advert-2027/)
 
 [View official listing](https://www.york.ac.uk/che/news/news-2026/phd-studentship-advert-2027/)
-[Share on WhatsApp](https://wa.me/?text=PhD%20studentship%202027%2F28%3A%20Heat%2C%20work%20and%20adaptation%2C%20the%20economics%20of%20a%20warming%20South%20Asia%2C%20University%20of%20York%2C%20Centre%20for%20Health%20Economics%0ALocation%3A%20University%20of%20York%2C%20United%20Kingdom%3B%20the%20topic%20is%20South%20Asia.%20Part-time%20and%20distance%20study%20are%20not%20offered.%0ADeadline%3A%2015%20January%202027%2C%2016%3A00%20UTC%20%C2%B7%2016%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-york-che-heat-work-phd-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=PhD%20studentship%202027%2F28%3A%20Heat%2C%20work%20and%20adaptation%2C%20the%20economics%20of%20a%20warming%20South%20Asia%2C%20University%20of%20York%2C%20Centre%20for%20Health%20Economics%0ALocation%3A%20University%20of%20York%2C%20United%20Kingdom%3B%20the%20topic%20is%20South%20Asia.%20Part-time%20and%20distance%20study%20are%20not%20offered.%0ADeadline%3A%2015%20January%202027%2C%2016%3A00%20UTC%20%C2%B7%2015%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-york-che-heat-work-phd-2027%2F)
 
 Opportunity
 
@@ -350,7 +317,7 @@ Solutions based in and led from India and/or Brazil; solutions based elsewhere q
 
 Deadline
 
-20 January 2027, 12:00 ET · 21 days left
+20 January 2027, 12:00 ET · 20 days left
 
 Direct heat relevance Source checked 26 December 2026
 
@@ -380,7 +347,7 @@ Open to district energy systems anywhere; the ceremony is in Bangkok.
 
 Deadline
 
-22 January 2027, 23:59 CET · 23 days left
+22 January 2027, 23:59 CET · 22 days left
 
 Related to heat resilience Source checked 26 December 2026
 
@@ -961,13 +928,46 @@ Eligibility and source details
 
 Jobs, individual consultancies, fellowships and research posts for people; grants, research calls, tenders and challenges for organisations. Each links to the official listing, says why it matters for heat, and shows when its source was last checked.
 
-[Jobs and consultancies6 current · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[For organisations10 current · Grants, research calls, tenders, readiness support, challenges and unpaid calls for contributions, each with what kind of support it offers.](?view=funding)[Fellowships and research12 current · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
+[Jobs and consultancies5 current · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[For organisations10 current · Grants, research calls, tenders, readiness support, challenges and unpaid calls for contributions, each with what kind of support it offers.](?view=funding)[Fellowships and research12 current · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
 
 Checked 193 of 389 network organisations in the latest review cycle (16 December 2026 to 22 December 2026). [How complete is this?](https://commonshade.asia/opportunities/coverage/)
 
 ## Archive
 
 Listings whose deadline has passed, or that the provider closed or withdrew. Kept for the record; not open.
+
+Individual consultancyFor individualsDirect heat relevanceDeadline passedVerified
+
+### [International Consultant (Urban Heat Course Content Development)](https://commonshade.asia/opportunities/car-unoov-urban-heat-course-290680/)
+
+United Nations Office at Vienna (UN-SPIDER Beijing Office)
+
+**Deadline**: 30 December 2026, 23:59 ETAs published: “Closes 31 December 2026, 04:59 UTC (30 December, 23:59 in New York)”
+
+**Location**: Home-based, as the listing states. Remote
+
+**Pay**: Not disclosed
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: The course is on urban heat, and experience of urban heat modelling is named as an asset.
+
+**Source checked**: 26 December 2026
+
+Eligibility and source details
+
+**Experience**: At least five years of experience
+
+**Contract or duration**: From 1 February 2027 to 30 June 2027.
+
+**How to apply**: As described on the official listing.
+
+**Reference**: 290680
+
+**Sources**: [United Nations Office at Vienna (UN Careers): International Consultant (Urban Heat Course Content Development)](https://careers.un.org/api/public/opening/jo/290680/en)
+
+[View the official listing (closed)](https://careers.un.org/jobSearchDescription/290680?language=en)
+[Share on WhatsApp](https://wa.me/?text=International%20Consultant%20(Urban%20Heat%20Course%20Content%20Development)%2C%20United%20Nations%20Office%20at%20Vienna%20(UN-SPIDER%20Beijing%20Office)%0ALocation%3A%20Home-based%2C%20as%20the%20listing%20states.%0ADeadline%3A%2030%20December%202026%2C%2023%3A59%20ET%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-unoov-urban-heat-course-290680%2F)
 
 JobFor individualsHeat-network organisationDeadline passedVerified
 

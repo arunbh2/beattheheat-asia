@@ -62,7 +62,7 @@ Joins the city pages, the solutions library and Plan a response. `tools/city-sol
 
 ## Script notes
 
-Every city page downloads these two files, so their longer comments are kept here.
+Every city page downloads these four files, so their longer comments are kept here.
 
 - `city-heat/heat-core.js`, the file: Common Shade: city heat core. Pure functions shared by the city pages (city-heat/city-heat.js), the homepage (script.js keeps a one-line copy of wbgt(), which tools/check-city-heat.js compares with this file) and the check. The heat-stress estimate is the Australian Bureau of Meteorology's approximation to the wet-bulb globe temperature (WBGT) from air temperature and humidity: an estimate for the city as a whole, not a measurement or a warning.
 - `city-heat/heat-core.js`, above `function vapour(t, rh) { return rh / 100 * 6`: water vapour pressure in hPa, from air temperature (°C) and relative humidity (%)
@@ -74,3 +74,9 @@ Every city page downloads these two files, so their longer comments are kept her
 - `city-heat/city-heat.js`, above `var ask = function (n) { return fetch(q).the`: a request that fails is tried again after 1.5 and 5 seconds before the page says it could not load
 - `city-heat/city-heat.js`, above `function national(d) {`: the country's own warning bands for heat index or the day's high, as on the homepage: our estimate, never a warning
 - `city-heat/city-heat.js`, above `box.innerHTML = '<p class="ch-msg" aria-busy`: always try: navigator.onLine can read false on a working connection (some phones, WebViews and VPNs), so it only chooses the words once a request has actually failed
+- `cities/dossier.js`, the file: The city dossier's rail: marks the section being read (IntersectionObserver) and, on the phone bar of pills, keeps the marked link in view. Without JavaScript the rail is a plain list of links.
+- `cities/dossier.js`, above `function top() { var h = document.querySelec`: the rail sits just under the site's sticky header, whatever its height on this screen
+- `cities/dossier.js`, above `var box = rail.parentNode && rail.parentNode`: on a phone the list is a disclosure: choosing a section closes it so the section is in view
+- `cities/dossier.js`, above `for (var i = links.length - 1; i >= 0; i--) `: the last section in the reading band is the one being read: an earlier one may still show its tail
+- `cities/city-news.js`, the file: Common Shade: refreshes "Heat and El Niño in the news" on a city page (words: tools/city-news-text.js). The page already shows the copy saved at build time; when a reader nears the section, this asks raw.githubusercontent.com for the latest file (feeds/cities/<id>.json, refreshed every six hours), then the copy on the site, and keeps the saved copy with a note if neither answers. Titles are shown as published, never translated.
+- `cities/city-news.js`, above `if ("IntersectionObserver" in window) {`: ask only when the reader nears the section, to spare data on slow connections

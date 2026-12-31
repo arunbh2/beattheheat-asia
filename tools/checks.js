@@ -108,6 +108,8 @@ const CHECKS = [
   { name: "stripes", cmd: "node tools/check-stripes.js", guards: "no accent stripes outside the allowed list" },
   { name: "fonts", cmd: "node tools/check-fonts.js", guards: "fonts come from the site itself: no page, page script or builder asks a font service, and every @font-face file and its OFL licence is in /fonts/" },
   { name: "cards", cmd: "node tools/check-cards.js", guards: "the shared card scale" },
+  { name: "ui", cmd: "node tools/check-ui.js", guards: "one small button, one movement scale and one way of copying (tools/ui-rules.js): no page sheet redraws the button, no hover movement that sticks after a tap, no script that reaches for the clipboard itself, no \"[object Object]\" in a served file, tampered copies caught" },
+  { name: "ui-browser", cmd: "node tools/check-ui-browser.js", server: true, slow: true, guards: "the shared small button at 390px on every page family (height, corner, typeface, go colour, nothing cut off), and copying with the clipboard allowed, missing, refused and blocked" },
   { name: "type", cmd: "node tools/check-type.js", guards: "the type scale and the 12px floor" },
   { name: "colours", cmd: "node tools/check-colours.js", guards: "colour meanings and the link style" },
   { name: "asset-version", cmd: "node tools/check-asset-version.js", guards: "the cache version (?v=N) rose when a stylesheet, script or data file pages load changed, so returning readers never keep an old copy; no page loads a recorded file with an older number" },

@@ -83,8 +83,7 @@
   lb.addEventListener("click", function () {
     var u = link();
     var ok = function () { lb.textContent = "Link copied"; $("[data-wbw-live]").textContent = "Link to this hypothetical scenario copied."; setTimeout(function () { lb.textContent = lbt; }, 2400); };
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(u).then(ok, function () { prompt("Copy this link:", u); });
-    else prompt("Copy this link:", u);
+    (window.CSCopy ? CSCopy(u) : Promise.reject()).then(ok, function () { prompt("Copy this link:", u); });
   });
   (function restore() {
     var q = new URLSearchParams(location.search), t = parseFloat(q.get("t")), rh = parseFloat(q.get("rh"));

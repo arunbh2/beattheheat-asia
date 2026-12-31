@@ -123,10 +123,6 @@
 /* lists of linked measures wrap onto several lines on phones: give each link a 24px tap height */
 .fh-recdl dd a, .fh-fixes a, .fh-flow p a, .fh-results li a { display: inline-block; padding: 3px 0; }
 .fh-recbtns { display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--s-2); }
-.fh-btn { min-height: 36px; padding: 4px 12px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--white); color: var(--ink); font: inherit; font-size: var(--fs-14); line-height: 1.4; cursor: pointer; }
-.fh-btn[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: var(--white); }
-.fh-btn:active { transform: scale(0.97); }
-.fh-btn:disabled { color: var(--grey-500); cursor: not-allowed; }
 .fh-js .fh-fam[hidden], .fh-rec[hidden] { display: none; }
 .fh-tray { position: sticky; bottom: 8px; z-index: 5; margin: var(--s-3) 0; padding: var(--pad-compact); border: 1px solid var(--ink); border-radius: var(--r-md); background: var(--white); box-shadow: 0 4px 16px color-mix(in srgb, var(--ink) 18%, transparent); display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); font-size: var(--fs-14); line-height: 1.4; }
 .fh-tray[hidden] { display: none; }
@@ -181,7 +177,7 @@
 .fh-related a { display: block; min-height: 44px; padding: var(--pad-compact); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--white); text-decoration: none; }
 .fh-related b { display: block; font-size: var(--fs-16); line-height: 1.4; }
 .fh-related span { display: block; font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
-@media (prefers-reduced-motion: reduce) { .fh-zone, .fh-entries a, .fh-related a, .fh-btn { transition: none; } .fh-zone:active, .fh-entries a:active, .fh-related a:active, .fh-btn:active { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .fh-zone, .fh-entries a, .fh-related a { transition: none; } .fh-zone:active, .fh-entries a:active, .fh-related a:active { transform: none; } }
 
 /* the worksheet: an A4 handout */
 .fhw { padding-top: var(--s-4); padding-bottom: var(--s-6); max-width: 60rem; }
