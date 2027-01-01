@@ -67,4 +67,6 @@
 @media (max-width: 719px) {
   .sx-views ul { flex-wrap: nowrap; gap: 20px; overflow-x: auto; scrollbar-width: none; }
   .sx-views li { flex: none; }
+  /* each date keeps its own line, so a shorter or longer date cannot rewrap the line when the web font arrives */
+  .sx-rev > span { display: block; }
 }
