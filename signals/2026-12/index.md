@@ -1,6 +1,6 @@
 Title: December 2026 heat briefing
 Address: https://commonshade.asia/signals/2026-12/
-Updated: 2026-10-01
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Singapore's rules for outdoor work in the heat took effect, and other places began preparing for the 2027 hot season. December so far, with sources, dates and what is not yet confirmed.
@@ -348,7 +348,13 @@ These are open questions, not announced events. No source has promised an answer
 
 ## About this briefing
 
-The month is still open. It is closed only after a last search for late publications and corrections. It covers developments by the date they happened in the place that issued them. It is a selection of what passed a source check, not a census of the region.
+The month has ended. A last search for late publications and corrections has not been recorded yet. It covers developments by the date they happened in the place that issued them. It is a selection of what passed a source check, not a census of the region.
+
+### Since this edition
+
+Read from the current records. The edition above stays as it was when it was checked.
+
+- 31 December 2026: [India's weather service reports 2026 as the country's warmest year since 1901](https://commonshade.asia/signals/#sig-india-warmest-year-2026), finding. Dated in December, recorded after the check.
 
 [Download as text](https://commonshade.asia/signals/2026-12/briefing.md) [Calendar](https://commonshade.asia/signals/2026-12/ahead.ics) [Signals today](https://commonshade.asia/signals/)
 

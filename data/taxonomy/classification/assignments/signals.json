@@ -978,6 +978,25 @@
    "notes": []
   },
   {
+   "record": "signals:sig-india-warmest-year-2026",
+   "sourceHash": "ba73f25810b59e1f",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:coolnights",
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
    "record": "signals:sig-indonesia-ac-meps-2023",
    "sourceHash": "ec5a179436d831fb",
    "state": "supported",

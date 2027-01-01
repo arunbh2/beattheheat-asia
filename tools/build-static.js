@@ -750,6 +750,7 @@ md.push(require("./build-heat-taxonomy.js").md(SITE));
 md.push(require("./build-heat-finance-lab.js").md(SITE));
 md.push(require("./esg-workplace-text.js").md(SITE));
 md.push(require("./csr-text.js").md(SITE));
+{ const R = require("./india-heat-record-text.js"); md.push(`### India: 2026 in the temperature record, and January 2027\n${SITE}/countries/india/#heat_context\n${R.plain()} Sources: ${R.sources(R.claims).map(s => `${s.publisher}, ${s.title} (${s.issued}), ${s.url}`).join("; ")}.`); }
 md.push(require("./build-atlas-india.js").llmsText());   // empty until the observed record exists (tools/atlas-india-text.js)
 md.push(require("./new-reads.js").md(SITE));
 md.push(require("./build-institutional-heat.js").md(SITE));

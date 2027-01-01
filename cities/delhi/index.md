@@ -1,6 +1,6 @@
 Title: Extreme heat in Delhi: plans, cycles and who is at work | Common Shade
 Address: https://commonshade.asia/cities/delhi/
-Updated: 2026-12-31
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A capital of extreme pre-monsoon heat, street trade and falling groundwater. Heat plan: heat plan in force.
@@ -189,12 +189,12 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 ### Modelled figures
 
 - Rain in the last 30 days21.1 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days13.9 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Reference evapotranspiration, last 7 days13.6 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - Highest vapour pressure deficit, last 7 days1.11 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.318 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- River flow at the nearest model river cell90.62 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
+- Soil moisture in the top metre0.305 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell104.93 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 30 December 2026; soil moisture for 30 December 2026 (it is published a few days behind); river flow for 31 December 2026.
+Weather to 31 December 2026; soil moisture for 31 December 2026 (it is published a few days behind); river flow for 1 January 2027.
 
 What these figures are not
 
@@ -577,12 +577,12 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 Developments in India tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
+- [India's weather service reports 2026 as the country's warmest year since 1901](https://commonshade.asia/signals/#sig-india-warmest-year-2026) Finding · latest development 31 December 2026
 - [About 61% of India's mapped health facilities sent in heat illness data in 2026](https://commonshade.asia/signals/#sig-india-heat-illness-reporting-2026) Finding · latest development 22 December 2026
 - [Scientists plan to map Hyderabad's hottest localities in summer 2027](https://commonshade.asia/signals/#sig-hyderabad-heat-mapping-2027) Announced, reported · latest development 9 December 2026
 - [A study finds India's humid heat rising faster than dry heat](https://commonshade.asia/signals/#sig-india-humid-heat-study-2026) Finding · latest development 8 December 2026
-- [A heat-tolerant hybrid rice line in IRRI's trials](https://commonshade.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
 
-[All 29 for India on Signals](https://commonshade.asia/signals/?place=india) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
+[All 30 for India on Signals](https://commonshade.asia/signals/?place=india) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## What the evidence connects
 

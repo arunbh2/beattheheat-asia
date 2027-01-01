@@ -1,6 +1,6 @@
 Title: El Niño and India's smaller cities: preparing for summer 2027
 Address: https://commonshade.asia/el-nino-and-cities/
-Updated: 2026-12-15
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A practical guide for municipal teams and community organisations in India's Tier 2 and Tier 3 cities. Choose where people already have to be in the hottest hours (a school, a market, a clinic or a waiting space), agree who will keep protection working, and decide what changes when a local warning arrives.
@@ -62,9 +62,9 @@ Newer issue? [NOAA's latest ENSO discussion](https://www.cpc.ncep.noaa.gov/produ
 
 ### World Meteorological Organization
 
-Issued 3 December 2026 · covers December 2026 to February 2027 · Tropical Pacific Ocean
+Issued 22 December 2026 · covers January to March 2027 · Tropical Pacific Ocean
 
-The seasonal average anomaly is forecast at about +3.7 °C, peaking between December 2026 and January 2027; a positive Indian Ocean Dipole is forecast to decline toward its normal. WMO's latest quarterly El Niño/La Niña Update, of 3 December 2026, gives a near-100% likelihood of El Niño conditions through March 2027, and 80% for March to May 2027. WMO says the intensity of El Niño in the Pacific does not determine the severity of impacts in every country.
+The seasonal average anomaly is forecast at about +3.3 °C, peaking at about +3.7 °C in January 2027; the Indian Ocean Dipole is forecast to be close to its normal. WMO's latest quarterly El Niño/La Niña Update, of 3 December 2026, gives a near-100% likelihood of El Niño conditions through March 2027, and 80% for March to May 2027. WMO says the intensity of El Niño in the Pacific does not determine the severity of impacts in every country.
 
 Strength in the Pacific does not decide how severe impacts are in any one country.
 

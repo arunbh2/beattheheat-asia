@@ -3987,6 +3987,26 @@
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
   },
   {
+   "file": "data/inbox/2027-01-india-2026-enso/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2027-01-india-2026-enso/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2027-01-india-2026-enso/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2027-01-india-2026-enso/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
    "file": "data/inbox/held/2026-10.json",
    "disposition": "excluded",
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"

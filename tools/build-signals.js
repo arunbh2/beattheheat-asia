@@ -219,7 +219,7 @@ module.exports = function signals({ page, write, esc, hero }) {
   const reviewed = sorted.map(s => (s.review || {}).reviewed || "").sort().pop(), srcChecked = sorted.flatMap(s => (s.sources || []).map(x => { const c = SM.sourceCheck(x.url, ctx.CHECKS); return (c.content[0] || c.link[0] || {}).checked; })).filter(Boolean).sort().pop();
   const years = [...new Set(sorted.map(s => SM.latest(s, today).slice(0, 4)))].sort().reverse(), nLatest = y => sorted.filter(s => SM.latest(s, today).startsWith(y)).length;
   const opening = `<header class="sx-open"><div class="container"><h1 class="pg-h1">${e(T.TITLE)}</h1><p class="pg-lede">${e(P.desc)}</p>
-    <p class="sx-rev">Last reviewed ${time2(reviewed)}. Sources last checked ${time2(srcChecked)}. ${sorted.length} records. ${e(P.sel)} <a href="#sg-method">How records are kept</a></p></div></header>`;
+    <p class="sx-rev"><span>Last reviewed ${time2(reviewed)}.</span> <span>Sources last checked ${time2(srcChecked)}.</span> ${sorted.length} records. ${e(P.sel)} <a href="#sg-method">How records are kept</a></p></div></header>`;
   // dated decisions: scheduled steps in the records, then the dates issuers have announced for the month ahead
   const sched = sorted.flatMap(s => SM.upcoming(s, today).filter(u => u.kind === "milestone").map(u => ({ date: u.date, what: u.what, h: s.title, at: `#${s.id}`, by: s.where })));
   const issuers = (edition ? edition.ahead.dates : []).filter(x => x.date > today).map(x => ({ date: x.date, what: x.what, h: x.issuer, at: `#${x.record}`, use: x.use }));

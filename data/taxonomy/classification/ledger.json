@@ -1984,7 +1984,7 @@
      "first": "org-ilo",
      "last": "org-zurich",
      "count": 13,
-     "hash": "3492a4b1c06009ea"
+     "hash": "d4cb641011fe5f9d"
     }
    ],
    "records": {
@@ -2015,7 +2015,7 @@
     "org-iki": "cb29ce610920eae2",
     "org-ilo": "cd14616ee6c3fee0",
     "org-iucn": "b5e3afea78e01544",
-    "org-nus": "0220c5c4878f2490",
+    "org-nus": "254f77c6be3c041c",
     "org-start": "bd71653e528572a1",
     "org-temasek-foundation": "54efd89e7ee589f1",
     "org-toyota": "454c19613499f0d0",
@@ -2978,16 +2978,16 @@
     {
      "n": 3,
      "first": "sig-india-heatwave-notified-disaster-2026",
-     "last": "sig-rbi-vegetable-prices-2025",
+     "last": "sig-pmfby-pending-claims-2026",
      "count": 25,
-     "hash": "362ecd324d19e542"
+     "hash": "c458465b50baff36"
     },
     {
      "n": 4,
-     "first": "sig-sea-heat-health-hub-2026",
+     "first": "sig-rbi-vegetable-prices-2025",
      "last": "sig-world-bank-livable-future-2026",
-     "count": 20,
-     "hash": "60fc0aecb2f8472c"
+     "count": 21,
+     "hash": "0fef0cd665a61588"
     }
    ],
    "records": {
@@ -3044,6 +3044,7 @@
     "sig-india-heatwave-notified-disaster-2026": "6d9b320984097870",
     "sig-india-humid-heat-study-2026": "e97a4156445f6978",
     "sig-india-labour-heatwave-advisory-2026": "fd3dad29c606454c",
+    "sig-india-warmest-year-2026": "ba73f25810b59e1f",
     "sig-indonesia-ac-meps-2023": "ec5a179436d831fb",
     "sig-indonesia-health-climate-action-plan-2025": "cb2075e91e7d305c",
     "sig-indonesia-heat-warning-dashboard-2026": "5271208eb8bb64ba",

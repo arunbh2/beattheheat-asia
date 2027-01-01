@@ -9,7 +9,9 @@
 //   4. dates are kept apart: the bulletin's issue date, its forecast period and the editorial check are all shown where they
 //      belong, and no page shows the build date as a verification date
 //   5. anchors and links that other pages and old links rely on still exist; the journey links between the pages are there
-//   6. an overdue bulletin is reported as due, never as newly checked
+//   6. India's 2026 figure and the January outlook read the same everywhere, with their limits; no superseded outlook stands as
+//      current; /opportunities/ carries no outlook
+//   7. an overdue bulletin is reported as due, never as newly checked
 //   node tools/check-enso.js
 "use strict";
 const ORIGIN = require("./site-origin.js");
@@ -29,6 +31,7 @@ ok(S.issued < S.next, `the bulletin (${S.issued}) is dated before its next sched
 ok(O.checked >= S.issued, "the editorial check is not dated before the bulletin it checked");
 ok(P.rows.every(r => r.elnino + r.neutral + r.lanina === 100), "each season's phase probabilities add to 100");
 ok(O.others.every(x => x.claims.length) && (O.history || []).every(x => x.claims.length), "every current and historical bulletin names the claims it rests on");
+for (const key of new Set(O.others.map(x => `${x.issuer}|${x.title.replace(/(for|\(| of ).*$/, "").trim()}`))) { const [issuer, stem] = key.split("|"); ok(O.others.filter(x => x.issuer === issuer && x.title.startsWith(stem)).length === 1, `one current entry for ${issuer}, ${stem}: an older issue of the same bulletin moves to history`); }
 ok(!O.others.some(x => /Meteorological Service Singapore/.test(x.issuer) && x.issued < "2026-11"), "the superseded October status from Singapore sits in history, not among current bulletins");
 
 // ---- 2. fixtures: validate() refuses broken records ----
@@ -60,6 +63,23 @@ ok(!F.attribution || (H["/el-nino/"].includes(F.attribution) && llms.includes(F.
 const words = read("tools/el-nino-explainer-text.js") + read("tools/el-nino-text.js");
 ok(!/80% for March to May|weak 53%|38% for April to June|about a 60% chance/.test(words), "no outlook probability is typed into the page words (they come from facts())");
 
+// India's 2026 figure and IMD's January outlook: one wording (tools/india-heat-record-text.js), the limits beside the figure
+const IR = require("./india-heat-record-text.js"), india = dec(read("countries/india/index.html"));
+for (const [u, h] of [["/countries/india/", india], ["/el-nino/", H["/el-nino/"]], ["llms-full.txt", llms]]) ok(h.includes(IR.RECORD.text) && h.includes(IR.RECORD.basis), `${u} gives India's 2026 figure in the shared words, with what it rests on (tools/india-heat-record-text.js RECORD)`);
+ok([IR.RECORD.limit, IR.JANUARY.text, IR.JANUARY.cold].every(x => india.includes(x)), "/countries/india/ carries the January outlook with its exceptions and the cold wave days, and says what a yearly average does not show");
+const sig = (JSON.parse(read("data/site/signals.json")).signals.find(s => s.id === "sig-india-warmest-year-2026") || {}).summary || "";
+ok(["0.67 °C", "0.65 °C", "1901", "since 2009", "press reports", "A yearly average does not show"].every(x => sig.includes(x) && (x === "press reports" ? IR.RECORD.basis : IR.RECORD.text + IR.RECORD.limit).includes(x)), "the Signals record gives the same India figures, and says they come from press reports");
+// a superseded reading left in live page words; history and dated Signals records keep theirs
+const LIVE = { ...H, "/countries/india/": india, "/heat-tools/": dec(read("heat-tools/index.html")) };
+const stale = /positive Indian Ocean Dipole (adds|is adding)|Dipole (is|remains) positive|ASMC['’]s seasonal forecast of 5 November|current monthly outlook was not verified|peak around the end of 2026/;
+const sweep = h => stale.exec(h.replace(/<details[^>]*id="enso-history"[\s\S]*?<\/details>/g, ""));
+for (const [u, h] of Object.entries(LIVE)) { const m = sweep(h); ok(!m, `${u} gives no superseded outlook as current${m ? `: "${m[0]}" (edit the words in tools/el-nino-*-text.js or data/site/enso-outlook.json)` : ""}`); }
+ok(sweep("The Dipole is positive.") && !sweep(O.iod.text), "fixture refused: a superseded Dipole reading on a live page");
+// /opportunities/ lists open calls only; the outlook has its own pages
+const opps = dec(read("opportunities/index.html")), weather = /El Ni[ñn]o (conditions|is forecast|watch|advisory)|warmest year/i;
+ok(opps.length > 1000 && !opps.includes(F.phase) && !weather.test(opps.replace(/<script[\s\S]*?<\/script>/g, "").replace(/<(nav|header|footer)[\s\S]*?<\/\1>/g, "")), "/opportunities/ carries no El Niño outlook or temperature record: it lists calls, and the outlook stays on its own pages");
+ok(/<a[^>]*href="\/opportunities\/"[^>]*>(?:(?!<\/a>)[\s\S])*Open calls and funding/.test(read("el-nino-and-cities/index.html")), "the cities guide leads to open calls, where a reader chooses what to prepare");
+
 // ---- 4. dates kept apart ----
 ok(H["/signals/"].includes(`Strength: ${S.forecast_period}`) && H["/el-nino/"].includes(`Strength: ${S.forecast_period}`), "the watch shows the forecast period apart from the issue date");
 ok(H["/el-nino/"].includes("not the three-month RONI"), "the observed weekly Niño-3.4 figure is labelled as weekly, not the three-month index");
@@ -80,7 +100,7 @@ ok(["A", "B", "C", "D", "E"].every(k => route.some(r => r.seasonal.route === k))
 ok(route.every(r => r.seasonal.decision && r.seasonal.lead_time && r.seasonal.update_frequency && r.seasonal.product && r.links.primary_url), "every route tool states its decision, lead time, update frequency, product kind and official link");
 ok(route.filter(r => r.origin === "external").every(r => /^https:\/\//.test(r.links.primary_url) && !/^https:\/\/[^/]+\/?$/.test(r.links.primary_url)), "outside route tools link to a product page, not a bare homepage");
 
-// ---- 6. an overdue bulletin reads as due, never as newly checked ----
+// ---- 7. an overdue bulletin reads as due, never as newly checked ----
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const late = dec(EO.panel(esc, { today: S.next }));
 ok(/has not yet been checked here/.test(late) && late.includes(EO.date(S.issued)), "after the next bulletin's date, the panel says it is due and not yet checked, and keeps the last verified bulletin");

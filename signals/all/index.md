@@ -1,15 +1,35 @@
 Title: Signals: every record
 Address: https://commonshade.asia/signals/all/
-Updated: 2026-12-29
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
-> All 95 records on Signals, newest first, on one page.
+> All 96 records on Signals, newest first, on one page.
 
 Signals
 
 # Every record
 
 Every record on Signals, newest first, with its evidence. The main Signals page adds what moved, filters, saved records and the watches.
+
+31 December 2026IndiaFinding
+
+### [India's weather service reports 2026 as the country's warmest year since 1901](https://commonshade.asia/signals/#sig-india-warmest-year-2026)
+
+The India Meteorological Department (IMD) reported on 31 December 2026 that India's average air temperature over land was 0.67 °C above normal in 2026, the highest since its records began in 1901 and just ahead of 2024 at 0.65 °C. The five warmest years in the record have all come since 2009. Each season was warmer than normal, most of all October to December, at 0.87 °C above. The 2026 figures come from press reports of IMD's briefing, as its annual statement was not yet online; the earlier years are in IMD's statement for 2025, which compares with the 1991 to 2020 average. A yearly average does not show how many days or nights were dangerous, or who was exposed.
+
+Known here from secondary reports.
+
+What to watch, sources and review
+
+India Meteorological Department India
+
+What to watchA finding, not a commitment: watch for IMD's own annual climate statement, and for its outlook for the 2027 hot season, which plans can use before the heat arrives.
+
+- [ETV Bharat (Press Trust of India), 31 December 2026: 2026 India's Warmest Year Since 1901: IMD](https://www.etvbharat.com/en/bharat/2026-india-warmest-year-since-1901-says-imd-enn26123106101) Secondarychecked 1 January 2027
+- [India Meteorological Department, 1 January 2026: Statement on the Climate of India during 2025 (the years before)](https://www.imdpune.gov.in/latestnews/statement_1_2026.pdf) Originalchecked 1 January 2027
+- [The Pioneer, 1 January 2027: 2026 India's hottest year on record, IMD data shows](https://dailypioneer.com/india/2026-indias-hottest-year-on-record-imd-data-shows) Secondarychecked 1 January 2027
+
+ReviewRecord last reviewed 1 January 2027. Next review due 1 April 2027.
 
 22 December 2026IndiaFinding
 
@@ -354,7 +374,7 @@ Copernicus Climate Change Service (ECMWF) Global
 What to watchThe full-year figures for 2026, due from Copernicus and WMO on 14 January 2027.
 
 - [Copernicus Climate Change Service, 2026: November 2026: first month on record to exceed 2°C above pre-industrial levels](https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels) Originalchecked 26 December 2026
-- [World Meteorological Organization, 2026: Exceptional El Niño nears its peak, impacts will persist in 2027](https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027) Originalchecked 26 December 2026
+- [World Meteorological Organization, 2026: Exceptional El Niño nears its peak, impacts will persist in 2027](https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027) Originalchecked 1 January 2027
 
 ReviewRecord last reviewed 26 December 2026. Next review due 26 March 2027.
 
@@ -1319,7 +1339,7 @@ World Meteorological Organization Global [COP31 watch](https://commonshade.asia/
 
 What to watchEarly warnings and heat plans ready for the 2027 hot season, above all in Southeast Asia, where El Niño and warming broke records in April 2016.
 
-- [World Meteorological Organization, 2026: Exceptional El Niño nears its peak, impacts will persist in 2027](https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027) Originalchecked 26 December 2026
+- [World Meteorological Organization, 2026: Exceptional El Niño nears its peak, impacts will persist in 2027](https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027) Originalchecked 1 January 2027
 - [World Meteorological Organization, 2026: Record-breaking El Niño set to continue until at least March 2027](https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027) Originalchecked 11 December 2026
 - [NOAA Climate Prediction Center, 2026: ENSO Diagnostic Discussion, 10 December 2026](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf) Originalchecked 11 December 2026
 - [WMO, 2026: State of the climate in 2026 gives new meaning to phrase 'off the charts'](https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts) Originalchecked 2 December 2026

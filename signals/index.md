@@ -1,6 +1,6 @@
 Title: Signals: what is changing in the response to extreme heat
 Address: https://commonshade.asia/signals/
-Updated: 2026-12-31
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > What is changing in the response to extreme heat: policy, finance, research and implementation, so far mainly from South and Southeast Asia. See what has been announced, what has happened and what remains unproven.
@@ -9,7 +9,31 @@ Licence: CC BY 4.0
 
 What is changing in the response to extreme heat: policy, finance, research and implementation, so far mainly from South and Southeast Asia. See what has been announced, what has happened and what remains unproven.
 
-Last reviewed 26 December 2026. Sources last checked 26 December 2026. 95 records. A selection that passed a source check, not a census of the region. [How records are kept](#sg-method)
+Last reviewed 1 January 2027. Sources last checked 1 January 2027. 96 records. A selection that passed a source check, not a census of the region. [How records are kept](#sg-method)
+
+31 December 2026IndiaFinding
+
+### [India's weather service reports 2026 as the country's warmest year since 1901](#sig-india-warmest-year-2026)
+
+The India Meteorological Department (IMD) reported on 31 December 2026 that India's average air temperature over land was 0.67 °C above normal in 2026, the highest since its records began in 1901 and just ahead of 2024 at 0.65 °C. The five warmest years in the record have all come since 2009. Each season was warmer than normal, most of all October to December, at 0.87 °C above. The 2026 figures come from press reports of IMD's briefing, as its annual statement was not yet online; the earlier years are in IMD's statement for 2025, which compares with the 1991 to 2020 average. A yearly average does not show how many days or nights were dangerous, or who was exposed.
+
+Known here from secondary reports.
+
+Source[ETV Bharat (Press Trust of India), 31 December 2026: 2026 India's Warmest Year Since 1901: IMD](https://www.etvbharat.com/en/bharat/2026-india-warmest-year-since-1901-says-imd-enn26123106101)
+
+What to watch, sources and review
+
+India Meteorological Department India
+
+What to watchA finding, not a commitment: watch for IMD's own annual climate statement, and for its outlook for the 2027 hot season, which plans can use before the heat arrives.
+
+- [ETV Bharat (Press Trust of India), 31 December 2026: 2026 India's Warmest Year Since 1901: IMD](https://www.etvbharat.com/en/bharat/2026-india-warmest-year-since-1901-says-imd-enn26123106101) Secondarychecked 1 January 2027
+- [India Meteorological Department, 1 January 2026: Statement on the Climate of India during 2025 (the years before)](https://www.imdpune.gov.in/latestnews/statement_1_2026.pdf) Originalchecked 1 January 2027
+- [The Pioneer, 1 January 2027: 2026 India's hottest year on record, IMD data shows](https://dailypioneer.com/india/2026-indias-hottest-year-on-record-imd-data-shows) Secondarychecked 1 January 2027
+
+Explore on Common Shade[India](https://commonshade.asia/countries/india/)[Heat action plans](https://commonshade.asia/actions/#hap)[Anticipatory action](https://commonshade.asia/actions/#anticipatory)[Cool nights and support](https://commonshade.asia/actions/#coolnights)
+
+ReviewRecord last reviewed 1 January 2027. Sources last checked 1 January 2027. Next review due 1 April 2027. [What a review covers](#sg-method)
 
 22 December 2026IndiaFinding
 
@@ -375,35 +399,13 @@ Explore on Common Shade[Indonesia](https://commonshade.asia/countries/indonesia/
 
 ReviewRecord last reviewed 26 December 2026. Sources last checked 26 December 2026. Next review due 26 March 2027. [What a review covers](#sg-method)
 
-9 December 2026GlobalFinding
+Showing the 8 newest of 96 records. [See all 96 records on one page](https://commonshade.asia/signals/all/)
 
-### [November 2026 was the first month more than 2 °C above pre-industrial levels, Copernicus reports](#sig-copernicus-november-2026)
-
-The Copernicus Climate Change Service reported on 9 December 2026 that the global average surface air temperature in November was 2.05 °C above the 1850-1900 average for the month, the first month on record above 2 °C. One month is not a breach of the Paris Agreement, whose limits describe long-term averages, and a global average says little about any one place.
-
-Read in the original document.
-
-Source[Copernicus Climate Change Service, 2026: November 2026: first month on record to exceed 2°C above pre-industrial levels](https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels)
-
-What to watch, sources and review
-
-Copernicus Climate Change Service (ECMWF) Global
-
-What to watchThe full-year figures for 2026, due from Copernicus and WMO on 14 January 2027.
-
-- [Copernicus Climate Change Service, 2026: November 2026: first month on record to exceed 2°C above pre-industrial levels](https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels) Originalchecked 26 December 2026
-- [World Meteorological Organization, 2026: Exceptional El Niño nears its peak, impacts will persist in 2027](https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027) Originalchecked 26 December 2026
-
-Explore on Common Shade[Anticipatory action](https://commonshade.asia/actions/#anticipatory)
-
-ReviewRecord last reviewed 26 December 2026. Sources last checked 26 December 2026. Next review due 26 March 2027. [What a review covers](#sg-method)
-
-Showing the 8 newest of 95 records. [See all 95 records on one page](https://commonshade.asia/signals/all/)
-
-87 older records, by title
+88 older records, by title
 
 Newest first, with the date of the latest development. Each opens here with its evidence; without JavaScript, on the page of every record.
 
+- [November 2026 was the first month more than 2 °C above pre-industrial levels, Copernicus reports](https://commonshade.asia/signals/all/#sig-copernicus-november-2026) 9 December 2026
 - [Scientists plan to map Hyderabad's hottest localities in summer 2027](https://commonshade.asia/signals/all/#sig-hyderabad-heat-mapping-2027) 9 December 2026
 - [A study finds India's humid heat rising faster than dry heat](https://commonshade.asia/signals/all/#sig-india-humid-heat-study-2026) 8 December 2026
 - [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://commonshade.asia/signals/all/#sig-ilo-el-nino-jobs-asia-2026) 4 December 2026
@@ -544,8 +546,9 @@ More of the response to heat is being counted; the person most exposed is still 
 
 Steps dated in the last 45 days, newest first: when each happened, not when Common Shade added it. Each links to its record, with the evidence behind it. The window moves every day.
 
-21 dated steps, newest 22 December 2026
+20 dated steps, newest 31 December 2026
 
+- 31 December 2026New finding[India's weather service reports 2026 as the country's warmest year since 1901](#sig-india-warmest-year-2026)
 - 22 December 2026New finding[About 61% of India's mapped health facilities sent in heat illness data in 2026](#sig-india-heat-illness-reporting-2026)
 - 19 December 2026Announced[A dashboard that joins extreme heat warnings to early action](#sig-indonesia-heat-warning-dashboard-2026--d-dashboard--m-launched)Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard
 - 17 December 2026Funding committed[A US$45 million package for microloans and weather insurance for women borrowers](#sig-adb-kashf-climate-insurance-2026--d-package--m-signed)ADB and Kashf Foundation sign a loan package that includes a pilot of weather insurance for women borrowers
@@ -565,8 +568,6 @@ Steps dated in the last 45 days, newest first: when each happened, not when Comm
 - 22 November 2026Adopted[A rule letting the Adaptation Fund receive a share of carbon-market proceeds](#sig-cop31-adaptation-fund-2026--d-proceeds--m-adopted)COP31 lets the Adaptation Fund receive a share of carbon-market proceeds
 - 22 November 2026Adopted[A task force to refine the adaptation indicators](#sig-belem-adaptation-indicators-2025--d-taskforce--m-tf-adopted)59 Belém Adaptation Indicators to measure progress on adaptation
 - 18 November 2026Delivered[A pilot assessing heat stress risks at garment factories](#sig-accord-heat-stress-pilot-2026--d-pilot--m-pilot)The International Accord pilots heat stress assessments at garment factories
-- 16 November 2026Funding announced[More than US$20 million in new support for the Cool Coalition's work on the Global Cooling Pledge](#sig-cop31-cooling-ministerial-2026--d-support--m-pledged)Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial
-- 16 November 2026Announced[A country-led, voluntary roadmap on heat resilience and sustainable cooling](#sig-cop31-cooling-ministerial-2026--d-roadmap--m-backed)Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial
 
 ### Coming up
 
@@ -578,7 +579,7 @@ Where the commitments stand
 
 ## From promise to proof, deliverable by deliverable
 
-Of 67 deliverables in 53 commitments tracked here, among 95 records in all (53 commitments, 2 gatherings, 31 findings, 9 guidances). This is a selection of developments the site has checked, not a census of the region.
+Of 67 deliverables in 53 commitments tracked here, among 96 records in all (53 commitments, 2 gatherings, 32 findings, 9 guidances). This is a selection of developments the site has checked, not a census of the region.
 
 - 19
 **Announced** Said in public. A weak signal on its own: announcements happen whether or not anything follows. 6 of these rest on secondary reports only.
@@ -603,7 +604,7 @@ Records tracked here for each place, in alphabetical order, and when the weekly 
 
 - [8 Bangladesh](https://commonshade.asia/signals/?place=bangladesh#records)Searched 21 December 2026
 - [3 Cambodia](https://commonshade.asia/signals/?place=cambodia#records)Searched 21 December 2026
-- [29 India](https://commonshade.asia/signals/?place=india#records)Searched 21 December 2026
+- [30 India](https://commonshade.asia/signals/?place=india#records)Searched 21 December 2026
 - [6 Indonesia](https://commonshade.asia/signals/?place=indonesia#records)Searched 21 December 2026
 - [0 Lao PDR](https://commonshade.asia/signals/?place=lao#records)Searched 21 December 2026
 - [1 Malaysia](https://commonshade.asia/signals/?place=malaysia#records)Searched 21 December 2026
@@ -637,7 +638,7 @@ El Niño watch
 
 **Next scheduled bulletin**: 14 January 2027
 
-**What changed?** Since NOAA's discussion of 12 November 2026, the outlook holds with small shifts: NOAA's discussion of 10 December 2026 keeps the El Niño Advisory and a strong-to-very strong El Niño through January to March 2027, now a greater than 81% chance (79% in November). Its chance of a historic event fell from about 60% to 1 in 4 for November 2026 to January 2027, and November's Niño-3.4 value (+2.3 °C) was slightly below October's while the easternmost Pacific kept warming. WMO's updates of 3 December 2026 give a near-100% likelihood of El Niño conditions through March 2027.
+**What changed?** Since NOAA's discussion of 10 December 2026, the outlook holds: a strong-to-very strong El Niño through January to March 2027, then weakening. What is new is the timing and the Indian Ocean. WMO expects the peak around January 2027, and ASMC says the index has reached or is nearing its peak. The Indian Ocean Dipole, positive in late 2026, is neutral in IMD's reading of 31 December 2026. NOAA's next discussion is due on 14 January 2027.
 
 **Climate change and this event.** A peer-reviewed study published on 1 December 2026 in Environmental Research Letters estimates that human-caused climate change made an El Niño as strong as the one forecast for 2026/27 about 6.5 times more likely (3.2 to 17.8 times across the models used), and 0.61 °C stronger than a comparably rare event in a pre-industrial climate. It measures the event on the relative Niño 3.4 index, which forecasting agencies use operationally and which takes out the background warming of the tropical oceans, so that events in different climates can be compared; the forecasts it uses put the peak at 3.23 °C on that index (2.55 to 3.73 °C), above the 1982/83 record in 80% of ensemble members. Independent scientists quoted by Carbon Brief caution that the headline conclusions are stated too confidently, partly because the result leans on forecasts from models known to be flawed in many ways.
 
@@ -663,7 +664,7 @@ A Pacific probability is not any town's chance of a heatwave, a water shortage o
 
 This panel reflects NOAA Climate Prediction Center's discussion of 10 December 2026. The next discussion is scheduled for 14 January 2027.
 
-[NOAA's discussion](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml) · [NOAA's ENSO probabilities](https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/) · [Bureau of Meteorology's update](https://www.bom.gov.au/climate/enso/) · [ASMC's El Niño status](https://asmc.asean.org/asmc-el-nino/) · [IMD's winter outlook](https://mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf) · [IMD's ENSO and IOD bulletin](https://mausam.imd.gov.in/ClimateInformation/imdweb/CLIMATE_FCST/Bulletin/ENSO_IOD_Update_Bulletin.pdf) · [WMO's seasonal update](https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027) · [ASMC's regional outlook](https://asmc.asean.org/asmc-seasonal-outlook/) · [El Niño and heat in Asia, explained](https://commonshade.asia/el-nino/) · [Printable briefing (A4)](https://commonshade.asia/print/el-nino-briefing/)
+[NOAA's discussion](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml) · [NOAA's ENSO probabilities](https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/) · [Bureau of Meteorology's update](https://www.bom.gov.au/climate/enso/) · [ASMC's El Niño status](https://asmc.asean.org/asmc-el-nino/) · [IMD's outlook of 31 December](https://www.imdpune.gov.in/latestnews/PR_1_2027.pdf) · [WMO's seasonal update](https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-jfm2027) · [PAGASA's advisory](https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/climate/elninolanina/ENSO_Advi7.pdf) · [ASMC's regional outlook](https://asmc.asean.org/asmc-seasonal-outlook/) · [El Niño and heat in Asia, explained](https://commonshade.asia/el-nino/) · [Printable briefing (A4)](https://commonshade.asia/print/el-nino-briefing/)
 
 A hot, dry season can strain water, power, work, schools and care at once, in the same households. [How these pathways connect](https://commonshade.asia/el-nino/#daily), and why the outlook alone cannot say which matters where.
 

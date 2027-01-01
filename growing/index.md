@@ -1,6 +1,6 @@
 Title: Watch Common Shade grow
 Address: https://commonshade.asia/growing/
-Updated: 2026-12-31
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > See what we are learning, what is changing, and how it connects to protection from extreme heat. 215 changes recorded since 23 October 2026, with what it took to add each one.
@@ -11,7 +11,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-215 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,172 works the commons draws on carry a publication date, and 806 are still being dated.
+215 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,173 works the commons draws on carry a publication date, and 805 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -2972,14 +2972,14 @@ Why it matters our readingOne search for jobs, individual consultancies, fellows
 - Heat action plans
 - Cool by design
 
-ReviewAll 367 heat network organisations were attempted: 204 had their opportunity pages read, 40 refused automated reading, 33 did not respond and 90 need a person to look. Leads from 32 organisations were reviewed by hand. Fifteen new listings were checked against their official pages and all passed; no organisation was contacted.. 131 checked · 116 confirmed · 16 not confirmed, each recorded.
+ReviewAll 367 heat network organisations were attempted: 204 had their opportunity pages read, 40 refused automated reading, 33 did not respond and 90 need a person to look. Leads from 32 organisations were reviewed by hand. Fifteen new listings were checked against their official pages and all passed; no organisation was contacted.. 131 checked · 112 confirmed · 20 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** Where can someone contribute to heat resilience, and what is genuinely open to them now?
 - **The search.** 131 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 116 confirmed, and 16 could not be (6 blocked automated reading, 5 did not respond, 5 did not show the expected text).
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 112 confirmed, and 20 could not be (7 blocked automated reading, 3 did not respond, 10 did not show the expected text).
 
 - **What is still open.** Organisations whose opportunity pages need a login, JavaScript or a person to read; national-language listings; government procurement portals; an approved app name for ReliefWeb jobs.
 
@@ -3425,15 +3425,15 @@ What the source says quoted“submissions may be made at any time”
 - Heat action plans
 - Anticipatory action
 
-ReviewFifty-seven sources staged and checked, plus the 22 programme pages from the October research. Records whose key facts were not found stay held back; several secondary listings were corrected by the official pages, including a call listed as open that its funder shows as closed, and a tender deadline a week later than reported elsewhere.. 131 checked · 116 confirmed · 16 not confirmed, each recorded.
+ReviewFifty-seven sources staged and checked, plus the 22 programme pages from the October research. Records whose key facts were not found stay held back; several secondary listings were corrected by the official pages, including a call listed as open that its funder shows as closed, and a tender deadline a week later than reported elsewhere.. 131 checked · 112 confirmed · 20 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** Who funds work on extreme heat in South and Southeast Asia, which calls are open, who can apply, and where are the jobs?
 - **The search.** 131 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 116 confirmed, and 16 could not be (6 blocked automated reading, 5 did not respond, 5 did not show the expected text).
-- **What we set aside.** 36 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 112 confirmed, and 20 could not be (7 blocked automated reading, 3 did not respond, 10 did not show the expected text).
+- **What we set aside.** 42 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** More verified current calls and jobs, especially in national languages and from national schemes; funding for recurring delivery, worker organisations and locally led work; ReliefWeb jobs once its app name is approved.
 
@@ -5946,21 +5946,9 @@ Select a change in the canopy, or choose "Show in the canopy" on any update.
 
 Common Shade began gathering in October 2026. The work it draws on is much older, so this timeline dates each piece by when it was published, not when it was added. A date is shown only as precisely as its evidence allows: a record's own date, a date in its link, or the year in its label.
 
-- Before 2024
+- Before 2025
 
-483 works published before 2024 form the roots the commons stands on.
-
-- Evidence210
-- Experience25
-- Practical measures103
-- Institutions and plans64
-- Financing81
-
-- 2024
-
-205 works published, 98 of them with a known month; 688 in all by the end of the year. 25 of the verified Indian heat action plans carry this year.
-
-Steps toward protection this year: [Nepal adopts a national plan of action on heat waves](https://commonshade.asia/atlas/); [Thane plans ward by ward](https://commonshade.asia/atlas/); [Tamil Nadu builds a state-wide heat network](https://commonshade.asia/atlas/).
+688 works published before 2025 form the roots the commons stands on.
 
 - Evidence290
 - Experience50
@@ -5980,19 +5968,29 @@ Steps toward protection this year: [Delhi launches its 2025 Heat Action Plan](ht
 - Institutions and plans117
 - Financing173
 
-- 2026 so far
+- 2026
 
-262 works published, 153 of them with a known month; 1,172 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
+260 works published, 152 of them with a known month; 1,170 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Bangkok opens 304 cooling centres](https://commonshade.asia/atlas/); [The first Global Heat Forum, in Bangkok](https://commonshade.asia/atlas/).
 
 - Evidence434
 - Experience111
-- Practical measures261
+- Practical measures260
+- Institutions and plans136
+- Financing229
+
+- 2027 so far
+
+3 works published; 1,173 in all by the end of the year.
+
+- Evidence434
+- Experience111
+- Practical measures262
 - Institutions and plans136
 - Financing230
 
-Not yet dated: 806 works whose records carry no date, and 25 known only to have been online by a certain date. 496 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.
+Not yet dated: 805 works whose records carry no date, and 25 known only to have been online by a certain date. 496 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.
 
 ## What we've revised
 

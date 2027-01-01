@@ -1,6 +1,6 @@
 Title: El Niño and heat in Asia | Common Shade one-pager
 Address: https://commonshade.asia/print/el-nino-briefing/
-Updated: 2026-12-11
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > How a change in the Pacific affects rainfall, heat and the choices available to people.
@@ -26,7 +26,7 @@ BulletinNOAA Climate Prediction Center, ENSO Diagnostic Discussion, issued 10 De
 
 ObservedDuring November El Niño continued to strengthen in the eastern equatorial Pacific: the easternmost Niño-3 and Niño-1+2 indices rose to +3.6 °C and +5.0 °C, while the Niño-3.4 index was at +2.3 °C, a slight decrease from the month before. Suppressed conditions continued over Indonesia. NOAA's monthly review of conditions in the tropical Pacific. The +2.3 °C Niño-3.4 figure is November's value as NOAA reports it, not the three-month RONI used to classify events.
 
-What changedSince NOAA's discussion of 12 November 2026, the outlook holds with small shifts; the next discussion is due 14 January 2027.
+What changedSince NOAA's discussion of 10 December 2026, the outlook holds; the next discussion is due 14 January 2027.
 
 ## ENSO phase odds (NOAA Climate Prediction Center, December 2026)
 
@@ -61,11 +61,11 @@ Our readingThe odds favour El Niño persisting into the start of the hot season 
 - NOAA ENSO Diagnostic Discussion, 10 December 2026. [cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml)
 - NOAA, archived copy of that discussion. [cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf)
 - NOAA ENSO probabilities (RONI), December 2026. [cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities](https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/)
-- Bureau of Meteorology: Climate driver update: ENSO and the Indian Ocean, November 2026. [bom.gov.au/climate/enso](https://www.bom.gov.au/climate/enso/)
-- ASMC: Regional Climate: El Niño / La Niña, 20 November 2026. [asmc.asean.org/asmc-el-nino](https://asmc.asean.org/asmc-el-nino/)
-- IMD: Seasonal outlook for the winter season (December 2026 to February 2027), press release, 30 November 2026. [mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf](https://mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf)
-- IMD: ENSO and IOD Bulletin, October 2026. [mausam.imd.gov.in/ClimateInformation/imdweb/CLIMATE_FCST/Bulletin/ENSO_IOD_Update_Bulletin.pdf](https://mausam.imd.gov.in/ClimateInformation/imdweb/CLIMATE_FCST/Bulletin/ENSO_IOD_Update_Bulletin.pdf)
-- WMO: Global Seasonal Climate Update for December 2026 to February 2027, 3 December 2026. [wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027](https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027)
+- Bureau of Meteorology: Climate driver update: ENSO and the Indian Ocean, 22 December 2026. [bom.gov.au/climate/enso](https://www.bom.gov.au/climate/enso/)
+- ASMC: Regional Climate: El Niño / La Niña, 18 December 2026. [asmc.asean.org/asmc-el-nino](https://asmc.asean.org/asmc-el-nino/)
+- IMD: Rainfall outlook for January to March 2027, with rainfall and temperature for January 2027, 31 December 2026. [imdpune.gov.in/latestnews/PR_1_2027.pdf](https://www.imdpune.gov.in/latestnews/PR_1_2027.pdf)
+- WMO: Global Seasonal Climate Update for January to March 2027, 22 December 2026. [wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-jfm2027](https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-jfm2027)
+- PAGASA: El Niño Advisory No. 7, 7 December 2026. [pubfiles.pagasa.dost.gov.ph/pagasaweb/files/climate/elninolanina/ENSO_Advi7.pdf](https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/climate/elninolanina/ENSO_Advi7.pdf)
 
 **Common Shade** · A living map of extreme heat, updated as the evidence grows. Live page: commonshade.asia/el-nino
 

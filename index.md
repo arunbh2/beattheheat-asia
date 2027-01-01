@@ -1,6 +1,6 @@
 Title: Common Shade · Understanding extreme heat, an open evidence platform
 Address: https://commonshade.asia/
-Updated: 2026-12-31
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps.
@@ -28,7 +28,7 @@ Follow one consequence
 - [25Cities](https://commonshade.asia/story/#lost)
 - [151Solutions](https://commonshade.asia/solutions/)
 - [223Studies](https://commonshade.asia/evidence-map/)
-- [2,725Sources](https://commonshade.asia/sources/)
+- [2,734Sources](https://commonshade.asia/sources/)
 
 All 10 systems and how to read the map
 
@@ -212,11 +212,11 @@ One open evidence base, built source by source. Every figure opens its collectio
 
 ### The evidence
 
-- [2,725sourcescited, every one listed](https://commonshade.asia/sources/)
+- [2,734sourcescited, every one listed](https://commonshade.asia/sources/)
 - [223studies gradedcycle by cycle, on the evidence map](https://commonshade.asia/evidence-map/)
 - [66learning questionsnobody has answered yet](https://commonshade.asia/evidence-map/#questions)
 - [397report referencesthe Lancet Countdown 2026, in plain language](https://commonshade.asia/lancet-countdown-2026/)
-- [291news headlinesand 71 articles studied for how heat is reported](https://commonshade.asia/news/)
+- [296news headlinesand 71 articles studied for how heat is reported](https://commonshade.asia/news/)
 
 ### What helps
 
@@ -248,16 +248,16 @@ Studies on the evidence map, by kind, from each study's own description. It grad
 
 Source: Common Shade evidence map. [Download the studies (CSV)](https://commonshade.asia/evidence-map/studies.csv) · [Open the evidence map](https://commonshade.asia/evidence-map/)
 
-### 2,449 of 3,646 records put through the word-for-word check passed it
+### 2,458 of 3,658 records put through the word-for-word check passed it
 
 A record is one page or document read for the exact words a claim would rest on, whether or not the site came to use it. A page that only opened is not evidence.
 
-- Every word was found**2,449****
-- Not every word found, or the page could not be opened**1,197****
+- Every word was found**2,458****
+- Not every word found, or the page could not be opened**1,200****
 
 Lines resting on words not found stay off the pages until their source passes.
 
-Counted separately: 2,725 sources are cited across the site. Some of them predate this check, and some records in it were never cited.
+Counted separately: 2,734 sources are cited across the site. Some of them predate this check, and some records in it were never cited.
 
 [How Common Shade checks a claim](https://commonshade.asia/approach/)
 

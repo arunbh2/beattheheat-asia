@@ -1,6 +1,6 @@
 {
  "about": "Heat Opportunities (Common Shade): every published listing, with its status as of the build. Statuses change with the clock; recompute from deadlines with opportunities/hub-core.js. Read the official listing before applying.",
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "items": [
   {
    "id": "car-hghi-burke-climate-2027",
@@ -63,7 +63,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -159,7 +159,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -265,7 +265,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -371,7 +371,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -481,7 +481,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -583,7 +583,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -712,7 +712,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -835,7 +835,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -947,7 +947,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1052,7 +1052,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1173,7 +1173,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1293,7 +1293,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1412,7 +1412,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1530,7 +1530,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1628,7 +1628,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1712,7 +1712,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1798,7 +1798,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1885,7 +1885,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1949,7 +1949,7 @@
    "rel_why": "Designs healthcare buildings for underserved communities; the listing asks for assessments of thermal comfort in existing facilities, one of several building needs it names.",
    "rel_evidence": {
     "text": "thermal comfort",
-    "confirmed": null
+    "confirmed": true
    },
    "summary": "Research, design and implementation support for healthcare buildings in underserved areas, including assessments of thermal comfort, daylight, ventilation and energy access in existing facilities.",
    "themes": [
@@ -1989,9 +1989,9 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-22",
-    "ok": false,
-    "confirmed": false,
+    "checked": "2027-01-01",
+    "ok": true,
+    "confirmed": true,
     "by_owner": false
    },
    "sources": [
@@ -2020,7 +2020,7 @@
    "network_name": "SELCO Foundation",
    "programme_name": "",
    "lifecycle": "unknown",
-   "verification": "unavailable",
+   "verification": "verified",
    "verified_open": false,
    "url": "https://commonshade.asia/opportunities/car-selco-architect-be-health/"
   },
@@ -2073,7 +2073,7 @@
    "duplicates": [],
    "conflict": "Published deadlines for this topic differ between sources (17 February 2027 and 13 April 2027); check the Funding and Tenders portal.",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2170,7 +2170,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2256,7 +2256,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2325,7 +2325,7 @@
    "deadline": null,
    "deadlines": [],
    "deadline_history": [],
-   "stated_status": "open",
+   "stated_status": "",
    "rolling": false,
    "until_filled": false,
    "withdrawn": false,
@@ -2341,8 +2341,8 @@
    "conflict": "",
    "check": {
     "checked": "2026-12-26",
-    "ok": true,
-    "confirmed": true,
+    "ok": false,
+    "confirmed": false,
     "by_owner": false
    },
    "sources": [
@@ -2370,9 +2370,9 @@
    "amount": null,
    "network_name": "",
    "programme_name": "",
-   "lifecycle": "open",
-   "verification": "verified",
-   "verified_open": true,
+   "lifecycle": "unknown",
+   "verification": "unavailable",
+   "verified_open": false,
    "url": "https://commonshade.asia/opportunities/car-nus-hrpc-programme-manager/"
   },
   {
@@ -2424,7 +2424,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2508,7 +2508,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2577,7 +2577,7 @@
    "deadline": null,
    "deadlines": [],
    "deadline_history": [],
-   "stated_status": "open",
+   "stated_status": "",
    "rolling": false,
    "until_filled": false,
    "withdrawn": false,
@@ -2593,8 +2593,8 @@
    "conflict": "",
    "check": {
     "checked": "2026-12-26",
-    "ok": true,
-    "confirmed": true,
+    "ok": false,
+    "confirmed": false,
     "by_owner": false
    },
    "sources": [
@@ -2622,9 +2622,9 @@
    "amount": null,
    "network_name": "",
    "programme_name": "",
-   "lifecycle": "open",
-   "verification": "verified",
-   "verified_open": true,
+   "lifecycle": "unknown",
+   "verification": "unavailable",
+   "verified_open": false,
    "url": "https://commonshade.asia/opportunities/car-nus-microclimate-ra-33562/"
   },
   {
@@ -2661,7 +2661,7 @@
    "deadline": null,
    "deadlines": [],
    "deadline_history": [],
-   "stated_status": "open",
+   "stated_status": "",
    "rolling": false,
    "until_filled": false,
    "withdrawn": false,
@@ -2677,8 +2677,8 @@
    "conflict": "",
    "check": {
     "checked": "2026-12-26",
-    "ok": true,
-    "confirmed": true,
+    "ok": false,
+    "confirmed": false,
     "by_owner": false
    },
    "sources": [
@@ -2706,9 +2706,9 @@
    "amount": null,
    "network_name": "",
    "programme_name": "",
-   "lifecycle": "open",
-   "verification": "verified",
-   "verified_open": true,
+   "lifecycle": "unknown",
+   "verification": "unavailable",
+   "verified_open": false,
    "url": "https://commonshade.asia/opportunities/car-nus-thermal-sensing-engineer/"
   },
   {
@@ -2760,7 +2760,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2829,7 +2829,7 @@
    "deadline": null,
    "deadlines": [],
    "deadline_history": [],
-   "stated_status": "open",
+   "stated_status": "",
    "rolling": false,
    "until_filled": false,
    "withdrawn": false,
@@ -2845,8 +2845,8 @@
    "conflict": "",
    "check": {
     "checked": "2026-12-26",
-    "ok": true,
-    "confirmed": true,
+    "ok": false,
+    "confirmed": false,
     "by_owner": false
    },
    "sources": [
@@ -2874,9 +2874,9 @@
    "amount": null,
    "network_name": "",
    "programme_name": "",
-   "lifecycle": "open",
-   "verification": "verified",
-   "verified_open": true,
+   "lifecycle": "unknown",
+   "verification": "unavailable",
+   "verified_open": false,
    "url": "https://commonshade.asia/opportunities/car-nus-microclimate-rf/"
   },
   {
@@ -3828,7 +3828,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -4046,7 +4046,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -4350,7 +4350,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -5135,7 +5135,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -5249,7 +5249,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -5352,7 +5352,7 @@
    "duplicates": [],
    "conflict": "The IKI page lists Medium Grants 2026 as closed; secondary listings gave a deadline of 12 January 2027. The official page is followed here.",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -5461,7 +5461,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "ok": true,
     "confirmed": true,
     "by_owner": false

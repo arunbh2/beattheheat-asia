@@ -1,6 +1,6 @@
 // Common Shade: the current El Niño outlook, one record for every page that shows it: the El Niño watch on /signals/,
 // /el-nino/, /el-nino-and-cities/ and the printable briefing (/print/el-nino-briefing/). The data is data/site/enso-outlook.json.
-// Every entry names claims in research/2026-11/enso-asia/claims.json or research/2026-11/enso-update/claims.json, and load()
+// Every entry names claims in one of the BATCHES below (claims.json in each research folder), and load()
 // stops the build, naming the claim, unless the GitHub source check confirmed it. An ENSO outlook is a finding, never a
 // commitment: nothing here touches the Signals ladder.
 // Four kinds of statement are kept apart on every page: what was OBSERVED (and over which period), what the issuer FORECASTS
@@ -11,7 +11,7 @@
 // source details and metadata only, and the build date is never used as a verification date.
 "use strict";
 const fs = require("fs"), path = require("path");
-const ROOT = path.join(__dirname, ".."), BATCHES = ["enso-asia", "enso-update"].map(b => path.join(ROOT, "research", "2026-11", b));
+const ROOT = path.join(__dirname, ".."), BATCHES = ["2026-11/enso-asia", "2026-11/enso-update", "2027-01/india-2026-enso"].map(b => path.join(ROOT, "research", ...b.split("/")));
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const date = d => { const [y, m, day] = String(d).split("-"); return day ? `${+day} ${MONTHS[+m - 1]} ${y}` : m ? `${MONTHS[+m - 1]} ${y}` : y; };
 const read = f => JSON.parse(fs.readFileSync(f, "utf8"));
@@ -29,7 +29,7 @@ function load() {
     if (fs.existsSync(path.join(b, "confirmed.json"))) for (const x of read(path.join(b, "confirmed.json"))) OK[x.id] = x;
   }
   const missing = claimsOf(O).filter(id => !OK[id]);
-  if (missing.length) throw new Error(`enso-outlook: claim ${missing.join(", ")} has not passed the source check (research/2026-11/enso-asia or enso-update, confirmed.json)`);
+  if (missing.length) throw new Error(`enso-outlook: claim ${missing.join(", ")} has not passed the source check (${BATCHES.map(b => path.relative(ROOT, b)).join(", ")}: confirmed.json)`);
   const problems = validate(O);
   if (problems.length) throw new Error(`enso-outlook: ${problems.join("; ")} (data/site/enso-outlook.json)`);
   const SRC = Object.fromEntries(C.sources.map(s => [s.key, s]));

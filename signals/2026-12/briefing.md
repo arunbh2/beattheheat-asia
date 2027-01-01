@@ -1,6 +1,6 @@
 # December 2026 heat briefing
 
-Common Shade, Signals. December so far: 1 to 25 December 2026. Sources last checked 26 December 2026. The month is still open. It is closed only after a last search for late publications and corrections.
+Common Shade, Signals. December so far: 1 to 25 December 2026. Sources last checked 26 December 2026. The month has ended. A last search for late publications and corrections has not been recorded yet.
 
 Singapore's heat rules for outdoor work took effect on 1 December. In Dhaka, Makassar and the Philippines, preparation for the 2027 hot season began. What a worker, a pupil or a patient will notice is still to be shown.
 

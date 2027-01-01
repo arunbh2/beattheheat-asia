@@ -15,7 +15,7 @@ heatwaves,10,0,10,0,10,10,0,0,0,10,2,a6b271155e4b79fb
 hap_archive,147,0,147,0,147,85,48,14,0,85,115,1b822059b8d6a0c7
 worked_examples,5,0,5,0,5,0,2,3,0,0,2,c3097631c3b1dd12
 organisations,389,0,389,0,389,148,51,190,0,148,51,d977a37546ebeb83
-funding_organisations,38,0,38,0,38,38,0,0,0,38,0,63f4aa26f4c9e65c
+funding_organisations,38,0,38,0,38,38,0,0,0,38,0,6d86c421b6821ff9
 funding_programmes,32,0,32,0,32,27,0,5,0,28,2,1ec104124299ecda
 opportunities,28,0,28,0,28,9,5,14,0,9,7,10b2b326fd7b5547
 insurance_products,52,4,48,0,48,45,1,2,0,90,46,c9669f50630ec50a
@@ -26,7 +26,7 @@ heat_economy_flows,97,0,97,0,97,78,6,13,0,102,45,3ff74b9f236905f1
 protections,11,0,11,0,11,0,1,10,0,0,2,fc2f815440069aa4
 heat_tools,43,0,43,0,43,16,7,20,0,19,9,f7192e74e5b07a24
 learning_questions,65,0,65,0,65,0,0,65,0,0,0,f06ca2477dae6cfa
-signals,95,0,95,0,95,45,17,33,0,45,33,77ff0ceea05c7bd0
+signals,96,0,96,0,96,45,17,34,0,45,33,c8ce231906402ad7
 at_risk,10,0,10,0,10,8,2,0,0,8,4,94e758f88ee4d6bb
 glossary,96,0,96,0,96,42,11,43,0,53,21,1650e9f9888d73c2
 equity_people,10,0,10,0,10,10,0,0,0,11,0,bcf0161ddc8c802a

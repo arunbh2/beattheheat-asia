@@ -17,6 +17,20 @@
  ],
  "records": [
   {
+   "id": "sig-india-warmest-year-2026",
+   "title": "India's weather service reports 2026 as the country's warmest year since 1901",
+   "kind": "Finding",
+   "who": "India Meteorological Department",
+   "where": "India",
+   "places": "india",
+   "latest_development": "2026-12-31",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-04-01",
+   "url": "https://commonshade.asia/signals/#sig-india-warmest-year-2026"
+  },
+  {
    "id": "sig-india-heat-illness-reporting-2026",
    "title": "About 61% of India's mapped health facilities sent in heat illness data in 2026",
    "kind": "Finding",

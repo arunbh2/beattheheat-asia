@@ -1,12 +1,12 @@
 // Common Shade: the words of /el-nino/ ("El Niño and heat in Asia"), shared by the page (tools/build-el-nino-explainer.js),
 // its print briefing (/print/el-nino-briefing/), its Markdown twin and llms-full.txt. Every passage names the claims it rests on
-// (ids in research/2026-11/enso-asia/claims.json, or the cities batch for the two India studies); the build stops, naming
+// (ids in the batches tools/enso-outlook.js reads, or the cities batch for the two India studies); the build stops, naming
 // the claim, unless it passed the source check. The current outlook is not written here: it comes from the shared record
 // (tools/enso-outlook.js), so this page and the El Niño watch on /signals/ always show the same bulletin.
 // Voice: no "should" or "must", no em dashes, no individuals named; probabilities always carry their outcome and period.
 "use strict";
 // the sentences that repeat across the El Niño pages come from the shared record, in one wording (tools/enso-outlook.js)
-const EO = require("./enso-outlook.js"), F = EO.facts();
+const EO = require("./enso-outlook.js"), F = EO.facts(), IR = require("./india-heat-record-text.js");
 const SLUG = "el-nino";
 const TITLE = "El Niño and heat in Asia";
 const SUB = "How a change in the Pacific affects rainfall, heat and the choices available to people.";
@@ -52,7 +52,7 @@ const ASIA = [
   { h: "Connections over distance", p: ["When the area of rising air over the Pacific shifts, the large circulation that links it to the rest of the tropics shifts too. Scientists call these long-distance links teleconnections. In everyday terms, a change in where the Pacific rains can change where air sinks and skies stay clear thousands of kilometres away, including over parts of Asia."], claims: ["e-mech-nino", "e-wmo-coupling", "e-telecon"] },
   { h: "From rain and cloud to heat", p: ["Rainfall and temperature move together in much of the region: Southeast Asia's regional centre describes opposite rainfall, and consequently temperature, conditions in La Niña years to those in El Niño years. Where rain is scarcer than usual, the same season can also run hotter."], claims: ["e-asmc-temp", "e-asmc-typical"] },
   { h: "Season, place and other drivers", p: ["The same El Niño can matter a great deal in one season and little in another. Over Southeast Asia, its drying effect is typically stronger over the southern and eastern parts of the region from June to October, and over most of the Maritime Continent from September to November. India's Ministry of Earth Sciences notes that the Indian Ocean Dipole, the Madden-Julian Oscillation and regional ocean-atmosphere interactions also shape the monsoon. No two El Niño events produce identical impacts, and outcomes depend on the pattern of Pacific warming, the timing and other climate drivers."], claims: ["e-asmc-typical", "e-india", "e-wmo-limits"] },
-  { h: "Peak and effects at different times", p: ["An event's peak in the Pacific and its effects in a region need not coincide. This year's El Niño is forecast to peak around the end of 2026, while India's heatwave season runs mainly from April to June. Effects arrive through each region's own seasonal cycle, so there is no single delay that applies everywhere."], claims: ["e-wmo-gscu", "e-wmo-limits", "c-rohini"] }
+  { h: "Peak and effects at different times", p: ["An event's peak in the Pacific and its effects in a region need not coincide. This El Niño is forecast to peak around January 2027, while India's heatwave season runs mainly from April to June. Effects arrive through each region's own seasonal cycle, so there is no single delay that applies everywhere."], claims: ["j-wmo-peak", "e-wmo-limits", "c-rohini"] }
 ];
 
 // five regions, each kept to what its own sources show; historical patterns are kept apart from this season's outlook
@@ -60,8 +60,8 @@ const REGIONS = [
   { id: "india", name: "India and the South Asian monsoon",
     typical: "El Niño has historically been associated with weaker summer monsoon rainfall over parts of India, but it is not the only influence: the Indian Ocean Dipole and the Madden-Julian Oscillation matter too. In India's records for 1961 to 2013, most years with above-normal heatwave activity in April to June followed El Niño events.",
     typicalClaims: ["e-india", "c-rohini"],
-    now: "India's Ministry of Earth Sciences reported in August 2026 that INCOIS assessed El Niño as likely to persist from June 2026 to February 2027, with probabilities of 70 to 90 per cent. IMD's ENSO and IOD bulletin for October 2026 indicates a high likelihood of strong-to-very strong El Niño conditions persisting through January to March 2027, with neutral Indian Ocean Dipole conditions. IMD releases its seasonal outlooks for the hot season between March and May.",
-    nowClaims: ["e-india", "u-imd-oct", "c-imd-outlooks"],
+    now: "IMD said on 31 December 2026 that very strong El Niño conditions are likely to continue through January to March 2027 and then gradually weaken, with the Indian Ocean Dipole neutral. This comes after a warm year. " + IR.RECORD.text + " " + IR.RECORD.basis + " The reports used here do not separate El Niño's part from long-term warming, and a national yearly average says nothing about one district's summer. IMD releases its seasonal outlooks for the hot season between March and May.",
+    nowClaims: ["j-imd-enso", "j-imd-iod", ...IR.RECORD.claims, "c-imd-outlooks"], more: ["/countries/india/#heat_context", "IMD's January outlook for India, with its exceptions"],
     cannot: "An India-wide pattern does not give the outlook for one district or city, and the monsoon relationship does not carry over to all of South Asia.",
     service: ["India Meteorological Department", "https://mausam.imd.gov.in/"],
     question: "Which wards and services had the most heat-related problems in the last hot season, and are their repairs funded before March?" },
@@ -76,24 +76,24 @@ const REGIONS = [
   { id: "mainland", name: "Mainland Southeast Asia",
     typical: "El Niño typically brings drier-than-average conditions to Southeast Asia, with the effect usually stronger over the southern and eastern parts of the region from June to October, and more pronounced in moderate or strong events.",
     typicalClaims: ["e-asmc-typical"],
-    now: "ASMC's seasonal forecast of 5 November 2026 predicts below-normal rainfall over southeastern mainland Southeast Asia for November 2026 to January 2027, and above-normal temperature over the ASEAN region. Towards the end of the year the northern ASEAN region enters its dry season, with a possible rise in hotspots and haze.",
-    nowClaims: ["e-asmc-outlook", "e-asmc-haze"],
+    now: "ASMC's seasonal forecast of 2 December 2026 predicts below-normal rainfall over southeastern mainland Southeast Asia for December 2026 to February 2027, and above-normal temperature over the ASEAN region. The northern ASEAN region is entering its dry season, when hotspots and haze are more likely. WMO says drier and warmer conditions in Southeast Asia could add to water shortages and heat exposure in January to March 2027.",
+    nowClaims: ["j-asmc-djf", "j-asmc-haze", "j-wmo-sea"],
     cannot: "A regional tercile forecast does not give any one province's rainfall, and the northern and southern parts of the mainland have different seasons.",
     service: ["ASEAN Specialised Meteorological Centre", "https://asmc.asean.org/asmc-seasonal-outlook/"],
     question: "If the dry season runs hotter, which water points, schools and worksites lose water or shade first, and who can fix them?" },
   { id: "maritime", name: "Indonesia and the maritime region",
     typical: "El Niño typically brings drier-than-average rainfall to most of the Maritime Continent from September to November, raising the risk of forest fires and smoke haze. In El Niño, sinking air over Indonesia brings higher pressure and dryness.",
     typicalClaims: ["e-asmc-typical", "e-mech-nino"],
-    now: "NOAA's November discussion, and its weekly update of 23 November, note suppressed rainfall persisting over Indonesia. ASMC's forecast predicts below-normal rainfall over parts of the southeastern and northeastern Maritime Continent through January 2027; hotspots with local smoke plumes may still occur where rain stays below normal.",
-    nowClaims: ["e-noaa-change", "u-noaa-indonesia", "e-asmc-outlook", "e-asmc-haze"],
+    now: "NOAA's weekly update of 28 December 2026 notes suppressed rainfall persisting over Indonesia. ASMC's forecast of 2 December 2026 is mixed for December 2026 to February 2027: below-normal rainfall over the northeastern Maritime Continent, and above-normal rainfall over western parts of the equatorial region. Haze in the southern ASEAN region is expected to stay subdued in the wet weather, though isolated hotspots are possible in drier spells.",
+    nowClaims: ["j-noaa-weekly", "j-asmc-djf", "j-asmc-haze"],
     cannot: "Rainfall varies sharply between islands; a regional forecast does not show one island's water supply or fire risk.",
     service: ["BMKG, Indonesia", "https://www.bmkg.go.id/"], service2: ["Meteorological Service Singapore", "https://www.weather.gov.sg/climate-el-la/"],
     question: "Where do smoke and heat arrive together, and do clinics and schools there have a plan for both?" },
   { id: "philippines", name: "The Philippines",
     typical: "PAGASA advises that El Niño increases the likelihood of below-normal rainfall, which may bring dry spells and droughts in some areas, while above-normal rainfall may still occur over the western part of the country during the southwest monsoon (Habagat).",
     typicalClaims: ["e-ph"],
-    now: "PAGASA's current monthly outlook was not verified here; check PAGASA's latest El Niño advisory and climate outlook.",
-    nowClaims: [],
+    now: "PAGASA's El Niño Advisory No. 7, of 7 December 2026, expects the very strong El Niño to persist until the first quarter of 2027, with effects that may continue through the first half of the year. In November 2026 it counted 5 provinces in meteorological drought, 21 under a dry spell and 17 with dry conditions. Heavy rain may still occur.",
+    nowClaims: ["j-ph", "j-ph-nov"],
     cannot: "Rainfall differs between Luzon, the Visayas and Mindanao, and between the archipelago's eastern and western sides.",
     service: ["PAGASA", "https://www.pagasa.dost.gov.ph/"],
     question: "Which barangays relied on water deliveries in past dry spells, and is that arrangement funded for the coming months?" }
@@ -114,10 +114,10 @@ const HOUSEHOLD = { label: "Illustrative", text: "Picture a household in a dense
 const READ = [
   { h: "Phase", d: "The chance that ENSO is in El Niño, neutral or La Niña in a given three-month season.", ex: `NOAA (${EO.date(EO.load().O.phase.issued)}): ` + F.phase },
   { h: "Strength", d: "The chance that the Pacific index falls in a strength band. A stronger Pacific event does not necessarily mean stronger local impacts.", ex: `NOAA (${EO.date(EO.load().O.phase.issued)}), ` + F.strength },
-  { h: "Seasonal climate", d: "The chance of above- or below-normal rainfall or temperature in a region over a season, from a regional or national service.", ex: "ASMC (5 November 2026): above-normal temperature over the ASEAN region, November 2026 to January 2027." },
+  { h: "Seasonal climate", d: "The chance of above- or below-normal rainfall or temperature in a region over a season, from a regional or national service.", ex: "ASMC (2 December 2026): above-normal temperature over the ASEAN region, December 2026 to February 2027." },
   { h: "Local warning", d: "An official warning of heat, rain or storms for a district over the coming days. This is what sets local action moving.", ex: "Issued by the national weather service for your district, as the event approaches." }
 ];
-const READ_CLAIMS = ["n-noaa-prob", "n-noaa-strength", "e-asmc-outlook", "u-asmc-thresh", "u-imd-thresh"];
+const READ_CLAIMS = ["n-noaa-prob", "n-noaa-strength", "j-asmc-djf", "u-asmc-thresh", "u-imd-thresh"];
 const UNCERTAINTY = { p: ["Forecasts made in the northern spring are less reliable than at other times of year. Forecasters call this the spring predictability barrier, though it is more a dip in accuracy than a wall. It matters here because the odds for April to June 2027 rest partly on that season: " + F.transition,
   "El Niño sits on top of long-term warming rather than replacing it. Scientists have low confidence in predicting exactly how a warmer world will change ENSO itself. Attributing any single heatwave or flood solely to El Niño needs a study of that event.",
   ...(F.attribution ? [F.attribution + " This is a finding about the Pacific event, not about any city's heat; a single study is a first estimate, not a settled answer."] : [])], claims: ["e-spb", "n-noaa-prob", "e-mech-cycle", "e-noaa-impacts", ...(EO.load().O.attribution ? EO.load().O.attribution.claims : [])] };
@@ -177,6 +177,6 @@ module.exports = { SLUG, TITLE, SUB, DESC, TOC, OPENING, SUMMARY, SUMMARY_CLAIMS
   claimsUsed() {
     const all = [...OPENING.claims, ...SUMMARY_CLAIMS, ...WHAT.flatMap(x => x.claims), ...SCHEMATIC.claims, ...ASIA.flatMap(x => x.claims), ...REGIONS.flatMap(r => [...r.typicalClaims, ...r.nowClaims]),
       ...PATHWAYS.flatMap(p => p.claims || []), ...READ_CLAIMS, ...UNCERTAINTY.claims, ...FAQ.flatMap(f => f.claims)];
-    return { enso: [...new Set(all.filter(c => /^[eu]-/.test(c)))], cities: [...new Set(all.filter(c => c.startsWith("c-")))] };
+    return { enso: [...new Set(all.filter(c => /^[eujnad]-/.test(c)))], cities: [...new Set(all.filter(c => c.startsWith("c-")))] };
   }
 };
