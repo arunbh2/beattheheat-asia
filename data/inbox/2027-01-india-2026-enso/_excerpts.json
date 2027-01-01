@@ -227,5 +227,25 @@
   },
   "around": [],
   "opening": ""
+ },
+ "src-ind26-nenow-2026": {
+  "url": "https://nenow.in/top-news/india-records-warmest-year-in-2026-since-1901-breaks-2024-record-imd.html",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2027-01-01",
+  "archive": "https://web.archive.org/web/20270101061749/https://nenow.in/top-news/india-records-warmest-year-in-2026-since-1901-breaks-2024-record-imd.html",
+  "title": "",
+  "found": {
+   "highest annual average temperature in 2026 since records began in 1901": false,
+   "0.67 degrees Celsius above normal": false,
+   "0.65 degrees Celsius above normal, set in 2024": false,
+   "2026 leads, followed by 2024, 2016 at 0.54 degrees Celsius, 2009 at 0.40 degrees Celsius and 2010 at 0.39 degrees Celsius above normal": false,
+   "second-warmest year for both average maximum and minimum temperatures since 1901": false,
+   "increased by 0.70 degrees Celsius per century": false,
+   "0.90 degrees Celsius per century": false,
+   "0.50 degrees Celsius over the same period": false
+  },
+  "around": [],
+  "opening": ""
  }
 }
