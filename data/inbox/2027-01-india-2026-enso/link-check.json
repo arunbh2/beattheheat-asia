@@ -108,6 +108,20 @@
    "The warmest year on record was 2024": true,
    "0.65°C above the long-term average": true,
    "1991–2020 long-term average": true
+  },
+  "https://dailypioneer.com/india/2026-indias-hottest-year-on-record-imd-data-shows": {
+   "hottest year since nationwide temperature records began in 1901": true,
+   "0.67 degrees Celsius above normal, surpassing the previous record set in 2024": true,
+   "0.65 degrees Celsius above normal recorded in 2024": true,
+   "second-warmest year on record in terms of annual mean maximum temperature": true,
+   "0.70 degrees Celsius per 100 years": true,
+   "0.90 degrees Celsius per century": true,
+   "0.50 degrees Celsius per century": true
+  },
+  "https://www.millenniumpost.in/big-stories/2026-sets-125-year-temp-record-689138": {
+   "second-warmest year in terms of annual mean maximum temperature": true,
+   "0.67 degrees Celsius above normal": true,
+   "0.02 degrees Celsius higher than the previous record of 0.65 degrees Celsius above normal": true
   }
  },
  "https://www.imdpune.gov.in/latestnews/PR_1_2027.pdf": "OK",
@@ -122,5 +136,7 @@
  "https://kashmirreader.com/2027/01/01/2026-warmest-year-for-india-since-1901-breaks-2024-record-says-imd/": "BLOCKED",
  "https://www.indiatvnews.com/news/india/2026-warmest-year-in-india-s-recorded-history-strong-el-nino-behind-record-heat-says-imd-2027-01-01-1063347": "BLOCKED",
  "https://nenow.in/top-news/india-records-warmest-year-in-2026-since-1901-breaks-2024-record-imd.html": "BLOCKED",
- "https://www.imdpune.gov.in/latestnews/statement_1_2026.pdf": "OK"
+ "https://www.imdpune.gov.in/latestnews/statement_1_2026.pdf": "OK",
+ "https://dailypioneer.com/india/2026-indias-hottest-year-on-record-imd-data-shows": "OK",
+ "https://www.millenniumpost.in/big-stories/2026-sets-125-year-temp-record-689138": "OK"
 }
