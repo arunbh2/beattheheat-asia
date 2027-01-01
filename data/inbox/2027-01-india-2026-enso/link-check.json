@@ -1,0 +1,107 @@
+{
+ "_terms": {
+  "https://www.imdpune.gov.in/latestnews/PR_1_2027.pdf": {
+   "31 December 2026": true,
+   "Very strong El Niño conditions currently prevail over the equatorial Pacific Ocean": true,
+   "followed by gradual weakening thereafter": true,
+   "neutral IOD conditions are prevailing over the Indian Ocean": true,
+   "neutral IOD conditions most likely to continue during the January": true,
+   "Monthly minimum temperatures in January 2027 are likely to be above normal over most parts of the country, except isolated areas of East India and eastern Ladakh": true,
+   "over most parts of the country except Punjab and Haryana, and some parts of north Rajasthan, West Bengal, Odisha and Ladakh, where below-normal maximum temperatures are likely": true,
+   "Above-normal cold wave days are expected over some parts of Ladakh, Jharkhand, Odisha, West Bengal, adjoining southeast Bihar, Chhattisgarh and Northeast India": true,
+   "be normal (88-112% of LPA)": true,
+   "Below-normal rainfall is likely over most parts of south Peninsular India and many parts of Northeast India, Rajasthan and Gujarat": true
+  },
+  "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf": {
+   "28 December 2026": true,
+   "El Niño Advisory": true,
+   "2.6ºC": true,
+   "has slowed or reversed": true,
+   "persisted over Indonesia": true
+  },
+  "https://www.bom.gov.au/climate/enso/": {
+   "Issued 22 December 2026": true,
+   "+2.90": true,
+   "for the week ending 20 December 2026, the highest weekly value of this event so far": true,
+   "peak in December or January": true,
+   "thresholds into autumn 2027": true,
+   "does not necessarily mean strong impacts on Australian rainfall and temperature": true,
+   "event is near its end": true,
+   "in the neutral range, +0.26": true
+  },
+  "https://asmc.asean.org/asmc-el-nino/": {
+   "Updated on 18 December 2026": true,
+   "2.2°C for November 2026, and 2.2°C for the three-month average September – November 2026": true,
+   "has reached or is nearing its peak": true,
+   "until at least March–April 2027, with strong El Niño conditions until February–March 2027": true,
+   "(> 70%) predict El Niño conditions will still be present in April 2027": true,
+   "Positive IOD conditions weakened in November 2026": true,
+   "return to neutral by January 2027": true
+  },
+  "https://asmc.asean.org/asmc-seasonal-outlook/": {
+   "Updated 2 December 2026": true,
+   "below-normal rainfall to persist over the northeastern Maritime Continent and southeastern Mainland Southeast Asia whereas above-normal rainfall is predicted over western parts of the equatorial region": true,
+   "above-normal temperature is predicted over the ASEAN region": true,
+   "conducive for hotspot and haze activity": true,
+   "southern ASEAN region are expected to remain subdued": true,
+   "isolated hotspots with smoke plumes may still develop": true
+  },
+  "https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-jfm2027": {
+   "January - March 2027": true,
+   "22 December 2026": true,
+   "(+3.7±0.4°C) during January 2027": true,
+   "approximately +3.3°C (±0.6°C)": true,
+   "close to its climatological normal": true
+  },
+  "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027": {
+   "22 December 2026": true,
+   "likely to reach maximum intensity around January 2027 before gradually weakening": true,
+   "Below-normal rainfall and above-normal temperatures could aggravate existing drought and water shortages, increase heat exposure": true,
+   "WMO will publish consolidated 2026 global temperature figures on 14 January": true
+  },
+  "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/climate/elninolanina/ENSO_Advi7.pdf": {
+   "El Niño Advisory No. 7": true,
+   "expected to persist until the first quarter of 2027": true,
+   "may continue through the first half of 2027": true,
+   "increases the likelihood of below-normal rainfall": true,
+   "heavy rainfall episodes may still occur": true,
+   "five (5) provinces experienced meteorological drought": true,
+   "twenty-one (21) provinces were under dry spell": true,
+   "(17) provinces experienced dry conditions": true
+  },
+  "https://www.etvbharat.com/en/bharat/2026-india-warmest-year-since-1901-says-imd-enn26123106101": {
+   "warmest": true,
+   "warmest for India on record since 1901": true,
+   "0.67 degrees Celsius above normal": true,
+   "0.65 degrees Celsius above normal": true,
+   "0.76 degrees Celsius above normal in the winter season": true,
+   "0.45 degrees Celsius above normal in pre-monsoon": true,
+   "0.64 degrees Celsius above normal in the monsoon": true,
+   "0.87 degrees Celsius above normal in the post-monsoon": true,
+   "86 per cent of its long-period average": true
+  },
+  "https://kashmirreader.com/2027/01/01/2026-warmest-year-for-india-since-1901-breaks-2024-record-says-imd/": {
+   "warmest": false,
+   "2024 (0.65 degrees Celsius above normal), 2016 (0.54 degrees Celsius), 2009 (0.40 degrees Celsius) and 2010 (0.39 degrees Celsius)": false,
+   "second-highest annual mean maximum temperature and the second-highest annual mean minimum temperature": false
+  },
+  "https://www.indiatvnews.com/news/india/2026-warmest-year-in-india-s-recorded-history-strong-el-nino-behind-record-heat-says-imd-2027-01-01-1063347": {
+   "warmest": false,
+   "0.67°C above the long period average": false,
+   "0.65°C above the LPA": false,
+   "86% of the LPA": false,
+   "Attributing the rising temperatures partly to the impact of a very strong El Nino": false
+  }
+ },
+ "https://www.imdpune.gov.in/latestnews/PR_1_2027.pdf": "OK",
+ "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf": "OK",
+ "https://www.bom.gov.au/climate/enso/": "OK",
+ "https://asmc.asean.org/asmc-el-nino/": "OK",
+ "https://asmc.asean.org/asmc-seasonal-outlook/": "OK",
+ "https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-jfm2027": "OK",
+ "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027": "OK",
+ "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/climate/elninolanina/ENSO_Advi7.pdf": "OK",
+ "https://www.etvbharat.com/en/bharat/2026-india-warmest-year-since-1901-says-imd-enn26123106101": "OK",
+ "https://kashmirreader.com/2027/01/01/2026-warmest-year-for-india-since-1901-breaks-2024-record-says-imd/": "BLOCKED",
+ "https://www.indiatvnews.com/news/india/2026-warmest-year-in-india-s-recorded-history-strong-el-nino-behind-record-heat-says-imd-2027-01-01-1063347": "BLOCKED"
+}
