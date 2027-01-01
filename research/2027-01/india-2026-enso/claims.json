@@ -110,16 +110,24 @@
    ]
   },
   {
-   "key": "nenow-2026",
-   "title": "India records warmest year in 2026 since 1901, breaks 2024 record: IMD",
-   "publisher": "Northeast Now",
+   "key": "pioneer-2026",
+   "title": "2026 India's hottest year on record, IMD data shows",
+   "publisher": "The Pioneer",
    "year": 2026,
-   "issued": "2026-12-31",
+   "issued": "2027-01-01",
    "kind": "Press report of IMD's annual figures (secondary)",
-   "url": "https://nenow.in/top-news/india-records-warmest-year-in-2026-since-1901-breaks-2024-record-imd.html",
-   "expect": [
-    "highest annual average temperature in 2026 since records began in 1901"
-   ]
+   "url": "https://dailypioneer.com/india/2026-indias-hottest-year-on-record-imd-data-shows",
+   "expect": []
+  },
+  {
+   "key": "mpost-2026",
+   "title": "2026 sets 125-year temp record",
+   "publisher": "Millennium Post",
+   "year": 2026,
+   "issued": "2027-01-01",
+   "kind": "Press report of IMD's annual figures (secondary)",
+   "url": "https://www.millenniumpost.in/big-stories/2026-sets-125-year-temp-record-689138",
+   "expect": []
   },
   {
    "key": "imd-2025",
@@ -153,16 +161,16 @@
      "0.65 degrees Celsius above normal"
     ],
     [
-     "nenow-2026",
-     "highest annual average temperature in 2026 since records began in 1901"
+     "pioneer-2026",
+     "hottest year since nationwide temperature records began in 1901"
     ],
     [
-     "nenow-2026",
-     "0.67 degrees Celsius above normal"
+     "pioneer-2026",
+     "0.67 degrees Celsius above normal, surpassing the previous record set in 2024"
     ],
     [
-     "nenow-2026",
-     "0.65 degrees Celsius above normal, set in 2024"
+     "pioneer-2026",
+     "0.65 degrees Celsius above normal recorded in 2024"
     ]
    ]
   },
@@ -211,11 +219,15 @@
   {
    "id": "j-india-maxmin",
    "where": "India: days and nights",
-   "text": "As reported, 2026 also had the second-highest annual mean maximum and the second-highest annual mean minimum temperature in India since 1901.",
+   "text": "By annual mean maximum temperature alone, 2026 was the second-warmest year.",
    "rests_on": [
     [
-     "nenow-2026",
-     "second-warmest year for both average maximum and minimum temperatures since 1901"
+     "pioneer-2026",
+     "second-warmest year on record in terms of annual mean maximum temperature"
+    ],
+    [
+     "mpost-2026",
+     "second-warmest year in terms of annual mean maximum temperature"
     ]
    ]
   },
@@ -572,16 +584,16 @@
    "text": "As reported, IMD's records from 1901 to 2026 show India's annual mean temperature rising by 0.70 °C per century, maximum temperatures by 0.90 °C and minimum temperatures by 0.50 °C.",
    "rests_on": [
     [
-     "nenow-2026",
-     "increased by 0.70 degrees Celsius per century"
+     "pioneer-2026",
+     "0.70 degrees Celsius per 100 years"
     ],
     [
-     "nenow-2026",
+     "pioneer-2026",
      "0.90 degrees Celsius per century"
     ],
     [
-     "nenow-2026",
-     "0.50 degrees Celsius over the same period"
+     "pioneer-2026",
+     "0.50 degrees Celsius per century"
     ]
    ]
   },
@@ -601,6 +613,21 @@
     [
      "imd-2025",
      "1991–2020 long-term average"
+    ]
+   ]
+  },
+  {
+   "id": "j-india-record-mp",
+   "where": "India: the same figures in a second newspaper",
+   "text": "Millennium Post gives the same 2026 figure and margin, reported from IMD.",
+   "rests_on": [
+    [
+     "mpost-2026",
+     "0.67 degrees Celsius above normal"
+    ],
+    [
+     "mpost-2026",
+     "0.02 degrees Celsius higher than the previous record of 0.65 degrees Celsius above normal"
     ]
    ]
   }
