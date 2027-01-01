@@ -249,20 +249,23 @@
  },
  "src-ind26-imd-2025": {
   "url": "https://www.imdpune.gov.in/latestnews/statement_1_2026.pdf",
-  "status": "FAIL",
-  "http": "UND_ERR_CONNECT_TIMEOUT",
+  "status": "OK",
+  "http": 200,
   "checked": "2027-01-01",
   "archive": "https://web.archive.org/web/20260313180205/https://imdpune.gov.in/latestnews/statement_1_2026.pdf",
   "title": "",
   "found": {
-   "Statement on the Climate of India during 2025": false,
-   "2024 (+0.65°C), 2016": false,
-   "(+0.54°C), 2009 (+0.40°C), 2010 (+0.39°C), and 2017 (+0.38°C)": false,
-   "The warmest year on record was 2024": false,
-   "0.65°C above the long-term average": false,
-   "1991–2020 long-term average": false
+   "Statement on the Climate of India during 2025": true,
+   "2024 (+0.65°C), 2016": true,
+   "(+0.54°C), 2009 (+0.40°C), 2010 (+0.39°C), and 2017 (+0.38°C)": true,
+   "The warmest year on record was 2024": true,
+   "0.65°C above the long-term average": true,
+   "1991–2020 long-term average": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   " the Bay of Bengal, while one (SHAKTI) originated over the Arabian Sea. However, during 2025, a total of 11 depressions (including three deep depressions) formed over the North Indian Ocean, which is higher than the climatological annual average of about six systems. In addition to cyclonic systems, several extreme weather events, including cloud bursts, heavy rainfall, floods, landslides, lightning, thunderstorms, droughts, and related hazards were reported across different parts of the country. Temperatures The country’s annual mean land surface air temperature in 2025 was +0.28°C above the 1991–2020 long-term average, ranking the year as the eighth warmest since records began in 1901 (Fig. 1). The five warmest years on record, in descending order, are 2024 (+0.65°C), 2016 (+0.54°C), 2009 (+0.40°C), 2010 (+0.39°C), and 2017 (+0.38°C). Notably, 10 of the 15 warmest years have occurred during the recent 15-year period (2011–2025). The decade 2016–2025 emerged as the warmest on record, with a decadal mean annual temperature anomaly (Actual– LPA) of 0.32°C. Over the longer period from 1901 to 2025, the country-averaged annual mean temperature exhibits a statistically significant increasing trend of 0.68°C per 100 years (Fig. 1). During the same period, maximum and minimum temperatures also showed significant warming trends, increasing at rates of 0.89°C and 0.47°C per 100 years, respectively. The all India averaged seasonal mean temperature was above normal during the winter season (January - February, experienced the highest anomaly on record since 1901 at +1.17°C, pre-monsoon season (March – May) was +0.29°C, southwest monsoon season (June – September) was +",
+   "PRESS RELEASE New Delhi, 01 January 2026 भारत सरकार Government of India पृथ्वी ववज्ञान मंत्रालय (एम. ओ. ई. एस.) Ministry of Earth Sciences (MoES) भारत मौसम ववज्ञान ववभाग INDIA METEOROLOGICAL DEPARTMENT Statement on the Climate of India during 2025 HIGHLIGHTS In 2025, all India annual mean land surface air temperature was 0.28°C higher than the 1991–2020 long-term average. This made 2025 the eighth warmest year since nationwide temperature records began in 1901. The warmest year on record was 2024, when temperatures across India were 0.65°C above the long-term average. The all-India seasonal mean temperature were above the long-term average during the winter (January–February) and pre-monsoon (March–May) seasons, with anomalies of +1.17°C and +0.29°C, respectively. During the southwest monsoon (June–September) and postmonsoon (October–December) seasons, seasonal mean temperatures were near to the longterm average, with anomalies of +0.09°C and −0.10°C, respectively. The 2025 annual rainfall over the country as a whole was(1274 mm) 110% of the Long Period Average (LPA) for the period of 1971–2020. Seasonally, winter rainfall was below normal (52% of its LPA), while rainfall during all the other three seasons were above normal with the pre-monsoon, southwest monsoon and post monsoon seasons recorded rainfall of 142% 108% and 111% of LPA respectively. Cyclonic activity over the North Indian Ocean during 2025 was normal,"
+  ],
+  "opening": "PRESS RELEASE New Delhi, 01 January 2026 भारत सरकार Government of India पृथ्वी ववज्ञान मंत्रालय (एम. ओ. ई. एस.) Ministry of Earth Sciences (MoES) भारत मौसम ववज्ञान ववभाग INDIA METEOROLOGICAL DEPARTMENT Statement on the Climate of India during 2025 HIGHLIGHTS In 2025, all India annual mean land surface air temperature was 0.28°C higher than the 1991–2020 long-term average. This made 2025 the eighth warmest year since nationwide temperature records began in 1901. The warmest year on record was 2024, when temperatures across India were 0.65°C above the long-term average. The all-India seasonal mean temperature were above the long-term average during the winter (January–February) and pre-monsoon (March–May) seasons, with anomalies of +1.17°C and +0.29°C, respectively. During the southwest monsoon (June–September) and postmonsoon (October–December) seasons, seasonal mean temperatures were near to the longterm average, with anomalies of +0.09°C and −0.10°C, respectively. The 2025 annual rainfall over the country as a whole was(1274 mm) 110% of the Long Period Average (LPA) for the period of 1971–2020. Seasonally, winter rainfall was below normal (52% of its LPA), while rainfall during all the other three seasons were above normal with the pre-monsoon, southwest monsoon and post monsoon seasons recorded rainfall of 142% 108% and 111% of LPA respectively. Cyclonic activity over the North Indian Ocean during 2025 was normal, with four cyclonic storms (2 each cyclonic and severe cyclon"
  }
 }

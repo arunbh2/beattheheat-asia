@@ -102,12 +102,12 @@
    "0.50 degrees Celsius over the same period": false
   },
   "https://www.imdpune.gov.in/latestnews/statement_1_2026.pdf": {
-   "Statement on the Climate of India during 2025": false,
-   "2024 (+0.65°C), 2016": false,
-   "(+0.54°C), 2009 (+0.40°C), 2010 (+0.39°C), and 2017 (+0.38°C)": false,
-   "The warmest year on record was 2024": false,
-   "0.65°C above the long-term average": false,
-   "1991–2020 long-term average": false
+   "Statement on the Climate of India during 2025": true,
+   "2024 (+0.65°C), 2016": true,
+   "(+0.54°C), 2009 (+0.40°C), 2010 (+0.39°C), and 2017 (+0.38°C)": true,
+   "The warmest year on record was 2024": true,
+   "0.65°C above the long-term average": true,
+   "1991–2020 long-term average": true
   }
  },
  "https://www.imdpune.gov.in/latestnews/PR_1_2027.pdf": "OK",
@@ -122,5 +122,5 @@
  "https://kashmirreader.com/2027/01/01/2026-warmest-year-for-india-since-1901-breaks-2024-record-says-imd/": "BLOCKED",
  "https://www.indiatvnews.com/news/india/2026-warmest-year-in-india-s-recorded-history-strong-el-nino-behind-record-heat-says-imd-2027-01-01-1063347": "BLOCKED",
  "https://nenow.in/top-news/india-records-warmest-year-in-2026-since-1901-breaks-2024-record-imd.html": "BLOCKED",
- "https://www.imdpune.gov.in/latestnews/statement_1_2026.pdf": "FAIL"
+ "https://www.imdpune.gov.in/latestnews/statement_1_2026.pdf": "OK"
 }
