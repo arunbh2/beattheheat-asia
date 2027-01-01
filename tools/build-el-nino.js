@@ -12,12 +12,12 @@ const PUBLIC = { "niua-m1": "https://niua.in/publication-details/Cities_and_Clim
 function load() {
   const C = JSON.parse(fs.readFileSync(path.join(BATCH, "claims.json"), "utf8"));
   const OK = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(BATCH, "confirmed.json"), "utf8")).map(c => [c.id, c]));
-  // claims from the shared El Niño batches (enso-asia, enso-update) may be used too: their own confirmed lists decide
+  // claims from the shared El Niño batches (tools/enso-outlook.js BATCHES) may be used too: their own confirmed lists decide
   const E = require("./enso-outlook.js").load();
   for (const [id, c] of Object.entries(E.OK)) if (!OK[id]) OK[id] = c;
   const SRC = Object.fromEntries([...E.C.sources, ...C.sources].map(s => [s.key, Object.assign({}, s, { url: PUBLIC[s.key] || s.url })]));
   const missing = T.claimsUsed().filter(id => !OK[id]);
-  if (missing.length) throw new Error(`el-nino-and-cities: claim ${missing.join(", ")} has not passed the source check (research/2026-11/el-nino-cities, enso-asia or enso-update, confirmed.json)`);
+  if (missing.length) throw new Error(`el-nino-and-cities: claim ${missing.join(", ")} has not passed the source check (research/2026-11/el-nino-cities, or a batch in tools/enso-outlook.js, confirmed.json)`);
   return { C, OK, SRC };
 }
 
@@ -182,7 +182,7 @@ module.exports = function elNino({ page, write, esc, hero, V }) {
     <p>${esc(T.REACH.fail)}</p>
     <p>${esc(T.REACH.equity)}</p>
     ${srcFold(T.REACH.claims)}
-    ${related([["/paying-for-protection/", "Paying for heat protection", "who pays, how money arrives, and whether it lasts"], ["/actions/#heatbudget", "Dedicated heat budgets", "including India's disaster mitigation funds for heatwave projects"], ["/practical-actions/#summer-forecast", "Release money on the forecast", "agree in advance what money moves, and when"], ["/story/#explore", "The systems map", "how heat, water, work and health connect"]])}
+    ${related([["/paying-for-protection/", "Paying for heat protection", "who pays, how money arrives, and whether it lasts"], ["/actions/#heatbudget", "Dedicated heat budgets", "including India's disaster mitigation funds for heatwave projects"], ["/practical-actions/#summer-forecast", "Release money on the forecast", "agree in advance what money moves, and when"], ["/opportunities/", "Open calls and funding", "what is open now, with each deadline and who can apply"], ["/story/#explore", "The systems map", "how heat, water, work and health connect"]])}
   </section>
 
   <section class="container en-sec" id="handout" aria-labelledby="en-hand-h">

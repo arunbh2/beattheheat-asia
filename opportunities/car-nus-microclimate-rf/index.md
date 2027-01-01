@@ -1,6 +1,6 @@
 Title: Research Fellow (Urban Microclimate Modeling and Graph Neural Networks) (National University of Singapore)
 Address: https://commonshade.asia/opportunities/car-nus-microclimate-rf/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Research position at National University of Singapore. Singapore.. Deadline: No deadline published (not the same as rolling). Urban microclimate modelling informs where and how cities cool streets and buildings.
@@ -11,7 +11,7 @@ Licence: CC BY 4.0
 
 National University of Singapore · Singapore.
 
-Research positionFor individualsRelated to heat resilienceOpenVerified
+Research positionFor individualsRelated to heat resilienceStatus unclearSource unavailable
 
 **Deadline**: No deadline published (not the same as rolling)
 

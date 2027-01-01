@@ -2,14 +2,14 @@
  "version": "0.1.0",
  "note": "Records and tags are counted apart. Assessment is not classification: an unresolved record was read and holds no tag. direct_share is the proportion of tags that rest directly on an exact controlled value.",
  "totals": {
-  "raw": 2416,
+  "raw": 2417,
   "duplicate_aliases": 31,
-  "unique_entities": 2385,
+  "unique_entities": 2386,
   "excluded": 34,
-  "eligible": 2351,
+  "eligible": 2352,
   "supported": 1310,
   "partial": 451,
-  "unresolved": 590,
+  "unresolved": 591,
   "unassessed": 0,
   "direct_tags": 2552,
   "inferred_tags": 1618
@@ -715,7 +715,7 @@
    "unassessed": 0,
    "direct_tags": 38,
    "inferred_tags": 0,
-   "source_hash": "63f4aa26f4c9e65c",
+   "source_hash": "6d86c421b6821ff9",
    "direct_share": 1,
    "records_with_direct_tag": 38,
    "questions": {
@@ -1086,27 +1086,27 @@
   },
   {
    "collection": "signals",
-   "raw": 95,
+   "raw": 96,
    "duplicate_aliases": 0,
-   "unique_entities": 95,
+   "unique_entities": 96,
    "excluded": 0,
-   "eligible": 95,
+   "eligible": 96,
    "supported": 45,
    "partial": 17,
-   "unresolved": 33,
+   "unresolved": 34,
    "unassessed": 0,
    "direct_tags": 45,
    "inferred_tags": 33,
-   "source_hash": "77ff0ceea05c7bd0",
+   "source_hash": "c8ce231906402ad7",
    "direct_share": 0.577,
    "records_with_direct_tag": 45,
    "questions": {
     "group": "signal",
     "answered": {
-     "event_date": 95,
+     "event_date": 96,
      "publication_date": 0,
-     "claim_status": 95,
-     "source_family": 95
+     "claim_status": 96,
+     "source_family": 96
     },
     "not_in_any_record": [
      "publication_date"

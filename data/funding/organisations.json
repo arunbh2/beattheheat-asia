@@ -886,9 +886,9 @@
    "type": "university",
    "website": "https://careers.nus.edu.sg/",
    "remit": {
-    "text": "Employer; research posts on urban microclimate.",
-    "src": "nus-microclimate-rf",
-    "term": "Research Fellow"
+    "text": "Employer; research posts on urban climate and heat.",
+    "src": "nus-urban-climate-pdf",
+    "term": "Postdoctoral Fellow"
    },
    "instruments": [],
    "access": [
@@ -896,8 +896,8 @@
    ],
    "core": [
     [
-     "nus-microclimate-rf",
-     "Research Fellow"
+     "nus-urban-climate-pdf",
+     "Postdoctoral Fellow"
     ]
    ]
   },

@@ -1,6 +1,6 @@
 Title: Research Engineer/Assistant (Environmental and Thermal Sensing) (National University of Singapore)
 Address: https://commonshade.asia/opportunities/car-nus-thermal-sensing-engineer/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Research position at National University of Singapore. Kent Ridge Campus, Singapore.. Deadline: No deadline published (not the same as rolling). Builds high-resolution urban thermal monitoring and early warning.
@@ -11,7 +11,7 @@ Licence: CC BY 4.0
 
 National University of Singapore · Kent Ridge Campus, Singapore.
 
-Research positionFor individualsDirect heat relevanceOpenVerified
+Research positionFor individualsDirect heat relevanceStatus unclearSource unavailable
 
 **Deadline**: No deadline published (not the same as rolling)
 

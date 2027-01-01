@@ -1,6 +1,6 @@
 Title: Actions that break the vicious cycles of extreme heat | Common Shade
 Address: https://commonshade.asia/actions/
-Updated: 2026-12-31
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > 37 actions that cut a link in one or more vicious cycles of extreme heat: who can take each one, how soon it works, examples from Asia and practical guides.
@@ -291,7 +291,7 @@ Sources: [Scientific Reports, 2025: widespread heat stress will become the norm 
 
 [See it on the map](https://commonshade.asia/story/#break-hap) · [Who works on this](https://commonshade.asia/heat-network/?action=hap)
 
-Moving now [Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard](https://commonshade.asia/signals/#sig-indonesia-heat-warning-dashboard-2026) (Announced, reported, 19 December 2026); [In Pakistan, heatwaves followed by extreme rain have become about twice as frequent, a study finds](https://commonshade.asia/signals/#sig-pakistan-heat-rain-study-2026) (Finding, 16 December 2026) · [All 33 on Signals](https://commonshade.asia/signals/?lever=hap)
+Moving now [India's weather service reports 2026 as the country's warmest year since 1901](https://commonshade.asia/signals/#sig-india-warmest-year-2026) (Finding, 31 December 2026); [Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard](https://commonshade.asia/signals/#sig-indonesia-heat-warning-dashboard-2026) (Announced, reported, 19 December 2026) · [All 34 on Signals](https://commonshade.asia/signals/?lever=hap)
 
 ## Heat-ready health services
 
@@ -504,7 +504,7 @@ Cuts the link: Sleepless hot nights → Mental health suffers. How soon it works
 
 [See it on the map](https://commonshade.asia/story/#break-coolnights) · [Who works on this](https://commonshade.asia/heat-network/?action=coolnights)
 
-Moving now [A study finds India's humid heat rising faster than dry heat](https://commonshade.asia/signals/#sig-india-humid-heat-study-2026) (Finding, 8 December 2026); [South Korea issues its first emergency heatwave warning under a new rating system](https://commonshade.asia/signals/#sig-korea-heat-emergency-warning-2026) (Delivered, reported, 12 July 2026)
+Moving now [India's weather service reports 2026 as the country's warmest year since 1901](https://commonshade.asia/signals/#sig-india-warmest-year-2026) (Finding, 31 December 2026); [A study finds India's humid heat rising faster than dry heat](https://commonshade.asia/signals/#sig-india-humid-heat-study-2026) (Finding, 8 December 2026) · [All 3 on Signals](https://commonshade.asia/signals/?lever=coolnights)
 
 ## Count every heat death
 
@@ -607,7 +607,7 @@ Sources: [Red Cross Red Crescent Climate Centre, 2024](https://www.climatecentre
 
 [See it on the map](https://commonshade.asia/story/#break-anticipatory) · [Who works on this](https://commonshade.asia/heat-network/?action=anticipatory)
 
-Moving now [Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard](https://commonshade.asia/signals/#sig-indonesia-heat-warning-dashboard-2026) (Announced, reported, 19 December 2026); [In Pakistan, heatwaves followed by extreme rain have become about twice as frequent, a study finds](https://commonshade.asia/signals/#sig-pakistan-heat-rain-study-2026) (Finding, 16 December 2026) · [All 20 on Signals](https://commonshade.asia/signals/?lever=anticipatory)
+Moving now [India's weather service reports 2026 as the country's warmest year since 1901](https://commonshade.asia/signals/#sig-india-warmest-year-2026) (Finding, 31 December 2026); [Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard](https://commonshade.asia/signals/#sig-indonesia-heat-warning-dashboard-2026) (Announced, reported, 19 December 2026) · [All 21 on Signals](https://commonshade.asia/signals/?lever=anticipatory)
 
 ## Heat-smart lending
 

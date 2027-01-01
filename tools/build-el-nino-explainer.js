@@ -14,7 +14,7 @@ function load() {
   const { C, OK, SRC } = EO.load();
   const used = T.claimsUsed();
   const miss = used.enso.filter(id => !OK[id]);
-  if (miss.length) throw new Error(`el-nino: claim ${miss.join(", ")} has not passed the source check (research/2026-11/enso-asia/confirmed.json)`);
+  if (miss.length) throw new Error(`el-nino: claim ${miss.join(", ")} has not passed the source check (the batches in tools/enso-outlook.js, confirmed.json)`);
   const CB = path.join(ROOT, "research", "2026-11", "el-nino-cities");
   const OKc = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(CB, "confirmed.json"), "utf8")).map(c => [c.id, c]));
   const Cc = JSON.parse(fs.readFileSync(path.join(CB, "claims.json"), "utf8"));
@@ -60,7 +60,7 @@ module.exports = function elNinoExplainer({ page, write, esc, hero, V }) {
   const today = new Date().toISOString().slice(0, 10);
   const e = s => esc(s);
   const ext = (u, l) => `<a href="${e(u)}" target="_blank" rel="noopener">${e(l)}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
-  const C = EO.load().C; // both shared El Niño batches (enso-asia, enso-update)
+  const C = EO.load().C; // every shared El Niño batch (tools/enso-outlook.js BATCHES)
   const claimSrc = id => { const c = C.claims.find(x => x.id === id); if (c) return [...new Set(c.rests_on.map(r => r[0]))].map(k => SRC[k]);
     const cc = require(path.join(ROOT, "research", "2026-11", "el-nino-cities", "claims.json")).claims.find(x => x.id === id); return cc ? [...new Set(cc.rests_on.map(r => r[0]))].map(k => SRCc[k]) : []; };
   const cite = ids => { const seen = new Set(), list = ids.flatMap(claimSrc).filter(s => s && !seen.has(s.url) && seen.add(s.url));
@@ -111,7 +111,7 @@ module.exports = function elNinoExplainer({ page, write, esc, hero, V }) {
       <h3 class="enx-region__h" id="enx-reg-${r.id}-h">${e(r.name)}</h3>
       <dl class="enx-dl">
         <div><dt><span class="enx-tag enx-tag--hist">Historical pattern</span></dt><dd>${e(r.typical)}${cite(r.typicalClaims)}</dd></div>
-        <div><dt><span class="enx-tag enx-tag--fc">This season</span></dt><dd>${e(r.now)}${cite(r.nowClaims)}</dd></div>
+        <div><dt><span class="enx-tag enx-tag--fc">This season</span></dt><dd>${e(r.now)}${r.more ? ` <a href="${r.more[0]}">${e(r.more[1])}</a>.` : ""}${cite(r.nowClaims)}</dd></div>
         <div><dt><span class="enx-tag enx-tag--limit">Cannot be inferred</span></dt><dd>${e(r.cannot)}</dd></div>
         <div><dt>National or regional service</dt><dd>${ext(r.service[1], r.service[0])}${r.service2 ? ` · ${ext(r.service2[1], r.service2[0])}` : ""}</dd></div>
         <div><dt>A question to prepare</dt><dd><b>${e(r.question)}</b></dd></div>

@@ -3,8 +3,8 @@
   "what": "Per-collection counts for Phase 6.2A. exact: records with at least one exact draft tag; exactPublicTerm: those whose tag names a term in the public edition and is not a negative control; awaiting: records waiting on an owner decision; connected: records the public edition classifies today. Records and tags are counted apart."
  },
  "totals": {
-  "eligible": 2351,
-  "processed": 2351,
+  "eligible": 2352,
+  "processed": 2352,
   "approved": 1229,
   "exact": 1313,
   "exactPublicTerm": 1312,
@@ -13,7 +13,7 @@
   "awaiting": 901,
   "connected": 597,
   "changedSinceSidecar": 0,
-  "unmatched": 207,
+  "unmatched": 208,
   "excluded": 34
  },
  "publishedRecords": 597,
@@ -453,8 +453,8 @@
   {
    "collection": "signals",
    "name": "Signals",
-   "eligible": 95,
-   "processed": 95,
+   "eligible": 96,
+   "processed": 96,
    "approved": 0,
    "exact": 45,
    "exactPublicTerm": 45,
@@ -463,7 +463,7 @@
    "awaiting": 45,
    "connected": 0,
    "changedSinceSidecar": 0,
-   "unmatched": 27,
+   "unmatched": 28,
    "excluded": 0
   },
   {

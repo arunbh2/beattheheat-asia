@@ -1,6 +1,6 @@
 Title: India: heat country snapshot
 Address: https://commonshade.asia/countries/india/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Extreme heat in India: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
@@ -26,6 +26,10 @@ What El Niño has tended to mean for India's hot season, what the current outloo
 ## Heat context
 
 **Summary:** India spans hot-dry, composite and hot-humid contexts. District composite risk, daytime weather alerts, humid heat, night heat and indoor exposure are different measures.
+
+**2026 in the record:** The India Meteorological Department (IMD) reported 2026 as India's warmest year since its records began in 1901: 0.67 °C above normal, just ahead of 2024 at 0.65 °C. The five warmest years in the record have all come since 2009. A yearly average does not show how many days or nights were dangerous, or who was exposed. For that, see [your city's page](https://commonshade.asia/cities/). The 2026 figure comes from press reports of IMD's briefing of 31 December 2026; its own annual statement was not yet online on 1 January 2027. The earlier years are from IMD's statement for 2025, which compares with the 1991 to 2020 average. [ETV Bharat (PTI), 31 December 2026 ](https://www.etvbharat.com/en/bharat/2026-india-warmest-year-since-1901-says-imd-enn26123106101) · [The Pioneer, 1 January 2027 ](https://dailypioneer.com/india/2026-indias-hottest-year-on-record-imd-data-shows) · [India Meteorological Department, 1 January 2026 ](https://www.imdpune.gov.in/latestnews/statement_1_2026.pdf)
+
+**The January outlook:** For January 2027, IMD expects nights to be warmer than usual over most of India, except isolated areas of East India and eastern Ladakh. It expects days to be warmer than usual over most of the country too, except Punjab and Haryana, and some parts of north Rajasthan, West Bengal, Odisha and Ladakh. More cold wave days than usual are also expected over some parts of Ladakh, Jharkhand, Odisha, West Bengal, adjoining southeast Bihar, Chhattisgarh and Northeast India, so protection from cold and from heat both matter there in January. [India Meteorological Department, 31 December 2026 ](https://www.imdpune.gov.in/latestnews/PR_1_2027.pdf)
 
 ## Official plans and authority
 
@@ -647,7 +651,7 @@ What each lever is expected to change comes from its own source; an evaluation, 
 
 [Turn this into budget lines: the national workbook](https://commonshade.asia/plan/national/?country=india) [Print two pages for India](https://commonshade.asia/print/stage-by-stage-india/)
 
-**Open heat opportunities in India:** [ClimaFii Alliance, third cohort (India)](https://commonshade.asia/opportunities/opp-climafii-india-cohort3-2027/) (Upaya Social Ventures, India partner of the ClimaFii Alliance; 15 January 2027); [Sanofi Foundation: Climate-Health Resilience for Youth Challenge](https://commonshade.asia/opportunities/opp-solve-sanofi-youth-2027/) (MIT Solve with the Sanofi Foundation; 20 January 2027, 12:00 ET · 20 days left); [Consultant Project Architect - BE for Health](https://commonshade.asia/opportunities/car-selco-architect-be-health/) (SELCO Foundation; No deadline published). [Heat Opportunities](https://commonshade.asia/opportunities/?country=IN)
+**Open heat opportunities in India:** [ClimaFii Alliance, third cohort (India)](https://commonshade.asia/opportunities/opp-climafii-india-cohort3-2027/) (Upaya Social Ventures, India partner of the ClimaFii Alliance; 15 January 2027); [Sanofi Foundation: Climate-Health Resilience for Youth Challenge](https://commonshade.asia/opportunities/opp-solve-sanofi-youth-2027/) (MIT Solve with the Sanofi Foundation; 20 January 2027, 12:00 ET · 19 days left); [Consultant Project Architect - BE for Health](https://commonshade.asia/opportunities/car-selco-architect-be-health/) (SELCO Foundation; No deadline published). [Heat Opportunities](https://commonshade.asia/opportunities/?country=IN)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
@@ -869,12 +873,12 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 Developments in India tracked on Signals, newest first, with the furthest step each has evidence for.
 
+- [India's weather service reports 2026 as the country's warmest year since 1901](https://commonshade.asia/signals/#sig-india-warmest-year-2026) Finding · latest development 31 December 2026
 - [About 61% of India's mapped health facilities sent in heat illness data in 2026](https://commonshade.asia/signals/#sig-india-heat-illness-reporting-2026) Finding · latest development 22 December 2026
 - [Scientists plan to map Hyderabad's hottest localities in summer 2027](https://commonshade.asia/signals/#sig-hyderabad-heat-mapping-2027) Announced, reported · latest development 9 December 2026
 - [A study finds India's humid heat rising faster than dry heat](https://commonshade.asia/signals/#sig-india-humid-heat-study-2026) Finding · latest development 8 December 2026
-- [A heat-tolerant hybrid rice line in IRRI's trials](https://commonshade.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
 
-[All 29 for India on Signals](https://commonshade.asia/signals/?place=india) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
+[All 30 for India on Signals](https://commonshade.asia/signals/?place=india) · [24 region-wide developments](https://commonshade.asia/signals/?place=region) · [What moved recently](https://commonshade.asia/signals/#moved)
 
 ## What the evidence connects
 

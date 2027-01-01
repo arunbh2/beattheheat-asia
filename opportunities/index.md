@@ -1,6 +1,6 @@
 Title: Heat Opportunities
 Address: https://commonshade.asia/opportunities/
-Updated: 2026-12-31
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Find work, research and funding opportunities to help protect people from extreme heat. 27 open with direct or related heat relevance, each checked against its official listing.
@@ -21,7 +21,7 @@ FellowshipFor individualsRelated to heat resilienceStatus unclearVerified
 
 Harvard Global Health Institute
 
-**Deadline**: 3 January 2027, 23:59 ET · 3 days leftAs published: “January 3, 2027”
+**Deadline**: 3 January 2027, 23:59 ET · 2 days leftAs published: “January 3, 2027”
 
 **Location**: Harvard University; applicants need a Harvard faculty mentor whose department hosts the fellow.
 
@@ -31,7 +31,7 @@ Harvard Global Health Institute
 
 **Why this is relevant to heat**: Climate and health research; heat-related health is within its scope, though the fellowship is not heat-specific.
 
-**Source checked**: 26 December 2026
+**Source checked**: 1 January 2027
 
 Eligibility and source details
 
@@ -44,7 +44,7 @@ Eligibility and source details
 **Sources**: [Harvard Global Health Institute: HGHI Burke Fellowship](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
 
 [View official listing](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
-[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%203%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%202%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
@@ -52,7 +52,7 @@ Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
 CENTA, University of Birmingham
 
-**Deadline**: 6 January 2027, 23:59 GMT · 6 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
+**Deadline**: 6 January 2027, 23:59 GMT · 5 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
 
 **Location**: CENTA, University of Birmingham, United Kingdom. On site
 
@@ -62,7 +62,7 @@ CENTA, University of Birmingham
 
 **Why this is relevant to heat**: The project studies the health risks of extreme heat, alone and together with air pollution.
 
-**Source checked**: 26 December 2026
+**Source checked**: 1 January 2027
 
 Eligibility and source details
 
@@ -75,7 +75,7 @@ Eligibility and source details
 **Sources**: [CENTA (University of Birmingham): 2027-B13 Health risks from individual and synergistic heat and air pollution under climate change](https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/) · [CENTA: Apply](https://centa.ac.uk/apply/) · [CENTA: CENTA Studentship Information](https://centa.ac.uk/apply/centa-studentship-information/)
 
 [View official listing](https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/)
-[Share on WhatsApp](https://wa.me/?text=2027-B13%20Health%20risks%20from%20individual%20and%20synergistic%20heat%20and%20air%20pollution%20under%20climate%20change%2C%20CENTA%2C%20University%20of%20Birmingham%0ALocation%3A%20CENTA%2C%20University%20of%20Birmingham%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%206%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-centa-2027-b13-heat-air-pollution%2F)
+[Share on WhatsApp](https://wa.me/?text=2027-B13%20Health%20risks%20from%20individual%20and%20synergistic%20heat%20and%20air%20pollution%20under%20climate%20change%2C%20CENTA%2C%20University%20of%20Birmingham%0ALocation%3A%20CENTA%2C%20University%20of%20Birmingham%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%205%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-centa-2027-b13-heat-air-pollution%2F)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
@@ -83,7 +83,7 @@ Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
 CENTA, University of Leicester
 
-**Deadline**: 6 January 2027, 23:59 GMT · 6 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
+**Deadline**: 6 January 2027, 23:59 GMT · 5 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
 
 **Location**: CENTA, University of Leicester, United Kingdom. On site
 
@@ -93,7 +93,7 @@ CENTA, University of Leicester
 
 **Why this is relevant to heat**: The project studies air conditioning as protection against extreme heat in India and as a cause of urban heat.
 
-**Source checked**: 26 December 2026
+**Source checked**: 1 January 2027
 
 Eligibility and source details
 
@@ -106,7 +106,7 @@ Eligibility and source details
 **Sources**: [CENTA (University of Leicester): 2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat](https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/) · [CENTA: Apply](https://centa.ac.uk/apply/) · [CENTA: CENTA Studentship Information](https://centa.ac.uk/apply/centa-studentship-information/)
 
 [View official listing](https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/)
-[Share on WhatsApp](https://wa.me/?text=2027-L13%20The%20role%20of%20air%20conditioning%20in%20both%20causing%2C%20and%20protecting%20against%2C%20extreme%20heat%2C%20CENTA%2C%20University%20of%20Leicester%0ALocation%3A%20CENTA%2C%20University%20of%20Leicester%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%206%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-centa-2027-l13-ac-heat%2F)
+[Share on WhatsApp](https://wa.me/?text=2027-L13%20The%20role%20of%20air%20conditioning%20in%20both%20causing%2C%20and%20protecting%20against%2C%20extreme%20heat%2C%20CENTA%2C%20University%20of%20Leicester%0ALocation%3A%20CENTA%2C%20University%20of%20Leicester%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%205%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-centa-2027-l13-ac-heat%2F)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
@@ -114,7 +114,7 @@ Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
 UNRISK Centre for Doctoral Training (University College London project)
 
-**Deadline**: 13 January 2027, 13:00 GMT · 13 days leftAs published: “13:00 GMT on Wednesday 13 January 2027; late applications cannot be accepted”
+**Deadline**: 13 January 2027, 13:00 GMT · 12 days leftAs published: “13:00 GMT on Wednesday 13 January 2027; late applications cannot be accepted”
 
 **Location**: United Kingdom; the study area is Tier II cities in India. On site
 
@@ -124,7 +124,7 @@ UNRISK Centre for Doctoral Training (University College London project)
 
 **Why this is relevant to heat**: The project studies urban heat risk in Indian cities.
 
-**Source checked**: 26 December 2026
+**Source checked**: 1 January 2027
 
 Eligibility and source details
 
@@ -137,7 +137,7 @@ Eligibility and source details
 **Sources**: [UNRISK Centre for Doctoral Training: Uncertainty in Urban Heat Risk: Thermal Exposure, Social Vulnerability and Adaptation in Tier II Indian cities](https://unrisk-cdt.ac.uk/projects/uncertainty-in-urban-heat-risk-thermal-exposure-social-vulnerability-and-adaptation-in-tier-ii-indian-cities/) · [UNRISK Centre for Doctoral Training: Application process](https://unrisk-cdt.ac.uk/application-process/) · [UNRISK Centre for Doctoral Training: Dates and how to apply](https://unrisk-cdt.ac.uk/apply-now/) · [UNRISK Centre for Doctoral Training: Understanding Uncertainty to Reduce Climate Risks](https://unrisk-cdt.ac.uk/)
 
 [Apply on the official site](https://unrisk-cdt.ac.uk/apply-now/)
-[Share on WhatsApp](https://wa.me/?text=PhD%3A%20Uncertainty%20in%20urban%20heat%20risk%20in%20Tier%20II%20Indian%20cities%20(UNRISK)%2C%20UNRISK%20Centre%20for%20Doctoral%20Training%20(University%20College%20London%20project)%0ALocation%3A%20United%20Kingdom%3B%20the%20study%20area%20is%20Tier%20II%20cities%20in%20India.%0ADeadline%3A%2013%20January%202027%2C%2013%3A00%20GMT%20%C2%B7%2013%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-unrisk-urban-heat-india-phd-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=PhD%3A%20Uncertainty%20in%20urban%20heat%20risk%20in%20Tier%20II%20Indian%20cities%20(UNRISK)%2C%20UNRISK%20Centre%20for%20Doctoral%20Training%20(University%20College%20London%20project)%0ALocation%3A%20United%20Kingdom%3B%20the%20study%20area%20is%20Tier%20II%20cities%20in%20India.%0ADeadline%3A%2013%20January%202027%2C%2013%3A00%20GMT%20%C2%B7%2012%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-unrisk-urban-heat-india-phd-2027%2F)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
@@ -155,7 +155,7 @@ Loughborough University
 
 **Why this is relevant to heat**: The project maps heat and flood risk against social vulnerability for local planning.
 
-**Source checked**: 26 December 2026
+**Source checked**: 1 January 2027
 
 Eligibility and source details
 
@@ -194,9 +194,9 @@ Open to cities anywhere.
 
 Deadline
 
-13 January 2027, 23:59 ET · 13 days left
+13 January 2027, 23:59 ET · 12 days left
 
-Related to heat resilience Source checked 26 December 2026
+Related to heat resilience Source checked 1 January 2027
 
 [Review details](https://commonshade.asia/opportunities/opp-wri-prize-for-cities-2027/)
 
@@ -226,7 +226,7 @@ Deadline
 
 15 January 2027 (cut-off time not published)
 
-Related to heat resilience Source checked 26 December 2026
+Related to heat resilience Source checked 1 January 2027
 
 [Review details](https://commonshade.asia/opportunities/opp-climafii-india-cohort3-2027/)
 
@@ -256,7 +256,7 @@ Deadline
 
 15 January 2027 (cut-off time not published)
 
-Direct heat relevance Source checked 26 December 2026
+Direct heat relevance Source checked 1 January 2027
 
 [Review details](https://commonshade.asia/opportunities/opp-ishw-2027-abstracts/)
 
@@ -266,7 +266,7 @@ Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
 University of York, Centre for Health Economics
 
-**Deadline**: 15 January 2027, 16:00 UTC · 15 days leftAs published: “No later than 15 January 2027 before 4pm (UTC)”
+**Deadline**: 15 January 2027, 16:00 UTC · 14 days leftAs published: “No later than 15 January 2027 before 4pm (UTC)”
 
 **Location**: University of York, United Kingdom; the topic is South Asia. Part-time and distance study are not offered. On site
 
@@ -276,7 +276,7 @@ University of York, Centre for Health Economics
 
 **Why this is relevant to heat**: One of its six topics is heat, work and adaptation in South Asia.
 
-**Source checked**: 26 December 2026
+**Source checked**: 1 January 2027
 
 Eligibility and source details
 
@@ -291,7 +291,7 @@ Eligibility and source details
 **Sources**: [Centre for Health Economics, University of York: CHE PhD studentship opportunity 2027/28](https://www.york.ac.uk/che/news/news-2026/phd-studentship-advert-2027/)
 
 [View official listing](https://www.york.ac.uk/che/news/news-2026/phd-studentship-advert-2027/)
-[Share on WhatsApp](https://wa.me/?text=PhD%20studentship%202027%2F28%3A%20Heat%2C%20work%20and%20adaptation%2C%20the%20economics%20of%20a%20warming%20South%20Asia%2C%20University%20of%20York%2C%20Centre%20for%20Health%20Economics%0ALocation%3A%20University%20of%20York%2C%20United%20Kingdom%3B%20the%20topic%20is%20South%20Asia.%20Part-time%20and%20distance%20study%20are%20not%20offered.%0ADeadline%3A%2015%20January%202027%2C%2016%3A00%20UTC%20%C2%B7%2015%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-york-che-heat-work-phd-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=PhD%20studentship%202027%2F28%3A%20Heat%2C%20work%20and%20adaptation%2C%20the%20economics%20of%20a%20warming%20South%20Asia%2C%20University%20of%20York%2C%20Centre%20for%20Health%20Economics%0ALocation%3A%20University%20of%20York%2C%20United%20Kingdom%3B%20the%20topic%20is%20South%20Asia.%20Part-time%20and%20distance%20study%20are%20not%20offered.%0ADeadline%3A%2015%20January%202027%2C%2016%3A00%20UTC%20%C2%B7%2014%20days%20left%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-york-che-heat-work-phd-2027%2F)
 
 Opportunity
 
@@ -317,9 +317,9 @@ Solutions based in and led from India and/or Brazil; solutions based elsewhere q
 
 Deadline
 
-20 January 2027, 12:00 ET · 20 days left
+20 January 2027, 12:00 ET · 19 days left
 
-Direct heat relevance Source checked 26 December 2026
+Direct heat relevance Source checked 1 January 2027
 
 [Review details](https://commonshade.asia/opportunities/opp-solve-sanofi-youth-2027/)
 
@@ -347,9 +347,9 @@ Open to district energy systems anywhere; the ceremony is in Bangkok.
 
 Deadline
 
-22 January 2027, 23:59 CET · 22 days left
+22 January 2027, 23:59 CET · 21 days left
 
-Related to heat resilience Source checked 26 December 2026
+Related to heat resilience Source checked 1 January 2027
 
 [Review details](https://commonshade.asia/opportunities/opp-gdeca-2027/)
 
@@ -379,7 +379,7 @@ Deadline
 
 12 February 2027 (cut-off time not published)
 
-Direct heat relevance Source checked 26 December 2026
+Direct heat relevance Source checked 1 January 2027
 
 [Review details](https://commonshade.asia/opportunities/opp-liveability-cool-earth-2027/)
 
@@ -411,7 +411,7 @@ Deadline
 
 31 March 2027 (cut-off time not published)
 
-Related to heat resilience Source checked 26 December 2026
+Related to heat resilience Source checked 1 January 2027
 
 [Review details](https://commonshade.asia/opportunities/opp-gcf-readiness-2027/)
 
@@ -441,7 +441,7 @@ Deadline
 
 22 July 2027 (cut-off time not published)
 
-Direct heat relevance Source checked 26 December 2026
+Direct heat relevance Source checked 1 January 2027
 
 [Review details](https://commonshade.asia/opportunities/opp-frontiers-heat-sports-2027/)
 
@@ -461,7 +461,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Communications for coordinated action on extreme heat and public health.
 
-**Source checked**: 26 December 2026
+**Source checked**: 1 January 2027
 
 Eligibility and source details
 
@@ -494,7 +494,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Faculty post whose listing names heat resilience among its areas.
 
-**Source checked**: 26 December 2026
+**Source checked**: 1 January 2027
 
 Eligibility and source details
 
@@ -525,7 +525,7 @@ JobFor individualsHeat-network organisationUntil filled (as stated)Verified
 
 **Why this is relevant to heat**: CLASP works on the efficiency of appliances including air conditioners and fans, but this role covers India's energy efficiency programmes broadly and lists no cooling- or heat-specific duties.
 
-**Source checked**: 26 December 2026
+**Source checked**: 1 January 2027
 
 Eligibility and source details
 
@@ -566,11 +566,11 @@ Deadline
 
 No deadline published (not the same as rolling)
 
-Direct heat relevance Source checked 26 December 2026
+Direct heat relevance Source checked 1 January 2027
 
 [Review details](https://commonshade.asia/opportunities/opp-plos-climate-heat-health-2026/)
 
-Individual consultancyFor individualsRelated to heat resilienceStatus unclearSource unavailable
+Individual consultancyFor individualsRelated to heat resilienceStatus unclearVerified
 
 ### [Consultant Project Architect - BE for Health](https://commonshade.asia/opportunities/car-selco-architect-be-health/)
 
@@ -586,7 +586,7 @@ Individual consultancyFor individualsRelated to heat resilienceStatus unclearSou
 
 **Why this is relevant to heat**: Designs healthcare buildings for underserved communities; the listing asks for assessments of thermal comfort in existing facilities, one of several building needs it names.
 
-**Source checked**: 22 December 2026
+**Source checked**: 1 January 2027
 
 Eligibility and source details
 
@@ -633,7 +633,7 @@ Deadline
 
 No deadline published (not the same as rolling)
 
-Related to heat resilience Source checked 26 December 2026
+Related to heat resilience Source checked 1 January 2027
 
 [Review details](https://commonshade.asia/opportunities/opp-he-envhlth-02-2027/)
 
@@ -653,7 +653,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Urban and regional climate modelling; the listing names heat-health among its concerns.
 
-**Source checked**: 26 December 2026
+**Source checked**: 1 January 2027
 
 Eligibility and source details
 
@@ -684,7 +684,7 @@ JobFor individualsHeat-network organisationStatus unclearVerified
 
 **Why this is relevant to heat**: SELCO Foundation works on heat (including design for work at high temperatures), but this disaster and climate resilience role lists no heat-specific duties.
 
-**Source checked**: 26 December 2026
+**Source checked**: 1 January 2027
 
 Eligibility and source details
 
@@ -699,7 +699,7 @@ Eligibility and source details
 [View official listing](https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/)
 [Share on WhatsApp](https://wa.me/?text=Program%20Manager%20-%20Disaster%20%26%20Climate%20Resilience%2C%20SELCO%20Foundation%0ALocation%3A%20Bengaluru%20(SELCO%20Foundation%20headquarters)%2C%20with%20regular%20travel%20to%20project%20areas%20in%20the%20Northeast%2C%20Maharashtra%2C%20Karnataka%20and%20Odisha.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-selco-pm-disaster-climate%2F)
 
-JobFor individualsDirect heat relevanceOpenVerified
+JobFor individualsDirect heat relevanceStatus unclearSource unavailable
 
 ### [Programme Manager, Heat Resilience & Performance Centre (2-year contract)](https://commonshade.asia/opportunities/car-nus-hrpc-programme-manager/)
 
@@ -746,7 +746,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Turns heat-health research into practical policy recommendations with ASEAN partners.
 
-**Source checked**: 26 December 2026
+**Source checked**: 1 January 2027
 
 Eligibility and source details
 
@@ -779,7 +779,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: A research post at the Heat Resilience and Performance Centre, which studies extreme heat as a health and performance challenge.
 
-**Source checked**: 26 December 2026
+**Source checked**: 1 January 2027
 
 Eligibility and source details
 
@@ -796,7 +796,7 @@ Eligibility and source details
 [View official listing](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Heat-Resilience-and-Performance-Centre%29-Kent/58192044/)
 [Share on WhatsApp](https://wa.me/?text=Research%20Assistant%20(Heat%20Resilience%20and%20Performance%20Centre)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-nus-hrpc-ra-33856%2F)
 
-Research positionFor individualsDirect heat relevanceOpenVerified
+Research positionFor individualsDirect heat relevanceStatus unclearSource unavailable
 
 ### [Research Assistant (Urban Microclimate Modeling and Graph Neural Networks)](https://commonshade.asia/opportunities/car-nus-microclimate-ra-33562/)
 
@@ -829,7 +829,7 @@ Eligibility and source details
 [View official listing](https://careers.nus.edu.sg/job/Research-Assistant-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33562-en_GB/)
 [Share on WhatsApp](https://wa.me/?text=Research%20Assistant%20(Urban%20Microclimate%20Modeling%20and%20Graph%20Neural%20Networks)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Kent%20Ridge%20Campus%2C%20Singapore%3B%20field%20work%20in%20HDB%20precincts%20and%20test-bed%20sites.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-nus-microclimate-ra-33562%2F)
 
-Research positionFor individualsDirect heat relevanceOpenVerified
+Research positionFor individualsDirect heat relevanceStatus unclearSource unavailable
 
 ### [Research Engineer/Assistant (Environmental and Thermal Sensing)](https://commonshade.asia/opportunities/car-nus-thermal-sensing-engineer/)
 
@@ -876,7 +876,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Simulation work for CoolNUS, a campus-scale living laboratory for urban heat.
 
-**Source checked**: 26 December 2026
+**Source checked**: 1 January 2027
 
 Eligibility and source details
 
@@ -893,7 +893,7 @@ Eligibility and source details
 [View official listing](https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-Fellow-%28Environmental%2C-Energy-and-Thermal-Simulation%29-Kent/61760544/)
 [Share on WhatsApp](https://wa.me/?text=Research%20Fellow%20(Environmental%2C%20Energy%20and%20Thermal%20Simulation)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fcommonshade.asia%2Fopportunities%2Fcar-nus-coolnus-rf-35064%2F)
 
-Research positionFor individualsRelated to heat resilienceOpenVerified
+Research positionFor individualsRelated to heat resilienceStatus unclearSource unavailable
 
 ### [Research Fellow (Urban Microclimate Modeling and Graph Neural Networks)](https://commonshade.asia/opportunities/car-nus-microclimate-rf/)
 
@@ -1225,7 +1225,7 @@ Deadline
 
 8 December 2026, 14:00 ET
 
-Direct heat relevance Source checked 26 December 2026
+Direct heat relevance Source checked 1 January 2027
 
 [Review details](https://commonshade.asia/opportunities/opp-gcc-nexa-lighthouse-2026/)
 
@@ -1276,7 +1276,7 @@ Individual consultancyFor individualsRelated to heat resilienceDeadline passedVe
 
 **Why this is relevant to heat**: Sustainable cooling and cold chains are part of how people and supply chains are protected from heat, but this role builds monitoring and learning for the programme as a whole and the posting does not mention extreme heat or Asia.
 
-**Source checked**: 26 December 2026
+**Source checked**: 1 January 2027
 
 Eligibility and source details
 
@@ -1387,7 +1387,7 @@ Deadline
 
 2 November 2026, 17:00 GMT+1
 
-Direct heat relevance Source checked 26 December 2026
+Direct heat relevance Source checked 1 January 2027
 
 [Review details](https://commonshade.asia/opportunities/opp-ilo-th-heat-review-2026/)
 
@@ -1598,7 +1598,7 @@ Deadline
 
 22 May 2026 (cut-off time not published)
 
-Heat-network organisation Source checked 26 December 2026
+Heat-network organisation Source checked 1 January 2027
 
 [Review details](https://commonshade.asia/opportunities/opp-grp-2026/)
 
@@ -1628,7 +1628,7 @@ Deadline
 
 17 May 2026 (cut-off time not published)
 
-Direct heat relevance Source checked 26 December 2026
+Direct heat relevance Source checked 1 January 2027
 
 [Review details](https://commonshade.asia/opportunities/opp-unicef-climate-health-2026/)
 
@@ -1661,7 +1661,7 @@ Deadline
 
 No deadline published (not the same as rolling)
 
-Heat-network organisation Source checked 26 December 2026
+Heat-network organisation Source checked 1 January 2027
 
 [Review details](https://commonshade.asia/opportunities/opp-iki-medium-2026/)
 
@@ -1691,7 +1691,7 @@ Deadline
 
 No deadline published (not the same as rolling)
 
-Heat-network organisation Source checked 26 December 2026
+Heat-network organisation Source checked 1 January 2027
 
 [Review details](https://commonshade.asia/opportunities/opp-iki-small-2026/)
 

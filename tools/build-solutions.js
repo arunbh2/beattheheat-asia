@@ -416,7 +416,9 @@ function countryPage(s) {
     return `${st}${head ? `<b>${url || esc(head)}</b>${parts.length ? " " : ""}` : ""}${parts.join(" ")}`;
   }
   const section = (k, v) => { const h = val(v, 0); return h ? `<section class="cty-s" id="${k}"><h2>${esc(pretty(k))}</h2><div class="cty-v">${h}</div></section>` : ""; };
-  const blocks = orderKeys(c).filter(k => !/^(name|known|inferred|uncertain|scope)$/.test(k)).map(k => section(k, c[k])).filter(Boolean);
+  const blocks = orderKeys(c).filter(k => !/^(name|known|inferred|uncertain|scope)$/.test(k)).map(k => { const h = section(k, c[k]);
+    // India's 2026 record and IMD's January outlook sit beside the measures they belong with (words shared with /el-nino/)
+    return h && k === "heat_context" && s.slug === "india" ? h.replace(/<\/section>$/, () => `${require("./india-heat-record-text.js").html(esc, ext)}</section>`) : h; }).filter(Boolean);
   const kiu = (c.known || c.uncertain) ? `<section class="cty-s"><h2>Overall</h2><p><b>Known:</b> ${esc(c.known || "")}</p>${c.inferred ? `<p><b>Inferred:</b> ${esc(c.inferred)}</p>` : ""}<p><b>Uncertain:</b> ${esc(c.uncertain || "")}</p></section>` : "";
   const cityKeys = ci => orderKeys(ci).filter(k => k !== "name");
   const cities = (d.cities || []).length ? `<section class="cty-s" id="cities"><h2>Cities</h2><div class="cty-cities">${d.cities.map(ci => `<article class="cty-city"><h3>${esc(ci.name)}</h3>${cityKeys(ci).map(k => { const h = val(ci[k], 1); return h ? `<p><b>${esc(pretty(k))}:</b> ${h}</p>` : ""; }).join("")}</article>`).join("")}</div></section>` : "";

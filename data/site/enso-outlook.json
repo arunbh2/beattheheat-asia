@@ -1,6 +1,6 @@
 {
- "about": "The current El Niño outlook, shared by the El Niño watch on /signals/, the explainer at /el-nino/, the guide at /el-nino-and-cities/ and the printable briefing (read through tools/enso-outlook.js, which also checks this record and supplies the sentences every page repeats). Each entry keeps the issuer's own issue date, forecast period, geography and index; entries with different indices or baselines are never combined or averaged. Every entry names the claims it rests on in research/2026-11/enso-asia/claims.json or research/2026-11/enso-update/claims.json; the build stops if one has not passed the source check. To update: stage the new bulletin in a batch, run verify-sources.yml and the batch's gate.js, move the superseded entry to 'history', then edit this file. 'checked' is the editorial check date: it appears in source details and metadata only, never as a date the content was added. A failed fetch changes nothing here: the last verified bulletin stays until a newer one is confirmed.",
- "checked": "2026-12-15",
+ "about": "The current El Niño outlook, shared by the El Niño watch on /signals/, the explainer at /el-nino/, the guide at /el-nino-and-cities/ and the printable briefing (read through tools/enso-outlook.js, which also checks this record and supplies the sentences every page repeats). Each entry keeps the issuer's own issue date, forecast period, geography and index; entries with different indices or baselines are never combined or averaged. Every entry names the claims it rests on in research/2026-11/enso-asia, research/2026-11/enso-update or research/2027-01/india-2026-enso (claims.json); the build stops if one has not passed the source check. To update: stage the new bulletin in a batch, run verify-sources.yml and the batch's gate.js, move the superseded entry to 'history', then edit this file. 'checked' is the editorial check date: it appears in source details and metadata only, never as a date the content was added. A failed fetch changes nothing here: the last verified bulletin stays until a newer one is confirmed.",
+ "checked": "2027-01-01",
  "status": {
   "label": "El Niño Advisory",
   "means": "NOAA's alert status when El Niño conditions are observed and expected to continue.",
@@ -87,101 +87,78 @@
   {
    "issuer": "NOAA Climate Prediction Center",
    "title": "ENSO: Recent Evolution, Current Status and Predictions (weekly update)",
-   "issued": "2026-12-14",
+   "issued": "2026-12-28",
    "kind": "Observed",
-   "period": "recent weeks to 14 December 2026",
+   "period": "recent weeks to 28 December 2026",
    "geography": "Tropical Pacific",
    "index": "Weekly Niño indices and RONI (weekly values are not three-month indices)",
-   "says": "A weekly monitoring summary between monthly discussions, not a new outlook. It keeps the El Niño Advisory; the latest weekly Niño 3.4 departure is +2.5 °C (a weekly value, not the three-month RONI). Suppressed convection and rainfall has persisted over Indonesia since June 2026.",
+   "says": "A weekly monitoring summary between monthly discussions, not a new outlook. It keeps the El Niño Advisory; the latest weekly Niño 3.4 departure is +2.6 °C (a weekly value, not the three-month RONI), and the rise in sea surface temperature anomalies has slowed or reversed. Suppressed convection and rainfall have persisted over Indonesia.",
    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf",
    "claims": [
-    "u-noaa-weekly",
-    "d-noaa-weekly-1214",
-    "u-noaa-indonesia"
+    "j-noaa-weekly"
    ]
   },
   {
    "issuer": "Australian Bureau of Meteorology",
    "title": "Climate driver update: ENSO and the Indian Ocean",
-   "issued": "2026-11",
+   "issued": "2026-12-22",
    "kind": "Observed and forecast",
-   "period": "week ending 22 November 2026; outlook to March to May 2027 (southern autumn)",
+   "period": "week ending 20 December 2026; outlook to March to May 2027 (southern autumn)",
    "geography": "Tropical Pacific and Indian Ocean",
    "index": "Weekly relative Niño3.4 (not RONI); weekly Indian Ocean Dipole index",
-   "says": "Weekly relative Niño3.4 of +2.67 °C for the week ending 22 November 2026, below the event's peak so far of +2.88 °C. Most models expect warming to peak in December or January and to stay above El Niño thresholds into the southern autumn of 2027 (March to May 2027). The Bureau notes that a strong Niño3.4 signal does not necessarily mean strong impacts.",
+   "says": "Weekly relative Niño3.4 of +2.90 °C for the week ending 20 December 2026, the event's highest weekly value so far. Models expect a peak in December or January, with values above El Niño thresholds into the southern autumn of 2027 (March to May 2027). The Bureau notes that a strong Niño3.4 signal does not necessarily mean strong impacts on Australian rainfall and temperature.",
    "url": "https://www.bom.gov.au/climate/enso/",
    "link": "Bureau of Meteorology's update",
    "claims": [
-    "u-bom-now",
-    "u-bom-fc",
-    "u-bom-impact"
+    "j-bom",
+    "j-bom-limit"
    ]
   },
   {
    "issuer": "ASEAN Specialised Meteorological Centre",
-   "title": "Regional Climate: El Niño / La Niña (status updated 20 November 2026, with October 2026 values)",
-   "issued": "2026-11-20",
+   "title": "Regional Climate: El Niño / La Niña (status updated 18 December 2026, with November 2026 values)",
+   "issued": "2026-12-18",
    "kind": "Observed and forecast",
-   "period": "October 2026, and August to October 2026; outlook to April 2027",
+   "period": "November 2026, and September to November 2026; outlook to April 2027",
    "geography": "Niño3.4 region, read for Southeast Asia",
    "index": "Relative Niño3.4; RONI (three-month); events classified at ±0.65 °C",
-   "says": "Relative Niño3.4 of 2.3 °C for October 2026 and 2.0 °C for August to October 2026. The index is predicted to peak during November to December 2026; strong El Niño conditions are predicted to persist until February to March 2027, with El Niño continuing until at least March to April 2027; most models (more than 70%) predict El Niño will still be present in April 2027.",
+   "says": "Relative Niño3.4 of 2.2 °C for November 2026 and for September to November 2026. The index has reached or is nearing its peak. Strong El Niño conditions are predicted until February to March 2027, with El Niño continuing until at least March to April 2027; most models (more than 70%) predict El Niño will still be present in April 2027.",
    "url": "https://asmc.asean.org/asmc-el-nino/",
    "link": "ASMC's El Niño status",
    "claims": [
-    "u-asmc-peak",
-    "u-asmc-oct",
-    "u-asmc-apr",
-    "d-asmc-1120"
+    "j-asmc"
    ]
   },
   {
    "issuer": "India Meteorological Department",
-   "title": "Seasonal outlook for the winter season (December 2026 to February 2027), press release",
-   "issued": "2026-11-30",
+   "title": "Rainfall outlook for January to March 2027, with rainfall and temperature for January 2027 (press release)",
+   "issued": "2026-12-31",
    "kind": "Observed and forecast",
-   "period": "current conditions; El Niño outlook to May 2027",
+   "period": "current conditions; outlook for January 2027 and January to March 2027",
    "geography": "Pacific and Indian Oceans, read for India",
-   "index": "IMD's Climate Forecast System models; Dipole Mode Index",
-   "says": "Very strong El Niño conditions prevail over the Pacific Ocean and, according to IMD's Climate Forecast System models, are likely to persist till May 2027. The Dipole Mode Index has crossed the threshold for a positive Indian Ocean Dipole event, while the models indicate neutral conditions are likely during December 2026. For India, IMD expects above-normal minimum temperatures over most parts of the country from December 2026 to February 2027, and below-normal cold wave duration over large parts of northwest India.",
-   "url": "https://mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf",
-   "link": "IMD's winter outlook",
+   "index": "Probability forecasts from a group of climate models, IMD's own among them",
+   "says": "Very strong El Niño conditions prevail and are likely to continue through January to March 2027, then gradually weaken. For India, IMD expects normal rainfall overall in January to March 2027, with less than normal over most of the southern peninsula and many parts of Northeast India, Rajasthan and Gujarat. Its January 2027 temperature outlook, with the exceptions, is on the India page.",
+   "url": "https://www.imdpune.gov.in/latestnews/PR_1_2027.pdf",
+   "link": "IMD's outlook of 31 December",
    "claims": [
-    "d-imd-lrf",
-    "d-imd-iod",
-    "d-imd-winter"
-   ]
-  },
-  {
-   "issuer": "India Meteorological Department",
-   "title": "ENSO and IOD Bulletin, October 2026",
-   "issued": "2026-10",
-   "kind": "Observed and forecast",
-   "period": "September 2026; outlook through January to March 2027",
-   "geography": "Tropical Pacific and Indian Ocean, read for India",
-   "index": "Niño 3.4 SST anomaly, ±0.5 °C (Monsoon Mission Coupled Forecast System, September 2026 start); Dipole Mode Index, ±0.4 °C",
-   "says": "A high likelihood of strong-to-very strong El Niño conditions persisting through January to March 2027. Neutral Indian Ocean Dipole conditions prevail and are most likely to continue; IMD notes some international centres expect the positive phase to continue in the near term. This was IMD's latest bulletin online on 26 November 2026.",
-   "url": "https://mausam.imd.gov.in/ClimateInformation/imdweb/CLIMATE_FCST/Bulletin/ENSO_IOD_Update_Bulletin.pdf",
-   "link": "IMD's ENSO and IOD bulletin",
-   "latest": true,
-   "claims": [
-    "u-imd-bull",
-    "u-imd-oct",
-    "u-imd-thresh"
+    "j-imd-enso",
+    "j-imd-rain",
+    "j-imd-jan-min",
+    "j-imd-jan-max"
    ]
   },
   {
    "issuer": "World Meteorological Organization",
-   "title": "Global Seasonal Climate Update for December 2026 to February 2027",
-   "issued": "2026-12-03",
+   "title": "Global Seasonal Climate Update for January to March 2027",
+   "issued": "2026-12-22",
    "kind": "Forecast",
-   "period": "December 2026 to February 2027",
+   "period": "January to March 2027",
    "geography": "Niño 3.4 region and the Indian Ocean",
    "index": "Niño 3.4 sea surface temperature anomaly, multi-model ensemble mean (not RONI)",
-   "says": "The seasonal average anomaly is forecast at about +3.7 °C, peaking between December 2026 and January 2027; a positive Indian Ocean Dipole is forecast to decline toward its normal.",
-   "url": "https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027",
+   "says": "The seasonal average anomaly is forecast at about +3.3 °C, peaking at about +3.7 °C in January 2027; the Indian Ocean Dipole is forecast to be close to its normal.",
+   "url": "https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-jfm2027",
    "claims": [
-    "n-wmo-gscu"
+    "j-wmo-gscu"
    ],
    "link": "WMO's seasonal update"
   },
@@ -202,17 +179,33 @@
    "latest": true
   },
   {
+   "issuer": "PAGASA, Philippines",
+   "title": "El Niño Advisory No. 7",
+   "issued": "2026-12-07",
+   "kind": "Observed and forecast",
+   "period": "November 2026; outlook through the first half of 2027",
+   "geography": "Philippines",
+   "index": "PAGASA's national assessment of rainfall and temperature",
+   "says": "The very strong El Niño is expected to persist until the first quarter of 2027, and its effects may continue through the first half of 2027. It raises the likelihood of below-normal rainfall, with dry spells and droughts in some areas, while heavy rain may still occur. In November 2026, 5 provinces had meteorological drought, 21 were under a dry spell and 17 had dry conditions.",
+   "url": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/climate/elninolanina/ENSO_Advi7.pdf",
+   "link": "PAGASA's advisory",
+   "claims": [
+    "j-ph",
+    "j-ph-nov"
+   ]
+  },
+  {
    "issuer": "ASEAN Specialised Meteorological Centre",
-   "title": "Seasonal forecast for November 2026 to January 2027",
-   "issued": "2026-11-05",
+   "title": "Seasonal forecast for December 2026 to February 2027",
+   "issued": "2026-12-02",
    "kind": "Forecast",
-   "period": "November 2026 to January 2027",
+   "period": "December 2026 to February 2027",
    "geography": "ASEAN region",
    "index": "Multi-model rainfall and temperature terciles",
-   "says": "Below-normal rainfall over parts of the southeastern and northeastern Maritime Continent and southeastern mainland Southeast Asia, and above-normal temperature over the ASEAN region. National services hold the national-scale outlook.",
+   "says": "Below-normal rainfall over the northeastern Maritime Continent and southeastern mainland Southeast Asia, above-normal rainfall over western parts of the equatorial region, and above-normal temperature over the ASEAN region. National services hold the national-scale outlook.",
    "url": "https://asmc.asean.org/asmc-seasonal-outlook/",
    "claims": [
-    "e-asmc-outlook"
+    "j-asmc-djf"
    ],
    "link": "ASMC's regional outlook"
   }
@@ -314,28 +307,135 @@
    "claims": [
     "e-mss"
    ]
+  },
+  {
+   "issuer": "NOAA Climate Prediction Center",
+   "title": "ENSO: Recent Evolution, Current Status and Predictions (weekly update)",
+   "issued": "2026-12-14",
+   "kind": "Observed",
+   "period": "recent weeks to 14 December 2026",
+   "geography": "Tropical Pacific",
+   "index": "Weekly Niño indices and RONI (weekly values are not three-month indices)",
+   "says": "A weekly monitoring summary between monthly discussions, not a new outlook. It keeps the El Niño Advisory; the latest weekly Niño 3.4 departure is +2.5 °C (a weekly value, not the three-month RONI). Suppressed convection and rainfall has persisted over Indonesia since June 2026. Superseded by the weekly update of 28 December 2026.",
+   "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf",
+   "claims": [
+    "u-noaa-weekly",
+    "d-noaa-weekly-1214",
+    "u-noaa-indonesia"
+   ]
+  },
+  {
+   "issuer": "Australian Bureau of Meteorology",
+   "title": "Climate driver update: ENSO and the Indian Ocean",
+   "issued": "2026-11",
+   "kind": "Observed and forecast",
+   "period": "week ending 22 November 2026; outlook to March to May 2027 (southern autumn)",
+   "geography": "Tropical Pacific and Indian Ocean",
+   "index": "Weekly relative Niño3.4 (not RONI); weekly Indian Ocean Dipole index",
+   "says": "Weekly relative Niño3.4 of +2.67 °C for the week ending 22 November 2026, below the event's peak so far of +2.88 °C. Most models expect warming to peak in December or January and to stay above El Niño thresholds into the southern autumn of 2027 (March to May 2027). The Bureau notes that a strong Niño3.4 signal does not necessarily mean strong impacts. Superseded by the update of 22 December 2026.",
+   "url": "https://www.bom.gov.au/climate/enso/",
+   "claims": [
+    "u-bom-now",
+    "u-bom-fc",
+    "u-bom-impact"
+   ]
+  },
+  {
+   "issuer": "ASEAN Specialised Meteorological Centre",
+   "title": "Regional Climate: El Niño / La Niña (status updated 20 November 2026, with October 2026 values)",
+   "issued": "2026-11-20",
+   "kind": "Observed and forecast",
+   "period": "October 2026, and August to October 2026; outlook to April 2027",
+   "geography": "Niño3.4 region, read for Southeast Asia",
+   "index": "Relative Niño3.4; RONI (three-month); events classified at ±0.65 °C",
+   "says": "Relative Niño3.4 of 2.3 °C for October 2026 and 2.0 °C for August to October 2026. The index is predicted to peak during November to December 2026; strong El Niño conditions are predicted to persist until February to March 2027, with El Niño continuing until at least March to April 2027; most models (more than 70%) predict El Niño will still be present in April 2027. Superseded by the status of 18 December 2026.",
+   "url": "https://asmc.asean.org/asmc-el-nino/",
+   "claims": [
+    "u-asmc-peak",
+    "u-asmc-oct",
+    "u-asmc-apr",
+    "d-asmc-1120"
+   ]
+  },
+  {
+   "issuer": "India Meteorological Department",
+   "title": "Seasonal outlook for the winter season (December 2026 to February 2027), press release",
+   "issued": "2026-11-30",
+   "kind": "Observed and forecast",
+   "period": "current conditions; El Niño outlook to May 2027",
+   "geography": "Pacific and Indian Oceans, read for India",
+   "index": "IMD's Climate Forecast System models; Dipole Mode Index",
+   "says": "Very strong El Niño conditions prevail over the Pacific Ocean and, according to IMD's Climate Forecast System models, are likely to persist till May 2027. The Dipole Mode Index has crossed the threshold for a positive Indian Ocean Dipole event, while the models indicate neutral conditions are likely during December 2026. For India, IMD expects above-normal minimum temperatures over most parts of the country from December 2026 to February 2027, and below-normal cold wave duration over large parts of northwest India. IMD's outlook of 31 December 2026 gives its later reading of El Niño and the Indian Ocean Dipole, and its temperature outlook for January 2027.",
+   "url": "https://mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf",
+   "claims": [
+    "d-imd-lrf",
+    "d-imd-iod",
+    "d-imd-winter"
+   ]
+  },
+  {
+   "issuer": "India Meteorological Department",
+   "title": "ENSO and IOD Bulletin, October 2026",
+   "issued": "2026-10",
+   "kind": "Observed and forecast",
+   "period": "September 2026; outlook through January to March 2027",
+   "geography": "Tropical Pacific and Indian Ocean, read for India",
+   "index": "Niño 3.4 SST anomaly, ±0.5 °C (Monsoon Mission Coupled Forecast System, September 2026 start); Dipole Mode Index, ±0.4 °C",
+   "says": "A high likelihood of strong-to-very strong El Niño conditions persisting through January to March 2027. Neutral Indian Ocean Dipole conditions prevail and are most likely to continue; IMD notes some international centres expect the positive phase to continue in the near term. IMD's outlook of 31 December 2026 gives its later reading.",
+   "url": "https://mausam.imd.gov.in/ClimateInformation/imdweb/CLIMATE_FCST/Bulletin/ENSO_IOD_Update_Bulletin.pdf",
+   "claims": [
+    "u-imd-bull",
+    "u-imd-oct",
+    "u-imd-thresh"
+   ]
+  },
+  {
+   "issuer": "World Meteorological Organization",
+   "title": "Global Seasonal Climate Update for December 2026 to February 2027",
+   "issued": "2026-12-03",
+   "kind": "Forecast",
+   "period": "December 2026 to February 2027",
+   "geography": "Niño 3.4 region and the Indian Ocean",
+   "index": "Niño 3.4 sea surface temperature anomaly, multi-model ensemble mean (not RONI)",
+   "says": "The seasonal average anomaly is forecast at about +3.7 °C, peaking between December 2026 and January 2027; a positive Indian Ocean Dipole is forecast to decline toward its normal. Superseded by the update for January to March 2027.",
+   "url": "https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027",
+   "claims": [
+    "n-wmo-gscu"
+   ]
+  },
+  {
+   "issuer": "ASEAN Specialised Meteorological Centre",
+   "title": "Seasonal forecast for November 2026 to January 2027",
+   "issued": "2026-11-05",
+   "kind": "Forecast",
+   "period": "November 2026 to January 2027",
+   "geography": "ASEAN region",
+   "index": "Multi-model rainfall and temperature terciles",
+   "says": "Below-normal rainfall over parts of the southeastern and northeastern Maritime Continent and southeastern mainland Southeast Asia, and above-normal temperature over the ASEAN region. National services hold the national-scale outlook. Superseded by the forecast for December 2026 to February 2027.",
+   "url": "https://asmc.asean.org/asmc-seasonal-outlook/",
+   "claims": [
+    "e-asmc-outlook"
+   ]
   }
  ],
  "iod": {
-  "text": "Agencies read the Indian Ocean Dipole differently, because each uses its own index and threshold. The Bureau of Meteorology reports a weekly index of +0.53 °C for the week ending 22 November 2026 and expects the positive event to weaken and return to neutral in early southern summer; ASMC expects positive conditions to return to neutral in January 2027; IMD's October bulletin reported neutral conditions on its ±0.4 °C threshold; its winter outlook of 30 November 2026 reports that the Dipole Mode Index has crossed the threshold for a positive event, with neutral conditions likely during December 2026. Read each with its own date; they are not averaged.",
+  "text": "The Indian Ocean Dipole, positive in late 2026, is now fading or neutral, and agencies read it on their own indices and thresholds. IMD reported neutral conditions on 31 December 2026 and expects them to continue through January to March 2027. The Bureau of Meteorology said on 22 December 2026 that the positive event was near its end, with a weekly index of +0.26 °C, in its neutral range, for the week ending 20 December 2026. ASMC expected a return to neutral by January 2027. Read each with its own date; they are not averaged.",
   "claims": [
-   "u-bom-iod",
-   "u-asmc-iod",
-   "u-imd-oct",
-   "u-imd-thresh",
-   "d-imd-iod"
+   "j-imd-iod",
+   "j-bom-iod",
+   "j-asmc-iod"
   ]
  },
  "unchanged": {
-  "text": "Since NOAA's discussion of 12 November 2026, the outlook holds with small shifts: NOAA's discussion of 10 December 2026 keeps the El Niño Advisory and a strong-to-very strong El Niño through January to March 2027, now a greater than 81% chance (79% in November). Its chance of a historic event fell from about 60% to 1 in 4 for November 2026 to January 2027, and November's Niño-3.4 value (+2.3 °C) was slightly below October's while the easternmost Pacific kept warming. WMO's updates of 3 December 2026 give a near-100% likelihood of El Niño conditions through March 2027.",
-  "since": "2026-11-12",
+  "text": "Since NOAA's discussion of 10 December 2026, the outlook holds: a strong-to-very strong El Niño through January to March 2027, then weakening. What is new is the timing and the Indian Ocean. WMO expects the peak around January 2027, and ASMC says the index has reached or is nearing its peak. The Indian Ocean Dipole, positive in late 2026, is neutral in IMD's reading of 31 December 2026. NOAA's next discussion is due on 14 January 2027.",
+  "since": "2026-12-10",
   "claims": [
    "n-noaa-status",
-   "n-noaa-change",
-   "n-noaa-historic",
-   "e-noaa-status",
-   "e-noaa-historic",
-   "n-wmo-update"
+   "n-noaa-peak",
+   "j-wmo-peak",
+   "j-asmc",
+   "j-imd-iod",
+   "j-bom-iod"
   ]
  },
  "attribution": {

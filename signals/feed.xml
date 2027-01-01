@@ -5,9 +5,17 @@
   <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/"/>
   <link rel="self" type="application/atom+xml" href="https://commonshade.asia/signals/feed.xml"/>
   <id>https://beattheheat.asia/signals/</id>
-  <updated>2026-12-22T00:00:00Z</updated>
+  <updated>2026-12-31T00:00:00Z</updated>
   <author><name>Common Shade</name><uri>https://commonshade.asia/</uri></author>
   <rights>CC BY 4.0</rights>
+  <entry>
+    <title>India's weather service reports 2026 as the country's warmest year since 1901</title>
+    <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-india-warmest-year-2026"/>
+    <id>https://beattheheat.asia/signals/#sig-india-warmest-year-2026</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <category term="finding"/>
+    <summary>The India Meteorological Department (IMD) reported on 31 December 2026 that India's average air temperature over land was 0.67 °C above normal in 2026, the highest since its records began in 1901 and just ahead of 2024 at 0.65 °C. The five warmest years in the record have all come since 2009. Each season was warmer than normal, most of all October to December, at 0.87 °C above. The 2026 figures come from press reports of IMD's briefing, as its annual statement was not yet online; the earlier years are in IMD's statement for 2025, which compares with the 1991 to 2020 average. A yearly average does not show how many days or nights were dangerous, or who was exposed. Who: India Meteorological Department. Where: India. Latest development: 31 December 2026. Evidence states, sources and what is not known are on the record.</summary>
+  </entry>
   <entry>
     <title>About 61% of India's mapped health facilities sent in heat illness data in 2026</title>
     <link rel="alternate" type="text/html" href="https://commonshade.asia/signals/#sig-india-heat-illness-reporting-2026"/>

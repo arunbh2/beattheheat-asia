@@ -219,6 +219,32 @@
     }
    }
   ],
+  "https://dailypioneer.com/india/2026-indias-hottest-year-on-record-imd-data-shows": [
+   {
+    "kind": "content",
+    "batch": "2027-01-india-2026-enso",
+    "checked": "2027-01-01",
+    "status": "OK",
+    "terms": {
+     "hottest year since nationwide temperature records began in 1901": true,
+     "0.67 degrees Celsius above normal, surpassing the previous record set in 2024": true,
+     "0.65 degrees Celsius above normal recorded in 2024": true,
+     "second-warmest year on record in terms of annual mean maximum temperature": true,
+     "0.70 degrees Celsius per 100 years": true,
+     "0.90 degrees Celsius per century": true,
+     "0.50 degrees Celsius per century": true
+    },
+    "passages": {
+     "hottest year since nationwide temperature records began in 1901": "…ottest year on record, IMD data shows Pioneer News Service Published on: 01 Jan 2027, 3:06 am Copied Follow Us India recorded its hottest year since nationwide temperature records began in 1901, with the annual mean temperature in 2026 rising 0.67 degrees Celsius above normal, surpassing the previous record set in 2024.",
+     "0.67 degrees Celsius above normal, surpassing the previous record set in 2024": "…dia recorded its hottest year since nationwide temperature records began in 1901, with the annual mean temperature in 2026 rising 0.67 degrees Celsius above normal, surpassing the previous record set in 2024.",
+     "0.65 degrees Celsius above normal recorded in 2024": "The annual temperature anomaly was 0.02 degrees Celsius higher than the previous record of 0.65 degrees Celsius above normal recorded in 2024, making 2026 the warmest year in India’s 125-year temperature record.",
+     "second-warmest year on record in terms of annual mean maximum temperature": "Despite these unusually high readings, 2026 was the second-warmest year on record in terms of annual mean maximum temperature, according to the IMD.",
+     "0.70 degrees Celsius per 100 years": "India’s annual mean temperature has increased at a rate of 0.70 degrees Celsius per 100 years, with maximum temperatures rising faster at 0.90 degrees Celsius per century.",
+     "0.90 degrees Celsius per century": "India’s annual mean temperature has increased at a rate of 0.70 degrees Celsius per 100 years, with maximum temperatures rising faster at 0.90 degrees Celsius per century.",
+     "0.50 degrees Celsius per century": "Minimum temperatures have increased by 0.50 degrees Celsius per century."
+    }
+   }
+  ],
   "https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf": [
    {
     "kind": "content",
@@ -1380,6 +1406,23 @@
      "increase heat exposure and place additional pressure on agriculture and food security": "Southeast Asia and the South-West Pacific: Below-normal rainfall and above-normal temperatures could aggravate existing drought and water shortages, increase heat exposure and place additional pressure on agriculture and food security.",
      "2026 will be one of the warmest years on record": "“2026 will be one of the warmest years on record, and 2027 is expected to be even warmer than that,” said WMO Secretary-General Celeste Saulo."
     }
+   },
+   {
+    "kind": "content",
+    "batch": "2027-01-india-2026-enso",
+    "checked": "2027-01-01",
+    "status": "OK",
+    "terms": {
+     "22 December 2026": true,
+     "likely to reach maximum intensity around January 2027 before gradually weakening": true,
+     "Below-normal rainfall and above-normal temperatures could aggravate existing drought and water shortages, increase heat exposure": true,
+     "WMO will publish consolidated 2026 global temperature figures on 14 January": true
+    },
+    "passages": {
+     "likely to reach maximum intensity around January 2027 before gradually weakening": "The latest seasonal forecasts from the World Meteorological Organization (WMO) indicate that El Niño is likely to reach maximum intensity around January 2027 before gradually weakening.",
+     "Below-normal rainfall and above-normal temperatures could aggravate existing drought and water shortages, increase heat exposure": "Southeast Asia and the South-West Pacific: Below-normal rainfall and above-normal temperatures could aggravate existing drought and water shortages, increase heat exposure and place additional pressure on agriculture and food security.",
+     "WMO will publish consolidated 2026 global temperature figures on 14 January": "WMO will publish consolidated 2026 global temperature figures on 14 January."
+    }
    }
   ],
   "https://wmo.int/media/news/new-framework-and-toolkit-strengthens-extreme-heat-governance": [
@@ -2135,6 +2178,36 @@
     }
    }
   ],
+  "https://www.etvbharat.com/en/bharat/2026-india-warmest-year-since-1901-says-imd-enn26123106101": [
+   {
+    "kind": "content",
+    "batch": "2027-01-india-2026-enso",
+    "checked": "2027-01-01",
+    "status": "OK",
+    "terms": {
+     "warmest": true,
+     "warmest for India on record since 1901": true,
+     "0.67 degrees Celsius above normal": true,
+     "0.65 degrees Celsius above normal": true,
+     "0.76 degrees Celsius above normal in the winter season": true,
+     "0.45 degrees Celsius above normal in pre-monsoon": true,
+     "0.64 degrees Celsius above normal in the monsoon": true,
+     "0.87 degrees Celsius above normal in the post-monsoon": true,
+     "86 per cent of its long-period average": true
+    },
+    "passages": {
+     "warmest": "2026 India s Warmest Year Since 1901: IMD new year 2027 yearender 2026 ❯ E हिं অ বাং ગુ ಕ മ म ଓ ਪੰ த తె ار ❯ National English हिंदी उत्तर प्रदेश उत्तर…",
+     "warmest for India on record since 1901": "Representational Image ( IANS ) By PTI Published: December 31, 2026 at 7:31 PM IST 2 Min Read New Delhi: The year 2026 was the warmest for India on record since 1901, with the annual mean air temperature being 0.67 degrees Celsius above normal, the India Meteorological Department (IMD) said on…",
+     "0.67 degrees Celsius above normal": "…ST 2 Min Read New Delhi: The year 2026 was the warmest for India on record since 1901, with the annual mean air temperature being 0.67 degrees Celsius above normal, the India Meteorological Department (IMD) said on Thursday.",
+     "0.65 degrees Celsius above normal": "It said that previously, the warmest year for the country was 2024, when the annual mean air temperature was 0.65 degrees Celsius above normal.",
+     "0.76 degrees Celsius above normal in the winter season": "In 2026, seasonal mean temperatures stood at 0.76 degrees Celsius above normal in the winter season (January to February), 0.45 degrees Celsius above normal in pre-monsoon (March to May), 0.64 degrees Celsius above normal in the…",
+     "0.45 degrees Celsius above normal in pre-monsoon": "In 2026, seasonal mean temperatures stood at 0.76 degrees Celsius above normal in the winter season (January to February), 0.45 degrees Celsius above normal in pre-monsoon (March to May), 0.64 degrees Celsius above normal in the monsoon (June to September), and 0.87 degrees Celsius above normal in th…",
+     "0.64 degrees Celsius above normal in the monsoon": "…Celsius above normal in the winter season (January to February), 0.45 degrees Celsius above normal in pre-monsoon (March to May), 0.64 degrees Celsius above normal in the monsoon (June to September), and 0.87 degrees Celsius above normal in the post-monsoon season (October to December), according to the IMD…",
+     "0.87 degrees Celsius above normal in the post-monsoon": "…ees Celsius above normal in pre-monsoon (March to May), 0.64 degrees Celsius above normal in the monsoon (June to September), and 0.87 degrees Celsius above normal in the post-monsoon season (October to December), according to the IMD.",
+     "86 per cent of its long-period average": "The IMD said that the annual rainfall over the country was 86 per cent of its long-period average (LPA)."
+    }
+   }
+  ],
   "https://www.fao.org/newsroom/story/when-el-nino-brings-drought-every-minute-counts/en": [
    {
     "kind": "content",
@@ -2381,6 +2454,30 @@
     "passages": {
      "Meeting of Experts on Occupational Safety and Health in Extreme Weather Events and Changing Weather Patterns": "Having met in Geneva on 20-24 April 2026, the Meeting of Experts on occupational safety and health in extreme weather events and changing weather patterns recalled that such events are increasingly affecting the world of work, posing risks to the safety and health of workers, threate…",
      "heatwaves, cold waves": "Examples of these events or their impact include, but are not limited to, heatwaves, cold waves, heavy precipitation and floods, droughts, wildfires, tropical cyclones and sand and dust storms."
+    }
+   }
+  ],
+  "https://www.imdpune.gov.in/latestnews/statement_1_2026.pdf": [
+   {
+    "kind": "content",
+    "batch": "2027-01-india-2026-enso",
+    "checked": "2027-01-01",
+    "status": "OK",
+    "terms": {
+     "Statement on the Climate of India during 2025": true,
+     "2024 (+0.65°C), 2016": true,
+     "(+0.54°C), 2009 (+0.40°C), 2010 (+0.39°C), and 2017 (+0.38°C)": true,
+     "The warmest year on record was 2024": true,
+     "0.65°C above the long-term average": true,
+     "1991–2020 long-term average": true
+    },
+    "passages": {
+     "Statement on the Climate of India during 2025": "…पृथ्वी ववज्ञान मंत्रालय (एम. ओ. ई. एस.) Ministry of Earth Sciences (MoES) भारत मौसम ववज्ञान ववभाग INDIA METEOROLOGICAL DEPARTMENT Statement on the Climate of India during 2025 HIGHLIGHTS In 2025, all India annual mean land surface air temperature was 0.28°C higher than the 1991–2020 long-term average.",
+     "2024 (+0.65°C), 2016": "The five warmest years on record, in descending order, are 2024 (+0.65°C), 2016 (+0.54°C), 2009 (+0.40°C), 2010 (+0.39°C), and 2017 (+0.38°C).",
+     "(+0.54°C), 2009 (+0.40°C), 2010 (+0.39°C), and 2017 (+0.38°C)": "The five warmest years on record, in descending order, are 2024 (+0.65°C), 2016 (+0.54°C), 2009 (+0.40°C), 2010 (+0.39°C), and 2017 (+0.38°C).",
+     "The warmest year on record was 2024": "The warmest year on record was 2024, when temperatures across India were 0.65°C above the long-term average.",
+     "0.65°C above the long-term average": "The warmest year on record was 2024, when temperatures across India were 0.65°C above the long-term average.",
+     "1991–2020 long-term average": "Temperatures The country’s annual mean land surface air temperature in 2025 was +0.28°C above the 1991–2020 long-term average, ranking the year as the eighth warmest since records began in 1901 (Fig."
     }
    }
   ],

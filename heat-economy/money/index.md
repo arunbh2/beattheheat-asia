@@ -1,6 +1,6 @@
 Title: Funding and support for protection from heat
 Address: https://commonshade.asia/heat-economy/money/
-Updated: 2026-12-31
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > The funding landscape and access routes, open calls and careers, plus 78 funders and investors, 52 pieces of funding traced and 24 accelerators, prizes and challenges in protection from extreme heat.
@@ -149,7 +149,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Check institutional eligibility](https://www.international-climate-initiative.com/en/find-funding/medium-grants/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-iki-medium)
 
-**Source checked:** 26 December 2026 · [International Climate Initiative (IKI): Medium Grants](https://www.international-climate-initiative.com/en/find-funding/medium-grants/)
+**Source checked:** 1 January 2027 · [International Climate Initiative (IKI): Medium Grants](https://www.international-climate-initiative.com/en/find-funding/medium-grants/)
 
 Climate Justice Resilience Fund grantsPotential connection requiring confirmationNo public application route foundNo linked round in this collectionClimate Justice Resilience Fund
 
@@ -213,7 +213,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Monitor future calls](https://www.cjrfund.org/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-cjrf)
 
-**Source checked:** 26 December 2026 · [Climate Justice Resilience Fund: Climate Justice Resilience Fund](https://www.cjrfund.org/)
+**Source checked:** 1 January 2027 · [Climate Justice Resilience Fund: Climate Justice Resilience Fund](https://www.cjrfund.org/)
 
 Commonwealth Foundation grantsPotential connection requiring confirmationPeriodic competitive callsLinked round closed; programme continuesCommonwealth Foundation
 
@@ -343,7 +343,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Monitor future calls](https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-idrc-arch)
 
-**Source checked:** 26 December 2026 · [International Development Research Centre (IDRC): Advancing Research on Climate and Health](https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health)
+**Source checked:** 1 January 2027 · [International Development Research Centre (IDRC): Advancing Research on Climate and Health](https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health)
 
 APN Collaborative Regional Research (CRRP) and Scientific Capacity Development (CAPaBLE)Potential connection requiring confirmationPeriodic competitive callsConsortium or institutional leadNo linked round in this collectionAsia-Pacific Network for Global Change Research
 
@@ -407,7 +407,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Check institutional eligibility](https://www.apn-gcr.org/opportunities/calls-for-proposals/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-apn)
 
-**Source checked:** 26 December 2026 · [Asia-Pacific Network for Global Change Research: Calls for proposals](https://www.apn-gcr.org/opportunities/calls-for-proposals/)
+**Source checked:** 1 January 2027 · [Asia-Pacific Network for Global Change Research: Calls for proposals](https://www.apn-gcr.org/opportunities/calls-for-proposals/)
 
 Climate Adaptation and Resilience (CLARE)Related remit with a clear heat applicationPeriodic competitive callsConsortium or institutional leadNo linked round in this collectionInternational Development Research Centre, with UK Foreign, Commonwealth and Development Office
 
@@ -537,7 +537,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Check institutional eligibility](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-ENVHLTH-02) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-horizon-health)
 
-**Source checked:** 26 December 2026 · [European Commission (Funding and Tenders portal): HORIZON-HLTH-2027-01-ENVHLTH-02: Integrating climate-related exposures into the human exposome](https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/horizon-hlth-2027-01-envhlth-02.json)
+**Source checked:** 1 January 2027 · [European Commission (Funding and Tenders portal): HORIZON-HLTH-2027-01-ENVHLTH-02: Integrating climate-related exposures into the human exposome](https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/horizon-hlth-2027-01-envhlth-02.json)
 
 Nexa (climate and health, Africa, Latin America and the Caribbean)Explicit heat focusPeriodic competitive callsNo linked round in this collectionGrand Challenges Canada
 
@@ -671,7 +671,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Monitor future calls](https://www.grandchallenges.ca/portfolio/nexa-lighthouse/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-gcc-nexa-lighthouse)
 
-**Source checked:** 26 December 2026 · [Grand Challenges Canada: Funding Opportunity: Nexa Lighthouse](https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/) · [Grand Challenges Canada: Nexa Lighthouse](https://www.grandchallenges.ca/portfolio/nexa-lighthouse/)
+**Source checked:** 1 January 2027 · [Grand Challenges Canada: Funding Opportunity: Nexa Lighthouse](https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/) · [Grand Challenges Canada: Nexa Lighthouse](https://www.grandchallenges.ca/portfolio/nexa-lighthouse/)
 
 Wellcome Climate Impacts AwardsRelated remit with a clear heat applicationPeriodic competitive callsConsortium or institutional leadNo linked round in this collectionWellcome
 
@@ -1190,7 +1190,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Monitor future calls](https://www.globalresiliencepartnership.org/call-for-proposals-for-innovations-across-the-global-south-now-open/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-grp-challenge)
 
-**Source checked:** 26 December 2026 · [Global Resilience Partnership: Call for proposals for innovations across the Global South now open](https://www.globalresiliencepartnership.org/call-for-proposals-for-innovations-across-the-global-south-now-open/)
+**Source checked:** 1 January 2027 · [Global Resilience Partnership: Call for proposals for innovations across the Global South now open](https://www.globalresiliencepartnership.org/call-for-proposals-for-innovations-across-the-global-south-now-open/)
 
 UNICEF Venture Fund: climate and healthExplicit heat focusPeriodic competitive callsLinked round closed; programme continuesUNICEF Venture Fund
 
@@ -1256,7 +1256,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Monitor future calls](https://www.unicef.org/innovation/call-for-application-climate-and-health-2026) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-unicef-venture)
 
-**Source checked:** 26 December 2026 · [UNICEF Venture Fund: Funding frontier climate tech for children's health](https://www.unicef.org/innovation/call-for-application-climate-and-health-2026)
+**Source checked:** 1 January 2027 · [UNICEF Venture Fund: Funding frontier climate tech for children's health](https://www.unicef.org/innovation/call-for-application-climate-and-health-2026)
 
 Community Resilience Partnership Program Trust FundRelated remit with a clear heat applicationGovernment nomination or endorsementNo linked round in this collectionAsian Development Bank
 
@@ -1320,7 +1320,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Check institutional eligibility](https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-adb-crpp)
 
-**Source checked:** 26 December 2026 · [Asian Development Bank: Community Resilience Partnership Program Trust Fund](https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund)
+**Source checked:** 1 January 2027 · [Asian Development Bank: Community Resilience Partnership Program Trust Fund](https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund)
 
 GEF Small Grants ProgrammePotential connection requiring confirmationPeriodic competitive callsNo linked round in this collectionGEF Small Grants Programme
 
@@ -1450,7 +1450,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Monitor future calls](https://www.international-climate-initiative.com/en/find-funding/small-grants/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-iki-small)
 
-**Source checked:** 26 December 2026 · [International Climate Initiative (IKI): Small Grants](https://www.international-climate-initiative.com/en/find-funding/small-grants/)
+**Source checked:** 1 January 2027 · [International Climate Initiative (IKI): Small Grants](https://www.international-climate-initiative.com/en/find-funding/small-grants/)
 
 ADB technical assistance: Investing in Resilience to Extreme Heat (59391-001)Explicit heat focusProcurement or vendor registrationGovernment nomination or endorsementNo linked round in this collectionAsian Development Bank
 
@@ -1654,7 +1654,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Check institutional eligibility](https://www.greenclimate.fund/readiness) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-gcf-readiness)
 
-**Source checked:** 26 December 2026 · [Green Climate Fund: Readiness and Preparatory Support](https://www.greenclimate.fund/readiness)
+**Source checked:** 1 January 2027 · [Green Climate Fund: Readiness and Preparatory Support](https://www.greenclimate.fund/readiness)
 
 Global EbA FundPotential connection requiring confirmationPeriodic competitive callsLinked round closed; programme continuesIUCN
 
@@ -1784,7 +1784,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Monitor future calls](https://www.cleancoolingcollaborative.org/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-ccc)
 
-**Source checked:** 26 December 2026 · [Clean Cooling Collaborative (ClimateWorks Foundation): Clean Cooling Collaborative](https://www.cleancoolingcollaborative.org/)
+**Source checked:** 1 January 2027 · [Clean Cooling Collaborative (ClimateWorks Foundation): Clean Cooling Collaborative](https://www.cleancoolingcollaborative.org/)
 
 City Climate Finance Gap FundRelated remit with a clear heat applicationDirect open applicationsNo linked round in this collectionCity Climate Finance Gap Fund
 
@@ -1848,14 +1848,14 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Monitor future calls](https://www.citygapfund.org/) [Review this programme](https://commonshade.asia/plan/#review-funding?programme=prog-gapfund)
 
-**Source checked:** 26 December 2026 · [City Climate Finance Gap Fund: City Climate Finance Gap Fund](https://www.citygapfund.org/)
+**Source checked:** 1 January 2027 · [City Climate Finance Gap Fund: City Climate Finance Gap Fund](https://www.citygapfund.org/)
 
 **The three relevance labels.** Explicit heat focus; Related remit with a clear heat application; Potential connection requiring confirmation. The third is never presented as confirmed eligibility.
 
 Each programme shows its access route, who can receive money, what kind of money it is, and how its remit connects to heat. The connection is labelled by how direct it is.
 
 [Open calls and tenders9 verified open now, with the archive of earlier rounds](https://commonshade.asia/opportunities/?view=funding)
-[Careers29 listings, 16 verified open](https://commonshade.asia/opportunities/?view=jobs)
+[Careers29 listings, 12 verified open](https://commonshade.asia/opportunities/?view=jobs)
 [What needs funding?Where this dataset has verified support, and where it has little](#needs)
 
 **Watch: Money for heat protection** · 0:31 · narrated, captions in the picture

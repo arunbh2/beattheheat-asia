@@ -5308,9 +5308,9 @@
    "label": "HERA (23 June 2026), Materna announcement; first season planned 2027",
    "root": "financing",
    "org": false,
-   "date": "2026-06-23",
-   "precision": "day",
-   "how": "meta"
+   "date": "2027",
+   "precision": "year",
+   "how": "label"
   },
   {
    "url": "https://heranow.org/our-work/",
@@ -9915,7 +9915,10 @@
    "url": "https://vietnamnews.vn/economy/1688781/banks-allowed-to-extend-debt-repayment-for-typhoon-yagi-affected-customers-to-2027.html",
    "label": "Viet Nam News: banks allowed to extend debt repayment for Typhoon Yagi-affected customers to 2027",
    "root": "practical",
-   "org": false
+   "org": false,
+   "date": "2027",
+   "precision": "year",
+   "how": "label"
   },
   {
    "url": "https://vietnamnews.vn/environment/1656592/mekong-delta-faces-severe-drought-salinity-concerns.html",
@@ -13873,7 +13876,7 @@
    "label": "Government of India, 2026: Notes on Demands for Grants, 2026-2027",
    "root": "practical",
    "org": false,
-   "date": "2026",
+   "date": "2027",
    "precision": "year",
    "how": "label"
   },

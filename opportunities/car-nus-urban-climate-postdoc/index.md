@@ -1,6 +1,6 @@
 Title: Postdoctoral Fellow in Urban and Regional Climate Modeling (National University of Singapore)
 Address: https://commonshade.asia/opportunities/car-nus-urban-climate-postdoc/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Research position at National University of Singapore. Kent Ridge Campus, Singapore.. Deadline: No deadline published (not the same as rolling). Urban and regional climate modelling; the listing names heat-health among its concerns.
@@ -21,7 +21,7 @@ Research positionFor individualsDirect heat relevanceOpenVerified
 
 **Why this is relevant to heat**: Urban and regional climate modelling; the listing names heat-health among its concerns.
 
-**Source checked**: 26 December 2026
+**Source checked**: 1 January 2027
 
 **Experience**: Postdoctoral
 
@@ -36,7 +36,7 @@ Research positionFor individualsDirect heat relevanceOpenVerified
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 26 December 2026 · [National University of Singapore: Postdoctoral Fellow in Urban and Regional Climate Modeling](https://careers.nus.edu.sg/NUS/job/ARTS-&-SOC-SC-Postdoctoral-Fellow-in-Urban-and-Regional-Climate-Modeling-Kent/61477544/)
+**Source checked:** 1 January 2027 · [National University of Singapore: Postdoctoral Fellow in Urban and Regional Climate Modeling](https://careers.nus.edu.sg/NUS/job/ARTS-&-SOC-SC-Postdoctoral-Fellow-in-Urban-and-Regional-Climate-Modeling-Kent/61477544/)
 
 [All heat opportunities](https://commonshade.asia/opportunities/) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://commonshade.asia/corrections/)
 
