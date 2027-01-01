@@ -120,6 +120,18 @@
    "expect": [
     "highest annual average temperature in 2026 since records began in 1901"
    ]
+  },
+  {
+   "key": "imd-2025",
+   "title": "Statement on the Climate of India during 2025",
+   "publisher": "India Meteorological Department",
+   "year": 2026,
+   "issued": "2026-01-01",
+   "kind": "Press release (annual climate statement)",
+   "url": "https://www.imdpune.gov.in/latestnews/statement_1_2026.pdf",
+   "expect": [
+    "Statement on the Climate of India during 2025"
+   ]
   }
  ],
  "claims": [
@@ -157,11 +169,19 @@
   {
    "id": "j-india-five",
    "where": "India: the five warmest years",
-   "text": "The five warmest years in IMD's record, as reported, are 2026, 2024, 2016, 2009 and 2010.",
+   "text": "IMD's statement for 2025 lists 2024, 2016, 2009, 2010 and 2017 as the five warmest years until then. With 2026 above all of them, the five warmest are 2026, 2024, 2016, 2009 and 2010: all since 2009. Press reports of IMD's briefing give the same five.",
    "rests_on": [
     [
-     "nenow-2026",
-     "2026 leads, followed by 2024, 2016 at 0.54 degrees Celsius, 2009 at 0.40 degrees Celsius and 2010 at 0.39 degrees Celsius above normal"
+     "etv-2026",
+     "0.67 degrees Celsius above normal"
+    ],
+    [
+     "imd-2025",
+     "2024 (+0.65°C), 2016"
+    ],
+    [
+     "imd-2025",
+     "(+0.54°C), 2009 (+0.40°C), 2010 (+0.39°C), and 2017 (+0.38°C)"
     ]
    ]
   },
@@ -562,6 +582,25 @@
     [
      "nenow-2026",
      "0.50 degrees Celsius over the same period"
+    ]
+   ]
+  },
+  {
+   "id": "j-imd-2024",
+   "where": "India: the previous record, from IMD itself",
+   "text": "IMD's statement on the climate of 2025 gives 2024 as the warmest year until then, 0.65 °C above the long-term average, and compares with the 1991 to 2020 average.",
+   "rests_on": [
+    [
+     "imd-2025",
+     "The warmest year on record was 2024"
+    ],
+    [
+     "imd-2025",
+     "0.65°C above the long-term average"
+    ],
+    [
+     "imd-2025",
+     "1991–2020 long-term average"
     ]
    ]
   }
