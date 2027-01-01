@@ -1,0 +1,573 @@
+{
+ "about": "India's 2026 annual temperature and the El Niño bulletins issued between 2 and 31 December 2026. Official bulletins were opened and read before staging. IMD's own annual climate statement for 2026 was not found online on 1 January 2027, so the annual figures rest on press reports and every page that shows them says so; they are never cited to IMD's outlook of 31 December, which does not contain them. A claim reaches a page only when the GitHub source check finds every term.",
+ "sources": [
+  {
+   "key": "imd-jfm",
+   "title": "Seasonal Rainfall Forecast for January to March 2027 and Monthly Forecast for Rainfall and Temperature during January 2027, press release",
+   "publisher": "India Meteorological Department",
+   "year": 2026,
+   "issued": "2026-12-31",
+   "kind": "Official seasonal and monthly outlook (press release)",
+   "url": "https://www.imdpune.gov.in/latestnews/PR_1_2027.pdf",
+   "expect": [
+    "31 December 2026"
+   ]
+  },
+  {
+   "key": "noaa-weekly-dec28",
+   "title": "ENSO: Recent Evolution, Current Status and Predictions (weekly update)",
+   "publisher": "NOAA Climate Prediction Center",
+   "year": 2026,
+   "issued": "2026-12-28",
+   "kind": "Weekly ENSO update (slides)",
+   "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf",
+   "expect": [
+    "28 December 2026"
+   ]
+  },
+  {
+   "key": "bom-dec22",
+   "title": "Climate driver update: ENSO and the Indian Ocean",
+   "publisher": "Australian Bureau of Meteorology",
+   "year": 2026,
+   "issued": "2026-12-22",
+   "kind": "ENSO and Indian Ocean monitoring",
+   "url": "https://www.bom.gov.au/climate/enso/",
+   "expect": [
+    "Issued 22 December 2026"
+   ]
+  },
+  {
+   "key": "asmc-dec18",
+   "title": "Regional Climate: El Niño / La Niña",
+   "publisher": "ASEAN Specialised Meteorological Centre",
+   "year": 2026,
+   "issued": "2026-12-18",
+   "kind": "Regional ENSO and IOD status",
+   "url": "https://asmc.asean.org/asmc-el-nino/",
+   "expect": [
+    "Updated on 18 December 2026"
+   ]
+  },
+  {
+   "key": "asmc-djf",
+   "title": "Seasonal forecast for December 2026 to February 2027",
+   "publisher": "ASEAN Specialised Meteorological Centre",
+   "year": 2026,
+   "issued": "2026-12-02",
+   "kind": "Regional seasonal forecast",
+   "url": "https://asmc.asean.org/asmc-seasonal-outlook/",
+   "expect": [
+    "Updated 2 December 2026"
+   ]
+  },
+  {
+   "key": "wmo-jfm",
+   "title": "Global Seasonal Climate Update for January to March 2027",
+   "publisher": "World Meteorological Organization",
+   "year": 2026,
+   "issued": "2026-12-22",
+   "kind": "Global seasonal forecast",
+   "url": "https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-jfm2027",
+   "expect": [
+    "January - March 2027"
+   ]
+  },
+  {
+   "key": "wmo-peak",
+   "title": "Exceptional El Niño nears its peak, impacts will persist into 2027",
+   "publisher": "World Meteorological Organization",
+   "year": 2026,
+   "issued": "2026-12-22",
+   "kind": "WMO news release",
+   "url": "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027",
+   "expect": [
+    "22 December 2026"
+   ]
+  },
+  {
+   "key": "pagasa-7",
+   "title": "El Niño Advisory No. 7",
+   "publisher": "PAGASA, Philippines",
+   "year": 2026,
+   "issued": "2026-12-07",
+   "kind": "National El Niño advisory",
+   "url": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/climate/elninolanina/ENSO_Advi7.pdf",
+   "expect": [
+    "El Niño Advisory No. 7"
+   ]
+  },
+  {
+   "key": "etv-2026",
+   "title": "2026 India's Warmest Year Since 1901: IMD",
+   "publisher": "ETV Bharat (PTI)",
+   "year": 2026,
+   "issued": "2026-12-31",
+   "kind": "Press report of IMD's annual figures (secondary)",
+   "url": "https://www.etvbharat.com/en/bharat/2026-india-warmest-year-since-1901-says-imd-enn26123106101",
+   "expect": [
+    "warmest"
+   ]
+  },
+  {
+   "key": "kr-2026",
+   "title": "2026 warmest year for India since 1901, breaks 2024 record, says IMD",
+   "publisher": "Kashmir Reader (agencies)",
+   "year": 2027,
+   "issued": "2027-01-01",
+   "kind": "Press report of IMD's annual figures (secondary)",
+   "url": "https://kashmirreader.com/2027/01/01/2026-warmest-year-for-india-since-1901-breaks-2024-record-says-imd/",
+   "expect": [
+    "warmest"
+   ]
+  },
+  {
+   "key": "itv-2026",
+   "title": "2026 warmest year in India's recorded history; strong El Nino behind record heat, says IMD",
+   "publisher": "India TV News",
+   "year": 2027,
+   "issued": "2027-01-01",
+   "kind": "Press report of IMD's annual figures (secondary)",
+   "url": "https://www.indiatvnews.com/news/india/2026-warmest-year-in-india-s-recorded-history-strong-el-nino-behind-record-heat-says-imd-2027-01-01-1063347",
+   "expect": [
+    "warmest"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "j-india-record",
+   "where": "India: the 2026 record",
+   "text": "Press reports of IMD's figures of 31 December 2026 say 2026 was India's warmest year since 1901, with an annual mean 0.67 °C above normal, ahead of 2024 at 0.65 °C.",
+   "rests_on": [
+    [
+     "etv-2026",
+     "warmest for India on record since 1901"
+    ],
+    [
+     "etv-2026",
+     "0.67 degrees Celsius above normal"
+    ],
+    [
+     "etv-2026",
+     "0.65 degrees Celsius above normal"
+    ],
+    [
+     "itv-2026",
+     "0.67°C above the long period average"
+    ],
+    [
+     "itv-2026",
+     "0.65°C above the LPA"
+    ]
+   ]
+  },
+  {
+   "id": "j-india-five",
+   "where": "India: the five warmest years",
+   "text": "The five warmest years in IMD's record, as reported, are 2026, 2024, 2016, 2009 and 2010.",
+   "rests_on": [
+    [
+     "kr-2026",
+     "2024 (0.65 degrees Celsius above normal), 2016 (0.54 degrees Celsius), 2009 (0.40 degrees Celsius) and 2010 (0.39 degrees Celsius)"
+    ]
+   ]
+  },
+  {
+   "id": "j-india-seasons",
+   "where": "India: all four seasons",
+   "text": "All four seasons of 2026 were warmer than normal in India, as reported: January to February by 0.76 °C, March to May by 0.45 °C, June to September by 0.64 °C and October to December by 0.87 °C.",
+   "rests_on": [
+    [
+     "etv-2026",
+     "0.76 degrees Celsius above normal in the winter season"
+    ],
+    [
+     "etv-2026",
+     "0.45 degrees Celsius above normal in pre-monsoon"
+    ],
+    [
+     "etv-2026",
+     "0.64 degrees Celsius above normal in the monsoon"
+    ],
+    [
+     "etv-2026",
+     "0.87 degrees Celsius above normal in the post-monsoon"
+    ]
+   ]
+  },
+  {
+   "id": "j-india-maxmin",
+   "where": "India: days and nights",
+   "text": "As reported, 2026 also had the second-highest annual mean maximum and the second-highest annual mean minimum temperature in India since 1901.",
+   "rests_on": [
+    [
+     "kr-2026",
+     "second-highest annual mean maximum temperature and the second-highest annual mean minimum temperature"
+    ]
+   ]
+  },
+  {
+   "id": "j-india-rain",
+   "where": "India: annual rainfall",
+   "text": "India's rainfall in 2026 was 86% of its long-period average, as reported.",
+   "rests_on": [
+    [
+     "etv-2026",
+     "86 per cent of its long-period average"
+    ],
+    [
+     "itv-2026",
+     "86% of the LPA"
+    ]
+   ]
+  },
+  {
+   "id": "j-india-elnino",
+   "where": "India: El Niño's part, as IMD is reported to read it",
+   "text": "One press report says IMD attributed the warmth partly to the very strong El Niño.",
+   "rests_on": [
+    [
+     "itv-2026",
+     "Attributing the rising temperatures partly to the impact of a very strong El Nino"
+    ]
+   ]
+  },
+  {
+   "id": "j-imd-enso",
+   "where": "Shared outlook: IMD",
+   "text": "IMD's outlook of 31 December 2026 says very strong El Niño conditions prevail and are likely to continue through January to March 2027, followed by gradual weakening.",
+   "rests_on": [
+    [
+     "imd-jfm",
+     "Very strong El Niño conditions currently prevail over the equatorial Pacific Ocean"
+    ],
+    [
+     "imd-jfm",
+     "followed by gradual weakening thereafter"
+    ]
+   ]
+  },
+  {
+   "id": "j-imd-iod",
+   "where": "Shared outlook: IOD",
+   "text": "IMD's outlook of 31 December 2026 says neutral Indian Ocean Dipole conditions prevail and are most likely to continue through January to March 2027.",
+   "rests_on": [
+    [
+     "imd-jfm",
+     "neutral IOD conditions are prevailing over the Indian Ocean"
+    ],
+    [
+     "imd-jfm",
+     "neutral IOD conditions most likely to continue during the January"
+    ]
+   ]
+  },
+  {
+   "id": "j-imd-jan-min",
+   "where": "India: January nights",
+   "text": "IMD expects above-normal minimum temperatures in January 2027 over most parts of India, except isolated areas of East India and eastern Ladakh.",
+   "rests_on": [
+    [
+     "imd-jfm",
+     "Monthly minimum temperatures in January 2027 are likely to be above normal over most parts of the country, except isolated areas of East India and eastern Ladakh"
+    ]
+   ]
+  },
+  {
+   "id": "j-imd-jan-max",
+   "where": "India: January days",
+   "text": "IMD expects above-normal maximum temperatures in January 2027 over most parts of India, except Punjab and Haryana, and some parts of north Rajasthan, West Bengal, Odisha and Ladakh.",
+   "rests_on": [
+    [
+     "imd-jfm",
+     "over most parts of the country except Punjab and Haryana, and some parts of north Rajasthan, West Bengal, Odisha and Ladakh, where below-normal maximum temperatures are likely"
+    ]
+   ]
+  },
+  {
+   "id": "j-imd-cold",
+   "where": "India: January cold waves",
+   "text": "IMD expects more cold wave days than normal in January 2027 over some parts of Ladakh, Jharkhand, Odisha, West Bengal, adjoining southeast Bihar, Chhattisgarh and Northeast India.",
+   "rests_on": [
+    [
+     "imd-jfm",
+     "Above-normal cold wave days are expected over some parts of Ladakh, Jharkhand, Odisha, West Bengal, adjoining southeast Bihar, Chhattisgarh and Northeast India"
+    ]
+   ]
+  },
+  {
+   "id": "j-imd-rain",
+   "where": "India: January to March rain",
+   "text": "IMD expects normal rainfall for India as a whole in January to March 2027, and below-normal rainfall over most parts of the southern peninsula and many parts of Northeast India, Rajasthan and Gujarat.",
+   "rests_on": [
+    [
+     "imd-jfm",
+     "be normal (88-112% of LPA)"
+    ],
+    [
+     "imd-jfm",
+     "Below-normal rainfall is likely over most parts of south Peninsular India and many parts of Northeast India, Rajasthan and Gujarat"
+    ]
+   ]
+  },
+  {
+   "id": "j-noaa-weekly",
+   "where": "Shared outlook: weekly monitoring",
+   "text": "NOAA's weekly ENSO update of 28 December 2026 keeps the El Niño Advisory; its latest weekly Niño 3.4 departure is +2.6 °C, and it says the increase in the positive sea surface temperature anomalies has slowed or reversed in December. Suppressed convection and rainfall have persisted over Indonesia.",
+   "rests_on": [
+    [
+     "noaa-weekly-dec28",
+     "28 December 2026"
+    ],
+    [
+     "noaa-weekly-dec28",
+     "El Niño Advisory"
+    ],
+    [
+     "noaa-weekly-dec28",
+     "2.6ºC"
+    ],
+    [
+     "noaa-weekly-dec28",
+     "has slowed or reversed"
+    ],
+    [
+     "noaa-weekly-dec28",
+     "persisted over Indonesia"
+    ]
+   ]
+  },
+  {
+   "id": "j-bom",
+   "where": "Shared outlook: Bureau of Meteorology",
+   "text": "The Bureau of Meteorology, 22 December 2026: weekly relative Niño3.4 of +2.90 °C for the week ending 20 December 2026, the highest weekly value of this event so far; models forecast a peak in December or January and values above El Niño thresholds into autumn 2027.",
+   "rests_on": [
+    [
+     "bom-dec22",
+     "Issued 22 December 2026"
+    ],
+    [
+     "bom-dec22",
+     "+2.90"
+    ],
+    [
+     "bom-dec22",
+     "for the week ending 20 December 2026, the highest weekly value of this event so far"
+    ],
+    [
+     "bom-dec22",
+     "peak in December or January"
+    ],
+    [
+     "bom-dec22",
+     "thresholds into autumn 2027"
+    ]
+   ]
+  },
+  {
+   "id": "j-bom-limit",
+   "where": "Shared outlook: Bureau of Meteorology, limit",
+   "text": "The Bureau says a strong Niño3.4 signal does not necessarily mean strong impacts on Australian rainfall and temperature.",
+   "rests_on": [
+    [
+     "bom-dec22",
+     "does not necessarily mean strong impacts on Australian rainfall and temperature"
+    ]
+   ]
+  },
+  {
+   "id": "j-bom-iod",
+   "where": "Shared outlook: IOD",
+   "text": "The Bureau says the positive Indian Ocean Dipole event is near its end, with a weekly index of +0.26 °C, in the neutral range, for the week ending 20 December 2026.",
+   "rests_on": [
+    [
+     "bom-dec22",
+     "event is near its end"
+    ],
+    [
+     "bom-dec22",
+     "in the neutral range, +0.26"
+    ]
+   ]
+  },
+  {
+   "id": "j-asmc",
+   "where": "Shared outlook: ASMC",
+   "text": "ASMC, 18 December 2026: relative Niño3.4 of 2.2 °C for November 2026 and for September to November 2026; the index has reached or is nearing its peak; strong El Niño conditions until February to March 2027, and El Niño until at least March to April 2027; most models (more than 70%) keep El Niño in April 2027.",
+   "rests_on": [
+    [
+     "asmc-dec18",
+     "Updated on 18 December 2026"
+    ],
+    [
+     "asmc-dec18",
+     "2.2°C for November 2026, and 2.2°C for the three-month average September – November 2026"
+    ],
+    [
+     "asmc-dec18",
+     "has reached or is nearing its peak"
+    ],
+    [
+     "asmc-dec18",
+     "until at least March–April 2027, with strong El Niño conditions until February–March 2027"
+    ],
+    [
+     "asmc-dec18",
+     "(> 70%) predict El Niño conditions will still be present in April 2027"
+    ]
+   ]
+  },
+  {
+   "id": "j-asmc-iod",
+   "where": "Shared outlook: IOD",
+   "text": "ASMC says positive Indian Ocean Dipole conditions weakened in November 2026 and models predict a return to neutral by January 2027.",
+   "rests_on": [
+    [
+     "asmc-dec18",
+     "Positive IOD conditions weakened in November 2026"
+    ],
+    [
+     "asmc-dec18",
+     "return to neutral by January 2027"
+    ]
+   ]
+  },
+  {
+   "id": "j-asmc-djf",
+   "where": "Southeast Asia: seasonal forecast",
+   "text": "ASMC, 2 December 2026: below-normal rainfall over the northeastern Maritime Continent and southeastern mainland Southeast Asia, above-normal rainfall over western parts of the equatorial region, and above-normal temperature over the ASEAN region for December 2026 to February 2027.",
+   "rests_on": [
+    [
+     "asmc-djf",
+     "Updated 2 December 2026"
+    ],
+    [
+     "asmc-djf",
+     "below-normal rainfall to persist over the northeastern Maritime Continent and southeastern Mainland Southeast Asia whereas above-normal rainfall is predicted over western parts of the equatorial region"
+    ],
+    [
+     "asmc-djf",
+     "above-normal temperature is predicted over the ASEAN region"
+    ]
+   ]
+  },
+  {
+   "id": "j-asmc-haze",
+   "where": "Southeast Asia: dry season and haze",
+   "text": "ASMC says the northern ASEAN region is entering its dry season, which is conducive to hotspots and haze, while haze in the southern ASEAN region is expected to stay subdued in wet weather, with isolated hotspots possible in drier spells.",
+   "rests_on": [
+    [
+     "asmc-djf",
+     "conducive for hotspot and haze activity"
+    ],
+    [
+     "asmc-djf",
+     "southern ASEAN region are expected to remain subdued"
+    ],
+    [
+     "asmc-djf",
+     "isolated hotspots with smoke plumes may still develop"
+    ]
+   ]
+  },
+  {
+   "id": "j-wmo-gscu",
+   "where": "Shared outlook: WMO",
+   "text": "WMO's Global Seasonal Climate Update of 22 December 2026 forecasts a Niño 3.4 anomaly averaging about +3.3 °C for January to March 2027, peaking at about +3.7 °C in January, with the Indian Ocean Dipole close to normal.",
+   "rests_on": [
+    [
+     "wmo-jfm",
+     "22 December 2026"
+    ],
+    [
+     "wmo-jfm",
+     "(+3.7±0.4°C) during January 2027"
+    ],
+    [
+     "wmo-jfm",
+     "approximately +3.3°C (±0.6°C)"
+    ],
+    [
+     "wmo-jfm",
+     "close to its climatological normal"
+    ]
+   ]
+  },
+  {
+   "id": "j-wmo-peak",
+   "where": "Shared outlook: WMO, the peak",
+   "text": "WMO said on 22 December 2026 that El Niño is likely to reach maximum intensity around January 2027 before gradually weakening.",
+   "rests_on": [
+    [
+     "wmo-peak",
+     "likely to reach maximum intensity around January 2027 before gradually weakening"
+    ]
+   ]
+  },
+  {
+   "id": "j-wmo-sea",
+   "where": "Southeast Asia: WMO outlook",
+   "text": "WMO says below-normal rainfall and above-normal temperatures in Southeast Asia could aggravate drought and water shortages and increase heat exposure in January to March 2027.",
+   "rests_on": [
+    [
+     "wmo-peak",
+     "Below-normal rainfall and above-normal temperatures could aggravate existing drought and water shortages, increase heat exposure"
+    ]
+   ]
+  },
+  {
+   "id": "j-wmo-next",
+   "where": "Next dated step",
+   "text": "WMO will publish consolidated global temperature figures for 2026 on 14 January 2027.",
+   "rests_on": [
+    [
+     "wmo-peak",
+     "WMO will publish consolidated 2026 global temperature figures on 14 January"
+    ]
+   ]
+  },
+  {
+   "id": "j-ph",
+   "where": "The Philippines: PAGASA",
+   "text": "PAGASA's El Niño Advisory No. 7 of 7 December 2026 expects the very strong El Niño to persist until the first quarter of 2027, with impacts that may continue through the first half of 2027; it says El Niño raises the likelihood of below-normal rainfall, with dry spells and droughts in some areas, while heavy rain may still occur.",
+   "rests_on": [
+    [
+     "pagasa-7",
+     "expected to persist until the first quarter of 2027"
+    ],
+    [
+     "pagasa-7",
+     "may continue through the first half of 2027"
+    ],
+    [
+     "pagasa-7",
+     "increases the likelihood of below-normal rainfall"
+    ],
+    [
+     "pagasa-7",
+     "heavy rainfall episodes may still occur"
+    ]
+   ]
+  },
+  {
+   "id": "j-ph-nov",
+   "where": "The Philippines: observed in November 2026",
+   "text": "PAGASA reports that in November 2026 five provinces had meteorological drought, 21 were under a dry spell and 17 had dry conditions.",
+   "rests_on": [
+    [
+     "pagasa-7",
+     "five (5) provinces experienced meteorological drought"
+    ],
+    [
+     "pagasa-7",
+     "twenty-one (21) provinces were under dry spell"
+    ],
+    [
+     "pagasa-7",
+     "(17) provinces experienced dry conditions"
+    ]
+   ]
+  }
+ ]
+}
