@@ -256,6 +256,22 @@
  ],
  "research": [
   {
+   "title": "Physiological and transcriptional responses of a Chilean common bean landrace to contrasting heat-stress regimes during grain filling",
+   "url": "https://europepmc.org/article/PMC/PMC13928241",
+   "journal": "Frontiers in plant science",
+   "date": "2027-01-01",
+   "firstAuthor": "Cobis-Viña D",
+   "preprint": false
+  },
+  {
+   "title": "Association Between Heatwave Exposure and Disability in Older Adults: The Mediating Role of Intrinsic Capacity Across Heatwave Intensities and Durations in a Chinese Cohort.",
+   "url": "https://doi.org/10.1002/advs.79531",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "date": "2026-12-31",
+   "firstAuthor": "Liang Z",
+   "preprint": false
+  },
+  {
    "title": "Effects of heat stress on physiological responses, sport-specific performance, and cognition in basketball players: a narrative review",
    "url": "https://europepmc.org/article/PMC/PMC13918355",
    "journal": "Frontiers in physiology",
@@ -2337,5 +2353,5 @@
    "preprint": false
   }
  ],
- "updated": "2027-01-01T07:18:43.103Z"
+ "updated": "2027-01-01T20:07:13.182Z"
 }

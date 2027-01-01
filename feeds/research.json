@@ -1,8 +1,28 @@
 {
- "updated": "2027-01-01T07:18:42.989Z",
+ "updated": "2027-01-01T20:07:13.037Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
+  {
+   "title": "Physiological and transcriptional responses of a Chilean common bean landrace to contrasting heat-stress regimes during grain filling",
+   "journal": "Frontiers in plant science",
+   "date": "2027-01-01",
+   "doi": "",
+   "pmid": "",
+   "preprint": false,
+   "url": "https://europepmc.org/article/PMC/PMC13928241",
+   "firstAuthor": "Cobis-Viña D"
+  },
+  {
+   "title": "Association Between Heatwave Exposure and Disability in Older Adults: The Mediating Role of Intrinsic Capacity Across Heatwave Intensities and Durations in a Chinese Cohort.",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "date": "2026-12-31",
+   "doi": "10.1002/advs.79531",
+   "pmid": "43262587",
+   "preprint": false,
+   "url": "https://doi.org/10.1002/advs.79531",
+   "firstAuthor": "Liang Z"
+  },
   {
    "title": "Interactive and joint associations of ambient temperature and PM₂.₅ with daily stroke counts: a 12-year time-series study in Heze, China",
    "journal": "Frontiers in public health",
@@ -101,16 +121,6 @@
    "pmid": "43261506",
    "preprint": false,
    "url": "https://doi.org/10.1016/j.joclim.2026.100790",
-   "firstAuthor": "Refat T"
-  },
-  {
-   "title": "Disease conditions presenting to the emergency department during extreme heat events: A systematic review",
-   "journal": "The journal of climate change and health",
-   "date": "2026-12-19",
-   "doi": "",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://europepmc.org/article/PMC/PMC13926317",
    "firstAuthor": "Refat T"
   },
   {
@@ -592,16 +602,6 @@
    "preprint": false,
    "url": "https://doi.org/10.1126/sciadv.aeh9111",
    "firstAuthor": "Tian Y"
-  },
-  {
-   "title": "Recent extreme heatwaves are no match for future events.",
-   "journal": "Nature communications",
-   "date": "2026-11-05",
-   "doi": "10.1038/s41467-026-76809-5",
-   "pmid": "42988795",
-   "preprint": false,
-   "url": "https://doi.org/10.1038/s41467-026-76809-5",
-   "firstAuthor": "Aglas-Leitner P"
   }
  ]
 }
