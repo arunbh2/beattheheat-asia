@@ -1,6 +1,6 @@
 Title: Demand aggregation and bulk procurement of efficient cooling
 Address: https://commonshade.asia/solutions/system_bulk_procurement/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Aggregate demand and procure to a common specification, potentially improving price discovery and organising supply, installation, warranty and service at…
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Demand aggregation and bulk procurement of efficient cooling
 
 Aggregate demand and procure to a common specification, potentially improving price discovery and organising supply, installation, warranty and service at…
+
+## The evidence at a glance
+
+**Strongest evidence**: Independently evaluated Someone outside the programme measured whether the action worked.
+
+**What was found**: EESL reported 3,146 cumulative super-efficient AC sales by31March 2022; the energy/emissions savings in the same report were not independently reverified and are not reproduced. EESL India programme; no site split verified.
+
+**What it does not show**: Sales are not independently verified installation, sustained operation or household bill savings.
+
+**Price**: No comparable household cooling price or itemised policy-administration lifecycle cost verified.
+
+**Date of the evidence**: As of 2022-03-31
+
+**Source**: [EESL Annual ReportFY2021–22 ](https://eeslindia.org/wp-content/uploads/2022/09/Annual-Report-FY-2021-22.pdf)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: EESL Annual ReportFY2021–22. https://eeslindia.org/wp-content/uploads/2022/09/Annual-Report-FY-2021-22.pdf. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Demand aggregation and bulk procurement of efficient coolingActive coolingDry and humid heatIndependently evaluatedAggregate demand and procure to a common specification, potentially improving price discovery and organising supply, installation, warranty and service at scale.
 

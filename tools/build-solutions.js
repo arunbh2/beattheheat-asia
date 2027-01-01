@@ -295,7 +295,7 @@ const AZ = [...ENTRIES].sort((a, b) => a.n.localeCompare(b.n, "en"));
 const HASUSE = new Set(ENTRIES.filter(e => e.html.includes(`id="${e.id}-use"`)).map(e => e.id));
 const azList = `<ol class="sol-az">${AZ.map(e => `<li id="${esc(e.id)}">${HASUSE.has(e.id) ? `<span id="${esc(e.id)}-use"></span>` : ""}<a href="/solutions/${esc(e.id)}/">${esc(e.n)}</a></li>`).join("")}</ol>`;
 const nameById = Object.fromEntries(LIBS.flatMap(l => J(l.file)[l.key].map(r => [r.id, r.name])));
-const pkgs = (E.packages || []).map(p => `<article class="sol-pkg"><p class="sol-tags">${tag(p.package_status)}${(p.settings || []).map(s => `<span class="sol-clim">${esc(setting(s))}</span>`).join("")}</p>
+const pkgs = (E.packages || []).map(p => `<article class="sol-pkg" id="${esc(p.id)}"><p class="sol-tags">${tag(p.package_status)}${(p.settings || []).map(s => `<span class="sol-clim">${esc(setting(s))}</span>`).join("")}</p>
       <h3>${esc(p.name)}</h3>
       <ol>${(p.sequence || []).map(s => `<li>${esc(s.action)}</li>`).join("")}</ol>
       <p class="sol-note">Made of: ${(p.module_component_ids || []).filter(id => nameById[id]).map(id => `<a href="/solutions/${esc(id)}/">${esc(nameById[id])}</a>`).join(" · ")}</p>
@@ -303,6 +303,15 @@ const pkgs = (E.packages || []).map(p => `<article class="sol-pkg"><p class="sol
 const spots = (E.blind_spots || []).map(b => `<li><b>${esc(b.name)}.</b> ${esc(b.what_to_measure || b.inferred || "")} ${(b.evidence || []).filter(e => live(e.source && e.source.url)).map(e => `<span class="sol-src">${tag(e.status)} ${ext(e.source.url, e.source.label)}</span>`).join(" ")}</li>`).join("");
 const inno = (E.innovations || []).map(i => `<li>${tag(i.status)} <b>${esc(i.name)}</b>${i.date ? ` (${esc(i.date)})` : ""}. ${esc(i.stage_verified || "")} <span class="sol-note">Watch for: ${esc(i.watch_for || "")}</span> ${(i.evidence || []).filter(e => live(e.source && e.source.url)).map(e => `<span class="sol-src">${ext(e.source.url, e.source.label)}</span>`).join(" ")}</li>`).join("");
 const SHORT = [["worker", "People at work"], ["older", "Older persons"], ["school", "Children at school"], ["home", "Homes"], ["livestock", "Animals"], ["crop", "Crops"], ["food", "Food after harvest"], ["clinic", "Health care"]];
+// "Start with a short answer": a few measures per setting, with finding, price and limit (tools/solution-starters.js)
+const ST = require("./solution-starters.js");
+// the full set of short answers lives on /solutions/together/; the landing carries the two for people at work and links the rest, to keep its weight down
+const startIn = (s, lib = "") => `<div class="sst__in"><ul class="sst__ms">${s.measures.map(m => `<li class="sst__m"><h3><a href="${m.url}">${esc(m.short)}</a></h3><p class="sst__k">${esc(m.kind)} ${tag(m.status)}</p><dl><dt>${esc(ST.W.found)}</dt><dd>${esc(m.found)} <span class="sol-src">${ext(m.src.url, `Source, ${m.year}`)}</span></dd><dt>${esc(ST.W.fit)}</dt><dd>${esc(m.fit)}</dd><dt>${esc(ST.W.cost)}</dt><dd>${esc(m.cost)}${m.quote && /^Not documented/.test(m.cost) ? ` ${esc(ST.W.quote)}: ${esc(m.quote)}.` : ""}</dd><dt>${esc(ST.W.limit)}</dt><dd>${esc(m.limit)}</dd></dl></li>`).join("")}</ul><p class="sst__f">${esc(ST.W.rule)} <a href="${lib}#${s.pkg}">${esc(ST.W.next)}</a></p></div>`, START_HERE = ["vendors", "workers"];
+const startHtml = `<div class="sst" id="start" role="region" aria-labelledby="start-h">
+          <h2 id="start-h" class="sol-gh">${esc(ST.W.heading)}</h2>
+          <p class="sst__p">${esc(ST.W.intro)}</p>
+          ${ST.sets().map(s => START_HERE.includes(s.id) ? `<details class="sst__set" data-set="${s.setting}" id="start-${s.id}"><summary>${esc(s.label)}</summary>${startIn(s)}</details>` : `<p class="sst__set sst__go" data-set="${s.setting}" id="start-${s.id}"><a href="/solutions/together/#start-${s.id}">${esc(s.label)}</a></p>`).join("\n          ")}
+        </div>`;
 const settingOpts = D.ACTION_SETTINGS.map(s => `<option value="${s.id}">${esc(s.name)}</option>`).join("");
 const body = `
     <section class="sol-page">
@@ -326,9 +335,10 @@ const body = `
           <button type="button" class="sol-reset" id="sol-reset">Clear all filters</button>
           <p class="sol-count" id="sol-count" role="status" aria-live="polite">${total} solutions</p>
         </div>
+        ${startHtml}
         <p class="sol-caveat"><b>How to read this.</b> It is a rapid evidence map, not a ranking. The label on each solution is the strongest kind of evidence we found for it, not a score. A label describes the evidence, not how good the solution is. Most solutions have not been independently evaluated for health or income effects; each one says what is known, what is inferred and what is uncertain.</p>
         <p class="sol-caveat"><b>At work.</b> What employers are required to do in heat, country by country: <a href="/act/workplace-heat-law/">Workplace heat law in Asia</a>.</p>
-        <!--cs-film-->
+        <!--cs-film--><!--explainer-slot-->
         <section class="sol-results" id="results" aria-labelledby="results-h">
           <h2 id="results-h" class="sol-gh">Solutions <span id="sol-range">1 to ${Math.min(LC.PER, total)} of ${total}</span></h2>
           <ol class="sol-sl" id="sol-list">${ENTRIES.slice(0, LC.PER).map(summary).join("")}</ol>
@@ -449,11 +459,16 @@ function countryPage(s) {
 fs.mkdirSync(path.join(ROOT, "solutions"), { recursive: true });
 // one page per record; the card sits between markers so the checks and the API read exactly what the page shows
 const UHT = require("./urban-heat-text.js");
+// the record behind a page, for the short box above its card (tools/solution-glance.js); records added by the sx500 programme are read from their checked claims
+const GL = require("./solution-glance.js"), RAW = require("./solution-starters.js").recs();
+const SXBOX = Object.fromEntries(SR.sxPublished().map(x => [x.id, x]));
+const glance = e => { const r = RAW[e.id], sx = SXBOX[e.id]; if (sx) return GL.html({ cost: { note: sx.rec.cost || "" } }, { esc, ext, tag, live, STATUS: D.EVIDENCE_STATUS, best: e.best, priced: false, claims: GL.restClaims(sx.shown, SXSRC, sx.rec.limits) }); return r ? GL.html(r, { esc, ext, tag, live, STATUS: D.EVIDENCE_STATUS, best: e.best, priced: !!(r.cost && (r.cost.upfront || r.cost.running || r.cost.upkeep)) }) : ""; };
 const recPage = e => page({ slug: `solutions/${e.id}`, title: e.n, desc: e.s, body: `
     <section class="sol-page sol-rec"><div class="container">
       <p class="eyebrow eyebrow--break"><a href="/solutions/">Solutions library</a> · ${esc(e.l)}</p>
       <h1 class="h2 tool-h1">${esc(e.n)}</h1>
       <p class="tool-lede">${esc(e.s)}</p>
+      ${glance(e)}
       <!--card-->${e.html.replace(/^<details class="sol"/, '<details class="sol" open')}<!--/card-->${UHT.recordNote(e.id)}
       <p class="sol-caveat"><b>How to read this.</b> A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.</p>
       <p class="tool-alt"><a href="/solutions/">Back to the solutions library</a> · <a href="/solutions/all/">Every solution, page by page</a> · <a href="/solutions/#compare">Your shortlist</a></p>
@@ -491,6 +506,9 @@ for (let n = 1; n <= DIR_PAGES; n++) {
       <h1 class="h2 tool-h1">Measures that work together</h1>
       <p class="tool-lede">${esc(PW.intro)}</p>
       <aside class="cs-note cs-note--limit"><p class="cs-note__label">What this is not</p><p>${esc(PW.untested)}</p></aside>
+      <section class="sol-group sst" id="start" aria-labelledby="start-h"><h2 id="start-h" class="sol-gh">${esc(ST.W.heading)}</h2><p class="sst__p">${esc(ST.W.intro)}</p>
+        ${ST.sets().map(s => `<details class="sst__set" id="start-${s.id}"><summary>${esc(s.label)}</summary>${startIn(s, "/solutions/")}</details>`).join("\n        ")}
+      </section><script>(function(){function o(){var d=location.hash.indexOf("#start-")===0&&document.getElementById(location.hash.slice(1));if(d){d.open=true;d.scrollIntoView()}}o();addEventListener("hashchange",o)})()</script>
       ${PW.pathways.map(p => `<section class="sol-group" id="${esc(p.id)}" aria-labelledby="pw-${esc(p.id)}">
         <h2 id="pw-${esc(p.id)}" class="sol-gh">${esc(p.name)}</h2>
         <p class="sol-gp">${esc(p.lede)}</p>

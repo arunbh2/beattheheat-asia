@@ -1,6 +1,6 @@
 Title: Solar-thermal absorption cooling
 Address: https://commonshade.asia/solutions/active_solar_thermal_absorption/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Solar collectors supply heat to drive an absorption refrigeration cycle instead of a mechanical compressor.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Solar-thermal absorption cooling
 
 Solar collectors supply heat to drive an absorption refrigeration cycle instead of a mechanical compressor.
+
+## The evidence at a glance
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: Implementer reports 30% higher efficiency across four demonstration projects, without defining a common metric and matched baseline in the slides. Four sites, Jordan.
+
+**What it does not show**: Not adopted as a transferable performance estimate; no independent evaluation or health outcome.
+
+**Price**: Project-specific installed and operating prices not publicly disclosed in the reviewed sources.
+
+**Date of the evidence**: 2018 conference report
+
+**Source**: [GIZ Proklima: Solar Cooling for Industry and Commerce, Jordan ](https://www.esmap.org/sites/default/files/events-files/Int%20Conf%20Sust%20Cooling/Philipp%20Denzinger-Solar%20Cooling%20Jordan%20GIZ%20Proklima_optimized%20.pdf)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: GIZ Proklima: Solar Cooling for Industry and Commerce, Jordan. https://www.esmap.org/sites/default/files/events-files/Int%20Conf%20Sust%20Cooling/Philipp%20Denzinger-Solar%20Cooling%20Jordan%20GIZ%20Proklima_optimized%20.pdf. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Solar-thermal absorption coolingActive coolingDry and humid heatOfficial guidance or dataSolar collectors supply heat to drive an absorption refrigeration cycle instead of a mechanical compressor.
 

@@ -1,6 +1,6 @@
 Title: Exterior fabric roller screens
 Address: https://commonshade.asia/solutions/passive_external_fabric_screens/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Fabric outside the window intercepts solar gain before it reaches the glass; rolling it away restores view and light when shade is unnecessary.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Exterior fabric roller screens
 
 Fabric outside the window intercepts solar gain before it reaches the glass; rolling it away restores view and light when shade is unnecessary.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Exterior shades saved 1.0–3.2 kWh/day of HVAC energy against interior vinyl blinds. Richland, Washington, USA.
+
+**What it does not show**: High-income temperate test setting, not a tropical savings estimate; motorised controls used little but nonzero energy.
+
+**Price**: On file, with its year and limits, under “Rough cost”.
+
+**Date of the evidence**: June–September 2019 study; report 2020
+
+**Source**: [PNNL-30536: exterior fabric shades field study ](https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-30536.pdf)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: PNNL-30536: exterior fabric shades field study. https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-30536.pdf. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Exterior fabric roller screensPassive coolingDry and humid heatMeasured in a studyPassive envelopeFabric outside the window intercepts solar gain before it reaches the glass; rolling it away restores view and light when shade is unnecessary.
 

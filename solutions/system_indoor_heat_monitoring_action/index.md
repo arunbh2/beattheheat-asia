@@ -1,6 +1,6 @@
 Title: Indoor temperature and humidity monitoring linked to an action protocol
 Address: https://commonshade.asia/solutions/system_indoor_heat_monitoring_action/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Measure indoor conditions where people spend time and connect the readings to locally agreed actions such as reducing heat gain, changing the occupied space…
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Indoor temperature and humidity monitoring linked to an action protocol
 
 Measure indoor conditions where people spend time and connect the readings to locally agreed actions such as reducing heat gain, changing the occupied space…
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Monitoring is documented and recommended as a decision aid; no isolated cooling, illness or mortality reduction attributable to sensor installation was verified. England guidance; Bangladesh field measurement.
+
+**What it does not show**: Measuring conditions and evaluating protection are different tasks. Air temperature/RH do not capture all radiant, airflow, metabolic or clothing factors.
+
+**Price**: Comparable device, calibration, replacement and staff-response costs not disclosed in reviewed sources.
+
+**Date of the evidence**: 2022 field data;2025–2026 publications
+
+**Source**: [UKHSA heat-health alert action card: health/social care providers ](https://www.gov.uk/guidance/heat-health-alert-action-card-for-health-and-social-care-providers)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: UKHSA heat-health alert action card: health/social care providers. https://www.gov.uk/guidance/heat-health-alert-action-card-for-health-and-social-care-providers. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Indoor temperature and humidity monitoring linked to an action protocolActive coolingDry and humid heatMeasured in a studyMeasure indoor conditions where people spend time and connect the readings to locally agreed actions such as reducing heat gain, changing the occupied space or escalating support.
 

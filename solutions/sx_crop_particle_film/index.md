@@ -1,6 +1,6 @@
 Title: Reflective mineral particle films (such as kaolin) on fruit crops
 Address: https://commonshade.asia/solutions/sx_crop_particle_film/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Spray a fine white mineral film, such as kaolin clay, on leaves and fruit before and during the hottest weeks.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Reflective mineral particle films (such as kaolin) on fruit crops
 
 Spray a fine white mineral film, such as kaolin clay, on leaves and fruit before and during the hottest weeks.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: In grapevines in Sicily, films of calcined kaolin or basalt powder improved yield components against untreated vines, mainly by reducing berry dehydration and keeping bunch and berry mass, without changing ripeness. Sicily, Italy.
+
+**What it does not show**: Results differed by site, crop and cultivar, and the dragon fruit result comes from kaolin combined with other sprays, not kaolin alone. The film washes off in rain and needs reapplying; fruit may need washing before sale. Field trials so far are mainly in Mediterranean orchards.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2026
+
+**Source**: [Mineral Particle Films as Climate-Change Adaptation Tools: Impacts on Growth, Yield, and Stress Mitigation in Grapevines ](https://doi.org/10.3390/plants15152346)
+
+**To cite**: Mineral Particle Films as Climate-Change Adaptation Tools: Impacts on Growth, Yield, and Stress Mitigation in Grapevines. Plants, 2026. https://doi.org/10.3390/plants15152346. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Reflective mineral particle films (such as kaolin) on fruit cropsPassive coolingDry heatMeasured in a studySpray a fine white mineral film, such as kaolin clay, on leaves and fruit before and during the hottest weeks.
 

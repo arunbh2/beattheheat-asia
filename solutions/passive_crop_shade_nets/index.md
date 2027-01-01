@@ -1,6 +1,6 @@
 Title: Shade-net structures for crop microclimate protection
 Address: https://commonshade.asia/solutions/passive_crop_shade_nets/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A porous shading cover reduces incoming solar radiation while allowing air exchange.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Shade-net structures for crop microclimate protection
 
 A porous shading cover reduces incoming solar radiation while allowing air exchange.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Shade-net house air temperature was 0.7°C lower and relative humidity four percent higher than insect-proof net house in the cited hot-arid comparison. Jodhpur, Rajasthan, India.
+
+**What it does not show**: Not a universal shade-net reduction; do not equate crop microclimate with worker safety.
+
+**Price**: Not publicly disclosed as separable cooling costs in reviewed sources.
+
+**Date of the evidence**: Published 2021; crop field dates not stated in reviewed abstract
+
+**Source**: [Khapte et al., protected cultivation in Jodhpur, 2021 ](https://journal.agrimetassociation.org/index.php/jam/article/view/25)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Khapte et al., protected cultivation in Jodhpur, 2021. https://journal.agrimetassociation.org/index.php/jam/article/view/25. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Shade-net structures for crop microclimate protectionPassive coolingDry and humid heatMeasured in a studyA porous shading cover reduces incoming solar radiation while allowing air exchange.
 

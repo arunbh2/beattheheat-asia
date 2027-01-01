@@ -1,6 +1,6 @@
 Title: AC sizing, commissioning and operational controls
 Address: https://commonshade.asia/solutions/system_ac_commissioning_controls/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Commissioning checks whether capacity, airflow, refrigerant charge, schedules and controls meet the intended load and occupancy.
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # AC sizing, commissioning and operational controls
 
 Commissioning checks whether capacity, airflow, refrigerant charge, schedules and controls meet the intended load and occupancy.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: Official cases report energy improvements following recommissioning plus other building measures; no isolated room-AC savings percentage transferred. US school case examples.
+
+**What it does not show**: Multiple interventions; US school budgets/climates do not establish Asian household savings.
+
+**Price**: Not publicly disclosed as a comparable installed local price in reviewed sources.
+
+**Date of the evidence**: Not stated in this record. Check the source itself.
+
+**Source**: [US DOE HVAC commissioning ](https://www.energy.gov/cmei/buildings/hvac-commissioning)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: US DOE HVAC commissioning. https://www.energy.gov/cmei/buildings/hvac-commissioning. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 AC sizing, commissioning and operational controlsActive coolingDry and humid heatOfficial guidance or dataCommissioning checks whether capacity, airflow, refrigerant charge, schedules and controls meet the intended load and occupancy.
 

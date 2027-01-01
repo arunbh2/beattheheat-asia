@@ -1,6 +1,6 @@
 Title: Organic residue mulch for cooler crop root zones
 Address: https://commonshade.asia/solutions/passive_organic_soil_mulch/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A cover of organic residues shades and buffers the soil surface, altering soil temperature and moisture exchange.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Organic residue mulch for cooler crop root zones
 
 A cover of organic residues shades and buffers the soil surface, altering soil temperature and moisture exchange.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Organic-mulch treatments had soil temperatures 25.0–27.3°C, versus 27.9°C without mulch; synthetic treatments were warmer at 28.3–32.8°C. Ultakhali village, Amtali, Barguna, Bangladesh.
+
+**What it does not show**: Range spans organic materials; not air temperature, worker exposure or a guaranteed rice-straw-only delta.
+
+**Price**: Not publicly disclosed as separable cooling costs in reviewed sources.
+
+**Date of the evidence**: Rabi 2022–23 and 2023–24; publication 2025
+
+**Source**: [Haque et al., organic and synthetic mulch, coastal Bangladesh, 2025 ](https://link.springer.com/article/10.1007/s44447-025-00051-6)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Haque et al., organic and synthetic mulch, coastal Bangladesh, 2025. https://link.springer.com/article/10.1007/s44447-025-00051-6. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Organic residue mulch for cooler crop root zonesPassive coolingDry and humid heatMeasured in a studyA cover of organic residues shades and buffers the soil surface, altering soil temperature and moisture exchange.
 

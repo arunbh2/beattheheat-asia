@@ -1,6 +1,6 @@
 Title: National cooling action plans and cross-sector implementation roadmaps
 Address: https://commonshade.asia/solutions/system_national_cooling_action_plans/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Bring building demand, refrigeration, efficiency, refrigerant transition and institutional responsibilities into a coordinated national strategy; a plan is…
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # National cooling action plans and cross-sector implementation roadmaps
 
 Bring building demand, refrigeration, efficiency, refrigerant transition and institutional responsibilities into a coordinated national strategy; a plan is…
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: India launched ICAP; Bangladesh has a verified published national plan. Country-specific examples.
+
+**What it does not show**: No measured cooling, energy saving or health impact inferred from publication/adoption.
+
+**Price**: No comparable household cooling price or itemised policy-administration lifecycle cost verified.
+
+**Date of the evidence**: Not stated in this record. Check the source itself.
+
+**Source**: [Government of India, ICAP launch ](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1568328&lang=2&reg=48)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Government of India, ICAP launch. https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1568328&lang=2&reg=48. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 National cooling action plans and cross-sector implementation roadmapsActive coolingDry and humid heatOfficial guidance or dataBring building demand, refrigeration, efficiency, refrigerant transition and institutional responsibilities into a coordinated national strategy; a plan is a framework for implementation rather than cooling equipment.
 

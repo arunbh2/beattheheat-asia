@@ -1,6 +1,6 @@
 Title: Wetted garments or towels, including fan-assisted clothing
 Address: https://commonshade.asia/solutions/active_wetted_garment_cooling/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Wetting cloth adds water that can evaporate and carry heat away; fans may increase air movement through the garment.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Wetted garments or towels, including fan-assisted clothing
 
 Wetting cloth adds water that can evaporate and carry heat away; fans may increase air movement through the garment.
+
+## The evidence at a glance
+
+**Strongest evidence**: Simulation or test Tried in a drill, simulation or small trial.
+
+**What was found**: Rectal-temperature rise was about 0.7 °C with wet shirt plus fan garment versus 1.3 °C in the no-fan dry control in both age groups. NIOSH Japan laboratory.
+
+**What it does not show**: Not a towel-only result; no solar radiation, heavy full-shift work or common chronic-disease population.
+
+**Price**: No verified installed/local lifecycle price in the opened sources.
+
+**Date of the evidence**: 2023 publication; exact trial dates not specified
+
+**Source**: [Tokizawa: wetted inner clothing with ventilation garment ](https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2023.1122504/full)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Tokizawa: wetted inner clothing with ventilation garment. https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2023.1122504/full. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Wetted garments or towels, including fan-assisted clothingActive coolingDry and humid heatSimulation or testWetting cloth adds water that can evaporate and carry heat away; fans may increase air movement through the garment.
 

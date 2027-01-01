@@ -64,6 +64,7 @@ const D = ctx, TODAY = new Date().toISOString().slice(0, 10);
   });
   // guides by setting on the plan and practical actions pages (tools/setting-guides.js)
   require("./setting-guides.js").fill(e);
+  require("./meeting-sheet.js").run((fs.readFileSync(path.join(ROOT, "plan/index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [0, 1])[1]);   // one page for a meeting on /plan/
 }
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const SH = require("./shared-heat-text.js");
@@ -715,6 +716,8 @@ md.push(require("./build-el-nino.js").md(SITE));
 md.push(require("./build-el-nino-explainer.js").md(SITE));
 md.push(require("./build-factory-heat.js").md(SITE));
 md.push(require("./build-market-heat.js").md(SITE));
+md.push(require("./solution-starters.js").md(SITE));
+md.push(require("./meeting-sheet.js").md(SITE));
 md.push(require("./build-construction-heat.js").md(SITE));
 md.push(require("./build-kiln-heat.js").md(SITE));
 md.push(require("./build-city-ecosystem.js").md(SITE));
@@ -729,6 +732,7 @@ md.push(require("./signals-text.js").md(SITE));
 // ---- funding landscape, open calls and careers: pages by tools/build-funding.js (via build-economy.js), the same words from tools/funding-text.js ----
 md.push(require("./build-funding.js").llms());
 md.push(require("./build-opportunities.js").md());
+md.push(require("./open-money.js").md(SITE, new Date().toISOString().slice(0, 10)));
 md.push(require("./build-living-knowledge.js").md());
 md.push(require("./build-heat-insurance.js").md());
 md.push(require("./build-open-data.js").md());

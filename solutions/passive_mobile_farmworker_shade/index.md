@@ -1,6 +1,6 @@
 Title: Mobile shaded rest shelters for agricultural workers
 Address: https://commonshade.asia/solutions/passive_mobile_farmworker_shade/
-Updated: 2026-12-15
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A movable canopy intercepts direct sunlight at a rest location near the work area.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Mobile shaded rest shelters for agricultural workers
 
 A movable canopy intercepts direct sunlight at a rest location near the work area.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Across-harvest estimated glomerular filtration decline was −3.4 mL/min/1.73m² in the intervention group and −5.3 in the comparison group. El Salvador sugarcane fields.
+
+**What it does not show**: Whole water–rest–shade plus efficiency bundle; nonrandomized groups. Cannot attribute kidney effect to canopy or infer prevention of chronic kidney disease.
+
+**Price**: Not publicly disclosed as separable cooling costs in reviewed sources.
+
+**Date of the evidence**: Harvest November 2014–April 2015; paper 2018
+
+**Source**: [Wegman et al., WRS intervention, El Salvador, 2018 ](https://www.sjweh.fi/article/3659)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Wegman et al., WRS intervention, El Salvador, 2018. https://www.sjweh.fi/article/3659. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Mobile shaded rest shelters for agricultural workersPassive coolingDry and humid heatMeasured in a studyA movable canopy intercepts direct sunlight at a rest location near the work area.
 

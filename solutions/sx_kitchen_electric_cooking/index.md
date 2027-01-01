@@ -1,6 +1,6 @@
 Title: Electric cooking in institutional and commercial kitchens to reduce cooks' heat exposure
 Address: https://commonshade.asia/solutions/sx_kitchen_electric_cooking/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Replace charcoal, wood or other combustion stoves with electric cooking appliances in institutional and commercial kitchens, and track kitchen heat before…
@@ -10,6 +10,31 @@ Licence: CC BY 4.0
 # Electric cooking in institutional and commercial kitchens to reduce cooks' heat exposure
 
 Replace charcoal, wood or other combustion stoves with electric cooking appliances in institutional and commercial kitchens, and track kitchen heat before…
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: On days with active electric cooking, the mean hourly heat index near the stove fell at all three kitchens, at one from about 33°C to 26°C, as measured with loggers. Kampala, Uganda.
+
+**What it does not show**: An exploratory study of three kitchens chosen on purpose, measured one after another; the authors say workload differences, incomplete records and the lack of radiant, air speed and body measurements prevent reading the result as less heat strain for cooks. Heat index is a temperature and humidity screen, not a measure of heat stress. Electric cooking needs a reliable, affordable supply.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2026
+
+**Source**: [Changes in Kitchen Thermal Exposure Following the Introduction of Electric Cooking: A Before-and-After Case Study of Three Kampala Kitchens ](https://doi.org/10.3390/ijerph23081034)
+
+**To cite**: Changes in Kitchen Thermal Exposure Following the Introduction of Electric Cooking: A Before-and-After Case Study of Three Kampala Kitchens. International Journal of Environmental Research and Public Health, 2026. https://doi.org/10.3390/ijerph23081034. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Electric cooking in institutional and commercial kitchens to reduce cooks' heat exposurePractices and operationsHumid heatMeasured in a studyReplace charcoal, wood or other combustion stoves with electric cooking appliances in institutional and commercial kitchens, and track kitchen heat before and after.
 

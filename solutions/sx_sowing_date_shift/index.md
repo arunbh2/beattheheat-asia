@@ -1,6 +1,6 @@
 Title: Shift sowing dates so the crop's sensitive stage avoids the hottest weeks
 Address: https://commonshade.asia/solutions/sx_sowing_date_shift/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Advance or adjust the sowing date, using local trials or crop models, so that flowering and grain filling fall in cooler weeks.
@@ -10,6 +10,31 @@ Licence: CC BY 4.0
 # Shift sowing dates so the crop's sensitive stage avoids the hottest weeks
 
 Advance or adjust the sowing date, using local trials or crop models, so that flowering and grain filling fall in cooler weeks.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: In the hotter year, yield was 8.7% lower; the authors conclude that sowing earlier lengthened grain filling, and recommend moving sowing from mid-June to late May there. Henan, North China Plain.
+
+**What it does not show**: The best window is local: it depends on the crop, the variety, the rains and what else the field grows in the year, and an earlier date can bring other risks. One field study and one modelling study; the Bangladesh windows are model estimates, not a field result.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2025
+
+**Source**: [Assessing effects of temperature driven by sowing dates on the grain filling and kernel weight of corn in the North China Plain ](https://doi.org/10.3389/fpls.2025.1539207)
+
+**To cite**: Assessing effects of temperature driven by sowing dates on the grain filling and kernel weight of corn in the North China Plain. Frontiers in Plant Science, 2025. https://doi.org/10.3389/fpls.2025.1539207. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Shift sowing dates so the crop's sensitive stage avoids the hottest weeksPractices and operationsDry and humid heatMeasured in a studyAdvance or adjust the sowing date, using local trials or crop models, so that flowering and grain filling fall in cooler weeks.
 

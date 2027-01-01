@@ -1,6 +1,6 @@
 Title: Ice slurry or cold drinks for workers in the heat
 Address: https://commonshade.asia/solutions/sx_worker_cold_drink_ice_slurry/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Provide ice slurry or cold drinks to workers before and between bouts of work in hot conditions.
@@ -10,6 +10,31 @@ Licence: CC BY 4.0
 # Ice slurry or cold drinks for workers in the heat
 
 Provide ice slurry or cold drinks to workers before and between bouts of work in hot conditions.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: In a laboratory study of 20 young adults (ten women) doing work-rest cycles in dry heat at 40°C, ice slurry reduced the heat stored in the body compared with warm fluid, in women and men alike, though overall heat exchange with the air did not change. laboratory.
+
+**What it does not show**: The benefit seen in the laboratory did not show in the one field study found, where a small amount was given once before work. Ice slurry needs a freezer or ice supply on site. Cold drinks add to, and never replace, enough water, rest and shade; this record sets no amount and is not medical advice.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2025
+
+**Source**: [Influence of Sex on Whole-Body Heat Exchange Following Cold Beverage Ingestion During Work-Rest Cycles in the Heat ](https://doi.org/10.1002/ajim.70002)
+
+**To cite**: Influence of Sex on Whole-Body Heat Exchange Following Cold Beverage Ingestion During Work-Rest Cycles in the Heat. American Journal of Industrial Medicine, 2025. https://doi.org/10.1002/ajim.70002. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Ice slurry or cold drinks for workers in the heatPractices and operationsDry and humid heatMeasured in a studyProvide ice slurry or cold drinks to workers before and between bouts of work in hot conditions.
 

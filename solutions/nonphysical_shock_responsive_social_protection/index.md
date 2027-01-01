@@ -1,6 +1,6 @@
 Title: Scale up existing social protection for heat risk
 Address: https://commonshade.asia/solutions/nonphysical_shock_responsive_social_protection/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Use existing delivery systems for temporary top-ups or expanded reach with pre-agreed authority and finance.
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Scale up existing social protection for heat risk
 
 Use existing delivery systems for temporary top-ups or expanded reach with pre-agreed authority and finance.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: RAIN combines heat early action with a wider shock-responsive social-protection objective.
+
+**What it does not show**: A plan, payment, service output or duty is not evidence of causal protection.
+
+**Price**: Comparable local implementation cost not verified.
+
+**Date of the evidence**: Not stated in this record. Check the source itself.
+
+**Source**: [People in Need: Nepal RAIN heat early action ](https://nepal.peopleinneed.net/en/from-forecast-to-early-action-how-the-rain-programme-acted-on-rising-heat-13033gp)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: People in Need: Nepal RAIN heat early action. https://nepal.peopleinneed.net/en/from-forecast-to-early-action-how-the-rain-programme-acted-on-rising-heat-13033gp. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Scale up existing social protection for heat riskPlans, work and moneyDry and humid heatReported, not evaluatedUse existing delivery systems for temporary top-ups or expanded reach with pre-agreed authority and finance.
 

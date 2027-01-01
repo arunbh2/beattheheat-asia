@@ -1,6 +1,6 @@
 Title: Solar-control retrofit window films
 Address: https://commonshade.asia/solutions/passive_solar_control_window_films/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A film changes how glass transmits, reflects and absorbs sunlight.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Solar-control retrofit window films
 
 A film changes how glass transmits, reflects and absorbs sunlight.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Annual cooling energy was approximately 9% lower after film in the model. Singapore.
+
+**What it does not show**: Simulation, not measured electricity bills.
+
+**Price**: Not publicly disclosed in reviewed sources.
+
+**Date of the evidence**: 2019
+
+**Source**: [Pawar et al., Singapore window-film simulation ](https://portal.fis.tum.de/en/publications/impact-of-solar-insulation-film-on-the-cooling-load-of-an-office-/)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Pawar et al., Singapore window-film simulation. https://portal.fis.tum.de/en/publications/impact-of-solar-insulation-film-on-the-cooling-load-of-an-office-/. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Solar-control retrofit window filmsPassive coolingDry and humid heatMeasured in a studyPassive envelopeA film changes how glass transmits, reflects and absorbs sunlight.
 

@@ -1,6 +1,6 @@
 Title: Efficient BLDC ceiling fans
 Address: https://commonshade.asia/solutions/active_bldc_ceiling_fan/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > An efficient motor provides air movement with lower electrical losses than a less efficient design; the fan cools people through heat exchange rather than…
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Efficient BLDC ceiling fans
 
 An efficient motor provides air movement with lower electrical losses than a less efficient design; the fan cools people through heat exchange rather than…
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Motor-specific occupied-room cooling or clinical effect not verified; fan-assisted building evidence is separate. India product listing.
+
+**What it does not show**: Do not assign fan/AC package savings to the motor alone.
+
+**Price**: On file, with its year and limits, under “Rough cost”.
+
+**Date of the evidence**: 2026-10-27
+
+**Source**: [EESL Mart product FAQ ](https://eeslmart.in/faq)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: EESL Mart product FAQ. https://eeslmart.in/faq. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Efficient BLDC ceiling fansActive coolingDry and humid heatMeasured in a studyLow-energy activeAn efficient motor provides air movement with lower electrical losses than a less efficient design; the fan cools people through heat exchange rather than refrigerating the room.
 

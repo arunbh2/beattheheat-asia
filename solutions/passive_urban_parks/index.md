@@ -1,6 +1,6 @@
 Title: Public parks with shade and permeable planted ground
 Address: https://commonshade.asia/solutions/passive_urban_parks/
-Updated: 2026-12-15
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Shaded planted ground receives and stores heat differently from exposed hardscape; vegetation redistributes radiation and latent heat.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Public parks with shade and permeable planted ground
 
 Shaded planted ground receives and stores heat differently from exposed hardscape; vegetation redistributes radiation and latent heat.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: An added-vegetation scenario produced local pockets of up to 3°C air cooling, not a whole-park average. Bishan-Ang Mo Kio Park, Singapore.
+
+**What it does not show**: Conference abstract only; local maxima under selected weather, not measured programme impact.
+
+**Price**: No comparable item-level priced bill with price year and separated capex/opex/upkeep was verified.
+
+**Date of the evidence**: 2025 conference abstract
+
+**Source**: [Crank et al., Bishan park vegetation modelling, ICUC12-950 ](https://meetingorganizer.copernicus.org/ICUC12/ICUC12-950.html)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Crank et al., Bishan park vegetation modelling, ICUC12-950. https://meetingorganizer.copernicus.org/ICUC12/ICUC12-950.html. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Public parks with shade and permeable planted groundPassive coolingDry and humid heatMeasured in a studyShaded planted ground receives and stores heat differently from exposed hardscape; vegetation redistributes radiation and latent heat.
 

@@ -1,6 +1,6 @@
 Title: Public shade structures, sails and market/queue canopies
 Address: https://commonshade.asia/solutions/passive_public_shade_structures/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > An overhead or lateral opaque cover blocks direct solar radiation; material, height and sun angle determine how much of the occupied space remains shaded.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Public shade structures, sails and market/queue canopies
 
 An overhead or lateral opaque cover blocks direct solar radiation; material, height and sun angle determine how much of the occupied space remains shaded.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Artificial market-canopy settings reduced air temperature by 1.6–2.3°C; this was not a health or all-day comfort guarantee. Pathum Thani, Thailand.
+
+**What it does not show**: Small experimental parking-lot setup imitating market shelters, not a deployed market programme.
+
+**Price**: No comparable item-level priced bill with price year and separated capex/opex/upkeep was verified.
+
+**Date of the evidence**: Winter 2019/summer 2020; publication 2022
+
+**Source**: [Jareemit and Srivanit, market shade and tree canopy field trial ](https://www.mdpi.com/2071-1050/14/8/4653)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Jareemit and Srivanit, market shade and tree canopy field trial. https://www.mdpi.com/2071-1050/14/8/4653. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Public shade structures, sails and market/queue canopiesPassive coolingDry and humid heatMeasured in a studyAn overhead or lateral opaque cover blocks direct solar radiation; material, height and sun angle determine how much of the occupied space remains shaded.
 

@@ -1,6 +1,6 @@
 Title: Rumen bolus sensors to detect heat stress in individual dairy cows
 Address: https://commonshade.asia/solutions/sx_dairy_rumen_bolus_monitoring/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Give cows a rumen bolus sensor that records internal temperature continuously, calibrate alerts to each cow's own baseline and use them to target cooling.
@@ -10,6 +10,31 @@ Licence: CC BY 4.0
 # Rumen bolus sensors to detect heat stress in individual dairy cows
 
 Give cows a rumen bolus sensor that records internal temperature continuously, calibrate alerts to each cow's own baseline and use them to target cooling.
+
+## The evidence at a glance
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: Intraruminal bolus sensors give continuous access to reticuloruminal temperature over a cow's life, and a review describes their use for heat stress surveillance in dairy herds. not place-specific.
+
+**What it does not show**: A narrative review, not an evaluation of outcomes on farms; it names drinking-water effects on the readings, sensor precision, communication reliability and the absence of standardized crossbreed validation as open problems. Detection protects animals only when it leads to cooling. Costs per cow may put this out of reach of small herds.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2026
+
+**Source**: [Heat Stress Detection in Dairy Cattle Using Intraruminal Bolus Sensors ](https://doi.org/10.3390/ani16162516)
+
+**To cite**: Heat Stress Detection in Dairy Cattle Using Intraruminal Bolus Sensors. Animals, 2026. https://doi.org/10.3390/ani16162516. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Rumen bolus sensors to detect heat stress in individual dairy cowsPractices and operationsDry and humid heatReported, not evaluatedGive cows a rumen bolus sensor that records internal temperature continuously, calibrate alerts to each cow's own baseline and use them to target cooling.
 

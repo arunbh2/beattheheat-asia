@@ -1,6 +1,6 @@
 Title: On-site cold-water immersion for exertional heat stroke
 Address: https://commonshade.asia/solutions/sx_onsite_cold_water_immersion/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Keep a tub, water and ice ready where people work or train hard in the heat, with trained staff to immerse a person with suspected exertional heat stroke at…
@@ -10,6 +10,31 @@ Licence: CC BY 4.0
 # On-site cold-water immersion for exertional heat stroke
 
 Keep a tub, water and ice ready where people work or train hard in the heat, with trained staff to immerse a person with suspected exertional heat stroke at…
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: At a UK military training centre that set up on-site ice cold water immersion, 35 patients were treated over three years and none had a serious adverse event. United Kingdom.
+
+**What it does not show**: Clinical care for trained staff under medical protocols, not advice to the public; the case series has no comparison group. Needs water, ice, a tub, privacy and staff on hand at the right moment; it is no substitute for preventing heat stroke.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2024
+
+**Source**: [Outcomes of UK military personnel treated with ice cold water immersion for exertional heat stroke ](https://doi.org/10.1136/military-2022-002133)
+
+**To cite**: Outcomes of UK military personnel treated with ice cold water immersion for exertional heat stroke. BMJ Military Health, 2024. https://doi.org/10.1136/military-2022-002133. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 On-site cold-water immersion for exertional heat strokePractices and operationsDry and humid heatMeasured in a studyKeep a tub, water and ice ready where people work or train hard in the heat, with trained staff to immerse a person with suspected exertional heat stroke at once.
 

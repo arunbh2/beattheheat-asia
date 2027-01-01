@@ -1,6 +1,6 @@
 Title: Shared solar-powered food cold rooms
 Address: https://commonshade.asia/solutions/active_solar_community_cold_room/
-Updated: 2026-12-23
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Solar electricity supplies compressor-based cooling in insulated storage.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Shared solar-powered food cold rooms
 
 Solar electricity supplies compressor-based cooling in insulated storage.
+
+## The evidence at a glance
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: Provider claims fresh-produce shelf life extending from about 2 to 21 days; no independent result extracted. ColdHubs service; crop-specific locations not specified.
+
+**What it does not show**: Marketing/programme claim, not an independent universal shelf-life estimate; do not infer income effects.
+
+**Price**: Not verified as separable local installed, operating and upkeep costs in reviewed sources.
+
+**Date of the evidence**: Publication date not stated; checked 2026
+
+**Source**: [ColdHubs solution description ](https://coldhubs.com/our-solution/)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: ColdHubs solution description. https://coldhubs.com/our-solution/. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Shared solar-powered food cold roomsActive coolingDry and humid heatReported, not evaluatedSolar electricity supplies compressor-based cooling in insulated storage.
 

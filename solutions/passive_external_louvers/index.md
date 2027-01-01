@@ -1,6 +1,6 @@
 Title: External louvers, including manually adjustable systems
 Address: https://commonshade.asia/solutions/passive_external_louvers/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Slats block incident sun while allowing some light and air through gaps; manual adjustment changes the shading angle.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # External louvers, including manually adjustable systems
 
 Slats block incident sun while allowing some light and air through gaps; manual adjustment changes the shading angle.
+
+## The evidence at a glance
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: Average air temperature inside shaded model boxes was 1.5–2.1 °C lower. Yogyakarta, Indonesia.
+
+**What it does not show**: Small boxes, not occupied homes; study used L-shaped mini-louvers, not necessarily operable products.
+
+**Price**: On file, with its year and limits, under “Rough cost”.
+
+**Date of the evidence**: 2024 publication; measurement dates not stated in abstract
+
+**Source**: [Suryandono et al., aluminium mini-louvers experiment ](https://jurnal.ubl.ac.id/index.php/ja/article/view/3389)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Suryandono et al., aluminium mini-louvers experiment. https://jurnal.ubl.ac.id/index.php/ja/article/view/3389. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 External louvers, including manually adjustable systemsPassive coolingDry and humid heatReported, not evaluatedPassive envelopeSlats block incident sun while allowing some light and air through gaps; manual adjustment changes the shading angle.
 

@@ -1,6 +1,6 @@
 Title: Street trees and retained mature canopy
 Address: https://commonshade.asia/solutions/passive_street_trees/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Canopy intercepts solar radiation before it reaches people and surfaces; transpiration can additionally shift heat into water vapour.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Street trees and retained mature canopy
 
 Canopy intercepts solar radiation before it reaches people and surfaces; transpiration can additionally shift heat into water vapour.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Maximum air-temperature reductions under dense canopy were 2.3–3°C, versus 1.2–1.4°C under sparse canopy. Pathum Thani university parking-lot trial, Thailand.
+
+**What it does not show**: A small field trial; maxima are not daily averages and do not isolate transpiration from shade.
+
+**Price**: No comparable item-level priced bill with price year and separated capex/opex/upkeep was verified.
+
+**Date of the evidence**: December 2019/April 2020; published 2022
+
+**Source**: [Jareemit and Srivanit, market shade and tree canopy field trial ](https://www.mdpi.com/2071-1050/14/8/4653)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Jareemit and Srivanit, market shade and tree canopy field trial. https://www.mdpi.com/2071-1050/14/8/4653. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Street trees and retained mature canopyPassive coolingDry and humid heatMeasured in a studyCanopy intercepts solar radiation before it reaches people and surfaces; transpiration can additionally shift heat into water vapour.
 

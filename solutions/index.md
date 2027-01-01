@@ -1,6 +1,6 @@
 Title: Solutions library
 Address: https://commonshade.asia/solutions/
-Updated: 2026-12-29
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > 151 ways to protect people from extreme heat: passive cooling, active cooling, and the plans, rules and money that make it last, with evidence, costs and what each depends on.
@@ -36,6 +36,136 @@ Shown as
 One provision at a time. Read from each record’s own wording. “Not yet assessed” lists records that do not mention the provision: silence is not a finding that it is missing. [Shared provisions for equitable protection: what each means](https://commonshade.asia/heat-health-and-equity/#taxonomy)
 
 151 solutions
+
+## Start with a short answer
+
+Choose a setting for a few measures of different kinds, each with what was found, what it cost and what that does not show.
+
+Street vendors and markets
+
+- [Shade canopies over stalls and queues](https://commonshade.asia/solutions/passive_public_shade_structures/)
+
+On the street Measured in a study
+
+**Found**: Trial canopies imitating a market cooled the air by 1.6 to 2.3 °C in Pathum Thani, Thailand. [Source, 2022 ](https://www.mdpi.com/2071-1050/14/8/4653)
+
+**Kind of heat**: Dry and humid. Shade blocks the sun in both; leave room for air to move.
+
+**Cost**: Not documented in the sources read. Ask for a price on: the frame, the fabric, fixing to the ground, and repair each year.
+
+**Does not show**: A small trial in a parking lot, not a working market. Health was not measured.
+
+- [Fabric awnings on shopfronts and windows](https://commonshade.asia/solutions/passive_external_awnings/)
+
+On the building Simulation or test
+
+**Found**: Advanced fabrics lowered a comfort index (PET) by up to 2.5 °C against another awning. [Source, 2020 ](https://research.unipg.it/handle/11391/1474606)
+
+**Kind of heat**: Dry and humid. Shade works in both; an awning that traps air or catches wind does not.
+
+**Cost**: INR 200 to 500 a square foot, 2023 price; installation may be extra.
+
+**Does not show**: A comfort index, not air temperature or health.
+
+- [Paid rest, shade and drinking water](https://commonshade.asia/solutions/nonphysical_paid_recovery/)
+
+In the working day Official guidance or data
+
+**Found**: In Singapore, the heat rest breaks that rules require count as paid working time. [Source, page read 2026 ](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work/faqs-on-heat-stress-measures-for-outdoor-work)
+
+**Kind of heat**: Dry and humid. Humid heat can call for earlier or longer breaks, so set local limits.
+
+**Cost**: Not documented in the sources read. Ask for a price on: the hours of pay covered, drinking water, and a shaded place to sit.
+
+**Does not show**: A rule, not a measured result. People who work for themselves need another way to cover lost earnings.
+
+- [Moving work away from the hottest hours](https://commonshade.asia/solutions/nonphysical_workhour_changes/)
+
+In the working day Official guidance or data
+
+**Found**: India’s highway authority directed staggered shifts and moved heat-intensive tasks in 2026. [Source, 2026 ](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=288341)
+
+**Kind of heat**: Dry and humid. Hot nights can undo the gain, so check early-morning heat as well.
+
+**Cost**: Not documented in the sources read. Ask for a price on: lost trading or work hours, lighting, and safe travel early or late.
+
+**Does not show**: A directive. Its effect on heat illness or pay is not measured in the sources read.
+
+- [Cash support when heat stops earnings](https://commonshade.asia/solutions/nonphysical_noninsurance_cash/)
+
+Money Reported, not evaluated
+
+**Found**: SEWA’s programme in India added donor-funded cash beside its heat insurance. [Source, 2026 ](https://www.cgap.org/research/publication/confronting-climate-and-health-nexus-lessons-self-employed-womens-association)
+
+**Kind of heat**: Any kind of heat. The level that starts a payment is set locally.
+
+**Cost**: Not documented in the sources read. Ask for a price on: the payment for one day, the number of people, the days expected, and running the scheme.
+
+**Does not show**: A programme account. Effect on income or health is not established.
+
+Examples of different kinds of measure that fit the setting, not a ranking. Check each one locally. [The order these are usually put in place](#pkg_markets)
+
+Outdoor and site workers
+
+- [Paid rest, shade and drinking water](https://commonshade.asia/solutions/nonphysical_paid_recovery/)
+
+In the working day Official guidance or data
+
+**Found**: In Singapore, the heat rest breaks that rules require count as paid working time. [Source, page read 2026 ](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work/faqs-on-heat-stress-measures-for-outdoor-work)
+
+**Kind of heat**: Dry and humid. Humid heat can call for earlier or longer breaks, so set local limits.
+
+**Cost**: Not documented in the sources read. Ask for a price on: the hours of pay covered, drinking water, and a shaded place to sit.
+
+**Does not show**: A rule, not a measured result. People who work for themselves need another way to cover lost earnings.
+
+- [Moving work away from the hottest hours](https://commonshade.asia/solutions/nonphysical_workhour_changes/)
+
+In the working day Official guidance or data
+
+**Found**: India’s highway authority directed staggered shifts and moved heat-intensive tasks in 2026. [Source, 2026 ](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=288341)
+
+**Kind of heat**: Dry and humid. Hot nights can undo the gain, so check early-morning heat as well.
+
+**Cost**: Not documented in the sources read. Ask for a price on: lost trading or work hours, lighting, and safe travel early or late.
+
+**Does not show**: A directive. Its effect on heat illness or pay is not measured in the sources read.
+
+- [Cooled rest shelter](https://commonshade.asia/solutions/active_cooled_worker_rest_shelter/)
+
+On site Measured in a study
+
+**Found**: A construction site in Qatar used air-conditioned rest areas as part of a wider programme. [Source, 2019 ](https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@arabstates/@ro-beirut/documents/publication/wcms_723545.pdf)
+
+**Kind of heat**: Dry and humid, if the cooling is sized for humidity. A shelter with only fans is a different measure.
+
+**Cost**: Not documented in the sources read. Ask for a price on: the shelter, the cooling unit, power for each hour, and moving it between sites.
+
+**Does not show**: The effect of the shelter alone was not separated out.
+
+- [On-site heat monitoring linked to action](https://commonshade.asia/solutions/system_worksite_wbgt_action/)
+
+In the working day Official guidance or data
+
+**Found**: Singapore’s rules pair on-site WBGT readings with set protection steps. [Source, page read 2026 ](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work)
+
+**Kind of heat**: Dry and humid. WBGT counts humidity, sun and wind; the limits follow local rules.
+
+**Cost**: Not documented in the sources read. Ask for a price on: the meter, its yearly calibration, and a trained person to read it.
+
+**Does not show**: A meter alone protects no one. Limits differ by country and by how hard the work is.
+
+Examples of different kinds of measure that fit the setting, not a ranking. Check each one locally. [The order these are usually put in place](#pkg_work)
+
+[Hot homes](https://commonshade.asia/solutions/together/#start-homes)
+
+[Schools](https://commonshade.asia/solutions/together/#start-schools)
+
+[Clinics and hospitals](https://commonshade.asia/solutions/together/#start-clinics)
+
+[Older people and neighbourhoods](https://commonshade.asia/solutions/together/#start-neighbourhoods)
+
+[Farm workers](https://commonshade.asia/solutions/together/#start-farms)
 
 **How to read this.** It is a rapid evidence map, not a ranking. The label on each solution is the strongest kind of evidence we found for it, not a score. A label describes the evidence, not how good the solution is. Most solutions have not been independently evaluated for health or income effects; each one says what is known, what is inferred and what is uncertain.
 

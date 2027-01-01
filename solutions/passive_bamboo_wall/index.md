@@ -1,6 +1,6 @@
 Title: Engineered or plastered bamboo wall assembly
 Address: https://commonshade.asia/solutions/passive_bamboo_wall/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > The complete wall assembly controls heat conduction and thermal delay; bamboo configuration, cavities, plaster and any insulation matter.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Engineered or plastered bamboo wall assembly
 
 The complete wall assembly controls heat conduction and thermal delay; bamboo configuration, cavities, plaster and any insulation matter.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Array specimens delayed the inner-surface temperature peak more than woven specimens; no room-temperature reduction is inferred. Indonesia; exact test site not stated in inspected paper.
+
+**What it does not show**: Outdoor wall samples, not an occupied building; value converted from 4 h 12 min reported in paper.
+
+**Price**: Not publicly disclosed in reviewed sources.
+
+**Date of the evidence**: 2019 publication
+
+**Source**: [Risnandar and Wonorahardjo: plastered bamboo wall ](https://knepublishing.com/index.php/Kne-Social/article/download/4975/9960)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Risnandar and Wonorahardjo: plastered bamboo wall. https://knepublishing.com/index.php/Kne-Social/article/download/4975/9960. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Engineered or plastered bamboo wall assemblyPassive coolingDry and humid heatMeasured in a studyPassive envelopeThe complete wall assembly controls heat conduction and thermal delay; bamboo configuration, cavities, plaster and any insulation matter.
 

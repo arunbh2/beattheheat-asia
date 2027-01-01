@@ -1,6 +1,6 @@
 Title: Closure decisions with offline learning continuity
 Address: https://commonshade.asia/solutions/nonphysical_learning_continuity/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > When in-person learning cannot safely continue, provide an accessible alternative and a return plan.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Closure decisions with offline learning continuity
 
 When in-person learning cannot safely continue, provide an accessible alternative and a return plan.
+
+## The evidence at a glance
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: UNICEF reports 2024heat-related school closures and education-framework work.
+
+**What it does not show**: A plan, payment, service output or duty is not evidence of causal protection.
+
+**Price**: Comparable local implementation cost not verified.
+
+**Date of the evidence**: Not stated in this record. Check the source itself.
+
+**Source**: [DGHS Bangladesh heat-health guidelines launch ](https://www.unicef.org/press-releases/new-guidelines-launched-protect-children-and-pregnant-women-heat-stress-bangladesh)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: DGHS Bangladesh heat-health guidelines launch. https://www.unicef.org/press-releases/new-guidelines-launched-protect-children-and-pregnant-women-heat-stress-bangladesh. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Closure decisions with offline learning continuityPlans, work and moneyDry and humid heatOfficial guidance or dataWhen in-person learning cannot safely continue, provide an accessible alternative and a return plan.
 

@@ -1,6 +1,6 @@
 Title: Low-emissivity radiant barrier beneath roof or ceiling
 Address: https://commonshade.asia/solutions/passive_radiant_barrier/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A low-emissivity facing reduces radiant heat exchange across an adjacent air space.
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Low-emissivity radiant barrier beneath roof or ceiling
 
 A low-emissivity facing reduces radiant heat exchange across an adjacent air space.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: The project reported monitoring and barrier installation but did not disclose a numeric thermal-effect estimate on the reviewed page. Jaipur, India.
+
+**What it does not show**: Project communications; manuscript then in preparation.
+
+**Price**: Not publicly disclosed in reviewed sources.
+
+**Date of the evidence**: February 2024–January 2025; account November 2025
+
+**Source**: [Mittal Institute/MNIT Jaipur radiant-barrier project account ](https://mittalsouthasiainstitute.harvard.edu/2025/11/ultra-low-cost-solutions-for-overheating-and-sleep-disruption/)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Mittal Institute/MNIT Jaipur radiant-barrier project account. https://mittalsouthasiainstitute.harvard.edu/2025/11/ultra-low-cost-solutions-for-overheating-and-sleep-disruption/. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Low-emissivity radiant barrier beneath roof or ceilingPassive coolingDry and humid heatOfficial guidance or dataPassive envelopeA low-emissivity facing reduces radiant heat exchange across an adjacent air space.
 

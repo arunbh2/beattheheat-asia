@@ -1,6 +1,6 @@
 Title: Bio-based phase-change thermal storage in wall panels (emerging)
 Address: https://commonshade.asia/solutions/passive_bio_pcm_wall/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A phase-change material absorbs heat while melting and releases it while solidifying.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Bio-based phase-change thermal storage in wall panels (emerging)
 
 A phase-change material absorbs heat while melting and releases it while solidifying.
+
+## The evidence at a glance
+
+**Strongest evidence**: Simulation or test Tried in a drill, simulation or small trial.
+
+**What was found**: The PCM room showed about a 1 °C lower daytime peak and warmer night-time conditions, consistent with thermal storage rather than continuous cooling. Ciawi, Indonesia (highland).
+
+**What it does not show**: Short highland test, no severe lowland heatwave or occupant-health evaluation.
+
+**Price**: Not publicly disclosed in reviewed sources.
+
+**Date of the evidence**: 2025 online article; 2026 issue; test date not in abstract
+
+**Source**: [Universitas Indonesia: coconut-oil PCM bamboo wall experiment ](https://scholar.ui.ac.id/en/publications/thermal-performance-of-bio-based-phase-change-material-encapsulat/)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Universitas Indonesia: coconut-oil PCM bamboo wall experiment. https://scholar.ui.ac.id/en/publications/thermal-performance-of-bio-based-phase-change-material-encapsulat/. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Bio-based phase-change thermal storage in wall panels (emerging)Passive coolingDry and humid heatSimulation or testPassive envelopeA phase-change material absorbs heat while melting and releases it while solidifying.
 

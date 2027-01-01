@@ -1,6 +1,6 @@
 Title: Passive radiative-cooling film or laminate (emerging)
 Address: https://commonshade.asia/solutions/passive_radiative_film/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A solar-reflective, infrared-emitting film reduces solar absorption and radiates heat through the atmospheric window.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Passive radiative-cooling film or laminate (emerging)
 
 A solar-reflective, infrared-emitting film reduces solar absorption and radiates heat through the atmospheric window.
+
+## The evidence at a glance
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: An uncovered film specimen averaged 3.9 °C below ambient during the reported Shanghai winter daytime test. University of Shanghai for Science and Technology rooftop, Shanghai, China.
+
+**What it does not show**: Winter test with average RH 26.02%; not an occupied building; warm-humid transfer not established.
+
+**Price**: Not publicly disclosed in reviewed sources.
+
+**Date of the evidence**: 2024-12-24
+
+**Source**: [Microsphere-polymer radiative-cooling film experiment ](https://link.springer.com/article/10.1186/s43074-025-00198-z)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Microsphere-polymer radiative-cooling film experiment. https://link.springer.com/article/10.1186/s43074-025-00198-z. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Passive radiative-cooling film or laminate (emerging)Passive coolingDry and humid heatReported, not evaluatedPassive envelopeA solar-reflective, infrared-emitting film reduces solar absorption and radiates heat through the atmospheric window.
 

@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Common Shade is an open evidence platform on extreme heat: how it affects the systems people rely on, who it reaches first, and what helps.
 
-Open evidence
+Free, sourced evidence for cities, clinics and communities
 
 [My Common ShadeContinue my work](https://commonshade.asia/my/)
 
@@ -21,14 +21,48 @@ One path as an example
 
 **Extreme heat to heat illness to crowded clinics** Heat illness brings sudden surges of patients.
 
-[Open the interactive map](https://commonshade.asia/story/#map-stage)
+[Open the interactive map](https://commonshade.asia/story/#map-stage)[Start from your work](#hp-work-k)
 
 Follow one consequence
 
-- [25Cities](https://commonshade.asia/story/#lost)
+- [Free, open evidence on extreme heat for city officials, health workers, unions, community groups, funders and researchers. Every claim names its source.New here? Start from your workCity or local governmentSee what heat does in your city](https://commonshade.asia/story/#lost)
+- [See a few measures, with cost and limits](https://commonshade.asia/solutions/#start)
+- [Get one page for your next meeting](https://commonshade.asia/plan/#one-page)
+
+Health services
+
+- [See who is most at risk](https://commonshade.asia/who-is-at-risk/)
+- [See measures for clinics](https://commonshade.asia/solutions/together/#start-clinics)
+- [Get one page for your next meeting](https://commonshade.asia/plan/#one-page)
+
+Employer or union
+
+- [See what heat does to a working week](https://commonshade.asia/a-week-in-the-heat/)
+- [See measures for outdoor work](https://commonshade.asia/solutions/#start-workers)
+- [Read what the law asks, country by country](https://commonshade.asia/act/workplace-heat-law/)
+
+Community organisation
+
+- [See who is exposed, and why](https://commonshade.asia/who-is-at-risk/)
+- [See measures for hot homes](https://commonshade.asia/solutions/together/#start-homes)
+- [See calls open to organisations now](https://commonshade.asia/fund/#open-money)
+
+Funder
+
+- [See what is known and what is not](https://commonshade.asia/evidence-map/)
+- [See where money flows](https://commonshade.asia/heat-economy/flows/)
+- [Check a heat investment](https://commonshade.asia/plan/investment/)
+
+Researcher or journalist
+
+- [Find studies by what they measured](https://commonshade.asia/evidence-map/)
+- [Look up the source behind a claim](https://commonshade.asia/sources/)
+- [See how one harm leads to another](https://commonshade.asia/story/)
+
+- [25Cities](https://commonshade.asia/cities/)
 - [151Solutions](https://commonshade.asia/solutions/)
 - [223Studies](https://commonshade.asia/evidence-map/)
-- [2,734Sources](https://commonshade.asia/sources/)
+- [2,738Sources](https://commonshade.asia/sources/)
 
 All 10 systems and how to read the map
 
@@ -212,7 +246,7 @@ One open evidence base, built source by source. Every figure opens its collectio
 
 ### The evidence
 
-- [2,734sourcescited, every one listed](https://commonshade.asia/sources/)
+- [2,738sourcescited, every one listed](https://commonshade.asia/sources/)
 - [223studies gradedcycle by cycle, on the evidence map](https://commonshade.asia/evidence-map/)
 - [66learning questionsnobody has answered yet](https://commonshade.asia/evidence-map/#questions)
 - [397report referencesthe Lancet Countdown 2026, in plain language](https://commonshade.asia/lancet-countdown-2026/)
@@ -257,7 +291,7 @@ A record is one page or document read for the exact words a claim would rest on,
 
 Lines resting on words not found stay off the pages until their source passes.
 
-Counted separately: 2,734 sources are cited across the site. Some of them predate this check, and some records in it were never cited.
+Counted separately: 2,738 sources are cited across the site. Some of them predate this check, and some records in it were never cited.
 
 [How Common Shade checks a claim](https://commonshade.asia/approach/)
 

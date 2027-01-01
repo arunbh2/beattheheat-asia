@@ -1,6 +1,6 @@
 Title: Community-health-worker heat education and referral
 Address: https://commonshade.asia/solutions/nonphysical_community_heat_education/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Use trusted local workers to support practical heat knowledge, recognition and referral, with actual services behind the advice.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Community-health-worker heat education and referral
 
 Use trusted local workers to support practical heat knowledge, recognition and referral, with actual services behind the advice.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Lower adjusted odds of any-cause unscheduled hospital visits; no significant all-cause mortality difference. Karachi, Pakistan.
+
+**What it does not show**: Unblinded; any-cause visits, not heat-specific admissions; author abstract only reviewed; odds ratio is not a risk ratio.
+
+**Price**: Comparable local implementation cost not verified.
+
+**Date of the evidence**: Intervention March–May 2018; pre 2017/post 2018surveillance; publication 2022
+
+**Source**: [Razzak et al., Karachi community education cRCT ](https://scholars.aku.edu/en/publications/impact-of-community-education-on-heat-related-health-outcomes-and/)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Razzak et al., Karachi community education cRCT. https://scholars.aku.edu/en/publications/impact-of-community-education-on-heat-related-health-outcomes-and/. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Community-health-worker heat education and referralPlans, work and moneyDry and humid heatMeasured in a studyUse trusted local workers to support practical heat knowledge, recognition and referral, with actual services behind the advice.
 

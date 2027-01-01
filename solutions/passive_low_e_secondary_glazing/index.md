@@ -1,6 +1,6 @@
 Title: Solar-control low-e glazing and secondary-glazing retrofits
 Address: https://commonshade.asia/solutions/passive_low_e_secondary_glazing/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Glazing selection changes solar transmission and long-wave heat exchange; a secondary pane adds a thermal barrier.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Solar-control low-e glazing and secondary-glazing retrofits
 
 Glazing selection changes solar transmission and long-wave heat exchange; a secondary pane adds a thermal barrier.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Best reported scenario produced 5.9% modelled annual HVAC energy savings. Singapore.
+
+**What it does not show**: Best-case simulation with 8% window-to-envelope ratio; field tests measured optical/heat-flux changes, not this annual saving.
+
+**Price**: Not publicly disclosed in reviewed sources.
+
+**Date of the evidence**: 2020
+
+**Source**: [Somasundaram et al., tropical low-e secondary-glazing test and model (article mirror) ](https://psecommunity.org/wp-content/plugins/wpor/includes/file/2303/LAPSE-2023.22785-1v1.pdf)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Somasundaram et al., tropical low-e secondary-glazing test and model (article mirror). https://psecommunity.org/wp-content/plugins/wpor/includes/file/2303/LAPSE-2023.22785-1v1.pdf. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Solar-control low-e glazing and secondary-glazing retrofitsPassive coolingDry and humid heatMeasured in a studyPassive envelopeGlazing selection changes solar transmission and long-wave heat exchange; a secondary pane adds a thermal barrier.
 

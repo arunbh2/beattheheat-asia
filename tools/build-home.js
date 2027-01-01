@@ -57,8 +57,9 @@ module.exports = function buildHome() {
 <p class="hp-q">${esc(T.OPEN.q)}</p></div>
 <figure class="hp-fig"><div class="hp-fig__map" role="img" aria-label="${esc(T.MAP.label)}">${SVG}</div>
 <figcaption><div class="hp-ex"><p class="hp-ex__k">${esc(T.MAP.exK)}</p>${EG.map(e => `<p id="hp-ex-${e.id}" data-ex="${e.id}"><b>${e.chain.map(esc).join(' <span aria-hidden="true">→</span><span class="hp-vh"> to </span> ')}</b> ${esc(e.say)}</p>`).join("")}</div>
-<p class="hp-fig__go">${a("/story/#map-stage", esc(T.MAP.go) + arrow, "btn btn--cta", "map")}</p></figcaption></figure>
+<p class="hp-fig__go">${a("/story/#map-stage", esc(T.MAP.go) + arrow, "btn btn--cta", "map")}<a class="hp-fig__work" href="#hp-work-k">${esc(T.OPEN.workGo)}</a></p></figcaption></figure>
 <div class="hp-eg"><p class="hp-k" id="hp-eg-k">${esc(T.MAP.egK)}</p><ul aria-labelledby="hp-eg-k">${EG.map(e => `<li>${a(`/story/#${e.id}`, `<i aria-hidden="true"></i>${esc(e.t)}`, "", "example", ` aria-describedby="hp-ex-${e.id}" data-eg="${e.id}"`)}</li>`).join("")}</ul></div>
+<div class="hp-work"><p class="hp-work__p">${esc(T.OPEN.workP)}</p><p class="hp-k" id="hp-work-k">${esc(T.OPEN.workK)}</p><div role="group" aria-labelledby="hp-work-k">${T.OPEN.work.map(([w, st]) => `<details name="hp-work"><summary>${esc(w)}</summary><ol>${st.map(([u, t]) => `<li>${a(u, esc(t) + arrow)}</li>`).join("")}</ol></details>`).join("")}</div></div>
 <form class="hp-search" role="search" action="/sources/" data-hp-search><label class="hp-vh" for="hp-q">${esc(T.OPEN.searchLabel)}</label>
 <div class="hp-search__row"><input id="hp-q" name="q" type="search" placeholder="${esc(T.OPEN.searchHint)}" autocomplete="off" enterkeyhint="search"><button type="submit">${esc(T.OPEN.searchGo)}</button></div></form>
 <ul class="hp-counts">${T.OPEN.counts.map(([t, u, k, name]) => `<li>${a(u, `<b>${n(COUNT[k])}</b><span>${esc(t)}</span>`, "", "count", ` aria-label="${esc(name(n(COUNT[k])))}"`)}</li>`).join("")}</ul>

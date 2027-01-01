@@ -1,6 +1,6 @@
 Title: Fund and build
 Address: https://commonshade.asia/fund/
-Updated: 2026-12-31
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Fund and build on Common Shade: Where money for protection comes from, where it reaches, and what to ask before funding.
@@ -10,6 +10,116 @@ Licence: CC BY 4.0
 Who pays for protection, and who pays when it fails?
 
 Where money for protection comes from, where it reaches, and what to ask before funding.
+
+## Open to organisations now
+
+Calls connected to heat, sorted by what they pay for. Each was checked on its official page.
+
+### Support for new or growing work
+
+- [ClimaFii Alliance, third cohort (India)](https://commonshade.asia/opportunities/opp-climafii-india-cohort3-2027/)
+
+**Closes 15 January 2027** · **Up to USD 70,000 per award**
+
+A ten-month programme for climate enterprises in India that supply productive clean energy to micro-entrepreneurs.
+
+**Who can apply**: Company or social enterprise
+
+**Where**: India
+
+Terms to check first
+
+For-profit, impact-first startups and SMEs registered and operating in India that create livelihoods for micro-entrepreneurs; preference for businesses with women founders, many women jobholders, or women micro-entrepreneurs as customers. Check the market-linkage and reach criteria on the official page.
+
+Checked 1 January 2027
+
+- [Sanofi Foundation: Climate-Health Resilience for Youth Challenge](https://commonshade.asia/opportunities/opp-solve-sanofi-youth-2027/)
+
+**Closes 20 January 2027** · **USD 325,000 (total budget, not per award)**
+
+Youth-led solutions in India and Brazil that protect children and young people's health from climate risks, extreme heat among them.
+
+**Who can apply**: NGO, Company or social enterprise
+
+**Where**: Solutions based in and led from India and/or Brazil
+
+Terms to check first
+
+Registered non-profit (preferred), for-profit or hybrid organisations whose solution is youth-led or youth-driven, with a team lead aged 18 or over; growth or scale stage preferred, or a pilot that has shown results and has a path to scale. Concept and prototype-stage solutions, government-led projects, and construction of public buildings are excluded; check the full list of exclusions.
+
+Checked 1 January 2027
+
+- [The Liveability Challenge 2027: Cool Earth](https://commonshade.asia/opportunities/opp-liveability-cool-earth-2027/)
+
+**Closes 12 February 2027** · **Amount not published**
+
+Solutions on the Cool Earth track, which the challenge describes as being about heat.
+
+**Who can apply**: Company or social enterprise, NGO, University or research institute
+
+**Where**: Southeast Asia
+
+Terms to check first
+
+Projects that apply to Southeast Asia.
+
+Checked 1 January 2027
+
+None of the open calls for new work lists city or local government as an applicant today. [Programmes a city can reach](https://commonshade.asia/heat-economy/money/#landscape)
+
+### Prizes for work already delivered
+
+- [WRI Ross Center Prize for Cities, 2027–2028 cycle](https://commonshade.asia/opportunities/opp-wri-prize-for-cities-2027/)
+
+**Closes 13 January 2027** · **USD 250,000 per award**
+
+A recognition prize for urban projects already delivering results on the ground.
+
+**Who can apply**: City or local government, NGO, Company or social enterprise, Community organisation
+
+**Where**: Open to cities anywhere
+
+Terms to check first
+
+Businesses, non-governmental organisations, community groups, local governments and partnerships from the public, private and not-for-profit sectors, with a project that is already delivering results.
+
+Checked 1 January 2027
+
+- [10th Global District Energy Climate Awards 2027](https://commonshade.asia/opportunities/opp-gdeca-2027/)
+
+**Closes 22 January 2027** · **Amount not published**
+
+Recognition for district heating and cooling systems.
+
+**Who can apply**: Company or social enterprise, City or local government, Community organisation
+
+**Where**: Open to district energy systems anywhere
+
+Terms to check first
+
+Owners, operators, communities and organisations served by a district energy system; each entry goes to one of four categories.
+
+Checked 1 January 2027
+
+### Reached through a national body
+
+- [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://commonshade.asia/opportunities/opp-gcf-readiness-2027/)
+
+**Any time; advised by 31 March 2027** · **Amount not published**
+
+Readiness support for national institutions, country programming and direct access entities.
+
+**Who can apply**: National government agency, Accredited entity
+
+**Where**: Developing countries that are Parties to the UNFCCC
+
+Terms to check first
+
+National Designated Authorities, or entities they nominate; not open to other organisations directly.
+
+Checked 1 January 2027
+
+An open call is not an offer. Terms can change, so the official page decides. [All calls and tenders, with terms to compare](https://commonshade.asia/opportunities/?view=funding)
 
 [Start withPaying when heat strikesInsurance, pools, credit and forecast funds: did they pay, and when?Open](https://commonshade.asia/paying-when-heat-strikes/)
 

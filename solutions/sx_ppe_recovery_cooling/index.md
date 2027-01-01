@@ -1,6 +1,6 @@
 Title: Recovery cooling between tasks for workers in heavy protective clothing
 Address: https://commonshade.asia/solutions/sx_ppe_recovery_cooling/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Between tasks, have workers in heavy protective clothing take it off and cool down with forearm immersion or towels, cool drinks and a fan or mist.
@@ -10,6 +10,31 @@ Licence: CC BY 4.0
 # Recovery cooling between tasks for workers in heavy protective clothing
 
 Between tasks, have workers in heavy protective clothing take it off and cool down with forearm immersion or towels, cool drinks and a fan or mist.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: In a randomised crossover simulation with 14 firefighters in hot, humid conditions, both protocols lowered core temperature and heart rate after recovery compared with drinking ambient-temperature water; the authors say the results need confirming in the field. simulation.
+
+**What it does not show**: One simulation study with a small group; field results are not yet shown. Needs water, and for the stronger protocol ice and power, near the work. Taking off protective clothing is only possible where the hazard it protects against is absent during the break.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2022
+
+**Source**: [Cooling strategies for firefighters: Effects on physiological, physical, and visuo-motor outcomes following fire-fighting tasks in the heat ](https://doi.org/10.1016/j.jtherbio.2022.103236)
+
+**To cite**: Cooling strategies for firefighters: Effects on physiological, physical, and visuo-motor outcomes following fire-fighting tasks in the heat. Journal of Thermal Biology, 2022. https://doi.org/10.1016/j.jtherbio.2022.103236. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Recovery cooling between tasks for workers in heavy protective clothingPractices and operationsDry and humid heatMeasured in a studyBetween tasks, have workers in heavy protective clothing take it off and cool down with forearm immersion or towels, cool drinks and a fan or mist.
 

@@ -1,6 +1,6 @@
 Title: Indirect/dew-point evaporative cooling
 Address: https://commonshade.asia/solutions/active_indirect_evaporative_cooler/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Water evaporates in a separate working-air stream and cools supply air through a heat exchanger, avoiding direct moisture addition to that supply stream.
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Indirect/dew-point evaporative cooling
 
 Water evaporates in a separate working-air stream and cools supply air through a heat exchanger, avoiding direct moisture addition to that supply stream.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Published perforated dew-point model explored geometry and airflow effects; no installed room cooling benefit or generic wattage extracted. China-based research model; climate input cases.
+
+**What it does not show**: Modelled optimisation is not deployment or a validated universal climate rule.
+
+**Price**: Not publicly disclosed as a comparable installed local price in reviewed sources.
+
+**Date of the evidence**: 2025-01-06
+
+**Source**: [Liu et al., perforated dew-point cooler model ](https://www.nature.com/articles/s41598-025-85253-2)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Liu et al., perforated dew-point cooler model. https://www.nature.com/articles/s41598-025-85253-2. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Indirect/dew-point evaporative coolingActive coolingDry heatMeasured in a studyLow-energy activeWater evaporates in a separate working-air stream and cools supply air through a heat exchanger, avoiding direct moisture addition to that supply stream.
 

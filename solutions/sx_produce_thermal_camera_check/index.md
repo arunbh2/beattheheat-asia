@@ -1,6 +1,6 @@
 Title: Low-cost thermal camera checks of produce cooling and cold storage
 Address: https://commonshade.asia/solutions/sx_produce_thermal_camera_check/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Use a smartphone thermal camera to check that produce has cooled after hydrocooling and stays cold in storage, and act on warm spots.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Low-cost thermal camera checks of produce cooling and cold storage
 
 Use a smartphone thermal camera to check that produce has cooled after hydrocooling and stays cold in storage, and act on warm spots.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: The smartphone cameras accurately recorded produce temperatures during simulated hydrocooling and cold storage, and the authors describe them as practical and cost-effective for this use. not stated in the abstract.
+
+**What it does not show**: A laboratory comparison under simulated conditions; one camera brand performed better than the other. A camera reads surfaces, and measuring is only useful with a routine for what happens when produce is warm.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2022
+
+**Source**: [Evaluation of Low-Cost Smartphone-Based Infrared Cameras to Assess the Cooling and Refrigerated Storage Temperatures of Fresh Produce ](https://doi.org/10.3390/foods11213440)
+
+**To cite**: Evaluation of Low-Cost Smartphone-Based Infrared Cameras to Assess the Cooling and Refrigerated Storage Temperatures of Fresh Produce. Foods, 2022. https://doi.org/10.3390/foods11213440. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Low-cost thermal camera checks of produce cooling and cold storagePractices and operationsDry and humid heatMeasured in a studyUse a smartphone thermal camera to check that produce has cooled after hydrocooling and stays cold in storage, and act on warm spots.
 

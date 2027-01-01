@@ -1,6 +1,6 @@
 Title: Ice thermal storage for cooling
 Address: https://commonshade.asia/solutions/system_ice_thermal_storage/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A chiller freezes water when electricity is available or cheaper; melting ice later supplies cooling.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Ice thermal storage for cooling
 
 A chiller freezes water when electricity is available or cheaper; melting ice later supplies cooling.
+
+## The evidence at a glance
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: Existing Marina Bay thermal-storage tanks were reported to contribute up to 11 MW of electrical load-curtailment capacity. Marina Bay, Singapore.
+
+**What it does not show**: Capacity, not MWh saved. The separate George Street pilot was only announced; its original delivery date was superseded by later planning.
+
+**Price**: Project-specific installed and operating prices not publicly disclosed in the reviewed sources.
+
+**Date of the evidence**: 2022-08-29
+
+**Source**: [EMA/SP thermal-storage pilot announcement and existing tank demand response ](https://www.spgroup.com.sg/about-us/media-resources/news-and-media-releases/EMA-and-SP-Group-to-pilot-thermal-energy-storage-system-at-electricity-substation)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: EMA/SP thermal-storage pilot announcement and existing tank demand response. https://www.spgroup.com.sg/about-us/media-resources/news-and-media-releases/EMA-and-SP-Group-to-pilot-thermal-energy-storage-system-at-electricity-substation. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Ice thermal storage for coolingActive coolingDry and humid heatReported, not evaluatedA chiller freezes water when electricity is available or cheaper; melting ice later supplies cooling.
 

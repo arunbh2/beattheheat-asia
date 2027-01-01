@@ -25,8 +25,10 @@
 .hp-open .hp-in { display: grid; gap: var(--s-3); grid-template-columns: minmax(0, 1fr); }
 .hp-lead { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-2); }
 .hp-id { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 var(--s-3); }
-.hp-id .hp-k { margin: 0; }
+/* what the site is and who it is for, in the row above the title: two short lines on a phone, one on a wide screen */
+.hp-id .hp-k { margin: 0; flex: 1 1 7.5rem; min-width: 0; max-width: 34rem; font-size: var(--fs-12); font-weight: 600; line-height: 1.25; letter-spacing: 0; text-transform: none; color: var(--ink); }
 /* both labels share one cell, so the slot keeps its size when the words change */
+@media (max-width: 384px) { .hp-id { column-gap: var(--s-2); } .hp-id .hp-k { font-size: var(--fs-12); letter-spacing: -.01em; } }
 .hp-id__my { display: inline-grid; grid-template-columns: auto auto; column-gap: .3em; align-items: center; min-height: 32px; font-size: var(--fs-14); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 4px; }
 .hp-id__my:hover { text-decoration-color: var(--orange); }
 .hp-id__my > span:nth-child(-n+2) { grid-area: 1 / 1; }
@@ -82,8 +84,11 @@
 :where(.hp-ex p[data-ex]) { visibility: hidden; opacity: 0; transition: opacity 160ms ease-out; }
 .hp-ex b { display: block; color: var(--ink); }
 .hp-ex .hp-ex__k { grid-area: 1 / 1; font-size: var(--fs-12); }
-.hp-fig__go { margin: 0; }
+.hp-fig__go { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s-3); margin: 0; } .hp-fig__go .btn { flex: 0 0 auto; max-width: 100%; }
+.hp-fig__work { flex: 1 1 4.5rem; min-width: 0; display: flex; align-items: center; min-height: 48px; font-size: var(--fs-14); font-weight: 700; line-height: 1.3; text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 4px; }
+#hp-work-k { scroll-margin-top: 110px; }
 .hp-fig__go .btn { min-height: 48px; padding: 10px 22px; font-size: var(--fs-16); }
+@media (max-width: 374px) { .hp-fig__go { column-gap: var(--s-2); } .hp-fig__go .btn { padding-inline: 16px; } }
 
 /* the three consequences named in the question: each brings its own path forward on the map */
 .hp-eg .hp-k { margin: 0 0 var(--s-1); }
@@ -99,6 +104,17 @@
 .hp-search input:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
 .hp-search button { flex: none; min-height: 46px; padding: 0 var(--s-5); border: 0; border-radius: 999px; background: none; color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
 .hp-search button:hover { text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+
+/* start from your work: one row per kind of reader, three steps inside */
+.hp-work__p { max-width: 46rem; margin: 0 0 var(--s-3); font-size: var(--fs-16); line-height: 1.5; }
+.hp-work > div { border-top: 1px solid var(--ink); }
+.hp-work details { border-bottom: 1px solid var(--line); }
+.hp-work summary { display: flex; align-items: center; justify-content: space-between; min-height: 48px; font-size: var(--fs-16); font-weight: 700; line-height: 1.4; cursor: pointer; list-style: none; }
+.hp-work summary::-webkit-details-marker { display: none; }
+.hp-work summary::after { content: "+"; content: "+" / ""; flex: none; font-size: var(--fs-22); font-weight: 400; line-height: 1; } .hp-work details[open] summary::after { content: "−"; content: "−" / ""; }
+.hp-work ol { margin: 0 0 var(--s-3); padding: 0; list-style: none; counter-reset: hw; }
+.hp-work li { counter-increment: hw; display: grid; grid-template-columns: 1.6em minmax(0, 1fr); align-items: center; } .hp-work li::before { content: counter(hw); font-weight: 700; color: var(--grey-700); }
+.hp-work li a { display: block; padding: 10px 0; font-size: var(--fs-16); line-height: 1.5; text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 4px; }
 
 /* four measures in one ruled line, each a door */
 .hp-counts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s-4); margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); }
@@ -290,7 +306,7 @@
   .hp-hours li:nth-child(-n+2) { border-top: 1px solid color-mix(in srgb, var(--canvas) 22%, var(--ink)); }
 }
 @media (min-width: 960px) {
-  .hp-open .hp-in { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-template-rows: auto auto 1fr auto; grid-template-areas: "id id" "lead fig" "eg fig" "search fig" "counts counts" "key key" "tasks tasks"; column-gap: var(--s-7); row-gap: var(--s-3); }
+  .hp-open .hp-in { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-template-rows: auto auto 1fr auto; grid-template-areas: "id id" "lead fig" "eg fig" "search fig" "work work" "counts counts" "key key" "tasks tasks"; column-gap: var(--s-7); row-gap: var(--s-3); }
   .hp-id { grid-area: id; }
   .hp-lead { grid-area: lead; align-self: start; gap: var(--s-3); padding-top: var(--s-2); }
   .hp-title { max-width: 6em; font-size: clamp(3.5rem, 5.3vw, 4.75rem); line-height: 1; text-wrap: wrap; }
@@ -301,6 +317,8 @@
   .hp-eg { grid-area: eg; align-self: center; }
   .hp-eg ul { display: block; }
   .hp-search { grid-area: search; align-self: end; }
+  .hp-fig__work { display: none; }
+  .hp-work { grid-area: work; margin-top: var(--s-3); } .hp-work > div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--s-6); align-items: start; }
   .hp-counts { grid-area: counts; margin-top: var(--s-2); }
   .hp-key { grid-area: key; }
   .hp-tasks { grid-area: tasks; grid-template-columns: repeat(3, minmax(0, 1fr)); }

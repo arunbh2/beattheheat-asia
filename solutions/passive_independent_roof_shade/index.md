@@ -1,6 +1,6 @@
 Title: Independent over-roof shade, including ventilated PV shade
 Address: https://commonshade.asia/solutions/passive_independent_roof_shade/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > An elevated canopy intercepts solar radiation before it reaches the original roof.
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Independent over-roof shade, including ventilated PV shade
 
 An elevated canopy intercepts solar radiation before it reaches the original roof.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Simulation or test Tried in a drill, simulation or small trial.
+
+**What was found**: The roof surface beneath an experimental solar panel was cooler than the exposed grey reference during midday on most days; no numeric underlying-roof difference extracted. Shenzhen, China.
+
+**What it does not show**: Panel surface itself warmed at midday. Does not demonstrate lower neighbourhood air temperature or health benefit.
+
+**Price**: Not publicly disclosed in reviewed sources.
+
+**Date of the evidence**: December 2017–July 2018; published 2020
+
+**Source**: [Chen et al., four roof surfaces, Shenzhen ](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019JD031972)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Chen et al., four roof surfaces, Shenzhen. https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019JD031972. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Independent over-roof shade, including ventilated PV shadePassive coolingDry and humid heatSimulation or testPassive envelopeAn elevated canopy intercepts solar radiation before it reaches the original roof.
 

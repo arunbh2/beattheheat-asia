@@ -1,6 +1,6 @@
 Title: Free public drinking-water points at busy places during heatwaves
 Address: https://commonshade.asia/solutions/sx_public_drinking_water_points/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > For the heat season, a water utility, city corporation or police service sets up free drinking-water points (tanks, mobile vans, kiosks or dispensers) at…
@@ -10,6 +10,31 @@ Licence: CC BY 4.0
 # Free public drinking-water points at busy places during heatwaves
 
 For the heat season, a water utility, city corporation or police service sets up free drinking-water points (tanks, mobile vans, kiosks or dispensers) at…
+
+## The evidence at a glance
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: During the April 2024 heatwave in Dhaka, the water utility set up water tanks around the city for people to drink from, and the north city corporation handed out fresh water to pedestrians from three mobile vans. Dhaka, Bangladesh.
+
+**What it does not show**: Implementation is known from news reports of one city's heatwave and from plans; no count of people served, water quality testing or effect on heat illness was found. Points need refilling, cleaning and safe water; a point that runs dry or breaks down gives no protection, as the Delhi survey of water ATMs shows. Free water at a stop does not reach people working where there is no point.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2024
+
+**Source**: [First heatwave, now water crisis ](https://www.thedailystar.net/news/bangladesh/news/first-heatwave-now-water-crisis-3599481)
+
+**To cite**: First heatwave, now water crisis. The Daily Star, 2024. https://www.thedailystar.net/news/bangladesh/news/first-heatwave-now-water-crisis-3599481. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Free public drinking-water points at busy places during heatwavesPlans, work and moneyDry and humid heatOfficial guidance or dataFor the heat season, a water utility, city corporation or police service sets up free drinking-water points (tanks, mobile vans, kiosks or dispensers) at busy roadsides, transit stops and markets, and keeps them filled and clean.
 

@@ -1,6 +1,6 @@
 Title: Skin wetting instead of electric fans in very hot, dry heat
 Address: https://commonshade.asia/solutions/sx_skin_wetting_dry_heat/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Advise and equip older people to spray or sponge water on their skin during very hot, dry heat, rather than relying on an electric fan.
@@ -10,6 +10,31 @@ Licence: CC BY 4.0
 # Skin wetting instead of electric fans in very hot, dry heat
 
 Advise and equip older people to spray or sponge water on their skin during very hot, dry heat, rather than relying on an electric fan.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: In a randomised crossover laboratory trial with 23 adults aged 66 to 84 at 47°C and 15% relative humidity, water spray reduced, and fans increased, thermal and cardiac strain; the authors do not advise fans under those conditions. laboratory.
+
+**What it does not show**: Both trials are short laboratory exposures in very hot, dry air and come from studies of the same design, so they are not independent confirmation; they do not show the same in humid heat or at home over days. Many older people find water-based cooling uncomfortable or messy. This is not medical advice and sets no temperature at which to change practice.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2025
+
+**Source**: [Evaluating low-energy cooling strategies on thermal and cardiac strain in older adults exposed to very hot and dry heat with accompanying activities of daily living ](https://doi.org/10.1152/japplphysiol.00390.2025)
+
+**To cite**: Evaluating low-energy cooling strategies on thermal and cardiac strain in older adults exposed to very hot and dry heat with accompanying activities of daily living. Journal of Applied Physiology, 2025. https://doi.org/10.1152/japplphysiol.00390.2025. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Skin wetting instead of electric fans in very hot, dry heatPractices and operationsDry heatMeasured in a studyAdvise and equip older people to spray or sponge water on their skin during very hot, dry heat, rather than relying on an electric fan.
 

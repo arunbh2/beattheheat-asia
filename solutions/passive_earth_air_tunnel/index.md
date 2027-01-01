@@ -1,6 +1,6 @@
 Title: Earth–air tunnels / buried-air heat exchangers
 Address: https://commonshade.asia/solutions/passive_earth_air_tunnel/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Incoming air exchanges heat with cooler ground through buried ducts before entering a building.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Earth–air tunnels / buried-air heat exchangers
 
 Incoming air exchanges heat with cooler ground through buried ducts before entering a building.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Observed inlet–outlet supply-air temperature difference could exceed 15 °C under the study conditions. Biskra University, Algeria.
+
+**What it does not show**: This is not occupied-room cooling; exact exceedance frequency, time and cooling load are not established in abstract. Earlier measurements, recent publication.
+
+**Price**: Not publicly disclosed for the isolated measure in reviewed sources.
+
+**Date of the evidence**: May–September 2013; published 2018
+
+**Source**: [Hamdi et al.: Experimental study of earth-to-air heat exchanger in arid zone ](https://www.iieta.org/download/file/fid/4326)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Hamdi et al.: Experimental study of earth-to-air heat exchanger in arid zone. https://www.iieta.org/download/file/fid/4326. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Earth–air tunnels / buried-air heat exchangersPassive coolingDry and humid heatMeasured in a studyPassive envelopeIncoming air exchanges heat with cooler ground through buried ducts before entering a building.
 

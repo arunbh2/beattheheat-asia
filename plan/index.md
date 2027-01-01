@@ -1,6 +1,6 @@
 Title: Plan a response to extreme heat | Common Shade
 Address: https://commonshade.asia/plan/
-Updated: 2026-12-31
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A six-step workbook for a workshop or a team meeting: who you are protecting, the actions, who leads and pays, the alert levels that switch them on, what could stop it, and a check against WHO’s eight core elements of a heat-health action plan.
@@ -28,6 +28,12 @@ into a plan.
 
 [Start your plan ](#plan-place)
 For a workshop or a team meeting. Free, no sign up, and what you type stays in this browser.
+
+## Meeting soon? Get one page
+
+Name a place and a setting. You get a sheet to print or copy: what is on file for the place, a few measures with their evidence, cost and limits, blank rows for who leads and by when, and a 60-minute agenda. Its sources go on the back.
+
+The same measures, by setting, are in the solutions library: [start with a short answer](https://commonshade.asia/solutions/#start).
 
 Six steps take you from who you are protecting to a plan you can run: actions with owners and money, the alert levels that switch them on, how warnings reach people, what could stop it, and a check against WHO’s eight core elements of a heat-health action plan.
 

@@ -1,6 +1,6 @@
 Title: Blue-green river corridors and naturalised drainage landscapes
 Address: https://commonshade.asia/solutions/passive_bluegreen_corridors/
-Updated: 2026-12-15
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Combine riparian shade and vegetated ground with an open watercourse; the surrounding green strip affects where a river-associated surface cooling signal…
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Blue-green river corridors and naturalised drainage landscapes
 
 Combine riparian shade and vegetated ground with an open watercourse; the surrounding green strip affects where a river-associated surface cooling signal…
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Satellite analysis found river-associated daytime surface cooling varied by season and adjacent green-space configuration. Suzhou Outer-city River, China.
+
+**What it does not show**: Satellite surface temperature, not pedestrian air temperature or a causal restoration evaluation.
+
+**Price**: No comparable item-level priced bill with price year and separated capex/opex/upkeep was verified.
+
+**Date of the evidence**: Published 2024
+
+**Source**: [Zhou et al., Suzhou Outer-city River cooling heterogeneity ](https://www.nature.com/articles/s41598-024-58879-x)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Zhou et al., Suzhou Outer-city River cooling heterogeneity. https://www.nature.com/articles/s41598-024-58879-x. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Blue-green river corridors and naturalised drainage landscapesPassive coolingDry and humid heatMeasured in a studyCombine riparian shade and vegetated ground with an open watercourse; the surrounding green strip affects where a river-associated surface cooling signal extends.
 

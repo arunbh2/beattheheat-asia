@@ -116,3 +116,45 @@
 .plan-summary__out > summary::-webkit-details-marker { display: none; }
 .plan-summary__out > .plan-summary__actions { margin-top: 4px; }
 @media print { .plan-where { display: none; } }
+
+/* One page for a meeting (plan/meeting-sheet.js): the card near the top, the sheet on a phone as stacked blocks, and on paper as a table */
+.ms { margin: 0 0 var(--sp-6); padding: var(--pad-std); background: #fff; border: 1px solid var(--line); border-radius: var(--r-md); scroll-margin-top: 84px; max-width: 860px; }
+.ms__h { margin: 0 0 6px; font-size: var(--fs-22); font-weight: 700; line-height: 1.2; }
+.ms__p { margin: 0 0 var(--sp-3); font-size: var(--fs-16); line-height: 1.5; max-width: 66ch; }
+.ms__f { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 12px; align-items: end; }
+.ms__f[hidden], .ms__f [hidden], .ms__out[hidden], .ms__nojs[hidden] { display: none; }
+.ms__f label { display: grid; gap: 4px; font-size: var(--fs-14); font-weight: 700; min-width: 0; }
+.ms__f select, .ms__f input { min-height: 48px; width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; font-weight: 400; padding: 8px 10px; color: var(--ink); background: #fff; border: 1px solid var(--line-strong); border-radius: var(--r-sm); }
+.ms__f .btn { min-height: 48px; }
+.ms__s { grid-column: 1 / -1; margin: 0; font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
+.ms__out { margin-top: var(--sp-4); padding-top: var(--sp-4); border-top: 1px solid var(--line-strong); scroll-margin-top: 84px; }
+.ms__out:focus { outline: none; }
+.ms__k, .ms__n { margin: 0 0 4px; font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
+.ms__t { margin: 0; font-size: var(--fs-22); font-weight: 700; line-height: 1.2; }
+.ms__sub { margin: 2px 0 0; font-size: var(--fs-16); }
+.ms__sheet h3 { margin: var(--sp-4) 0 6px; font: 700 var(--fs-18)/1.3 var(--font-body); text-transform: none; letter-spacing: 0; }
+.ms__sheet p, .ms__sheet dd, .ms__sheet li { font-size: var(--fs-14); line-height: 1.5; overflow-wrap: anywhere; }
+.ms__sheet a { color: var(--ink); text-decoration-color: var(--orange); text-underline-offset: 3px; }
+.ms__d, .ms__b { margin: 0; }
+.ms__d > div, .ms__b > div { display: grid; gap: 2px 14px; padding: 8px 0; border-top: 1px solid var(--line); }
+.ms__sheet dt { font-size: var(--fs-14); font-weight: 700; } .ms__sheet dd { margin: 0; }
+.ms__b dd { min-height: 28px; border-bottom: 1px dashed var(--line-strong); }
+.ms__m, .ms__m tbody, .ms__m tr, .ms__m th, .ms__m td { display: block; text-align: left; }
+.ms__m thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.ms__m tr { padding: 10px 0; border-top: 1px solid var(--line); }
+.ms__m th { font-size: var(--fs-16); font-weight: 700; padding: 2px 0 6px; } .ms__m th a { display: inline-block; padding: 2px 0; }
+.ms__m td { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 0 10px; font-size: var(--fs-14); line-height: 1.5; padding: 2px 0; }
+.ms__m td::before { content: attr(data-l); font-weight: 700; }
+.ms__a, .ms__r { margin: 0; padding-left: 20px; } .ms__r li { padding: 4px 0; }
+.ms__btns { display: flex; flex-wrap: wrap; gap: 8px; margin: var(--sp-4) 0 8px; } .ms__btns .btn { min-height: 44px; }
+@media (min-width: 620px) { .ms__d > div, .ms__b > div { grid-template-columns: 210px minmax(0, 1fr); } }
+@media print {
+  #cp-print.ms-print { font-size: 8.8pt; line-height: 1.25; }
+  .ms-print a { color: #16202B; text-decoration: none; } .ms-print p { margin: 0 0 3pt; } .ms-print .ms__t { font-size: 16pt; }
+  .ms-print h3 { font: 700 10.5pt/1.2 "Hanken Grotesk", Arial, sans-serif; margin: 6pt 0 2pt; break-after: avoid; text-transform: none; }
+  .ms-print dl { margin: 0; } .ms-print dl > div { display: grid; grid-template-columns: 42mm 1fr; gap: 4mm; padding: 2pt 0; border: 0; border-top: .5pt solid #C9C3B8; break-inside: avoid; } .ms-print dt { font-weight: 700; font-size: 9pt; } .ms-print dd { margin: 0; font-size: 9pt; }
+  .ms-print .ms__b dd { min-height: 13pt; border-bottom: .5pt solid #5E6570; }
+  .ms-print .ms__m { display: table; width: 100%; border-collapse: collapse; } .ms-print .ms__m thead { display: table-header-group; position: static; width: auto; height: auto; clip-path: none; overflow: visible; } .ms-print .ms__m tbody { display: table-row-group; }
+  .ms-print .ms__m tr { display: table-row; break-inside: avoid; } .ms-print .ms__m th, .ms-print .ms__m td { display: table-cell; font-size: 8.2pt; line-height: 1.25; padding: 2pt 5pt 2pt 0; border-top: .5pt solid #C9C3B8; vertical-align: top; width: 21%; } .ms-print .ms__m th[scope="row"] { width: 17%; }
+  .ms-print .ms__m td::before { content: none; } .ms-print sup { line-height: 0; } .ms-print ol { margin: 0; padding-left: 14pt; font-size: 8.5pt; } .ms-print .ms__r { font-size: 7.5pt; }
+}

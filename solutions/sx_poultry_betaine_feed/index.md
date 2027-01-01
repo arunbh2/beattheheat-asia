@@ -1,6 +1,6 @@
 Title: Betaine in the feed of heat-stressed poultry
 Address: https://commonshade.asia/solutions/sx_poultry_betaine_feed/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Add betaine to poultry feed during hot periods, at the levels tested in trials, as part of feeding under heat stress.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Betaine in the feed of heat-stressed poultry
 
 Add betaine to poultry feed during hot periods, at the levels tested in trials, as part of feeding under heat stress.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Under heat, betaine at a level matching recommended choline, and a betaine-choline mix, improved body weight gain and feed conversion; mortality did not differ between diets, and a higher betaine dose gave no further benefit. not stated.
+
+**What it does not show**: Two short feeding trials of different birds; neither found fewer deaths, and the broiler trial found no gain from a higher dose. A feed additive supports birds under heat but does not replace shade, ventilation, water or lower stocking. This record sets no dose; feed formulation is a matter for a qualified animal nutritionist.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2026
+
+**Source**: [Effects of dietary betaine as a potential choline substitute on growth performance, intestinal histomorphology, tissue malondialdehyde and hepatic HSP70 in broilers exposed to cyclic heat stress ](https://doi.org/10.1016/j.psj.2026.107791)
+
+**To cite**: Effects of dietary betaine as a potential choline substitute on growth performance, intestinal histomorphology, tissue malondialdehyde and hepatic HSP70 in broilers exposed to cyclic heat stress. Poultry Science, 2026. https://doi.org/10.1016/j.psj.2026.107791. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Betaine in the feed of heat-stressed poultryPractices and operationsDry and humid heatMeasured in a studyAdd betaine to poultry feed during hot periods, at the levels tested in trials, as part of feeding under heat stress.
 

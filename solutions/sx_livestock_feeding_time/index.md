@@ -1,6 +1,6 @@
 Title: Move livestock feeding to the cool hours
 Address: https://commonshade.asia/solutions/sx_livestock_feeding_time/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Feed cattle early in the morning and in the evening rather than in the hot middle of the day.
@@ -10,6 +10,31 @@ Licence: CC BY 4.0
 # Move livestock feeding to the cool hours
 
 Feed cattle early in the morning and in the evening rather than in the hot middle of the day.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Heifers fed at 5.00 and 18.00 tended to have lower mean rectal and skin temperatures during daytime heat; the authors conclude that feeding times can help manage heat load (source in Bahasa Indonesia, summarised here in English). Indonesia.
+
+**What it does not show**: One small trial on heifers, measuring body temperature rather than milk, growth or welfare. Moving feeding times also moves the work of the people who feed the animals, often women, into early mornings and evenings.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2014
+
+**Source**: [Efek Waktu Pemberian Pakan dan Level Energi terhadap Cekaman Panas Berdasarkan Suhu Rektal dan Kulit Sapi Dara Fries Holland ](https://doi.org/10.31186/jspi.id.9.2.117-129)
+
+**To cite**: Efek Waktu Pemberian Pakan dan Level Energi terhadap Cekaman Panas Berdasarkan Suhu Rektal dan Kulit Sapi Dara Fries Holland. Jurnal Sain Peternakan Indonesia, 2014. https://doi.org/10.31186/jspi.id.9.2.117-129. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Move livestock feeding to the cool hoursPractices and operationsHumid heatMeasured in a studyFeed cattle early in the morning and in the evening rather than in the hot middle of the day.
 

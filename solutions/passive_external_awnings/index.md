@@ -1,6 +1,6 @@
 Title: External fabric awnings
 Address: https://commonshade.asia/solutions/passive_external_awnings/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > An exterior fabric canopy shades openings or adjacent occupied space before sunlight reaches people or glass.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # External fabric awnings
 
 An exterior fabric canopy shades openings or adjacent occupied space before sunlight reaches people or glass.
+
+## The evidence at a glance
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: Advanced awning textiles reduced daily-average PET by up to 2.5 °C against the compared awning configuration. Experimental location not stated in institutional abstract.
+
+**What it does not show**: Comfort index derived from microclimate measurements, not indoor air temperature or observed health benefit.
+
+**Price**: On file, with its year and limits, under “Rough cost”.
+
+**Date of the evidence**: Summer 2019; published 2020
+
+**Source**: [Rossi et al., solar awning experiment ](https://research.unipg.it/handle/11391/1474606)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Rossi et al., solar awning experiment. https://research.unipg.it/handle/11391/1474606. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 External fabric awningsPassive coolingDry and humid heatReported, not evaluatedPassive envelopeAn exterior fabric canopy shades openings or adjacent occupied space before sunlight reaches people or glass.
 
