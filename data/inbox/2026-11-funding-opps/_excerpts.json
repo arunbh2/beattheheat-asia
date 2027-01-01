@@ -3,8 +3,8 @@
   "url": "https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
-  "archive": "https://web.archive.org/web/20261209143143/https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/",
+  "checked": "2026-12-28",
+  "archive": "https://web.archive.org/web/20261228102347/https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/",
   "title": "Funding Opportunity: Nexa Lighthouse - Grand Challenges Canada",
   "found": {
    "Nexa Lighthouse": true,
@@ -31,7 +31,7 @@
   "url": "https://www.grandchallenges.ca/portfolio/nexa-lighthouse/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20261209075757/https://www.grandchallenges.ca/portfolio/nexa-lighthouse/",
   "title": "Nexa Lighthouse - Grand Challenges Canada",
   "found": {
@@ -107,7 +107,7 @@
   "url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20261209192221/https://www.international-climate-initiative.com/en/find-funding/medium-grants/",
   "title": "Medium Grants | Internationale Klimaschutzinitiative (IKI)",
   "found": {
@@ -129,8 +129,8 @@
   "url": "https://www.international-climate-initiative.com/en/find-funding/small-grants/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
-  "archive": "https://web.archive.org/web/20261210144645/https://www.international-climate-initiative.com/en/find-funding/small-grants/",
+  "checked": "2026-12-28",
+  "archive": "https://web.archive.org/web/20261228102425/https://www.international-climate-initiative.com/en/find-funding/small-grants/",
   "title": "Small Grants | Internationale Klimaschutzinitiative (IKI)",
   "found": {
    "2026": true,
@@ -151,8 +151,8 @@
   "url": "https://iki-small-grants.de/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
-  "archive": "https://web.archive.org/web/20261121132434/https://iki-small-grants.de/",
+  "checked": "2026-12-28",
+  "archive": "https://web.archive.org/web/20261228102456/https://iki-small-grants.de/",
   "title": "Home - IKI Small Grants",
   "found": {
    "Small Grants": true,
@@ -169,7 +169,7 @@
   "url": "https://www.apn-gcr.org/opportunities/calls-for-proposals/",
   "status": "REDIRECT",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20261209181008/https://www.apn-gcr.org/opportunities/calls-for-proposals/",
   "title": "Calls for proposals | Asia-Pacific Network for Global Change Research",
   "found": {
@@ -321,8 +321,8 @@
   "url": "https://www.ctc-n.org/whats-happening/news/call-proposals-climate-adaptation-innovation-asia-pacific",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-26",
-  "archive": "https://web.archive.org/web/20260713190249/https://www.ctc-n.org/whats-happening/news/call-proposals-climate-adaptation-innovation-asia-pacific",
+  "checked": "2027-01-01",
+  "archive": "https://web.archive.org/web/20261228102532/https://www.ctc-n.org/whats-happening/news/call-proposals-climate-adaptation-innovation-asia-pacific",
   "title": "",
   "found": {
    "Asia Pacific": false,
@@ -392,7 +392,7 @@
   "url": "https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-29",
   "archive": "https://web.archive.org/web/20260905140012/https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health",
   "title": "Advancing Research for Climate and Health | IDRC - International Development Research Centre",
   "found": {
@@ -425,7 +425,7 @@
   "url": "https://www.climateworks.org/programs/adaptation-and-resilience/fund/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20261121133315/https://www.climateworks.org/programs/adaptation-and-resilience/fund/",
   "title": "Adaptation and Resilience Fund - ClimateWorks Foundation",
   "found": {
@@ -461,7 +461,7 @@
   "url": "https://www.cleancoolingcollaborative.org/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-30",
   "archive": "https://web.archive.org/web/20261124080201/https://www.cleancoolingcollaborative.org/",
   "title": "Transforming the cooling sector | Clean Cooling Collaborative",
   "found": {
@@ -479,7 +479,7 @@
   "url": "https://www.cjrfund.org/",
   "status": "REDIRECT",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20261219083540/https://cjrfund.org/",
   "title": "Climate Justice Resilience Fund | We build voice and power in the communities hit first by climate change.",
   "found": {
@@ -497,7 +497,7 @@
   "url": "https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-29",
   "archive": "https://web.archive.org/web/20260411110342/https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund",
   "title": "Community Resilience Partnership Program Trust Fund | Asian Development Bank",
   "found": {
@@ -535,8 +535,8 @@
   "url": "https://www.adb.org/work-with-us/consultants",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-26",
-  "archive": "",
+  "checked": "2027-01-01",
+  "archive": "https://web.archive.org/web/20261231095428/https://www.adb.org/work-with-us/consultants",
   "title": "",
   "found": {
    "consult": false,
@@ -549,7 +549,7 @@
   "url": "https://www.citygapfund.org/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-29",
   "archive": "https://web.archive.org/web/20261012233223/https://www.citygapfund.org/",
   "title": "City Climate Finance Gap Fund",
   "found": {
@@ -584,7 +584,7 @@
   "url": "https://cerf.un.org/what-we-do/anticipatory-action",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-26",
+  "checked": "2027-01-01",
   "archive": "",
   "title": "",
   "found": {
@@ -599,8 +599,8 @@
   "url": "https://startnetwork.org/funds/start-fund",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-26",
-  "archive": "",
+  "checked": "2027-01-01",
+  "archive": "https://web.archive.org/web/20261228102825/https://startnetwork.org/funds/start-fund",
   "title": "",
   "found": {
    "Start Fund": false,
@@ -631,7 +631,7 @@
   "url": "https://www.unicef.org/innovation/call-for-application-climate-and-health-2026",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20261223185941/https://www.unicef.org/innovation/call-for-application-climate-and-health-2026",
   "title": "Funding frontier climate tech for children&rsquo;s health | UNICEF Office of Innovation",
   "found": {
@@ -652,7 +652,7 @@
   "url": "https://www.globalresiliencepartnership.org/call-for-proposals-for-innovations-across-the-global-south-now-open/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20260722165800/https://www.globalresiliencepartnership.org/call-for-proposals-for-innovations-across-the-global-south-now-open/",
   "title": "Call for proposals for innovations across the Global South now open - Global Resilience Partnership",
   "found": {
@@ -690,7 +690,7 @@
   "url": "https://gcgh.grandchallenges.org/challenges",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20261222023621/https://gcgh.grandchallenges.org/challenges",
   "title": "Past Challenges | Global Grand Challenges",
   "found": {
@@ -804,7 +804,7 @@
   "url": "https://www.zurich.foundation/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20261209181448/https://www.zurich.foundation/",
   "title": "Z Zurich Foundation",
   "found": {
@@ -877,7 +877,7 @@
   "url": "https://www.ungm.org/Public/Notice/317698",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20261121121716/https://www.ungm.org/Public/Notice/317698",
   "title": "JPN/OSH/2026: Desk review and evidence mapping of occupational exposure to excessive heat and its impacts on workers’ safety and health in Thailand",
   "found": {
@@ -915,7 +915,7 @@
   "url": "https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-29",
   "archive": "https://web.archive.org/web/20261209210843/https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/",
   "title": "HGHI Burke Fellowships | Harvard Global Health Institute",
   "found": {
@@ -935,7 +935,7 @@
   "url": "https://careers.nus.edu.sg/job/Research-Fellow-%28HRPC%29/27881-en_GB",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20261201195909/https://careers.nus.edu.sg/job/Research-Fellow-(HRPC)/27881-en_GB",
   "title": "Job Details | National University of Singapore",
   "found": {
@@ -972,7 +972,7 @@
   "url": "https://careers.nus.edu.sg/job/Research-Fellow-%28Data-Science-HRPC%29/30161-en_GB",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2027-01-01",
   "archive": "https://web.archive.org/web/20261201195955/https://careers.nus.edu.sg/job/Research-Fellow-(Data-Science-HRPC)/30161-en_GB",
   "title": "Job Details | National University of Singapore",
   "found": {
@@ -987,7 +987,7 @@
   "url": "https://www.climatecentre.org/contact/open-positions/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-30",
   "archive": "https://web.archive.org/web/20261115111155/https://www.climatecentre.org/contact/open-positions/",
   "title": "Vacancies &#8211; Red Cross Red Crescent Climate Centre",
   "found": {
@@ -1003,7 +1003,7 @@
   "url": "https://www.ifrc.org/jobs",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-26",
+  "checked": "2027-01-01",
   "archive": "https://web.archive.org/web/20250608061818/https://www.ifrc.org/jobs",
   "title": "",
   "found": {
@@ -1055,8 +1055,8 @@
   "url": "https://efficiencyforaccess.org/updates/global-leap-awards-announces-winners-and-finalists-of-the-2022-off-grid-cold-chain-challenge/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
-  "archive": "https://web.archive.org/web/20261121184555/https://efficiencyforaccess.org/updates/global-leap-awards-announces-winners-and-finalists-of-the-2022-off-grid-cold-chain-challenge/",
+  "checked": "2026-12-29",
+  "archive": "https://web.archive.org/web/20261228103552/https://efficiencyforaccess.org/updates/global-leap-awards-announces-winners-and-finalists-of-the-2022-off-grid-cold-chain-challenge/",
   "title": "Press Release: Global LEAP Awards Announces Winners and Finalists of the 2022 Off-Grid Cold Chain Challenge - Efficiency for Access",
   "found": {
    "2026": true,
@@ -1075,7 +1075,7 @@
   "url": "https://www.wri.org/initiatives/keep-cool-innovation-challenge-cool-solutions-warming-world",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20261209182118/https://www.wri.org/initiatives/keep-cool-innovation-challenge-cool-solutions-warming-world",
   "title": "Keep Cool Innovation Challenge: Cool Solutions for a Warming World | World Resources Institute",
   "found": {
@@ -1094,7 +1094,7 @@
   "url": "https://earthonfoundation.org/greenovation-urban-climate-resilience-challenge/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20260810231043/https://earthonfoundation.org/greenovation-urban-climate-resilience-challenge/",
   "title": "Greenovation Urban Climate Resilience Challenge - EarthON Foundation",
   "found": {
@@ -1113,7 +1113,7 @@
   "url": "https://www.socialalpha.org/techtonic-innovations-in-clean-energy-2026/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20261128130406/https://www.socialalpha.org/techtonic-innovations-in-clean-energy-2026/",
   "title": "Techtonic Innovations in Clean Energy 2026 - SocialAlpha",
   "found": {
@@ -1135,8 +1135,8 @@
   "url": "https://www.socialalpha.org/basking-in-cold-comfort-with-tan90/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
-  "archive": "https://web.archive.org/web/20260421234815/https://www.socialalpha.org/basking-in-cold-comfort-with-tan90/",
+  "checked": "2026-12-29",
+  "archive": "https://web.archive.org/web/20261228103705/https://www.socialalpha.org/basking-in-cold-comfort-with-tan90/",
   "title": "Basking in &#039;cold comfort&#039; with Tan90",
   "found": {
    "2026": true,
@@ -1155,7 +1155,7 @@
   "url": "https://villgro.org/programs/powering-livelihoods/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20261121134017/https://villgro.org/programs/powering-livelihoods/",
   "title": "Powering Livelihoods - Villgro | Making Innovative, Impactful Social Enterprises Succeed",
   "found": {
@@ -1175,7 +1175,7 @@
   "url": "https://efficiencyforaccess.org/rd-fund/about-the-rd-fund/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20261008213307/https://efficiencyforaccess.org/rd-fund/about-the-rd-fund/",
   "title": "Efficiency for Access Research and Development Fund - Efficiency for Access",
   "found": {
@@ -1195,7 +1195,7 @@
   "url": "https://challenges.adb.org/en/challenges/genderandheat",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20260612231508/https://challenges.adb.org/en/challenges/genderandheat",
   "title": "ADB Challenges - Rising Above the Heat: Innovative Cooling Solutions for Rural Women in Asia",
   "found": {
@@ -1215,7 +1215,7 @@
   "url": "https://challenges.adb.org/en/challenges/tic-coldchain",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20261129110613/https://challenges.adb.org/en/challenges/tic-coldchain",
   "title": "ADB Challenges - Bridging the Cold Chain Gap",
   "found": {
@@ -1235,8 +1235,8 @@
   "url": "https://climatepitch.org/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
-  "archive": "https://web.archive.org/web/20261226094948/https://climatepitch.org/",
+  "checked": "2026-12-29",
+  "archive": "https://web.archive.org/web/20260606043543/https://climatepitch.org/",
   "title": "Climate Pitch",
   "found": {
    "2026": true,
@@ -1254,7 +1254,7 @@
   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-26",
+  "checked": "2027-01-01",
   "archive": "https://web.archive.org/web/20261202003745/https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/",
   "title": "",
   "found": {
@@ -1271,7 +1271,7 @@
   "url": "https://www.globalinnovation.fund/what-we-do",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-30",
   "archive": "https://web.archive.org/web/20260219105237/https://www.globalinnovation.fund/what-we-do",
   "title": "Global Innovation Fund | What we do",
   "found": {
@@ -1291,7 +1291,7 @@
   "url": "https://www.prosperglobalventures.com/climate-lab",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20261129110645/https://www.prosperglobalventures.com/climate-lab",
   "title": "Climate Lab &mdash; Prosper Global Ventures | Supporting visionary entrepreneurs to deliver impact at scale (Copy)",
   "found": {
@@ -1310,8 +1310,8 @@
   "url": "https://www.techemerge.org/our-focus/sustainable-cooling/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
-  "archive": "",
+  "checked": "2026-12-29",
+  "archive": "https://web.archive.org/web/20261226095111/https://www.techemerge.org/our-focus/sustainable-cooling/",
   "title": "Sustainable Cooling - TechEmerge",
   "found": {
    "2026": true,
@@ -1330,7 +1330,7 @@
   "url": "https://www.third-derivative.org/blog/d3-incoming-general-cohort-25-3-newsbrief",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-29",
   "archive": "https://web.archive.org/web/20261121123409/https://www.third-derivative.org/blog/d3-incoming-general-cohort-25-3-newsbrief",
   "title": "Innovative companies join 280+ strong portfolio",
   "found": {
@@ -1350,7 +1350,7 @@
   "url": "https://earthshotprize.org/news/five-winners-of-the-2024-earthshot-prize-are-unveiled-in-cape-town/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20260812053851/https://earthshotprize.org/news/five-winners-of-the-2024-earthshot-prize-are-unveiled-in-cape-town/",
   "title": "Five Winners of the 2024 Earthshot Prize are unveiled in Cape Town - The Earthshot Prize",
   "found": {
@@ -1361,7 +1361,7 @@
    "closed": false
   },
   "around": [
-   "Seychelles Sierra Leone Singapore Sint Maarten Slovakia Slovenia Solomon Islands Somalia South Africa Spain Sri Lanka Sudan Sudan, South Suriname Swaziland Sweden Switzerland Syria Taiwan Tajikistan Tanzania Thailand Togo Tonga Trinidad and Tobago Tunisia Turkey Turkmenistan Tuvalu Uganda Ukraine United Arab Emirates United Kingdom United States Uruguay Uzbekistan Vanuatu Vatican City Venezuela Vietnam Virgin Islands, British Virgin Islands, U.S. Yemen Zambia Zimbabwe Email Address * Sign Up Share this story Share on Facebook Share on Twitter Share on Linkedin Related articles 11 Sep 2023 The Earthshot Prize and Bloomberg Philanthropies Announce Speakers for The Second Earthshot Prize Innovation Summit 12 Sep 2023 The Earthshot Prize Roadmap 2023: How we will search, select and scale the next generation of innovators 16 Mar 2022 Introducing the Founding Trustees of The Earthshot Prize Follow us on instagram Follow us on facebook Follow us on tiktok Follow us on X Follow us on linkedin Follow us on youtube Terms of Use Cookie Policy Privacy Policy Careers © Copyright 2026. All Rights Reserved. A company limited by guarantee | Registered in England No. 13981670 | Registered Charity No.1198701 Registered address: Kensington Palace, Palace Green, London, W8 4PU",
+   "eychelles Sierra Leone Singapore Sint Maarten Slovakia Slovenia Solomon Islands Somalia South Africa Spain Sri Lanka Sudan Sudan, South Suriname Swaziland Sweden Switzerland Syria Taiwan Tajikistan Tanzania Thailand Togo Tonga Trinidad and Tobago Tunisia Turkey Turkmenistan Tuvalu Uganda Ukraine United Arab Emirates United Kingdom United States Uruguay Uzbekistan Vanuatu Vatican City Venezuela Vietnam Virgin Islands, British Virgin Islands, U.S. Yemen Zambia Zimbabwe Email Address * Sign Up Share this story Share on Facebook Share on Twitter Share on Linkedin Related articles Finalists 16 Nov 2026 The Earthshot Prize Unveils Game Changing Partnerships at Impact Assembly 10 Feb 2022 Earthshot Innovators Backed by DP World with £1 Million Global Investment at first-ever Innovation Showcase 28 Nov 2022 Presenter Line-up Announced for The Earthshot Prize Awards Ceremony in Boston Follow us on instagram Follow us on facebook Follow us on tiktok Follow us on X Follow us on linkedin Follow us on youtube Terms of Use Cookie Policy Privacy Policy Careers © Copyright 2026. All Rights Reserved. A company limited by guarantee | Registered in England No. 13981670 | Registered Charity No.1198701 Registered address: Kensington Palace, Palace Green, London, W8 4PU",
    "Five Winners of the 2024 Earthshot Prize are unveiled in Cape Town - The Earthshot Prize --> --> Skip to main content Open Navigation The Prize Back Sydney 2027 The Earthshot Prize 2027 heads to Sydney, to celebrate Australia, New Zealand & the Pacific Islands. Learn More The Prize About The Earthshot Prize The Earthshots Awards Ceremonies Impact Impact of The Earthshot Prize Insights Reports Winners Finalists Back Meet The Earthshot Prize 2026 Winners Learn More By Year 2026 Winners Finalists 2025 Winners Finalists 2024 Winners Finalists 2023 Winners Finalists 2022 Winners Finalists All years By Earthshot Protect and Restore Nature Finalists Clean Our Air Finalists Revive Our Oceans Finalists Build a Waste-free World Finalists Fix Our Climate Finalists The Earthshot Prize Finalists 90 Finalists. A Global Impact. Use our interactive map to explore where our Winners and Finalists are making an impact. Learn More Impact People Partners Back Leadership President Board of Trustees The Earthshot Prize Council Executive Team Partners & Ambassadors Our Partners Earthshot Ambassadors Nominators & Experts Official Nominators Expert Advisors Cities and States Taskforce Partner with us If you are interested in exploring a partnership with us please contact the team. Find out more News Back All News All News Stay inspired with all the latest news, blogs and insights from The Earthshot Prize and our wider community. See all news News and Events News and Events Read our latest updates, announcements, and events news. 19 Dec 2026 The Earthshot Prize Announces Sydney, Australia, as host city for 2027 See all news and events Blog Blog Enjoy behind the scenes stories and deep dives into key topics. 29 Oct 2026 Finalist News Highlights: The Latest in Climate Optimism from Around the World See all blogs Insights and Research Insights and Research Explore expert analysis, data-driven findings, and in-depth perspectives. 9 Sep 2026 The new tipping points playbook: The Earthshot Prize and the University of Exeter reveal how to make environmental repair unstoppable See all insights and research Get Involved Careers Search --> Search Back Five Winners of the 2024 Earthshot Prize are unveiled in Cape Town 6 November 2024 - News and Events / Awards Tonight, the five 2024 Earthshot Prize Winners were announced at a star-studded awards ceremony in Cape Town, South Africa, hosted by Emmy, Grammy and Tony Award winner Billy Porter and award-winning television presenter Bonang Matheba. The 2024 Winners, selected from this year’s 15 Earthshot Finalists, will be awarded £1 million each to accelerate and scale their game-changing environmental solutions. Following a rigorous selection process focused on identifying impactful, inspiring and inclusive environmental solutions, the five Winners are: Protect and Restore Nature : Altyn Dala Conservation Initiative , Kazakstan Clean Our Air : Green Africa Youth Organization (GAYO), Ghana Revive Our Oceans : High Ambition Coalition for Nature and People , Global Build a Waste-Free World : Keep IT Cool , Kenya Fix Our Climate : Advanced Thermovoltaic Systems , USA Today, we celebrate the incredible achievements of our 2024 Earthshot Prize Winners and Finalists. These visionary innovators from Africa and beyond are not just solving the environmental challenges facing their communities—they are lighting the path for a sustainable future for us all. Their groundbreaking work demonstrates that with the right support and collaboration, we can scale solutions that will repair and regenerate our planet. Let their success inspire us to act with urgency and optimism, ensuring a thriving world for future generations. Prince William Founder and President of The Earthshot Prize Altyn Dala Conservation Initiative Winner for Protect and Restore Nature Nominated by: United Nations Environment Programme Altyn Dala Conservation Initiative has achieved the almost unprecedented feat of saving the critically endangered Saiga antelope from extinction. This mission has grown into one of the world’s largest conservation projects and is focused on protecting and restoring Kaakhstan’s Golden Steppe, one of the world’s least protected natural ecosystems. \"We are thrilled to be receiving the 2024 Earthshot Prize for Protect and Restore Nature. Altyn Dala demonstrates that when governments and civil society work together with a shared vision, we can achieve remarkable results.\" \"The restoration of the Saiga antelope population and the revival of the Central Asian steppe are not just triumphs for wildlife but for the local communities that depend on these ecosystems.\" Vera Voronova Executive Director, Altyn Dala Conservation Initiative GAYO, Green Africa Youth Organization Winner for Clean Our Air Nominated by: Clean Air Fund A youth-led, gender-balanced organisation, GAYO uses its “Zero Waste Model” to drive behavioural change in waste management practices across Africa that cut greenhouse gas emissions and particle pollution, while also bringing additional income to communities. Their goal is to reduce greenhouse gas emissions and particle pollution in Ghana by 70%, compared to open burning, as well as divert a total of 4,000 tonnes of waste by 2030. GAYO’s plans to scale would make them the leading model for waste management on the continent. \"We are incredibly honored to be winning the Prize, which is a testament to the power of community-driven solutions and the importance of empowering those most affected by climate challenges.\" \"Our work in Ghana demonstrates that sustainable waste management isn’t just a possibility—it’s a necessity. The recognition by The Earthshot Prize fuels our commitment to replicating these models across Africa, proving that local solutions can have global impacts.\" Desmond Alugnoa Co-Founder of the Green Africa Youth Organization (GAYO) High Ambition Coalition for Nature and People Winner for Revive Our Oceans Nominated by: Campaign for Nature A groundbreaking alliance of 119 countries with the ambitious goal to protect 30% of land and oceans by 2030, High Ambition Coalition identifies technical, financial and knowledge gaps and connects governments with technical assistance and funding. They’ve already achieved a major milestone with the adoption of the “30×30” target in the 2022 UN Global Biodiversity Framework. \"On behalf of the alliance, we are deeply humbled to be a Winner of this year’s Earthshot Prize.\" \"Today’s award validates the hard work and dedication of all involved in the 30 30 initiative and fuels our excitement and determination to protect 30 percent of the world’s land and oceans by 2030. Together, we can achieve a more sustainable and biodiverse future.\" Rita Maria El Zaghloul Director, High Ambition Coalition for Nature and People Keep IT Cool Winner for Build a Waste-Free World Nominated by: Draper Richards Kaplan Foundation, Katapult Ocean Keep IT Cool (KIC) addresses the challenge of food spoilage by providing sustainable, localized refrigeration systems that help small farmers and fishers preserve their produce. By installing solar-powered cold storage units where fish are landed, KIC significantly reduces spoilage and waste by ensuring the catch stays fresh and managing its transport to market. With plans to grow into East Africa and beyond, KIC is now working to expand their activities in poultry, fruit and vegetables and aims to bring their solution to more communities. \"We are on a mission to revolutionise the food supply chain in East Africa. We are grateful for the recognition from The Earthshot Prize, and it is an important milestone for Keep IT Cool. \" \"We will continue to enhance market access, reduce waste and build climate resilience for small-scale fish and poultry farmers throughout the region.\" Francis Nderitu Founder and Managing Director of Keep IT Cool Advanced Thermovoltaic Systems Winner for Build a Waste-Free World Nominated by: Herbert Smith Freehills LLP Advanced Thermovoltaic Systems (ATS) has developed a simple, safe and scalable technology to capture waste heat and convert it into electricity, offering a game-changing solution for heavy industries like cement and steel production. These industries require extremely high temperatures, which generate vast amounts of waste heat that is typically lost. ATS’s technologies have the potential to save gigatonnes of CO2. \"At ATS, we are proud to lead the way in converting this waste into clean, usable electricity. Winning the 2024 Earthshot Prize underscores the transformative potential of our technology.\" \"Tonight is a key moment for us as we focus on scaling up production in larger manufacturing facilities.\" Kelly Adams CEO, Advanced Thermovoltaic Systems The Earthshot Prize Council The five Winners of the 2024 Prize cohort were selected by Prince William and The Earthshot Prize Council , a diverse group of experts, advocates and individuals dedicated to championing urgent and innovative action to protect our planet. The Earthshot Prize Council is chaired by The Earthshot Prize Board of Trustees Chair, Dame Christiana Figueres, architect of the Paris Agreement. Members of The Earthshot Prize Council include: His Royal Highness Prince William, Her Majesty Queen Rania Al Abdullah, José Andrés, Sir David Attenborough, Cate Blanchett, Ernest Gibson, Hindou Oumarou Ibrahim, Wanjira Mathai, Stella McCartney, Nemonte Nenquimo, Luisa Neubauer, Indra Nooyi, Dr. Ngozi Okonjo-Iweala and Naoko Yamazaki. One-of-a-kind support In addition to the five £1 million prizes supporting the growth of Winners’ solutions, each of the 15 Earthshot Prize Finalists will receive dedicated mentorship, resources and technical support through the year-long Earthshot Prize Fellowship Programme . That support includes access to the Prize’s robust network of influential experts and partners, including The Earthshot Prize’s Global Alliance of Partners , comprised of some of the world’s largest businesses, donors, investors and environmental organisations committed to climate action. Finalists will also have access to Launchpad , Earthshot’s bespoke online finance platform to matchmake Earthshot solutions to a growing community of members made up of mission-aligned donors and investors seeking to speed proven environmental solutions to scale. The Earthshot Prize is already gearing up for the 2025 Earthshot Prize. Nominations for the Prize’s fifth cohort of innovative solutions and entrepreneurs are now open. Meet the 2024 Winners Learn more about the five incredible innovators who became Winners of The Earthshot Prize Awards 2024 in Cape Town. Learn More Sign up to our newsletter for more like this Be the first to get the latest updates from The Earthshot Prize. First Name * Last Name * Organisation (if applicable) Country * Country Afghanistan Albania Algeria American Samoa Andorra Angola Antigua and Barbuda Argentina Armenia Australia Austria Azerbaijan Bahamas Bahrain Bangladesh Barbados Belarus Belgium Belize Benin Bermuda Bhutan Bolivia Bosnia and Herzegovina Botswana Brazil Brunei Bulgaria Burkina Faso Burundi Cambodia Cameroon Canada Cape Verde Cayman Islands Central African Republic Chad Chile China Colombia Comoros Congo, Democratic Republic of the Congo, Republic of the Costa Rica Côte d Ivoire Croatia Cuba Curaçao Cyprus Czech Republic Denmark Djibouti Dominica Dominican Republic East Timor Ecuador Egypt El Salvador Equatorial Guinea Eritrea Estonia Ethiopia Faroe Islands Fiji Finland France French Polynesia Gabon Gambia Georgia Germany Ghana Greece Greenland Grenada Guam Guatemala Guinea Guinea-Bissau Guyana Haiti Ho"
   ],
   "opening": "Five Winners of the 2024 Earthshot Prize are unveiled in Cape Town - The Earthshot Prize --> --> Skip to main content Open Navigation The Prize Back Sydney 2027 The Earthshot Prize 2027 heads to Sydney, to celebrate Australia, New Zealand & the Pacific Islands. Learn More The Prize About The Earthshot Prize The Earthshots Awards Ceremonies Impact Impact of The Earthshot Prize Insights Reports Winners Finalists Back Meet The Earthshot Prize 2026 Winners Learn More By Year 2026 Winners Finalists 2025 Winners Finalists 2024 Winners Finalists 2023 Winners Finalists 2022 Winners Finalists All years By Earthshot Protect and Restore Nature Finalists Clean Our Air Finalists Revive Our Oceans Finalists Build a Waste-free World Finalists Fix Our Climate Finalists The Earthshot Prize Finalists 90 Finalists. A Global Impact. Use our interactive map to explore where our Winners and Finalists are making an impact. Learn More Impact People Partners Back Leadership President Board of Trustees The Earthshot Prize Council Executive Team Partners & Ambassadors Our Partners Earthshot Ambassadors Nominators & Experts Official Nominators Expert Advisors Cities and States Taskforce Partner with us If you are interested in exploring a partnership with us please contact the team. Find out more News Back All News All News Stay inspired with all the latest news, blogs and insights from The Earthshot Prize and our wider community. See all news News and Events News and Events Read our latest updates, ann"
@@ -1370,7 +1370,7 @@
   "url": "https://india.un.org/en/200833-interview-soumalya-mukherjee",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-29",
   "archive": "https://web.archive.org/web/20240702072135/https://india.un.org/en/200833-interview-soumalya-mukherjee",
   "title": "Interview with Soumalya Mukherjee | United Nations in India",
   "found": {
@@ -1390,7 +1390,7 @@
   "url": "https://coolcoalition.org/projects/nature-cooling-challenge",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-26",
+  "checked": "2027-01-01",
   "archive": "https://web.archive.org/web/20261121123436/https://coolcoalition.org/projects/nature-cooling-challenge",
   "title": "",
   "found": {
@@ -1430,7 +1430,7 @@
   "url": "https://10across.org/10xprize/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20260811105016/https://10across.org/10xprize/",
   "title": "10X PRIZE: Clean Cooling Student Competition Update - Ten Across",
   "found": {
@@ -1451,8 +1451,8 @@
   "url": "https://tomkat.stanford.edu/innovation-transfer",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
-  "archive": "https://web.archive.org/web/20260816015915/https://tomkat.stanford.edu/innovation-transfer",
+  "checked": "2026-12-29",
+  "archive": "https://web.archive.org/web/20261228104221/https://tomkat.stanford.edu/innovation-transfer",
   "title": "Innovation Transfer | TomKat Center",
   "found": {
    "2026": true,
@@ -1470,7 +1470,7 @@
   "url": "https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-26",
+  "checked": "2027-01-01",
   "archive": "https://web.archive.org/web/20251215012715/https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities/",
   "title": "",
   "found": {
@@ -1488,7 +1488,7 @@
   "url": "https://careers.un.org/jobSearchDescription/287135?language=en",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2027-01-01",
   "archive": "https://web.archive.org/web/20261128125408/https://careers.un.org/jobSearchDescription/287135?language=en",
   "title": "UN Careers",
   "found": {
@@ -1559,7 +1559,7 @@
   "url": "https://unhabitat.org/join-us",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2027-01-01",
   "archive": "https://web.archive.org/web/20261003045525/https://unhabitat.org/join-us",
   "title": "Junior professional officers | UN-Habitat",
   "found": {
@@ -1654,7 +1654,7 @@
   "url": "https://careers.un.org/api/public/opening/jo/287469/en",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20261128125521/https://careers.un.org/api/public/opening/jo/287469/en",
   "title": "",
   "found": {
@@ -1677,10 +1677,10 @@
    "CON": true
   },
   "around": [
-   "evidence repositories and supporting documentation to strengthen reporting, learning, accountability and evaluation readiness. c) Support the development and refinement of monitoring tools, reporting templates, surveys and partner reporting systems in accordance with data protection and ethical standards. d) Support programme learning and adaptive management by maintaining lessons learned records, facilitating reflection and learning events, and documenting actions arising from evidence and recommendations. e) Support the integration of gender equality, disability and social inclusion (GEDSI) considerations within programme monitoring, reporting and learning processes – including facilitation of GEDSI and safeguarding workshops and contribute to the development and monitoring of related action plans. Activity 4. MEL system strengthening and programme support a) Support implementation and monitoring of recommendations arising from the SCCCS MEL System Review and Evaluability Assessment, including MEL governance, reporting, learning systems, GEDSI and safeguarding integration, and evaluation readiness. b) Support programme planning, reviews, work planning processes, stakeholder consultations, workshops, missions and other programme management activities as required. c) Contribute to strengthening programme-wide MEL systems, processes and practices to support evidence-based decision-making and adaptive management. d) Perform other related MEL and programme-support tasks as required by the supervisor to support the effective delivery of the SCCCS programme. \\n\\r Qualifications/special skills A first-level university degree (Bachelor degree or equivalent) in monitoring and evaluation, development studies, economics, statistics/data science, environmental studies, agriculture/agricultural economics, project or programme management, social sciences, public policy or a closely related field is required. An advanced university degree in a relevant field is desirable. A minimum of 3 years of relevant professional experience in monitoring and evaluation, programme/project management, data management, development programming or a related area is required. Experience collecting, managing, analysing and presenting quantitative and/or qualitative data, and supporting programme reports, workplans or monitoring processes is required. Experience with development, climate, agriculture, food systems, energy, cooling/cold chain or rural livelihoods programmes; Kenya/county-level stakeholders; donor-funded programmes; or UN organizations is desirable. \\n\\r Languages Fluency in written and spoken English is required. Knowledge of Swahili is desirable. \\n\\r Additional Information Not available. \\n\\r No Fee THE UNITED NATIONS DOES NOT CHARGE A FEE AT ANY STAGE OF THE RECRUITMENT PROCESS (APPLICATION, INTERVIEW MEETING, PROCESSING, OR TRAINING). THE UNITED NATIONS DOES NOT CONCERN ITSELF WITH INFORMATION ON APPLICANTS’ BANK ACCOUNTS. \",\"jobFamilyCode\":\"PGM\",\"jobLevel\":\"CON\",\"jobNetworkCode\":\"N/A\",\"jobOpeningNumber\":\"26-United Nations Environment Programme-287469-Consultant\",\"jobTitle\":\"Programme support and MEL expert\",\"postingTitle\":\"Programme support and MEL expert\",\"recrType\":\"C\",\"recrTypeDescription\":\"Consultant\",\"recruitmentType\":\"C\",\"staffingExerciseId\":\"\",\"startDate\":\"2026-10-29T04:00:00.000Z\",\"status\":\"A\",\"updatedDate\":\"2026-12-22T09:07:08.335Z\",\"inspiraURL\":\"https://inspira.un.org/psp/PUNA1J/EMPLOYEE/HRMS/c/UN_CUSTOMIZATIONS.UN_JOB_DETAIL.GBL?Action=A&UNAction=Apply&JobOpeningId=287469&languageCd=ENG\"}}",
-   "{\"status\":1,\"message\":\"Updated the view count successfully.\",\"data\":{\"_id\":\"6aeb689cdca68d21b859eaa1\",\"jobId\":287469,\"language\":\"EN\",\"insertedDate\":\"2026-11-04T17:17:16.835Z\",\"__v\":0,\"sdg\":[],\"viewed\":1263,\"bu\":\"B0072\",\"categoryCode\":\"CON\",\"departmentCode\":\"22302230\",\"departmentDescr\":\"United Nations Environment Programme\",\"dutyStation\":[{\"code\":\"1470\",\"description\":\"PARIS\",\"_id\":\"6b0379e892a39823ca970745\"}],\"endDate\":\"2026-11-23T04:59:59.000Z\",\"jobCode\":\"411\",\"jobCodeTitle\":\"\",\"jobDescription\":\" \\n\\r Result of Service A functional, integrated and programme-wide Monitoring, Evaluation and Learning (MEL) system is strengthened and maintained for the Sustainable Cooling and Cold Chain Solutions (SCCCS) programme, enabling coherent monitoring, reporting, learning and adaptive management across UNEP and SCCCS delivery partners, including ACES as the programme's first Regional Centre of Excellence, ACTS as the lead implementing partner for the Kenya SCCCS SPOKE, other SPOKE initiatives, and partner institutions across the programme. \\n\\r Work Location Kenya \\n\\r Expected duration 6 months (with possible extension) \\n\\r Duties and Responsibilities Implemented by UNEP, the Sustainable Cooling and Cold Chain Solutions (SCCCS) programme, funded by Defra and complemented by the Denmark-funded Kenya SCCCS SPOKE project, delivers impact through the Africa Centre of Excellence for Sustainable Cooling and Cold-chain (ACES), the programme's first Regional Centre of Excellence, and a growing network of community-based support, learning and engagement initiatives (SPOKEs), including the Kenya SCCCS SPOKEs led by the African Centre for Technology Studies (ACTS). Together, these partnerships accelerate the adoption and scaling of sustainable cooling and cold-chain solutions by strengthening research, innovation, capacity development, policy support and access to finance, while contributing to food systems transformation, poverty reduction, climate resilience and sustainable economic development. UNEP requires the services of a Programme Support and Monitoring, Evaluation and Learning (MEL) Expert to support programme-wide MEL coordination, implementation oversight, evidence management, reporting, learning and adaptive management across the Sustainable Cooling and Cold Chain Solutions (SCCCS) Programme. The consultant will support MEL strengthening, programme performance tracking, delivery partner coordination, reporting, evaluability improvement, and knowledge management across SCCCS programme components, including Centres of Excellence (CoEs), SPOKE initiatives, technical assistance activities, policy and regulatory workstreams, and associated programme partners. Based in Nairobi, Kenya, the consultant will work as part of UNEP's SCCCS team, collaborating closely with the SCCCS Strategic and Partnerships Lead, and report directly the Head of the Policy and Planning Unit, Mitigation Branch, Climate Change Division. The consultant will work closely with UNEP, ACES, ACTS, and other SCCCS partners to strengthen programme-wide MEL systems and processes. Particular emphasis will be placed on supporting implementation of the recommendations of the SCCCS MEL System Review and Evaluability Assessment, including development of a phased MEL strengthening plan, refinement of the programme Theory of Change and Logframe, and strengthening GEDSI and safeguarding systems and practices across the programme. The consultant will undertake the following activities: Activity 1. Programme monitoring, evaluation and reporting a) Support strengthening, implementation and periodic updating of the SCCCS programme Theory of Change, results framework and MEL system to ensure alignment with programme priorities, partner contributions and reporting requirements, including indicators, targets, milestones and reporting requirements. b) Coordinate the collection, consolidation and quality assurance of MEL data and periodic reports from ACES, ACTS, SPOKE initiatives and other programme partners. c) Maintain programme results, indicator and implementation trackers, identifying risks, gaps, delays and emerging issues requiring management attention. d) Compile, analyse and synthesise quantitative and qualitative information, and prepare dashboards, monitoring summaries and inputs to programme, donor and management reports. e) Support monitoring and reporting of programme outcomes, including the adoption of sustainable cooling solutions, capacity development, policy influence, livelihoods, climate resilience, inclusion and other agreed programme indicators. Activity 2. Partnership management and coordination a) Support the development, review and amendment of partnership agreements, grants and other implementation arrangements from a programme performance and MEL perspective, ensuring clarity of results, deliverables, indicators, reporting requirements and accountability mechanisms. b) Monitor partner performance and compliance with agreed reporting obligations and proactively follow up on outstanding submissions. c) Ensure the timely and complete provision of technical, financial and MEL information required for programme management and donor reporting. d) Support coordination and communication among UNEP, ACES, ACTS, SPOKE initiatives and other programme partners. Activity 3. Data managem"
+   "evidence repositories and supporting documentation to strengthen reporting, learning, accountability and evaluation readiness. c) Support the development and refinement of monitoring tools, reporting templates, surveys and partner reporting systems in accordance with data protection and ethical standards. d) Support programme learning and adaptive management by maintaining lessons learned records, facilitating reflection and learning events, and documenting actions arising from evidence and recommendations. e) Support the integration of gender equality, disability and social inclusion (GEDSI) considerations within programme monitoring, reporting and learning processes – including facilitation of GEDSI and safeguarding workshops and contribute to the development and monitoring of related action plans. Activity 4. MEL system strengthening and programme support a) Support implementation and monitoring of recommendations arising from the SCCCS MEL System Review and Evaluability Assessment, including MEL governance, reporting, learning systems, GEDSI and safeguarding integration, and evaluation readiness. b) Support programme planning, reviews, work planning processes, stakeholder consultations, workshops, missions and other programme management activities as required. c) Contribute to strengthening programme-wide MEL systems, processes and practices to support evidence-based decision-making and adaptive management. d) Perform other related MEL and programme-support tasks as required by the supervisor to support the effective delivery of the SCCCS programme. \\n\\r Qualifications/special skills A first-level university degree (Bachelor degree or equivalent) in monitoring and evaluation, development studies, economics, statistics/data science, environmental studies, agriculture/agricultural economics, project or programme management, social sciences, public policy or a closely related field is required. An advanced university degree in a relevant field is desirable. A minimum of 3 years of relevant professional experience in monitoring and evaluation, programme/project management, data management, development programming or a related area is required. Experience collecting, managing, analysing and presenting quantitative and/or qualitative data, and supporting programme reports, workplans or monitoring processes is required. Experience with development, climate, agriculture, food systems, energy, cooling/cold chain or rural livelihoods programmes; Kenya/county-level stakeholders; donor-funded programmes; or UN organizations is desirable. \\n\\r Languages Fluency in written and spoken English is required. Knowledge of Swahili is desirable. \\n\\r Additional Information Not available. \\n\\r No Fee THE UNITED NATIONS DOES NOT CHARGE A FEE AT ANY STAGE OF THE RECRUITMENT PROCESS (APPLICATION, INTERVIEW MEETING, PROCESSING, OR TRAINING). THE UNITED NATIONS DOES NOT CONCERN ITSELF WITH INFORMATION ON APPLICANTS’ BANK ACCOUNTS. \",\"jobFamilyCode\":\"PGM\",\"jobLevel\":\"CON\",\"jobNetworkCode\":\"N/A\",\"jobOpeningNumber\":\"26-United Nations Environment Programme-287469-Consultant\",\"jobTitle\":\"Programme support and MEL expert\",\"postingTitle\":\"Programme support and MEL expert\",\"recrType\":\"C\",\"recrTypeDescription\":\"Consultant\",\"recruitmentType\":\"C\",\"staffingExerciseId\":\"\",\"startDate\":\"2026-10-29T04:00:00.000Z\",\"status\":\"A\",\"updatedDate\":\"2026-12-28T08:38:28.801Z\",\"inspiraURL\":\"https://inspira.un.org/psp/PUNA1J/EMPLOYEE/HRMS/c/UN_CUSTOMIZATIONS.UN_JOB_DETAIL.GBL?Action=A&UNAction=Apply&JobOpeningId=287469&languageCd=ENG\"}}",
+   "{\"status\":1,\"message\":\"Updated the view count successfully.\",\"data\":{\"_id\":\"6aeb689cdca68d21b859eaa1\",\"jobId\":287469,\"language\":\"EN\",\"insertedDate\":\"2026-11-04T17:17:16.835Z\",\"__v\":0,\"sdg\":[],\"viewed\":1264,\"bu\":\"B0072\",\"categoryCode\":\"CON\",\"departmentCode\":\"22302230\",\"departmentDescr\":\"United Nations Environment Programme\",\"dutyStation\":[{\"code\":\"1470\",\"description\":\"PARIS\",\"_id\":\"6b0379e892a39823ca970745\"}],\"endDate\":\"2026-11-23T04:59:59.000Z\",\"jobCode\":\"411\",\"jobCodeTitle\":\"\",\"jobDescription\":\" \\n\\r Result of Service A functional, integrated and programme-wide Monitoring, Evaluation and Learning (MEL) system is strengthened and maintained for the Sustainable Cooling and Cold Chain Solutions (SCCCS) programme, enabling coherent monitoring, reporting, learning and adaptive management across UNEP and SCCCS delivery partners, including ACES as the programme's first Regional Centre of Excellence, ACTS as the lead implementing partner for the Kenya SCCCS SPOKE, other SPOKE initiatives, and partner institutions across the programme. \\n\\r Work Location Kenya \\n\\r Expected duration 6 months (with possible extension) \\n\\r Duties and Responsibilities Implemented by UNEP, the Sustainable Cooling and Cold Chain Solutions (SCCCS) programme, funded by Defra and complemented by the Denmark-funded Kenya SCCCS SPOKE project, delivers impact through the Africa Centre of Excellence for Sustainable Cooling and Cold-chain (ACES), the programme's first Regional Centre of Excellence, and a growing network of community-based support, learning and engagement initiatives (SPOKEs), including the Kenya SCCCS SPOKEs led by the African Centre for Technology Studies (ACTS). Together, these partnerships accelerate the adoption and scaling of sustainable cooling and cold-chain solutions by strengthening research, innovation, capacity development, policy support and access to finance, while contributing to food systems transformation, poverty reduction, climate resilience and sustainable economic development. UNEP requires the services of a Programme Support and Monitoring, Evaluation and Learning (MEL) Expert to support programme-wide MEL coordination, implementation oversight, evidence management, reporting, learning and adaptive management across the Sustainable Cooling and Cold Chain Solutions (SCCCS) Programme. The consultant will support MEL strengthening, programme performance tracking, delivery partner coordination, reporting, evaluability improvement, and knowledge management across SCCCS programme components, including Centres of Excellence (CoEs), SPOKE initiatives, technical assistance activities, policy and regulatory workstreams, and associated programme partners. Based in Nairobi, Kenya, the consultant will work as part of UNEP's SCCCS team, collaborating closely with the SCCCS Strategic and Partnerships Lead, and report directly the Head of the Policy and Planning Unit, Mitigation Branch, Climate Change Division. The consultant will work closely with UNEP, ACES, ACTS, and other SCCCS partners to strengthen programme-wide MEL systems and processes. Particular emphasis will be placed on supporting implementation of the recommendations of the SCCCS MEL System Review and Evaluability Assessment, including development of a phased MEL strengthening plan, refinement of the programme Theory of Change and Logframe, and strengthening GEDSI and safeguarding systems and practices across the programme. The consultant will undertake the following activities: Activity 1. Programme monitoring, evaluation and reporting a) Support strengthening, implementation and periodic updating of the SCCCS programme Theory of Change, results framework and MEL system to ensure alignment with programme priorities, partner contributions and reporting requirements, including indicators, targets, milestones and reporting requirements. b) Coordinate the collection, consolidation and quality assurance of MEL data and periodic reports from ACES, ACTS, SPOKE initiatives and other programme partners. c) Maintain programme results, indicator and implementation trackers, identifying risks, gaps, delays and emerging issues requiring management attention. d) Compile, analyse and synthesise quantitative and qualitative information, and prepare dashboards, monitoring summaries and inputs to programme, donor and management reports. e) Support monitoring and reporting of programme outcomes, including the adoption of sustainable cooling solutions, capacity development, policy influence, livelihoods, climate resilience, inclusion and other agreed programme indicators. Activity 2. Partnership management and coordination a) Support the development, review and amendment of partnership agreements, grants and other implementation arrangements from a programme performance and MEL perspective, ensuring clarity of results, deliverables, indicators, reporting requirements and accountability mechanisms. b) Monitor partner performance and compliance with agreed reporting obligations and proactively follow up on outstanding submissions. c) Ensure the timely and complete provision of technical, financial and MEL information required for programme management and donor reporting. d) Support coordination and communication among UNEP, ACES, ACTS, SPOKE initiatives and other programme partners. Activity 3. Data managem"
   ],
-  "opening": "{\"status\":1,\"message\":\"Updated the view count successfully.\",\"data\":{\"_id\":\"6aeb689cdca68d21b859eaa1\",\"jobId\":287469,\"language\":\"EN\",\"insertedDate\":\"2026-11-04T17:17:16.835Z\",\"__v\":0,\"sdg\":[],\"viewed\":1263,\"bu\":\"B0072\",\"categoryCode\":\"CON\",\"departmentCode\":\"22302230\",\"departmentDescr\":\"United Nations Environment Programme\",\"dutyStation\":[{\"code\":\"1470\",\"description\":\"PARIS\",\"_id\":\"6b0379e892a39823ca970745\"}],\"endDate\":\"2026-11-23T04:59:59.000Z\",\"jobCode\":\"411\",\"jobCodeTitle\":\"\",\"jobDescription\":\" \\n\\r Result of Service A functional, integrated and programme-wide Monitoring, Evaluation and Learning (MEL) system is strengthened and maintained for the Sustainable Cooling and Cold Chain Solutions (SCCCS) programme, enabling coherent monitoring, reporting, learning and adaptive management across UNEP and SCCCS delivery partners, including ACES as the programme's first Regional Centre of Excellence, ACTS as the lead implementing partner for the Kenya SCCCS SPOKE, other SPOKE initiatives, and partner institutions across the programme. \\n\\r Work Location Kenya \\n\\r Expected duration 6 months (with possible extension) \\n\\r Duties and Responsibilities Implemented by UNEP, the Sustainable Cooling and Cold Chain Solutions (SCCCS) programme, funded by Defra and complemented by the Denmark-funded Kenya SCCCS SPOKE project, delivers impact through the Africa Centre of Excellence for Sustainable Cooling and Cold-chain (ACES), the programme's first Regional Centre of Excellence, and a growing"
+  "opening": "{\"status\":1,\"message\":\"Updated the view count successfully.\",\"data\":{\"_id\":\"6aeb689cdca68d21b859eaa1\",\"jobId\":287469,\"language\":\"EN\",\"insertedDate\":\"2026-11-04T17:17:16.835Z\",\"__v\":0,\"sdg\":[],\"viewed\":1264,\"bu\":\"B0072\",\"categoryCode\":\"CON\",\"departmentCode\":\"22302230\",\"departmentDescr\":\"United Nations Environment Programme\",\"dutyStation\":[{\"code\":\"1470\",\"description\":\"PARIS\",\"_id\":\"6b0379e892a39823ca970745\"}],\"endDate\":\"2026-11-23T04:59:59.000Z\",\"jobCode\":\"411\",\"jobCodeTitle\":\"\",\"jobDescription\":\" \\n\\r Result of Service A functional, integrated and programme-wide Monitoring, Evaluation and Learning (MEL) system is strengthened and maintained for the Sustainable Cooling and Cold Chain Solutions (SCCCS) programme, enabling coherent monitoring, reporting, learning and adaptive management across UNEP and SCCCS delivery partners, including ACES as the programme's first Regional Centre of Excellence, ACTS as the lead implementing partner for the Kenya SCCCS SPOKE, other SPOKE initiatives, and partner institutions across the programme. \\n\\r Work Location Kenya \\n\\r Expected duration 6 months (with possible extension) \\n\\r Duties and Responsibilities Implemented by UNEP, the Sustainable Cooling and Cold Chain Solutions (SCCCS) programme, funded by Defra and complemented by the Denmark-funded Kenya SCCCS SPOKE project, delivers impact through the Africa Centre of Excellence for Sustainable Cooling and Cold-chain (ACES), the programme's first Regional Centre of Excellence, and a growing"
  },
  "src-fo-nrdcin-careers": {
   "url": "https://www.nrdcindia.org/careers",
@@ -1705,7 +1705,7 @@
   "url": "https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2027-01-01",
   "archive": "https://web.archive.org/web/20261128130051/https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC",
   "title": "NRDC",
   "found": {
@@ -1727,7 +1727,7 @@
   "url": "https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2027-01-01",
   "archive": "https://web.archive.org/web/20261201200118/https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC",
   "title": "NRDC",
   "found": {
@@ -1775,8 +1775,8 @@
   "url": "https://www.nrdcindia.org/jobdetail/Climate-resilience-associate",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
-  "archive": "",
+  "checked": "2026-12-28",
+  "archive": "https://web.archive.org/web/20261128130217/https://www.nrdcindia.org/jobdetail/Climate-resilience-associate",
   "title": "NRDC",
   "found": {
    "CLIMATE RESILIENCE ASSOCIATE": true,
@@ -1795,7 +1795,7 @@
   "url": "https://www.nrdcindia.org/jobdetail/Director-of-program",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20261129110439/https://www.nrdcindia.org/jobdetail/Director-of-program",
   "title": "NRDC",
   "found": {
@@ -1811,21 +1811,23 @@
  },
  "src-fo-selco-architect-health": {
   "url": "https://selcofoundation.org/careers/consultant-project-architect-be-for-health/",
-  "status": "FAIL",
-  "http": 404,
-  "checked": "2026-12-26",
-  "archive": "https://web.archive.org/web/20260813182022/https://selcofoundation.org/careers/consultant-project-architect-be-for-health/",
-  "title": "",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-28",
+  "archive": "",
+  "title": "Selco Foundation - Home",
   "found": {
-   "Consultant Project Architect": false,
-   "thermal comfort": false,
-   "healthcare": false,
-   "2–4 years of experience": false,
-   "Bachelor’s degree in Architecture": false,
-   "application form": false
+   "Consultant Project Architect": true,
+   "thermal comfort": true,
+   "healthcare": true,
+   "2–4 years of experience": true,
+   "Bachelor’s degree in Architecture": true,
+   "application form": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   "Selco Foundation - Home --> Consultant Project Architect – BE for Health - Selco Foundation --> --> --> --> About Us Our Approach Values And Philosophy Statutory Resources Our Team Our Partners Our Work Livelihood Agriculture Animal Husbandry Crafts and Textile Micro-Businesses Millet Mentor Entrepreneurs With Disabilities Cooling Healthcare Education Household Built Environments WORK AT 45°C: Design for Dignified Work Incubation Skills Institute Inclusive Finance Resources Case studies Documents Article Our Videos Tender Consultancy Podcast Work With Us Contact Us Consultant Project Architect – BE for Health Work With Us Consultant Project Architect – BE for Health Overview As a Project Architect for SELCO Foundation’s Built Environment team, the candidate will work closely with the Sr. Program Coordinator, as well as other teams in SELCO - on research, design thinking, and concept & design development for healthcare-focused built environment interventions. The role is design-led, with the architect expected to ground design in field research and user needs, develop drawings and presentation material, and support in coordination with ground teams, consultants, and stakeholders during implementation. Conduct field visits to healthcare facilities and community spaces to understand infrastructure gaps, care delivery challenges, and user needs. Engage with frontline health workers, community members, and government officials to co-develop problem statements and uncover design opportunities through a design thinking approach. Carry out spatial and technical assessments of existing facilities, capturing thermal comfort, daylighting, ventilation, infection control, WASH, privacy, and energy access gaps. Synthesise field insights into research briefs, evidence maps, and design frameworks that ground design decisions in real user and operational needs. Lead ideation and concept development for healthcare-focused built environment interventions, exploring multiple design options before arriving at context-appropriate solutions. Review existing literature, relevant government guidelines, and SELCO Foundation’s own learnings on healthcare facility design to inform research and design directions. Develop design concepts and spatial strategies for climate-smart, healthcare-focused BE interventions, translating research insights into responsive architectural solutions. Prepare architectural and construction drawings, presentation graphics, and other visual material, ensuring alignment with user needs, context, climate, and relevant government standards. Develop BoQs, material specifications, and cost estimates in coordination with technical teams. Contribute to the preparation of design guidelines, toolkits, and replicable models for scaling healthcare-focused built environment solutions across geographies. Prepare presentations and reports for internal reviews, partner meetings, and funder reporting; support workshops and co-design sessions as needed. Support coordination across internal SELCO Foundation teams, external consultants, and government stakeholders to help carry design intent through to execution. Support on-ground implementation through periodic site visits, undertaking field travel to project sites for design review and supervision. Maintain project documentation including site visit reports, design revision logs, and progress photographs; contribute to case studies and learning documentation. Support in tracking project milestones, expenditure, and quality benchmarks using project management tools and frameworks Contribute to documentation of learnings, case studies, and replication frameworks for SELCO Foundation’s internal knowledge base and public communication Experience & Qualifications Bachelor’s degree in Architecture (B.Arch) is essential; postgraduate qualification in sustainable design, public health infrastructure, or development-sector built environment practice is an advantage. 2–4 years of experience in architectural design and project coordination, preferably in the social sector, health infrastructure, or built environment for underserved communities. Demonstrated experience in preparation of architectural drawings (AutoCAD / Revit), presentation graphics (Adobe Suite, SketchUp, or equivalent), and BoQs. Prior exposure to government health facility typologies - including PHCs, Sub-Centres, Anganwadi Centres, or similar - and familiarity with relevant national standards (IPHS, NHM guidelines) is preferred. Experience of working in multi-stakeholder environments involving government bodies, NGOs, community groups, and design consultants. Willingness and ability to undertake regular field travel to rural and semi-urban project sites across states. Strong communication skills in English and Hindi (any other regional language is a plus); ability to communicate design intent to non-technical audiences. Motivated by SELCO Foundation’s mission and values; commitment to equity, sustainability, and community-centred design. Prior experience in participatory design, co-design methodologies, or community engagement processes is a strong advantage. Proficiency in MS Office suite; familiarity with project management tools is desirable. How to Apply: To apply for this position, please fill out the application form by clicking the below link Link : https://forms.gle/cxEfxBcjhsz2Lnb37 Apply Now --> Work email address --> Join us in Action! Everyone Can Help. Internships/Fellowships Work with SELCO Contact Us Internships/Fellowships Careers with SELCO Contact Us --> Contact Us [number removed] / [number removed] [address removed] --> --> Approach Our Work Livelihoods Healthcare Built Environments Incubation Resources SELCO Foundation seeks to inspire and implement solutions that alleviate poverty by improving access to sustainable energy to underserved communities across India in a manner that is socially, financially and environmentally sustainable. © 2022 Selco Foundation. All Rights Reserved. SELCO Foundation is a registered Trust in India --> --> --> --> --> --> --> --> -->"
+  ],
+  "opening": "Selco Foundation - Home --> Consultant Project Architect – BE for Health - Selco Foundation --> --> --> --> About Us Our Approach Values And Philosophy Statutory Resources Our Team Our Partners Our Work Livelihood Agriculture Animal Husbandry Crafts and Textile Micro-Businesses Millet Mentor Entrepreneurs With Disabilities Cooling Healthcare Education Household Built Environments WORK AT 45°C: Design for Dignified Work Incubation Skills Institute Inclusive Finance Resources Case studies Documents Article Our Videos Tender Consultancy Podcast Work With Us Contact Us Consultant Project Architect – BE for Health Work With Us Consultant Project Architect – BE for Health Overview As a Project Architect for SELCO Foundation’s Built Environment team, the candidate will work closely with the Sr. Program Coordinator, as well as other teams in SELCO - on research, design thinking, and concept & design development for healthcare-focused built environment interventions. The role is design-led, with the architect expected to ground design in field research and user needs, develop drawings and presentation material, and support in coordination with ground teams, consultants, and stakeholders during implementation. Conduct field visits to healthcare facilities and community spaces to understand infrastructure gaps, care delivery challenges, and user needs. Engage with frontline health workers, community members, and government officials to co-develop problem statements and uncover design op"
  },
  "src-fo-selco-pm-disaster-climate": {
   "url": "https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/",
@@ -1950,8 +1952,8 @@
   "url": "https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-26",
-  "archive": "https://web.archive.org/web/20261209080304/https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot",
+  "checked": "2027-01-01",
+  "archive": "https://web.archive.org/web/20261228103227/https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot",
   "title": "",
   "found": {
    "parametric heat income protection": false,
@@ -2104,7 +2106,7 @@
   "url": "https://www.theliveabilitychallenge.org/cool-earth",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "archive": "https://web.archive.org/web/20260930004659/https://www.theliveabilitychallenge.org/cool-earth",
   "title": "Cool Earth Track",
   "found": {
@@ -2171,7 +2173,7 @@
   "url": "https://prizeforcities.org/apply",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2027-01-01",
   "archive": "https://web.archive.org/web/20261019075355/https://prizeforcities.org/apply",
   "title": "Apply | WRI Ross Center Prize for Cities",
   "found": {
@@ -2190,7 +2192,7 @@
   "url": "https://www.wri.org/news/release-wri-ross-center-opens-new-cycle-250000-prize-transformative-urban-projects",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2027-01-01",
   "archive": "https://web.archive.org/web/20261011082150/https://www.wri.org/news/release-wri-ross-center-opens-new-cycle-250000-prize-transformative-urban-projects",
   "title": "RELEASE: WRI Ross Center Opens New Cycle of $250,000 Prize for Transformative Urban Projects | World Resources Institute",
   "found": {
@@ -2288,8 +2290,8 @@
   "url": "https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
-  "archive": "https://web.archive.org/web/20261225093250/https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/",
+  "checked": "2027-01-01",
+  "archive": "https://web.archive.org/web/20261228103433/https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/",
   "title": "2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat &#8211; CENTA",
   "found": {
    "2027-L13": true,
@@ -2309,7 +2311,7 @@
   "url": "https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2027-01-01",
   "archive": "https://web.archive.org/web/20261226090630/https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/",
   "title": "2027-B13 Health risks from individual and synergistic heat and air pollution under climate change &#8211; CENTA",
   "found": {
@@ -2329,7 +2331,7 @@
   "url": "https://centa.ac.uk/apply/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2027-01-01",
   "archive": "https://web.archive.org/web/20260915093411/https://centa.ac.uk/apply/",
   "title": "Apply &#8211; CENTA",
   "found": {
@@ -2367,8 +2369,8 @@
   "url": "https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/unequal-climate-resilience/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
-  "archive": "",
+  "checked": "2027-01-01",
+  "archive": "https://web.archive.org/web/20261231095455/https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/unequal-climate-resilience/",
   "title": "Unequal Climate Resilience: AI-Enabled Flood and Heat Risk Intelligence for Equitable Adaptation | Postgraduate study | Loughborough University",
   "found": {
    "Unequal Climate Resilience": true,
@@ -2409,11 +2411,11 @@
  },
  "src-fo-commshealth-extreme-temperatures": {
   "url": "https://www.nature.com/collections/jfgahgfhdc",
-  "status": "FAIL",
-  "http": 503,
-  "checked": "2026-12-26",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2027-01-01",
   "archive": "https://web.archive.org/web/20261222093835/https://www.nature.com/collections/jfgahgfhdc",
-  "title": "",
+  "title": "Client Challenge",
   "found": {
    "Extreme temperatures and health": false,
    "25 March 2027": false,
@@ -2421,7 +2423,7 @@
    "Both heat and cold exposures": false
   },
   "around": [],
-  "opening": ""
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
  },
  "src-fo-frontiers-heat-sports-86087": {
   "url": "https://www.frontiersin.org/research-topics/86087/extreme-heat-in-sports-and-active-living-prevention-management-and-clinical-advances-in-heat-stroke-and-heat-related-illness",
@@ -2446,7 +2448,7 @@
   "url": "https://careers.un.org/api/public/opening/jo/290680/en",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2026-12-30",
   "archive": "",
   "title": "",
   "found": {
@@ -2459,16 +2461,16 @@
    "At least five years": true
   },
   "around": [
-   "ot matching reference values. • Coordinate with the graphic design and platform integration teams, respond to consolidated technical and pedagogical feedback, and deliver a structured, editable package ready for integration. \\n\\r Qualifications/special skills An advanced university degree (Master’s degree or equivalent) in remote sensing, geoinformation science, geography, environmental science, urban climate, disaster risk management or a related field. A first-level degree combined with two additional years of qualifying experience may be accepted in lieu of an advanced university degree. • At least five years of progressively responsible experience in technical learning material development and/or applying Earth observation to urban climate, heat, health or disaster risk reduction is required. • Demonstrated experience with Python, Google Earth Engine and geospatial analysis, including development of reproducible training workflows and assessments is desirable. • Experience in thermal remote sensing, urban heat modelling, exposure and vulnerability mapping is a strong asset; experience with international organizations is desirable. \\n\\r Languages English and French are the working languages of the United Nations Secretariat. Fluency in English (both oral and written proficiency), is required. Knowledge of another United Nations official language is an advantage. \\n\\r Additional Information Not available. \\n\\r No Fee THE UNITED NATIONS DOES NOT CHARGE A FEE AT ANY STAGE OF THE RECRUITMENT PROCESS (APPLICATION, INTERVIEW MEETING, PROCESSING, OR TRAINING). THE UNITED NATIONS DOES NOT CONCERN ITSELF WITH INFORMATION ON APPLICANTS’ BANK ACCOUNTS. \",\"jobFamilyCode\":\"IST\",\"jobLevel\":\"CON\",\"jobNetworkCode\":\"N/A\",\"jobOpeningNumber\":\"26-United Nations Office at Vienna-290680-Consultant\",\"jobTitle\":\"International Consultant (Urban Heat Course Content Development)\",\"postingTitle\":\"International Consultant (Urban Heat Course Content Development)\",\"recrType\":\"C\",\"recrTypeDescription\":\"Consultant\",\"recruitmentType\":\"C\",\"staffingExerciseId\":\"\",\"startDate\":\"2026-12-17T05:00:00.000Z\",\"status\":\"A\",\"updatedDate\":\"2026-12-26T09:30:47.120Z\",\"inspiraURL\":\"https://inspira.un.org/psp/PUNA1J/EMPLOYEE/HRMS/c/UN_CUSTOMIZATIONS.UN_JOB_DETAIL.GBL?Action=A&UNAction=Apply&JobOpeningId=290680&languageCd=ENG\"}}",
-   "{\"status\":1,\"message\":\"Updated the view count successfully.\",\"data\":{\"_id\":\"6b24192fdca68d4fb43371ae\",\"jobId\":290680,\"language\":\"EN\",\"insertedDate\":\"2026-12-17T17:17:35.996Z\",\"__v\":0,\"sdg\":[],\"viewed\":830,\"bu\":\"B0098\",\"categoryCode\":\"CON\",\"departmentCode\":\"23642364\",\"departmentDescr\":\"United Nations Office at Vienna\",\"dutyStation\":[{\"code\":\"0860\",\"description\":\"BEIJING\",\"_id\":\"6b2f4de0a203fa5782f58163\"}],\"endDate\":\"2026-12-31T04:59:59.000Z\",\"jobCode\":\"397\",\"jobCodeTitle\":\"\",\"jobDescription\":\" \\n\\r Result of Service • Course design note (up to 6 pages), mapping all 24 units to learning objectives, labs and assessments. • Five complete module packages containing editable slides, readings, scripts/storyboards, code, notebooks, data references and fallback resources. • Five module quizzes with answer keys and feedback; executable lab checks and expected reference outputs. • Final quality-checked package, with implementation and maintenance notes, incorporating agreed feedback. \\n\\r Work Location Home-based \\n\\r Expected duration 1 February 2027 - 30 June 2027 \\n\\r Duties and Responsibilities Under the supervision of the Head of the UN-SPIDER Beijing Office, the consultant will undertake the following tasks: • Review the revised course outline and agree reference cities, datasets, module-level outcomes, unit structure and delivery schedule with the supervisor and designated partner experts. • Develop the 24 units across Modules 1–5 (22 learner hours), including editable slide decks, concise readings, video narration scripts/storyboards, practical exercises, and supporting maps and figures or specifications for their production. • Develop reproducible Python/GEE notebooks and relevant code snippets for the labs, with reference-city examples followed by instructions for learners to repeat the workflow for their own city. Use Colab, pinned package and dataset versions, city-sized computations and documented setup/au"
+   "ot matching reference values. • Coordinate with the graphic design and platform integration teams, respond to consolidated technical and pedagogical feedback, and deliver a structured, editable package ready for integration. \\n\\r Qualifications/special skills An advanced university degree (Master’s degree or equivalent) in remote sensing, geoinformation science, geography, environmental science, urban climate, disaster risk management or a related field. A first-level degree combined with two additional years of qualifying experience may be accepted in lieu of an advanced university degree. • At least five years of progressively responsible experience in technical learning material development and/or applying Earth observation to urban climate, heat, health or disaster risk reduction is required. • Demonstrated experience with Python, Google Earth Engine and geospatial analysis, including development of reproducible training workflows and assessments is desirable. • Experience in thermal remote sensing, urban heat modelling, exposure and vulnerability mapping is a strong asset; experience with international organizations is desirable. \\n\\r Languages English and French are the working languages of the United Nations Secretariat. Fluency in English (both oral and written proficiency), is required. Knowledge of another United Nations official language is an advantage. \\n\\r Additional Information Not available. \\n\\r No Fee THE UNITED NATIONS DOES NOT CHARGE A FEE AT ANY STAGE OF THE RECRUITMENT PROCESS (APPLICATION, INTERVIEW MEETING, PROCESSING, OR TRAINING). THE UNITED NATIONS DOES NOT CONCERN ITSELF WITH INFORMATION ON APPLICANTS’ BANK ACCOUNTS. \",\"jobFamilyCode\":\"IST\",\"jobLevel\":\"CON\",\"jobNetworkCode\":\"N/A\",\"jobOpeningNumber\":\"26-United Nations Office at Vienna-290680-Consultant\",\"jobTitle\":\"International Consultant (Urban Heat Course Content Development)\",\"postingTitle\":\"International Consultant (Urban Heat Course Content Development)\",\"recrType\":\"C\",\"recrTypeDescription\":\"Consultant\",\"recruitmentType\":\"C\",\"staffingExerciseId\":\"\",\"startDate\":\"2026-12-17T05:00:00.000Z\",\"status\":\"A\",\"updatedDate\":\"2026-12-30T09:47:53.670Z\",\"inspiraURL\":\"https://inspira.un.org/psp/PUNA1J/EMPLOYEE/HRMS/c/UN_CUSTOMIZATIONS.UN_JOB_DETAIL.GBL?Action=A&UNAction=Apply&JobOpeningId=290680&languageCd=ENG\"}}",
+   "{\"status\":1,\"message\":\"Updated the view count successfully.\",\"data\":{\"_id\":\"6b24192fdca68d4fb43371ae\",\"jobId\":290680,\"language\":\"EN\",\"insertedDate\":\"2026-12-17T17:17:35.996Z\",\"__v\":0,\"sdg\":[],\"viewed\":1186,\"bu\":\"B0098\",\"categoryCode\":\"CON\",\"departmentCode\":\"23642364\",\"departmentDescr\":\"United Nations Office at Vienna\",\"dutyStation\":[{\"code\":\"0860\",\"description\":\"BEIJING\",\"_id\":\"6b3493dd6d2c0f9d3b01bb12\"}],\"endDate\":\"2026-12-31T04:59:59.000Z\",\"jobCode\":\"397\",\"jobCodeTitle\":\"\",\"jobDescription\":\" \\n\\r Result of Service • Course design note (up to 6 pages), mapping all 24 units to learning objectives, labs and assessments. • Five complete module packages containing editable slides, readings, scripts/storyboards, code, notebooks, data references and fallback resources. • Five module quizzes with answer keys and feedback; executable lab checks and expected reference outputs. • Final quality-checked package, with implementation and maintenance notes, incorporating agreed feedback. \\n\\r Work Location Home-based \\n\\r Expected duration 1 February 2027 - 30 June 2027 \\n\\r Duties and Responsibilities Under the supervision of the Head of the UN-SPIDER Beijing Office, the consultant will undertake the following tasks: • Review the revised course outline and agree reference cities, datasets, module-level outcomes, unit structure and delivery schedule with the supervisor and designated partner experts. • Develop the 24 units across Modules 1–5 (22 learner hours), including editable slide decks, concise readings, video narration scripts/storyboards, practical exercises, and supporting maps and figures or specifications for their production. • Develop reproducible Python/GEE notebooks and relevant code snippets for the labs, with reference-city examples followed by instructions for learners to repeat the workflow for their own city. Use Colab, pinned package and dataset versions, city-sized computations and documented setup/au"
   ],
-  "opening": "{\"status\":1,\"message\":\"Updated the view count successfully.\",\"data\":{\"_id\":\"6b24192fdca68d4fb43371ae\",\"jobId\":290680,\"language\":\"EN\",\"insertedDate\":\"2026-12-17T17:17:35.996Z\",\"__v\":0,\"sdg\":[],\"viewed\":830,\"bu\":\"B0098\",\"categoryCode\":\"CON\",\"departmentCode\":\"23642364\",\"departmentDescr\":\"United Nations Office at Vienna\",\"dutyStation\":[{\"code\":\"0860\",\"description\":\"BEIJING\",\"_id\":\"6b2f4de0a203fa5782f58163\"}],\"endDate\":\"2026-12-31T04:59:59.000Z\",\"jobCode\":\"397\",\"jobCodeTitle\":\"\",\"jobDescription\":\" \\n\\r Result of Service • Course design note (up to 6 pages), mapping all 24 units to learning objectives, labs and assessments. • Five complete module packages containing editable slides, readings, scripts/storyboards, code, notebooks, data references and fallback resources. • Five module quizzes with answer keys and feedback; executable lab checks and expected reference outputs. • Final quality-checked package, with implementation and maintenance notes, incorporating agreed feedback. \\n\\r Work Location Home-based \\n\\r Expected duration 1 February 2027 - 30 June 2027 \\n\\r Duties and Responsibilities Under the supervision of the Head of the UN-SPIDER Beijing Office, the consultant will undertake the following tasks: • Review the revised course outline and agree reference cities, datasets, module-level outcomes, unit structure and delivery schedule with the supervisor and designated partner experts. • Develop the 24 units across Modules 1–5 (22 learner hours), including editable slide deck"
+  "opening": "{\"status\":1,\"message\":\"Updated the view count successfully.\",\"data\":{\"_id\":\"6b24192fdca68d4fb43371ae\",\"jobId\":290680,\"language\":\"EN\",\"insertedDate\":\"2026-12-17T17:17:35.996Z\",\"__v\":0,\"sdg\":[],\"viewed\":1186,\"bu\":\"B0098\",\"categoryCode\":\"CON\",\"departmentCode\":\"23642364\",\"departmentDescr\":\"United Nations Office at Vienna\",\"dutyStation\":[{\"code\":\"0860\",\"description\":\"BEIJING\",\"_id\":\"6b3493dd6d2c0f9d3b01bb12\"}],\"endDate\":\"2026-12-31T04:59:59.000Z\",\"jobCode\":\"397\",\"jobCodeTitle\":\"\",\"jobDescription\":\" \\n\\r Result of Service • Course design note (up to 6 pages), mapping all 24 units to learning objectives, labs and assessments. • Five complete module packages containing editable slides, readings, scripts/storyboards, code, notebooks, data references and fallback resources. • Five module quizzes with answer keys and feedback; executable lab checks and expected reference outputs. • Final quality-checked package, with implementation and maintenance notes, incorporating agreed feedback. \\n\\r Work Location Home-based \\n\\r Expected duration 1 February 2027 - 30 June 2027 \\n\\r Duties and Responsibilities Under the supervision of the Head of the UN-SPIDER Beijing Office, the consultant will undertake the following tasks: • Review the revised course outline and agree reference cities, datasets, module-level outcomes, unit structure and delivery schedule with the supervisor and designated partner experts. • Develop the 24 units across Modules 1–5 (22 learner hours), including editable slide dec"
  },
  "src-fo-york-che-phd-2027": {
   "url": "https://www.york.ac.uk/che/news/news-2026/phd-studentship-advert-2027/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2027-01-01",
   "archive": "",
   "title": "CHE PhD Studentship Opportunity 2027/28 | Centre for Health Economics | University of York",
   "found": {
@@ -2491,8 +2493,8 @@
   "url": "https://unrisk-cdt.ac.uk/projects/uncertainty-in-urban-heat-risk-thermal-exposure-social-vulnerability-and-adaptation-in-tier-ii-indian-cities/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
-  "archive": "",
+  "checked": "2027-01-01",
+  "archive": "https://web.archive.org/web/20270101061451/https://unrisk-cdt.ac.uk/projects/uncertainty-in-urban-heat-risk-thermal-exposure-social-vulnerability-and-adaptation-in-tier-ii-indian-cities/",
   "title": "Uncertainty in Urban Heat Risk: Thermal Exposure, Social Vulnerability and Adaptation in Tier II Indian cities &#8211; Understanding Uncertainty to Reduce Climate Risks",
   "found": {
    "Uncertainty in Urban Heat Risk": true,
@@ -2507,7 +2509,7 @@
   "url": "https://unrisk-cdt.ac.uk/application-process/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2027-01-01",
   "archive": "https://web.archive.org/web/20260714223347/https://unrisk-cdt.ac.uk/application-process/",
   "title": "Application Process &#8211; Understanding Uncertainty to Reduce Climate Risks",
   "found": {
@@ -2537,7 +2539,7 @@
   "url": "https://unrisk-cdt.ac.uk/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-26",
+  "checked": "2027-01-01",
   "archive": "https://web.archive.org/web/20261011194628/https://unrisk-cdt.ac.uk/",
   "title": "Understanding Uncertainty to Reduce Climate Risks &#8211; NERC Centre for Doctoral Training",
   "found": {

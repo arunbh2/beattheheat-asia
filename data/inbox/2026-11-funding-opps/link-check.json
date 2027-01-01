@@ -636,12 +636,12 @@
    "November 30, 2026": false
   },
   "https://selcofoundation.org/careers/consultant-project-architect-be-for-health/": {
-   "Consultant Project Architect": false,
-   "thermal comfort": false,
-   "healthcare": false,
-   "2–4 years of experience": false,
-   "Bachelor’s degree in Architecture": false,
-   "application form": false
+   "Consultant Project Architect": true,
+   "thermal comfort": true,
+   "healthcare": true,
+   "2–4 years of experience": true,
+   "Bachelor’s degree in Architecture": true,
+   "application form": true
   },
   "https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/": {
    "Program Manager": true,
@@ -997,7 +997,7 @@
  "https://www.nrdcindia.org/jobdetail/Administrative-assistant": "OK",
  "https://www.nrdcindia.org/jobdetail/Climate-resilience-associate": "OK",
  "https://www.nrdcindia.org/jobdetail/Director-of-program": "OK",
- "https://selcofoundation.org/careers/consultant-project-architect-be-for-health/": "FAIL",
+ "https://selcofoundation.org/careers/consultant-project-architect-be-for-health/": "OK",
  "https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/": "OK",
  "https://www.clasp.ngo/associate-india-program/": "OK",
  "https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/": "OK",
@@ -1025,7 +1025,7 @@
  "https://centa.ac.uk/apply/centa-studentship-information/": "OK",
  "https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/unequal-climate-resilience/": "OK",
  "https://heatwave.itu.edu.tr/": "OK",
- "https://www.nature.com/collections/jfgahgfhdc": "FAIL",
+ "https://www.nature.com/collections/jfgahgfhdc": "REDIRECT",
  "https://www.frontiersin.org/research-topics/86087/extreme-heat-in-sports-and-active-living-prevention-management-and-clinical-advances-in-heat-stroke-and-heat-related-illness": "OK",
  "https://careers.un.org/api/public/opening/jo/290680/en": "OK",
  "https://www.york.ac.uk/che/news/news-2026/phd-studentship-advert-2027/": "OK",
