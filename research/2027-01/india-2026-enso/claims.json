@@ -110,27 +110,15 @@
    ]
   },
   {
-   "key": "kr-2026",
-   "title": "2026 warmest year for India since 1901, breaks 2024 record, says IMD",
-   "publisher": "Kashmir Reader (agencies)",
-   "year": 2027,
-   "issued": "2027-01-01",
+   "key": "nenow-2026",
+   "title": "India records warmest year in 2026 since 1901, breaks 2024 record: IMD",
+   "publisher": "Northeast Now",
+   "year": 2026,
+   "issued": "2026-12-31",
    "kind": "Press report of IMD's annual figures (secondary)",
-   "url": "https://kashmirreader.com/2027/01/01/2026-warmest-year-for-india-since-1901-breaks-2024-record-says-imd/",
+   "url": "https://nenow.in/top-news/india-records-warmest-year-in-2026-since-1901-breaks-2024-record-imd.html",
    "expect": [
-    "warmest"
-   ]
-  },
-  {
-   "key": "itv-2026",
-   "title": "2026 warmest year in India's recorded history; strong El Nino behind record heat, says IMD",
-   "publisher": "India TV News",
-   "year": 2027,
-   "issued": "2027-01-01",
-   "kind": "Press report of IMD's annual figures (secondary)",
-   "url": "https://www.indiatvnews.com/news/india/2026-warmest-year-in-india-s-recorded-history-strong-el-nino-behind-record-heat-says-imd-2027-01-01-1063347",
-   "expect": [
-    "warmest"
+    "highest annual average temperature in 2026 since records began in 1901"
    ]
   }
  ],
@@ -153,12 +141,16 @@
      "0.65 degrees Celsius above normal"
     ],
     [
-     "itv-2026",
-     "0.67°C above the long period average"
+     "nenow-2026",
+     "highest annual average temperature in 2026 since records began in 1901"
     ],
     [
-     "itv-2026",
-     "0.65°C above the LPA"
+     "nenow-2026",
+     "0.67 degrees Celsius above normal"
+    ],
+    [
+     "nenow-2026",
+     "0.65 degrees Celsius above normal, set in 2024"
     ]
    ]
   },
@@ -168,8 +160,8 @@
    "text": "The five warmest years in IMD's record, as reported, are 2026, 2024, 2016, 2009 and 2010.",
    "rests_on": [
     [
-     "kr-2026",
-     "2024 (0.65 degrees Celsius above normal), 2016 (0.54 degrees Celsius), 2009 (0.40 degrees Celsius) and 2010 (0.39 degrees Celsius)"
+     "nenow-2026",
+     "2026 leads, followed by 2024, 2016 at 0.54 degrees Celsius, 2009 at 0.40 degrees Celsius and 2010 at 0.39 degrees Celsius above normal"
     ]
    ]
   },
@@ -202,8 +194,8 @@
    "text": "As reported, 2026 also had the second-highest annual mean maximum and the second-highest annual mean minimum temperature in India since 1901.",
    "rests_on": [
     [
-     "kr-2026",
-     "second-highest annual mean maximum temperature and the second-highest annual mean minimum temperature"
+     "nenow-2026",
+     "second-warmest year for both average maximum and minimum temperatures since 1901"
     ]
    ]
   },
@@ -215,21 +207,6 @@
     [
      "etv-2026",
      "86 per cent of its long-period average"
-    ],
-    [
-     "itv-2026",
-     "86% of the LPA"
-    ]
-   ]
-  },
-  {
-   "id": "j-india-elnino",
-   "where": "India: El Niño's part, as IMD is reported to read it",
-   "text": "One press report says IMD attributed the warmth partly to the very strong El Niño.",
-   "rests_on": [
-    [
-     "itv-2026",
-     "Attributing the rising temperatures partly to the impact of a very strong El Nino"
     ]
    ]
   },
@@ -566,6 +543,25 @@
     [
      "pagasa-7",
      "(17) provinces experienced dry conditions"
+    ]
+   ]
+  },
+  {
+   "id": "j-india-trend",
+   "where": "India: the long-term trend",
+   "text": "As reported, IMD's records from 1901 to 2026 show India's annual mean temperature rising by 0.70 °C per century, maximum temperatures by 0.90 °C and minimum temperatures by 0.50 °C.",
+   "rests_on": [
+    [
+     "nenow-2026",
+     "increased by 0.70 degrees Celsius per century"
+    ],
+    [
+     "nenow-2026",
+     "0.90 degrees Celsius per century"
+    ],
+    [
+     "nenow-2026",
+     "0.50 degrees Celsius over the same period"
     ]
    ]
   }
