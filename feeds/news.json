@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:00:17.410Z",
+ "updated": "2027-01-01T07:18:28.697Z",
  "keepDays": 14,
  "sources": [
   {
@@ -11,11 +11,19 @@
    "name": "GDELT Project",
    "ok": false,
    "found": 0,
-   "error": "fetch failed: UND_ERR_CONNECT_TIMEOUT"
+   "error": "GDELT replied: Your query was too short or too long. "
   }
  ],
  "query": "(heatwave OR \"heat wave\" OR \"extreme heat\" OR \"heat stress\" OR heatstroke OR \"heat index\") (India OR Bangladesh OR Nepal OR \"Sri Lanka\" OR Pakistan OR Bhutan OR Maldives OR Cambodia OR Indonesia OR Philippines OR Singapore OR Thailand OR Vietnam OR Malaysia OR Myanmar OR Laos) sourcelang:english",
  "items": [
+  {
+   "title": "Heat alert: Keralam disaster management authority cautions public as temperatures set to rise",
+   "url": "https://www.thehindu.com/news/national/kerala/heat-alert-keralam-disaster-management-authority-cautions-public-as-temperatures-set-to-rise/article71875807.ece",
+   "domain": "thehindu.com",
+   "date": "2027-01-01T04:39:04Z",
+   "place": "India",
+   "via": "The Hindu"
+  },
   {
    "title": "HCMC's brief year-end chill to give way to another heatwave",
    "url": "https://e.vnexpress.net/news/news/environment/hcmc-s-brief-year-end-chill-to-give-way-to-another-heatwave-5161408.html",
