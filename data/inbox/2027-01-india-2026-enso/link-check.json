@@ -96,11 +96,18 @@
    "highest annual average temperature in 2026 since records began in 1901": false,
    "0.67 degrees Celsius above normal": false,
    "0.65 degrees Celsius above normal, set in 2024": false,
-   "2026 leads, followed by 2024, 2016 at 0.54 degrees Celsius, 2009 at 0.40 degrees Celsius and 2010 at 0.39 degrees Celsius above normal": false,
    "second-warmest year for both average maximum and minimum temperatures since 1901": false,
    "increased by 0.70 degrees Celsius per century": false,
    "0.90 degrees Celsius per century": false,
    "0.50 degrees Celsius over the same period": false
+  },
+  "https://www.imdpune.gov.in/latestnews/statement_1_2026.pdf": {
+   "Statement on the Climate of India during 2025": false,
+   "2024 (+0.65°C), 2016": false,
+   "(+0.54°C), 2009 (+0.40°C), 2010 (+0.39°C), and 2017 (+0.38°C)": false,
+   "The warmest year on record was 2024": false,
+   "0.65°C above the long-term average": false,
+   "1991–2020 long-term average": false
   }
  },
  "https://www.imdpune.gov.in/latestnews/PR_1_2027.pdf": "OK",
@@ -114,5 +121,6 @@
  "https://www.etvbharat.com/en/bharat/2026-india-warmest-year-since-1901-says-imd-enn26123106101": "OK",
  "https://kashmirreader.com/2027/01/01/2026-warmest-year-for-india-since-1901-breaks-2024-record-says-imd/": "BLOCKED",
  "https://www.indiatvnews.com/news/india/2026-warmest-year-in-india-s-recorded-history-strong-el-nino-behind-record-heat-says-imd-2027-01-01-1063347": "BLOCKED",
- "https://nenow.in/top-news/india-records-warmest-year-in-2026-since-1901-breaks-2024-record-imd.html": "BLOCKED"
+ "https://nenow.in/top-news/india-records-warmest-year-in-2026-since-1901-breaks-2024-record-imd.html": "BLOCKED",
+ "https://www.imdpune.gov.in/latestnews/statement_1_2026.pdf": "FAIL"
 }

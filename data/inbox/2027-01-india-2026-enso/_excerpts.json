@@ -239,11 +239,28 @@
    "highest annual average temperature in 2026 since records began in 1901": false,
    "0.67 degrees Celsius above normal": false,
    "0.65 degrees Celsius above normal, set in 2024": false,
-   "2026 leads, followed by 2024, 2016 at 0.54 degrees Celsius, 2009 at 0.40 degrees Celsius and 2010 at 0.39 degrees Celsius above normal": false,
    "second-warmest year for both average maximum and minimum temperatures since 1901": false,
    "increased by 0.70 degrees Celsius per century": false,
    "0.90 degrees Celsius per century": false,
    "0.50 degrees Celsius over the same period": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "src-ind26-imd-2025": {
+  "url": "https://www.imdpune.gov.in/latestnews/statement_1_2026.pdf",
+  "status": "FAIL",
+  "http": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2027-01-01",
+  "archive": "https://web.archive.org/web/20260313180205/https://imdpune.gov.in/latestnews/statement_1_2026.pdf",
+  "title": "",
+  "found": {
+   "Statement on the Climate of India during 2025": false,
+   "2024 (+0.65°C), 2016": false,
+   "(+0.54°C), 2009 (+0.40°C), 2010 (+0.39°C), and 2017 (+0.38°C)": false,
+   "The warmest year on record was 2024": false,
+   "0.65°C above the long-term average": false,
+   "1991–2020 long-term average": false
   },
   "around": [],
   "opening": ""
