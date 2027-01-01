@@ -9,9 +9,9 @@
   "coverage_note": "Modelled from satellite data on a grid of about 50 km; it describes the sun's load on a roof, not the heat inside a building.",
   "status": "ok",
   "stale": false,
-  "fetched_at": "2026-12-04T17:14:49Z",
-  "checked_at": "2026-12-04T17:14:49Z",
-  "record_count": 22
+  "fetched_at": "2027-01-01T12:48:32Z",
+  "checked_at": "2027-01-01T12:48:32Z",
+  "record_count": 25
  },
  "indicators": [
   {
@@ -196,6 +196,30 @@
    "annual": 4.8,
    "peak_month": 4,
    "peak": 6.02
+  },
+  {
+   "city": "akola",
+   "name": "Akola",
+   "country": "India",
+   "annual": 5.28,
+   "peak_month": 5,
+   "peak": 7.1
+  },
+  {
+   "city": "nanded",
+   "name": "Nanded",
+   "country": "India",
+   "annual": 5.3,
+   "peak_month": 5,
+   "peak": 6.97
+  },
+  {
+   "city": "jalgaon",
+   "name": "Jalgaon",
+   "country": "India",
+   "annual": 5.29,
+   "peak_month": 5,
+   "peak": 7.32
   }
  ]
 }
