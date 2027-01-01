@@ -28,7 +28,7 @@ Follow one consequence
 - [25Cities](https://commonshade.asia/story/#lost)
 - [151Solutions](https://commonshade.asia/solutions/)
 - [223Studies](https://commonshade.asia/evidence-map/)
-- [2,732Sources](https://commonshade.asia/sources/)
+- [2,734Sources](https://commonshade.asia/sources/)
 
 All 10 systems and how to read the map
 
@@ -212,11 +212,11 @@ One open evidence base, built source by source. Every figure opens its collectio
 
 ### The evidence
 
-- [2,732sourcescited, every one listed](https://commonshade.asia/sources/)
+- [2,734sourcescited, every one listed](https://commonshade.asia/sources/)
 - [223studies gradedcycle by cycle, on the evidence map](https://commonshade.asia/evidence-map/)
 - [66learning questionsnobody has answered yet](https://commonshade.asia/evidence-map/#questions)
 - [397report referencesthe Lancet Countdown 2026, in plain language](https://commonshade.asia/lancet-countdown-2026/)
-- [294news headlinesand 71 articles studied for how heat is reported](https://commonshade.asia/news/)
+- [296news headlinesand 71 articles studied for how heat is reported](https://commonshade.asia/news/)
 
 ### What helps
 
@@ -257,7 +257,7 @@ A record is one page or document read for the exact words a claim would rest on,
 
 Lines resting on words not found stay off the pages until their source passes.
 
-Counted separately: 2,732 sources are cited across the site. Some of them predate this check, and some records in it were never cited.
+Counted separately: 2,734 sources are cited across the site. Some of them predate this check, and some records in it were never cited.
 
 [How Common Shade checks a claim](https://commonshade.asia/approach/)
 

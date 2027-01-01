@@ -1,6 +1,6 @@
 Title: Extreme heat in Surabaya: plans, cycles and who is at work | Common Shade
 Address: https://commonshade.asia/cities/surabaya/
-Updated: 2026-12-31
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Indonesia’s second city, long known for its heat, which put in public parks where others put in buildings. Heat plan: no published city heat plan found.
@@ -97,13 +97,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- Rain in the last 30 days533.2 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days25.5 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Rain in the last 30 days560.6 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days23.4 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - Highest vapour pressure deficit, last 7 days2.06 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.212 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- Soil moisture in the top metre0.218 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
 - River flow at the nearest model river cellNot availableThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 30 December 2026; soil moisture for 30 December 2026 (it is published a few days behind); river flow for 31 December 2026.
+Weather to 31 December 2026; soil moisture for 31 December 2026 (it is published a few days behind); river flow for 1 January 2027.
 
 What these figures are not
 

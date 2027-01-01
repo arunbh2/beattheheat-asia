@@ -45,7 +45,7 @@ Philippines | 16.7 (range 15.6 to 17.9) (2023) | 83.8 (range 64 to 119.3) (2023)
 Sri Lanka | 21.2 (range 16.3 to 28.6) (2023) | 18.3 (range 14.9 to 24.7) (2023) | 5.9 (range 4.9 to 7) (2024) | 17.2% (range 12.5% to 23%) (2023) |
 Thailand | 25 (range 22.8 to 27.2) (2023) | 34.5 (range 25.9 to 48.7) (2023) | 9 (range 7.9 to 11.5) (2024) | 14.2% (range 9.9% to 19.8%) (2023) |
 
-Source: [World Health Organization, Global Health Observatory OData API](https://www.who.int/data/gho/info/gho-odata-api). Licence: WHO's terms of use for Global Health Observatory data (see the source). Read monthly; content last changed 4 December 2026. [JSON](https://commonshade.asia/data/live/who-gho.json)
+Source: [World Health Organization, Global Health Observatory OData API](https://www.who.int/data/gho/info/gho-odata-api). Licence: WHO's terms of use for Global Health Observatory data (see the source). Read monthly; content last changed 1 January 2027. [JSON](https://commonshade.asia/data/live/who-gho.json)
 
 ## Informal employment (ILOSTAT, SDG indicator 8.3.1)
 
@@ -92,13 +92,16 @@ Chattogram | Bangladesh | 4.93 | April (5.96) |
 Dhaka | Bangladesh | 4.5 | April (5.5) |
 Phnom Penh | Cambodia | 5.22 | April (5.66) |
 Ahmedabad | India | 5.53 | May (7.48) |
+Akola | India | 5.28 | May (7.1) |
 Bengaluru | India | 5.48 | March (6.61) |
 Bhubaneswar | India | 4.84 | April (6.32) |
 Chennai | India | 5.22 | April (6.5) |
 Delhi | India | 4.89 | May (6.71) |
 Hyderabad | India | 5.36 | May (6.68) |
+Jalgaon | India | 5.29 | May (7.32) |
 Kolkata | India | 4.57 | April (5.93) |
 Mumbai | India | 5.29 | May (7.09) |
+Nanded | India | 5.3 | May (6.97) |
 Jakarta | Indonesia | 4.83 | September (5.55) |
 Surabaya | Indonesia | 5.26 | September (6.25) |
 Kathmandu | Nepal | 4.8 | April (6.19) |
@@ -111,7 +114,7 @@ Chiang Mai | Thailand | 4.8 | April (6.02) |
 Hanoi | Vietnam | 3.74 | June (4.95) |
 Ho Chi Minh City | Vietnam | 5.2 | March (6.16) |
 
-Source: [NASA Langley Research Center, POWER Project (climatology, 2001 to 2020)](https://power.larc.nasa.gov/). Licence: Public domain (US Government work); NASA asks to be acknowledged. Read quarterly; content last changed 4 December 2026. [JSON](https://commonshade.asia/data/live/nasa-power.json)
+Source: [NASA Langley Research Center, POWER Project (climatology, 2001 to 2020)](https://power.larc.nasa.gov/). Licence: Public domain (US Government work); NASA asks to be acknowledged. Read quarterly; content last changed 1 January 2027. [JSON](https://commonshade.asia/data/live/nasa-power.json)
 
 ## Places tagged in OpenStreetMap, by city
 

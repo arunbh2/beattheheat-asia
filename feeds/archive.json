@@ -2,6 +2,13 @@
  "note": "Every item that has appeared on /news/. Built by tools/archive-news.js.",
  "news": [
   {
+   "title": "Heat alert: Keralam disaster management authority cautions public as temperatures set to rise",
+   "url": "https://www.thehindu.com/news/national/kerala/heat-alert-keralam-disaster-management-authority-cautions-public-as-temperatures-set-to-rise/article71875807.ece",
+   "via": "The Hindu",
+   "date": "2027-01-01T04:39:04Z",
+   "place": "India"
+  },
+  {
    "title": "HCMC's brief year-end chill to give way to another heatwave",
    "url": "https://e.vnexpress.net/news/news/environment/hcmc-s-brief-year-end-chill-to-give-way-to-another-heatwave-5161408.html",
    "via": "VnExpress International",
@@ -331,6 +338,14 @@
   {
    "title": "Disease conditions presenting to the emergency department during extreme heat events: A systematic review",
    "url": "https://europepmc.org/article/PMC/PMC13926317",
+   "journal": "The journal of climate change and health",
+   "date": "2026-12-19",
+   "firstAuthor": "Refat T",
+   "preprint": false
+  },
+  {
+   "title": "Disease conditions presenting to the emergency department during extreme heat events: A systematic review.",
+   "url": "https://doi.org/10.1016/j.joclim.2026.100790",
    "journal": "The journal of climate change and health",
    "date": "2026-12-19",
    "firstAuthor": "Refat T",
@@ -2322,5 +2337,5 @@
    "preprint": false
   }
  ],
- "updated": "2026-12-31T20:00:48.544Z"
+ "updated": "2027-01-01T07:18:43.103Z"
 }

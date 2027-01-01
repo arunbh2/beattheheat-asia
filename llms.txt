@@ -262,11 +262,11 @@ The interactive map is at https://commonshade.asia/ and needs JavaScript. The li
 
 ## Everything the site covers: the evidence
 
-- [2,732 sources](https://commonshade.asia/sources/index.md): cited, every one listed
+- [2,734 sources](https://commonshade.asia/sources/index.md): cited, every one listed
 - [223 studies graded](https://commonshade.asia/evidence-map/index.md): cycle by cycle, on the evidence map
 - [66 learning questions](https://commonshade.asia/evidence-map/index.md): nobody has answered yet
 - [397 report references](https://commonshade.asia/lancet-countdown-2026/index.md): the Lancet Countdown 2026, in plain language
-- [294 news headlines](https://commonshade.asia/news/index.md): and 71 articles studied for how heat is reported
+- [296 news headlines](https://commonshade.asia/news/index.md): and 71 articles studied for how heat is reported
 
 ## Everything the site covers: what helps
 
