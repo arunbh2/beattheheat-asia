@@ -1,6 +1,6 @@
 Title: Transition to purpose-designed low-GWP room AC
 Address: https://commonshade.asia/solutions/system_low_gwp_room_ac_transition/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Selecting purpose-designed low-GWP refrigerant equipment reduces the climate consequence of refrigerant leakage relative to high-GWP alternatives.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Transition to purpose-designed low-GWP room AC
 
 Selecting purpose-designed low-GWP refrigerant equipment reduces the climate consequence of refrigerant leakage relative to high-GWP alternatives.
+
+## The evidence at a glance
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: R290 100-year GWP is 0.02 under the cited IPCC AR6 table; this is a gas metric, not measured programme emissions avoided. Global physical metric.
+
+**What it does not show**: Do not mix with older assessment GWP values or infer whole-system zero emissions.
+
+**Price**: Not publicly disclosed as a comparable installed local price in reviewed sources.
+
+**Date of the evidence**: GIZ 2022 table citing IPCC AR 6
+
+**Source**: [GIZ WE4F technical guidelines, AR6 refrigerant table ](https://www.green-cooling-initiative.org/fileadmin/user_upload/220509_WE4F_broschure_cold_rooms_Compress.pdf)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: GIZ WE4F technical guidelines, AR6 refrigerant table. https://www.green-cooling-initiative.org/fileadmin/user_upload/220509_WE4F_broschure_cold_rooms_Compress.pdf. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Transition to purpose-designed low-GWP room ACActive coolingDry and humid heatOfficial guidance or dataSelecting purpose-designed low-GWP refrigerant equipment reduces the climate consequence of refrigerant leakage relative to high-GWP alternatives.
 

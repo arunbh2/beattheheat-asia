@@ -1,6 +1,6 @@
 Title: Integrated dehumidification with separate sensible cooling
 Address: https://commonshade.asia/solutions/active_decoupled_latent_sensible_cooling/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A dedicated subsystem removes moisture while another handles sensible heat.
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Integrated dehumidification with separate sensible cooling
 
 A dedicated subsystem removes moisture while another handles sensible heat.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Singapore crossover study reported radiant/all-air energy comparison, but it does not isolate dehumidification energy savings; no isolated percentage attributed here. Singapore.
+
+**What it does not show**: Published abstract only; integrated-system comparison does not isolate latent-removal saving or establish medical heat protection.
+
+**Price**: Not publicly disclosed as a comparable installed local price in reviewed sources.
+
+**Date of the evidence**: 2024 publication; measurement calendar dates not in abstract
+
+**Source**: [Li et al., Singapore radiant/all-air crossover study ](https://collaborate.princeton.edu/en/publications/comparison-of-the-environmental-energy-and-thermal-comfort-perfor/)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Li et al., Singapore radiant/all-air crossover study. https://collaborate.princeton.edu/en/publications/comparison-of-the-environmental-energy-and-thermal-comfort-perfor/. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Integrated dehumidification with separate sensible coolingActive coolingDry and humid heatMeasured in a studyA dedicated subsystem removes moisture while another handles sensible heat.
 

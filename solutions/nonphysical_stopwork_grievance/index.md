@@ -1,6 +1,6 @@
 Title: Worker stop-work rights and heat grievance channels
 Address: https://commonshade.asia/solutions/nonphysical_stopwork_grievance/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Provide an accessible route to pause unsafe work and seek remedy without retaliation.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Worker stop-work rights and heat grievance channels
 
 Provide an accessible route to pause unsafe work and seek remedy without retaliation.
+
+## The evidence at a glance
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: Article 6provides a heat-related stop-work and complaint right with protections.
+
+**What it does not show**: A plan, payment, service output or duty is not evidence of causal protection.
+
+**Price**: Comparable local implementation cost not verified.
+
+**Date of the evidence**: Not stated in this record. Check the source itself.
+
+**Source**: [Qatar Ministerial Decision17/2021, English text hosted by ILO ](https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@arabstates/@ro-beirut/documents/legaldocument/wcms_794551.pdf)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Qatar Ministerial Decision17/2021, English text hosted by ILO. https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@arabstates/@ro-beirut/documents/legaldocument/wcms_794551.pdf. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Worker stop-work rights and heat grievance channelsPlans, work and moneyDry and humid heatOfficial guidance or dataProvide an accessible route to pause unsafe work and seek remedy without retaliation.
 

@@ -62,6 +62,11 @@ The bands as first published (12 December 2026):
 
 Every number is read from data at build time. Presses on the homepage's doors are counted under `home-…` names ([visit counting](analytics.md); `/privacy/` says so). `tools/check-home.js` fails when the map snapshot no longer matches the map's data (rerun the render script), a link has no page, or old addresses stop forwarding. The map's look is the brand: the same wedges, colours and dots everywhere it appears.
 
+### What the site is, and a start for each kind of reader (January 2027)
+
+- The identity row above the title says what the site is and who it is for (`OPEN.k`), in two short lines on a phone, so the map keeps its place on the first screen.
+- After the map and its three consequences, `OPEN.workP` and `OPEN.work` in `tools/home-text.js` give six kinds of reader three steps each. They are plain `<details>` with links, so they work without JavaScript, and the build stops when a page does not exist. The map is not touched.
+
 ### The wider picture (29 December 2026)
 
 `#wider-picture`, the first band after the opening and its jump links, says how a warming planet reaches everyday life and hands the reader to the map and the evidence. It is not a second map or a second opening: no orange button, no motion, no script, no number.
@@ -129,3 +134,6 @@ The owner's navigation brief, 13 December 2026. It replaces the November header 
 ## December 2026: page templates (Phase 2)
 
 The header is unchanged by Phase 2. What changed around it: the breadcrumbs, the path bar, the State of the field notice and the footer share the header's width and gutter (`--max` 1400px, `--gutter` clamp(16px, 3.5vw, 40px), in `tools/site-nav.js`), so every left edge lines up at about 16px on a phone and 60px at 1440px; `<main>` carries the page's template (`data-cs-template`, written by `tools/build-nav.js` from `tools/page-templates.js`); and the share button can sit in a template's own `<!--cs-share-->` slot. The homepage and the story are named exceptions in the registry and keep this document's rules. The templates themselves are described in `docs/design-system.md`.
+
+### The "Start from your work" link
+On phones and narrow screens, `OPEN.workGo` (`tools/home-text.js`) sits beside the map button and goes to the role starts (`#hp-work-k`). From 960px it is hidden, because the role starts are already close by. The line above the title is two short lines on a phone, so the map keeps its place: measure `.hp-fig__map` at 360, 390 and 412px before and after changing either one.

@@ -1,6 +1,6 @@
 Title: Schoolyard greening, depaving and shade as a coordinated retrofit
 Address: https://commonshade.asia/solutions/passive_schoolyard_greening/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Replace selected exposed hard surfaces with shaded planted/permeable spaces and usable outdoor refuge; thermal contributions of the combined package cannot…
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Schoolyard greening, depaving and shade as a coordinated retrofit
 
 Replace selected exposed hard surfaces with shaded planted/permeable spaces and usable outdoor refuge; thermal contributions of the combined package cannot…
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Community users described shade as comfortable; this is qualitative experience rather than a measured degree reduction. Barcelona, Spain.
+
+**What it does not show**: Package also included water features, including misters; passive greening/shade effect not isolated. Study by public-health agency, not automatically independent programme evaluation.
+
+**Price**: No comparable item-level priced bill with price year and separated capex/opex/upkeep was verified.
+
+**Date of the evidence**: June–July 2022; publication 2025
+
+**Source**: [Sanz-Mas et al., Community use and perceptions of schoolyard climate shelters ](https://www.ssph-journal.org/journals/international-journal-of-public-health/articles/10.3389/ijph.2025.1608083/full)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Sanz-Mas et al., Community use and perceptions of schoolyard climate shelters. https://www.ssph-journal.org/journals/international-journal-of-public-health/articles/10.3389/ijph.2025.1608083/full. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Schoolyard greening, depaving and shade as a coordinated retrofitPassive coolingDry and humid heatMeasured in a studyReplace selected exposed hard surfaces with shaded planted/permeable spaces and usable outdoor refuge; thermal contributions of the combined package cannot fairly be assigned to one component.
 

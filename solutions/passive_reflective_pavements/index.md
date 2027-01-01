@@ -1,6 +1,6 @@
 Title: Reflective cool pavements with pedestrian radiation screening
 Address: https://commonshade.asia/solutions/passive_reflective_pavements/
-Updated: 2026-12-15
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Higher solar reflectance reduces absorbed energy and surface heat storage, but sends additional shortwave radiation towards surrounding people and buildings.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Reflective cool pavements with pedestrian radiation screening
 
 Higher solar reflectance reduces absorbed energy and surface heat storage, but sends additional shortwave radiation towards surrounding people and buildings.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Mean air cooling immediately after sunset was 0.3°C across studied neighbourhoods; daytime air effects were much smaller than surface effects. Phoenix, Arizona, USA.
+
+**What it does not show**: Mean range across neighbourhoods−0.6 to+0.1°C; midday reflected-radiation burden requires separate assessment.
+
+**Price**: No comparable item-level priced bill with price year and separated capex/opex/upkeep was verified.
+
+**Date of the evidence**: 2020 pilot; publication 2023
+
+**Source**: [Schneider et al., reflective pavement field study, Phoenix ](https://www.nature.com/articles/s41467-023-36972-5)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Schneider et al., reflective pavement field study, Phoenix. https://www.nature.com/articles/s41467-023-36972-5. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Reflective cool pavements with pedestrian radiation screeningPassive coolingDry and humid heatMeasured in a studyHigher solar reflectance reduces absorbed energy and surface heat storage, but sends additional shortwave radiation towards surrounding people and buildings.
 

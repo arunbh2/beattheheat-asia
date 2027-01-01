@@ -1,6 +1,6 @@
 Title: Shade-tree agroforestry for crops
 Address: https://commonshade.asia/solutions/passive_crop_agroforestry/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Tree canopies intercept sunlight and modify the crop microclimate.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Shade-tree agroforestry for crops
 
 Tree canopies intercept sunlight and modify the crop microclimate.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Air temperature ranged from 42.56°C in the treeless control to 38.44°C under Karanj in the Teak–Karanj treatment in the reported spatial comparison. Plandu/Churu experimental farm, Ranchi, India.
+
+**What it does not show**: Not human heat exposure or crop-yield effect; different positions/treatments; do not present a universal 4.12°C cooling guarantee.
+
+**Price**: Not publicly disclosed as separable cooling costs in reviewed sources.
+
+**Date of the evidence**: 2021 measurements; published 2026
+
+**Source**: [Khanna et al., multitier agroforestry, Indian Journal of Agroforestry 2026 ](https://epubs.icar.org.in/index.php/IJA/article/download/174495/66469/531438)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Khanna et al., multitier agroforestry, Indian Journal of Agroforestry 2026. https://epubs.icar.org.in/index.php/IJA/article/download/174495/66469/531438. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Shade-tree agroforestry for cropsPassive coolingDry and humid heatMeasured in a studyTree canopies intercept sunlight and modify the crop microclimate.
 

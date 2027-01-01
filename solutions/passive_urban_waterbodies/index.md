@@ -1,6 +1,6 @@
 Title: Retain or restore urban lakes and ponds with climate screening
 Address: https://commonshade.asia/solutions/passive_urban_waterbodies/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Water exchanges sensible and latent heat with its surroundings; its thermal storage can moderate daytime conditions but release heat at night.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Retain or restore urban lakes and ponds with climate screening
 
 Water exchanges sensible and latent heat with its surroundings; its thermal storage can moderate daytime conditions but release heat at night.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Against rural sites, daytime lake cool-island intensity was 0.1–0.6°C but warm-season nighttime heat-island intensity was 1.2–1.3°C. Nanjing and Guangzhou, China.
+
+**What it does not show**: Not a before-after restoration trial; a different residential baseline gives a different interpretation. No reduction in mortality established.
+
+**Price**: No comparable item-level priced bill with price year and separated capex/opex/upkeep was verified.
+
+**Date of the evidence**: Published 2023; exact monitoring dates not in reviewed abstract
+
+**Source**: [Yao et al., urban lakes in Nanjing and Guangzhou ](https://asu.elsevierpure.com/en/publications/are-water-bodies-effective-for-urban-heat-mitigation-evidence-fro/)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Yao et al., urban lakes in Nanjing and Guangzhou. https://asu.elsevierpure.com/en/publications/are-water-bodies-effective-for-urban-heat-mitigation-evidence-fro/. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Retain or restore urban lakes and ponds with climate screeningPassive coolingDry and humid heatMeasured in a studyWater exchanges sensible and latent heat with its surroundings; its thermal storage can moderate daytime conditions but release heat at night.
 

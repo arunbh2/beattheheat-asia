@@ -1,6 +1,6 @@
 Title: Timely heat-illness and death surveillance
 Address: https://commonshade.asia/solutions/nonphysical_heat_illness_surveillance/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Use consistent case reporting and timely aggregation to support response and learning.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Timely heat-illness and death surveillance
 
 Use consistent case reporting and timely aggregation to support response and learning.
+
+## The evidence at a glance
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: 2026official answer describes national heat-related illness/death reporting units.
+
+**What it does not show**: A plan, payment, service output or duty is not evidence of causal protection.
+
+**Price**: Comparable local implementation cost not verified.
+
+**Date of the evidence**: Not stated in this record. Check the source itself.
+
+**Source**: [MHA parliamentary answer on heat notification and funding ](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: MHA parliamentary answer on heat notification and funding. https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2541_Ql0SOe.pdf?source=lsapps. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Timely heat-illness and death surveillancePlans, work and moneyDry and humid heatOfficial guidance or dataUse consistent case reporting and timely aggregation to support response and learning.
 

@@ -1,6 +1,6 @@
 Title: Solar/hybrid pumping with water storage for resilient water service
 Address: https://commonshade.asia/solutions/system_water_power_resilience/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > PV or hybrid supply powers pumping/treatment and water storage can decouple delivery from immediate electricity availability.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Solar/hybrid pumping with water storage for resilient water service
 
 PV or hybrid supply powers pumping/treatment and water storage can decouple delivery from immediate electricity availability.
+
+## The evidence at a glance
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: The described system configuration uses a 1.2 kWsolar pump and 10,000 litrestorage tank; this is infrastructure capacity, not measured cooling or guaranteed daily output. Chhattisgarh rural-water programme; Darba vignette.
+
+**What it does not show**: Nameplate pump rating is not daily kWh, solar array capacity, total programme capacity or guaranteed water yield.
+
+**Price**: Not verified as separable local installed, operating and upkeep costs in reviewed sources.
+
+**Date of the evidence**: Reported June 2026
+
+**Source**: [UNICEF community-led off-grid solar water supply Chhattisgarh ](https://www.unicef.org/india/stories/powered-solar-energy-led-communities)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: UNICEF community-led off-grid solar water supply Chhattisgarh. https://www.unicef.org/india/stories/powered-solar-energy-led-communities. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Solar/hybrid pumping with water storage for resilient water serviceActive coolingDry and humid heatOfficial guidance or dataPV or hybrid supply powers pumping/treatment and water storage can decouple delivery from immediate electricity availability.
 

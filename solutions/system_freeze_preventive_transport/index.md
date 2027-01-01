@@ -1,6 +1,6 @@
 Title: Validated cold transport: freeze-preventive vaccine carriers
 Address: https://commonshade.asia/solutions/system_freeze_preventive_transport/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Insulation and a thermal-buffer liner separate vaccines from frozen packs, reducing accidental freezing while maintaining a transport cold chain.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Validated cold transport: freeze-preventive vaccine carriers
 
 Insulation and a thermal-buffer liner separate vaccines from frozen packs, reducing accidental freezing while maintaining a transport cold chain.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Carriers avoided temperatures below 0°C for more than 99%of monitored time, except one cold-ambient site below the minimum rated testing temperature. Eastern Nepal health posts.
+
+**What it does not show**: Not proof of safe handling under all heat conditions. Temperature guidance is product/vaccine specific; no general storage range prescribed here.
+
+**Price**: Not verified as separable local installed, operating and upkeep costs in reviewed sources.
+
+**Date of the evidence**: Trials 2018–19; paper 2022
+
+**Source**: [Kumar et al., freeze-preventive vaccine carriers in Nepal ](https://pubmed.ncbi.nlm.nih.gov/35243322/)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Kumar et al., freeze-preventive vaccine carriers in Nepal. https://pubmed.ncbi.nlm.nih.gov/35243322/. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Validated cold transport: freeze-preventive vaccine carriersActive coolingDry and humid heatMeasured in a studyInsulation and a thermal-buffer liner separate vaccines from frozen packs, reducing accidental freezing while maintaining a transport cold chain.
 

@@ -1,6 +1,6 @@
 Title: Comparable appliance energy labels and product registries
 Address: https://commonshade.asia/solutions/system_appliance_energy_labels/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Display tested energy-performance information and support checking registered models, allowing comparisons within the same jurisdiction, product class and…
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Comparable appliance energy labels and product registries
 
 Display tested energy-performance information and support checking registered models, allowing comparisons within the same jurisdiction, product class and…
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: Official energy labels and registered-product mechanisms are verified in both countries. Country-specific examples.
+
+**What it does not show**: No measured cooling, energy saving or health impact inferred from publication/adoption.
+
+**Price**: No comparable household cooling price or itemised policy-administration lifecycle cost verified.
+
+**Date of the evidence**: Not stated in this record. Check the source itself.
+
+**Source**: [NEA, mandatory energy labelling and MEPS ](https://www.nea.gov.sg/our-services/climate-change-energy-efficiency/energy-efficiency/household-sector/about-mandatory-energy-labelling-and-minimum-energy-performance-standards)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: NEA, mandatory energy labelling and MEPS. https://www.nea.gov.sg/our-services/climate-change-energy-efficiency/energy-efficiency/household-sector/about-mandatory-energy-labelling-and-minimum-energy-performance-standards. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Comparable appliance energy labels and product registriesActive coolingDry and humid heatOfficial guidance or dataDisplay tested energy-performance information and support checking registered models, allowing comparisons within the same jurisdiction, product class and rating period.
 

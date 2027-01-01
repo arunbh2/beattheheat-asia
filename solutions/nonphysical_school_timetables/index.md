@@ -1,6 +1,6 @@
 Title: Heat-responsive school timetables and activity changes
 Address: https://commonshade.asia/solutions/nonphysical_school_timetables/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Adjust timing and physical activity to local heat conditions while protecting attendance and access.
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Heat-responsive school timetables and activity changes
 
 Adjust timing and physical activity to local heat conditions while protecting attendance and access.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: DepEd advises schedule adjustment and rest/hydration breaks.
+
+**What it does not show**: A plan, payment, service output or duty is not evidence of causal protection.
+
+**Price**: Comparable local implementation cost not verified.
+
+**Date of the evidence**: Not stated in this record. Check the source itself.
+
+**Source**: [Philippines DepEd heat measures and learning continuity ](https://www.deped.gov.ph/2025/03/05/malacanang-deped-ramp-up-safety-measures-in-schools-amid-extreme-heat-calamities/)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Philippines DepEd heat measures and learning continuity. https://www.deped.gov.ph/2025/03/05/malacanang-deped-ramp-up-safety-measures-in-schools-amid-extreme-heat-calamities/. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Heat-responsive school timetables and activity changesPlans, work and moneyDry and humid heatOfficial guidance or dataAdjust timing and physical activity to local heat conditions while protecting attendance and access.
 

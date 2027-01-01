@@ -1,6 +1,6 @@
 Title: On-bill financing and tariff-based cost recovery for efficient cooling
 Address: https://commonshade.asia/solutions/system_on_bill_finance/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Spread eligible equipment/retrofit cost across payments collected through an electricity bill or tariff.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # On-bill financing and tariff-based cost recovery for efficient cooling
 
 Spread eligible equipment/retrofit cost across payments collected through an electricity bill or tariff.
+
+## The evidence at a glance
+
+**Strongest evidence**: Independently evaluated Someone outside the programme measured whether the action worked.
+
+**What was found**: Evaluation estimated around 200 cooling-appliance sales in Senegal during April–December 2021; sales include refrigerators/ACs and are not demonstrated bill-financed transactions. Senegal.
+
+**What it does not show**: Independent evaluation reports an estimate, not audited on-bill enrolment or measured electricity savings.
+
+**Price**: No comparable household cooling price or itemised policy-administration lifecycle cost verified.
+
+**Date of the evidence**: April–December 2021; evaluation May 2024
+
+**Source**: [UNEP Evaluation Office, independent terminal evaluation of Cooling Project ](https://united4efficiency.org/wp-content/uploads/2024/06/01992_2024_te_unep_spca_lac_Africa_AsiaPacific_Cooling-Ptoject.pdf)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: UNEP Evaluation Office, independent terminal evaluation of Cooling Project. https://united4efficiency.org/wp-content/uploads/2024/06/01992_2024_te_unep_spca_lac_Africa_AsiaPacific_Cooling-Ptoject.pdf. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 On-bill financing and tariff-based cost recovery for efficient coolingActive coolingDry and humid heatIndependently evaluatedSpread eligible equipment/retrofit cost across payments collected through an electricity bill or tariff.
 

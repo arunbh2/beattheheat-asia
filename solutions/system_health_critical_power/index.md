@@ -1,6 +1,6 @@
 Title: Resilient power for health-facility cooling and cold-chain loads
 Address: https://commonshade.asia/solutions/system_health_critical_power/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Solar and suitably designed backup supply can support essential electrical loads during unreliable power.
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Resilient power for health-facility cooling and cold-chain loads
 
 Solar and suitably designed backup supply can support essential electrical loads during unreliable power.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: SELCO describes off-grid solar and ventilation/efficiency upgrades at AradeshanahalliPHC.
+
+**What it does not show**: Backup duration, storage chemistry/capacity, room cooling performance, installed cost and service continuity require project-level verification.
+
+**Price**: Not verified as separable local installed, operating and upkeep costs in reviewed sources.
+
+**Date of the evidence**: Not stated in this record. Check the source itself.
+
+**Source**: [SELCO climate-responsive Aradeshanahalli PHC ](https://selcofoundation.org/empowering-primary-care-through-innovation-a-climate-responsive-phc-model-in-karnataka/)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: SELCO climate-responsive Aradeshanahalli PHC. https://selcofoundation.org/empowering-primary-care-through-innovation-a-climate-responsive-phc-model-in-karnataka/. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Resilient power for health-facility cooling and cold-chain loadsActive coolingDry and humid heatReported, not evaluatedSolar and suitably designed backup supply can support essential electrical loads during unreliable power.
 

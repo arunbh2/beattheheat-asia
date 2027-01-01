@@ -1,6 +1,6 @@
 Title: Secondary or false ceiling with an air gap
 Address: https://commonshade.asia/solutions/passive_false_ceiling/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A secondary ceiling separates occupants from the hot roof and creates an intervening air layer.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Secondary or false ceiling with an air gap
 
 A secondary ceiling separates occupants from the hot roof and creates an intervening air layer.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Intervention and asbestos-control means differ by 2.38°C (researcher subtraction); authors described the difference approximately as 2.5°C. Ahmedabad, India.
+
+**What it does not show**: Non-randomised cross-house comparison. Derived subtraction of reported means, not a paired estimate; no health endpoint.
+
+**Price**: Not publicly disclosed in reviewed sources.
+
+**Date of the evidence**: October 2017; publication 2020
+
+**Source**: [Ahmedabad informal-settlement roof study, Vellingiri et al. ](https://www.mahilahousingtrust.org/wp-content/uploads/2022/06/MHT_Combating-Climate-Change%E2%80%90induced-Heat-Stress.pdf)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Ahmedabad informal-settlement roof study, Vellingiri et al. https://www.mahilahousingtrust.org/wp-content/uploads/2022/06/MHT_Combating-Climate-Change%E2%80%90induced-Heat-Stress.pdf. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Secondary or false ceiling with an air gapPassive coolingDry and humid heatMeasured in a studyPassive envelopeA secondary ceiling separates occupants from the hot roof and creates an intervening air layer.
 

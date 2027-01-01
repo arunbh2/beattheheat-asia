@@ -1,6 +1,6 @@
 Title: Mechanically cooled worker rest shelter
 Address: https://commonshade.asia/solutions/active_cooled_worker_rest_shelter/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A cooled rest enclosure reduces environmental heat exposure while workers stop exertion.
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Mechanically cooled worker rest shelter
 
 A cooled rest enclosure reduces environmental heat exposure while workers stop exertion.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: An independently studied construction site had air-conditioned rest areas within a wider heat-protection package. The study does not isolate an AC-shelter effect. Qatar construction site.
+
+**What it does not show**: No numeric shelter-only thermal/health effect extracted; programme package attribution is limited.
+
+**Price**: No verified installed/local lifecycle price in the opened sources.
+
+**Date of the evidence**: Summer 2019
+
+**Source**: [ILO/University of Thessaly: occupational heat-strain study Qatar ](https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@arabstates/@ro-beirut/documents/publication/wcms_723545.pdf)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: ILO/University of Thessaly: occupational heat-strain study Qatar. https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@arabstates/@ro-beirut/documents/publication/wcms_723545.pdf. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Mechanically cooled worker rest shelterActive coolingDry and humid heatMeasured in a studyA cooled rest enclosure reduces environmental heat exposure while workers stop exertion.
 

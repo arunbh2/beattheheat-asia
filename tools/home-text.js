@@ -14,7 +14,7 @@ const META = {
 
 const OPEN = {
   // the identity row: what this is on the left, the reader's own work on the right (both states go to /my/, tools/home-my.js)
-  k: "Open evidence",
+  k: "Free, sourced evidence for cities, clinics and communities",
   my: { href: "/my/", t: "My Common Shade", back: "Continue my work" },
   h: "Understanding extreme heat",
   // the human question: each of its three examples is a consequence on the map, named under the picture (MAP.eg)
@@ -37,6 +37,16 @@ const OPEN = {
   // rest come from data/site/counts.json
   counts: [["Cities", "/cities/", "cities", (n) => `${n} cities with a profile`], ["Solutions", "/solutions/", "solutions", (n) => `${n} solutions in the library`],
     ["Studies", "/evidence-map/", "studies", (n) => `${n} studies on the evidence map`], ["Sources", "/sources/", "sources", (n) => `${n} sources cited`]],
+  // "Start from your work": one row per kind of reader, opened to three steps in order. [label, [[page, what it gives]]]; the build stops when a page
+  // does not exist. Plain links, so a row works without JavaScript
+  workK: "New here? Start from your work", workGo: "Start from your work", workP: "Free, open evidence on extreme heat for city officials, health workers, unions, community groups, funders and researchers. Every claim names its source.",
+  work: [
+    ["City or local government", [["/cities/", "See what heat does in your city"], ["/solutions/#start", "See a few measures, with cost and limits"], ["/plan/#one-page", "Get one page for your next meeting"]]],
+    ["Health services", [["/who-is-at-risk/", "See who is most at risk"], ["/solutions/together/#start-clinics", "See measures for clinics"], ["/plan/#one-page", "Get one page for your next meeting"]]],
+    ["Employer or union", [["/a-week-in-the-heat/", "See what heat does to a working week"], ["/solutions/#start-workers", "See measures for outdoor work"], ["/act/workplace-heat-law/", "Read what the law asks, country by country"]]],
+    ["Community organisation", [["/who-is-at-risk/", "See who is exposed, and why"], ["/solutions/together/#start-homes", "See measures for hot homes"], ["/fund/#open-money", "See calls open to organisations now"]]],
+    ["Funder", [["/evidence-map/", "See what is known and what is not"], ["/heat-economy/flows/", "See where money flows"], ["/plan/investment/", "Check a heat investment"]]],
+    ["Researcher or journalist", [["/evidence-map/", "Find studies by what they measured"], ["/sources/", "Look up the source behind a claim"], ["/story/", "See how one harm leads to another"]]]],
   // six tasks, row by row
   tasks: [["/cities/", "Find my city"], ["/solutions/", "Compare solutions"], ["/plan/", "Plan a response"], ["/fund/", "Find funding"], ["/evidence-map/", "Check the evidence"], ["/story/", "Read the story"]],
   // jump links to the bands below; the day band is the Heat Clock while CLOCK.on, otherwise A day in the heat

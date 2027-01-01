@@ -1,6 +1,6 @@
 Title: Doorstep rations when early-childhood centres close for heat
 Address: https://commonshade.asia/solutions/sx_doorstep_rations_heat_closure/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > When early-childhood and nutrition centres close for a heatwave, deliver the rations children and mothers would have received there to their homes for the…
@@ -10,6 +10,31 @@ Licence: CC BY 4.0
 # Doorstep rations when early-childhood centres close for heat
 
 When early-childhood and nutrition centres close for a heatwave, deliver the rations children and mothers would have received there to their homes for the…
+
+## The evidence at a glance
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: In June 2024 Delhi's government closed its anganwadi centres until 30 June because of the heatwave and said the essential supplies would be delivered directly to beneficiaries, including children aged three to six who usually receive hot cooked meals at the centres. Delhi, India.
+
+**What it does not show**: Both sources report a government order as it was announced. No account was found of how many households received rations during the closure, how quickly, or what the delivery cost; a dry ration does not replace a hot cooked meal, and centre workers delivering door to door are themselves out in the heat.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2024
+
+**Source**: [Delhi government announces closure of Anganwadis centres till June 30 due to heatwave ](https://www.indiatoday.in/cities/delhi/story/delhi-anganwadi-centre-closed-essential-services-government-2548649-2024-06-04)
+
+**To cite**: Delhi government announces closure of Anganwadis centres till June 30 due to heatwave. India Today, 2024. https://www.indiatoday.in/cities/delhi/story/delhi-anganwadi-centre-closed-essential-services-government-2548649-2024-06-04. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Doorstep rations when early-childhood centres close for heatPlans, work and moneyDry heatReported, not evaluatedWhen early-childhood and nutrition centres close for a heatwave, deliver the rations children and mothers would have received there to their homes for the length of the closure.
 

@@ -1,6 +1,6 @@
 Title: Minimum energy performance standards for cooling appliances
 Address: https://commonshade.asia/solutions/system_minimum_energy_performance_standards/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Set a minimum eligible energy-performance level for regulated equipment supplied to a market, supported by registration and testing; this does not determine…
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Minimum energy performance standards for cooling appliances
 
 Set a minimum eligible energy-performance level for regulated equipment supplied to a market, supported by registration and testing; this does not determine…
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: Two official programmes regulate room-AC energy performance or mandatory labelling. Country-specific examples.
+
+**What it does not show**: No measured cooling, energy saving or health impact inferred from publication/adoption.
+
+**Price**: No comparable household cooling price or itemised policy-administration lifecycle cost verified.
+
+**Date of the evidence**: Not stated in this record. Check the source itself.
+
+**Source**: [NEA, minimum energy performance standards ](https://www.nea.gov.sg/our-services/climate-change-energy-efficiency/energy-efficiency/household-sector/minimum-energy-performance-standards)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: NEA, minimum energy performance standards. https://www.nea.gov.sg/our-services/climate-change-energy-efficiency/energy-efficiency/household-sector/minimum-energy-performance-standards. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Minimum energy performance standards for cooling appliancesActive coolingDry and humid heatOfficial guidance or dataSet a minimum eligible energy-performance level for regulated equipment supplied to a market, supported by registration and testing; this does not determine the best appliance for every user.
 

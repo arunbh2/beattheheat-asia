@@ -1,6 +1,6 @@
 Title: Roof pond with intermittent water refresh (low-energy hybrid)
 Address: https://commonshade.asia/solutions/passive_low_energy_roof_pond/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A shallow roof water layer absorbs heat; evaporation and cooler replacement water limit roof heating.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Roof pond with intermittent water refresh (low-energy hybrid)
 
 A shallow roof water layer absorbs heat; evaporation and cooler replacement water limit roof heating.
+
+## The evidence at a glance
+
+**Strongest evidence**: Simulation or test Tried in a drill, simulation or small trial.
+
+**What was found**: At 14:00 on the recorded day, roof top temperature was 33.5 °C with the pond versus 48.0 °C without it. Kolhapur, Maharashtra, India.
+
+**What it does not show**: Single-day comparison; surface result is not indoor reduction. Cost and energy figures are engineering calculations, not independent programme evaluation.
+
+**Price**: On file, with its year and limits, under “Rough cost”.
+
+**Date of the evidence**: 2019-03-10
+
+**Source**: [Lipare et al.: intermittent-pumping roof pond ](https://eudl.eu/pdf/10.4108/eai.16-5-2020.2304098)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Lipare et al.: intermittent-pumping roof pond. https://eudl.eu/pdf/10.4108/eai.16-5-2020.2304098. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Roof pond with intermittent water refresh (low-energy hybrid)Passive coolingDry and humid heatSimulation or testA shallow roof water layer absorbs heat; evaporation and cooler replacement water limit roof heating.
 

@@ -188,6 +188,12 @@
     if (!eqAsked) eqAsked = fetch("/solutions/equity.json", { credentials: "same-origin" }).then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) { eqp = j; return j; }).catch(function () { eqp = {}; return eqp; });
     return eqAsked;
   }
+  // the short answers (#start): a chosen setting keeps the sets that belong to it and opens the first; no setting shows them all, closed
+  function starts() {
+    var all = [].slice.call(document.querySelectorAll(".sst__set")), v = set.value, hit = all.filter(function (d) { return d.getAttribute("data-set") === v; });
+    all.forEach(function (d) { d.hidden = !!(hit.length && hit.indexOf(d) < 0); });
+    if (hit.length && hit[0].tagName === "DETAILS" && !hit.some(function (d) { return d.open; })) hit[0].open = true;
+  }
   function filters() { return { type: type, set: set.value, clim: clim.value, ev: ev.value, eq: eq.value, eqs: eqs.value, city: scope.city, loop: scope.loop }; }
   var tick = 0;
   function run() {
@@ -232,11 +238,12 @@
     if (page > 1) p.set("page", page); else p.delete("page");
     var s = p.toString(); history.replaceState(history.state, "", location.pathname + (s ? "?" + s : "") + location.hash);
   }
-  function reset() { q.value = ""; set.value = ""; clim.value = ""; ev.value = ""; eq.value = ""; eqs.value = "inc"; type = ""; page = 1; types.forEach(function (x, i) { x.setAttribute("aria-pressed", String(i === 0)); }); keep(); run(); }
+  function reset() { q.value = ""; set.value = ""; clim.value = ""; ev.value = ""; eq.value = ""; eqs.value = "inc"; type = ""; page = 1; starts(); types.forEach(function (x, i) { x.setAttribute("aria-pressed", String(i === 0)); }); keep(); run(); }
   types.forEach(function (b) { b.addEventListener("click", function () { type = b.dataset.type; page = 1; types.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); run(); }); });
   var timer = 0;
   q.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(function () { page = 1; run(); keep(); }, 120); });
-  [set, clim, ev, eq, eqs].forEach(function (el) { el.addEventListener("change", function () { page = 1; run(); keep(); }); });
+  [set, clim, ev, eq, eqs].forEach(function (el) { el.addEventListener("change", function () { page = 1; starts(); run(); keep(); }); });
+  var hs = location.hash.indexOf("#start-") === 0 && $(location.hash.slice(1)); if (hs) { if (hs.tagName === "DETAILS") hs.open = true; hs.scrollIntoView({ block: "start" }); }
   $("sol-reset").addEventListener("click", reset);
 
   /* ---- the comparison: eight criteria, each in the card's own words, read from the record pages ---- */

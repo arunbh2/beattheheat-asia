@@ -1,6 +1,6 @@
 Title: Solar-PV-supported compressor air conditioning
 Address: https://commonshade.asia/solutions/active_pv_powered_ac/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > PV generates electricity for an AC compressor or chiller.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Solar-PV-supported compressor air conditioning
 
 PV generates electricity for an AC compressor or chiller.
+
+## The evidence at a glance
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: An installed chiller has a reported cooling capacity of 115 kW; independent delivered-cooling and annual energy results were not provided. Accra, Ghana.
+
+**What it does not show**: Capacity is not electricity input, energy saved, room temperature or health benefit.
+
+**Price**: Project-specific installed and operating prices not publicly disclosed in the reviewed sources.
+
+**Date of the evidence**: 2024-10-29 report
+
+**Source**: [GIZ project report: PV-powered R290 chiller, Accra ](https://www.green-cooling-initiative.org/news-media/news/news-detail/2024/10/29/first-r290-air-conditioning-chiller-in-africa)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: GIZ project report: PV-powered R290 chiller, Accra. https://www.green-cooling-initiative.org/news-media/news/news-detail/2024/10/29/first-r290-air-conditioning-chiller-in-africa. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Solar-PV-supported compressor air conditioningActive coolingDry and humid heatReported, not evaluatedHigh-energy activePV generates electricity for an AC compressor or chiller.
 

@@ -1,6 +1,6 @@
 Title: Sprinklers or soakers with fans for dairy cattle
 Address: https://commonshade.asia/solutions/sx_dairy_sprinkler_fan_cooling/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Wet cows' backs with soakers or sprinklers in cycles and move air over them with fans, in addition to shade.
@@ -10,6 +10,31 @@ Licence: CC BY 4.0
 # Sprinklers or soakers with fans for dairy cattle
 
 Wet cows' backs with soakers or sprinklers in cycles and move air over them with fans, in addition to shade.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: On one commercial farm in Cyprus, a before-after comparison after a sprinkler-based cooling system was installed in 2016 estimated averted milk losses of about 0.31 tonnes per lactation cycle (95% CI 0.15 to 0.48); the authors say the result depends on that farm's climate and management. Cyprus.
+
+**What it does not show**: Uses water and electricity throughout the hot season; one farm's milk figures do not transfer to another climate or herd. Automated soaker control to save water is a refinement of this measure, not a separate one.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2026
+
+**Source**: [Estimating the economic impact of cooling systems on milk yield via bayesian hierarchical modeling of observational farm data ](https://doi.org/10.1371/journal.pone.0350503)
+
+**To cite**: Estimating the economic impact of cooling systems on milk yield via bayesian hierarchical modeling of observational farm data. PLOS ONE, 2026. https://doi.org/10.1371/journal.pone.0350503. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Sprinklers or soakers with fans for dairy cattleActive coolingDry and humid heatMeasured in a studyWet cows' backs with soakers or sprinklers in cycles and move air over them with fans, in addition to shade.
 

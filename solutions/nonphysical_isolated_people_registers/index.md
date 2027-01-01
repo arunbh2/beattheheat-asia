@@ -1,6 +1,6 @@
 Title: Consent-based registers and check-ins for isolated people
 Address: https://commonshade.asia/solutions/nonphysical_isolated_people_registers/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Maintain a protected contact route for people who request or need support during heat alerts.
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Consent-based registers and check-ins for isolated people
 
 Maintain a protected contact route for people who request or need support during heat alerts.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: Official guidance describes voluntary confidential registration and municipal contacts during heat alerts.
+
+**What it does not show**: A plan, payment, service output or duty is not evidence of causal protection.
+
+**Price**: Comparable local implementation cost not verified.
+
+**Date of the evidence**: Not stated in this record. Check the source itself.
+
+**Source**: [France voluntary communal heat-vulnerability register ](https://www.service-public.gouv.fr/particuliers/actualites/A14978)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: France voluntary communal heat-vulnerability register. https://www.service-public.gouv.fr/particuliers/actualites/A14978. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Consent-based registers and check-ins for isolated peoplePlans, work and moneyDry and humid heatOfficial guidance or dataMaintain a protected contact route for people who request or need support during heat alerts.
 

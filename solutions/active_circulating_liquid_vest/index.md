@@ -1,6 +1,6 @@
 Title: Circulating-liquid personal cooling vest
 Address: https://commonshade.asia/solutions/active_circulating_liquid_vest/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A pump circulates chilled liquid through garment tubing to carry heat from the body to an ice reservoir or chiller.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Circulating-liquid personal cooling vest
 
 A pump circulates chilled liquid through garment tubing to carry heat from the body to an ice reservoir or chiller.
+
+## The evidence at a glance
+
+**Strongest evidence**: Simulation or test Tried in a drill, simulation or small trial.
+
+**What was found**: After the 60-minute walking test, rectal temperature was 37.6 ± 0.1 °C with the vest versus 37.9 ± 0.1 °C without it. NIOSH Japan laboratory; exact facility city not specified on abstract page.
+
+**What it does not show**: Small controlled walking trial; not full workshift or clinical outcome.
+
+**Price**: No verified installed/local lifecycle price in the opened sources.
+
+**Date of the evidence**: 2020 issue; test dates not disclosed in abstract
+
+**Source**: [Tokizawa et al.: liquid vest under protective clothing ](https://www.jstage.jst.go.jp/article/indhealth/58/1/58_2018-0182/_article)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Tokizawa et al.: liquid vest under protective clothing. https://www.jstage.jst.go.jp/article/indhealth/58/1/58_2018-0182/_article. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Circulating-liquid personal cooling vestActive coolingDry and humid heatSimulation or testA pump circulates chilled liquid through garment tubing to carry heat from the body to an ice reservoir or chiller.
 

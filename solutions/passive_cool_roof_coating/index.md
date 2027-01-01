@@ -1,6 +1,6 @@
 Title: Solar-reflective roof coatings
 Address: https://commonshade.asia/solutions/passive_cool_roof_coating/
-Updated: 2026-12-29
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Reflect more incoming sunlight, reducing absorbed solar heat and heat conducted through the roof.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Solar-reflective roof coatings
 
 Reflect more incoming sunlight, reducing absorbed solar heat and heat conducted through the roof.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: About 1°C lower mean indoor air temperature for painted tin versus unpainted tin. Ahmedabad, India.
+
+**What it does not show**: Non-randomised houses; repeated sensor readings are not independent households; no health endpoint.
+
+**Price**: On file, with its year and limits, under “Rough cost”.
+
+**Date of the evidence**: 4–10 October 2017; publication 2020
+
+**Source**: [Ahmedabad informal-settlement roof study, Vellingiri et al. ](https://www.mahilahousingtrust.org/wp-content/uploads/2022/06/MHT_Combating-Climate-Change%E2%80%90induced-Heat-Stress.pdf)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Ahmedabad informal-settlement roof study, Vellingiri et al. https://www.mahilahousingtrust.org/wp-content/uploads/2022/06/MHT_Combating-Climate-Change%E2%80%90induced-Heat-Stress.pdf. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Solar-reflective roof coatingsPassive coolingDry and humid heatMeasured in a studyPassive envelopeReflect more incoming sunlight, reducing absorbed solar heat and heat conducted through the roof.
 

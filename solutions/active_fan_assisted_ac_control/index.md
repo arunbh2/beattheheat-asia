@@ -1,6 +1,6 @@
 Title: Coordinated fans and higher-setpoint air conditioning
 Address: https://commonshade.asia/solutions/active_fan_assisted_ac_control/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Fans provide local air movement while AC removes heat and moisture; coordinated operation can reduce compressor demand when users remain adequately…
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Coordinated fans and higher-setpoint air conditioning
 
 Fans provide local air movement while AC removes heat and moisture; coordinated operation can reduce compressor demand when users remain adequately…
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Aggregate floor-area-normalised cooling-season compressor energy was 36% lower after fan/AC staging. Hot-dry California, USA.
+
+**What it does not show**: Occupied, uncontrolled setting; weather-normalised compressor changes ranged from 24% increase to73% decrease. Not a universal saving or health finding.
+
+**Price**: Not verified in reviewed sources.
+
+**Date of the evidence**: 29-month field campaign; publication 2021
+
+**Source**: [Miller et al., Energy and Buildings 2021 field study ](https://acris.aalto.fi/ws/portalfiles/portal/67401543/ENG_Miller_et_al_Cooling_energy_savings_Energy_and_Buildings.pdf)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Miller et al., Energy and Buildings 2021 field study. https://acris.aalto.fi/ws/portalfiles/portal/67401543/ENG_Miller_et_al_Cooling_energy_savings_Energy_and_Buildings.pdf. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Coordinated fans and higher-setpoint air conditioningActive coolingDry and humid heatMeasured in a studyLow-energy activeFans provide local air movement while AC removes heat and moisture; coordinated operation can reduce compressor demand when users remain adequately protected and comfortable.
 

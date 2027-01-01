@@ -1,6 +1,6 @@
 Title: Heat-death investigation and consistent certification
 Address: https://commonshade.asia/solutions/nonphysical_heat_death_certification/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Improve recognition of heat as a cause or contributor while keeping certification separate from statistical attribution.
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Heat-death investigation and consistent certification
 
 Improve recognition of heat as a cause or contributor while keeping certification separate from statistical attribution.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: Guidance distinguishes heat-related mortality and standardises investigation/classification.
+
+**What it does not show**: A plan, payment, service output or duty is not evidence of causal protection.
+
+**Price**: Comparable local implementation cost not verified.
+
+**Date of the evidence**: Not stated in this record. Check the source itself.
+
+**Source**: [NCDC heat-death/autopsy guidance ](https://ncdc.mohfw.gov.in/uploads/resource/1769333120_Autopsy-Findings-in-Heat-Related-Deaths_March24_NPCCHH.pdf)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: NCDC heat-death/autopsy guidance. https://ncdc.mohfw.gov.in/uploads/resource/1769333120_Autopsy-Findings-in-Heat-Related-Deaths_March24_NPCCHH.pdf. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Heat-death investigation and consistent certificationPlans, work and moneyDry and humid heatOfficial guidance or dataImprove recognition of heat as a cause or contributor while keeping certification separate from statistical attribution.
 

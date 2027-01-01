@@ -1,6 +1,6 @@
 Title: Seed priming for crops that will meet heat at grain filling
 Address: https://commonshade.asia/solutions/sx_seed_priming_heat_stage/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Treat seed before sowing (soaking or priming with water, zinc, proline or plant extracts) when late sowing will push grain filling into hot weather.
@@ -10,6 +10,31 @@ Licence: CC BY 4.0
 # Seed priming for crops that will meet heat at grain filling
 
 Treat seed before sowing (soaking or priming with water, zinc, proline or plant extracts) when late sowing will push grain filling into hot weather.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Late sowing cut the grain yield of untreated wheat by 38.6% at Bahawalpur and 67.5% at Multan, the loss the treatments aimed to reduce (preprint, not yet peer reviewed). Pakistan.
+
+**What it does not show**: The wheat evidence is a single-season preprint; the maize study combines priming with a foliar spray, so the effect of priming alone is not separated. Sowing on time, where possible, avoids the heat rather than coping with it.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2026
+
+**Source**: [Seed priming and thermal seed treatments alleviate yield losses in late-sown wheat across two field locations ](https://doi.org/10.21203/rs.3.rs-10932236/v1)
+
+**To cite**: Seed priming and thermal seed treatments alleviate yield losses in late-sown wheat across two field locations. Research Square (preprint, not peer reviewed), 2026. https://doi.org/10.21203/rs.3.rs-10932236/v1. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Seed priming for crops that will meet heat at grain fillingPractices and operationsDry heatMeasured in a studyTreat seed before sowing (soaking or priming with water, zinc, proline or plant extracts) when late sowing will push grain filling into hot weather.
 

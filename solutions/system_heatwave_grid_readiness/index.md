@@ -1,6 +1,6 @@
 Title: Heatwave grid-readiness planning and emergency resource coordination
 Address: https://commonshade.asia/solutions/system_heatwave_grid_readiness/
-Updated: 2026-12-15
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Utilities and public agencies coordinate forecasts, maintenance, regional transfers, reserves and demand measures to meet heat-period electricity needs.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Heatwave grid-readiness planning and emergency resource coordination
 
 Utilities and public agencies coordinate forecasts, maintenance, regional transfers, reserves and demand measures to meet heat-period electricity needs.
+
+## The evidence at a glance
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: Official account reports NorthernRegionpeak 89 GWmet on 17 June 2024, with 25–30%of regional requirements imported from neighbouring regions. NorthernRegion, India.
+
+**What it does not show**: Does not prove every customer received uninterrupted service or establish a measured health benefit.
+
+**Price**: Not verified as separable local installed, operating and upkeep costs in reviewed sources.
+
+**Date of the evidence**: 17 June 2024; release 18 June 2024
+
+**Source**: [India Ministry of Power summer/heatwave supply measures ](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=256180)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: India Ministry of Power summer/heatwave supply measures. https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=256180. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Heatwave grid-readiness planning and emergency resource coordinationActive coolingDry and humid heatOfficial guidance or dataUtilities and public agencies coordinate forecasts, maintenance, regional transfers, reserves and demand measures to meet heat-period electricity needs.
 

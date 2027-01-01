@@ -1,6 +1,6 @@
 Title: Stack ventilation with high and low openings
 Address: https://commonshade.asia/solutions/passive_stack_ventilation/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A vertical temperature and density difference can make warm air exit high openings and draw replacement air through lower inlets.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Stack ventilation with high and low openings
 
 A vertical temperature and density difference can make warm air exit high openings and draw replacement air through lower inlets.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Mean measured air velocity in the air well was 0.91 m/s over the reported campaign. This is shaft velocity, not a room temperature reduction. Kuching, Malaysia.
+
+**What it does not show**: Dates within year and sensor-height aggregate not fully reported in accessed abstract; no isolated health outcome.
+
+**Price**: Not publicly disclosed for the isolated measure in reviewed sources.
+
+**Date of the evidence**: 2019 publication
+
+**Source**: [Leng et al.: Field Investigation of Indoor Thermal Performance in Malaysia Air-Welled Terraced House ](https://ijbes.utm.my/index.php/ijbes/article/view/388)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Leng et al.: Field Investigation of Indoor Thermal Performance in Malaysia Air-Welled Terraced House. https://ijbes.utm.my/index.php/ijbes/article/view/388. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Stack ventilation with high and low openingsPassive coolingDry and humid heatMeasured in a studyPassive envelopeA vertical temperature and density difference can make warm air exit high openings and draw replacement air through lower inlets.
 

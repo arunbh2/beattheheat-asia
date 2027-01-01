@@ -1,6 +1,6 @@
 Title: Overhead sprinkler or mist cooling of orchard canopies during heatwaves
 Address: https://commonshade.asia/solutions/sx_orchard_canopy_cooling/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Run pulsing sprinklers, sprayers or micro-misters above or within the tree canopy during heatwaves, using the orchard's pressurised irrigation system.
@@ -10,6 +10,31 @@ Licence: CC BY 4.0
 # Overhead sprinkler or mist cooling of orchard canopies during heatwaves
 
 Run pulsing sprinklers, sprayers or micro-misters above or within the tree canopy during heatwaves, using the orchard's pressurised irrigation system.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Over three seasons in a Hass avocado orchard, overhead cooling lowered foliage temperature by 6 to 8°C and was followed by an average 42% yield increase over the next three years; sprinklers and sprayers performed alike. Hass avocado orchard.
+
+**What it does not show**: Needs water and a pressurised irrigation system during the hottest days, when water may be scarce; salty water can damage leaves unless the system is adjusted. The studies are in dry, windy orchards and do not show the same benefit in humid heat. Yield gains were measured in avocado and apple and do not transfer as figures to other crops.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2026
+
+**Source**: [Evaluating Overhead Sprinklers and Sprayers for Heatwave Protection in Avocado Orchards ](https://doi.org/10.3390/plants15101516)
+
+**To cite**: Evaluating Overhead Sprinklers and Sprayers for Heatwave Protection in Avocado Orchards. Plants, 2026. https://doi.org/10.3390/plants15101516. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Overhead sprinkler or mist cooling of orchard canopies during heatwavesActive coolingDry heatMeasured in a studyRun pulsing sprinklers, sprayers or micro-misters above or within the tree canopy during heatwaves, using the orchard's pressurised irrigation system.
 

@@ -1,6 +1,6 @@
 Title: Silvopasture: trees integrated with grazing livestock
 Address: https://commonshade.asia/solutions/passive_silvopasture/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Trees shade animals from solar radiation and provide a different grazing microclimate from open pasture.
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Silvopasture: trees integrated with grazing livestock
 
 Trees shade animals from solar radiation and provide a different grazing microclimate from open pasture.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Shaded cattle had lower body temperatures, respiratory rates and panting scores than full-sun cattle; no pooled numerical reduction is extracted. Brazilian Cerrado.
+
+**What it does not show**: Animal outcomes, not evidence of worker protection; breed and local management matter.
+
+**Price**: Not publicly disclosed as separable cooling costs in reviewed sources.
+
+**Date of the evidence**: Two-year observation period; published 2026; calendar observation dates not extracted
+
+**Source**: [McManus et al., Shade matters, 2026 ](https://link.springer.com/article/10.1007/s00484-025-03063-7)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: McManus et al., Shade matters, 2026. https://link.springer.com/article/10.1007/s00484-025-03063-7. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Silvopasture: trees integrated with grazing livestockPassive coolingDry and humid heatMeasured in a studyTrees shade animals from solar radiation and provide a different grazing microclimate from open pasture.
 

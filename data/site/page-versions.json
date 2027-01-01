@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "a22911bd5b1e79a4",
+  "hash": "9beca4520899b4d5",
   "changed": "2027-01-01",
-  "t": "caef35e6ef6f1005"
+  "t": "f29ca868640ba8c9"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -17010,7 +17010,7 @@
   "t": "3395157f12e24eb7"
  },
  "/actions/": {
-  "hash": "322e625291089e3b",
+  "hash": "c3f15a70aa97e910",
   "changed": "2027-01-01",
   "t": "9cad822716fc88fe"
  },
@@ -17335,7 +17335,7 @@
   "t": "055b4df3c61fd535"
  },
  "/cities/delhi/": {
-  "hash": "79b0ea26499dcc52",
+  "hash": "93027d64d5b4f0c5",
   "changed": "2027-01-01",
   "t": "1f12ba30dacfcc21"
  },
@@ -19035,14 +19035,14 @@
   "t": "b1b969395a8fe073"
  },
  "/for-ai/": {
-  "hash": "c2dd9801e942d71c",
+  "hash": "247a4043d0f06035",
   "changed": "2027-01-01",
-  "t": "f2dc266f2e9a6e15"
+  "t": "1a43b308cee3e79b"
  },
  "/fund/": {
-  "hash": "6816212f570aad70",
-  "changed": "2026-12-31",
-  "t": "37d3536be4f20410"
+  "hash": "d0c751c27277412a",
+  "changed": "2027-01-01",
+  "t": "dd778f23d3d9ee6d"
  },
  "/fund/banks-regulators/": {
   "hash": "a4d7f3b62830400d",
@@ -19180,7 +19180,7 @@
   "t": "b5b500cee61b66b2"
  },
  "/fund/public-finance/": {
-  "hash": "95fcde9eeef8d344",
+  "hash": "030016a3893e0d69",
   "changed": "2026-12-29",
   "t": "46c5618f63fede6a"
  },
@@ -19215,7 +19215,7 @@
   "t": "d8a3856b2ab7bb42"
  },
  "/heat-assembly/": {
-  "hash": "0807c400ed488670",
+  "hash": "9d1751bffa3d7f05",
   "changed": "2026-12-13",
   "t": "bce5c774ef498f47"
  },
@@ -20253,7 +20253,7 @@
   "t": "d5f40ca58368c0a0"
  },
  "/heat-network/": {
-  "hash": "5ee9f1deae6089a2",
+  "hash": "0138be93b004924b",
   "changed": "2026-12-29",
   "t": "c730891fc9817454"
  },
@@ -20528,7 +20528,7 @@
   "t": "e23ab9ced124e33d"
  },
  "/live-through-a-heatwave/": {
-  "hash": "856f618ed7f1e850",
+  "hash": "d97d4dba4b36e50b",
   "changed": "2026-12-13",
   "t": "3c93f17a0283637b"
  },
@@ -21113,7 +21113,7 @@
   "t": "ec2f7be913d5cc45"
  },
  "/my/": {
-  "hash": "6ec970a33b4b49be",
+  "hash": "fbc9458c44dd5ecd",
   "changed": "2026-12-28",
   "t": "1d0ce4b4e731623d"
  },
@@ -21447,12 +21447,12 @@
   "t": "e9b4d420400a026f"
  },
  "/paying-when-heat-strikes/": {
-  "hash": "f4f0215729e342c1",
+  "hash": "856bf114d8c3a6be",
   "changed": "2026-12-30",
   "t": "bce012484b96672d"
  },
  "/paying-when-heat-strikes/insurance/": {
-  "hash": "3d00f925fcee042a",
+  "hash": "4cb2924904bfa826",
   "changed": "2026-12-27",
   "t": "7001200449c72e97"
  },
@@ -21482,17 +21482,17 @@
   "t": "d7bcdbf86f586bc9"
  },
  "/paying-when-heat-strikes/insurance/tools/": {
-  "hash": "b2c9de885dad34b3",
+  "hash": "dfe7c027c28e871e",
   "changed": "2026-12-17",
   "t": "a1962d8ae03034aa"
  },
  "/plan/": {
-  "hash": "dfd3d17fc04d5599",
-  "changed": "2026-12-31",
-  "t": "8e7070d6d2b19fb4"
+  "hash": "bc56ad0c574fd0fd",
+  "changed": "2027-01-01",
+  "t": "72ce96c0a0800622"
  },
  "/plan/field-check/": {
-  "hash": "0fe772b0864066a3",
+  "hash": "596b7752bf876f5f",
   "changed": "2026-12-27",
   "t": "66b7e8cc0e9ef4ad"
  },
@@ -21502,7 +21502,7 @@
   "t": "c193cfdc729f7aad"
  },
  "/plan/investment/compare/": {
-  "hash": "283d910d80088149",
+  "hash": "7a9a4b1489777688",
   "changed": "2026-12-22",
   "t": "ba16cd9419602f30"
  },
@@ -21567,7 +21567,7 @@
   "t": "762f0836798d125d"
  },
  "/plan/investment/warnings/": {
-  "hash": "48a69326fdef2aca",
+  "hash": "c73c7e6e8787d96c",
   "changed": "2026-12-27",
   "t": "ef9c5c3f48b2a6ad"
  },
@@ -22337,7 +22337,7 @@
   "t": "022c2b4609128d69"
  },
  "/rest-without-losing-income/": {
-  "hash": "eff16ab920954dab",
+  "hash": "7b7d1d07398dd7a5",
   "changed": "2026-12-29",
   "t": "6201656b28dc9368"
  },
@@ -22352,7 +22352,7 @@
   "t": "ab4ed29cddc4a4ab"
  },
  "/signals/": {
-  "hash": "f6c90a62967f2b34",
+  "hash": "abc7ca2f7a47abb5",
   "changed": "2027-01-01",
   "t": "c05c6044f4f4d009"
  },
@@ -22372,89 +22372,89 @@
   "t": "74927764ed1f5879"
  },
  "/solutions/": {
-  "hash": "3d3742e20b81dcb3",
-  "changed": "2026-12-29",
-  "t": "219531ade38254ec"
+  "hash": "972d3cfbd76044dd",
+  "changed": "2027-01-01",
+  "t": "b2a6a23191571a73"
  },
  "/solutions/active_bldc_ceiling_fan/": {
-  "hash": "ffc88032fb3e01fd",
-  "changed": "2026-12-27",
-  "t": "1571f52f0db71b35"
+  "hash": "c164ed3fab3c5096",
+  "changed": "2027-01-01",
+  "t": "0bd88307151c6072"
  },
  "/solutions/active_circulating_liquid_vest/": {
-  "hash": "c8048023bc71b79f",
-  "changed": "2026-12-27",
-  "t": "25a27b05ad3b18ef"
+  "hash": "461813c6133d2f54",
+  "changed": "2027-01-01",
+  "t": "2c3195066997528a"
  },
  "/solutions/active_cooled_worker_rest_shelter/": {
-  "hash": "952cbb295981f2a5",
-  "changed": "2026-12-27",
-  "t": "5684b1b52e06db7e"
+  "hash": "3e0fcda03b0b921a",
+  "changed": "2027-01-01",
+  "t": "43bd29c65ba75f24"
  },
  "/solutions/active_dc_table_pedestal_fan/": {
-  "hash": "ce4cb8a1b7f45f34",
-  "changed": "2026-12-27",
-  "t": "571984119a1ad6a6"
+  "hash": "8b00b5865854ed2e",
+  "changed": "2027-01-01",
+  "t": "dcb69bee920c5f23"
  },
  "/solutions/active_decoupled_latent_sensible_cooling/": {
-  "hash": "c0d72e35885c6fe5",
-  "changed": "2026-12-27",
-  "t": "bebcefb2a62e4e12"
+  "hash": "6fd4622b6223265d",
+  "changed": "2027-01-01",
+  "t": "6ee8d0df749406b6"
  },
  "/solutions/active_direct_evaporative_cooler/": {
-  "hash": "50eaad38f11586a8",
-  "changed": "2026-12-29",
-  "t": "2bbdb3234d6ce256"
+  "hash": "72e3b70376dd8ac6",
+  "changed": "2027-01-01",
+  "t": "139e78efe858e2a8"
  },
  "/solutions/active_efficient_inverter_room_ac/": {
-  "hash": "8837a9df5fc47263",
-  "changed": "2026-12-27",
-  "t": "ae71936939ea3ca5"
+  "hash": "e4797fc7ff885d6b",
+  "changed": "2027-01-01",
+  "t": "d0ab199320182ca0"
  },
  "/solutions/active_fan_assisted_ac_control/": {
-  "hash": "1cbe537aa9b6052a",
-  "changed": "2026-12-27",
-  "t": "27107df5bc9dd29e"
+  "hash": "787cecd4167c9e68",
+  "changed": "2027-01-01",
+  "t": "af785da02c2aee47"
  },
  "/solutions/active_indirect_evaporative_cooler/": {
-  "hash": "cdeee43d321f7ba6",
-  "changed": "2026-12-27",
-  "t": "7963d70266eb7c4b"
+  "hash": "e65b84bf7d42cfc7",
+  "changed": "2027-01-01",
+  "t": "754066fdafd35dd1"
  },
  "/solutions/active_pcm_ice_vest/": {
-  "hash": "3d54ad37a35bbfc2",
-  "changed": "2026-12-27",
-  "t": "8d1ad8b7e1670552"
+  "hash": "8ee5424b2acb1814",
+  "changed": "2027-01-01",
+  "t": "26df0bd484c175bb"
  },
  "/solutions/active_public_cooling_centre/": {
-  "hash": "e1c77d48b453f6be",
-  "changed": "2026-12-27",
-  "t": "7f0aefd410f850f0"
+  "hash": "b7f8d3e1f321609e",
+  "changed": "2027-01-01",
+  "t": "adc9da517a81d76f"
  },
  "/solutions/active_pv_powered_ac/": {
-  "hash": "e08a348c666384da",
-  "changed": "2026-12-27",
-  "t": "ba8d97d0a056c9fb"
+  "hash": "41f93c1a06cb86fd",
+  "changed": "2027-01-01",
+  "t": "17b4b1e4a45bcd56"
  },
  "/solutions/active_solar_community_cold_room/": {
-  "hash": "90a0ec20271f0a05",
-  "changed": "2026-12-23",
-  "t": "a6add1ca2a28dbd3"
+  "hash": "e15eb39310932cef",
+  "changed": "2027-01-01",
+  "t": "39f6ec33fb28a22f"
  },
  "/solutions/active_solar_direct_vaccine_fridge/": {
-  "hash": "fcb2e7afb6e7adb8",
-  "changed": "2026-12-27",
-  "t": "31ad2e18f50575d6"
+  "hash": "8e61b317e370cd8b",
+  "changed": "2027-01-01",
+  "t": "a405508407784b0d"
  },
  "/solutions/active_solar_thermal_absorption/": {
-  "hash": "3db310e1e4f8e914",
-  "changed": "2026-12-27",
-  "t": "d1e56135620cfa4f"
+  "hash": "b984e86e968df3f7",
+  "changed": "2027-01-01",
+  "t": "231c8dcf8f8b904c"
  },
  "/solutions/active_wetted_garment_cooling/": {
-  "hash": "7c373ea790250256",
-  "changed": "2026-12-27",
-  "t": "1256188d1f8040c5"
+  "hash": "10435ff8928f5416",
+  "changed": "2027-01-01",
+  "t": "1d6276772a46d30e"
  },
  "/solutions/all/": {
   "hash": "391362608529b262",
@@ -22492,689 +22492,689 @@
   "t": "d2b64a2b9a292bf1"
  },
  "/solutions/nonphysical_acclimatisation/": {
-  "hash": "3b0822609878c0d6",
-  "changed": "2026-12-27",
-  "t": "057461a2bf3eb73b"
+  "hash": "d6bc411d8c04cedc",
+  "changed": "2027-01-01",
+  "t": "66e6b9300b1f7c0a"
  },
  "/solutions/nonphysical_basis_risk_fallback/": {
-  "hash": "ac96581f10603595",
-  "changed": "2026-12-27",
-  "t": "bc7a82f3b6023ed2"
+  "hash": "e066ec7a3cb00e0a",
+  "changed": "2027-01-01",
+  "t": "206503d42972de60"
  },
  "/solutions/nonphysical_clinic_readiness/": {
-  "hash": "28a8c717e724f4b1",
-  "changed": "2026-12-27",
-  "t": "be202790099f48f9"
+  "hash": "3f4dd119a7474962",
+  "changed": "2027-01-01",
+  "t": "e2b260cf726f1f12"
  },
  "/solutions/nonphysical_community_heat_education/": {
-  "hash": "f578e151eea156b0",
-  "changed": "2026-12-27",
-  "t": "395a0fa69c0170af"
+  "hash": "0cf0cdb248d92d1b",
+  "changed": "2027-01-01",
+  "t": "4c01c184d1a18c9d"
  },
  "/solutions/nonphysical_community_maintenance/": {
-  "hash": "6210090c7bee2b21",
-  "changed": "2026-12-23",
-  "t": "5845ca57c3a30eb5"
+  "hash": "a1691e89af0d3228",
+  "changed": "2027-01-01",
+  "t": "7e1083b4dca298ed"
  },
  "/solutions/nonphysical_dedicated_heat_budgets/": {
-  "hash": "43489e3f8787a428",
-  "changed": "2026-12-15",
-  "t": "b50ba624d1eab3c7"
+  "hash": "baf6bb6186a4f9c9",
+  "changed": "2027-01-01",
+  "t": "c89a23df0008ea77"
  },
  "/solutions/nonphysical_disability_access/": {
-  "hash": "277a5ba69c8a544b",
-  "changed": "2026-12-27",
-  "t": "de9b4fdbfdeba870"
+  "hash": "f8d98b5a3a72f446",
+  "changed": "2027-01-01",
+  "t": "39542152b485cd44"
  },
  "/solutions/nonphysical_disaster_law_fund_access/": {
-  "hash": "3981522639dc8e40",
-  "changed": "2026-12-15",
-  "t": "c01eade2ad2abd07"
+  "hash": "eea9131fe9976e3a",
+  "changed": "2027-01-01",
+  "t": "af31603a6d517d76"
  },
  "/solutions/nonphysical_excess_mortality/": {
-  "hash": "9ae5a2a1d092a6a8",
-  "changed": "2026-12-15",
-  "t": "e51f3def07f2a30b"
+  "hash": "a4bcffc4c6b274ec",
+  "changed": "2027-01-01",
+  "t": "161e23ac16aaece4"
  },
  "/solutions/nonphysical_financial_access_to_care/": {
-  "hash": "3f0353ecb9e7c653",
-  "changed": "2026-12-27",
-  "t": "59c70115a138a7ff"
+  "hash": "b095105977483442",
+  "changed": "2027-01-01",
+  "t": "5c5650d76c3f3216"
  },
  "/solutions/nonphysical_forecast_based_finance/": {
-  "hash": "e853f7ad7643532c",
-  "changed": "2026-12-15",
-  "t": "220325f9f8b9c73b"
+  "hash": "5156fd3bacc8b755",
+  "changed": "2027-01-01",
+  "t": "43f0a3a79f0bd5cf"
  },
  "/solutions/nonphysical_heat_action_plan/": {
-  "hash": "d774677f894dbf48",
-  "changed": "2026-12-27",
-  "t": "0df9a21423902e5c"
+  "hash": "22161f7fb1e419ba",
+  "changed": "2027-01-01",
+  "t": "54beede34202bd47"
  },
  "/solutions/nonphysical_heat_coordinator/": {
-  "hash": "19376598c394ac14",
-  "changed": "2026-12-15",
-  "t": "b762096f46f67fed"
+  "hash": "1c3a0b9d96092a5a",
+  "changed": "2027-01-01",
+  "t": "bee065c178114245"
  },
  "/solutions/nonphysical_heat_death_certification/": {
-  "hash": "44536ebe2fde1464",
-  "changed": "2026-12-27",
-  "t": "9839bbd190139a55"
+  "hash": "4b1349cce1eac3b5",
+  "changed": "2027-01-01",
+  "t": "bf6e110b40690bcd"
  },
  "/solutions/nonphysical_heat_illness_surveillance/": {
-  "hash": "5125ab9516acec9a",
-  "changed": "2026-12-27",
-  "t": "931c8e10684cba13"
+  "hash": "c2436f4807fdf0ec",
+  "changed": "2027-01-01",
+  "t": "1f6304e4bacbc81b"
  },
  "/solutions/nonphysical_heat_inspections/": {
-  "hash": "a4343470f0ed7dc1",
-  "changed": "2026-12-27",
-  "t": "acc4c1de15a1c263"
+  "hash": "2e9618e3295b0627",
+  "changed": "2027-01-01",
+  "t": "b5bbffbacbd29ac0"
  },
  "/solutions/nonphysical_heat_smart_lending/": {
-  "hash": "3d007b437b6e38cc",
-  "changed": "2026-12-27",
-  "t": "7d4e6b95f982cdc8"
+  "hash": "30da29f2d3372e1f",
+  "changed": "2027-01-01",
+  "t": "0581c1646aa5bf5e"
  },
  "/solutions/nonphysical_impact_based_warning/": {
-  "hash": "911c8ff47bdebb24",
-  "changed": "2026-12-27",
-  "t": "457dc1e712b40165"
+  "hash": "fca2ac84710c77c5",
+  "changed": "2027-01-01",
+  "t": "502a562d80db45a5"
  },
  "/solutions/nonphysical_independent_service_audit/": {
-  "hash": "896423f2c3442068",
-  "changed": "2026-12-15",
-  "t": "0f8eecadf99cae2e"
+  "hash": "5962425052656eb5",
+  "changed": "2027-01-01",
+  "t": "1d55f3f96ccbfc1b"
  },
  "/solutions/nonphysical_isolated_people_registers/": {
-  "hash": "2ac45bdbb84ab5de",
-  "changed": "2026-12-27",
-  "t": "7d7f08525847b09c"
+  "hash": "04ae7bf728dc2958",
+  "changed": "2027-01-01",
+  "t": "4086177047006dbe"
  },
  "/solutions/nonphysical_learning_continuity/": {
-  "hash": "39738f03f18fef47",
-  "changed": "2026-12-27",
-  "t": "16672ad10747e3ad"
+  "hash": "06f8199c78d8e3f9",
+  "changed": "2027-01-01",
+  "t": "325c283091378aca"
  },
  "/solutions/nonphysical_multilingual_migrant_access/": {
-  "hash": "fc79c9c304061b9c",
-  "changed": "2026-12-27",
-  "t": "b634b1aee331f2c4"
+  "hash": "03556ddd8dd333f4",
+  "changed": "2027-01-01",
+  "t": "672b658fb6dc043c"
  },
  "/solutions/nonphysical_night_outreach/": {
-  "hash": "e099c074ddae84f1",
-  "changed": "2026-12-27",
-  "t": "4a2b297f0bcd1c47"
+  "hash": "b52349903f59b248",
+  "changed": "2027-01-01",
+  "t": "657214019cac9995"
  },
  "/solutions/nonphysical_noninsurance_cash/": {
-  "hash": "7a3d40efd47e0afb",
-  "changed": "2026-12-27",
-  "t": "96eb8477bd518a36"
+  "hash": "7ed007e28819c3ae",
+  "changed": "2027-01-01",
+  "t": "dee2973ff339667b"
  },
  "/solutions/nonphysical_occupational_standard/": {
-  "hash": "50c34ae3f2136a0a",
-  "changed": "2026-12-27",
-  "t": "36e4f033ea3526f8"
+  "hash": "3a029b3c279e68e6",
+  "changed": "2027-01-01",
+  "t": "40d2db32e6b9c2b5"
  },
  "/solutions/nonphysical_offline_warning/": {
-  "hash": "40478b3925f09f5c",
-  "changed": "2026-12-27",
-  "t": "f5abe688b7f8aa94"
+  "hash": "410cda6ba0c17c75",
+  "changed": "2027-01-01",
+  "t": "d8beaac5c3cebb92"
  },
  "/solutions/nonphysical_paid_recovery/": {
-  "hash": "466ee755526ffd2e",
-  "changed": "2026-12-27",
-  "t": "7c97c1bff5a4aeba"
+  "hash": "e3f8ba5865258657",
+  "changed": "2027-01-01",
+  "t": "728f176eac926bdd"
  },
  "/solutions/nonphysical_parametric_heat_insurance/": {
-  "hash": "a177e294e73db523",
-  "changed": "2026-12-27",
-  "t": "085a11c7754150c6"
+  "hash": "d84cfe79aaaf25dc",
+  "changed": "2027-01-01",
+  "t": "348276d8eb3331ee"
  },
  "/solutions/nonphysical_pooled_risk_finance/": {
-  "hash": "02d9bc5c7b10f298",
-  "changed": "2026-12-15",
-  "t": "fd2afc3853e5554e"
+  "hash": "4dfac3cc6bbb2502",
+  "changed": "2027-01-01",
+  "t": "8dca83311820a50f"
  },
  "/solutions/nonphysical_premium_support/": {
-  "hash": "9813baed30b11d60",
-  "changed": "2026-12-27",
-  "t": "844cf9d7b81f0810"
+  "hash": "bf3802601573a21c",
+  "changed": "2027-01-01",
+  "t": "58c81c85a6e28dbc"
  },
  "/solutions/nonphysical_readiness_drills/": {
-  "hash": "8bf2603cbf0d0ef2",
-  "changed": "2026-12-27",
-  "t": "7fe06b2e809b0bdd"
+  "hash": "5d9968100f2d6b9f",
+  "changed": "2027-01-01",
+  "t": "0915e2a230320df4"
  },
  "/solutions/nonphysical_school_heat_operations/": {
-  "hash": "79b732fc7f51117a",
-  "changed": "2026-12-27",
-  "t": "66588db512b25ef6"
+  "hash": "b9f661fff65d3d89",
+  "changed": "2027-01-01",
+  "t": "6ef3d9442dc6348e"
  },
  "/solutions/nonphysical_school_timetables/": {
-  "hash": "ab456dfa8543e13a",
-  "changed": "2026-12-27",
-  "t": "69bd1cb45e6c5a7c"
+  "hash": "197ca8762ccf8763",
+  "changed": "2027-01-01",
+  "t": "e10708777f56cb95"
  },
  "/solutions/nonphysical_service_procurement/": {
-  "hash": "e8311455633dc649",
-  "changed": "2026-12-27",
-  "t": "15989d8e2d9a965a"
+  "hash": "8015869a4d0b8e06",
+  "changed": "2027-01-01",
+  "t": "65e3b7d94534efc2"
  },
  "/solutions/nonphysical_shock_responsive_social_protection/": {
-  "hash": "e924066493d4bec2",
-  "changed": "2026-12-27",
-  "t": "ebfa17aa69319003"
+  "hash": "74adf8d96f57c7be",
+  "changed": "2027-01-01",
+  "t": "0f7086af5b35ac45"
  },
  "/solutions/nonphysical_stopwork_grievance/": {
-  "hash": "1a5cff48ec4388da",
-  "changed": "2026-12-27",
-  "t": "e830a2488f877d5a"
+  "hash": "4e881ae41edf0032",
+  "changed": "2027-01-01",
+  "t": "58103625f99102e1"
  },
  "/solutions/nonphysical_surge_referral/": {
-  "hash": "f1d90c006c8e8a21",
-  "changed": "2026-12-27",
-  "t": "2642993c0ac0438d"
+  "hash": "f3285ff5f3016e1e",
+  "changed": "2027-01-01",
+  "t": "7996d0706c5809ac"
  },
  "/solutions/nonphysical_utility_heat_protection/": {
-  "hash": "95dd2b07e9bd14e3",
-  "changed": "2026-12-27",
-  "t": "c62f8bc86480206d"
+  "hash": "61c128fd1154d4a6",
+  "changed": "2027-01-01",
+  "t": "f63a914e42058859"
  },
  "/solutions/nonphysical_vulnerability_targeting/": {
-  "hash": "a4bd51ad6aca8513",
-  "changed": "2026-12-27",
-  "t": "fef1756347d93ae5"
+  "hash": "016863c57d645163",
+  "changed": "2027-01-01",
+  "t": "555f107b086aad4c"
  },
  "/solutions/nonphysical_women_led_codesign/": {
-  "hash": "507a5c236f92192d",
-  "changed": "2026-12-27",
-  "t": "9b491f9715e47f7a"
+  "hash": "6ba3689b89b392ac",
+  "changed": "2027-01-01",
+  "t": "37dbb5591b92da0f"
  },
  "/solutions/nonphysical_worker_training/": {
-  "hash": "bcef733e3d834a08",
-  "changed": "2026-12-27",
-  "t": "14363d33d8c5ff92"
+  "hash": "19126da6da234326",
+  "changed": "2027-01-01",
+  "t": "c583e4cb81af5384"
  },
  "/solutions/nonphysical_workhour_changes/": {
-  "hash": "639b66fc103c2b7f",
-  "changed": "2026-12-27",
-  "t": "eff68759380164c3"
+  "hash": "f050007fa129b3a6",
+  "changed": "2027-01-01",
+  "t": "afa7ed11640e7021"
  },
  "/solutions/passive_bamboo_wall/": {
-  "hash": "5f20d66cdc020cf1",
-  "changed": "2026-12-27",
-  "t": "a4f86d7dd8bc1dcb"
+  "hash": "3cd6e8348efd640e",
+  "changed": "2027-01-01",
+  "t": "c552f75efaf706fb"
  },
  "/solutions/passive_bio_pcm_wall/": {
-  "hash": "1ac55c92c1305f26",
-  "changed": "2026-12-27",
-  "t": "9aa8ea0b1adbd4aa"
+  "hash": "e37cb522434daf5b",
+  "changed": "2027-01-01",
+  "t": "d4bae9574ebb2e5e"
  },
  "/solutions/passive_bluegreen_corridors/": {
-  "hash": "2405241e5d14d0e2",
-  "changed": "2026-12-15",
-  "t": "176bead9e65d3df5"
+  "hash": "f7362c73499a55dd",
+  "changed": "2027-01-01",
+  "t": "19b5a403e3293154"
  },
  "/solutions/passive_brick_evaporative_chamber/": {
-  "hash": "7f4658f3f020bacf",
-  "changed": "2026-12-15",
-  "t": "6f7b903ad4521560"
+  "hash": "ba4ed1a2b1bd76ca",
+  "changed": "2027-01-01",
+  "t": "b875e5937e1a224d"
  },
  "/solutions/passive_clay_pot_produce/": {
-  "hash": "7413a06f768eee3e",
-  "changed": "2026-12-27",
-  "t": "bc597774ee32ec53"
+  "hash": "f8d4130bd792fc73",
+  "changed": "2027-01-01",
+  "t": "a3fb70a4c21e119d"
  },
  "/solutions/passive_climbing_green_facades/": {
-  "hash": "afd5baf134837024",
-  "changed": "2026-12-27",
-  "t": "7f9823a3f349f639"
+  "hash": "53a37c4e1b6c9b76",
+  "changed": "2027-01-01",
+  "t": "b581413e55887899"
  },
  "/solutions/passive_compressed_earth_envelope/": {
-  "hash": "523284419279eb03",
-  "changed": "2026-12-27",
-  "t": "f59844b21f046fac"
+  "hash": "691b3a9e22edbc30",
+  "changed": "2027-01-01",
+  "t": "dc4ab338b5984b86"
  },
  "/solutions/passive_cool_roof_coating/": {
-  "hash": "0ab40ddc5b562fdd",
-  "changed": "2026-12-29",
-  "t": "71803a151f453bff"
+  "hash": "f59996dfc409152f",
+  "changed": "2027-01-01",
+  "t": "043061ab0cd65534"
  },
  "/solutions/passive_cool_roof_membrane/": {
-  "hash": "a6c72a3b33cc70e9",
-  "changed": "2026-12-27",
-  "t": "f3c5eb82fed13cb0"
+  "hash": "b567360d6361c96d",
+  "changed": "2027-01-01",
+  "t": "5bdd2bafef23d721"
  },
  "/solutions/passive_courtyard_airwell/": {
-  "hash": "1f8f70c04d1b0e3d",
-  "changed": "2026-12-27",
-  "t": "3e8a5f7e1dae3548"
+  "hash": "96c57e2f2f2280d8",
+  "changed": "2027-01-01",
+  "t": "e0aa818ca0062e19"
  },
  "/solutions/passive_crop_agroforestry/": {
-  "hash": "863f1b37b4fbda0c",
-  "changed": "2026-12-27",
-  "t": "fa9b94657f9f9f33"
+  "hash": "5fdc470c42c60203",
+  "changed": "2027-01-01",
+  "t": "68860242ee38a908"
  },
  "/solutions/passive_crop_shade_nets/": {
-  "hash": "cbdcb826fc6bf46e",
-  "changed": "2026-12-27",
-  "t": "b5e84811de412a83"
+  "hash": "41d9b7ac81e747e2",
+  "changed": "2027-01-01",
+  "t": "76cdbd97824d1391"
  },
  "/solutions/passive_cross_ventilation/": {
-  "hash": "76ed4367e93bdd1b",
-  "changed": "2026-12-27",
-  "t": "2bab0c67c477d47d"
+  "hash": "8b76ca4b25b6c42a",
+  "changed": "2027-01-01",
+  "t": "0f619ca0c36072da"
  },
  "/solutions/passive_earth_air_tunnel/": {
-  "hash": "5a8cf0575d6f0c7f",
-  "changed": "2026-12-27",
-  "t": "fe9e657fce408bb2"
+  "hash": "701e06c6bbbdd689",
+  "changed": "2027-01-01",
+  "t": "95471c18cd9c87f8"
  },
  "/solutions/passive_elevated_breezeway/": {
-  "hash": "cbec29c3d6b81291",
-  "changed": "2026-12-27",
-  "t": "ea6255a8dc363405"
+  "hash": "9f74c4f2dff19ae2",
+  "changed": "2027-01-01",
+  "t": "936a9b74a815116c"
  },
  "/solutions/passive_external_awnings/": {
-  "hash": "a492f49f441ff215",
-  "changed": "2026-12-27",
-  "t": "44e2144a15da0e32"
+  "hash": "65f947e77f1303ba",
+  "changed": "2027-01-01",
+  "t": "9a42a553dcca7352"
  },
  "/solutions/passive_external_fabric_screens/": {
-  "hash": "fc12dd2b5abbfc62",
-  "changed": "2026-12-27",
-  "t": "273198fb7830d2dd"
+  "hash": "ae6c8b59f01aba1c",
+  "changed": "2027-01-01",
+  "t": "45de565dbc4d00aa"
  },
  "/solutions/passive_external_louvers/": {
-  "hash": "1129cdc860ccd206",
-  "changed": "2026-12-27",
-  "t": "a2916e9f832bf55a"
+  "hash": "98860e7296fb6e6e",
+  "changed": "2027-01-01",
+  "t": "6166bbdd5d142f78"
  },
  "/solutions/passive_external_shutters/": {
-  "hash": "221ae0b3c8905c0c",
-  "changed": "2026-12-27",
-  "t": "15b0eaeb928cbe03"
+  "hash": "39bba433ea7fdbe0",
+  "changed": "2027-01-01",
+  "t": "89179ad5dfb000a7"
  },
  "/solutions/passive_false_ceiling/": {
-  "hash": "9685ca62b82a9706",
-  "changed": "2026-12-27",
-  "t": "bb1523f095ff17be"
+  "hash": "de0b6228371e560f",
+  "changed": "2027-01-01",
+  "t": "5f157be4f225aba7"
  },
  "/solutions/passive_fixed_window_overhangs/": {
-  "hash": "9a927c254f9c8ce1",
-  "changed": "2026-12-27",
-  "t": "c5d25f473da9f182"
+  "hash": "354a15b6d95f6310",
+  "changed": "2027-01-01",
+  "t": "140bae8d4b658b3a"
  },
  "/solutions/passive_green_roof/": {
-  "hash": "aa2cf126d12d59e8",
-  "changed": "2026-12-27",
-  "t": "1237f338e8a32225"
+  "hash": "480259445d32cf8e",
+  "changed": "2027-01-01",
+  "t": "47069a5322fb3395"
  },
  "/solutions/passive_independent_roof_shade/": {
-  "hash": "96450c3e6bf72dcc",
-  "changed": "2026-12-27",
-  "t": "4902894723340a5b"
+  "hash": "a8f88ba7d31a57bc",
+  "changed": "2027-01-01",
+  "t": "9e60539ba503e2b8"
  },
  "/solutions/passive_jaali_perforated_screens/": {
-  "hash": "a6cc55a04856be7c",
-  "changed": "2026-12-27",
-  "t": "80ce03a077d619b4"
+  "hash": "b6de994fdef88385",
+  "changed": "2027-01-01",
+  "t": "385db50381247f52"
  },
  "/solutions/passive_livestock_shade_structures/": {
-  "hash": "e8f181efdea29d06",
-  "changed": "2026-12-27",
-  "t": "0d3c8fdb5cf0423b"
+  "hash": "474a2742490b19e5",
+  "changed": "2027-01-01",
+  "t": "3889ef24409c861b"
  },
  "/solutions/passive_low_e_secondary_glazing/": {
-  "hash": "c2760a3295f87fe0",
-  "changed": "2026-12-27",
-  "t": "02e4d500d8a8e120"
+  "hash": "edfaa0c2f53625a3",
+  "changed": "2027-01-01",
+  "t": "ef5fb839cc6f9e17"
  },
  "/solutions/passive_low_energy_roof_pond/": {
-  "hash": "b44f3ebed930e6d1",
-  "changed": "2026-12-27",
-  "t": "e54e41dd2a1c5b11"
+  "hash": "add66d3e2460bf15",
+  "changed": "2027-01-01",
+  "t": "3149a14728ab21da"
  },
  "/solutions/passive_mobile_farmworker_shade/": {
-  "hash": "cf941aa05e35259d",
-  "changed": "2026-12-15",
-  "t": "9305342f238f5dab"
+  "hash": "7b52cef1dd0944d4",
+  "changed": "2027-01-01",
+  "t": "cef48c533fb8b3d1"
  },
  "/solutions/passive_night_flushing/": {
-  "hash": "3f0ee995623fe1cc",
-  "changed": "2026-12-29",
-  "t": "dfd274a5611cf07b"
+  "hash": "d28c70606a3130ad",
+  "changed": "2027-01-01",
+  "t": "d66535d24210fb27"
  },
  "/solutions/passive_organic_soil_mulch/": {
-  "hash": "4f7e52b76995055c",
-  "changed": "2026-12-27",
-  "t": "95cb12f60e0431c8"
+  "hash": "3ab584ea440a2f00",
+  "changed": "2027-01-01",
+  "t": "7176aaade6d8e0ab"
  },
  "/solutions/passive_permeable_pavements/": {
-  "hash": "4961ac41fb76870e",
-  "changed": "2026-12-27",
-  "t": "e455680907dea408"
+  "hash": "b90a248b9fdb4caa",
+  "changed": "2027-01-01",
+  "t": "2ccbdd4fd726ae34"
  },
  "/solutions/passive_public_shade_structures/": {
-  "hash": "ca5af2cdab4b177d",
-  "changed": "2026-12-27",
-  "t": "d946665885599c51"
+  "hash": "fdac82ad6d48bd55",
+  "changed": "2027-01-01",
+  "t": "1af698d13387994b"
  },
  "/solutions/passive_radiant_barrier/": {
-  "hash": "412762078d0aac06",
-  "changed": "2026-12-27",
-  "t": "55e1ab0e67042cb4"
+  "hash": "ecc2b772925c3a7a",
+  "changed": "2027-01-01",
+  "t": "580126c4584c7482"
  },
  "/solutions/passive_radiative_film/": {
-  "hash": "8ba5e7efe4e3d170",
-  "changed": "2026-12-27",
-  "t": "9a8d9d7954126b38"
+  "hash": "6ce190e39d1200f8",
+  "changed": "2027-01-01",
+  "t": "022f471b5b6fcc16"
  },
  "/solutions/passive_radiative_paint/": {
-  "hash": "9526b2ed5943c05b",
-  "changed": "2026-12-27",
-  "t": "27e7cbe7d0a5bb4c"
+  "hash": "77611002a4cc16af",
+  "changed": "2027-01-01",
+  "t": "3d02c5e0ab390fcd"
  },
  "/solutions/passive_reflective_pavements/": {
-  "hash": "fdadb364df2e0ed2",
-  "changed": "2026-12-15",
-  "t": "cabc759474492b18"
+  "hash": "543fd893241ce86c",
+  "changed": "2027-01-01",
+  "t": "194c044969bf10ce"
  },
  "/solutions/passive_reflective_roof_tiles/": {
-  "hash": "8e73ea0cd2f11fe7",
-  "changed": "2026-12-27",
-  "t": "739a89faae0b8e95"
+  "hash": "b54f9b138ecb5fbb",
+  "changed": "2027-01-01",
+  "t": "d61d4988e8c84c1e"
  },
  "/solutions/passive_reflective_walls/": {
-  "hash": "aa6c4385e50bc0e1",
-  "changed": "2026-12-27",
-  "t": "32ba611ff04065f4"
+  "hash": "207538d15e1a54f5",
+  "changed": "2027-01-01",
+  "t": "c075656037603846"
  },
  "/solutions/passive_roof_bulk_insulation/": {
-  "hash": "f120264b12c92b87",
-  "changed": "2026-12-29",
-  "t": "4461531184e7a867"
+  "hash": "c7cbb38d94bc1df0",
+  "changed": "2027-01-01",
+  "t": "e426d0d3776b170f"
  },
  "/solutions/passive_schoolyard_greening/": {
-  "hash": "f336dc04df36671e",
-  "changed": "2026-12-27",
-  "t": "3e8aeea3eed9cab7"
+  "hash": "6388fc173742c34f",
+  "changed": "2027-01-01",
+  "t": "24e467c0b6d40ad3"
  },
  "/solutions/passive_silvopasture/": {
-  "hash": "3608abe47086f015",
-  "changed": "2026-12-27",
-  "t": "2afef8d06ed7e007"
+  "hash": "f93d12d32911b454",
+  "changed": "2027-01-01",
+  "t": "026f20df6c656b4e"
  },
  "/solutions/passive_solar_control_window_films/": {
-  "hash": "eefe80eff1a04dae",
-  "changed": "2026-12-27",
-  "t": "317cf3ad33b0eb0b"
+  "hash": "00d9c3c78039fd08",
+  "changed": "2027-01-01",
+  "t": "55d57676ebf7981f"
  },
  "/solutions/passive_stack_ventilation/": {
-  "hash": "9bc5edb8b1dca2bc",
-  "changed": "2026-12-27",
-  "t": "0a32a37dbe98c663"
+  "hash": "c67af07808cecffc",
+  "changed": "2027-01-01",
+  "t": "cdcf1f83650302f5"
  },
  "/solutions/passive_street_geometry/": {
-  "hash": "7b42739ac6e83d96",
-  "changed": "2026-12-15",
-  "t": "5e31b78415067c62"
+  "hash": "71390f321f8911e2",
+  "changed": "2027-01-01",
+  "t": "cfd289d355ee47b5"
  },
  "/solutions/passive_street_trees/": {
-  "hash": "e35cf5ac690b342a",
-  "changed": "2026-12-27",
-  "t": "7917fe905f1039f2"
+  "hash": "0d535eb652c9eb2a",
+  "changed": "2027-01-01",
+  "t": "880466404cbf8eed"
  },
  "/solutions/passive_terracotta_evaporative_screen/": {
-  "hash": "74404e38c0e6b3bb",
-  "changed": "2026-12-27",
-  "t": "9db000da19c577ee"
+  "hash": "1b37b0f48e2a0c9e",
+  "changed": "2027-01-01",
+  "t": "76838f763a58802e"
  },
  "/solutions/passive_thermal_mass/": {
-  "hash": "12019d811d7e0e8e",
-  "changed": "2026-12-29",
-  "t": "57fe45b52eec4442"
+  "hash": "edc8b1f15ba513f4",
+  "changed": "2027-01-01",
+  "t": "3151f1c6566fd69a"
  },
  "/solutions/passive_urban_parks/": {
-  "hash": "1476d22739109e2f",
-  "changed": "2026-12-15",
-  "t": "733772486ec67756"
+  "hash": "66d8222f17714692",
+  "changed": "2027-01-01",
+  "t": "4653621c8c30f5d6"
  },
  "/solutions/passive_urban_waterbodies/": {
-  "hash": "f86b1bef45efa0bf",
-  "changed": "2026-12-27",
-  "t": "f8ac464863fafef4"
+  "hash": "a9676c3b980fa67f",
+  "changed": "2027-01-01",
+  "t": "85dbd40a521a07de"
  },
  "/solutions/passive_ventilated_double_roof/": {
-  "hash": "aee5722d30e1f0ad",
-  "changed": "2026-12-27",
-  "t": "dcd86dd023d5ea67"
+  "hash": "f53a55a1c6eeac5d",
+  "changed": "2027-01-01",
+  "t": "fda99bb00f4f11aa"
  },
  "/solutions/passive_windcatcher/": {
-  "hash": "f9836644fc5083a4",
-  "changed": "2026-12-27",
-  "t": "855c1b70b5ab402e"
+  "hash": "9b9ac8dbc37b8d74",
+  "changed": "2027-01-01",
+  "t": "d1e23144306226eb"
  },
  "/solutions/passive_window_area_orientation/": {
-  "hash": "783c9ddb94e11895",
-  "changed": "2026-12-27",
-  "t": "519a1a7ae58fef98"
+  "hash": "4b1d2c7110104f97",
+  "changed": "2027-01-01",
+  "t": "af3b5a64827de9b9"
  },
  "/solutions/sx_crop_particle_film/": {
-  "hash": "e96d8dd5366aff08",
-  "changed": "2026-12-27",
-  "t": "9f6a54735cccf6b6"
+  "hash": "54c66bbabbc492a4",
+  "changed": "2027-01-01",
+  "t": "65027e5d165d7f4a"
  },
  "/solutions/sx_dairy_rumen_bolus_monitoring/": {
-  "hash": "e2f70be2f7526cd7",
-  "changed": "2026-12-27",
-  "t": "a2e5527baca5459f"
+  "hash": "e78ae81e42736237",
+  "changed": "2027-01-01",
+  "t": "55a7ba6faa859087"
  },
  "/solutions/sx_dairy_sprinkler_fan_cooling/": {
-  "hash": "e8012d498f1a4c1a",
-  "changed": "2026-12-27",
-  "t": "a8f906c9fc3065a9"
+  "hash": "71111aa7d659cddf",
+  "changed": "2027-01-01",
+  "t": "bbb64e16b2dac6d2"
  },
  "/solutions/sx_doorstep_rations_heat_closure/": {
-  "hash": "b07f4f23c64491a7",
-  "changed": "2026-12-27",
-  "t": "2d2f016de99ab03d"
+  "hash": "1f8a0f697afc6848",
+  "changed": "2027-01-01",
+  "t": "56f1bd3f562e94c7"
  },
  "/solutions/sx_field_refrigerant_cooling_device/": {
-  "hash": "a0eac152c82f1a15",
-  "changed": "2026-12-27",
-  "t": "242d4d6973e161a0"
+  "hash": "a606c58e846b451d",
+  "changed": "2027-01-01",
+  "t": "fde2502eb5d1467a"
  },
  "/solutions/sx_household_task_sharing_pregnancy/": {
-  "hash": "737e97a36ec40925",
-  "changed": "2026-12-27",
-  "t": "b161c261cd23dec4"
+  "hash": "c3b6981f09f03e78",
+  "changed": "2027-01-01",
+  "t": "323e928569b8d1d9"
  },
  "/solutions/sx_kitchen_electric_cooking/": {
-  "hash": "ce9c7d4a13bbf98d",
-  "changed": "2026-12-27",
-  "t": "3b2806f0538adf9c"
+  "hash": "3fe565ef173db5b4",
+  "changed": "2027-01-01",
+  "t": "3eecc39f25477c74"
  },
  "/solutions/sx_livestock_feeding_time/": {
-  "hash": "e5c5a553e2d4a0ab",
-  "changed": "2026-12-27",
-  "t": "02776e31af35a59b"
+  "hash": "5e4fbad8b201e786",
+  "changed": "2027-01-01",
+  "t": "e640efc32284cb31"
  },
  "/solutions/sx_onsite_cold_water_immersion/": {
-  "hash": "b84ea24cd902ec56",
-  "changed": "2026-12-27",
-  "t": "eca0169b495315d6"
+  "hash": "6efa145283cdd3f6",
+  "changed": "2027-01-01",
+  "t": "990dfd97f639426e"
  },
  "/solutions/sx_orchard_canopy_cooling/": {
-  "hash": "ba2096f493f4a2f8",
-  "changed": "2026-12-27",
-  "t": "1943d48948d57444"
+  "hash": "80f73630e0e0f428",
+  "changed": "2027-01-01",
+  "t": "b5234b616b33bffc"
  },
  "/solutions/sx_poultry_betaine_feed/": {
-  "hash": "0d747ef6593ed1bb",
-  "changed": "2026-12-27",
-  "t": "5c6acfcd914ba702"
+  "hash": "2a9863990b501120",
+  "changed": "2027-01-01",
+  "t": "2a4129935b2218b5"
  },
  "/solutions/sx_ppe_recovery_cooling/": {
-  "hash": "4a178290c7aa0aa8",
-  "changed": "2026-12-27",
-  "t": "bd81bdd9c8318f1e"
+  "hash": "ac0223faba207b30",
+  "changed": "2027-01-01",
+  "t": "e6b5d6dcbba52754"
  },
  "/solutions/sx_produce_ice_pack_shipping/": {
-  "hash": "8884d9b1be2b9646",
-  "changed": "2026-12-27",
-  "t": "4275715831e82cae"
+  "hash": "cb9e6d99407a36eb",
+  "changed": "2027-01-01",
+  "t": "89459335b6a2f155"
  },
  "/solutions/sx_produce_precooling/": {
-  "hash": "824e26b838e00904",
-  "changed": "2026-12-27",
-  "t": "2920f297bf5dee20"
+  "hash": "fbea805dd7f2dd9e",
+  "changed": "2027-01-01",
+  "t": "94d5feaa347dfa55"
  },
  "/solutions/sx_produce_thermal_camera_check/": {
-  "hash": "8af993c38f4c8d7b",
-  "changed": "2026-12-27",
-  "t": "2c52a576c69e15d8"
+  "hash": "ef6c71bf3f1a42ba",
+  "changed": "2027-01-01",
+  "t": "d701e17952edd15a"
  },
  "/solutions/sx_public_drinking_water_points/": {
-  "hash": "79858a408f8f9a1f",
-  "changed": "2026-12-27",
-  "t": "494ba527c48adb07"
+  "hash": "225e39bde82d9454",
+  "changed": "2027-01-01",
+  "t": "9e0018ba79af11b1"
  },
  "/solutions/sx_seed_priming_heat_stage/": {
-  "hash": "4ee8c567ddf50173",
-  "changed": "2026-12-27",
-  "t": "59c1876eeb5a2fa6"
+  "hash": "3d1ee85b118d3700",
+  "changed": "2027-01-01",
+  "t": "d1c7e73eed533359"
  },
  "/solutions/sx_skin_wetting_dry_heat/": {
-  "hash": "fd5c359e0035415e",
-  "changed": "2026-12-27",
-  "t": "b83029e896c9720b"
+  "hash": "dd933bbdea1a5409",
+  "changed": "2027-01-01",
+  "t": "3c2284ab3a68d49f"
  },
  "/solutions/sx_sowing_date_shift/": {
-  "hash": "ebdbf625a2e46f16",
-  "changed": "2026-12-27",
-  "t": "40ce200f35c5120a"
+  "hash": "cbba0d3262b03d51",
+  "changed": "2027-01-01",
+  "t": "8b4836295213d261"
  },
  "/solutions/sx_worker_cold_drink_ice_slurry/": {
-  "hash": "91eee01c8403e4d1",
-  "changed": "2026-12-27",
-  "t": "09c8e74361189e47"
+  "hash": "b03b5dd10512aff3",
+  "changed": "2027-01-01",
+  "t": "e4e2148f119787b0"
  },
  "/solutions/system_ac_commissioning_controls/": {
-  "hash": "2f8c65a1a332eea4",
-  "changed": "2026-12-27",
-  "t": "b7d76a0ff3712bdd"
+  "hash": "15d4fb79211c35e8",
+  "changed": "2027-01-01",
+  "t": "04ca61a0577393b3"
  },
  "/solutions/system_appliance_energy_labels/": {
-  "hash": "54f739f9a2966c36",
-  "changed": "2026-12-27",
-  "t": "6298e13cca83c3fe"
+  "hash": "f68665d4ff6ddb0d",
+  "changed": "2027-01-01",
+  "t": "b5c03edc83589418"
  },
  "/solutions/system_building_energy_codes/": {
-  "hash": "2086d88b0dd288de",
-  "changed": "2026-12-27",
-  "t": "739adee0923b7bad"
+  "hash": "aa4ec80ac5faa1fe",
+  "changed": "2027-01-01",
+  "t": "d7c2db865eaa25c7"
  },
  "/solutions/system_bulk_procurement/": {
-  "hash": "408474a697191441",
-  "changed": "2026-12-27",
-  "t": "c689b7122229daa4"
+  "hash": "6faf0a752a6dcc1b",
+  "changed": "2027-01-01",
+  "t": "00346c82c79851e7"
  },
  "/solutions/system_chilled_water_storage/": {
-  "hash": "8ddf48a0b9bf8872",
-  "changed": "2026-12-27",
-  "t": "7ce07877d978085e"
+  "hash": "a7d2d0c922166eee",
+  "changed": "2027-01-01",
+  "t": "15179129fe7b3269"
  },
  "/solutions/system_cool_roof_policy/": {
-  "hash": "ffdf7499c7a8308a",
-  "changed": "2026-12-27",
-  "t": "093cf01ae121f8e5"
+  "hash": "db30505286c869f0",
+  "changed": "2027-01-01",
+  "t": "257bc7e5c7173b9e"
  },
  "/solutions/system_cooling_as_service/": {
-  "hash": "d2e75534b245499a",
-  "changed": "2026-12-27",
-  "t": "bcf106f18cfa88ea"
+  "hash": "a8dfa18ea28dbb7d",
+  "changed": "2027-01-01",
+  "t": "c1100f4f557a79ca"
  },
  "/solutions/system_demand_flexibility/": {
-  "hash": "c48034efcc720375",
-  "changed": "2026-12-27",
-  "t": "d5f9f7195348d4a0"
+  "hash": "c3de5d951d666c57",
+  "changed": "2027-01-01",
+  "t": "b6de005874ed99ce"
  },
  "/solutions/system_district_cooling/": {
-  "hash": "0362faba3bb23a2f",
-  "changed": "2026-12-27",
-  "t": "510e2e5830e88964"
+  "hash": "df8bfa0cbf8643f2",
+  "changed": "2027-01-01",
+  "t": "953223a1c80e0700"
  },
  "/solutions/system_freeze_preventive_transport/": {
-  "hash": "d2715c56bf429ec6",
-  "changed": "2026-12-27",
-  "t": "eb017c8f2ebbf1cf"
+  "hash": "ad507825446fc42b",
+  "changed": "2027-01-01",
+  "t": "40a7bfa9f784b316"
  },
  "/solutions/system_health_critical_power/": {
-  "hash": "ad2d74b3c49a332b",
-  "changed": "2026-12-27",
-  "t": "d3aab2010be11f74"
+  "hash": "0e64a1bc5bfdfb5d",
+  "changed": "2027-01-01",
+  "t": "1ebc74e8db6b51d4"
  },
  "/solutions/system_heatwave_grid_readiness/": {
-  "hash": "bd324016fa6df3a9",
-  "changed": "2026-12-15",
-  "t": "f14accf12471626e"
+  "hash": "ab01d0398b152c9c",
+  "changed": "2027-01-01",
+  "t": "b930d1c6abd3eeff"
  },
  "/solutions/system_ice_thermal_storage/": {
-  "hash": "5829cd07de15eb4a",
-  "changed": "2026-12-27",
-  "t": "1b955da4c47f55a5"
+  "hash": "f314431a70d6f4a0",
+  "changed": "2027-01-01",
+  "t": "957567fb264b0f5d"
  },
  "/solutions/system_indoor_heat_monitoring_action/": {
-  "hash": "a8c61e3fe27a253a",
-  "changed": "2026-12-27",
-  "t": "bb946d60f9c63e04"
+  "hash": "01cd7c880c575ebe",
+  "changed": "2027-01-01",
+  "t": "7896506ec693fc17"
  },
  "/solutions/system_low_gwp_room_ac_transition/": {
-  "hash": "9455f0180d99334d",
-  "changed": "2026-12-27",
-  "t": "8cf86c9dfd14f135"
+  "hash": "81a47d46aa244019",
+  "changed": "2027-01-01",
+  "t": "6993245d099a1809"
  },
  "/solutions/system_minimum_energy_performance_standards/": {
-  "hash": "d4d8ca654b941c82",
-  "changed": "2026-12-27",
-  "t": "9761e149bb85580c"
+  "hash": "b2c92a2ce89c4006",
+  "changed": "2027-01-01",
+  "t": "85bb55f8591a4ffa"
  },
  "/solutions/system_national_cooling_action_plans/": {
-  "hash": "3d8b8f41058c9e36",
-  "changed": "2026-12-27",
-  "t": "184c63ce3983e987"
+  "hash": "09beb6a6485959da",
+  "changed": "2027-01-01",
+  "t": "b45ef50c02f4eba3"
  },
  "/solutions/system_on_bill_finance/": {
-  "hash": "4dd4483a60d099c3",
-  "changed": "2026-12-27",
-  "t": "beaccee97008a489"
+  "hash": "7fb5223be4069ad7",
+  "changed": "2027-01-01",
+  "t": "07bfef5ef14e3b3f"
  },
  "/solutions/system_refrigerant_service_recovery/": {
-  "hash": "f064098e761a078c",
-  "changed": "2026-12-27",
-  "t": "79dc4221e3b89f9b"
+  "hash": "9be82066c2dc8b6e",
+  "changed": "2027-01-01",
+  "t": "324209ec360c03a5"
  },
  "/solutions/system_water_power_resilience/": {
-  "hash": "8eff3991764388d3",
-  "changed": "2026-12-27",
-  "t": "60426b28553d4e6c"
+  "hash": "479c47ec42d62b37",
+  "changed": "2027-01-01",
+  "t": "1da462ad2a1eac6a"
  },
  "/solutions/system_worksite_wbgt_action/": {
-  "hash": "e4a444ecefaee37d",
-  "changed": "2026-12-15",
-  "t": "9bf67532138a27e7"
+  "hash": "33f456d8d4fd53f0",
+  "changed": "2027-01-01",
+  "t": "06fedc9f89482c3b"
  },
  "/solutions/together/": {
-  "hash": "d48833c2574109ef",
-  "changed": "2026-12-29",
-  "t": "77e62380cdecc7ba"
+  "hash": "bc4651c6caa6661d",
+  "changed": "2027-01-01",
+  "t": "4aac79599af6757f"
  },
  "/sources/": {
-  "hash": "f576e115f8e845d2",
+  "hash": "20a5f7c0a53cd64d",
   "changed": "2027-01-01",
-  "t": "996750ee5957a78c"
+  "t": "0a1edcb9e3fef509"
  },
  "/sources/open-data/": {
   "hash": "8db86bfd77d7431d",
@@ -23212,7 +23212,7 @@
   "t": "59888237f9e3379d"
  },
  "/understand/food-and-agriculture/": {
-  "hash": "8777628692ace3ec",
+  "hash": "eb82382a9d625265",
   "changed": "2026-12-29",
   "t": "0be65c18587e7c8a"
  },

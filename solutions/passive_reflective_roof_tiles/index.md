@@ -1,6 +1,6 @@
 Title: White reflective tiles or china-mosaic roof finish
 Address: https://commonshade.asia/solutions/passive_reflective_roof_tiles/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A reflective tile/mosaic finish reduces solar absorption at the roof surface.
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # White reflective tiles or china-mosaic roof finish
 
 A reflective tile/mosaic finish reduces solar absorption at the roof surface.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: Project reported lower indoor peaks after coating/china-mosaic installation; separate tile-only effect was not disclosed, so no numeric tile benefit is attributed. Kompally, Hyderabad, India.
+
+**What it does not show**: Mixed roofing treatments; programme account, no independent tile-specific evaluation.
+
+**Price**: On file, with its year and limits, under “Rough cost”.
+
+**Date of the evidence**: Pilot described with January 2023 workshop
+
+**Source**: [AKAH/IIIT-H Garden Housing Society project ](https://www.akahindia.org/case_studies_all/urban-heat-island-mitigation-with-cool-roof-at-garden-housing-society-hyderabad/)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: AKAH/IIIT-H Garden Housing Society project. https://www.akahindia.org/case_studies_all/urban-heat-island-mitigation-with-cool-roof-at-garden-housing-society-hyderabad/. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 White reflective tiles or china-mosaic roof finishPassive coolingDry and humid heatReported, not evaluatedPassive envelopeA reflective tile/mosaic finish reduces solar absorption at the roof surface.
 

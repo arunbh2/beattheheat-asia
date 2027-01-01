@@ -1,6 +1,6 @@
 Title: Efficient variable-speed/inverter room air conditioner
 Address: https://commonshade.asia/solutions/active_efficient_inverter_room_ac/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A compressor-driven refrigerant circuit moves indoor heat outdoors.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Efficient variable-speed/inverter room air conditioner
 
 A compressor-driven refrigerant circuit moves indoor heat outdoors.
+
+## The evidence at a glance
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: Illustrative label comparison reports 781.42 kWh/year for the efficient model versus 981.12 kWh/year for the comparison model. India market comparison.
+
+**What it does not show**: Manufacturer/label data, not household metering. Models differ in capacity, efficiency and refrigerant; cannot isolate inverter or refrigerant effect.
+
+**Price**: On file, with its year and limits, under “Rough cost”.
+
+**Date of the evidence**: November 2022 report; underlying rating/price observation date not separately verified
+
+**Source**: [GIZ cooling-sector mitigation guidance ](https://www.giz.de/de/downloads/giz2022-en-proklima-raising-ambition-in-ndcs-through-holistic-mitigation-approaches-in-the-cooling-sector.pdf)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: GIZ cooling-sector mitigation guidance. https://www.giz.de/de/downloads/giz2022-en-proklima-raising-ambition-in-ndcs-through-holistic-mitigation-approaches-in-the-cooling-sector.pdf. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Efficient variable-speed/inverter room air conditionerActive coolingDry and humid heatReported, not evaluatedHigh-energy activeA compressor-driven refrigerant circuit moves indoor heat outdoors.
 

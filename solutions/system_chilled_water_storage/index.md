@@ -1,6 +1,6 @@
 Title: Stratified chilled-water thermal storage
 Address: https://commonshade.asia/solutions/system_chilled_water_storage/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A tank stores cold water below warmer water; careful inlets limit mixing.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Stratified chilled-water thermal storage
 
 A tank stores cold water below warmer water; careful inlets limit mixing.
+
+## The evidence at a glance
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: A laboratory half-cycle figure of merit was approximately 0.9 at the specified flow. India; exact experimental location not stated in accessed section.
+
+**What it does not show**: Small rig thermal-stratification metric, not annual energy saving or occupied-building cooling efficacy.
+
+**Price**: Project-specific installed and operating prices not publicly disclosed in the reviewed sources.
+
+**Date of the evidence**: 2025 publication
+
+**Source**: [Heat-transfer analysis of stratified chilled-water storage tank ](https://iieta.org/node/19733)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Heat-transfer analysis of stratified chilled-water storage tank. https://iieta.org/node/19733. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Stratified chilled-water thermal storageActive coolingDry and humid heatReported, not evaluatedA tank stores cold water below warmer water; careful inlets limit mixing.
 

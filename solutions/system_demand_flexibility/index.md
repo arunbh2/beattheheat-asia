@@ -1,6 +1,6 @@
 Title: Demand response and scheduled flexible loads to relieve heat-period peaks
 Address: https://commonshade.asia/solutions/system_demand_flexibility/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Operators shift flexible electricity use away from constrained hours or reward reductions, preserving grid headroom.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Demand response and scheduled flexible loads to relieve heat-period peaks
 
 Operators shift flexible electricity use away from constrained hours or reward reductions, preserving grid headroom.
+
+## The evidence at a glance
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: Utility reports 345 kWshifted for 3 hours daily in a 23-day February 2024 trial, with more than 23,000 kWhshifted across the trial. BMC-Bhandup, Mumbai, India.
+
+**What it does not show**: Load shifting is not energy saving. Provider-reported result; no independent metered verification or resulting heat-health benefit extracted.
+
+**Price**: Not verified as separable local installed, operating and upkeep costs in reviewed sources.
+
+**Date of the evidence**: February 2024; published March 2024
+
+**Source**: [Tata Power/MCGM pumping demand flexibility pilot ](https://www.tatapower.com/news-and-media/media-releases/tata-power-joins-hands-with-mcgm-for-a-unique-demand-flexibility-program-powered-by-solar-energy)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Tata Power/MCGM pumping demand flexibility pilot. https://www.tatapower.com/news-and-media/media-releases/tata-power-joins-hands-with-mcgm-for-a-unique-demand-flexibility-program-powered-by-solar-energy. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Demand response and scheduled flexible loads to relieve heat-period peaksActive coolingDry and humid heatReported, not evaluatedOperators shift flexible electricity use away from constrained hours or reward reductions, preserving grid headroom.
 

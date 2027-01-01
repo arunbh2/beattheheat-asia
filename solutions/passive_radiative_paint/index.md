@@ -1,6 +1,6 @@
 Title: Spectrally engineered daytime radiative-cooling paint (emerging)
 Address: https://commonshade.asia/solutions/passive_radiative_paint/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > An engineered coating strongly reflects sunlight while emitting thermal infrared toward the sky.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Spectrally engineered daytime radiative-cooling paint (emerging)
 
 An engineered coating strongly reflects sunlight while emitting thermal infrared toward the sky.
+
+## The evidence at a glance
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: The accessible abstract reports an average approximately 7 °C below ambient for an MgO–PVDF test coating under sunlight. Exact test location not stated in accessible abstract; Indian research team.
+
+**What it does not show**: Abstract-only result; not an inhabited-roof or indoor-temperature reduction.
+
+**Price**: Not publicly disclosed in reviewed sources.
+
+**Date of the evidence**: 2023
+
+**Source**: [Das et al.: MgO–PVDF radiative paint ](https://advanced.onlinelibrary.wiley.com/doi/10.1002/admt.202301174)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Das et al.: MgO–PVDF radiative paint. https://advanced.onlinelibrary.wiley.com/doi/10.1002/admt.202301174. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Spectrally engineered daytime radiative-cooling paint (emerging)Passive coolingDry and humid heatReported, not evaluatedPassive envelopeAn engineered coating strongly reflects sunlight while emitting thermal infrared toward the sky.
 

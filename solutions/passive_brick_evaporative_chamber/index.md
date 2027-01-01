@@ -1,6 +1,6 @@
 Title: Brick-and-wet-sand zero-energy produce chamber
 Address: https://commonshade.asia/solutions/passive_brick_evaporative_chamber/
-Updated: 2026-12-15
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Evaporation from wetted porous brick walls and sand removes heat from a shaded storage enclosure.
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Brick-and-wet-sand zero-energy produce chamber
 
 Evaporation from wetted porous brick walls and sand removes heat from a shaded storage enclosure.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: The project installed monitoring sensors, but a numeric chamber-temperature reduction is not reported on the reviewed programme page. Gujarat, India.
+
+**What it does not show**: Capacity is not cooling effectiveness; no human-health outcome.
+
+**Price**: Not publicly disclosed in reviewed sources.
+
+**Date of the evidence**: 2019–2020 pilot
+
+**Source**: [MIT D-Lab: brick cooling chambers ](https://d-lab.mit.edu/research/evaporative-cooling-vegetable-preservation/brick-cooling-chambers)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: MIT D-Lab: brick cooling chambers. https://d-lab.mit.edu/research/evaporative-cooling-vegetable-preservation/brick-cooling-chambers. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Brick-and-wet-sand zero-energy produce chamberPassive coolingDry heatReported, not evaluatedEvaporation from wetted porous brick walls and sand removes heat from a shaded storage enclosure.
 

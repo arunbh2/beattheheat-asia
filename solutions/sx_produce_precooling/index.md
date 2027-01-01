@@ -1,6 +1,6 @@
 Title: Pre-cool fresh produce to remove field heat
 Address: https://commonshade.asia/solutions/sx_produce_precooling/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Cool vegetables and fruit quickly after harvest (with cold water, forced air or vacuum) before they are stored or transported.
@@ -10,6 +10,31 @@ Licence: CC BY 4.0
 # Pre-cool fresh produce to remove field heat
 
 Cool vegetables and fruit quickly after harvest (with cold water, forced air or vacuum) before they are stored or transported.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Compared with forced-air cooling alone, the stepwise protocol cooled the fruit 50-70% faster and reduced weight loss and decay. not stated in the abstract.
+
+**What it does not show**: The studies found are laboratory comparisons of quality, not of farm income or losses in hot markets; the best method differs by crop, and vacuum and forced-air equipment needs power and capital. Hydrocooling water has to be clean to avoid spreading disease.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2026
+
+**Source**: [Stepwise precooling preserves the physicochemical quality and volatile flavor profile of cherry tomatoes ](https://doi.org/10.1016/j.foodchem.2026.149310)
+
+**To cite**: Stepwise precooling preserves the physicochemical quality and volatile flavor profile of cherry tomatoes. Food Chemistry, 2026. https://doi.org/10.1016/j.foodchem.2026.149310. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Pre-cool fresh produce to remove field heatPractices and operationsDry and humid heatMeasured in a studyCool vegetables and fruit quickly after harvest (with cold water, forced air or vacuum) before they are stored or transported.
 

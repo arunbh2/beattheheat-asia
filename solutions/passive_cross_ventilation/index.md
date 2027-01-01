@@ -1,6 +1,6 @@
 Title: Cross ventilation through connected openings
 Address: https://commonshade.asia/solutions/passive_cross_ventilation/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Wind pressure differences move air between openings on different sides; when incoming air is favourable it removes indoor heat and provides air movement.
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Cross ventilation through connected openings
 
 Wind pressure differences move air between openings on different sides; when incoming air is favourable it removes indoor heat and provides air movement.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Guidance and built examples support the ventilation mechanism; no isolated cross-ventilation effect with complete baseline metadata was verified. A combined Malaysian retrofit study cannot attribute its package result to ventilation alone. Not site-specific.
+
+**What it does not show**: Jodhpur modelling addressed natural ventilation generally, not an attributable cross-ventilation treatment. Its percentage has been withheld.
+
+**Price**: Not publicly disclosed for the isolated measure in reviewed sources.
+
+**Date of the evidence**: Not stated in this record. Check the source itself.
+
+**Source**: [Australian Government Your Home: Ventilation and airtightness ](https://www.yourhome.gov.au/passive-design/ventilation-airtightness)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Australian Government Your Home: Ventilation and airtightness. https://www.yourhome.gov.au/passive-design/ventilation-airtightness. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Cross ventilation through connected openingsPassive coolingDry and humid heatMeasured in a studyPassive envelopeWind pressure differences move air between openings on different sides; when incoming air is favourable it removes indoor heat and provides air movement.
 

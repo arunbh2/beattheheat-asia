@@ -1,6 +1,6 @@
 Title: Sharing heavy household work in hot weather during pregnancy and after birth
 Address: https://commonshade.asia/solutions/sx_household_task_sharing_pregnancy/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Community health volunteers meet pregnant and postpartum women together with their husbands and mothers-in-law, and agree who takes over water carrying,…
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Sharing heavy household work in hot weather during pregnancy and after birth
 
 Community health volunteers meet pregnant and postpartum women together with their husbands and mothers-in-law, and agree who takes over water carrying,…
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: Women in the pilot described male spouses helping with household chores. Kilifi, Kenya.
+
+**What it does not show**: One pilot in one county, evaluated by what participants reported; no measure of heat exposure, body temperature or birth outcomes. Changes depended on norms about men's and older women's roles, and some men faced ridicule. Africa: learning from elsewhere for South and Southeast Asia, where who does household work and how it is shared differ.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2025
+
+**Source**: [Reducing extreme heat impacts on health in pregnant women and infants: a community based intervention in Kilifi, Kenya ](https://doi.org/10.1093/heapol/czaf028)
+
+**To cite**: Reducing extreme heat impacts on health in pregnant women and infants: a community based intervention in Kilifi, Kenya. Health Policy and Planning, 2025. https://doi.org/10.1093/heapol/czaf028. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Sharing heavy household work in hot weather during pregnancy and after birthPractices and operationsHumid heatReported, not evaluatedCommunity health volunteers meet pregnant and postpartum women together with their husbands and mothers-in-law, and agree who takes over water carrying, firewood and other heavy work on hot days.
 

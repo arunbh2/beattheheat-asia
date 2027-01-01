@@ -1,6 +1,6 @@
 Title: Worksite WBGT monitoring linked to heat protection
 Address: https://commonshade.asia/solutions/system_worksite_wbgt_action/
-Updated: 2026-12-15
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Measure worksite heat load with a wet-bulb globe temperature assessment and use it with workload, clothing/PPE, acclimatisation and worker condition to…
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Worksite WBGT monitoring linked to heat protection
 
 Measure worksite heat load with a wet-bulb globe temperature assessment and use it with workload, clothing/PPE, acclimatisation and worker condition to…
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Worksite monitoring is an input to exposure reduction and response. No standalone reduction in temperature, injury or mortality attributable solely to a WBGT meter was verified. Singapore framework; Qatar study; US guidance.
+
+**What it does not show**: Worksite conditions, clothing, workload and acclimatisation alter interpretation; do not export a single legal or safety threshold.
+
+**Price**: Comparable device, calibration, replacement and staff-response costs not disclosed in reviewed sources.
+
+**Date of the evidence**: 2019–2026
+
+**Source**: [NIOSH Heat Safety Tool App and WBGT limitations ](https://www.cdc.gov/niosh/heat-stress/communication-resources/app.html)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: NIOSH Heat Safety Tool App and WBGT limitations. https://www.cdc.gov/niosh/heat-stress/communication-resources/app.html. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Worksite WBGT monitoring linked to heat protectionActive coolingDry and humid heatMeasured in a studyMeasure worksite heat load with a wet-bulb globe temperature assessment and use it with workload, clothing/PPE, acclimatisation and worker condition to select protective actions.
 

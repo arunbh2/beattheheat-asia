@@ -1,6 +1,6 @@
 Title: Community maintenance arrangements backed by public/service support
 Address: https://commonshade.asia/solutions/nonphysical_community_maintenance/
-Updated: 2026-12-23
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Assign daily operation, fees where appropriate, fault escalation and repair responsibility so protective services continue.
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Community maintenance arrangements backed by public/service support
 
 Assign daily operation, fees where appropriate, fault escalation and repair responsibility so protective services continue.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: UNICEF describes women-led daily water operations, tariff collection and fault reporting.
+
+**What it does not show**: A plan, payment, service output or duty is not evidence of causal protection.
+
+**Price**: Comparable local implementation cost not verified.
+
+**Date of the evidence**: Not stated in this record. Check the source itself.
+
+**Source**: [UNICEF India: community-led water service ](https://www.unicef.org/india/stories/powered-solar-energy-led-communities)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: UNICEF India: community-led water service. https://www.unicef.org/india/stories/powered-solar-energy-led-communities. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Community maintenance arrangements backed by public/service supportPlans, work and moneyDry and humid heatReported, not evaluatedAssign daily operation, fees where appropriate, fault escalation and repair responsibility so protective services continue.
 

@@ -1,6 +1,6 @@
 Title: Artificial shade shelters for livestock
 Address: https://commonshade.asia/solutions/passive_livestock_shade_structures/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > An overhead shading material intercepts solar radiation before it reaches animals.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Artificial shade shelters for livestock
 
 An overhead shading material intercepts solar radiation before it reaches animals.
+
+## The evidence at a glance
+
+**Strongest evidence**: Simulation or test Tried in a drill, simulation or small trial.
+
+**What was found**: Artificial shade had mean radiant temperature below 30°C during daylight and radiant heat load below 470 W/m²; both were lower than natural shade in the study. Tropical Brazilian pasture; exact site not specified in reviewed abstract.
+
+**What it does not show**: Absolute ranges, not a cooling delta; small trial and specific double-net structure.
+
+**Price**: Not publicly disclosed as separable cooling costs in reviewed sources.
+
+**Date of the evidence**: Published February 2026; field dates not stated in abstract
+
+**Source**: [Barcelos et al., natural and artificial shade, 2026 ](https://pubmed.ncbi.nlm.nih.gov/41510615/)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Barcelos et al., natural and artificial shade, 2026. https://pubmed.ncbi.nlm.nih.gov/41510615/. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Artificial shade shelters for livestockPassive coolingDry and humid heatSimulation or testAn overhead shading material intercepts solar radiation before it reaches animals.
 

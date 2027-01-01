@@ -1,6 +1,6 @@
 Title: Ventilated double-skin roof
 Address: https://commonshade.asia/solutions/passive_ventilated_double_roof/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > An outer roof intercepts sunlight while an open cavity allows wind/buoyancy to remove some heat before it reaches the inner roof.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Ventilated double-skin roof
 
 An outer roof intercepts sunlight while an open cavity allows wind/buoyancy to remove some heat before it reaches the inner roof.
+
+## The evidence at a glance
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: Ventilated small-scale model reported indoor air temperature 4.8°C below its control in the clearly stated main comparison. Parit Raja, Batu Pahat, Johor, Malaysia.
+
+**What it does not show**: Abstract also presents differing summaries; full PDF was not accessible; avoid transferring magnitude to full-scale homes.
+
+**Price**: Not publicly disclosed in reviewed sources.
+
+**Date of the evidence**: Published January 2024; measurement calendar dates not reported in abstract
+
+**Source**: [Lawin and Zakaria, small-scale roof field study ](https://periodical.uthm.edu.my/index.php/rtcebe/article/view/5894)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Lawin and Zakaria, small-scale roof field study. https://periodical.uthm.edu.my/index.php/rtcebe/article/view/5894. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Ventilated double-skin roofPassive coolingDry and humid heatOfficial guidance or dataPassive envelopeAn outer roof intercepts sunlight while an open cavity allows wind/buoyancy to remove some heat before it reaches the inner roof.
 

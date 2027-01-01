@@ -1,6 +1,6 @@
 Title: Public air-conditioned cooling centre or shared refuge
 Address: https://commonshade.asia/solutions/active_public_cooling_centre/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A cooled shared indoor place temporarily reduces exposure for people without adequate cooling at home or work.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Public air-conditioned cooling centre or shared refuge
 
 A cooled shared indoor place temporarily reduces exposure for people without adequate cooling at home or work.
+
+## The evidence at a glance
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: Core temperature was 0.8 °C lower after the two-hour cooling period; the difference did not persist through the subsequent hours of renewed heat exposure. University of Ottawa, Canada.
+
+**What it does not show**: Laboratory exposure, not measured real-centre attendance or mortality prevention; transient response, not all-day protection.
+
+**Price**: No verified installed/local lifecycle price in the opened sources.
+
+**Date of the evidence**: February 2019–April 2021 trials; 2023 paper
+
+**Source**: [Meade et al.: laboratory cooling-centre simulation ](https://doi.org/10.1289/ehp11651)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Meade et al.: laboratory cooling-centre simulation. https://doi.org/10.1289/ehp11651. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Public air-conditioned cooling centre or shared refugeActive coolingDry and humid heatOfficial guidance or dataA cooled shared indoor place temporarily reduces exposure for people without adequate cooling at home or work.
 

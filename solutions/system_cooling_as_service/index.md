@@ -1,6 +1,6 @@
 Title: Cooling as a Service contracts
 Address: https://commonshade.asia/solutions/system_cooling_as_service/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Users buy a cooling service while a provider owns and operates equipment.
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Cooling as a Service contracts
 
 Users buy a cooling service while a provider owns and operates equipment.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+
+**What was found**: Provider describes payment per service rather than customer ownership of the cooling equipment; no contract-level independent thermal or health effect verified. Singapore/India provider portfolio.
+
+**What it does not show**: A service fee replaces some capital/operating obligations; it is not free cooling or proof of savings.
+
+**Price**: Public per-RTH tariff, total contract cost, minimum-offtake charges and termination liabilities not verified.
+
+**Date of the evidence**: Undated page checked 2026-10-27
+
+**Source**: [Kaer published cooling-as-a-service model ](https://www.kaer.com/services)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Kaer published cooling-as-a-service model. https://www.kaer.com/services. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Cooling as a Service contractsActive coolingDry and humid heatReported, not evaluatedUsers buy a cooling service while a provider owns and operates equipment.
 

@@ -1,6 +1,6 @@
 Title: Portable refrigerant-based cooling where cold-water immersion is not possible
 Address: https://commonshade.asia/solutions/sx_field_refrigerant_cooling_device/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Equip field medical teams at events, worksites and training grounds with portable refrigerant-based external cooling for exertional hyperthermia where…
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Portable refrigerant-based cooling where cold-water immersion is not possible
 
 Equip field medical teams at events, worksites and training grounds with portable refrigerant-based external cooling for exertional hyperthermia where…
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Devices using external refrigerant-based cooling cooled faster than passive cooling; wearable pre-cooling systems did not show better results than passive cooling. trials pooled across settings.
+
+**What it does not show**: The trials were in adults with exercise-induced hyperthermia, mostly not in heat stroke patients; the difference in cooling rate was small. Cold-water immersion remains the reference in the review. This record documents an option for medical teams; it is not treatment advice, and clinical protocols decide care.
+
+**Price**: Not documented in the sources read.
+
+**Date of the evidence**: Published 2026
+
+**Source**: [Comparative efficacy of portable active cooling vs. passive cooling for reducing core temperature in exertional heat stroke: a systematic review and meta-analysis ](https://doi.org/10.3389/fpubh.2026.1811173)
+
+**To cite**: Comparative efficacy of portable active cooling vs. passive cooling for reducing core temperature in exertional heat stroke: a systematic review and meta-analysis. Frontiers in Public Health, 2026. https://doi.org/10.3389/fpubh.2026.1811173. Read through Common Shade, commonshade.asia. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Portable refrigerant-based cooling where cold-water immersion is not possibleActive coolingDry and humid heatMeasured in a studyEquip field medical teams at events, worksites and training grounds with portable refrigerant-based external cooling for exertional hyperthermia where cold-water immersion cannot be set up.
 

@@ -1,6 +1,6 @@
 Title: Heat action plans with a seasonal responsibility matrix
 Address: https://commonshade.asia/solutions/nonphysical_heat_action_plan/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Connect forecasts, sector responsibilities and pre-agreed actions in a place-specific plan.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Heat action plans with a seasonal responsibility matrix
 
 Connect forecasts, sector responsibilities and pre-agreed actions in a place-specific plan.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: Estimated average annual deaths avoided after the HAP; association, not randomized causal proof. Ahmedabad, India.
+
+**What it does not show**: Population estimates, temporal confounding and implementation-partner authorship; cannot isolate one component.
+
+**Price**: Comparable local implementation cost not verified.
+
+**Date of the evidence**: Post 2014–2015 vs baseline 2007–2010; publication 2018
+
+**Source**: [Hess et al., Ahmedabad HAP mortality study ](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Hess et al., Ahmedabad HAP mortality study. https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Heat action plans with a seasonal responsibility matrixPlans, work and moneyDry and humid heatMeasured in a studyConnect forecasts, sector responsibilities and pre-agreed actions in a place-specific plan.
 

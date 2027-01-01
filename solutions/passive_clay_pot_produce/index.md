@@ -1,6 +1,6 @@
 Title: Clay pot-in-pot or pot-in-dish produce cooler
 Address: https://commonshade.asia/solutions/passive_clay_pot_produce/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > Water evaporating through a porous outer vessel removes heat; the damp sand and inner clay vessel provide a cooler, humid produce-storage microenvironment.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # Clay pot-in-pot or pot-in-dish produce cooler
 
 Water evaporating through a porous outer vessel removes heat; the damp sand and inner clay vessel provide a cooler, humid produce-storage microenvironment.
+
+## The evidence at a glance
+
+**Strongest evidence**: Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+
+**What was found**: During dry-season field use, cooler interiors averaged 5–7 °C below ambient; this is storage-air cooling, not human-space cooling. Mali: Bankass/Samanko programme.
+
+**What it does not show**: Season-specific; no household heat-health effect measured.
+
+**Price**: Not publicly disclosed in reviewed sources.
+
+**Date of the evidence**: 2017 field phase reported in 2021
+
+**Source**: [Clay pot coolers: Mali report 2016–2021 ](https://d-lab.mit.edu/sites/default/files/inline-files/MIT%20D-Lab%20Clay%20Pot%20Cooler%20Report%202016-2021%2020230113.pdf)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Clay pot coolers: Mali report 2016–2021. https://d-lab.mit.edu/sites/default/files/inline-files/MIT%20D-Lab%20Clay%20Pot%20Cooler%20Report%202016-2021%2020230113.pdf. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Clay pot-in-pot or pot-in-dish produce coolerPassive coolingDry heatMeasured in a studyWater evaporating through a porous outer vessel removes heat; the damp sand and inner clay vessel provide a cooler, humid produce-storage microenvironment.
 

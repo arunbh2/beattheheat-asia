@@ -1,6 +1,6 @@
 Title: District cooling networks
 Address: https://commonshade.asia/solutions/system_district_cooling/
-Updated: 2026-12-27
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > A central plant supplies chilled water through insulated pipes to several buildings.
@@ -10,6 +10,33 @@ Licence: CC BY 4.0
 # District cooling networks
 
 A central plant supplies chilled water through insulated pipes to several buildings.
+
+## The evidence at a glance
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: Operator states 30% lower energy use than traditional AC, but publishes no measurement method or matched baseline on this page. GIFT City, Gujarat, India.
+
+**What it does not show**: Implementer claim only; not an independently measured saving. Do not use for local benefit calculations.
+
+**Price**: Project-specific installed and operating prices not publicly disclosed in the reviewed sources.
+
+**Date of the evidence**: Undated live page checked 2026-10-27
+
+**Source**: [GIFT City official district-cooling description ](https://www.giftgujarat.in/infrastructure/dcs)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: GIFT City official district-cooling description. https://www.giftgujarat.in/infrastructure/dcs. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 District cooling networksActive coolingDry and humid heatOfficial guidance or dataHigh-energy activeA central plant supplies chilled water through insulated pipes to several buildings.
 

@@ -1,6 +1,6 @@
 Title: Night flushing / night-purge ventilation
 Address: https://commonshade.asia/solutions/passive_night_flushing/
-Updated: 2026-12-29
+Updated: 2027-01-01
 Licence: CC BY 4.0
 
 > When outdoor air is cooler than the building, opening suitable flow paths can remove stored heat at night.
@@ -10,6 +10,35 @@ Licence: CC BY 4.0
 # Night flushing / night-purge ventilation
 
 When outdoor air is cooler than the building, opening suitable flow paths can remove stored heat at night.
+
+## The evidence at a glance
+
+**Before you quote this**: **The finding here gives no figure for this measure on its own. The label says what kind of evidence there is, not how well the measure works.**
+
+**Strongest evidence**: Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+
+**What was found**: Implementation documented, but no transferable isolated cooling magnitude verified in the reviewed sources. Not site-specific.
+
+**What it does not show**: No isolated health or income outcome measured.
+
+**Price**: Not publicly disclosed for the isolated measure in reviewed sources.
+
+**Date of the evidence**: Not stated in this record. Check the source itself.
+
+**Source**: [Australian Government Your Home: Passive cooling ](https://www.yourhome.gov.au/passive-design/passive-cooling)
+
+**Record last checked**: 27 October 2026
+
+**To cite**: Australian Government Your Home: Passive cooling. https://www.yourhome.gov.au/passive-design/passive-cooling. Read through Common Shade, commonshade.asia, record checked 27 October 2026. Quote the source itself; it may say more than this record.
+
+What the labels mean
+
+- Independently evaluated Someone outside the programme measured whether the action worked.
+- Measured in a study A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix.
+- Reported, not evaluated Described by those running it or in the news; nobody independent has checked the results.
+- Official guidance or data What a government or UN agency advises or counts. It shows what is expected, not what works.
+- Simulation or test Tried in a drill, simulation or small trial.
+- Design concept Designed, but not yet tried by the people it is for.
 
 Night flushing / night-purge ventilationPassive coolingDry and humid heatOfficial guidance or dataPassive envelopeWhen outdoor air is cooler than the building, opening suitable flow paths can remove stored heat at night.
 
