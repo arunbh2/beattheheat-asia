@@ -316,10 +316,10 @@
    "Singapore": true
   },
   "https://careers.nus.edu.sg/job/Research-Fellow-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33563-en_GB": {
-   "Research Fellow": true,
-   "microclimate": true,
-   "thermal": true,
-   "Apply": true
+   "Research Fellow": false,
+   "microclimate": false,
+   "thermal": false,
+   "Apply": false
   },
   "https://careers.nus.edu.sg/job/Research-Fellow-%28Data-Science-HRPC%29/30161-en_GB": {
    "Research Fellow": false,
@@ -349,7 +349,7 @@
    "S$1 million": true
   },
   "https://efficiencyforaccess.org/updates/global-leap-awards-announces-winners-and-finalists-of-the-2022-off-grid-cold-chain-challenge/": {
-   "2026": true,
+   "2026": false,
    "Global": true,
    "apply": false,
    "applications": false,
@@ -391,7 +391,7 @@
    "closed": true
   },
   "https://efficiencyforaccess.org/rd-fund/about-the-rd-fund/": {
-   "2026": true,
+   "2026": false,
    "Efficiency": true,
    "apply": false,
    "applications": false,
@@ -440,7 +440,7 @@
    "closed": false
   },
   "https://www.techemerge.org/our-focus/sustainable-cooling/": {
-   "2026": true,
+   "2026": false,
    "TechEmerge": true,
    "apply": true,
    "applications": false,
@@ -461,10 +461,10 @@
    "closed": false
   },
   "https://india.un.org/en/200833-interview-soumalya-mukherjee": {
-   "2026": true,
-   "Facility": true,
+   "2026": false,
+   "Facility": false,
    "apply": false,
-   "applications": true,
+   "applications": false,
    "closed": false
   },
   "https://coolcoalition.org/projects/nature-cooling-challenge": {
@@ -516,10 +516,10 @@
    "India": true
   },
   "https://careers.nus.edu.sg/job/Research-Assistant-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33562-en_GB/": {
-   "Research Assistant": true,
-   "microclimate": true,
-   "Apply": true,
-   "Req ID": true
+   "Research Assistant": false,
+   "microclimate": false,
+   "Apply": false,
+   "Req ID": false
   },
   "https://iiphg.edu.in/work-with-us/": {
    "2026": true,
@@ -533,11 +533,11 @@
    "heat": false
   },
   "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Programme-Manager%2C-Heat-Resilience-&-Performance-Centre-%282-year-contract%29-Kent/58818644/": {
-   "Programme Manager": true,
-   "Heat Resilience": true,
-   "2-year contract": true,
-   "Apply": true,
-   "Req ID": true
+   "Programme Manager": false,
+   "Heat Resilience": false,
+   "2-year contract": false,
+   "Apply": false,
+   "Req ID": false
   },
   "https://careers.nus.edu.sg/NUS/job/ARTS-&-SOC-SC-Postdoctoral-Fellow-in-Urban-and-Regional-Climate-Modeling-Kent/61477544/": {
    "Postdoctoral Fellow": true,
@@ -547,12 +547,12 @@
    "Req ID": true
   },
   "https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-EngineerAssistant-%28Environmental-and-Thermal-Sensing%29-Kent/57408144/": {
-   "Research Engineer": true,
-   "Thermal Sensing": true,
-   "urban heat": true,
-   "early warning": true,
-   "Apply": true,
-   "Req ID": true
+   "Research Engineer": false,
+   "Thermal Sensing": false,
+   "urban heat": false,
+   "early warning": false,
+   "Apply": false,
+   "Req ID": false
   },
   "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Professor-NUS/59328944/": {
    "Assistant Professor": true,
@@ -975,7 +975,7 @@
  "https://www.techemerge.org/our-focus/sustainable-cooling/": "OK",
  "https://www.third-derivative.org/blog/d3-incoming-general-cohort-25-3-newsbrief": "OK",
  "https://earthshotprize.org/news/five-winners-of-the-2024-earthshot-prize-are-unveiled-in-cape-town/": "OK",
- "https://india.un.org/en/200833-interview-soumalya-mukherjee": "OK",
+ "https://india.un.org/en/200833-interview-soumalya-mukherjee": "BLOCKED",
  "https://coolcoalition.org/projects/nature-cooling-challenge": "BLOCKED",
  "https://open.innovation-challenge.sg/en/challenges/soic-6th-edition/pages/categories?lang=en": "OK",
  "https://10across.org/10xprize/": "OK",
